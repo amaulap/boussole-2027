@@ -1,0 +1,131 @@
+{
+  "id": "factice_energie_1",
+  "theme_id": "energie",
+  "intitule": "Question FACTICE (factice_energie_1) : faut-il faire la mesure Z (énergie, n°1) ?",
+  "contexte": "FACTICE — contexte de démonstration de la question factice_energie_1.",
+  "indicateurs": [
+    "factice_indicateur_2",
+    "factice_indicateur_projection"
+  ],
+  "question_estimation": {
+    "indicateur_id": "factice_indicateur_2",
+    "enonce": "FACTICE — selon toi, quelle est la valeur de « Indicateur FACTICE 2 (pourcentage) » en 2024 ?",
+    "periode": "2024"
+  },
+  "arguments_pour": [
+    {
+      "texte": "FACTICE — argument « pour » n°1 (fait) : texte de démonstration sans valeur réelle, pour tester l'affichage.",
+      "nature": "fait",
+      "source_ids": [
+        "factice_source_1"
+      ]
+    },
+    {
+      "texte": "FACTICE — argument « pour » n°2 (projection) : texte de démonstration sans valeur réelle, pour tester l'affichage.",
+      "nature": "projection",
+      "source_ids": [
+        "factice_source_etude"
+      ]
+    }
+  ],
+  "arguments_contre": [
+    {
+      "texte": "FACTICE — argument « contre » n°1 (projection) : texte de démonstration sans valeur réelle, pour tester l'affichage.",
+      "nature": "projection",
+      "source_ids": [
+        "factice_source_etude"
+      ]
+    },
+    {
+      "texte": "FACTICE — argument « contre » n°2 (valeur) : texte de démonstration sans valeur réelle, pour tester l'affichage.",
+      "nature": "valeur",
+      "source_ids": []
+    }
+  ],
+  "consensus_experts": "divise",
+  "consensus_note": "FACTICE — experts de démonstration ; consensus « divise » inventé pour tester l'affichage.",
+  "consensus_source_ids": [
+    "factice_source_etude"
+  ],
+  "cout_estime": null,
+  "arbitrage_avec": [
+    "factice_finances_2"
+  ],
+  "positions": [
+    {
+      "candidat_id": "factice_candidat_a",
+      "valeur": -2,
+      "origine": "programme",
+      "proposition_anonymisee": "FACTICE — proposition de démonstration : s'opposer fermement à la mesure.",
+      "source_ids": [
+        "factice_source_2"
+      ],
+      "date": "2026-12-17",
+      "statut": "verifie",
+      "factice": true
+    },
+    {
+      "candidat_id": "factice_candidat_b",
+      "valeur": 1,
+      "origine": "programme",
+      "proposition_anonymisee": "FACTICE — proposition de démonstration : soutenir la mesure sous conditions.",
+      "source_ids": [
+        "factice_source_2"
+      ],
+      "date": "2026-12-17",
+      "statut": "verifie",
+      "factice": true
+    },
+    {
+      "candidat_id": "factice_candidat_c",
+      "valeur": 2,
+      "origine": "programme",
+      "proposition_anonymisee": "FACTICE — proposition de démonstration : soutenir pleinement la mesure telle que formulée.",
+      "source_ids": [
+        "factice_source_2"
+      ],
+      "date": "2026-12-17",
+      "statut": "verifie",
+      "factice": true
+    },
+    {
+      "candidat_id": "factice_candidat_d",
+      "valeur": 1,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "FACTICE — proposition de démonstration : soutenir la mesure sous conditions.",
+      "source_ids": [
+        "factice_source_presse"
+      ],
+      "date": "2026-08-15",
+      "statut": "a_verifier",
+      "factice": true
+    },
+    {
+      "candidat_id": "factice_parti_x",
+      "valeur": -1,
+      "origine": "programme",
+      "proposition_anonymisee": "FACTICE — proposition de démonstration : s'opposer à la mesure sous sa forme actuelle.",
+      "source_ids": [
+        "factice_source_2"
+      ],
+      "date": "2026-12-17",
+      "statut": "verifie",
+      "factice": true
+    },
+    {
+      "candidat_id": "factice_parti_y",
+      "valeur": 0,
+      "origine": "programme",
+      "proposition_anonymisee": "FACTICE — proposition de démonstration : retenir une position intermédiaire.",
+      "source_ids": [
+        "factice_source_programme_parti_y"
+      ],
+      "date": "2026-12-17",
+      "statut": "verifie",
+      "factice": true
+    }
+  ],
+  "date_maj": "2026-12-17",
+  "factice": true
+}

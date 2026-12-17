@@ -2,25 +2,22 @@
   {
     "id": "finances",
     "titre": "Finances publiques",
-    "description": "FACTICE — description de démonstration du thème finances publiques.",
+    "description": "Déficit, dette, niveau de la dépense publique et répartition des impôts : comment l'État finance ses missions.",
     "icone": "💶",
-    "ordre": 1,
-    "factice": true
+    "ordre": 1
   },
   {
     "id": "energie",
     "titre": "Énergie & climat",
-    "description": "FACTICE — description de démonstration du thème énergie et climat.",
+    "description": "Production d'électricité, prix de l'énergie, émissions de gaz à effet de serre et transports.",
     "icone": "⚡",
-    "ordre": 2,
-    "factice": true
+    "ordre": 2
   },
   {
     "id": "justice",
     "titre": "Justice & sécurité",
-    "description": "FACTICE — description de démonstration du thème justice et sécurité.",
+    "description": "Prisons, peines, justice des mineurs, surveillance de l'espace public et politique en matière de drogues.",
     "icone": "⚖️",
-    "ordre": 3,
-    "factice": true
+    "ordre": 3
   }
 ]
