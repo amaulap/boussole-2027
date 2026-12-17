@@ -1,0 +1,83 @@
+{
+  "id": "factice_finances_1",
+  "theme_id": "finances",
+  "intitule": "Question FACTICE (factice_finances_1) : faut-il faire X ?",
+  "contexte": "FACTICE — contexte de démonstration.",
+  "indicateurs": [
+    "factice_indicateur_1"
+  ],
+  "question_estimation": {
+    "indicateur_id": "factice_indicateur_1",
+    "enonce": "FACTICE — selon toi, quelle est la valeur de l'indicateur ?"
+  },
+  "arguments_pour": [
+    {
+      "texte": "FACTICE — argument pour n°1 (fait).",
+      "nature": "fait",
+      "source_ids": [
+        "factice_source_1"
+      ]
+    },
+    {
+      "texte": "FACTICE — argument pour n°2 (valeur).",
+      "nature": "valeur",
+      "source_ids": []
+    }
+  ],
+  "arguments_contre": [
+    {
+      "texte": "FACTICE — argument contre n°1 (fait).",
+      "nature": "fait",
+      "source_ids": [
+        "factice_source_1"
+      ]
+    },
+    {
+      "texte": "FACTICE — argument contre n°2 (projection).",
+      "nature": "projection",
+      "source_ids": [
+        "factice_source_1"
+      ]
+    }
+  ],
+  "consensus_experts": "non_applicable",
+  "consensus_note": "FACTICE",
+  "consensus_source_ids": [],
+  "cout_estime": null,
+  "arbitrage_avec": [],
+  "positions": [
+    {
+      "candidat_id": "factice_candidat_a",
+      "valeur": 2,
+      "origine": "programme",
+      "proposition_anonymisee": "FACTICE — proposition de factice_candidat_a",
+      "source_ids": [
+        "factice_source_2"
+      ],
+      "date": "2026-12-17",
+      "statut": "verifie",
+      "factice": true
+    },
+    {
+      "candidat_id": "factice_candidat_b",
+      "valeur": -1,
+      "origine": "programme",
+      "proposition_anonymisee": "FACTICE — proposition de factice_candidat_b",
+      "source_ids": [
+        "factice_source_2"
+      ],
+      "date": "2026-12-17",
+      "statut": "verifie",
+      "factice": true
+    },
+    {
+      "candidat_id": "factice_candidat_c",
+      "valeur": null,
+      "source_ids": [],
+      "statut": "non_positionne",
+      "factice": true
+    }
+  ],
+  "date_maj": "2026-12-17",
+  "factice": true
+}

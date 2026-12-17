@@ -1,0 +1,46 @@
+[
+  {
+    "id": "factice_parti_x",
+    "type": "parti",
+    "nom": "Parti FACTICE X",
+    "groupe_an": "Groupe FACTICE X",
+    "statut_declaration": "sans_objet",
+    "statut_source_ids": [],
+    "date_maj": "2026-12-17",
+    "factice": true
+  },
+  {
+    "id": "factice_candidat_a",
+    "type": "candidat",
+    "nom": "Candidat·e FACTICE A",
+    "parti_id": "factice_parti_x",
+    "statut_declaration": "declare",
+    "statut_source_ids": [
+      "factice_source_1"
+    ],
+    "date_maj": "2026-12-17",
+    "factice": true
+  },
+  {
+    "id": "factice_candidat_b",
+    "type": "candidat",
+    "nom": "Candidat·e FACTICE B",
+    "statut_declaration": "pressenti",
+    "statut_source_ids": [
+      "factice_source_1"
+    ],
+    "date_maj": "2026-12-17",
+    "factice": true
+  },
+  {
+    "id": "factice_candidat_c",
+    "type": "candidat",
+    "nom": "Candidat·e FACTICE C",
+    "statut_declaration": "declare",
+    "statut_source_ids": [
+      "factice_source_1"
+    ],
+    "date_maj": "2026-12-17",
+    "factice": true
+  }
+]

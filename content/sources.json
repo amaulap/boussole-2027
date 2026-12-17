@@ -1,0 +1,20 @@
+[
+  {
+    "id": "factice_source_1",
+    "organisme": "Organisme FACTICE",
+    "titre": "Source FACTICE n°1",
+    "url": "https://example.org/factice/1",
+    "date_consultation": "2026-12-17",
+    "type": "statistique_officielle",
+    "factice": true
+  },
+  {
+    "id": "factice_source_2",
+    "organisme": "Organisme FACTICE",
+    "titre": "Source FACTICE n°2",
+    "url": "https://example.org/factice/2",
+    "date_consultation": "2026-12-17",
+    "type": "programme",
+    "factice": true
+  }
+]
