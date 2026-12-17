@@ -1,0 +1,48 @@
+{
+  "id": "justice_cannabis_usage_annee_18_64",
+  "titre": "Usage de cannabis au cours des 12 derniers mois parmi les 18-64 ans",
+  "unite": "%",
+  "serie": [
+    {
+      "periode": "1992",
+      "valeur": 4.4
+    },
+    {
+      "periode": "1995",
+      "valeur": 4.9
+    },
+    {
+      "periode": "2000",
+      "valeur": 7.6
+    },
+    {
+      "periode": "2005",
+      "valeur": 7.6
+    },
+    {
+      "periode": "2010",
+      "valeur": 8.0
+    },
+    {
+      "periode": "2014",
+      "valeur": 10.6
+    },
+    {
+      "periode": "2017",
+      "valeur": 11.0
+    },
+    {
+      "periode": "2021",
+      "valeur": 10.6
+    },
+    {
+      "periode": "2023",
+      "valeur": 10.8
+    }
+  ],
+  "source_ids": [
+    "jus_ofdt_tendances164_eropp2023"
+  ],
+  "nature": "fait",
+  "note_methodo": "OFDT, Tendances n° 164, figure 1 (« Usage au cours des 12 derniers mois », 18-64 ans). 1992, 2014 et 2023 : valeurs citées dans le texte ; 2017 : tableau 1 ; autres années : étiquettes de données de la figure 1. Sources : Baromètres de Santé publique France 1992-2021 (exploitation OFDT) et enquête EROPP 2023 (France hexagonale). Déclaratif ; les changements d'enquête limitent la comparabilité fine."
+}

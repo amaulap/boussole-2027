@@ -10,6 +10,9 @@ import { parseHash } from './router'
 import { store } from './state/store'
 import App from './App'
 
+// Contenu FACTICE des fixtures (jamais le vrai dossier /content).
+vi.mock('./content/load', () => import('./test/contenuFactice'))
+
 beforeAll(() => {
   if (typeof globalThis.ResizeObserver === 'undefined') {
     globalThis.ResizeObserver = class {

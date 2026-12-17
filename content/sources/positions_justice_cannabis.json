@@ -1,0 +1,81 @@
+[
+  {
+    "id": "pos_canna_lfi_plan_sante",
+    "organisme": "La France insoumise / campagne Mélenchon 2027",
+    "titre": "Reconstruire notre système de santé — Les plans thématiques de L'Avenir en commun, édition 2027 (PDF)",
+    "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+    "date_consultation": "2026-12-17",
+    "type": "programme",
+    "note": "PDF lu le 2026-12-17 (40 pages ; métadonnées : créé le 2 novembre 2026). Section 2.10 « Développer la prévention des addictions et la santé sexuelle » (p. 34) : « Légaliser et encadrer par un monopole d’État la consommation, la production et la vente de cannabis à des fins récréatives dans des conditions permettant de lutter contre l’addiction » ; « Affecter les recettes des taxes sur le cannabis à des programmes de lutte contre les addictions ». Plan thématique du programme L'Avenir en commun 2027, sorti le 6 novembre 2026 (reg_lfi_annonce_avenir_en_commun_2027). Codage +2 : proposition explicite de la mesure (vente légale sous monopole d'État)."
+  },
+  {
+    "id": "pos_canna_ps_projet_securites",
+    "organisme": "Parti socialiste",
+    "titre": "Le projet socialiste — « Être en sécurité(s) »",
+    "url": "https://projet-socialiste.fr/projet/etre-en-securites/",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-06-11",
+    "type": "programme",
+    "note": "Page lue le 2026-12-17 (date de publication lue dans les métadonnées de la page : 2026-06-11 ; dernière modification : 2026-08-18). Constat : « Nous devrons aussi refondre notre politique des drogues pour assécher les profits du crime organisé, à partir d’un débat national sur la légalisation du cannabis » ; « la criminalisation de sa production, de sa distribution et de sa consommation enrichit les réseaux de narcotrafiquants ». Propositions : « Lancer une convention citoyenne sur l’usage des drogues et la légalisation du cannabis. La légalisation devra aller de pair avec un contrôle étatique strict sur la production et la commercialisation de cannabis, et le renforcement de la prévention des addictions. » Codage +1 (et non +2) : le texte plaide contre la prohibition et encadre d'avance une légalisation sous contrôle de l'État, mais renvoie la décision à une convention citoyenne. La date d'adoption du projet par les militants n'a pas été lue sur une source officielle."
+  },
+  {
+    "id": "pos_canna_placepublique_acte1",
+    "organisme": "Place publique",
+    "titre": "Acte un — notre vision pour la France : les chantiers de Place publique pour redonner vie à la promesse républicaine (PDF)",
+    "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2025-06-23",
+    "type": "declaration",
+    "note": "PDF lu le 2026-12-17 (88 pages ; aucune date imprimée, la date de présentation, 23 juin 2025, est lue sur pos_canna_presse_publicsenat_acte1). Chantier sécurité (vers la p. 60) : « Organiser une convention citoyenne sur la politique vis-à-vis des drogues, notamment la question de la légalisation du cannabis. » Projet du mouvement de R. Glucksmann (Place publique), antérieur à sa candidature ; son livret de programme 2027 (« Révolution écologique », reg_prog_glucksmann_2027, PDF lu le 2026-12-17) ne parle pas du cannabis. Codage 0 : renvoi explicite de la décision à une convention citoyenne, sans prise de parti pour ou contre."
+  },
+  {
+    "id": "pos_canna_presse_publicsenat_acte1",
+    "organisme": "Public Sénat",
+    "titre": "Présidentielle : pas candidat « pour le moment », Raphaël Glucksmann trace son chemin et défend sa vision pour le pays",
+    "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-pas-candidat-pour-le-moment-raphael-glucksmann-trace-son-chemin-et-defend-sa-vision-pour-le-pays",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2025-06-23",
+    "type": "presse",
+    "note": "Article du 23/06/2025 : R. Glucksmann présente « ce lundi matin » à la presse la « vision pour le pays » de Place publique, fruit de « 9 mois de réflexion » (« acte 1 »). Sert uniquement à dater pos_canna_placepublique_acte1 ; l'article ne parle pas du cannabis."
+  },
+  {
+    "id": "pos_canna_philippe_sante",
+    "organisme": "Campagne d'Édouard Philippe",
+    "titre": "Programme — Santé (questions-réponses « Édouard Philippe veut-il dépénaliser le cannabis ? »)",
+    "url": "https://www.edouardphilippe.fr/programme/sante",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-11-30",
+    "type": "programme",
+    "note": "Page lue le 2026-12-17, « Dernière mise à jour le 30 novembre 2026 ». « Édouard Philippe veut-il dépénaliser le cannabis ? Non, ni dépénalisation ni légalisation. Édouard Philippe propose une politique de prévention inspirée du modèle islandais. Il sera très ferme avec les consommateurs, parce que chaque achat finance le narcotrafic : il propose une amende proportionnelle à leurs revenus. » Codage -2 : refus explicite de la légalisation et durcissement envers les consommateurs."
+  },
+  {
+    "id": "pos_canna_an_qg418_retailleau",
+    "organisme": "Assemblée nationale",
+    "titre": "Question au Gouvernement n° 418 — Légalisation du cannabis (réponse du ministre de l'intérieur Bruno Retailleau)",
+    "url": "https://questions.assemblee-nationale.fr/dyn/17/questions/QANR5L17QG418.pdf",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2025-02-19",
+    "type": "declaration",
+    "note": "Compte rendu officiel lu le 2026-12-17 (JO du 19 février 2025). B. Retailleau, alors ministre de l'intérieur : « nous sommes opposés à la légalisation du cannabis » ; « la légalisation conduirait à une double défaite » ; « Donc, la légalisation, c'est non ! ». Déclaration faite au nom du Gouvernement, avant qu'il ne devienne président de LR : elle vaut pour le candidat, pas automatiquement pour le parti. Son projet 2027 (reg_prog_retailleau_2027, page « projet » et FAQ consultées le 2026-12-17) ne mentionne pas le cannabis."
+  },
+  {
+    "id": "pos_canna_an_amdt306_ripost",
+    "organisme": "Assemblée nationale",
+    "titre": "Amendement n° 306 (art. 6) au texte n° 2984 « visant à offrir des réponses immédiates aux phénomènes troublant l'ordre public » — M. Taverne et des députés du groupe RN, dont Mme Le Pen",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/2984/AN/306.pdf",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-07-01",
+    "type": "declaration",
+    "note": "Amendement lu le 2026-12-17 (1er juillet 2026, rejeté) : porter l'amende forfaitaire pour usage de stupéfiants de 200 € à 1 000 €. Cosigné notamment par Mme Le Pen et M. Jean-Philippe Tanguy. Il porte sur la sanction de l'usage, pas sur la légalisation de la vente : simple piste, non utilisée comme position."
+  },
+  {
+    "id": "pos_canna_presse_fi_rapport_2025",
+    "organisme": "franceinfo (avec AFP)",
+    "titre": "Deux députés LFI et macroniste proposent une légalisation du cannabis pour lutter contre les trafics de stupéfiants",
+    "url": "https://www.franceinfo.fr/sante/drogue-addictions/cannabis/deux-deputes-lfi-et-macroniste-proposent-une-legalisation-du-cannabis-pour-lutter-contre-les-trafics-de-stupefiants_7080609.html",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2025-02-17",
+    "type": "presse",
+    "note": "Article du 17/02/2025 : l'entourage de G. Attal, « chef du groupe et du parti Renaissance », « a clairement pris ses distances vis-à-vis de ce rapport » et affirme qu'il n'a jamais été envisagé « une légalisation du cannabis pour lutter contre le narcotrafic ». Propos de l'entourage, non de l'intéressé : piste seulement."
+  }
+]

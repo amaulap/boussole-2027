@@ -1,9 +1,12 @@
 // @vitest-environment jsdom
-import { afterEach, beforeAll, beforeEach, describe, expect, it } from 'vitest'
+import { afterEach, beforeAll, beforeEach, describe, expect, it, vi } from 'vitest'
 import { cleanup, fireEvent, render, screen } from '@testing-library/react'
 import { content } from '../content/load'
 import { store } from '../state/store'
 import QuestionFlow from './QuestionFlow'
+
+// Contenu FACTICE des fixtures (jamais le vrai dossier /content).
+vi.mock('../content/load', () => import('../test/contenuFactice'))
 
 beforeAll(() => {
   // jsdom ne fournit pas ResizeObserver (utilisé par ResponsiveContainer de Recharts)

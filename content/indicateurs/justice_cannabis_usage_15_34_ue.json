@@ -1,0 +1,30 @@
+{
+  "id": "justice_cannabis_usage_15_34_ue",
+  "titre": "Usage de cannabis dans l'année parmi les 15-34 ans : France et moyenne de l'UE",
+  "unite": "%",
+  "serie": [
+    {
+      "periode": "2021",
+      "valeur": 21.8
+    }
+  ],
+  "source_ids": [
+    "jus_ofdt_synthese_cannabis"
+  ],
+  "nature": "fait",
+  "note_methodo": "OFDT, synthèse « Cannabis », rubrique « En comparaison avec les autres pays européens », d'après le Rapport européen sur les drogues 2023 de l'EMCDDA : « La consommation de cannabis en 2021 parmi les habitants de l'Union Européenne âgés de 15 à 34 ans est estimée à 15,4 %, allant de 3,4 % en Hongrie à 21,8 % en France. » Les enquêtes nationales n'ont pas toutes lieu la même année. Les valeurs des autres pays (Allemagne, Italie, Espagne…) n'ont pas pu être lues : le site de l'agence européenne était inaccessible (voir docs/a_telecharger/justice.md).",
+  "comparaisons_ue": [
+    {
+      "pays": "UE27",
+      "valeur": 15.4,
+      "periode": "2021",
+      "source_id": "jus_ofdt_synthese_cannabis"
+    },
+    {
+      "pays": "HU",
+      "valeur": 3.4,
+      "periode": "2021",
+      "source_id": "jus_ofdt_synthese_cannabis"
+    }
+  ]
+}

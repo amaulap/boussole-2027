@@ -1,0 +1,68 @@
+{
+  "id": "justice_detenus_pour_100000_hab",
+  "titre": "Personnes détenues pour 100 000 habitants (France et comparaison européenne)",
+  "unite": "pour 100 000 habitants",
+  "serie": [
+    {
+      "periode": "2019",
+      "valeur": 105.3
+    },
+    {
+      "periode": "2020",
+      "valeur": 92.9
+    },
+    {
+      "periode": "2021",
+      "valeur": 102.65
+    },
+    {
+      "periode": "2022",
+      "valeur": 106.34
+    },
+    {
+      "periode": "2023",
+      "valeur": 111.18
+    },
+    {
+      "periode": "2024",
+      "valeur": 117.47
+    }
+  ],
+  "source_ids": [
+    "jus_eurostat_crim_pris_cap"
+  ],
+  "nature": "fait",
+  "note_methodo": "Eurostat, jeu de données crim_pris_cap, indicateur « Actual number of persons held in prison » (PRIS_ACT_CAP), unité « per hundred thousand inhabitants » (P_HTHAB), valeurs lues dans l'extraction JSON de l'API (mise à jour Eurostat du 2026-04-29). Données transmises par les administrations nationales : la date de référence dans l'année et le champ exact (prévenus, personnes sous surveillance électronique…) peuvent différer d'un pays à l'autre, ce qui limite la comparabilité. En nombre, la France comptait 80 669 personnes détenues pour une capacité officielle de 62 385 places en 2024 selon le même jeu de données.",
+  "comparaisons_ue": [
+    {
+      "pays": "DE",
+      "valeur": 70.45,
+      "periode": "2024",
+      "source_id": "jus_eurostat_crim_pris_cap"
+    },
+    {
+      "pays": "IT",
+      "valeur": 107.72,
+      "periode": "2024",
+      "source_id": "jus_eurostat_crim_pris_cap"
+    },
+    {
+      "pays": "ES",
+      "valeur": 121.81,
+      "periode": "2024",
+      "source_id": "jus_eurostat_crim_pris_cap"
+    },
+    {
+      "pays": "BE",
+      "valeur": 106.46,
+      "periode": "2024",
+      "source_id": "jus_eurostat_crim_pris_cap"
+    },
+    {
+      "pays": "NL",
+      "valeur": 66.59,
+      "periode": "2024",
+      "source_id": "jus_eurostat_crim_pris_cap"
+    }
+  ]
+}

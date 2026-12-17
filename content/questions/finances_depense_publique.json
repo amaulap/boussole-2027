@@ -1,0 +1,391 @@
+{
+  "id": "finances_depense_publique",
+  "theme_id": "finances",
+  "intitule": "Faut-il baisser le niveau global de la dépense publique (en part du PIB) ?",
+  "contexte": "En 2025, la dépense de l'ensemble des administrations publiques (État, collectivités, sécurité sociale) représente 57,3 % du PIB selon l'Insee, contre 49,4 % en moyenne dans l'UE selon Eurostat. Les retraites (26 %) et la santé (20 %) en sont les premiers postes (données 2024). Le budget 2027, pas encore définitivement adopté le 17 décembre 2026, prévoit une stabilité en valeur des dépenses de l'État hors charge de la dette et hors défense.",
+  "indicateurs": [
+    "finances_depense_publique_pib",
+    "finances_prelevements_obligatoires_pib",
+    "finances_reference_budget_etat"
+  ],
+  "question_estimation": {
+    "indicateur_id": "finances_depense_publique_pib",
+    "enonce": "Selon toi, quelle part du PIB représentait la dépense publique en France en 2025 ?",
+    "periode": "2025"
+  },
+  "arguments_pour": [
+    {
+      "texte": "Avec 57,3 % du PIB en 2025, la France a la deuxième dépense publique la plus élevée de l'UE, après la Finlande, contre 49,4 % en moyenne. Ses prélèvements obligatoires sont déjà les plus élevés de la zone euro : réduire le déficit sans hausse d'impôts passe par la dépense.",
+      "nature": "fait",
+      "source_ids": [
+        "fin_eurostat_depenses_totales",
+        "fin_ccomptes_spfp_2026"
+      ]
+    },
+    {
+      "texte": "Selon la Cour des comptes, le ratio de dépense publique reste 2,0 points au-dessus de son niveau d'avant la crise sanitaire alors que la plupart des mesures exceptionnelles ont pris fin : un « effet de cliquet » qu'elle signale depuis plusieurs années.",
+      "nature": "fait",
+      "source_ids": [
+        "fin_ccomptes_spfp_2026"
+      ]
+    },
+    {
+      "texte": "Des baisses ciblées sont possibles sans dégrader le service : la Cour cite le Portugal, où la dépense publique d'éducation est passée de 6,5 % du PIB en 2009 à 4,3 % en 2023 sans dégradation des résultats, les scores PISA ayant progressé de 2006 à 2018.",
+      "nature": "fait",
+      "source_ids": [
+        "fin_ccomptes_spfp_2026"
+      ]
+    }
+  ],
+  "arguments_contre": [
+    {
+      "texte": "Les économies de dépense pèsent sur l'activité : l'OFCE estime leur multiplicateur de court terme entre 0,7 et 0,8, et la réduction structurelle de la dépense aurait retiré 0,4 point de croissance en 2026. Une partie de l'économie réalisée est ainsi perdue en recettes.",
+      "nature": "projection",
+      "source_ids": [
+        "fin_ofce_prevision_avril_2026"
+      ]
+    },
+    {
+      "texte": "Près de la moitié de la dépense publique finance les retraites (26 %) et la santé (20 %), ses deux premiers postes : baisser le niveau global en part du PIB suppose de réduire des prestations ou des soins, pas seulement des frais de fonctionnement.",
+      "nature": "fait",
+      "source_ids": [
+        "fin_an_rapport_general_plf2027_t1"
+      ]
+    },
+    {
+      "texte": "La Cour des comptes rappelle qu'une consolidation n'est pas socialement neutre : au Portugal, la compression de la masse salariale publique a érodé les effectifs de fonctions critiques, et le service national de santé souffre d'un déficit chronique de personnels.",
+      "nature": "fait",
+      "source_ids": [
+        "fin_ccomptes_spfp_2026"
+      ]
+    }
+  ],
+  "consensus_experts": "non_applicable",
+  "consensus_note": "Le niveau souhaitable de dépense publique dépend de choix collectifs (ce qui est financé par l'impôt ou laissé au privé, niveau des retraites et de l'assurance maladie) : il n'existe pas de niveau optimal établi par les économistes. Les institutions divergent surtout sur la méthode de redressement : la Cour des comptes plaide pour un effort porté par la dépense, l'OFCE chiffre l'effet récessif de court terme des économies de dépense.",
+  "consensus_source_ids": [
+    "fin_ccomptes_spfp_2026",
+    "fin_ofce_prevision_avril_2026"
+  ],
+  "cout_estime": null,
+  "arbitrage_avec": [
+    "finances_deficit_3pct",
+    "finances_effectifs_fp",
+    "sante_lits_hopital",
+    "europe_defense_budget",
+    "education_effectifs_classe",
+    "agriculture_restauration_collective"
+  ],
+  "positions": [
+    {
+      "candidat_id": "parti_rn",
+      "valeur": 2,
+      "statut": "verifie",
+      "origine": "programme",
+      "proposition_anonymisee": "Ramener la dépense publique sous 50 % du PIB d’ici 2032, avec 140 milliards d’euros d’économies nettes par rapport à 2026.",
+      "citation_courte": "Des dépenses publiques ramenées sous 50 % du PIB d’ici 2032.",
+      "source_ids": [
+        "reg_prog_lepen_2027_budget"
+      ],
+      "date": "2026-10-06"
+    },
+    {
+      "candidat_id": "candidat_marine_le_pen",
+      "valeur": 2,
+      "statut": "verifie",
+      "origine": "programme",
+      "proposition_anonymisee": "Ramener la dépense publique sous 50 % du PIB d’ici 2032, avec 140 milliards d’euros d’économies nettes par rapport à 2026.",
+      "citation_courte": "Des dépenses publiques ramenées sous 50 % du PIB d’ici 2032.",
+      "source_ids": [
+        "reg_prog_lepen_2027_budget"
+      ],
+      "date": "2026-10-06"
+    },
+    {
+      "candidat_id": "parti_renaissance",
+      "valeur": 1,
+      "statut": "verifie",
+      "origine": "programme",
+      "proposition_anonymisee": "Réaliser 150 milliards d’euros d’économies, aux deux tiers sur les dépenses sociales, sans hausse d’impôts, pour un déficit sous 3 % avant 2032.",
+      "citation_courte": "Le refroidissement de la dépense publique doit commencer dès le début du quinquennat",
+      "source_ids": [
+        "reg_prog_attal_2027",
+        "pos_def3_attal_deficit_3pct",
+        "reg_renaissance_le_parti"
+      ],
+      "date": "2026-12-12"
+    },
+    {
+      "candidat_id": "candidat_gabriel_attal",
+      "valeur": 1,
+      "statut": "verifie",
+      "origine": "programme",
+      "proposition_anonymisee": "Réaliser 150 milliards d’euros d’économies, aux deux tiers sur les dépenses sociales, sans hausse d’impôts, pour un déficit sous 3 % avant 2032.",
+      "citation_courte": "Le refroidissement de la dépense publique doit commencer dès le début du quinquennat",
+      "source_ids": [
+        "reg_prog_attal_2027",
+        "pos_def3_attal_deficit_3pct"
+      ],
+      "date": "2026-12-12"
+    },
+    {
+      "candidat_id": "parti_horizons",
+      "valeur": 2,
+      "statut": "verifie",
+      "origine": "declaration",
+      "proposition_anonymisee": "Rétablir les comptes publics en baissant la dépense plutôt qu’en augmentant les impôts.",
+      "citation_courte": "en baissant la dépense plutôt qu’en augmentant les impôts",
+      "source_ids": [
+        "pos_fdp_horizons_discours_5_juillet_2026",
+        "pos_fdp_horizons_organisation"
+      ],
+      "date": "2026-07-05"
+    },
+    {
+      "candidat_id": "candidat_edouard_philippe",
+      "valeur": 2,
+      "statut": "verifie",
+      "origine": "programme",
+      "proposition_anonymisee": "Réaliser près de 150 milliards d’euros d’économies, pour moitié sur les dépenses sociales, sans nouvel impôt, en baissant la dépense plutôt que les prélèvements.",
+      "citation_courte": "en baissant la dépense plutôt qu’en augmentant les impôts",
+      "source_ids": [
+        "pos_def3_philippe_comptes_publics",
+        "pos_fdp_horizons_discours_5_juillet_2026"
+      ],
+      "date": "2026-11-18"
+    },
+    {
+      "candidat_id": "parti_lr",
+      "valeur": 2,
+      "statut": "verifie",
+      "origine": "declaration",
+      "proposition_anonymisee": "Réduire la dépense publique, jugée excessive, plutôt que d’augmenter les impôts : l’État absorberait plus de la moitié de la richesse produite.",
+      "citation_courte": "il est pauvre parce qu’il dépense trop",
+      "source_ids": [
+        "pos_fdp_lr_retailleau_interview_aout_2026"
+      ],
+      "date": "2026-08-26"
+    },
+    {
+      "candidat_id": "candidat_bruno_retailleau",
+      "valeur": 2,
+      "statut": "verifie",
+      "origine": "programme",
+      "proposition_anonymisee": "Réaliser 197 milliards d’euros d’économies d’ici 2032 en réduisant le fonctionnement et le périmètre de l’État, dont 146 milliards pour le déficit.",
+      "citation_courte": "Un État qui veut s'occuper de tout finit par ne plus honorer ses missions essentielles",
+      "source_ids": [
+        "pos_fdp_retailleau_trajectoire",
+        "pos_fdp_retailleau_faire_moins",
+        "pos_fdp_lr_retailleau_interview_aout_2026"
+      ],
+      "date": "2026-11-12"
+    },
+    {
+      "candidat_id": "parti_modem",
+      "valeur": 1,
+      "statut": "verifie",
+      "origine": "declaration",
+      "proposition_anonymisee": "Soutenir l’effort d’économies prévu pour 2027 et le renforcer, notamment par une année sans revalorisation des pensions et de la plupart des prestations.",
+      "citation_courte": "Nous soutenons les mesures du Gouvernement et proposons même d’aller plus loin !",
+      "source_ids": [
+        "pos_def3_modem_dossier_budget_2027"
+      ],
+      "date": "2026-10-20"
+    },
+    {
+      "candidat_id": "parti_lfi",
+      "valeur": -2,
+      "statut": "verifie",
+      "origine": "programme",
+      "proposition_anonymisee": "Refuser les coupes budgétaires et engager 81,7 milliards d’euros de dépenses nouvelles en 2027, financées par 106,4 milliards de recettes supplémentaires.",
+      "citation_courte": "La stratégie des coupes budgétaires est une impasse",
+      "source_ids": [
+        "pos_fdp_lfi_comptes_publics_2027",
+        "reg_lfi_annonce_avenir_en_commun_2027"
+      ],
+      "date": "2026-10-14"
+    },
+    {
+      "candidat_id": "candidat_jean_luc_melenchon",
+      "valeur": -2,
+      "statut": "verifie",
+      "origine": "programme",
+      "proposition_anonymisee": "Refuser les coupes budgétaires et engager 81,7 milliards d’euros de dépenses nouvelles en 2027, financées par 106,4 milliards de recettes supplémentaires.",
+      "citation_courte": "La stratégie des coupes budgétaires est une impasse",
+      "source_ids": [
+        "pos_fdp_lfi_comptes_publics_2027"
+      ],
+      "date": "2026-10-14"
+    },
+    {
+      "candidat_id": "parti_ecologistes",
+      "valeur": -1,
+      "statut": "verifie",
+      "origine": "declaration",
+      "proposition_anonymisee": "Renforcer considérablement les services publics et mettre fin à la politique de coupes budgétaires qui les touche.",
+      "citation_courte": "la politique des coupes budgétaires dans les services publics est devenue insupportable",
+      "source_ids": [
+        "pos_fdp_coalition_lfi_ecologistes",
+        "reg_presse_lcp_ecologistes_lfi"
+      ],
+      "date": "2026-12-13"
+    },
+    {
+      "candidat_id": "parti_ps",
+      "valeur": null,
+      "statut": "a_verifier",
+      "source_ids": [
+        "pos_fdp_presse_moneyvox_contre_budget_ps"
+      ]
+    },
+    {
+      "candidat_id": "candidat_raphael_glucksmann",
+      "valeur": null,
+      "statut": "a_verifier",
+      "source_ids": [
+        "reg_prog_glucksmann_2027"
+      ]
+    },
+    {
+      "candidat_id": "parti_pcf",
+      "valeur": null,
+      "statut": "non_positionne",
+      "source_ids": []
+    },
+    {
+      "candidat_id": "candidat_fabien_roussel",
+      "valeur": null,
+      "statut": "a_verifier",
+      "source_ids": [
+        "reg_prog_roussel_2027"
+      ]
+    },
+    {
+      "candidat_id": "parti_udr",
+      "valeur": null,
+      "statut": "a_verifier",
+      "source_ids": [
+        "pos_fdp_an_qag_1023_ciotti"
+      ]
+    },
+    {
+      "candidat_id": "candidat_nathalie_arthaud",
+      "valeur": null,
+      "statut": "a_verifier",
+      "source_ids": [
+        "reg_prog_arthaud_2027"
+      ]
+    },
+    {
+      "candidat_id": "candidat_anasse_kazib",
+      "valeur": -2,
+      "statut": "verifie",
+      "origine": "programme",
+      "proposition_anonymisee": "Refuser l’austérité et investir massivement dans les services publics, avec la revalorisation de toutes les allocations.",
+      "citation_courte": "Investissements massifs dans les services publics",
+      "source_ids": [
+        "reg_prog_kazib_2027"
+      ],
+      "date": "2026-12-17"
+    },
+    {
+      "candidat_id": "candidat_delphine_batho",
+      "valeur": null,
+      "statut": "non_positionne",
+      "source_ids": []
+    },
+    {
+      "candidat_id": "candidat_antoine_mikolajczak",
+      "valeur": 1,
+      "statut": "verifie",
+      "origine": "programme",
+      "proposition_anonymisee": "Réduire la dépense de 46 milliards d’euros en 2027, surtout en renonçant à des revalorisations, tout en réinvestissant ou rendant 32 milliards.",
+      "citation_courte": "Nous réduisons la dépense sans coups de rabot aveugles",
+      "source_ids": [
+        "pos_fdp_equinoxe_contre_budget_2027"
+      ],
+      "date": "2026-11-22"
+    },
+    {
+      "candidat_id": "candidat_clara_egger",
+      "valeur": null,
+      "statut": "non_positionne",
+      "source_ids": []
+    },
+    {
+      "candidat_id": "candidat_juan_branco",
+      "valeur": 2,
+      "statut": "verifie",
+      "origine": "programme",
+      "proposition_anonymisee": "Baisser à la fois les prélèvements obligatoires et les dépenses publiques, notamment en fusionnant des organismes et opérateurs de l’État.",
+      "citation_courte": "Baisse des prélèvements obligatoires et des dépenses publiques",
+      "source_ids": [
+        "pos_fdp_branco_la_voie_pdf",
+        "reg_prog_branco_2027"
+      ],
+      "date": "2026-05-27"
+    },
+    {
+      "candidat_id": "candidat_natacha_polony",
+      "valeur": null,
+      "statut": "non_positionne",
+      "source_ids": []
+    },
+    {
+      "candidat_id": "candidat_dominique_de_villepin",
+      "valeur": null,
+      "statut": "non_positionne",
+      "source_ids": []
+    },
+    {
+      "candidat_id": "candidat_david_lisnard",
+      "valeur": 2,
+      "statut": "verifie",
+      "origine": "programme",
+      "proposition_anonymisee": "Réduire drastiquement la dépense publique, avec une forte dérégulation et une décentralisation de l’action publique vers l’échelon local.",
+      "citation_courte": "la réduction drastique des dépenses publiques",
+      "source_ids": [
+        "reg_prog_lisnard_2027"
+      ],
+      "date": "2026-12-17"
+    },
+    {
+      "candidat_id": "candidat_nicolas_dupont_aignan",
+      "valeur": 1,
+      "statut": "verifie",
+      "origine": "programme",
+      "proposition_anonymisee": "Économiser environ 40 milliards d’euros par an sur la dépense publique au bout de cinq ans, tout en finançant des dépenses nouvelles et des baisses d’impôts.",
+      "citation_courte": "Ce déficit est le produit d’un excès de dépenses",
+      "source_ids": [
+        "pos_fdp_dlf_economie_finances",
+        "reg_prog_dupont_aignan_2027"
+      ],
+      "date": "2026-12-15"
+    },
+    {
+      "candidat_id": "candidat_florian_philippot",
+      "valeur": 1,
+      "statut": "verifie",
+      "origine": "programme",
+      "proposition_anonymisee": "Redresser les comptes sans hausse d’impôts, d’abord en réduisant le train de vie de l’État et les dépenses jugées inutiles, à côté de recettes nouvelles.",
+      "citation_courte": "la solution devra d’abord venir d’une réduction du train de vie de l’Etat",
+      "source_ids": [
+        "pos_fdp_philippot_projet_pdf",
+        "reg_prog_philippot_2027"
+      ],
+      "date": "2026-09-24"
+    },
+    {
+      "candidat_id": "candidat_eric_zemmour",
+      "valeur": 2,
+      "statut": "verifie",
+      "origine": "programme",
+      "proposition_anonymisee": "Réduire la dépense publique afin de financer d’importantes baisses d’impôts et de taxes.",
+      "citation_courte": "Dépenser moins pour taxer moins",
+      "source_ids": [
+        "reg_prog_zemmour_2027"
+      ],
+      "date": "2026-12-17"
+    }
+  ],
+  "date_maj": "2026-12-17"
+}

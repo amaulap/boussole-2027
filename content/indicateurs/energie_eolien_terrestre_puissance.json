@@ -1,0 +1,38 @@
+{
+  "id": "energie_eolien_terrestre_puissance",
+  "titre": "Puissance éolienne terrestre raccordée (fin de période)",
+  "unite": "GW",
+  "serie": [
+    {
+      "periode": "2022",
+      "valeur": 20.4
+    },
+    {
+      "periode": "2023",
+      "valeur": 22.0
+    },
+    {
+      "periode": "2024",
+      "valeur": 23.5
+    },
+    {
+      "periode": "2025",
+      "valeur": 24.1
+    },
+    {
+      "periode": "30/06/2026",
+      "valeur": 24.4
+    }
+  ],
+  "source_ids": [
+    "ene_sdes_eolien_t4_2022",
+    "ene_sdes_eolien_t4_2023",
+    "ene_sdes_eolien_t4_2024",
+    "ene_sdes_eolien_t4_2025",
+    "ene_sdes_eolien_t2_2026",
+    "ene_senat_debat_ppe3_2026",
+    "ene_ineris_decret_ppe3"
+  ],
+  "nature": "fait",
+  "note_methodo": "Puissance du parc éolien terrestre au 31 décembre de chaque année (au 30 juin pour 2026), telle que publiée dans le tableau de bord trimestriel du SDES de la période (première publication, non révisée ensuite ici). Les chiffres de RTE (France métropolitaine, 23,9 GW fin 2025) diffèrent légèrement par le périmètre et la date d'arrêté. Objectif : le ministre chargé de l'énergie a indiqué au Sénat le 23/02/2026 viser 40 GW en 2035 (« Sur les 40 gigawatts visés en 2035, 24 sont déjà installés »). Le décret PPE du 12/02/2026 (art. 2 et 3) plafonne jusqu'à fin 2028 le rythme de soutien public à l'éolien terrestre et privilégie le renouvellement des parcs existants."
+}

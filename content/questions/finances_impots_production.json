@@ -1,0 +1,435 @@
+{
+  "id": "finances_impots_production",
+  "theme_id": "finances",
+  "intitule": "Faut-il poursuivre la baisse des impôts de production pesant sur les entreprises ?",
+  "contexte": "Les impôts de production (CVAE, cotisation foncière, C3S, taxes sur la masse salariale…) sont dus par les entreprises indépendamment de leurs bénéfices. Ils ont été réduits par les lois de finances pour 2021 et 2022, et la suppression de la CVAE a été reportée à 2030 par la loi de finances pour 2025. La loi de finances pour 2026 a renoncé à la baisse de CVAE que prévoyait le projet du Gouvernement. En 2025, ces impôts représentent 4,4 % du PIB en France contre 2,3 % dans l'UE (Eurostat).",
+  "indicateurs": [
+    "finances_impots_production_pib"
+  ],
+  "question_estimation": null,
+  "arguments_pour": [
+    {
+      "texte": "Ces impôts frappent l'entreprise avant tout bénéfice : selon une note du Conseil d'analyse économique (2019), ils pesaient 3,6 % de la valeur ajoutée des entreprises en France contre 0,5 % en Allemagne, et figurent parmi les impôts les plus nuisibles à la productivité et aux exportations.",
+      "nature": "fait",
+      "source_ids": [
+        "fin_cae_note_53_impots_production"
+      ]
+    },
+    {
+      "texte": "L'écart avec nos voisins reste large : en 2025, les autres impôts sur la production représentent 4,4 % du PIB en France, contre 2,3 % en moyenne dans l'UE et 0,9 % en Allemagne : l'écart avec les principaux voisins n'a été que partiellement réduit depuis 2015.",
+      "nature": "fait",
+      "source_ids": [
+        "fin_eurostat_impots_production_d29"
+      ]
+    }
+  ],
+  "arguments_contre": [
+    {
+      "texte": "Les effets des baisses déjà faites ne sont pas démontrés : l'évaluation de l'IPP publiée en 2025 trouve peu de résultats clairs de la baisse de 2021 sur le chiffre d'affaires, la masse salariale ou l'investissement des entreprises les plus concernées.",
+      "nature": "fait",
+      "source_ids": [
+        "fin_ipp_rapport_60_impots_production"
+      ]
+    },
+    {
+      "texte": "La baisse de la CVAE est compensée aux collectivités par une part de TVA : la recette ne disparaît pas, elle est reportée sur un impôt payé par les consommateurs, et les entreprises contribuent moins aux budgets des territoires où elles sont implantées.",
+      "nature": "valeur",
+      "source_ids": [
+        "fin_an_rapport_general_plf2027_t1"
+      ]
+    }
+  ],
+  "consensus_experts": "partiel",
+  "consensus_note": "Une note du Conseil d'analyse économique (2019) juge ces impôts particulièrement nuisibles et recommandait de supprimer la C3S puis la CVAE, en jugeant la cotisation foncière peu distorsive. L'évaluation empirique de l'IPP (2025) ne trouve pas d'effet mesurable et robuste des baisses de 2021, en partie à cause du contexte de crise sanitaire : le diagnostic théorique est partagé, l'effet concret reste incertain.",
+  "consensus_source_ids": [
+    "fin_cae_note_53_impots_production",
+    "fin_ipp_rapport_60_impots_production"
+  ],
+  "cout_estime": null,
+  "arbitrage_avec": [
+    "finances_deficit_3pct",
+    "economie_smic"
+  ],
+  "positions": [
+    {
+      "candidat_id": "parti_rn",
+      "valeur": 2,
+      "origine": "declaration",
+      "proposition_anonymisee": "Supprimer entièrement la CVAE dès 2027 pour renforcer la compétitivité des entreprises.",
+      "citation_courte": "En supprimant la CVAE, nous restituons des milliards d’euros de marges aux entreprises productives",
+      "source_ids": [
+        "pos_iprod_an_amdt_672_plf2027"
+      ],
+      "date": "2026-11-02",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_rn",
+      "valeur": 2,
+      "origine": "vote",
+      "proposition_anonymisee": "A voté pour l'article poursuivant la suppression progressive de la CVAE (budget 2026, janvier 2026).",
+      "source_ids": [
+        "pos_iprod_an_scrutin_5065",
+        "pos_iprod_an_cr_15012026"
+      ],
+      "date": "2026-01-15",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_renaissance",
+      "valeur": 2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Mener à son terme la suppression de la CVAE et poursuivre la baisse des impôts de production.",
+      "citation_courte": "Il veut mener enfin à terme la suppression de la CVAE",
+      "source_ids": [
+        "pos_iprod_attal_loi_stabilite",
+        "reg_renaissance_le_parti"
+      ],
+      "date": "2026-08-27",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_renaissance",
+      "valeur": 2,
+      "origine": "vote",
+      "proposition_anonymisee": "A voté pour l'article poursuivant la suppression progressive de la CVAE (budget 2026, janvier 2026).",
+      "source_ids": [
+        "pos_iprod_an_scrutin_5065",
+        "pos_iprod_an_cr_15012026"
+      ],
+      "date": "2026-01-15",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_lfi",
+      "valeur": -1,
+      "origine": "programme",
+      "proposition_anonymisee": "Remplacer la CVAE par un nouvel impôt sur les entreprises, progressif selon le chiffre d'affaires et l'empreinte écologique.",
+      "citation_courte": "remplaçant la cotisation sur la valeur ajoutée des entreprises (CVAE) par un nouvel impôt",
+      "source_ids": [
+        "pos_iprod_lfi_programme_economie_ch2",
+        "reg_lfi_annonce_avenir_en_commun_2027"
+      ],
+      "date": "2026-11-06",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_lfi",
+      "valeur": -2,
+      "origine": "vote",
+      "proposition_anonymisee": "A voté contre l'article poursuivant la suppression progressive de la CVAE (budget 2026, janvier 2026).",
+      "source_ids": [
+        "pos_iprod_an_scrutin_5065",
+        "pos_iprod_an_cr_15012026"
+      ],
+      "date": "2026-01-15",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_ps",
+      "valeur": -2,
+      "origine": "vote",
+      "proposition_anonymisee": "A voté contre l'article poursuivant la suppression progressive de la CVAE (budget 2026, janvier 2026).",
+      "source_ids": [
+        "pos_iprod_an_scrutin_5065",
+        "pos_iprod_an_cr_15012026"
+      ],
+      "date": "2026-01-15",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_lr",
+      "valeur": 2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Alléger de près de 15 milliards la fiscalité de production : suppression de la C3S et de la CVAE, exonération de la part industrielle de la CFE.",
+      "citation_courte": "près de 15 milliards sur la fiscalité de production, en supprimant la C3S, la CVAE",
+      "source_ids": [
+        "pos_iprod_retailleau_industrie",
+        "pos_fdp_lr_retailleau_interview_aout_2026",
+        "pos_def3_presse_lcp_designation_lr"
+      ],
+      "date": "2026-09-11",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_lr",
+      "valeur": 2,
+      "origine": "vote",
+      "proposition_anonymisee": "A voté pour l'article poursuivant la suppression progressive de la CVAE (budget 2026, janvier 2026).",
+      "source_ids": [
+        "pos_iprod_an_scrutin_5065",
+        "pos_iprod_an_cr_15012026"
+      ],
+      "date": "2026-01-15",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_ecologistes",
+      "valeur": -2,
+      "origine": "vote",
+      "proposition_anonymisee": "A voté contre l'article poursuivant la suppression progressive de la CVAE (budget 2026, janvier 2026).",
+      "source_ids": [
+        "pos_iprod_an_scrutin_5065",
+        "pos_iprod_an_cr_15012026"
+      ],
+      "date": "2026-01-15",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_modem",
+      "valeur": 2,
+      "origine": "vote",
+      "proposition_anonymisee": "A voté pour l'article poursuivant la suppression progressive de la CVAE (budget 2026, janvier 2026).",
+      "source_ids": [
+        "pos_iprod_an_scrutin_5065",
+        "pos_iprod_an_cr_15012026"
+      ],
+      "date": "2026-01-15",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_horizons",
+      "valeur": 2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Réduire les impôts de production de 50 milliards d'euros, compensés par 50 milliards d'aides publiques en moins.",
+      "citation_courte": "Un pacte fiscal massif : 50 milliards d’euros d’impôts de production en moins",
+      "source_ids": [
+        "pos_iprod_philippe_entreprises",
+        "pos_fdp_horizons_organisation"
+      ],
+      "date": "2026-11-18",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_horizons",
+      "valeur": 2,
+      "origine": "vote",
+      "proposition_anonymisee": "A voté pour l'article poursuivant la suppression progressive de la CVAE (budget 2026, janvier 2026).",
+      "source_ids": [
+        "pos_iprod_an_scrutin_5065",
+        "pos_iprod_an_cr_15012026"
+      ],
+      "date": "2026-01-15",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_pcf",
+      "valeur": -2,
+      "origine": "vote",
+      "proposition_anonymisee": "A voté contre une baisse des taux de la CVAE (budget 2027, novembre 2026).",
+      "source_ids": [
+        "pos_iprod_an_scrutin_9473"
+      ],
+      "date": "2026-11-02",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_udr",
+      "valeur": 2,
+      "origine": "declaration",
+      "proposition_anonymisee": "Réduire progressivement les impôts de production, en commençant par diviser par deux la taxe sur les salaires.",
+      "citation_courte": "Leur réduction progressive est donc une nécessité économique et stratégique",
+      "source_ids": [
+        "pos_iprod_an_cf1438_plf2027"
+      ],
+      "date": "2026-10-09",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_marine_le_pen",
+      "valeur": 2,
+      "origine": "programme",
+      "proposition_anonymisee": "Baisser les impôts de production de 20 milliards d'euros dans le cadre d'un plan de compétitivité.",
+      "citation_courte": "20 milliards de baisse des impôts de production",
+      "source_ids": [
+        "reg_prog_lepen_2027_budget"
+      ],
+      "date": "2026-10-06",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_jean_luc_melenchon",
+      "valeur": -1,
+      "origine": "programme",
+      "proposition_anonymisee": "Remplacer la CVAE par un nouvel impôt sur les entreprises, progressif selon le chiffre d'affaires et l'empreinte écologique.",
+      "citation_courte": "remplaçant la cotisation sur la valeur ajoutée des entreprises (CVAE) par un nouvel impôt",
+      "source_ids": [
+        "pos_iprod_lfi_programme_economie_ch2",
+        "reg_prog_melenchon_2027",
+        "reg_lfi_annonce_avenir_en_commun_2027"
+      ],
+      "date": "2026-11-06",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_raphael_glucksmann",
+      "valeur": null,
+      "source_ids": [
+        "reg_prog_glucksmann_2027"
+      ],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_gabriel_attal",
+      "valeur": 2,
+      "origine": "programme",
+      "proposition_anonymisee": "Mener à son terme la suppression de la CVAE et poursuivre la baisse des impôts de production.",
+      "citation_courte": "Il veut mener enfin à terme la suppression de la CVAE",
+      "source_ids": [
+        "pos_iprod_attal_loi_stabilite"
+      ],
+      "date": "2026-08-27",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_edouard_philippe",
+      "valeur": 2,
+      "origine": "programme",
+      "proposition_anonymisee": "Réduire les impôts de production de 50 milliards d'euros, compensés par 50 milliards d'aides publiques en moins.",
+      "citation_courte": "Un pacte fiscal massif : 50 milliards d’euros d’impôts de production en moins",
+      "source_ids": [
+        "pos_iprod_philippe_entreprises"
+      ],
+      "date": "2026-11-18",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_bruno_retailleau",
+      "valeur": 2,
+      "origine": "programme",
+      "proposition_anonymisee": "Alléger de près de 15 milliards la fiscalité de production : suppression de la C3S et de la CVAE, exonération de la part industrielle de la CFE.",
+      "citation_courte": "près de 15 milliards sur la fiscalité de production, en supprimant la C3S, la CVAE",
+      "source_ids": [
+        "pos_iprod_retailleau_industrie"
+      ],
+      "date": "2026-09-11",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_fabien_roussel",
+      "valeur": -2,
+      "origine": "declaration",
+      "proposition_anonymisee": "Revenir sur les baisses de CVAE décidées depuis 2020 et maintenir cet impôt dans son intégralité.",
+      "citation_courte": "Cet amendement propose donc de maintenir dans son intégralité la CVAE.",
+      "source_ids": [
+        "pos_iprod_an_amdt_3317_plf2024"
+      ],
+      "date": "2023-10-13",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_nathalie_arthaud",
+      "valeur": null,
+      "source_ids": [
+        "reg_prog_arthaud_2027"
+      ],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_anasse_kazib",
+      "valeur": null,
+      "source_ids": [
+        "reg_prog_kazib_2027"
+      ],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_delphine_batho",
+      "valeur": null,
+      "source_ids": [
+        "reg_prog_batho_2027"
+      ],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_antoine_mikolajczak",
+      "valeur": null,
+      "source_ids": [
+        "reg_prog_mikolajczak_2027"
+      ],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_clara_egger",
+      "valeur": null,
+      "source_ids": [
+        "reg_prog_egger_2027"
+      ],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_juan_branco",
+      "valeur": null,
+      "source_ids": [
+        "reg_prog_branco_2027"
+      ],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_natacha_polony",
+      "valeur": null,
+      "source_ids": [
+        "pos_pp_polony_mesures"
+      ],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_dominique_de_villepin",
+      "valeur": 2,
+      "origine": "programme",
+      "proposition_anonymisee": "Supprimer les impôts de production et en intégrer le produit dans l'impôt sur les sociétés.",
+      "citation_courte": "Supprimer les impôts de production dans le cadre de la simplification fiscale",
+      "source_ids": [
+        "pos_iprod_villepin_chapitre23",
+        "pos_def3_presse_lcp_villepin"
+      ],
+      "date": "2026-11-20",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_david_lisnard",
+      "valeur": 2,
+      "origine": "programme",
+      "proposition_anonymisee": "Intensifier la baisse des impôts de production, notamment en supprimant la C3S et la CVAE.",
+      "citation_courte": "La baisse de la fiscalité de production doit être intensifiée.",
+      "source_ids": [
+        "pos_iprod_lisnard_ambition"
+      ],
+      "date": "2026-12-01",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_nicolas_dupont_aignan",
+      "valeur": 2,
+      "origine": "programme",
+      "proposition_anonymisee": "Baisser les impôts de production, pour un coût chiffré à 5 milliards d'euros par an.",
+      "citation_courte": "Baisser les impôts de production",
+      "source_ids": [
+        "pos_fdp_dlf_economie_finances"
+      ],
+      "date": "2026-12-15",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_florian_philippot",
+      "valeur": null,
+      "source_ids": [
+        "reg_prog_philippot_2027"
+      ],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_eric_zemmour",
+      "valeur": null,
+      "source_ids": [
+        "pos_iprod_zemmour_programme_2022",
+        "reg_prog_zemmour_2027"
+      ],
+      "statut": "a_verifier"
+    }
+  ],
+  "date_maj": "2026-12-17"
+}

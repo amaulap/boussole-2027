@@ -3,6 +3,7 @@
  *
  * Pour chaque question q répondue (hors « je ne sais pas ») et chaque candidat c positionné :
  *   accord(q, c)  = 1 - |position_joueur - position_c| / 4          (entre 0 et 1)
+ *                   (échelle 'lineaire', par défaut ; 'camp' via opts.echelle, cf. ECHELLES)
  *   poids(q)      = importance_joueur(q) × poids_theme(theme(q))    (thème absent = 1)
  *   score(c)      = Σ accord × poids / Σ poids    sur les questions où c est positionné
  *   couverture(c) = nb questions où c est positionné / nb questions répondues
@@ -19,6 +20,8 @@ import type { ComputeScores, DetailQuestion, DetailTheme, ResultatCandidat } fro
 import {
   accord,
   comparerClassement,
+  ECART_ACCORD_MAX,
+  echelleDe,
   EPS,
   poidsTheme,
   positionRetenue,
@@ -27,11 +30,16 @@ import {
   statutsRetenus,
 } from './util'
 
-/** Seuil d'« accord » utilisé pour les décomptes : écart de 0 ou 1 cran. */
+/**
+ * Seuil d'« accord » de l'échelle linéaire (écart de 0 ou 1 cran). Les décomptes `nb_accord`
+ * reposent sur l'écart en crans (|pj - pc| <= 1), ce qui revient à accord >= 0.75 en linéaire
+ * et reste identique quelle que soit l'échelle.
+ */
 export const SEUIL_ACCORD = 0.75
 
 export const computeScores: ComputeScores = (questions, reponses, poids, candidatIds, opts) => {
   const statuts = statutsRetenus(opts)
+  const echelle = echelleDe(opts)
   const repondues = questionsRepondues(questions, reponses)
   const nbRepondues = repondues.length
 
@@ -48,7 +56,7 @@ export const computeScores: ComputeScores = (questions, reponses, poids, candida
       const themeId = question.theme_id
       const p = importance * poidsTheme(poids, themeId)
       const pc = positionRetenue(question, candidatId, statuts)
-      const a = pc === null ? null : accord(position_joueur, pc)
+      const a = pc === null ? null : accord(position_joueur, pc, echelle)
 
       let t = themes.get(themeId)
       if (!t) {
@@ -64,7 +72,7 @@ export const computeScores: ComputeScores = (questions, reponses, poids, candida
         den += p
         t.num += a * p
         t.den += p
-        if (a >= SEUIL_ACCORD) {
+        if (pc !== null && Math.abs(position_joueur - pc) <= ECART_ACCORD_MAX) {
           nbAccord++
           t.nbAccord++
         }

@@ -1,0 +1,33 @@
+{
+  "id": "finances_prelevements_obligatoires_pib",
+  "titre": "Taux de prélèvements obligatoires",
+  "unite": "% du PIB",
+  "serie": [
+    {
+      "periode": "2019",
+      "valeur": 43.9
+    },
+    {
+      "periode": "2022",
+      "valeur": 45.0
+    },
+    {
+      "periode": "2023",
+      "valeur": 43.2
+    },
+    {
+      "periode": "2024",
+      "valeur": 42.7
+    },
+    {
+      "periode": "2025",
+      "valeur": 43.6
+    }
+  ],
+  "source_ids": [
+    "fin_insee_ip2106_apu_2025",
+    "fin_ccomptes_spfp_2026"
+  ],
+  "nature": "fait",
+  "note_methodo": "Impôts et cotisations sociales effectives perçus par les administrations publiques et les institutions européennes, rapportés au PIB. Série : Insee Première n° 2106, figure 1 (années 2019 et 2022 à 2025 seulement). Selon la Cour des comptes (rapport de juin 2026, synthèse), le taux de 43,6 % atteint en 2025 est « le ratio le plus élevé de la zone euro »."
+}

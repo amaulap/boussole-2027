@@ -10,6 +10,9 @@ import Methode from './Methode'
 import Limites from './Limites'
 import Parametres from './Parametres'
 
+// Contenu FACTICE des fixtures (jamais le vrai dossier /content).
+vi.mock('../content/load', () => import('../test/contenuFactice'))
+
 const fetchEspion = vi.fn()
 
 beforeEach(() => {
@@ -71,6 +74,26 @@ describe('rendu des pages', () => {
     expect(screen.getByText(/Exemple pédagogique, pas une donnée/)).toBeTruthy()
     expect(screen.getByText('65 %')).toBeTruthy()
     expect(screen.getByText('67 %')).toBeTruthy()
+  })
+
+  it('Méthode : section « nuance contre désaccord » avec la table 5×5 de l’échelle linéaire', () => {
+    render(<Methode />)
+    expect(screen.getByRole('heading', { name: 'Nuance contre désaccord' })).toBeTruthy()
+    const table = screen.getByRole('table', { name: /Accord selon ta position/ })
+    const lignes = [...table.querySelectorAll('tbody tr')].map((tr) => [...tr.querySelectorAll('td')].map((td) => td.textContent))
+    expect(lignes).toEqual([
+      ['100 %', '75 %', '50 %', '25 %', '0 %'],
+      ['75 %', '100 %', '75 %', '50 %', '25 %'],
+      ['50 %', '75 %', '100 %', '75 %', '50 %'],
+      ['25 %', '50 %', '75 %', '100 %', '75 %'],
+      ['0 %', '25 %', '50 %', '75 %', '100 %'],
+    ])
+    const texte = document.body.textContent ?? ''
+    expect(texte).toMatch(/\+1 \/ -1/)
+    expect(texte).toMatch(/\+2 \/ 0/)
+    // l'échelle alternative est mentionnée comme à l'étude, pas comme utilisée
+    expect(texte).toMatch(/à l’étude/)
+    expect(texte).toMatch(/pas utilisée/)
   })
 })
 

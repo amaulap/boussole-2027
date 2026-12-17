@@ -1,0 +1,65 @@
+{
+  "id": "finances_dette_publique_pib",
+  "titre": "Dette publique brute au sens de Maastricht",
+  "unite": "% du PIB",
+  "serie": [
+    {
+      "periode": "2019",
+      "valeur": 97.9
+    },
+    {
+      "periode": "2022",
+      "valeur": 111.4
+    },
+    {
+      "periode": "2023",
+      "valeur": 109.5
+    },
+    {
+      "periode": "2024",
+      "valeur": 112.6
+    },
+    {
+      "periode": "2025",
+      "valeur": 115.7
+    }
+  ],
+  "source_ids": [
+    "fin_insee_ip2106_apu_2025",
+    "fin_eurostat_edp_dette"
+  ],
+  "nature": "fait",
+  "note_methodo": "Dette brute consolidée de l'ensemble des administrations publiques au 31 décembre, au sens de Maastricht (valeur nominale). Série France : Insee Première n° 2106, figure 1 (seules les années 2019 et 2022 à 2025 y figurent) ; en montant, 3 460,5 Md€ fin 2025 (figure 5). Comparaisons 2025 : Eurostat, gov_10dd_edpt1, indicateur GD, mise à jour du 21 octobre 2026. La dette nette (108,5 % du PIB fin 2025 selon l'Insee) déduit certains actifs financiers et n'est pas représentée ici.",
+  "comparaisons_ue": [
+    {
+      "pays": "DE",
+      "valeur": 62.8,
+      "periode": "2025",
+      "source_id": "fin_eurostat_edp_dette"
+    },
+    {
+      "pays": "IT",
+      "valeur": 136.7,
+      "periode": "2025",
+      "source_id": "fin_eurostat_edp_dette"
+    },
+    {
+      "pays": "ES",
+      "valeur": 100.5,
+      "periode": "2025",
+      "source_id": "fin_eurostat_edp_dette"
+    },
+    {
+      "pays": "NL",
+      "valeur": 44.7,
+      "periode": "2025",
+      "source_id": "fin_eurostat_edp_dette"
+    },
+    {
+      "pays": "UE27",
+      "valeur": 81.5,
+      "periode": "2025",
+      "source_id": "fin_eurostat_edp_dette"
+    }
+  ]
+}

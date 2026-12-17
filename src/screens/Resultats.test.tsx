@@ -7,6 +7,9 @@ import { store } from '../state/store'
 import Resultats from './Resultats'
 import { phraseBascule } from '../util/bascule'
 
+// Contenu FACTICE des fixtures (jamais le vrai dossier /content).
+vi.mock('../content/load', () => import('../test/contenuFactice'))
+
 // Le composant de sources est écrit par ailleurs : on le remplace par un bouchon neutre.
 vi.mock('../components/SourcesDepliables', () => ({
   default: ({ ids }: { ids: string[] }) => <div data-testid="sources">{ids.join(',')}</div>,

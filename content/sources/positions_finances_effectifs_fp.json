@@ -1,0 +1,107 @@
+[
+  {
+    "id": "pos_effp_attal_cent_mille_postes",
+    "organisme": "Gabriel Attal 2027 (site de campagne)",
+    "titre": "Cent mille postes en moins dans l'État et les collectivités (fiche mesure du programme)",
+    "url": "https://attalpresident.fr/programme/mesures/cent-mille-postes-en-moins",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-07-03",
+    "type": "programme",
+    "note": "Fiche mesure datée du 3 juillet 2026 sur la page. Texte lu : « Supprimer cent mille postes dans l'État et les collectivités, par départs volontaires et non-remplacement, sans licenciement » ; « Quatre ministères sont entièrement épargnés : l'Éducation nationale, les Armées, la Justice et l'Intérieur »."
+  },
+  {
+    "id": "pos_effp_retailleau_mesure_117",
+    "organisme": "Bruno Retailleau 2027 (site de campagne)",
+    "titre": "Mesure n° 117 — Faire mieux : le fonctionnement de l'État revu, ses agences supprimées – 56 Md€",
+    "url": "https://www.avecretailleau.fr/projet/mesure/faire-mieux-le-fonctionnement-de-l-etat-revu-ses-agences",
+    "date_consultation": "2026-12-17",
+    "type": "programme",
+    "note": "Page indiquant « Mis à jour le 12 novembre 2026 ». Engagement lu : « 400 000 départs en retraite non remplacés sur le quinquennat sans licenciement, suppression ou rapatriement des 1 153 agences et opérateurs […] » ; financement : « dont 25 Md€ pour les départs en retraite non remplacés »."
+  },
+  {
+    "id": "pos_effp_lisnard_faq_fonctionnaires",
+    "organisme": "Nouvelle Énergie (mouvement de David Lisnard)",
+    "titre": "Quel candidat à la présidentielle 2027 veut réduire le nombre de fonctionnaires ?",
+    "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-reduire-le-nombre-de-fonctionnaires/",
+    "date_consultation": "2026-12-17",
+    "type": "declaration",
+    "note": "Page du mouvement « Mis à jour le 27 novembre 2026 », qui cite et date les propos de David Lisnard : meeting de Saint-Raphaël du 3 juillet 2026 (« Nous réduirons la masse salariale en ne remplaçant plus l'ensemble des cinq cent mille départs annuels, à commencer par les fonctions administratives ») et BFMTV / Le Figaro du 22 novembre 2026 (pas 720 000 suppressions mais « à peu près quatre cent mille, quatre cent cinquante mille en moins » sur le quinquennat). Position datée de la déclaration la plus récente (22 novembre 2026)."
+  },
+  {
+    "id": "pos_effp_villepin_chapitre_6",
+    "organisme": "La France humaniste (mouvement de Dominique de Villepin)",
+    "titre": "Réussir à nouveau — Chapitre 6 : La République courageuse (proposition 63 « Restructurer une fonction publique digne et efficace »)",
+    "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-11-20",
+    "type": "programme",
+    "note": "Texte lu : « Restructurer une fonction publique digne et efficace en stabilisant strictement le nombre de fonctionnaires des trois fonctions publiques et en réindexant le point d'indice sur l'inflation, grâce au déploiement de l'IA et à la simplification administrative, en basculant les volumes d'activité dégagés vers des recrutements de fonctionnaires de première ligne […] ». La page ne porte pas de date : date de publication lue dans pos_effp_presse_lcp_villepin (programme publié le jour de la déclaration de candidature, 20 novembre 2026)."
+  },
+  {
+    "id": "pos_effp_lepen_contre_budget_2026",
+    "organisme": "Marine Le Pen et le Rassemblement national, conférence de presse du 6 octobre 2026 (propos cités par Acteurs publics)",
+    "titre": "La réforme de l'État et des collectivités au cœur des économies programmées par le RN",
+    "url": "https://acteurspublics.fr/articles/la-reforme-de-letat-et-des-collectivites-au-coeur-des-economies-programmees-par-le-rn/",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-10-06",
+    "type": "declaration",
+    "note": "Déclaration publique datée, localisée par un article de presse qui la cite mot pour mot (GUIDE_CODAGE §1.3) ; le document original du contre-budget n'a pas été trouvé en ligne (voir docs/a_telecharger/positions_finances_effectifs_fp.md). Propos de Marine Le Pen lors de la présentation du contre-budget du Rassemblement national, avec Jordan Bardella, président du RN : « L'ensemble de ces politiques de rationalisation aura pour conséquence une diminution du nombre d'agents publics nécessaires. Si certains seront réaffectés pour augmenter le service aux usagers, d'autres ne seront pas remplacés lors de leur départ en retraite. » L'article mentionne aussi un « ajustement des effectifs » des collectivités chiffré par le RN à 3,75 milliards d'euros d'ici 2031. Le plan publié sur le site de la candidate (reg_prog_lepen_2027_budget) annonce la suppression de « la plus grande partie des agences » sans parler d'effectifs."
+  },
+  {
+    "id": "pos_effp_presse_publicsenat_contre_budget_rn",
+    "organisme": "Public Sénat",
+    "titre": "140 milliards d'euros d'économies d'ici 2032 : l'effort radical proposé par Marine Le Pen pour redresser les finances publiques",
+    "url": "https://www.publicsenat.fr/actualites/politique/140-milliards-deuros-deconomies-dici-2032-leffort-radical-propose-par-marine-le-pen-pour-redresser-les-f",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-10-06",
+    "type": "presse",
+    "note": "Confirme la conférence de presse du 6 octobre 2026 au siège du RN (Marine Le Pen, Jordan Bardella, Jean-Philippe Tanguy) et cite les annexes du contre-budget : « L'ajustement des effectifs à la suite de la rationalisation des compétences des collectivités » (baisse de dépenses de 800 millions d'euros selon le document du RN)."
+  },
+  {
+    "id": "pos_effp_lfi_aec_education",
+    "organisme": "La France insoumise (site de campagne Mélenchon 2027)",
+    "titre": "L'Avenir en commun (2027) — Chapitre 2 : Élever le niveau d'éducation et de savoirs",
+    "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+    "date_consultation": "2026-12-17",
+    "type": "programme",
+    "note": "Textes lus : « Adopter un plan pluriannuel de recrutement pour l'ensemble des concours, avec un dispositif de pré-recrutement au métier d'enseignant […] » ; « Titulariser l'ensemble des personnels contractuels de l'Éducation nationale » ; « Mettre fin à la précarité des contractuels et jeunes chercheurs […] par un plan pluriannuel de recrutement de titulaires dans toutes les catégories ». Date du programme (sortie le 6 novembre 2026) lue sur reg_lfi_annonce_avenir_en_commun_2027."
+  },
+  {
+    "id": "pos_effp_lfi_aec_sante",
+    "organisme": "La France insoumise (site de campagne Mélenchon 2027)",
+    "titre": "L'Avenir en commun (2027) — Chapitre 4 : Faire de la santé un enjeu global",
+    "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4",
+    "date_consultation": "2026-12-17",
+    "type": "programme",
+    "note": "Textes lus : « Engager un plan pluriannuel de recrutement des professionnels du soin et du médico-social (médecins, infirmières, aides-soignantes et personnels administratifs) » ; « Recruter des médecins publics »."
+  },
+  {
+    "id": "pos_effp_presse_ap_nfp",
+    "organisme": "Acteurs publics",
+    "titre": "Hausse de 10 % du point d'indice et recrutement de fonctionnaires au programme du Nouveau Front populaire",
+    "url": "https://acteurspublics.fr/articles/hausse-de-10-du-point-dindice-et-recrutement-de-fonctionnaires-au-programme-du-nouveau-front-populaire/",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2024-06-14",
+    "type": "presse",
+    "note": "Sert à dater le programme : « Dans son programme présenté ce vendredi 14 juin, l'alliance de la gauche pour les élections législatives […] promet notamment une hausse de 10 % du point d'indice ou encore des recrutements massifs pour “reconstruire” les services publics » (article publié le 14 juin 2024)."
+  },
+  {
+    "id": "pos_effp_lr_retailleau_2025",
+    "organisme": "Les Républicains (site officiel)",
+    "titre": "Bruno Retailleau : « La France n'est pas condamnée au chaos » (entretien au Figaro Magazine reproduit sur le site du parti)",
+    "url": "https://republicains.fr/actualites/2025/08/28/bruno-retailleau-la-france-nest-pas-condamnee-au-chaos/",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2025-08-28",
+    "type": "declaration",
+    "note": "Page du parti datée du 28 août 2025, présentant Bruno Retailleau comme « président des Républicains » qui « prépare son projet pour la présidentielle de 2027 ». Texte lu : « Il faut être plus ambitieux sur le non-remplacement des fonctionnaires partant à la retraite, dans les fonctions support. Pourquoi attendre 2027 et ne pas commencer dès 2026 ? » ; « je pense qu'il faut réserver le statut de la fonction publique aux fonctions régaliennes ». Position antérieure du parti, conservée pour l'historique. Consolidation du 2026-12-17 : la position retenue pour le parti est désormais celle, plus récente, du programme présidentiel de son président (pos_effp_retailleau_mesure_117, 12 novembre 2026), le site du parti le présentant comme « Président des Républicains » le 26 août 2026 (pos_fdp_lr_retailleau_interview_aout_2026)."
+  },
+  {
+    "id": "pos_effp_presse_gazette_candidats",
+    "organisme": "La Gazette des communes",
+    "titre": "Création ou suppression de postes de fonctionnaires : ce que proposent les candidats à la présidentielle",
+    "url": "https://www.lagazettedescommunes.com/etat-et-collectivites/democratie-locale/elections-presidentielles/creation-ou-suppression-de-postes-de-fonctionnaires-comment-se-positionnent-les-candidats-a-la-presidentielle.3U64L5YMERAOXKHBAEFVRRNXMA.html",
+    "date_consultation": "2026-12-17",
+    "type": "presse",
+    "note": "ARTICLE NON LU (erreur 403 le 2026-12-17). Piste seulement : un extrait de moteur de recherche attribue à Éric Zemmour l'objectif de ne pas remplacer 800 000 postes de fonctionnaires, hors secteurs prioritaires. Aucune source primaire (programme, déclaration datée) n'a été trouvée : la page officielle des priorités (reg_prog_zemmour_2027) ne parle pas d'effectifs. Voir docs/a_telecharger/positions_finances_effectifs_fp.md."
+  }
+]

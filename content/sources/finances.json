@@ -1,0 +1,206 @@
+[
+  {
+    "id": "fin_insee_ip2106_apu_2025",
+    "organisme": "Insee",
+    "titre": "Le compte des administrations publiques en 2025 — Insee Première n° 2106",
+    "url": "https://www.insee.fr/fr/statistiques/8997691",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-05-29",
+    "type": "statistique_officielle",
+    "note": "Comptes nationaux base 2020. Figure 1 (ratios en % du PIB : 2019, 2022-2025 — déficit, dette brute et nette, dépenses, recettes, prélèvements obligatoires) ; Figure 2 (solde, dépenses et recettes publiques en % du PIB, 1995-2025) ; Figure 4 (dépenses par sous-secteur en 2025, dont rémunérations 370,0 Md€ et charges d'intérêts 64,7 Md€). Figure 1 donne 55,2 % pour la dépense 2019 et Figure 2 donne 55,3 % : les deux valeurs sont publiées telles quelles par l'Insee."
+  },
+  {
+    "id": "fin_eurostat_edp_deficit",
+    "organisme": "Eurostat",
+    "titre": "Government deficit/surplus, debt and associated data (gov_10dd_edpt1) — besoin/capacité de financement (B9), administrations publiques, % du PIB",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10dd_edpt1?format=JSON&lang=en&na_item=B9&sector=S13&unit=PC_GDP&geo=FR&geo=DE&geo=IT&geo=ES&geo=NL&geo=EU27_2020&sinceTimePeriod=2019",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-10-21",
+    "type": "organisation_internationale",
+    "note": "Requête API Eurostat lue le 2026-12-17 ; jeu de données mis à jour le 21 octobre 2026 (2e notification PDE). Page de consultation du jeu : https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table"
+  },
+  {
+    "id": "fin_eurostat_edp_dette",
+    "organisme": "Eurostat",
+    "titre": "Government deficit/surplus, debt and associated data (gov_10dd_edpt1) — dette publique brute (GD), administrations publiques, % du PIB",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10dd_edpt1?format=JSON&lang=en&na_item=GD&sector=S13&unit=PC_GDP&geo=FR&geo=DE&geo=IT&geo=ES&geo=NL&geo=EU27_2020&sinceTimePeriod=2019",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-10-21",
+    "type": "organisation_internationale",
+    "note": "Requête API Eurostat lue le 2026-12-17 ; mise à jour du 21 octobre 2026."
+  },
+  {
+    "id": "fin_eurostat_depenses_totales",
+    "organisme": "Eurostat",
+    "titre": "Government revenue, expenditure and main aggregates (gov_10a_main) — dépenses totales des administrations publiques (TE), % du PIB",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_main?format=JSON&lang=en&na_item=TE&sector=S13&unit=PC_GDP&time=2025",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-10-21",
+    "type": "organisation_internationale",
+    "note": "Requête API lue le 2026-12-17 (tous pays, année 2025). Classement 2025 des États membres lus : Finlande 57,5, France 57,3, Autriche 54,6, Belgique 54,4, Italie 51,1, Pologne 50,9, Allemagne 50,1 ; UE27 49,4. Mise à jour du jeu : 21 octobre 2026."
+  },
+  {
+    "id": "fin_eurostat_impots_production_d29",
+    "organisme": "Eurostat",
+    "titre": "Main national accounts tax aggregates (gov_10a_taxag) — autres impôts sur la production (D29), administrations publiques et institutions de l'UE, % du PIB",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_taxag?format=JSON&lang=en&na_item=D29&sector=S13_S212&unit=PC_GDP&geo=FR&geo=DE&geo=IT&geo=ES&geo=NL&geo=EU27_2020&sinceTimePeriod=2015",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-11-05",
+    "type": "organisation_internationale",
+    "note": "Requête API lue le 2026-12-17 ; jeu mis à jour le 5 novembre 2026. La catégorie D29 comprend notamment les impôts fonciers sur les entreprises, les impôts sur la masse salariale (D29C) et les impôts sur la valeur ajoutée de type CVAE ; elle exclut la TVA et les impôts sur les produits (D21)."
+  },
+  {
+    "id": "fin_eurostat_remuneration_salaries",
+    "organisme": "Eurostat",
+    "titre": "Government revenue, expenditure and main aggregates (gov_10a_main) — rémunération des salariés versée par les administrations publiques (D1PAY), % du PIB",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_main?format=JSON&lang=en&na_item=D1PAY&sector=S13&unit=PC_GDP&geo=FR&geo=DE&geo=IT&geo=ES&geo=NL&geo=SE&geo=EU27_2020&sinceTimePeriod=2019",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-10-21",
+    "type": "organisation_internationale",
+    "note": "Requête API lue le 2026-12-17 ; mise à jour du 21 octobre 2026."
+  },
+  {
+    "id": "fin_an_rapport_general_plf2027_t1",
+    "organisme": "Assemblée nationale — commission des finances",
+    "titre": "Rapport n° 3291 sur le projet de loi de finances pour 2027, tome I, exposé général (rapporteur général : Philippe Juvin)",
+    "url": "https://www.assemblee-nationale.fr/dyn/docs/RAPPANR5L17B3291-tI.raw",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-10-10",
+    "type": "rapport_institutionnel",
+    "note": "Passages lus : tableau « Évolution des dépenses de l'État entre 2025 et 2027 » (dépenses nettes du budget général, article 57 : 441 194 M€ en 2025, 452 716 M€ en LFI 2026, 474 946 M€ au PLF 2027 ; charge de la dette de l'État : 51 583, 59 276 et 72 934 M€) ; tableau « Évolution de la charge de la dette des administrations publiques en comptabilité nationale selon les hypothèses du PLF pour 2027 » (2023-2030) ; fiche 2 (déficit 2026 prévu à 5,4 % du PIB, objectif 5,0 % en 2027, dette 119,3 % en 2026 et 121,7 % en 2027 selon le PLF ; écart de taux à 10 ans avec l'Allemagne passé d'environ 70 à plus de 150 points de base entre début 2026 et début octobre 2026) ; procédure pour déficit excessif constatée le 26 juillet 2024 ; répartition des dépenses publiques 2024 (retraites 433 Md€ soit 26 %, santé 338 Md€ soit 20 %) ; schéma d'emplois 2027 (+ 8 025 ETP État, – 1 209 ETP opérateurs) ; fraction de TVA affectée aux régions en compensation de la baisse de la CVAE."
+  },
+  {
+    "id": "fin_an_dossier_plf2027",
+    "organisme": "Assemblée nationale",
+    "titre": "Dossier législatif — Projet de loi de finances pour 2027 (n° 3210)",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLF_2027",
+    "date_consultation": "2026-12-17",
+    "type": "texte_juridique",
+    "note": "État lu le 2026-12-17 : dépôt le 1er octobre 2026 ; rejet en première lecture à l'Assemblée le 4 novembre 2026 ; adoption au Sénat et échec de la CMP le 9 décembre 2026 ; nouvelle lecture à l'Assemblée avec engagement de responsabilité (art. 49 al. 3), texte considéré comme adopté le 16 décembre 2026 ; rejet en nouvelle lecture au Sénat le 16 décembre 2026 ; lecture définitive à l'Assemblée le 16 décembre 2026 avec 49.3 et deux motions de censure déposées, dont le résultat n'était pas indiqué. Pas d'adoption définitive affichée à cette date : la loi de finances la plus récente en vigueur est celle pour 2026 (loi n° 2026-103 du 19 février 2026)."
+  },
+  {
+    "id": "fin_ccomptes_spfp_2026",
+    "organisme": "Cour des comptes",
+    "titre": "La situation et les perspectives des finances publiques — juin 2026",
+    "url": "https://www.vie-publique.fr/files/rapport/pdf/303867.pdf",
+    "date_consultation": "2026-12-17",
+    "type": "rapport_institutionnel",
+    "note": "Copie du rapport de la Cour des comptes hébergée par vie-publique.fr (PDF lu en entier pour la synthèse). Passages utilisés : synthèse (déficit 2025 : 152,5 Md€, 5,1 points de PIB ; dette 3 460,5 Md€, 115,7 points ; charge de la dette 65,7 Md€ ; taux de prélèvements obligatoires 43,6 % du PIB, « le ratio le plus élevé de la zone euro » ; dépense publique 56,6 points de PIB hors crédits d'impôt ; retour sous 3 % jugé « indispensable » ; retour sous 3 % en 2029 exigeant une baisse de la dépense primaire de 0,5 % par an en volume contre + 1,0 % par an avant la crise sanitaire ; France seule parmi les pays endettés de la zone euro à ne pas avoir fait refluer son ratio de dette depuis la crise sanitaire) ; chapitre I (CDHR : 0,4 Md€ contre 2,0 Md€ prévus) ; chapitre III (Portugal : dépense publique d'éducation de 6,5 % du PIB en 2009 à 4,3 % en 2023 sans dégradation des résultats PISA ; compression de la masse salariale publique ayant « érodé les ressources humaines dans des fonctions critiques » ; effets distributifs de la consolidation)."
+  },
+  {
+    "id": "fin_ofce_prevision_avril_2026",
+    "organisme": "OFCE (Sciences Po)",
+    "titre": "Le déficit public devrait diminuer en 2026 et 2027 — Prévisions de l'OFCE d'avril 2026 (partie finances publiques)",
+    "url": "https://www.ofce.sciences-po.fr/prev/prev2603/france/fipu.html",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-04-08",
+    "type": "etude",
+    "note": "Institut de recherche économique. Passages utilisés : section « Ajustement budgétaire : une réduction du déficit mais aussi de la croissance » (multiplicateurs de court terme des économies structurelles sur l'État, les collectivités et la sécurité sociale compris entre 0,7 et 0,8 ; réduction structurelle de la dépense diminuant la croissance de 0,4 point ; au total croissance abaissée de 0,5 point de PIB en 2026 par la politique budgétaire) ; loi de finances pour 2026 promulguée le 19 février 2026 ; « annulation de la suppression progressive de la CVAE (1,3 milliard d'euros) » en 2026."
+  },
+  {
+    "id": "fin_senat_rapport_689_impot_plancher",
+    "organisme": "Sénat — commission des finances",
+    "titre": "Rapport n° 689 (2024-2025) sur la proposition de loi instaurant un impôt plancher de 2 % sur le patrimoine des ultrariches (rapporteur : Emmanuel Capus)",
+    "url": "https://www.senat.fr/rap/l24-689/l24-6891.pdf",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2025-06-04",
+    "type": "rapport_institutionnel",
+    "note": "Rapport de la commission (qui a proposé le rejet). Il rapporte la note IPP n° 92 (Bach, Bozio, Guillouzouic, Malgouyres, juin 2023, données 2016) : taux effectif d'imposition tous impôts directs compris passant de 46 % pour les 0,1 % de foyers les plus riches à 26 % pour les 0,0002 % les plus riches, en rapportant les impôts au « revenu économique ». Il rapporte l'estimation de Gabriel Zucman (rendement de 15 à 25 Md€, environ 20 Md€, 1 600 à 1 800 foyers) et celle d'Antoine Levy (2 à 3 Md€ si l'impôt sur les sociétés est pris en compte). Il rappelle la jurisprudence du Conseil constitutionnel : taux de 0,5 % admis sans plafonnement (décision 2011-638 DC), taux de 1,8 % validé seulement avec plafonnement (décision 2012-662 DC)."
+  },
+  {
+    "id": "fin_senat_dossier_ppl_impot_plancher",
+    "organisme": "Sénat",
+    "titre": "Dossier législatif — Proposition de loi instaurant un impôt plancher de 2 % sur le patrimoine des ultrariches (ppl24-380)",
+    "url": "https://www.senat.fr/dossier-legislatif/ppl24-380.html",
+    "date_consultation": "2026-12-17",
+    "type": "texte_juridique",
+    "note": "Dépôt à l'Assemblée le 7 janvier 2025 ; adoption par l'Assemblée en séance le 20 février 2025 (texte n° 58) ; rejet par le Sénat en séance le 12 juin 2025 ; transmis en deuxième lecture à l'Assemblée (texte n° 1579)."
+  },
+  {
+    "id": "fin_an_scrutin_8859_plf2027",
+    "organisme": "Assemblée nationale",
+    "titre": "Analyse du scrutin n° 8859 — amendement n° I-2566 et identique après l'article 4 du PLF pour 2027 (impôt plancher sur la fortune)",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/8859",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-10-16",
+    "type": "vote_parlementaire",
+    "note": "Deuxième séance du vendredi 16 octobre 2026 : pour l'adoption 35, contre 70 ; l'Assemblée n'a pas adopté. Le détail des votes par groupe figure sur la page (à exploiter par les agents « positions »)."
+  },
+  {
+    "id": "fin_an_amendement_i2566_plf2027",
+    "organisme": "Assemblée nationale",
+    "titre": "Amendement n° I-2566 au projet de loi de finances pour 2027 (impôt plancher sur la fortune de 2 % au-delà de 100 M€)",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/3210A/AN/2566",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-10-09",
+    "type": "texte_juridique",
+    "note": "Version PDF lue : https://www.assemblee-nationale.fr/dyn/17/amendements/3210A/AN/2566.pdf . Dispositif : impôt plancher sur la fortune pour les patrimoines supérieurs à 100 M€, égal à la différence positive entre 2 % de la valeur nette taxable et les impôts déjà acquittés. Statut : rejeté."
+  },
+  {
+    "id": "fin_cae_focus_118_exil_fiscal",
+    "organisme": "Conseil d'analyse économique (CAE)",
+    "titre": "Fiscalité du capital : quels sont les effets de l'exil fiscal sur l'économie ? — Focus n° 118 (Bach, Bozio, Grimprel, Guillouzouic, Landais, Malgouyres)",
+    "url": "https://cae-eco.fr/static/pdf/Focus_118_emigration_fiscale_250725_v2.pdf",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2025-07-25",
+    "type": "etude",
+    "note": "Publié sous la responsabilité des auteurs. Passages utilisés : une hausse d'un point de l'imposition effective entraîne une expatriation supplémentaire à long terme de 0,02 à 0,23 % des hauts patrimoines ; effet économique jugé marginal. Conclusion : dans le contexte scandinave (Jakobsen et al., 2024), les réponses comportementales réduisent les recettes de l'imposition du patrimoine ou des revenus du capital de 74 % par rapport à l'effet mécanique."
+  },
+  {
+    "id": "fin_insee_repartition_patrimoine",
+    "organisme": "Insee",
+    "titre": "Répartition de la masse totale de patrimoine brut entre les ménages — données triennales de 2015 à 2024 (chiffres-clés)",
+    "url": "https://www.insee.fr/fr/statistiques/2502915",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-04-07",
+    "type": "statistique_officielle",
+    "note": "Enquêtes Histoire de vie et Patrimoine (triennales). Champ : France hors Mayotte, ménages vivant dans un logement ordinaire."
+  },
+  {
+    "id": "fin_cae_note_53_impots_production",
+    "organisme": "Conseil d'analyse économique (CAE)",
+    "titre": "Les impôts sur (ou contre) la production — Note n° 53 (Philippe Martin, Alain Trannoy)",
+    "url": "https://www.cae-eco.fr/staticfiles/pdf/cae-note053.pdf",
+    "date_consultation": "2026-12-17",
+    "type": "etude",
+    "note": "Note publiée sous la responsabilité des auteurs (juin 2019). Résumé lu : impôts sur la production = 0,5 % de la valeur ajoutée des entreprises en Allemagne et 3,6 % en France, « le plus haut niveau en Europe hormis la Grèce » ; recommandation de supprimer en priorité la C3S puis de programmer la suppression de la CVAE ; la CFE « ne semble pas causer de distorsions majeures »."
+  },
+  {
+    "id": "fin_ipp_rapport_60_impots_production",
+    "organisme": "Institut des politiques publiques (IPP)",
+    "titre": "La baisse des impôts de production : ciblage et évaluation — Rapport IPP n° 60",
+    "url": "https://www.ipp.eu/wp-content/uploads/2025/10/FS_ImpotsProductions-9.pdf",
+    "date_consultation": "2026-12-17",
+    "type": "etude",
+    "note": "Octobre 2025. Réalisé en partenariat avec le Haut-commissariat à la stratégie et au plan dans le cadre de l'évaluation de France relance ; n'engage que ses auteurs. Synthèse lue : réductions de CVAE, CFE et TFPB décidées dans les PLF 2021 et 2022 ; « peu de résultats empiriques clairs concernant les effets de la réforme sur l'activité et l'investissement des entreprises les plus ciblées » ; impact limité sur chiffre d'affaires, valeur ajoutée, masse salariale et investissement ; difficulté d'évaluation liée au contexte de la crise sanitaire."
+  },
+  {
+    "id": "fin_senat_essentiel_lf2026",
+    "organisme": "Sénat — commission des finances",
+    "titre": "L'essentiel — Loi de finances pour 2026 (nouvelle lecture), janvier 2026",
+    "url": "https://www.senat.fr/lessentiel/pjlf2026.pdf",
+    "date_consultation": "2026-12-17",
+    "type": "rapport_institutionnel",
+    "note": "Document de la commission (réunie le 28 janvier 2026, qui a proposé une question préalable). Passage utilisé pour le contexte : reconduction de la surtaxe d'impôt sur les grandes entreprises (7,3 Md€, article 4) et « renoncement à la baisse de 1,1 Md€ de CVAE » (article 11). L'OFCE (fin_ofce_prevision_avril_2026) chiffre cette mesure à 1,3 Md€ : les deux montants diffèrent."
+  },
+  {
+    "id": "fin_service_public_cvae_2030",
+    "organisme": "Direction de l'information légale et administrative (entreprendre.service-public.gouv.fr)",
+    "titre": "Suppression de la CVAE en 2030",
+    "url": "https://entreprendre.service-public.gouv.fr/actualites/A18078?profil=societe",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2025-02-18",
+    "type": "texte_juridique",
+    "note": "Page publiée le 18 février 2025, mise à jour le 30 mars 2026 : « la loi de finances pour 2025 a reporté la suppression de la CVAE à 2030 ». La page ne mentionne pas la loi de finances pour 2026, et son tableau de taux (taux 2025 inférieurs à ceux de 2026-2027) n'a pas pu être recoupé avec le texte de loi : il n'est pas repris."
+  },
+  {
+    "id": "fin_insee_effectifs_fp",
+    "organisme": "Insee",
+    "titre": "Effectifs dans la fonction publique par versant et ministère — données annuelles de 2011 à 2024 (chiffres-clés)",
+    "url": "https://www.insee.fr/fr/statistiques/2493501",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-02-10",
+    "type": "statistique_officielle",
+    "note": "Source Insee, Siasp. Tableaux de la page et fichier https://www.insee.fr/fr/statistiques/fichier/2493501/marc-empl-eff-fonc-pub.xlsx (feuilles « Figure 1 » et « Figure 3 ») lus le 2026-12-17. Champ : France hors Mayotte, postes principaux non annexes au 31 décembre, contrats aidés compris dans « Ensemble »."
+  }
+]

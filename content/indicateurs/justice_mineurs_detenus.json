@@ -1,0 +1,20 @@
+{
+  "id": "justice_mineurs_detenus",
+  "titre": "Mineurs détenus, au 1er novembre",
+  "unite": "personnes",
+  "serie": [
+    {
+      "periode": "2025",
+      "valeur": 799
+    },
+    {
+      "periode": "2026",
+      "valeur": 811
+    }
+  ],
+  "source_ids": [
+    "jus_dap_mesure_incarceration_202611"
+  ],
+  "nature": "fait",
+  "note_methodo": "Ligne « Mineurs détenus » du tableau « Démographie » (indicateurs clés au 1er novembre 2026 et 2025) ; soit 0,9 % des personnes détenues les deux années. Prévenus et condamnés confondus."
+}

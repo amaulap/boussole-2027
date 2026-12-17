@@ -1,0 +1,20 @@
+{
+  "id": "justice_peine_moyenne_recidivistes_2007",
+  "titre": "Peine moyenne prononcée contre les récidivistes légaux, juste avant et juste après la loi sur les peines planchers (prison ferme + sursis avec mise à l'épreuve)",
+  "unite": "jours",
+  "serie": [
+    {
+      "periode": "juillet 2007",
+      "valeur": 230
+    },
+    {
+      "periode": "août 2007",
+      "valeur": 430
+    }
+  ],
+  "source_ids": [
+    "jus_ipp_note105_peines_planchers"
+  ],
+  "nature": "fait",
+  "note_methodo": "IPP, note n° 105 (mars 2024), section « Une forte augmentation des sanctions du fait de la réforme » : « entre juillet et août 2007, d'environ 180 jours de prison ferme à 280 jours et de 50 jours de sursis avec mise à l'épreuve à 150 jours, soit un doublement de la peine totale (de 230 jours à 430 jours) ». Ordres de grandeur arrondis par les auteurs. Champ : délits commis par des majeurs, hors délits routiers et hors affaires jugées en plus de 5 ans ; données du casier judiciaire national (SSER). Les peines des primo-délinquants et des réitérants n'ont pas évolué."
+}

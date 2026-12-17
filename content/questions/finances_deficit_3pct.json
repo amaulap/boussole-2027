@@ -1,0 +1,384 @@
+{
+  "id": "finances_deficit_3pct",
+  "theme_id": "finances",
+  "intitule": "Faut-il ramener le déficit public sous 3 % du PIB d'ici la fin du prochain quinquennat ?",
+  "contexte": "En 2025, le déficit public a atteint 5,1 % du PIB et la dette 115,7 % du PIB (Insee). Le Conseil de l'UE a constaté en juillet 2024 un déficit excessif de la France, le seuil européen étant de 3 % du PIB ; le Gouvernement vise un retour sous ce seuil en 2029. Pour 2026, il prévoit 5,4 %. Le budget 2027, qui affiche 5,0 %, n'était pas définitivement adopté le 17 décembre 2026 (lecture définitive engagée à l'Assemblée avec l'article 49.3).",
+  "indicateurs": [
+    "finances_solde_public_pib",
+    "finances_dette_publique_pib",
+    "finances_charge_interets_apu"
+  ],
+  "question_estimation": {
+    "indicateur_id": "finances_dette_publique_pib",
+    "enonce": "Selon toi, à combien s'élevait la dette publique de la France fin 2025, en % du PIB ?",
+    "periode": "2025"
+  },
+  "arguments_pour": [
+    {
+      "texte": "La charge d'intérêts de la dette publique passerait de 65,7 Md€ en 2025 à 125,8 Md€ en 2030 selon les prévisions associées au budget 2027, soit de 2,2 à 3,7 points de PIB : chaque année de déficit élevé réduit les marges pour financer les autres politiques.",
+      "nature": "projection",
+      "source_ids": [
+        "fin_an_rapport_general_plf2027_t1"
+      ]
+    },
+    {
+      "texte": "L'écart de taux à 10 ans avec l'Allemagne est passé d'environ 0,7 point début 2026 à plus de 1,5 point début octobre 2026, et les taux français sont devenus les plus élevés de la zone euro : la confiance des prêteurs n'est pas acquise.",
+      "nature": "fait",
+      "source_ids": [
+        "fin_an_rapport_general_plf2027_t1"
+      ]
+    },
+    {
+      "texte": "Selon la Cour des comptes, la France est le seul pays endetté de la zone euro à ne pas avoir fait refluer son ratio de dette depuis la crise sanitaire, et un retour sous 3 % est « indispensable » pour pouvoir ensuite stabiliser la dette.",
+      "nature": "fait",
+      "source_ids": [
+        "fin_ccomptes_spfp_2026"
+      ]
+    }
+  ],
+  "arguments_contre": [
+    {
+      "texte": "Réduire le déficit freine l'activité à court terme : l'OFCE estime que la politique budgétaire a abaissé la croissance de 0,5 point de PIB en 2026, les économies de dépense ayant un multiplicateur de 0,7 à 0,8. Une croissance plus faible réduit aussi les recettes.",
+      "nature": "projection",
+      "source_ids": [
+        "fin_ofce_prevision_avril_2026"
+      ]
+    },
+    {
+      "texte": "L'effort serait inhabituel : selon la Cour des comptes, revenir sous 3 % dès 2029 exigerait de baisser la dépense primaire de 0,5 % par an en volume, après 37 Md€ de hausses d'impôts, alors qu'elle progressait de 1,0 % par an avant la crise sanitaire.",
+      "nature": "fait",
+      "source_ids": [
+        "fin_ccomptes_spfp_2026"
+      ]
+    },
+    {
+      "texte": "Un seuil chiffré unique ne dit rien de l'usage de l'argent emprunté : financer la défense, la recherche ou la transition énergétique par la dette peut être jugé préférable à les reporter pour respecter une date fixe.",
+      "nature": "valeur",
+      "source_ids": []
+    }
+  ],
+  "consensus_experts": "partiel",
+  "consensus_note": "La Cour des comptes (rapport de juin 2026) juge le retour sous 3 % indispensable et urgent ; la commission des finances de l'Assemblée souligne la hausse de la charge de la dette. L'OFCE ne conteste pas l'objectif mais chiffre le coût de la consolidation pour la croissance. Le désaccord porte surtout sur le rythme et la composition de l'effort (dépenses ou impôts), moins sur l'objectif lui-même.",
+  "consensus_source_ids": [
+    "fin_ccomptes_spfp_2026",
+    "fin_ofce_prevision_avril_2026",
+    "fin_an_rapport_general_plf2027_t1"
+  ],
+  "cout_estime": null,
+  "arbitrage_avec": [
+    "finances_depense_publique",
+    "finances_impot_hauts_patrimoines",
+    "finances_impots_production",
+    "energie_nouveaux_reacteurs",
+    "energie_taxe_carbone",
+    "justice_places_prison",
+    "economie_aides_conditionnees",
+    "sante_franchises",
+    "retraites_age_legal",
+    "retraites_indexation",
+    "europe_defense_budget",
+    "europe_emprunt_commun"
+  ],
+  "positions": [
+    {
+      "candidat_id": "parti_rn",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_lepen_2027_budget",
+        "pos_def3_presse_brusselssignal_lepen",
+        "pos_def3_presse_lcp_regle_or_lepen"
+      ],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_renaissance",
+      "valeur": 2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Ramener le déficit public sous 3 % du PIB avant 2032, comme première étape vers l'équilibre des comptes.",
+      "citation_courte": "Ramener le déficit public sous la barre des 3 % du PIB avant 2032",
+      "source_ids": [
+        "pos_def3_attal_deficit_3pct",
+        "reg_renaissance_le_parti"
+      ],
+      "date": "2026-11-23",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_lfi",
+      "valeur": -1,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Obtenir la suspension, pour tous les pays européens, des règles budgétaires limitant le déficit à 3 % du PIB.",
+      "citation_courte": "La suspension pour tous des règles budgétaires des 3 % de déficit",
+      "source_ids": [
+        "pos_def3_melenchon_aec_europe",
+        "reg_lfi_annonce_avenir_en_commun_2027"
+      ],
+      "date": "2026-11-06",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_ps",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_nfp_legislatives_2024",
+        "pos_def3_presse_publicsenat_ps_blois_2025",
+        "pos_def3_presse_lcp_ps_budget_2025"
+      ],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lr",
+      "valeur": 2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Repasser sous 3 % du PIB de déficit en 2031 (2,8 %), puis atteindre 2,2 % en 2032.",
+      "citation_courte": "le déficit repasse sous 3 % en 2031 (2,8 %)",
+      "source_ids": [
+        "pos_def3_retailleau_reduire_deficit",
+        "pos_def3_presse_lcp_designation_lr",
+        "pos_fdp_lr_retailleau_interview_aout_2026"
+      ],
+      "date": "2026-11-12",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_ecologistes",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_nfp_legislatives_2024"
+      ],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_modem",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "pos_def3_modem_dossier_budget_2027"
+      ],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_horizons",
+      "valeur": 2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Ramener le déficit public sous 2,5 % du PIB à la fin du quinquennat, avec une règle d'or adoptée par référendum.",
+      "citation_courte": "ramener le déficit sous 2,5 % de la richesse nationale à la fin du quinquennat",
+      "source_ids": [
+        "pos_def3_philippe_comptes_publics",
+        "pos_fdp_horizons_organisation"
+      ],
+      "date": "2026-11-18",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_pcf",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_nfp_legislatives_2024"
+      ],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_udr",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_marine_le_pen",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_lepen_2027_budget",
+        "pos_def3_presse_brusselssignal_lepen",
+        "pos_def3_presse_lcp_regle_or_lepen"
+      ],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_jean_luc_melenchon",
+      "valeur": -1,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Obtenir la suspension, pour tous les pays européens, des règles budgétaires limitant le déficit à 3 % du PIB.",
+      "citation_courte": "La suspension pour tous des règles budgétaires des 3 % de déficit",
+      "source_ids": [
+        "pos_def3_melenchon_aec_europe"
+      ],
+      "date": "2026-11-06",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_raphael_glucksmann",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_gabriel_attal",
+      "valeur": 2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Ramener le déficit public sous 3 % du PIB avant 2032, comme première étape vers l'équilibre des comptes.",
+      "citation_courte": "Ramener le déficit public sous la barre des 3 % du PIB avant 2032",
+      "source_ids": [
+        "pos_def3_attal_deficit_3pct"
+      ],
+      "date": "2026-11-23",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_edouard_philippe",
+      "valeur": 2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Ramener le déficit public sous 2,5 % du PIB à la fin du quinquennat, avec une règle d'or adoptée par référendum.",
+      "citation_courte": "ramener le déficit sous 2,5 % de la richesse nationale à la fin du quinquennat",
+      "source_ids": [
+        "pos_def3_philippe_comptes_publics"
+      ],
+      "date": "2026-11-18",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_bruno_retailleau",
+      "valeur": 2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Repasser sous 3 % du PIB de déficit en 2031 (2,8 %), puis atteindre 2,2 % en 2032.",
+      "citation_courte": "le déficit repasse sous 3 % en 2031 (2,8 %)",
+      "source_ids": [
+        "pos_def3_retailleau_reduire_deficit"
+      ],
+      "date": "2026-11-12",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_fabien_roussel",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_nathalie_arthaud",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_arthaud_2027"
+      ],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_anasse_kazib",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_kazib_2027"
+      ],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_delphine_batho",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_antoine_mikolajczak",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_clara_egger",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_juan_branco",
+      "valeur": 1,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Donner à la politique budgétaire un objectif d'excédent, sans échéance ni chiffre de déficit précisés.",
+      "citation_courte": "une maîtrise de la politique budgétaire et un objectif d’excédent",
+      "source_ids": [
+        "pos_fdp_branco_la_voie_pdf"
+      ],
+      "date": "2026-05-27",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_natacha_polony",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_dominique_de_villepin",
+      "valeur": 2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Suivre une trajectoire passant sous 3 % de déficit en 2031 (2,9 % du PIB), niveau jugé stabilisant pour la dette.",
+      "citation_courte": "En dessinant une trajectoire réaliste pour passer sous les 3 % de déficits",
+      "source_ids": [
+        "pos_enr_villepin_chapitre1",
+        "pos_def3_presse_lcp_villepin"
+      ],
+      "date": "2026-11-20",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_david_lisnard",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_nicolas_dupont_aignan",
+      "valeur": 2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Ramener le déficit public à 2,9 % du PIB en 2030, puis à 2,0 % en 2032.",
+      "citation_courte": "Le déficit public retombe à 3 % dès 2030",
+      "source_ids": [
+        "pos_fdp_dlf_economie_finances"
+      ],
+      "date": "2026-12-15",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_florian_philippot",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "pos_fdp_philippot_projet_pdf"
+      ],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_eric_zemmour",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    }
+  ],
+  "date_maj": "2026-12-17"
+}

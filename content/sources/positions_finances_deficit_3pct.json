@@ -1,0 +1,110 @@
+[
+  {
+    "id": "pos_def3_attal_deficit_3pct",
+    "organisme": "Campagne de Gabriel Attal",
+    "titre": "Programme — mesure « Ramener le déficit sous 3% avant 2032 »",
+    "url": "https://attalpresident.fr/programme/mesures/deficit-sous-trois-pour-cent",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-07-03",
+    "type": "programme",
+    "note": "[Question déficit] Page lue le 2026-12-17 : « Ramener le déficit public sous la barre des 3 % du PIB avant 2032, première étape avant l'équilibre. » Datée du 3 juillet 2026, « Mis à jour le 23 novembre 2026 ». La même page présente G. Attal comme « patron de Renaissance » ; la page officielle du parti (reg_renaissance_le_parti) le nomme secrétaire général. [Question dépense publique] Page de mesure (publiée le 3 juillet 2026, modifiée le 23 novembre 2026 selon les métadonnées de la page). On y lit : « Repasser sous les 3 % avant 2032 exige 150 milliards d'euros d'économies, dont les deux tiers sur les dépenses sociales » et « Le refroidissement de la dépense publique doit commencer dès le début du quinquennat ». La page présente aussi Gabriel Attal comme « patron de Renaissance et candidat à la présidentielle ». Codage +1 (et non +2) : économies chiffrées sans hausse d'impôts, mais aucun objectif explicite de baisse de la dépense en niveau ou en part du PIB. (Source fusionnée lors de la consolidation du thème : mêmes URL, ids pos_fdp_attal_deficit_3pct retirés.)"
+  },
+  {
+    "id": "pos_def3_philippe_comptes_publics",
+    "organisme": "Campagne d'Édouard Philippe",
+    "titre": "Programme — Comptes publics",
+    "url": "https://www.edouardphilippe.fr/programme/comptes-publics",
+    "date_consultation": "2026-12-17",
+    "type": "programme",
+    "note": "[Question déficit] Page lue le 2026-12-17 : « ramener le déficit sous 2,5 % de la richesse nationale à la fin du quinquennat » et règle d'or par référendum « dès le début du quinquennat ». « Dernière mise à jour le 18 novembre 2026 ». [Question effectifs] Page indiquant « Dernière mise à jour le 18 novembre 2026 ». Texte lu : « Réduire de 250 000 le nombre de postes de fonctionnaires sur le quinquennat, en ne remplaçant pas un fonctionnaire sur trois partant à la retraite dans les fonctions de bureau, grâce aux gains de productivité de l'IA » ; « Personne ne sera licencié ». [Question dépense publique] La page indique « Dernière mise à jour le 18 novembre 2026 ». On y lit : « Ramener le déficit sous 2,5 % de la richesse nationale à la fin du quinquennat, soit près de 150 milliards d’économies », un effort « pour moitié sur les dépenses sociales, pour un quart sur l’État et les collectivités », la réduction de 250 000 postes de fonctionnaires, « aucun nouvel impôt » et « Il veut dépenser mieux, plutôt que d’alourdir les prélèvements ». La même page précise qu'il « ne veut pas diminuer les dépenses de santé, mais mieux dépenser ». (Source fusionnée lors de la consolidation du thème : mêmes URL, ids pos_effp_philippe_finances_publiques, pos_fdp_philippe_comptes_publics retirés.)",
+    "date_publication": "2026-11-18"
+  },
+  {
+    "id": "pos_def3_retailleau_reduire_deficit",
+    "organisme": "Campagne de Bruno Retailleau",
+    "titre": "Projet — mesure « Réduire le déficit pour retrouver notre souveraineté – 146 Md€ »",
+    "url": "https://www.avecretailleau.fr/projet/mesure/reduire-le-deficit-pour-retrouver-notre-souverainete-146-md",
+    "date_consultation": "2026-12-17",
+    "type": "programme",
+    "note": "Page lue le 2026-12-17 : « le déficit repasse sous 3 % en 2031 (2,8 %) et atteint 2,2 % en 2032, dès 2030 la France dégage un excédent hors intérêts de la dette ». « Mis à jour le 12 novembre 2026 »."
+  },
+  {
+    "id": "pos_def3_presse_lcp_designation_lr",
+    "organisme": "LCP",
+    "titre": "Présidentielle: Bruno Retailleau choisi comme candidat officiel des Républicains",
+    "url": "https://lcp.fr/actualites/presidentielle-bruno-retailleau-choisi-comme-candidat-officiel-des-republicains-435440",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-04-19",
+    "type": "presse",
+    "note": "Article du 19 avril 2026 : les adhérents LR ont choisi « de désigner directement Bruno Retailleau, avec 73.8% des voix, comme candidat » ; il avait été élu « président du parti » un an plus tôt. Sert uniquement à rattacher le programme du candidat au parti."
+  },
+  {
+    "id": "pos_def3_presse_lcp_villepin",
+    "organisme": "LCP",
+    "titre": "Présidentielle 2027: que retenir des 258 propositions du programme de Dominique de Villepin?",
+    "url": "https://lcp.fr/actualites/presidentielle-2027-que-retenir-des-258-propositions-du-programme-de-dominique-de",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-11-20",
+    "type": "presse",
+    "note": "[Question déficit] Article du vendredi 20 novembre 2026 : le programme est publié « Parallèlement à sa déclaration de candidature » ce jour-là. Sert à dater le programme. [Question effectifs] Sert uniquement à dater la publication du programme : « Dominique de Villepin a officialisé sa candidature à l'élection présidentielle ce vendredi. L'ancien Premier ministre a accompagné cette prise de parole de la publication de son programme qui comprend 258 propositions » (article du vendredi 20 novembre 2026). [Question impôts de production] Sert uniquement à dater le programme : article du 20 novembre 2026, selon lequel le candidat a publié son programme de 258 propositions le même jour, parallèlement à sa déclaration de candidature. L'article ne traite pas des impôts de production. (Source fusionnée lors de la consolidation du thème : mêmes URL, ids pos_effp_presse_lcp_villepin, pos_iprod_presse_lcp_villepin retirés.)"
+  },
+  {
+    "id": "pos_def3_melenchon_aec_europe",
+    "organisme": "La France insoumise",
+    "titre": "L'Avenir en commun (2027) — « Un monde ordonné », chapitre 1 : la construction d'un bloc de bifurcation en Europe",
+    "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1/",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-11-06",
+    "type": "programme",
+    "note": "Page lue le 2026-12-17 : parmi les changements de politique européenne recherchés, « La suspension pour tous des règles budgétaires des 3 % de déficit, comme pendant la crise du Covid-19 ». Programme de LFI et de son candidat (reg_lfi_annonce_avenir_en_commun_2027), sorti le 6 novembre 2026."
+  },
+  {
+    "id": "pos_def3_modem_dossier_budget_2027",
+    "organisme": "Groupe Les Démocrates (Assemblée nationale)",
+    "titre": "Dossier de presse · Budget 2027 · Le pacte des générations",
+    "url": "https://www.mouvementdemocrate.fr/system/files/documents/VBQDossier_de_presse_%C2%B7_Budget_2027_%C2%B7_Le_pacte_des_ge%CC%81ne%CC%81rations.pdf",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-10-20",
+    "type": "declaration",
+    "note": "[Question déficit] Dossier du groupe parlementaire (octobre 2026), publié sur le site du MoDem le 20 octobre 2026 : « Il faut tenir l'objectif de réduction du déficit à 4,8% du PIB » (2027) ; aucun objectif de 3 % ni échéance au-delà de 2027. Piste seulement. [Question dépense publique] Dossier publié le 20 octobre 2026 sur le site du MoDem (page « Budget 2027 : dossier de presse du groupe Les Démocrates », https://www.mouvementdemocrate.fr/nos-parlementaires/budget-2027-dossier-de-presse-du-groupe-les-democrates-image-8534-image), avec un édito de Marc Fesneau, « président du groupe Les Démocrates et premier vice-président du MoDem ». On y lit : « BUDGET 2027 ? NOS ÉCONOMIES ! », « Nous soutenons les mesures du Gouvernement et proposons même d’aller plus loin ! », l'« année blanche » (pas de revalorisation du barème de l'IR, des pensions et des prestations hors AAH et prestations familiales en 2027) et 13,51 Md€ « économisés » (économies et recettes mêlées). Codage +1 : soutien explicite à l'effort d'économies, sans objectif de dépense en part du PIB. (Source fusionnée lors de la consolidation du thème : mêmes URL, ids pos_fdp_modem_dossier_budget_2027 retirés.)"
+  },
+  {
+    "id": "pos_def3_presse_brusselssignal_lepen",
+    "organisme": "Brussels Signal",
+    "titre": "RN sets out budget plans with a deficit below 3 per cent and €140 billion in savings",
+    "url": "https://brusselssignal.eu/2026/10/rn-sets-out-budget-plans-with-a-deficit-below-3-per-cent-and-e140-billion-in-savings/",
+    "date_consultation": "2026-12-17",
+    "type": "presse",
+    "note": "Article d'octobre 2026 citant M. Le Pen (présentation du 6 octobre 2026, en anglais) : « The policy I will pursue will restore a primary balance in 18 months, then reach a public deficit below 3 per cent in 2030 ». Citation traduite, source primaire (vidéo ou texte du discours) non lue : piste."
+  },
+  {
+    "id": "pos_def3_presse_lcp_regle_or_lepen",
+    "organisme": "LCP",
+    "titre": "Budget: comment fonctionnerait la \"règle d'or\" que Marine Le Pen veut faire adopter par référendum",
+    "url": "https://lcp.fr/actualites/budget-comment-fonctionnerait-la-regle-d-or-que-marine-le-pen-veut-faire-adopter-par",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-10-02",
+    "type": "presse",
+    "note": "Article du 2 octobre 2026 sur la tribune de M. Le Pen dans L'Opinion (1er octobre 2026, non lue). Il rapporte une trajectoire de déficit (3,9 % du PIB en 2030, 2,9 % en 2032) sans citation directe de la candidate pour ces chiffres : piste."
+  },
+  {
+    "id": "pos_def3_presse_publicsenat_ps_blois_2025",
+    "organisme": "Public Sénat",
+    "titre": "Retraite à 62 ans, 900 euros de plus pour les bas salaires, économies réduites à 21 milliards d'euros : l'autre chemin du PS pour le budget",
+    "url": "https://www.publicsenat.fr/actualites/politique/retraite-a-62-ans-900-euros-de-plus-pour-les-bas-salaires-economies-reduites-a-21-milliards-deuros-lautre-chemin-du-ps-pour-le-budget",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2025-08-30",
+    "type": "presse",
+    "note": "Article du 30 août 2025 : la secrétaire nationale du PS aux comptes publics, Florence Blatrix Contat, propose « d'étaler l'effort jusqu'en 2032 » (budget alternatif pour 2026, face à la cible de 3 % en 2029 du gouvernement). Document du PS non trouvé ; position antérieure à la campagne 2027 : piste."
+  },
+  {
+    "id": "pos_def3_presse_lcp_ps_budget_2025",
+    "organisme": "LCP",
+    "titre": "Le PS, \"volontaire\" pour gouverner, a présenté son budget alternatif à celui de François Bayrou",
+    "url": "https://lcp.fr/actualites/le-ps-volontaire-pour-gouverner-a-presente-son-budget-alternatif-a-celui-de-francois",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2025-08-30",
+    "type": "presse",
+    "note": "Article du 30 août 2025 (narration de la journaliste, sans citation) : retour sous 3 % du PIB « 2029 pour le plan du Premier ministre, contre 2032 pour celui des socialistes ». Piste."
+  }
+]

@@ -1,0 +1,56 @@
+{
+  "id": "justice_prison_densite",
+  "titre": "Densité carcérale (personnes détenues / places opérationnelles), au 1er novembre",
+  "unite": "%",
+  "serie": [
+    {
+      "periode": "2016",
+      "valeur": 117.2
+    },
+    {
+      "periode": "2017",
+      "valeur": 117.2
+    },
+    {
+      "periode": "2018",
+      "valeur": 117.6
+    },
+    {
+      "periode": "2019",
+      "valeur": 116.5
+    },
+    {
+      "periode": "2020",
+      "valeur": 102.7
+    },
+    {
+      "periode": "2021",
+      "valeur": 115.4
+    },
+    {
+      "periode": "2022",
+      "valeur": 120.0
+    },
+    {
+      "periode": "2023",
+      "valeur": 123.2
+    },
+    {
+      "periode": "2024",
+      "valeur": 128.5
+    },
+    {
+      "periode": "2025",
+      "valeur": 136.2
+    },
+    {
+      "periode": "2026",
+      "valeur": 144.3
+    }
+  ],
+  "source_ids": [
+    "jus_dap_mesure_incarceration_202611"
+  ],
+  "nature": "fait",
+  "note_methodo": "Densité carcérale = personnes détenues / places opérationnelles (définition du ministère, dernière page du document). 2025 et 2026 : valeurs lues dans le tableau « Occupation des places » (136,2 % et 144,3 %). 2016-2024 : calcul fait par nous, arrondi à 0,1 point, à partir du tableau « Evolution des effectifs » au 1er novembre (colonnes « Détenus » et « Places opérationnelles ») ; ce calcul redonne exactement les valeurs publiées pour 2025 et 2026. Valeurs de base : détenus 68 560 (2016), 69 307, 70 708, 71 149, 62 276, 69 812, 72 809, 75 130, 80 130, 85 373, 91 511 (2026) ; places opérationnelles 58 484 (2016), 59 151, 60 108, 61 056, 60 626, 60 517, 60 698, 60 975, 62 357, 62 668, 63 434 (2026). Inclut métropole et outre-mer ; exclut les personnes écrouées non détenues (surveillance électronique, placement extérieur sans hébergement). Moyenne nationale : 179,5 % en maisons d'arrêt au 1er novembre 2026. La baisse de 2020 correspond à la crise sanitaire."
+}

@@ -33,7 +33,7 @@ function baseRaw() {
       { id: 'cand_a', type: 'candidat', nom: 'A', parti_id: 'parti_p', statut_declaration: 'declare', statut_source_ids: ['s2'], date_maj: '2026-12-01' },
     ],
     // s2 : programme officiel (source primaire des positions vérifiées)
-    sources: [source('s1'), source('s2', 'programme')],
+    sources: { 'sources/test.json': [source('s1'), source('s2', 'programme')] } as Record<string, unknown[]>,
     indicateurs: {
       'indicateurs/ind1.json': {
         id: 'ind1', titre: 'Indicateur', unite: 'u', serie: [{ periode: '2024', valeur: 1 }],
@@ -59,6 +59,7 @@ function baseRaw() {
 }
 
 type Raw = ReturnType<typeof baseRaw>
+const srcs = (r: Raw) => r.sources['sources/test.json'] as Record<string, unknown>[]
 const q1 = (r: Raw) => r.questions['questions/q1.json'] as Record<string, any>
 const ind1 = (r: Raw) => r.indicateurs['indicateurs/ind1.json'] as Record<string, any>
 
@@ -234,9 +235,28 @@ describe('validateBundle : références croisées', () => {
   it('ids en double → erreur (thèmes, candidats, sources, indicateurs, questions)', () => {
     expectErreur((r) => { r.themes.push({ ...r.themes[0] }) }, 'themes.json : id en double : th')
     expectErreur((r) => { r.candidats.push({ ...r.candidats[0] }) }, 'candidats.json : id en double : parti_p')
-    expectErreur((r) => { r.sources.push(source('s1')) }, 'sources.json : id en double : s1')
+    expectErreur((r) => { srcs(r).push(source('s1')) }, 'sources/* : id en double : s1 (sources/test.json)')
     expectErreur((r) => { r.indicateurs['indicateurs/copie.json'] = { ...ind1(r), id: 'ind1' } }, 'id en double : ind1')
     expectErreur((r) => { r.questions['questions/copie.json'] = { ...q1(r) } }, 'id en double : q1')
+  })
+  it('registre des sources réparti en plusieurs fichiers : fusionné, ids uniques tous fichiers confondus', () => {
+    const deux = (r: Raw) => {
+      r.sources = { 'sources/a.json': [source('s1')], 'sources/b.json': [source('s2', 'programme')] }
+    }
+    expect(erreurs(deux)).toEqual([])
+    expect(analyser(deux).bundle.sources.map((s) => s.id)).toEqual(['s1', 's2'])
+    const doublon = (r: Raw) => {
+      r.sources = { 'sources.json': [source('s1')], 'sources/b.json': [source('s2', 'programme'), source('s1')] }
+    }
+    expect(erreurs(doublon)).toEqual(['sources/* : id en double : s1 (sources.json, sources/b.json)'])
+  })
+  it('fichier de sources invalide → erreur nommant le fichier, les autres restent chargés', () => {
+    const r = analyser((x) => { (x.sources as Record<string, unknown>)['sources/casse.json'] = { pas: 'un tableau' } })
+    expect(r.issues.some((i) => i.niveau === 'erreur' && i.fichier === 'sources/casse.json')).toBe(true)
+    expect(r.bundle.sources.map((s) => s.id)).toEqual(['s1', 's2'])
+  })
+  it('aucun fichier de sources : registre vide', () => {
+    expect(analyser((x) => { x.sources = {} }).bundle.sources).toEqual([])
   })
   it('nom de fichier différent de l’id → erreur', () => {
     expectErreur((r) => { r.questions['questions/autre.json'] = { ...q1(r), id: 'q2' } }, 'le nom du fichier doit être l\'id')
@@ -308,14 +328,14 @@ describe('validateBundle : sources primaires et chiffres', () => {
   it('position vérifiée citant seulement la presse ou une étude → erreur', () => {
     for (const type of ['presse', 'etude', 'statistique_officielle', 'texte_juridique']) {
       expectErreur((r) => {
-        r.sources.push(source('s3', type))
+        srcs(r).push(source('s3', type))
         q1(r).positions[0].source_ids = ['s3']
       }, 'position cand_a : une position vérifiée doit citer une source primaire')
     }
   })
   it('presse en complément d’une source primaire : accepté', () => {
     expect(erreurs((r) => {
-      r.sources.push(source('s3', 'presse'))
+      srcs(r).push(source('s3', 'presse'))
       q1(r).positions[0].source_ids = ['s2', 's3']
     })).toEqual([])
   })
@@ -323,13 +343,13 @@ describe('validateBundle : sources primaires et chiffres', () => {
     expectErreur((r) => { q1(r).positions[0].origine = 'vote' }, 'origine « vote » sans source de type « vote_parlementaire »')
     expectErreur((r) => { q1(r).positions[0].origine = 'declaration' }, 'origine « declaration » sans source de type « declaration »')
     expect(erreurs((r) => {
-      r.sources.push(source('s3', 'vote_parlementaire'))
+      srcs(r).push(source('s3', 'vote_parlementaire'))
       q1(r).positions[0].origine = 'vote'
       q1(r).positions[0].source_ids = ['s3']
     })).toEqual([])
   })
   it('chiffre reposant sur la seule presse (indicateur, comparaison UE, coût estimé) → erreur', () => {
-    const presse = (r: Raw) => { r.sources.push(source('s3', 'presse')) }
+    const presse = (r: Raw) => { srcs(r).push(source('s3', 'presse')) }
     expectErreur((r) => { presse(r); ind1(r).source_ids = ['s3'] }, 'un chiffre ne peut pas reposer sur la seule presse')
     expectErreur((r) => { presse(r); ind1(r).comparaisons_ue[0].source_id = 's3' }, 'comparaison DE : un chiffre ne peut pas reposer sur la seule presse')
     expectErreur((r) => { presse(r); q1(r).cout_estime.source_ids = ['s3'] }, 'coût estimé : un chiffre ne peut pas reposer sur la seule presse')
@@ -338,7 +358,7 @@ describe('validateBundle : sources primaires et chiffres', () => {
 
 describe('validateBundle : promesse et vote, effort égal, rôles', () => {
   const vote = (candidat_id: string, valeur: number) => ({ ...positionVerifiee(candidat_id, valeur), origine: 'vote', source_ids: ['s3'] })
-  const avecVote = (r: Raw) => { r.sources.push(source('s3', 'vote_parlementaire')) }
+  const avecVote = (r: Raw) => { srcs(r).push(source('s3', 'vote_parlementaire')) }
   it('une promesse ET un vote réel pour le même candidat : accepté', () => {
     expect(erreurs((r) => { avecVote(r); q1(r).positions.push(vote('parti_p', 2)) })).toEqual([])
   })
@@ -413,13 +433,13 @@ describe('validateBundle : avertissements (ne bloquent pas le build)', () => {
     expect(w).toContainEqual(expect.stringContaining('nombre d\'arguments déséquilibré (4 pour / 2 contre)'))
   })
   it('source non utilisée', () => {
-    expect(avertissements((r) => { r.sources.push(source('orpheline')) })).toEqual(['sources.json : source non utilisée : orpheline'])
+    expect(avertissements((r) => { srcs(r).push(source('orpheline')) })).toEqual(['sources/* : source non utilisée : orpheline'])
   })
 })
 
 describe('mode strict', () => {
   it('le mode strict refuse tout contenu factice', () => {
-    const marquer = (r: Raw) => { (r.sources[0] as Record<string, unknown>).factice = true }
+    const marquer = (r: Raw) => { srcs(r)[0].factice = true }
     expect(erreurs(marquer)).toEqual([])
     expectErreur(marquer, 'contenu FACTICE interdit en mode strict : s1', { strict: true })
   })

@@ -1,0 +1,68 @@
+{
+  "id": "finances_effectifs_fonction_publique",
+  "titre": "Effectifs de la fonction publique (trois versants, au 31 décembre)",
+  "unite": "milliers de personnes",
+  "serie": [
+    {
+      "periode": "2011",
+      "valeur": 5493.2
+    },
+    {
+      "periode": "2012",
+      "valeur": 5516.8
+    },
+    {
+      "periode": "2013",
+      "valeur": 5600.4
+    },
+    {
+      "periode": "2014",
+      "valeur": 5640.7
+    },
+    {
+      "periode": "2015",
+      "valeur": 5648.3
+    },
+    {
+      "periode": "2016",
+      "valeur": 5672.1
+    },
+    {
+      "periode": "2017",
+      "valeur": 5664.7
+    },
+    {
+      "periode": "2018",
+      "valeur": 5645.9
+    },
+    {
+      "periode": "2019",
+      "valeur": 5661.8
+    },
+    {
+      "periode": "2020",
+      "valeur": 5695.7
+    },
+    {
+      "periode": "2021",
+      "valeur": 5716.9
+    },
+    {
+      "periode": "2022",
+      "valeur": 5726.7
+    },
+    {
+      "periode": "2023",
+      "valeur": 5832.6
+    },
+    {
+      "periode": "2024",
+      "valeur": 5878.2
+    }
+  ],
+  "source_ids": [
+    "fin_insee_effectifs_fp"
+  ],
+  "nature": "fait",
+  "note_methodo": "Personnes en poste principal au 31 décembre dans la fonction publique de l'État, territoriale et hospitalière (fonctionnaires et militaires, contractuels, bénéficiaires de contrats aidés, autres statuts), France hors Mayotte. Ce sont des personnes, pas des équivalents temps plein. Source : Insee, Siasp, fichier « Effectifs dans la fonction publique par versant et ministère », feuille « Figure 1 », ligne « Ensemble », colonne « Ensemble » de chaque millésime (valeurs non révisées). Rupture de série : selon l'Insee, les niveaux depuis 2020 ne sont pas totalement comparables d'un millésime à l'autre ; les valeurs révisées pour être comparables à l'année suivante sont 5 846,0 pour 2023 (à comparer à 5 878,2 en 2024), 5 770,7 pour 2022, 5 710,1 pour 2021 et 5 695,7 pour 2020. Fin 2024 : FPE 2 589,0 ; FPT 2 039,4 ; FPH 1 249,9 (milliers) ; dont 25,8 milliers de contrats aidés."
+}

@@ -1,0 +1,526 @@
+{
+  "id": "justice_mineurs",
+  "theme_id": "justice",
+  "intitule": "Faut-il réduire l'atténuation de peine liée à la minorité pour les 16-18 ans auteurs des faits les plus graves ?",
+  "contexte": "Un mineur ne peut pas être condamné à plus de la moitié de la peine encourue par un majeur ; pour un mineur de plus de 16 ans, le tribunal peut écarter cette règle « à titre exceptionnel » par une décision spécialement motivée. En juin 2025, le Conseil constitutionnel a censuré l'article d'une loi qui supprimait ce caractère exceptionnel et écartait l'atténuation en cas de récidive, au nom du principe constitutionnel d'atténuation de la responsabilité pénale des mineurs selon l'âge. En février 2026, le ministre de la Justice a estimé qu'il faudrait réviser la Constitution pour aller plus loin.",
+  "indicateurs": [
+    "justice_mineurs_mis_en_cause_juridictions",
+    "justice_mineurs_detenus"
+  ],
+  "question_estimation": {
+    "indicateur_id": "justice_mineurs_detenus",
+    "enonce": "Selon toi, combien de mineurs étaient détenus en France au 1er novembre 2026 ?"
+  },
+  "arguments_pour": [
+    {
+      "texte": "La sanction doit être proportionnée à la gravité de l'acte et au préjudice subi par la victime, qui ne dépendent pas de l'âge de l'auteur : pour un jeune de 16 ou 17 ans auteur d'un crime grave (meurtre, viol, violences aggravées), diviser par principe la peine encourue peut sembler injuste aux victimes et à la société.",
+      "nature": "valeur",
+      "source_ids": []
+    },
+    {
+      "texte": "À 16 ou 17 ans, l'auteur des faits les plus graves comprend en règle générale la portée de ses actes ; le juge devrait pouvoir le sanctionner comme un majeur sans avoir à démontrer une situation exceptionnelle, tout en conservant une justice spécialisée et des mesures éducatives.",
+      "nature": "valeur",
+      "source_ids": []
+    }
+  ],
+  "arguments_contre": [
+    {
+      "texte": "Le Conseil constitutionnel a jugé en 2025 que l'atténuation de la responsabilité pénale selon l'âge découle d'un principe fondamental reconnu par les lois de la République, et a censuré sa mise à l'écart par principe ; le droit actuel permet déjà de l'écarter à titre exceptionnel après 16 ans.",
+      "nature": "fait",
+      "source_ids": [
+        "jus_cc_2025_886_dc"
+      ]
+    },
+    {
+      "texte": "La sévérité dissuade peu les jeunes : les travaux recensés par l'IPP ne trouvent pas de changement de comportement juste avant et juste après la majorité, malgré une forte hausse des sanctions ; et le nombre de mineurs dont les juges des enfants sont saisis au pénal a peu varié (45 290 en 2021, 47 404 en 2025).",
+      "nature": "fait",
+      "source_ids": [
+        "jus_ipp_note105_peines_planchers",
+        "jus_rsj2026_juridictions_mineurs"
+      ]
+    }
+  ],
+  "consensus_experts": "non_applicable",
+  "consensus_note": "Question principalement de valeur et de droit constitutionnel : jusqu'où la minorité doit-elle atténuer la peine ? Le Conseil constitutionnel (décision n° 2025-886 DC) en a fixé la limite actuelle ; aller au-delà supposerait, selon le ministre de la Justice (février 2026), une révision de la Constitution.",
+  "consensus_source_ids": [
+    "jus_cc_2025_886_dc",
+    "jus_franceinfo_excuse_minorite_2026"
+  ],
+  "cout_estime": null,
+  "arbitrage_avec": [],
+  "positions": [
+    {
+      "candidat_id": "parti_rn",
+      "valeur": 2,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "Abaisser la majorité pénale à 16 ans, afin que les 16-18 ans encourent les mêmes peines que les majeurs.",
+      "citation_courte": "la majorité pénale sera abaissée à 16 ans",
+      "source_ids": [
+        "pos_prison_bardella_orleans",
+        "pos_jmin_an_ppl_364_majorite_penale"
+      ],
+      "date": "2026-10-25",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_rn",
+      "valeur": 2,
+      "origine": "vote",
+      "via_parti": false,
+      "proposition_anonymisee": "A voté pour un amendement qui facilitait la mise à l'écart de l'atténuation de peine des mineurs de plus de 16 ans et l'écartait par défaut en cas de nouvelle récidive de violences graves (février 2025).",
+      "source_ids": [
+        "pos_jmin_an_scrutin_797",
+        "pos_jmin_an_amdt_40"
+      ],
+      "date": "2025-02-13",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_renaissance",
+      "valeur": 2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Mettre fin au caractère automatique de l'atténuation de peine liée à la minorité.",
+      "citation_courte": "Mettre fin au caractère automatique de l'excuse de minorité",
+      "source_ids": [
+        "pos_jmin_attal_excuse_minorite",
+        "reg_renaissance_le_parti"
+      ],
+      "date": "2026-06-10",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_renaissance",
+      "valeur": 2,
+      "origine": "vote",
+      "via_parti": false,
+      "proposition_anonymisee": "A voté pour un amendement qui facilitait la mise à l'écart de l'atténuation de peine des mineurs de plus de 16 ans et l'écartait par défaut en cas de nouvelle récidive de violences graves (février 2025).",
+      "source_ids": [
+        "pos_jmin_an_scrutin_797",
+        "pos_jmin_an_amdt_40"
+      ],
+      "date": "2025-02-13",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_lfi",
+      "valeur": -1,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Revenir sur toutes les mesures qui rapprochent la justice des mineurs de celle des adultes et rétablir la primauté de l'éducatif sur le répressif.",
+      "citation_courte": "Revenir sur toutes les mesures qui alignent la justice des mineurs sur celle des adultes",
+      "source_ids": [
+        "pos_jmin_aec_chapitre_republique_egalite",
+        "pos_jmin_lfi_plan_enfance",
+        "reg_lfi_annonce_avenir_en_commun_2027"
+      ],
+      "date": "2026-11-06",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_lfi",
+      "valeur": -2,
+      "origine": "vote",
+      "via_parti": false,
+      "proposition_anonymisee": "A voté contre un amendement qui facilitait la mise à l'écart de l'atténuation de peine des mineurs de plus de 16 ans et l'écartait par défaut en cas de nouvelle récidive de violences graves (février 2025).",
+      "source_ids": [
+        "pos_jmin_an_scrutin_797",
+        "pos_jmin_an_amdt_40"
+      ],
+      "date": "2025-02-13",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_ps",
+      "via_parti": false,
+      "valeur": -1,
+      "origine": "declaration",
+      "proposition_anonymisee": "Défendre le principe d'atténuation de peine des mineurs et refuser qu'il soit écarté par principe pour les 16-18 ans récidivistes.",
+      "citation_courte": "Le principe d’atténuation en est la traduction ; nous la défendrons.",
+      "source_ids": [
+        "pos_jmin_cion_soc_saulignac"
+      ],
+      "date": "2026-11-18",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_ps",
+      "valeur": -2,
+      "origine": "vote",
+      "via_parti": false,
+      "proposition_anonymisee": "A voté contre un amendement qui facilitait la mise à l'écart de l'atténuation de peine des mineurs de plus de 16 ans et l'écartait par défaut en cas de nouvelle récidive de violences graves (février 2025).",
+      "source_ids": [
+        "pos_jmin_an_scrutin_797",
+        "pos_jmin_an_amdt_40"
+      ],
+      "date": "2025-02-13",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_lr",
+      "valeur": 1,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Réviser la Constitution pour rendre possible une réforme de l'atténuation de peine liée à la minorité, du type de celle censurée en 2025.",
+      "citation_courte": "la réforme de l'excuse de minorité",
+      "source_ids": [
+        "pos_jmin_retailleau_institutions",
+        "pos_jmin_retailleau_dernier_mot",
+        "pos_def3_presse_lcp_designation_lr"
+      ],
+      "date": "2026-10-15",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_lr",
+      "valeur": 2,
+      "origine": "vote",
+      "via_parti": false,
+      "proposition_anonymisee": "A voté pour un amendement qui facilitait la mise à l'écart de l'atténuation de peine des mineurs de plus de 16 ans et l'écartait par défaut en cas de nouvelle récidive de violences graves (février 2025).",
+      "source_ids": [
+        "pos_jmin_an_scrutin_797",
+        "pos_jmin_an_amdt_40"
+      ],
+      "date": "2025-02-13",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_ecologistes",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "parti_ecologistes",
+      "valeur": -2,
+      "origine": "vote",
+      "via_parti": false,
+      "proposition_anonymisee": "A voté contre un amendement qui facilitait la mise à l'écart de l'atténuation de peine des mineurs de plus de 16 ans et l'écartait par défaut en cas de nouvelle récidive de violences graves (février 2025).",
+      "source_ids": [
+        "pos_jmin_an_scrutin_797",
+        "pos_jmin_an_amdt_40"
+      ],
+      "date": "2025-02-13",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_modem",
+      "via_parti": false,
+      "valeur": -1,
+      "origine": "declaration",
+      "proposition_anonymisee": "Refuser d'inverser le principe d'atténuation de peine pour les mineurs de 16 ans récidivistes, le juge pouvant déjà l'écarter au cas par cas.",
+      "citation_courte": "Renverser le principe actuel affaiblirait l’individualisation de la justice",
+      "source_ids": [
+        "pos_jmin_cion_dem_brocard",
+        "reg_modem_accueil"
+      ],
+      "date": "2026-11-18",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_modem",
+      "valeur": 2,
+      "origine": "vote",
+      "via_parti": false,
+      "proposition_anonymisee": "A voté pour un amendement qui facilitait la mise à l'écart de l'atténuation de peine des mineurs de plus de 16 ans et l'écartait par défaut en cas de nouvelle récidive de violences graves (février 2025).",
+      "source_ids": [
+        "pos_jmin_an_scrutin_797",
+        "pos_jmin_an_amdt_40"
+      ],
+      "date": "2025-02-13",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_horizons",
+      "valeur": 1,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Supprimer l'atténuation de peine liée à la minorité pour les faits liés au trafic de drogue et permettre la comparution immédiate des mineurs pour ces faits.",
+      "citation_courte": "Pour les faits liés au trafic de drogue, il veut lever l'excuse de minorité",
+      "source_ids": [
+        "pos_jmin_philippe_securite",
+        "pos_prison_philippe_justice",
+        "pos_fdp_horizons_organisation"
+      ],
+      "date": "2026-11-18",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_horizons",
+      "valeur": 2,
+      "origine": "vote",
+      "via_parti": false,
+      "proposition_anonymisee": "A voté pour un amendement qui facilitait la mise à l'écart de l'atténuation de peine des mineurs de plus de 16 ans et l'écartait par défaut en cas de nouvelle récidive de violences graves (février 2025).",
+      "source_ids": [
+        "pos_jmin_an_scrutin_797",
+        "pos_jmin_an_amdt_40"
+      ],
+      "date": "2025-02-13",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_pcf",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "pos_jmin_senat_cr_20250325",
+        "pos_jmin_an_rapport_3482"
+      ],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_udr",
+      "via_parti": false,
+      "valeur": 2,
+      "origine": "declaration",
+      "proposition_anonymisee": "Supprimer l'atténuation de peine liée à la minorité pour les 16-18 ans et abaisser la majorité pénale à 16 ans.",
+      "citation_courte": "nous sommes favorables à l’abaissement de la majorité pénale à 16 ans",
+      "source_ids": [
+        "pos_jmin_cion_udr_ricourt_vaginay"
+      ],
+      "date": "2026-11-18",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_udr",
+      "valeur": 2,
+      "origine": "vote",
+      "via_parti": false,
+      "proposition_anonymisee": "A voté pour un amendement qui facilitait la mise à l'écart de l'atténuation de peine des mineurs de plus de 16 ans et l'écartait par défaut en cas de nouvelle récidive de violences graves (février 2025).",
+      "source_ids": [
+        "pos_jmin_an_scrutin_797",
+        "pos_jmin_an_amdt_40"
+      ],
+      "date": "2025-02-13",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_marine_le_pen",
+      "valeur": 2,
+      "origine": "declaration",
+      "via_parti": true,
+      "proposition_anonymisee": "Abaisser la majorité pénale à 16 ans, afin que les 16-18 ans encourent les mêmes peines que les majeurs.",
+      "citation_courte": "la majorité pénale sera abaissée à 16 ans",
+      "source_ids": [
+        "pos_prison_bardella_orleans",
+        "pos_jmin_an_ppl_364_majorite_penale"
+      ],
+      "date": "2026-10-25",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_jean_luc_melenchon",
+      "valeur": -1,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Revenir sur toutes les mesures qui rapprochent la justice des mineurs de celle des adultes et rétablir la primauté de l'éducatif sur le répressif.",
+      "citation_courte": "Revenir sur toutes les mesures qui alignent la justice des mineurs sur celle des adultes",
+      "source_ids": [
+        "pos_jmin_aec_chapitre_republique_egalite",
+        "pos_jmin_lfi_plan_enfance",
+        "reg_lfi_annonce_avenir_en_commun_2027"
+      ],
+      "date": "2026-11-06",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_raphael_glucksmann",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_glucksmann_2027"
+      ],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_gabriel_attal",
+      "valeur": 2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Mettre fin au caractère automatique de l'atténuation de peine liée à la minorité.",
+      "citation_courte": "Mettre fin au caractère automatique de l'excuse de minorité",
+      "source_ids": [
+        "pos_jmin_attal_excuse_minorite"
+      ],
+      "date": "2026-06-10",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_gabriel_attal",
+      "valeur": 2,
+      "origine": "vote",
+      "via_parti": false,
+      "proposition_anonymisee": "A voté pour un amendement qui facilitait la mise à l'écart de l'atténuation de peine des mineurs de plus de 16 ans et l'écartait par défaut en cas de nouvelle récidive de violences graves (février 2025).",
+      "source_ids": [
+        "pos_jmin_an_scrutin_797",
+        "pos_jmin_an_amdt_40"
+      ],
+      "date": "2025-02-13",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_edouard_philippe",
+      "valeur": 1,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Supprimer l'atténuation de peine liée à la minorité pour les faits liés au trafic de drogue et permettre la comparution immédiate des mineurs pour ces faits.",
+      "citation_courte": "Pour les faits liés au trafic de drogue, il veut lever l'excuse de minorité",
+      "source_ids": [
+        "pos_jmin_philippe_securite",
+        "pos_prison_philippe_justice"
+      ],
+      "date": "2026-11-18",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_bruno_retailleau",
+      "valeur": 1,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Réviser la Constitution pour rendre possible une réforme de l'atténuation de peine liée à la minorité, du type de celle censurée en 2025.",
+      "citation_courte": "la réforme de l'excuse de minorité",
+      "source_ids": [
+        "pos_jmin_retailleau_institutions",
+        "pos_jmin_retailleau_dernier_mot"
+      ],
+      "date": "2026-10-15",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_fabien_roussel",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_roussel_2027"
+      ],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_nathalie_arthaud",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_arthaud_2027"
+      ],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_anasse_kazib",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_kazib_2027"
+      ],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_delphine_batho",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_batho_2027"
+      ],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_antoine_mikolajczak",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_mikolajczak_2027"
+      ],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_clara_egger",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_egger_2027"
+      ],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_juan_branco",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_branco_2027"
+      ],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_natacha_polony",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_polony_2027"
+      ],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_dominique_de_villepin",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "pos_altinc_villepin_chapitre3"
+      ],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_david_lisnard",
+      "valeur": 2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Abaisser la majorité pénale à 16 ans et faire de la non-application de l'atténuation de peine liée à la minorité la règle dès 13 ans.",
+      "citation_courte": "inverser le principe de l'excuse de minorité dès 13 ans",
+      "source_ids": [
+        "pos_altinc_lisnard_securite"
+      ],
+      "date": "2026-11-17",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_nicolas_dupont_aignan",
+      "valeur": 2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Abaisser la majorité pénale à 16 ans et abroger le texte de 1945 sur la justice des mineurs.",
+      "citation_courte": "Baisser la majorité pénale à 16 ans.",
+      "source_ids": [
+        "pos_altinc_dlf_justice"
+      ],
+      "date": "2026-12-15",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_florian_philippot",
+      "valeur": 2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Ne plus appliquer automatiquement l'atténuation de peine liée à la minorité : le juge ne pourrait l'accorder que par une décision spécialement motivée.",
+      "citation_courte": "Il faut également en finir avec l'excuse automatique de minorité.",
+      "source_ids": [
+        "pos_fdp_philippot_projet_pdf"
+      ],
+      "date": "2026-09-24",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_eric_zemmour",
+      "valeur": 2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Mettre fin à l'atténuation de peine liée à la minorité, ainsi qu'aux aménagements de peine.",
+      "citation_courte": "Fin des aménagements de peine et de l'excuse de minorité",
+      "source_ids": [
+        "reg_prog_zemmour_2027"
+      ],
+      "date": "2026-12-17",
+      "statut": "verifie"
+    }
+  ],
+  "date_maj": "2026-12-17"
+}

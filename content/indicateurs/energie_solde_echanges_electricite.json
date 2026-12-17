@@ -1,0 +1,25 @@
+{
+  "id": "energie_solde_echanges_electricite",
+  "titre": "Solde des échanges d'électricité de la France (positif = exportations nettes)",
+  "unite": "TWh",
+  "serie": [
+    {
+      "periode": "2022",
+      "valeur": -16.5
+    },
+    {
+      "periode": "2024",
+      "valeur": 89
+    },
+    {
+      "periode": "2025",
+      "valeur": 92.3
+    }
+  ],
+  "source_ids": [
+    "ene_cre_economie_systeme_2026",
+    "ene_rte_bilan_2025_principaux"
+  ],
+  "nature": "fait",
+  "note_methodo": "Solde net annuel des échanges physiques et commerciaux d'électricité avec les pays voisins. 2022 : 16,5 TWh d'importations nettes (CRE, Économie du système électrique, p. 40), année de forte indisponibilité du parc nucléaire. 2024 : 89 TWh et 2025 : 92,3 TWh (RTE, Bilan électrique 2025, principaux résultats, p. 14 ; 2025 confirmé par la CRE, p. 38 : 103,6 TWh d'exportations et 11,3 TWh d'importations). La France dispose d'environ 20 GW de capacités d'interconnexion (CRE, p. 38). 2023 non retenu faute de valeur lue."
+}

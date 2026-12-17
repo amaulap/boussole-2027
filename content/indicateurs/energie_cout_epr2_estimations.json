@@ -1,0 +1,27 @@
+{
+  "id": "energie_cout_epr2_estimations",
+  "titre": "Coût de construction estimé des six premiers réacteurs EPR2, selon la date de l'estimation",
+  "unite": "Md€ (euros 2020)",
+  "serie": [
+    {
+      "periode": "Estimation 2022",
+      "valeur": 51.7
+    },
+    {
+      "periode": "Estimation fin 2023",
+      "valeur": 67.4
+    },
+    {
+      "periode": "Devis décembre 2025",
+      "valeur": 72.8
+    }
+  ],
+  "source_ids": [
+    "ene_ccomptes_epr_2025",
+    "ene_edf_devis_epr2_2025",
+    "ene_edf_fid_epr2_2026"
+  ],
+  "nature": "projection",
+  "hypotheses": "Estimations successives d'un coût futur, exprimées en euros constants 2020. 2022 et fin 2023 : coût de construction « overnight » (hors coût de financement) de trois paires d'EPR2 (Penly, Gravelines, Bugey), selon la Cour des comptes. Décembre 2025 : devis prévisionnel d'EDF pour les mêmes six réacteurs, base de la décision finale d'investissement du 10/12/2026 ; EDF ne précise pas dans ses communiqués si le financement est inclus. Calendrier visé par EDF : premier réacteur à Penly en 2038.",
+  "note_methodo": "Cour des comptes, La filière EPR (janvier 2025), p. 31-32 du PDF : 51,7 Md€2020 (chiffrage du gouvernement de février 2022) puis 67,4 Md€2020 (chiffrage EDF fin 2023, soit +30 %). EDF, communiqués du 18/12/2025 et du 10/12/2026 : 72,8 Md€2020. Les montants ne sont pas des dépenses budgétaires annuelles de l'État : le financement prévu repose sur un prêt public couvrant 60 % du devis et un contrat pour différence (EDF, 10/12/2026)."
+}

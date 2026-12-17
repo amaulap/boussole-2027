@@ -1,0 +1,360 @@
+{
+  "id": "energie_taxe_carbone",
+  "theme_id": "energie",
+  "intitule": "Faut-il reprendre la hausse progressive de la taxe carbone (composante carbone des taxes sur les carburants et combustibles fossiles) ?",
+  "contexte": "Depuis 2014, les taxes sur les énergies fossiles intègrent une « composante carbone », qui a atteint 44,6 € par tonne de CO₂ en 2018. Après le mouvement social de l'automne 2018, les tarifs ont été maintenus à leur niveau de 2018, alors que la loi de 2015 visait 100 €/t en 2030. Par ailleurs, un marché carbone européen couvrant les carburants routiers et le chauffage des bâtiments (ETS 2) doit s'appliquer à partir du 1er janvier 2028, après un report d'un an décidé en 2026.",
+  "indicateurs": [
+    "energie_composante_carbone",
+    "energie_emissions_ges_france"
+  ],
+  "question_estimation": {
+    "indicateur_id": "energie_emissions_ges_france",
+    "enonce": "Selon toi, combien de millions de tonnes équivalent CO₂ la France a-t-elle émises en 2025 (hors forêts et sols) ?",
+    "periode": "2025"
+  },
+  "arguments_pour": [
+    {
+      "texte": "Les émissions françaises n'ont baissé que de 2,1 % en 2025, à 359,4 MtCO₂e (estimation provisoire) ; pour atteindre l'objectif de 273,5 MtCO₂e en 2030, il faudrait environ -5 % par an. Le Conseil d'analyse économique juge le signal-prix « incontournable » pour changer les investissements et les comportements.",
+      "nature": "fait",
+      "source_ids": [
+        "ene_ministere_secten_2026",
+        "ene_cae_note50_2019"
+      ]
+    },
+    {
+      "texte": "Pour les économistes du Conseil d'analyse économique, la fiscalité environnementale est « le meilleur instrument » car elle atteint un objectif de réduction au moindre coût ; ils montrent qu'en reversant toute la recette aux ménages selon leurs revenus et leur lieu de vie, une hausse peut limiter le nombre de perdants parmi les ménages modestes.",
+      "nature": "projection",
+      "source_ids": [
+        "ene_cae_note50_2019"
+      ]
+    },
+    {
+      "texte": "Le marché carbone européen ETS 2 s'appliquera aux carburants et au chauffage dès 2028 ; des études citées par l'Assemblée nationale y prévoient 111,7 à 259 €/t ou 149 €/t en 2030. Une hausse nationale progressive, annoncée à l'avance, étalerait ce choc au lieu de le subir d'un coup.",
+      "nature": "projection",
+      "source_ids": [
+        "ene_an_rapport_3179_ets"
+      ]
+    }
+  ],
+  "arguments_contre": [
+    {
+      "texte": "Le Haut Conseil pour le climat relève que les ménages modestes n'ont pas les moyens de changer d'équipement : seuls 12 % du surcroît d'investissement nécessaire (voiture électrique, pompe à chaleur, isolation) sont rentables et finançables pour le premier décile de revenus. Renchérir les énergies fossiles les pénaliserait sans alternative.",
+      "nature": "fait",
+      "source_ids": [
+        "ene_hcc_avis_snbc3_2026"
+      ]
+    },
+    {
+      "texte": "Le carbone est déjà fortement taxé là où une hausse frapperait le plus : selon le ministère de la Transition écologique, la tarification effective (taxes et quotas) atteignait 180 €/tCO₂e dans les transports en 2023, contre 91 € en moyenne tous secteurs et 5 € dans l'agriculture.",
+      "nature": "fait",
+      "source_ids": [
+        "ene_cgdd_thema34_tarification"
+      ]
+    },
+    {
+      "texte": "À partir de 2028, l'ETS 2 ajoutera un prix européen du carbone sur les mêmes carburants et combustibles ; selon l'étude d'impact de la Commission citée par l'Assemblée nationale, un prix d'environ 48 €/t renchérirait les carburants de 10 % à 30 % selon les pays. Une hausse nationale s'y ajouterait.",
+      "nature": "projection",
+      "source_ids": [
+        "ene_an_rapport_3179_ets"
+      ]
+    }
+  ],
+  "consensus_experts": "partiel",
+  "consensus_note": "Les économistes du Conseil d'analyse économique considèrent la tarification du carbone comme l'instrument le plus efficace, à condition de redistribuer les recettes pour la rendre juste. Le Haut Conseil pour le climat demande de « préciser le rôle de la fiscalité des énergies et du signal-prix » et souligne les difficultés d'investissement des ménages modestes. L'accord porte sur l'outil, pas sur son calendrier ni sur son acceptabilité sociale.",
+  "consensus_source_ids": [
+    "ene_cae_note50_2019",
+    "ene_hcc_avis_snbc3_2026"
+  ],
+  "cout_estime": null,
+  "arbitrage_avec": [
+    "finances_deficit_3pct"
+  ],
+  "positions": [
+    {
+      "candidat_id": "parti_rn",
+      "valeur": -1,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "Ramener la TVA sur les carburants, le gaz, l'électricité et le fioul de 20 % à 5,5 %.",
+      "citation_courte": "ramènerons la TVA sur les carburants, le gaz, l’électricité et le fioul",
+      "source_ids": [
+        "pos_prison_bardella_orleans"
+      ],
+      "date": "2026-10-25",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_renaissance",
+      "valeur": -1,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Ne relever aucun impôt pendant le quinquennat : le redressement des comptes passe par les économies.",
+      "citation_courte": "Aucun impôt n'augmente pendant cinq ans.",
+      "source_ids": [
+        "pos_ihp_attal_aucune_hausse_impots",
+        "reg_renaissance_le_parti"
+      ],
+      "date": "2026-11-23",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_lfi",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_melenchon_2027"
+      ],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "parti_ps",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_nfp_legislatives_2024"
+      ],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "parti_lr",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "parti_ecologistes",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "pos_tc_ecologistes_gagner_bataille_climat",
+        "pos_th35_ecologistes_programme_2026"
+      ],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_modem",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "pos_def3_modem_dossier_budget_2027"
+      ],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "parti_horizons",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "parti_pcf",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_nfp_legislatives_2024"
+      ],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "parti_udr",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_marine_le_pen",
+      "valeur": -1,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Baisser la TVA sur les énergies et sur les produits de première nécessité.",
+      "citation_courte": "Baisse de la TVA sur les énergies et les produits de première nécessité.",
+      "source_ids": [
+        "reg_prog_lepen_2027_budget"
+      ],
+      "date": "2026-10-06",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_jean_luc_melenchon",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_melenchon_2027"
+      ],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_raphael_glucksmann",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "pos_ihp_glucksmann_livret_revolution_ecologique"
+      ],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_gabriel_attal",
+      "valeur": -1,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Ne relever aucun impôt pendant le quinquennat : le redressement des comptes passe par les économies.",
+      "citation_courte": "Aucun impôt n'augmente pendant cinq ans.",
+      "source_ids": [
+        "pos_ihp_attal_aucune_hausse_impots"
+      ],
+      "date": "2026-11-23",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_edouard_philippe",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_philippe_2027"
+      ],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_bruno_retailleau",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_retailleau_2027"
+      ],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_fabien_roussel",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_roussel_2027"
+      ],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_nathalie_arthaud",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_arthaud_2027"
+      ],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_anasse_kazib",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_kazib_2027"
+      ],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_delphine_batho",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_batho_2027"
+      ],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_antoine_mikolajczak",
+      "valeur": 2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Relever progressivement le prix du carbone sur les énergies fossiles jusqu'à au moins 100 € par tonne de CO₂ en 2030, en reversant 80 % des recettes aux ménages.",
+      "citation_courte": "en visant a minima 100€/tCO2e à horizon 2030",
+      "source_ids": [
+        "reg_prog_mikolajczak_2027"
+      ],
+      "date": "2026-12-13",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_clara_egger",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_egger_2027"
+      ],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_juan_branco",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_branco_2027"
+      ],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_natacha_polony",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "pos_tc_polony_carburants"
+      ],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_dominique_de_villepin",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "pos_enr_villepin_chapitre1"
+      ],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_david_lisnard",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "pos_enr_lisnard_renouveau_civique"
+      ],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_nicolas_dupont_aignan",
+      "valeur": -1,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Supprimer la TVA appliquée à l'accise sur les carburants, dans le cadre d'une baisse de 40 centimes du prix à la pompe.",
+      "citation_courte": "Supprimer la TVA sur la TICPE (l’accise) et baisser ainsi le prix du carburant",
+      "source_ids": [
+        "pos_fdp_dlf_economie_finances"
+      ],
+      "date": "2026-12-15",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_florian_philippot",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_philippot_2027"
+      ],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_eric_zemmour",
+      "valeur": -1,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Baisser de 40 centimes les taxes sur les carburants.",
+      "citation_courte": "40 centimes de baisse de taxes sur les carburants",
+      "source_ids": [
+        "reg_prog_zemmour_2027"
+      ],
+      "date": "2026-12-17",
+      "statut": "verifie"
+    }
+  ],
+  "date_maj": "2026-12-17"
+}

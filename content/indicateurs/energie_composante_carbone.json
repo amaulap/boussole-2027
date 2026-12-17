@@ -1,0 +1,32 @@
+{
+  "id": "energie_composante_carbone",
+  "titre": "Composante carbone des taxes sur les énergies fossiles (trajectoire votée 2014-2018)",
+  "unite": "€/tCO₂",
+  "serie": [
+    {
+      "periode": "2014",
+      "valeur": 7
+    },
+    {
+      "periode": "2015",
+      "valeur": 14.5
+    },
+    {
+      "periode": "2016",
+      "valeur": 22
+    },
+    {
+      "periode": "2017",
+      "valeur": 30.5
+    },
+    {
+      "periode": "2018",
+      "valeur": 44.6
+    }
+  ],
+  "source_ids": [
+    "ene_ministere_guide_fiscalite_2026"
+  ],
+  "nature": "fait",
+  "note_methodo": "Ministère de la Transition écologique, Guide 2026 sur la fiscalité des énergies, partie I.3 (p. 8-9) : niveau de la « composante carbone informelle » ayant servi à fixer les tarifs de l'accise sur les énergies, en métropole. Après le mouvement social de l'automne 2018, les tarifs ont été maintenus aux niveaux de 2018 et sont « demeurés constants depuis cette date » pour la plupart des produits (hors boucliers tarifaires) : aucune valeur postérieure à 2018 n'est donc publiée dans cette série. La loi de transition énergétique de 2015 fixait une cible de 100 €/tCO₂ en 2030."
+}

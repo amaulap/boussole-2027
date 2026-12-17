@@ -8,7 +8,7 @@ import {
   racinesDans01,
   scoreEn,
 } from './sensibilite'
-import type { OptionsScore, PoidsThemes, Reponse } from './types'
+import type { Echelle, OptionsScore, PoidsThemes, Reponse } from './types'
 import { plageBascule } from '../util/bascule'
 
 // ---------------------------------------------------------------------------------------------
@@ -259,7 +259,7 @@ interface Cas {
   opts?: OptionsScore
 }
 
-function casAleatoire(rnd: () => number): Cas {
+function casAleatoire(rnd: () => number, echelle: Echelle = 'lineaire'): Cas {
   const entier = (n: number) => Math.floor(rnd() * n)
   const valeur = (): ValeurPosition => (entier(5) - 2) as ValeurPosition
   const nbThemes = 2 + entier(3)
@@ -287,7 +287,9 @@ function casAleatoire(rnd: () => number): Cas {
     poids[`t${t}`] = x < 0.2 ? 0 : x < 0.3 ? 1 : Math.round(rnd() * 100) / 100
   }
   const opts: OptionsScore | undefined = rnd() < 0.3 ? { statutsRetenus: ['verifie', 'a_verifier'] } : undefined
-  return { qs, rs, poids, ids, opts }
+  // L'échelle ne consomme pas de tirage : les cas linéaires restent identiques.
+  if (echelle === 'lineaire') return { qs, rs, poids, ids, opts }
+  return { qs, rs, poids, ids, opts: { ...opts, echelle } }
 }
 
 const PAS = 1 / 2000
@@ -308,11 +310,11 @@ function balayage(c: Cas, theme: string, w0: number, p0: string, sens: 1 | -1): 
   return null
 }
 
-describe('computeBascules — propriété : analytique = balayage fin', () => {
+describe.each(['lineaire', 'camp'] as const)('computeBascules — propriété : analytique = balayage fin (échelle %s)', (echelle) => {
   it('coefficients cohérents avec computeScores', () => {
     const rnd = mulberry32(12345)
     for (let n = 0; n < 200; n++) {
-      const c = casAleatoire(rnd)
+      const c = casAleatoire(rnd, echelle)
       const themes = [...new Set(c.qs.map((q) => q.theme_id))]
       const theme = themes[Math.floor(rnd() * themes.length)]
       const w = rnd()
@@ -333,7 +335,7 @@ describe('computeBascules — propriété : analytique = balayage fin', () => {
     let avecBascule = 0
     let comparaisons = 0
     for (let n = 0; n < 300; n++) {
-      const c = casAleatoire(rnd)
+      const c = casAleatoire(rnd, echelle)
       const p0 = premier(c.qs, c.rs, c.poids, c.ids, c.opts)
       const detail = computeBasculesDetaillees(c.qs, c.rs, c.poids, c.ids, c.opts)
       const resume = computeBascules(c.qs, c.rs, c.poids, c.ids, c.opts)
@@ -380,7 +382,7 @@ describe('computeBascules — propriété : analytique = balayage fin', () => {
     const rnd = mulberry32(4242)
     let verifiees = 0
     for (let n = 0; n < 400; n++) {
-      const c = casAleatoire(rnd)
+      const c = casAleatoire(rnd, echelle)
       for (const b of computeBascules(c.qs, c.rs, c.poids, c.ids, c.opts)) {
         const plage = plageBascule(b)
         if (!plage) continue

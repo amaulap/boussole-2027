@@ -1,0 +1,277 @@
+[
+  {
+    "id": "ene_rte_bilan_2025_principaux",
+    "organisme": "RTE (Réseau de transport d'électricité)",
+    "titre": "Bilan électrique 2025 — Principaux résultats",
+    "url": "https://assets.rte-france.com/prod/public/2026-02/Bilan-electrique-2025-principaux-resultats.pdf",
+    "type": "statistique_officielle",
+    "note": "Production 2025 : p. 8-9 ; échanges et solde exportateur (92,3 TWh, 89 TWh en 2024), valorisation 5,4 Md€ : p. 14.",
+    "date_consultation": "2026-12-17"
+  },
+  {
+    "id": "ene_rte_bilan_2025_complet",
+    "organisme": "RTE (Réseau de transport d'électricité)",
+    "titre": "Bilan électrique 2025 — Rapport complet",
+    "url": "https://assets.rte-france.com/analyse-et-donnees/2026-03/BE2025%20-%20Rapport%20Complet.pdf",
+    "type": "statistique_officielle",
+    "note": "Figure 2.2 (production 2025 par filière : nucléaire 373,0 TWh / 68,1 %) ; partie « production nucléaire » (+11,3 TWh par rapport à 2024 ; part entre 63 et 77 % sur dix ans) ; éolien terrestre (43,9 TWh, parc 23,9 GW, rythme ralenti pour la 3e année).",
+    "date_consultation": "2026-12-17"
+  },
+  {
+    "id": "ene_rte_bp2025",
+    "organisme": "RTE (Réseau de transport d'électricité)",
+    "titre": "Bilan prévisionnel 2025-2035 — Principaux résultats",
+    "url": "https://assets.rte-france.com/prod/public/2025-12/2025-12-16-bilan-previsionnel-principaux-resultats-2025.pdf",
+    "date_publication": "2025-12-16",
+    "type": "rapport_institutionnel",
+    "note": "p. 6 (fermer des réacteurs ou arrêter les renouvelables « écarterait la possibilité d'une décarbonation rapide ») ; p. 13 (système « surcapacitaire » à l'horizon 2027) ; p. 27 (fermeture des réacteurs de 2e génération à envisager à partir de la décennie 2040) ; p. 61 (surcapacité : coût complet par MWh +7 % d'ici 2030 en décarbonation lente ; exports valorisés 35-50 €/MWh) ; p. 64 (éolien terrestre). Pages du PDF.",
+    "date_consultation": "2026-12-17"
+  },
+  {
+    "id": "ene_rte_fe2050",
+    "organisme": "RTE (Réseau de transport d'électricité), document hébergé par vie-publique.fr",
+    "titre": "Futurs énergétiques 2050 — Principaux résultats (octobre 2021)",
+    "url": "https://www.vie-publique.fr/files/rapports/fichiers_joints/282232-resume-executif.pdf",
+    "type": "rapport_institutionnel",
+    "note": "Enseignement n° 6, p. 30-31 du PDF : coûts complets annualisés en 2060 (M0 ~77, M1 ~80, M23 ~71, N1 ~66, N2 ~61, N03 ~59 Md€/an) ; écart M23/N2 « de l'ordre de 10 milliards d'euros par an » ; sensibilité au coût du capital (+3 points). Étude de 2021 : RTE en prépare une actualisation (non lue ici).",
+    "date_consultation": "2026-12-17"
+  },
+  {
+    "id": "ene_ccomptes_epr_2025",
+    "organisme": "Cour des comptes",
+    "titre": "La filière EPR : une dynamique nouvelle, des risques persistants (rapport public thématique)",
+    "url": "https://www.ccomptes.fr/sites/default/files/2025-01/20250114-La-filiere-EPR%20-une-dynamique-nouvelle-des-risques-persistants.pdf",
+    "date_publication": "2025-01-14",
+    "type": "rapport_institutionnel",
+    "note": "Synthèse p. 9 du PDF (Flamanville 3 : coût total ~23,7 Md€2023 ; « l'accumulation de risques et de contraintes pourrait conduire à un échec du programme EPR2 ») ; p. 31-32 (EPR2 : 51,7 Md€2020 en 2022, 67,4 Md€2020 fin 2023, overnight hors coût de financement).",
+    "date_consultation": "2026-12-17"
+  },
+  {
+    "id": "ene_ccomptes_epr_2025_cp",
+    "organisme": "Cour des comptes",
+    "titre": "Communiqué de presse — La filière EPR : une dynamique nouvelle, des risques persistants",
+    "url": "https://www.ccomptes.fr/sites/default/files/2025-01/20250114-CP-Fili--re-EPR-Vdef.pdf",
+    "date_publication": "2025-01-14",
+    "type": "rapport_institutionnel",
+    "note": "« dérive systématique des calendriers et des coûts » ; « la rentabilité du programme EPR 2 reste à ce jour inconnue » ; réforme du marché européen adoptée par le Parlement européen en avril 2024.",
+    "date_consultation": "2026-12-17"
+  },
+  {
+    "id": "ene_edf_devis_epr2_2025",
+    "organisme": "EDF",
+    "titre": "EDF présente son devis prévisionnel du programme EPR2 à hauteur de 72,8 Md€",
+    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/edf-presente-son-devis-previsionnel-du-programme-epr2-a-hauteur-de-728-mdeu",
+    "date_publication": "2025-12-18",
+    "type": "declaration",
+    "note": "Communiqué d'entreprise (EDF, détenue par l'État). Devis de 72,8 Md€2020 pour six EPR2 (Penly, Gravelines, Bugey). Le communiqué ne précise pas si les coûts de financement sont inclus.",
+    "date_consultation": "2026-12-17"
+  },
+  {
+    "id": "ene_edf_fid_epr2_2026",
+    "organisme": "EDF",
+    "titre": "Le conseil d'administration d'EDF autorise la décision finale d'investissement pour les six premiers réacteurs du programme EPR2 et le lancement des études pour les huit réacteurs suivants",
+    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/le-conseil-d-administration-d-edf-autorise-la-decision-finale-d-investissement-pour-les-six-premiers-reacteurs-du-programme-epr2-et-le-lancement-des-etudes-pour-les-huit-reacteurs",
+    "date_publication": "2026-12-10",
+    "type": "declaration",
+    "note": "Communiqué d'entreprise. Devis de 72,8 Md€2020 ; décision soumise à l'autorisation des aides d'État par la Commission européenne et à la loi de finances pour 2027 (garantie du prêt) ; prêt public de 60 % du devis ; contrat pour différence de 40 ans à « environ 100 €2024/MWh » ; mise en service du premier réacteur à Penly visée en 2038.",
+    "date_consultation": "2026-12-17"
+  },
+  {
+    "id": "ene_ineris_decret_ppe3",
+    "organisme": "INERIS (base AIDA, reproduction du Journal officiel)",
+    "titre": "Décret n° 2026-76 du 12 février 2026 relatif à la programmation pluriannuelle de l'énergie",
+    "url": "https://aida.ineris.fr/reglementation/decret-ndeg-2026-76-120226-relatif-a-programmation-pluriannuelle-lenergie",
+    "date_publication": "2026-02-13",
+    "type": "texte_juridique",
+    "note": "Art. 2 : jusqu'au 31/12/2028, rythmes de soutien public à l'éolien terrestre et au photovoltaïque plafonnés au niveau du décret n° 2020-456 ; révision simplifiée possible en 2027. Art. 3 : renouvellement des parcs éoliens terrestres existants privilégié. L'annexe chiffrée (sur Légifrance, inaccessible) n'a pas été lue.",
+    "date_consultation": "2026-12-17"
+  },
+  {
+    "id": "ene_senat_debat_ppe3_2026",
+    "organisme": "Sénat",
+    "titre": "Compte rendu analytique de la séance du 23 février 2026 — débat sur la programmation pluriannuelle de l'énergie",
+    "url": "https://www.senat.fr/cra/s20260223/s20260223_mono.html",
+    "date_publication": "2026-02-23",
+    "type": "declaration",
+    "note": "Roland Lescure, ministre de l'économie, des finances et de la souveraineté industrielle, énergétique et numérique : « Sur les 40 gigawatts visés en 2035, 24 sont déjà installés » (éolien terrestre) ; « Nous privilégions la remotorisation des éoliennes terrestres existantes ». Daniel Gremillet (sénateur) : « quatorze réacteurs EPR2, contre six dans la PPE 3 et huit en option ».",
+    "date_consultation": "2026-12-17"
+  },
+  {
+    "id": "ene_sdes_eolien_t4_2022",
+    "organisme": "SDES (ministère de la Transition écologique)",
+    "titre": "Tableau de bord : éolien — Quatrième trimestre 2022",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/tableau-de-bord-eolien-quatrieme-trimestre-2022-0",
+    "date_publication": "2023-02-24",
+    "type": "statistique_officielle",
+    "date_consultation": "2026-12-17"
+  },
+  {
+    "id": "ene_sdes_eolien_t4_2023",
+    "organisme": "SDES (ministère de la Transition écologique)",
+    "titre": "Tableau de bord : éolien — Quatrième trimestre 2023",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/tableau-de-bord-eolien-quatrieme-trimestre-2023-0",
+    "date_publication": "2024-02-23",
+    "type": "statistique_officielle",
+    "date_consultation": "2026-12-17"
+  },
+  {
+    "id": "ene_sdes_eolien_t4_2024",
+    "organisme": "SDES (ministère de la Transition écologique)",
+    "titre": "Tableau de bord : éolien — Quatrième trimestre 2024",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/tableau-de-bord-eolien-quatrieme-trimestre-2024-0",
+    "date_publication": "2025-02-27",
+    "type": "statistique_officielle",
+    "date_consultation": "2026-12-17"
+  },
+  {
+    "id": "ene_sdes_eolien_t4_2025",
+    "organisme": "SDES (ministère de la Transition écologique)",
+    "titre": "Tableau de bord : éolien — Quatrième trimestre 2025",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/tableau-de-bord-eolien-quatrieme-trimestre-2025",
+    "date_publication": "2026-02-27",
+    "type": "statistique_officielle",
+    "date_consultation": "2026-12-17"
+  },
+  {
+    "id": "ene_sdes_eolien_t2_2026",
+    "organisme": "SDES (ministère de la Transition écologique)",
+    "titre": "Tableau de bord : éolien — Deuxième trimestre 2026",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/tableau-de-bord-eolien-deuxieme-trimestre-2026",
+    "date_publication": "2026-09-04",
+    "type": "statistique_officielle",
+    "date_consultation": "2026-12-17"
+  },
+  {
+    "id": "ene_cre_economie_systeme_2026",
+    "organisme": "Commission de régulation de l'énergie (CRE)",
+    "titre": "Économie du système électrique français hexagonal — Ce que coûte l'électricité, qui supporte ces coûts, et ce que changent les énergies renouvelables (septembre 2026)",
+    "url": "https://www.cre.fr/fileadmin/Documents/Rapports_et_etudes/2026/CRE_Economie_du_systeme_electrique_francais.pdf",
+    "type": "rapport_institutionnel",
+    "note": "Partie 4 « L'intégration au marché européen est-elle bénéfique pour la France ? », p. 38-44 (20 GW d'interconnexions ; solde 2022 : 16,5 TWh d'imports ; 8/12/2022 : imports jusqu'à 22 % de la consommation ; 2025 : 92,3 TWh exportés, ~5,4 Md€ de valorisation, ~7 Md€ de réduction de la facture énergétique, 1,7 Md€ de recettes d'interconnexion ; simulation +1 GW vers l'Italie : +3 €/MWh, 1,3 Md€). Partie 5, p. 49-55 (EnR installées 2020-2025 : -16,1 €/MWh et ~8 Md€ d'économies en 2025 ; surcoût de coûts complets 2,7 Md€, 48,0 contre 45,3 Md€ ; scénarios de crise).",
+    "date_consultation": "2026-12-17"
+  },
+  {
+    "id": "ene_cre_deliberation_vnu_2025",
+    "organisme": "Commission de régulation de l'énergie (CRE)",
+    "titre": "Délibération n° 2025-268 du 16 décembre 2025 portant avis sur le projet de décret relatif aux conditions d'application du versement nucléaire universel",
+    "url": "https://www.cre.fr/fileadmin/Documents/Deliberations/2025/251216_2025-268_Decret_VNU.pdf",
+    "date_publication": "2025-12-16",
+    "type": "rapport_institutionnel",
+    "note": "p. 1-2 : fin de l'ARENH au 31/12/2025 ; taxation de 50 % puis 90 % des revenus du parc nucléaire historique au-delà de deux seuils ; coût complet évalué à 60,3 €2026/MWh pour 2026-2028 ; projet d'arrêté fixant les seuils à 78 €/MWh et 110 €/MWh.",
+    "date_consultation": "2026-12-17"
+  },
+  {
+    "id": "ene_eurostat_prix_menages",
+    "organisme": "Eurostat",
+    "titre": "Electricity prices for household consumers — bi-annual data (from 2007 onwards) [nrg_pc_204], tranche 2 500-4 999 kWh, toutes taxes et prélèvements inclus, EUR/kWh",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_pc_204?format=JSON&lang=en&nrg_cons=KWH2500-4999&unit=KWH&tax=I_TAX&currency=EUR&geo=FR&geo=DE&geo=ES&geo=IT&geo=BE&geo=EU27_2020&sinceTimePeriod=2021-S1",
+    "type": "organisation_internationale",
+    "note": "Requête API Eurostat ; jeu de données mis à jour le 19/10/2026.",
+    "date_consultation": "2026-12-17"
+  },
+  {
+    "id": "ene_eurostat_voitures_neuves",
+    "organisme": "Eurostat",
+    "titre": "New passenger cars by type of motor energy [road_eqr_carpda], nombre, motorisation « Electricity » (ELC) et total",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/road_eqr_carpda?format=JSON&lang=en&unit=NR&mot_nrg=ELC&mot_nrg=TOTAL&geo=FR&geo=DE&geo=ES&geo=IT&geo=NL&geo=EU27_2020&sinceTimePeriod=2019",
+    "type": "organisation_internationale",
+    "note": "Requête API Eurostat ; jeu de données mis à jour le 13/12/2026. La catégorie ELC exclut les hybrides (catégories distinctes). France 2025 : rupture de série signalée (indicateur « b »).",
+    "date_consultation": "2026-12-17"
+  },
+  {
+    "id": "ene_ministere_secten_2026",
+    "organisme": "Ministère de la Transition écologique (d'après Citepa, inventaire SECTEN 2026)",
+    "titre": "Émissions de l'année 2024 et 2025 d'après l'inventaire national au format SECTEN 2026 — Principaux enseignements",
+    "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/Fiche_SECTEN_2026_V4_mini-site_SNBC_clean.pdf",
+    "type": "statistique_officielle",
+    "note": "Fiche non datée ; inventaire SECTEN mis en ligne par le Citepa le 16/06/2026. p. 1 : 367,0 MtCO2e en 2024, 359,4 MtCO2e en 2025 (estimation provisoire, -2,1 %), objectif 2030 = 273,5 MtCO2e, rythme requis -5 %/an ; p. 2 : 378,2 MtCO2e en 2023 ; p. 14 : transports 125,4 MtCO2e en 2024 (= niveau 1990), 122,9 en 2025, cible 2030 de 92 MtCO2e, transport routier 94 % du secteur en 2024, ventes électriques > 29 % en mai 2026.",
+    "date_consultation": "2026-12-17"
+  },
+  {
+    "id": "ene_ministere_guide_fiscalite_2026",
+    "organisme": "Ministère de la Transition écologique",
+    "titre": "Guide 2026 sur la fiscalité des énergies",
+    "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/Guide%202026%20sur%20fiscalit%C3%A9%20des%20%C3%A9nergies.pdf",
+    "type": "rapport_institutionnel",
+    "note": "Guide « sans valeur juridique », à jour de la loi de finances pour 2026 (19/02/2026). Partie I.3, p. 8-9 : composante carbone 7 / 14,5 / 22 / 30,5 / 44,6 €/tCO2 de 2014 à 2018 ; cible LTECV de 100 €/tCO2 en 2030 ; tarifs maintenus aux niveaux de 2018 après le mouvement social de l'automne 2018.",
+    "date_consultation": "2026-12-17"
+  },
+  {
+    "id": "ene_an_rapport_3179_ets",
+    "organisme": "Assemblée nationale — commission des finances",
+    "titre": "Rapport d'information n° 3179 sur le bilan et les conséquences des crédits carbone européens et les impacts de la réforme du système d'échange de quotas d'émission de l'UE (Mmes Claire Marais-Beuil et Eva Sas)",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/rapports/cion_fin/l17b3179_rapport-information.pdf",
+    "date_publication": "2026-09-16",
+    "type": "rapport_institutionnel",
+    "note": "p. 36-40 : ETS 2 (transport routier, bâtiment, petite industrie) reporté au 1er janvier 2028 (règlement (UE) 2026/66 du 11 mars 2026) ; prix cible 45 €/t (euros 2020) ; projections de prix 2030 : 111,7 à 259 €/t (Vertis), 149 €/t (BloombergNEF) ; étude d'impact de la Commission : hausses de prix des carburants de 10 % à 30 % selon les États membres pour ~48 €/t.",
+    "date_consultation": "2026-12-17"
+  },
+  {
+    "id": "ene_hcc_avis_snbc3_2026",
+    "organisme": "Haut Conseil pour le climat",
+    "titre": "Avis sur le projet de troisième stratégie nationale bas-carbone (SNBC 3) — mars 2026",
+    "url": "https://www.vie-publique.fr/files/rapport/pdf/302525.pdf",
+    "type": "rapport_institutionnel",
+    "note": "p. 13 du PDF : seuls 12 % (1er décile), 23 % (2e) et 36 % (3e) du surcroît d'investissement nécessaire sont rentables et finançables pour les ménages ; p. 31 : SEQE-UE 2, « préciser le rôle de la fiscalité des énergies et du signal-prix », calendrier de sortie des fossiles, 30 % du parc automobile a plus de 15 ans en 2025 (données SDES).",
+    "date_consultation": "2026-12-17"
+  },
+  {
+    "id": "ene_cae_note50_2019",
+    "organisme": "Conseil d'analyse économique (CAE)",
+    "titre": "Pour le climat : une taxe juste, pas juste une taxe — communiqué de presse de la note n° 50 (D. Bureau, F. Henriet, K. Schubert)",
+    "url": "https://cae-eco.fr/static/pdf/communique_de_presse_note050.pdf",
+    "date_publication": "2019-03-20",
+    "type": "etude",
+    "note": "« La fiscalité environnementale est pour les économistes le meilleur instrument » ; recommandation de reprendre la hausse de la contribution climat-énergie en redistribuant l'intégralité des recettes aux ménages.",
+    "date_consultation": "2026-12-17"
+  },
+  {
+    "id": "ene_cgdd_thema34_tarification",
+    "organisme": "Ministère de la Transition écologique (CGDD / SDES)",
+    "titre": "Théma Essentiel n° 34 — Une tarification des émissions de gaz à effet de serre inégale selon les secteurs",
+    "url": "https://www.ecologie.gouv.fr/sites/default/files/publications/thema_essentiel_34_tarification_emission_gaz_decembre2024_0.pdf",
+    "type": "statistique_officielle",
+    "note": "Publication datée « décembre 2024 » (jour non indiqué). p. 1 : tarification effective moyenne 91 €/tCO2eq en 2023 ; transports 180 € ; agriculture 5 €.",
+    "date_consultation": "2026-12-17"
+  },
+  {
+    "id": "ene_pe_position_co2_voitures_2026",
+    "organisme": "Parlement européen",
+    "titre": "Revised CO2 emission targets and more incentives for cleaner cars (communiqué de presse, vote en plénière du 15 décembre 2026)",
+    "url": "https://www.europarl.europa.eu/news/fr/press-room/20261210IPR49328/revised-co2-emission-targets-and-more-incentives-for-cleaner-cars",
+    "date_publication": "2026-12-15",
+    "type": "organisation_internationale",
+    "note": "Position du Parlement : objectif 2035 ramené de 100 % à 95 % pour les voitures neuves, dont jusqu'à 7,5 % compensables par des crédits « acier bas carbone » produit dans l'UE ; ouverture des négociations avec les États membres.",
+    "date_consultation": "2026-12-17"
+  },
+  {
+    "id": "ene_pe_envi_co2_voitures_2026",
+    "organisme": "Parlement européen",
+    "titre": "CO2 emissions: adjusted targets, more incentives for clean vehicles (communiqué de la commission ENVI)",
+    "url": "https://www.europarl.europa.eu/news/en/press-room/20261103IPR48613",
+    "date_publication": "2026-11-04",
+    "type": "organisation_internationale",
+    "note": "« In December 2025, the Commission presented a proposal for a regulation » ; objectif actuel de 100 % pour 2035.",
+    "date_consultation": "2026-12-17"
+  },
+  {
+    "id": "ene_cre_minoration_2026",
+    "organisme": "Commission de régulation de l'énergie (CRE)",
+    "titre": "Délibération n° 2026-52 du 26 février 2026 portant proposition de tarif unitaire de la minoration du versement nucléaire universel pour la période d'application 2026",
+    "url": "https://www.cre.fr/fileadmin/Documents/Deliberations/2026/260226_2026-52_Tarif_unitaire_minoration_du_vnu_2026.pdf",
+    "date_publication": "2026-02-26",
+    "type": "rapport_institutionnel",
+    "note": "p. 2 : arrêté du 11 février 2026 fixant le tarif de taxation à 78 €/MWh et celui d'écrêtement à 110 €/MWh ; revenus nucléaires estimés pour 2026 : 66,08 €/MWh ; recettes de la taxe estimées nulles ; tarif unitaire de minoration proposé nul pour 2026.",
+    "date_consultation": "2026-12-17"
+  },
+  {
+    "id": "ene_cre_minoration_2027",
+    "organisme": "Commission de régulation de l'énergie (CRE)",
+    "titre": "Délibération n° 2026-224 du 19 novembre 2026 portant proposition de tarif unitaire de la minoration du versement nucléaire universel pour la période d'application 2027",
+    "url": "https://www.cre.fr/fileadmin/Documents/Deliberations/2026/261119_2026-224_Proposition_TU_2027.pdf",
+    "date_publication": "2026-11-19",
+    "type": "rapport_institutionnel",
+    "note": "Revenus nucléaires 2027 estimés à 65,63 €/MWh (64,74 €/MWh avec prudence), sous les seuils de 78 et 110 €/MWh : tarif unitaire de minoration proposé nul pour 2027.",
+    "date_consultation": "2026-12-17"
+  }
+]

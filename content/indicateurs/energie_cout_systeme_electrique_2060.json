@@ -1,0 +1,37 @@
+{
+  "id": "energie_cout_systeme_electrique_2060",
+  "titre": "Coût complet annualisé du système électrique en 2060 selon les scénarios de RTE (étude de 2021)",
+  "unite": "Md€/an",
+  "serie": [
+    {
+      "periode": "M0 (100 % renouvelable en 2050)",
+      "valeur": 77
+    },
+    {
+      "periode": "M1 (renouvelable, sans nouveau nucléaire)",
+      "valeur": 80
+    },
+    {
+      "periode": "M23 (renouvelable, grands parcs, sans nouveau nucléaire)",
+      "valeur": 71
+    },
+    {
+      "periode": "N1 (nouveau nucléaire)",
+      "valeur": 66
+    },
+    {
+      "periode": "N2 (nouveau nucléaire)",
+      "valeur": 61
+    },
+    {
+      "periode": "N03 (nouveau nucléaire, le plus élevé)",
+      "valeur": 59
+    }
+  ],
+  "source_ids": [
+    "ene_rte_fe2050"
+  ],
+  "nature": "projection",
+  "hypotheses": "Projection RTE publiée en octobre 2021 (« Futurs énergétiques 2050 »), trajectoire de consommation de référence, cas central de coûts des technologies et de financement. RTE souligne que « les incertitudes sur les coûts à cette échéance sont majeures » et qu'un coût du capital supérieur de trois points pour le nucléaire rendrait un scénario avec nouveaux réacteurs équivalent au meilleur scénario 100 % renouvelable (M23). Étude antérieure à la hausse des devis EPR2 (2023-2025) ; RTE en prépare une actualisation, non lue ici.",
+  "note_methodo": "Valeurs lues sur le graphique « Coûts complets annualisés des scénarios à l'horizon 2060 » (enseignement n° 6, p. 31 du PDF), où RTE les donne arrondies avec le signe « ~ ». Coût complet = production, réseaux de transport et de distribution, flexibilités (stockage, hydrogène, pilotage de la demande), nucléaire y compris aval du cycle et démantèlement, net des recettes d'exportation. Les scénarios M n'ont aucun nouveau réacteur ; les scénarios N en construisent."
+}

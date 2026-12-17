@@ -1,0 +1,130 @@
+[
+  {
+    "id": "pos_iprod_an_scrutin_5065",
+    "organisme": "Assemblée nationale",
+    "titre": "Analyse du scrutin n° 5065 — article 11 du projet de loi de finances pour 2026 (nouvelle lecture), deuxième séance du jeudi 15 janvier 2026",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/5065",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-01-15",
+    "type": "vote_parlementaire",
+    "note": "Lu le 2026-12-17. 105 votants, 79 pour, 26 contre : article adopté. Votes des groupes : RN pour 44 ; EPR pour 20 ; LFI-NFP contre 11 ; SOC pour 1, contre 9 ; DR pour 7 ; ECOS contre 4 ; DEM pour 4, contre 1 ; HOR pour 2 ; GDR contre 1 ; UDR pour 1 ; LIOT aucun votant. Le contenu de l'article (CVAE) est donné par le compte rendu de la séance (pos_iprod_an_cr_15012026)."
+  },
+  {
+    "id": "pos_iprod_an_cr_15012026",
+    "organisme": "Assemblée nationale",
+    "titre": "Compte rendu intégral — deuxième séance du jeudi 15 janvier 2026 (projet de loi de finances pour 2026, nouvelle lecture)",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2026O1N116",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-01-15",
+    "type": "vote_parlementaire",
+    "note": "Débat sur l'article 11 avant le scrutin n° 5065. Une oratrice : « L'article 11 a trait à la cotisation sur la valeur ajoutée des entreprises (CVAE) » ; elle indique que le gouvernement ramène l'échéance de suppression « à 2028 ». Les amendements de suppression de l'article (n° 923, 1202, 3082) sont rejetés ; le rapporteur général décrit l'adoption de l'article comme le choix « d'appliquer la trajectoire » de suppression de la CVAE."
+  },
+  {
+    "id": "pos_iprod_an_scrutin_9473",
+    "organisme": "Assemblée nationale",
+    "titre": "Analyse du scrutin n° 9473 — amendement n° 3416 de M. Juvin après l'article 15 du projet de loi de finances pour 2027 (première lecture), première séance du lundi 2 novembre 2026",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/9473",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-11-02",
+    "type": "vote_parlementaire",
+    "note": "Lu le 2026-12-17. 55 votants, 23 pour, 32 contre : amendement rejeté. Votes des groupes : RN pour 16 ; EPR pour 1, contre 5 ; LFI-NFP contre 12 ; SOC contre 5 ; DR pour 4 ; ECOS contre 5 ; DEM contre 1 ; HOR pour 2 ; GDR contre 4 ; UDR et LIOT aucun votant. L'amendement (https://www.assemblee-nationale.fr/dyn/17/amendements/3210A/AN/3416, lu le 2026-12-17) abaisse les taux de la CVAE ; son exposé sommaire parle d'« une baisse modeste des taux de la cotisation sur la valeur ajoutée des entreprises (CVAE), pour 150 millions d'euros »."
+  },
+  {
+    "id": "pos_iprod_an_amdt_672_plf2027",
+    "organisme": "Assemblée nationale",
+    "titre": "Amendement n° 672 de M. Jean-Philippe Tanguy (groupe Rassemblement National) après l'article 15 du projet de loi de finances pour 2027",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/3210A/AN/672",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-11-02",
+    "type": "declaration",
+    "note": "Amendement déposé par un député du groupe, défendu en séance et rejeté le lundi 2 novembre 2026 (date retenue ; la date de dépôt n'a pas été lue). Dispositif : « la cotisation sur la valeur ajoutée des entreprises est supprimée à compter du 1er janvier 2027 ». Exposé sommaire : « La suppression de la cotisation sur la valeur ajoutée des entreprises (CVAE) constitue un choix stratégique du Rassemblement National »."
+  },
+  {
+    "id": "pos_iprod_an_cf1438_plf2027",
+    "organisme": "Assemblée nationale",
+    "titre": "Amendement n° CF1438 de M. Éric Ciotti et des députés du groupe UDR (commission des finances), projet de loi de finances pour 2027",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/3210A/CION_FIN/CF1438",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-10-09",
+    "type": "declaration",
+    "note": "Amendement « proposé par le groupe UDR », rejeté en commission le vendredi 9 octobre 2026 (date retenue ; la date de dépôt n'a pas été lue). Il divise par deux le taux de la taxe sur les salaires ; l'exposé sommaire présente cette taxe comme un impôt de production et conclut : « Leur réduction progressive est donc une nécessité économique et stratégique »."
+  },
+  {
+    "id": "pos_iprod_an_amdt_3317_plf2024",
+    "organisme": "Assemblée nationale",
+    "titre": "Amendement n° 3317 de M. Jean-Marc Tellier et des députés du groupe GDR, dont M. Fabien Roussel, après l'article 27 du projet de loi de finances pour 2024",
+    "url": "https://www.assemblee-nationale.fr/dyn/16/amendements/1680A/AN/3317",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2023-10-13",
+    "type": "declaration",
+    "note": "XVIe législature. Page lue le 2026-12-17 : « Déposé le vendredi 13 octobre 2023 » ; Fabien Roussel figure parmi les cosignataires. Exposé sommaire : « Cet amendement vise à supprimer la suppression de la seconde moitié de la CVAE ainsi qu'à revenir sur la baisse opérée en 2020 » ; « Cet amendement propose donc de maintenir dans son intégralité la CVAE »."
+  },
+  {
+    "id": "pos_iprod_lfi_programme_economie_ch2",
+    "organisme": "La France insoumise",
+    "titre": "L'Avenir en commun (programme 2027) — partie « Une économie au service des besoins », chapitre 2",
+    "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-11-06",
+    "type": "programme",
+    "note": "Mesure lue : « Rendre l'impôt plus juste en remplaçant la cotisation sur la valeur ajoutée des entreprises (CVAE) par un nouvel impôt sur les entreprises, dont la progressivité sera fonction du chiffre d'affaires et de l'empreinte écologique globale, pour financer l'action des éco-régions ». Date de publication : sortie du programme le 6 novembre 2026 (reg_lfi_annonce_avenir_en_commun_2027)."
+  },
+  {
+    "id": "pos_iprod_attal_loi_stabilite",
+    "organisme": "Gabriel Attal (site de campagne)",
+    "titre": "Mesure « Une loi de paix fiscale et normative sur 5 ans »",
+    "url": "https://attalpresident.fr/programme/mesures/loi-de-stabilite-fiscale",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-08-27",
+    "type": "programme",
+    "note": "Page datée du 27 août 2026. Texte lu : « Il veut mener enfin à terme la suppression de la CVAE, un impôt de production qui pénalise les entreprises françaises face à leurs concurrentes allemandes » ; « La CVAE, impôt qui pèse sur la production et nous désavantage, disparaît. » La mesure « Aucune hausse d'impôts pendant 5 ans » (https://attalpresident.fr/programme/mesures/aucune-hausse-impots, datée du 3 juillet 2026, lue le 2026-12-17) ajoute : « poursuivre la baisse des impôts de production »."
+  },
+  {
+    "id": "pos_iprod_philippe_entreprises",
+    "organisme": "Édouard Philippe (site de campagne)",
+    "titre": "Le programme — Entreprises et industrie",
+    "url": "https://www.edouardphilippe.fr/programme/entreprises",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-11-18",
+    "type": "programme",
+    "note": "La page indique « Dernière mise à jour le 18 novembre 2026 ». Proposition phare lue : « Un pacte fiscal massif : 50 milliards d'euros d'impôts de production en moins contre 50 milliards d'euros d'aides en moins. »"
+  },
+  {
+    "id": "pos_iprod_retailleau_industrie",
+    "organisme": "Bruno Retailleau (site de campagne)",
+    "titre": "Projet — thème « Industrie et entreprises » (FAQ, question 4)",
+    "url": "https://www.avecretailleau.fr/projet/theme/industrie-entreprises",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-09-11",
+    "type": "programme",
+    "note": "Aucune date n'est affichée sur la page ; la date retenue est celle de dernière modification inscrite dans les métadonnées de la page (dateModified 2026-09-11). Texte lu : « j'engage plus de 25 milliards d'euros d'allègements sur le coût du travail et près de 15 milliards sur la fiscalité de production, en supprimant la C3S, la CVAE, en refondant le forfait social et en exonérant la part industrielle de la CFE »."
+  },
+  {
+    "id": "pos_iprod_lisnard_ambition",
+    "organisme": "Nouvelle Énergie (mouvement de David Lisnard)",
+    "titre": "Notre programme — Réussir une nouvelle ambition française",
+    "url": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
+    "date_consultation": "2026-12-17",
+    "type": "programme",
+    "note": "Aucune date n'est affichée sur la page ; le plan du site (https://www.unenouvelleenergie.fr/pages-sitemap.xml) donne une dernière modification au 2026-12-01, date retenue. Texte lu : « La baisse de la fiscalité de production doit être intensifiée » ; « L'allègement de la fiscalité des entreprises doit se poursuivre par la diminution des impôts de production à travers la suppression de plusieurs contributions (C3S, CVAE…) ». Le même paragraphe mentionne « la baisse de 10 milliards déjà prévue par le gouvernement », sans préciser de quelle baisse il s'agit : la date de rédaction du texte n'est pas connue."
+  },
+  {
+    "id": "pos_iprod_villepin_chapitre23",
+    "organisme": "La France humaniste (mouvement de Dominique de Villepin)",
+    "titre": "Réussir à nouveau — chapitre 23 « Rouvrons les sources de l'abondance », proposition 237",
+    "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-23.html",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-11-20",
+    "type": "programme",
+    "note": "Proposition 237 lue : « Supprimer les impôts de production dans le cadre de la simplification fiscale pour recréer les conditions fiscales d'une économie productive et les intégrer dans l'impôt sur les sociétés. » Date de publication du programme : 20 novembre 2026, lue dans pos_iprod_presse_lcp_villepin (la page du programme n'affiche pas de date)."
+  },
+  {
+    "id": "pos_iprod_zemmour_programme_2022",
+    "organisme": "Éric Zemmour (programme présidentiel 2022, copie archivée)",
+    "titre": "Économie : le programme d'Éric Zemmour (2022) — copie Internet Archive du 17 mars 2022",
+    "url": "https://web.archive.org/web/20220317170842/https://programme.zemmour2022.fr/economie",
+    "date_consultation": "2026-12-17",
+    "type": "programme",
+    "note": "Le contenu de la page archivée est sous forme d'images (« Télécharger le visuel ») : le texte des mesures n'a pas pu être lu. Le comparateur de l'Institut Montaigne (https://www.institutmontaigne.org/presidentielle-2022/eric-zemmour/baisser-les-impots-de-production-de-30-milliards-deuros-supplementaires/, consulté le 2026-12-17) attribue à ce programme la mesure « Réduire les impôts de production de 30 milliards d'euros supplémentaires » : piste non vérifiée sur la source primaire. Les priorités 2027 (reg_prog_zemmour_2027) ne traitent pas des impôts de production."
+  }
+]

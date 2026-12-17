@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import type { Question, ValeurPosition } from '../content/schemas'
 import { classer, computeScores, premierExAequo } from './score'
+import { accord, ECHELLES } from './util'
 import type { Reponse, ResultatCandidat } from './types'
 
 // ---------------------------------------------------------------------------------------------
@@ -171,6 +172,67 @@ describe('computeScores — accord sur toute l’échelle', () => {
         expect(r.score).toBe(1 - Math.abs(pj - pc) / 4)
         expect(r.nb_accord).toBe(Math.abs(pj - pc) <= 1 ? 1 : 0)
       }
+    }
+  })
+})
+
+describe('échelles d’accord — tables complètes 5×5', () => {
+  const valeurs: ValeurPosition[] = [-2, -1, 0, 1, 2]
+  // Lignes : joueur -2..+2 ; colonnes : candidat -2..+2. Valeurs exactes en fractions.
+  const LINEAIRE = [
+    [4, 3, 2, 1, 0],
+    [3, 4, 3, 2, 1],
+    [2, 3, 4, 3, 2],
+    [1, 2, 3, 4, 3],
+    [0, 1, 2, 3, 4],
+  ].map((l) => l.map((n) => n / 4))
+  // camp : -2,-1,0,+1,+2 -> -3,-2,0,+2,+3 ; accord = 1 - |vj - vc| / 6
+  const CAMP = [
+    [6, 5, 3, 1, 0],
+    [5, 6, 4, 2, 1],
+    [3, 4, 6, 4, 3],
+    [1, 2, 4, 6, 5],
+    [0, 1, 3, 5, 6],
+  ].map((l) => l.map((n) => n / 6))
+
+  it.each([
+    ['lineaire', LINEAIRE],
+    ['camp', CAMP],
+  ] as const)('échelle %s : accord(pj, pc) et score computeScores', (echelle, table) => {
+    valeurs.forEach((pj, i) =>
+      valeurs.forEach((pc, j) => {
+        expect(accord(pj, pc, echelle), `${pj}/${pc}`).toBeCloseTo(table[i][j], 12)
+        const r = computeScores([question('q', 't', [{ c: 'x', v: pc }])], [rep('q', pj, 1)], {}, ['x'], { echelle })[0]
+        expect(r.score, `${pj}/${pc}`).toBeCloseTo(table[i][j], 12)
+        // « en accord » = écart de 0 ou 1 cran, quelle que soit l'échelle
+        expect(r.nb_accord).toBe(Math.abs(pj - pc) <= 1 ? 1 : 0)
+      }),
+    )
+  })
+
+  it('échelle camp : valeurs de référence', () => {
+    expect(accord(2, 1, 'camp')).toBeCloseTo(5 / 6, 12)
+    expect(accord(1, 0, 'camp')).toBeCloseTo(2 / 3, 12)
+    expect(accord(1, -1, 'camp')).toBeCloseTo(1 / 3, 12)
+    expect(accord(2, -1, 'camp')).toBeCloseTo(1 / 6, 12)
+    expect(accord(2, 0, 'camp')).toBeCloseTo(1 / 2, 12)
+  })
+
+  it('échelle linéaire par défaut ; +1/-1 et +2/0 y sont à égalité (0,5)', () => {
+    expect(accord(1, -1)).toBe(0.5)
+    expect(accord(2, 0)).toBe(0.5)
+    const sansOpt = computeScores([question('q', 't', [{ c: 'x', v: -1 }])], [rep('q', 1, 1)], {}, ['x'])[0]
+    expect(sansOpt.score).toBe(0.5)
+  })
+
+  it('tables symétriques, 1 sur la diagonale, 0 aux extrêmes opposés', () => {
+    for (const e of ['lineaire', 'camp'] as const) {
+      expect(ECHELLES[e].valeurs[2] - ECHELLES[e].valeurs[-2]).toBe(ECHELLES[e].ecart_max)
+      for (const a of valeurs) {
+        expect(accord(a, a, e)).toBe(1)
+        for (const b of valeurs) expect(accord(a, b, e)).toBe(accord(b, a, e))
+      }
+      expect(accord(-2, 2, e)).toBe(0)
     }
   })
 })

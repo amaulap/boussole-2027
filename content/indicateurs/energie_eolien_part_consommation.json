@@ -1,0 +1,26 @@
+{
+  "id": "energie_eolien_part_consommation",
+  "titre": "Part de la consommation d'électricité couverte par la production éolienne (terrestre et en mer)",
+  "unite": "% de la consommation",
+  "serie": [
+    {
+      "periode": "2022",
+      "valeur": 8.3
+    },
+    {
+      "periode": "2024",
+      "valeur": 10.5
+    },
+    {
+      "periode": "2025",
+      "valeur": 10.9
+    }
+  ],
+  "source_ids": [
+    "ene_sdes_eolien_t4_2022",
+    "ene_sdes_eolien_t4_2024",
+    "ene_sdes_eolien_t4_2025"
+  ],
+  "nature": "fait",
+  "note_methodo": "Production éolienne annuelle (terrestre et en mer) rapportée à la consommation électrique française, telle qu'indiquée dans les tableaux de bord éolien du SDES du 4e trimestre (2025 : 10,9 %, soit +0,3 point par rapport à 2024). Le tableau de bord du 4e trimestre 2023 ne donnait pas cette part : 2023 absent. Périmètre (métropole ou France entière) non précisé par la source."
+}

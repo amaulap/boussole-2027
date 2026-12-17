@@ -1,9 +1,12 @@
 // @vitest-environment jsdom
-import { afterEach, beforeEach, describe, expect, it } from 'vitest'
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { cleanup, fireEvent, render, screen } from '@testing-library/react'
 import { content } from '../content/load'
 import { store } from '../state/store'
 import Journal from './Journal'
+
+// Contenu FACTICE des fixtures (jamais le vrai dossier /content).
+vi.mock('../content/load', () => import('../test/contenuFactice'))
 
 beforeEach(() => store.toutEffacer())
 afterEach(() => {

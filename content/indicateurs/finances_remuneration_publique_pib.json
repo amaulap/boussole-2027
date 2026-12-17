@@ -1,0 +1,78 @@
+{
+  "id": "finances_remuneration_publique_pib",
+  "titre": "Rémunération des salariés des administrations publiques",
+  "unite": "% du PIB",
+  "serie": [
+    {
+      "periode": "2019",
+      "valeur": 12.4
+    },
+    {
+      "periode": "2020",
+      "valeur": 13.3
+    },
+    {
+      "periode": "2021",
+      "valeur": 12.6
+    },
+    {
+      "periode": "2022",
+      "valeur": 12.5
+    },
+    {
+      "periode": "2023",
+      "valeur": 12.2
+    },
+    {
+      "periode": "2024",
+      "valeur": 12.4
+    },
+    {
+      "periode": "2025",
+      "valeur": 12.4
+    }
+  ],
+  "source_ids": [
+    "fin_eurostat_remuneration_salaries"
+  ],
+  "nature": "fait",
+  "note_methodo": "Rémunérations versées par l'ensemble des administrations publiques (salaires et cotisations sociales employeurs, catégorie D1 des comptes nationaux), rapportées au PIB. Ce ratio dépend du nombre d'agents, de leur rémunération et de ce que chaque pays produit en régie publique ou délègue au privé (par exemple une partie des soins). Source : Eurostat, gov_10a_main, indicateur D1PAY, mise à jour du 21 octobre 2026. En montant, l'Insee évalue ces rémunérations à 370,0 Md€ en 2025 (Insee Première n° 2106, figure 4).",
+  "comparaisons_ue": [
+    {
+      "pays": "DE",
+      "valeur": 8.5,
+      "periode": "2025",
+      "source_id": "fin_eurostat_remuneration_salaries"
+    },
+    {
+      "pays": "IT",
+      "valeur": 9.0,
+      "periode": "2025",
+      "source_id": "fin_eurostat_remuneration_salaries"
+    },
+    {
+      "pays": "ES",
+      "valeur": 10.7,
+      "periode": "2025",
+      "source_id": "fin_eurostat_remuneration_salaries"
+    },
+    {
+      "pays": "NL",
+      "valeur": 8.9,
+      "periode": "2025",
+      "source_id": "fin_eurostat_remuneration_salaries"
+    },
+    {
+      "pays": "SE",
+      "valeur": 12.3,
+      "periode": "2025",
+      "source_id": "fin_eurostat_remuneration_salaries"
+    },
+    {
+      "pays": "UE27",
+      "valeur": 10.3,
+      "periode": "2025",
+      "source_id": "fin_eurostat_remuneration_salaries"
+    }
+  ]
+}

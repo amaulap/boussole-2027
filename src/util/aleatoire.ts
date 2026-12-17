@@ -7,7 +7,7 @@
  */
 
 /** Générateur pseudo-aléatoire mulberry32 (déterministe, suffisant pour un ordre d'affichage). */
-function mulberry32(graine: number): () => number {
+export function mulberry32(graine: number): () => number {
   let a = graine >>> 0
   return () => {
     a = (a + 0x6d2b79f5) >>> 0

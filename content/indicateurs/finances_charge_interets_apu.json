@@ -1,0 +1,45 @@
+{
+  "id": "finances_charge_interets_apu",
+  "titre": "Charge d'intérêts de la dette des administrations publiques (constat puis prévision du Gouvernement)",
+  "unite": "Md€",
+  "serie": [
+    {
+      "periode": "2023",
+      "valeur": 53.4
+    },
+    {
+      "periode": "2024",
+      "valeur": 60.1
+    },
+    {
+      "periode": "2025",
+      "valeur": 65.7
+    },
+    {
+      "periode": "2026",
+      "valeur": 79.2
+    },
+    {
+      "periode": "2027",
+      "valeur": 91.2
+    },
+    {
+      "periode": "2028",
+      "valeur": 103.7
+    },
+    {
+      "periode": "2029",
+      "valeur": 114.8
+    },
+    {
+      "periode": "2030",
+      "valeur": 125.8
+    }
+  ],
+  "source_ids": [
+    "fin_an_rapport_general_plf2027_t1"
+  ],
+  "nature": "projection",
+  "hypotheses": "Valeurs 2023-2025 constatées ; 2026 à 2030 : prévisions du Gouvernement selon les hypothèses du projet de loi de finances pour 2027 (taux d'intérêt, inflation, croissance et trajectoire de déficit du Gouvernement), tirées du rapport sur la dette des administrations publiques annexé au PLF 2027 et reprises par la commission des finances de l'Assemblée. Le PLF 2027 n'était pas définitivement adopté au 17 décembre 2026.",
+  "note_methodo": "Comptabilité nationale, ensemble des administrations publiques. Source : rapport général de la commission des finances de l'Assemblée sur le PLF 2027, tome I, tableau « Évolution de la charge de la dette des administrations publiques en comptabilité nationale selon les hypothèses du projet de loi de finances pour 2027 », qui donne aussi ces montants en points de PIB : 1,9 (2023), 2,0 (2024), 2,2 (2025), 2,6 (2026), 2,9 (2027), 3,2 (2028), 3,5 (2029), 3,7 (2030). L'Insee (Insee Première n° 2106, figure 4) publie pour 2025 une charge d'intérêts de 64,7 Md€, hors correction des services d'intermédiation financière (Sifim) : l'écart de périmètre explique la différence avec 65,7 Md€."
+}

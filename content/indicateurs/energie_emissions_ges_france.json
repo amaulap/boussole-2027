@@ -1,0 +1,24 @@
+{
+  "id": "energie_emissions_ges_france",
+  "titre": "Émissions de gaz à effet de serre de la France (hors puits de carbone)",
+  "unite": "MtCO₂e",
+  "serie": [
+    {
+      "periode": "2023",
+      "valeur": 378.2
+    },
+    {
+      "periode": "2024",
+      "valeur": 367.0
+    },
+    {
+      "periode": "2025",
+      "valeur": 359.4
+    }
+  ],
+  "source_ids": [
+    "ene_ministere_secten_2026"
+  ],
+  "nature": "fait",
+  "note_methodo": "Inventaire national du Citepa au format SECTEN, édition 2026 (fiche du ministère, p. 1-2), émissions territoriales hors utilisation des terres et forêts (UTCATF). 2025 = estimation provisoire (« proxy ») ; 2023 et 2024 consolidées. Objectif 2030 (-50 % par rapport à 1990) : 273,5 MtCO₂e, ce qui suppose une baisse d'environ 5 % par an selon la même source. N'inclut pas les émissions importées."
+}

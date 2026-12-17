@@ -1,0 +1,131 @@
+[
+  {
+    "id": "pos_fdp_horizons_discours_5_juillet_2026",
+    "organisme": "Horizons",
+    "titre": "Discours d'Édouard Philippe lors de son grand meeting à l'Adidas Arena — 5 juillet 2026",
+    "url": "https://horizonsleparti.fr/discours-dedouard-philippe-lors-de-son-grand-meeting-a-ladidas-arena-5-juillet-2026/",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-07-05",
+    "type": "declaration",
+    "note": "Discours publié sur le site du parti Horizons, dont Édouard Philippe est le président (voir pos_fdp_horizons_organisation). On y lit : « Remettre la France sur la bonne voie, c’est aussi rétablir les comptes. […] Nous sommes tout à fait capables de le faire aussi, en baissant la dépense plutôt qu’en augmentant les impôts. » Date du discours lue dans le titre de la page."
+  },
+  {
+    "id": "pos_fdp_horizons_organisation",
+    "organisme": "Horizons",
+    "titre": "Organisation du parti Horizons",
+    "url": "https://horizonsleparti.fr/organisation/",
+    "date_consultation": "2026-12-17",
+    "type": "declaration",
+    "note": "[Question dépense publique] Page institutionnelle du parti : elle présente Édouard Philippe comme « Président » d'Horizons. Sert à rattacher au parti la déclaration pos_fdp_horizons_discours_5_juillet_2026. [Question effectifs] Page du parti qui présente Édouard Philippe comme « Président » d'Horizons. Sert uniquement de piste (position du parti à vérifier) : le parti n'a pas publié de position propre sur les effectifs ; celle de son président figure dans son programme de candidat (pos_effp_philippe_finances_publiques). (Source fusionnée lors de la consolidation du thème : mêmes URL, ids pos_effp_horizons_organisation retirés.)"
+  },
+  {
+    "id": "pos_fdp_retailleau_trajectoire",
+    "organisme": "Campagne Bruno Retailleau 2027 (Les Républicains)",
+    "titre": "Mesure 115 — La trajectoire financière du projet : 197 Md€, dont 146 Md€ pour réduire le déficit",
+    "url": "https://www.avecretailleau.fr/projet/mesure/la-trajectoire-financiere-du-projet-197-md-dont-146-md-pour",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-10-15",
+    "type": "programme",
+    "note": "La page indique « Mis à jour le 15 octobre 2026 ». Engagement lu : « 197 Md€ d'économies en 2032, dont 146 Md€ pour le déficit et 51 Md€ rendus, pour un déficit sous 3 % en 2031 et 2,2 % en 2032, excédent primaire dès 2030 »."
+  },
+  {
+    "id": "pos_fdp_retailleau_faire_moins",
+    "organisme": "Campagne Bruno Retailleau 2027 (Les Républicains)",
+    "titre": "Mesure 118 — Faire moins : périmètre revu, politiques au tamis, dispositifs supprimés – 32 Md€",
+    "url": "https://www.avecretailleau.fr/projet/mesure/faire-moins-perimetre-revu-politiques-au-tamis-dispositifs",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-11-12",
+    "type": "programme",
+    "note": "La page indique « Mis à jour le 12 novembre 2026 ». Contexte affiché : « Un État qui veut s'occuper de tout finit par ne plus honorer ses missions essentielles ». Codage +2 : programme d'économies chiffré (197 Md€) et réduction explicite du périmètre de l'État ; le candidat, président des Républicains, écrit aussi que l'État « dévore plus de la moitié de la richesse produite » (voir pos_fdp_lr_retailleau_interview_aout_2026)."
+  },
+  {
+    "id": "pos_fdp_lr_retailleau_interview_aout_2026",
+    "organisme": "Les Républicains",
+    "titre": "Bruno Retailleau : « Je serai le président qui baissera les impôts de succession »",
+    "url": "https://republicains.fr/actualites/2026/08/26/je-serai-le-president-qui-baissera-les-impots-de-succession/",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-08-26",
+    "type": "declaration",
+    "note": "Entretien (paru dans L'Opinion) republié sur le site du parti, où Bruno Retailleau est présenté comme « Président des Républicains ». On y lit : « l’Etat vorace qui dévore plus de la moitié de la richesse produite. C’est tout cela que je veux changer » et « L’Etat n’est pas pauvre parce qu’il taxe trop peu – il est pauvre parce qu’il dépense trop »."
+  },
+  {
+    "id": "pos_fdp_lfi_comptes_publics_2027",
+    "organisme": "La France insoumise / campagne Mélenchon 2027",
+    "titre": "Comment nous allons remettre de l'ordre dans les comptes publics (PDF, 24 pages)",
+    "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-10-14",
+    "type": "programme",
+    "note": "Document présentant « les grandes orientations budgétaires que la France insoumise propose pour l’année 2027 » (il précise ne pas être un chiffrage complet de L'Avenir en commun). Bilan lu p. 14 : « 106,4 milliards d’euros de recettes », « 81,7 milliards de dépenses », « 24,7 milliards de réduction du déficit ». Chapitre 4 : « La stratégie des coupes budgétaires est une impasse ». Date de publication : date de création du PDF (14 octobre 2026), non imprimée sur le document."
+  },
+  {
+    "id": "pos_fdp_coalition_lfi_ecologistes",
+    "organisme": "La France insoumise et Les Écologistes",
+    "titre": "Élections présidentielle et législatives de 2027 : protocole d'accord et accord de coalition entre La France insoumise et Les Écologistes",
+    "url": "https://melenchon2027.fr/programme/les-accords-de-coalition/",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-12-01",
+    "type": "declaration",
+    "note": "Texte publié le 1er décembre 2026 (métadonnées de la page) ; approuvé par 67 % des adhérents des Écologistes le 13 décembre 2026 (reg_presse_lcp_ecologistes_lfi). Partie 4 « Renforcer les services publics » : « La France a besoin de renforcer considérablement ses services publics » et « la politique des coupes budgétaires dans les services publics est devenue insupportable ». Codage -1 (et non -2) pour Les Écologistes : l'opposition explicite vise les coupes dans les services publics, le texte ne se prononce pas sur le niveau global de la dépense."
+  },
+  {
+    "id": "pos_fdp_presse_moneyvox_contre_budget_ps",
+    "organisme": "MoneyVox (avec AFP)",
+    "titre": "Budget 2027 : les socialistes présentent leur contre-projet et entretiennent le flou sur la censure",
+    "url": "https://www.moneyvox.fr/impot/actualites/110407/budget-2027-les-socialistes-presentent-leur-contre-projet-et-entretiennent-le-flou-sur-la-censure",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-09-16",
+    "type": "presse",
+    "note": "L'article rapporte que le contre-budget 2027 des députés socialistes prévoit « 22 mds d'euros supplémentaires » de dépenses, « 39,5 milliards d'euros de recettes fiscales nouvelles » et 17,5 Md€ « grâce à des mesures d'économies et de lutte contre la fraude ». Le document du PS lui-même n'a pas été trouvé : piste seulement (a_verifier)."
+  },
+  {
+    "id": "pos_fdp_an_qag_1023_ciotti",
+    "organisme": "Assemblée nationale",
+    "titre": "Question au Gouvernement n° 1023 (M. Éric Ciotti, UDR) — Projet de loi de finances pour 2026",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QG1023",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2025-11-26",
+    "type": "declaration",
+    "note": "Lu dans la version PDF (https://questions.assemblee-nationale.fr/dyn/17/questions/QANR5L17QG1023.pdf), JO du 26 novembre 2025. C'est le Premier ministre qui résume une lettre de l'UDR annonçant un « contre-budget » d'économies (19,5 Md€ sur l'immigration, 35,5 Md€ sur la politique sociale…) et une « ligne rouge » : « Aucune augmentation des prélèvements obligatoires » ; Éric Ciotti répond « Eh oui ! ». Source indirecte, ancienne et portant sur le budget 2026 : piste seulement (a_verifier)."
+  },
+  {
+    "id": "pos_fdp_branco_la_voie_pdf",
+    "organisme": "Les Ruches",
+    "titre": "La Voie — Pour sauver le peuple français (programme, édition 2026-2027, PDF de 59 pages)",
+    "url": "https://ruches.org/projet-1784217879253.pdf",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-05-27",
+    "type": "programme",
+    "note": "[Question dépense publique] PDF lié depuis https://ruches.org/le-projet. Date de publication : date de création du PDF (27 mai 2026), le document n'imprime que « Édition 2026-2027 ». Parmi les priorités (rubrique « Libérer ») : « Baisse des prélèvements obligatoires et des dépenses publiques ». [Question déficit] PDF lié depuis reg_prog_branco_2027, lu le 2026-12-17. Rubrique « Fiscalité et prélèvements » : « Réduction de la charge fiscale sur les foyers par une maîtrise de la politique budgétaire et un objectif d'excédent » ; aucune échéance ni chiffre de déficit. Date de création du fichier (métadonnées) : 27 mai 2026. (Source fusionnée lors de la consolidation du thème : mêmes URL, ids pos_def3_branco_projet_pdf retirés.)"
+  },
+  {
+    "id": "pos_fdp_philippot_projet_pdf",
+    "organisme": "Les Patriotes (mouvement de Florian Philippot)",
+    "titre": "Grandes orientations pour un projet patriote — Projet pour la France 2026 v2 (PDF, 19 pages)",
+    "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-09-24",
+    "type": "programme",
+    "note": "[Question dépense publique] PDF lié depuis https://les-patriotes.fr/projetpourlafrance/ ; date de création du PDF : 3 septembre 2026 (le document imprime « Édition 2026-2027 »). Section « Redresser les finances publiques » : « la solution devra d’abord venir d’une réduction du train de vie de l’Etat » ; tableau « Économies réalisées : TOTAL : 60 Md€ / an », à côté de « Recettes Supplémentaires : TOTAL : 74,8 Md€ / an ». Codage +1 : réduction de dépenses explicite, sans objectif de niveau global, et associée à des recettes supplémentaires. [Question déficit] PDF lu le 2026-12-17. Il demande de « Mettre un terme aux plans d'austérité » imposés « Via les fameux critères de Maastricht » et veut « Redresser les finances publiques » par la sortie de l'UE et de l'euro, sans objectif chiffré de déficit : piste, pas de position sur la mesure. (Source fusionnée lors de la consolidation du thème : mêmes URL, ids pos_def3_philippot_projet_pdf retirés.) [Thème justice — intégration 2026-12-17] PDF retéléchargé et relu le 2026-12-17 (métadonnées relues : créé le 3 septembre 2026, modifié le 24 septembre 2026 ; date de publication retenue : 24 septembre 2026, version lue, pour toutes les positions tirées de ce PDF). Rubrique « SÉCURITÉ, JUSTICE » : « Construire les dizaines de milliers de places de prison qui manquent et expulser les prisonniers étrangers » ; « Il convient donc de réinstaurer les peines planchers et de généraliser les sanctions dès la première infraction » ; « Réformer enfin la justice des mineurs. […] l’excuse de minorité ne doit s’appliquer qu’à la condition que le juge la motive spécialement. […] qui tue comme un adulte doit être jugé comme un adulte. » [Question nouveaux réacteurs] PDF lu le 2026-12-17 (métadonnées : créé le 3 septembre 2026, modifié le 24 septembre 2026), lié depuis reg_prog_philippot_2027. Passages lus : « Investir massivement dans le nucléaire et choisir notre mix énergétique » ; « Investir dans le nucléaire et l'hydroélectricité, sources d'énergie propres et stables. […] Il faut non seulement préserver cet avantage stratégique, mais aussi le renforcer par un plan d'investissement massif dans le nucléaire de nouvelle génération et les infrastructures hydroélectriques. » Codage +1 (et non +2) : le texte ne dit pas explicitement « construire de nouveaux réacteurs » ni combien. [Question éolien terrestre] PDF de 19 pages lié depuis https://les-patriotes.fr/projetpourlafrance/ (reg_prog_philippot_2027), lu le 2026-12-17 (métadonnées : créé le 3 septembre 2026, modifié le 24 septembre 2026 ; date retenue : version lue). Rubrique ÉNERGIE : « En finir avec les éoliennes sur terre et en mer. […] il n'y a aucune raison de poursuivre le développement des éoliennes en France. Il faut donc un moratoire total et définitif sur cette méthode de production d'électricité […]. Il faut engager un plan de démantèlement des éoliennes installées et de recyclage des matériaux qui en sont issus. » Codage -2. [Questions voitures 2035 et marché européen — consolidation 2026-12-17] PDF relu (créé le 3 septembre 2026, modifié le 24 septembre 2026 ; date retenue pour toutes les positions : 24 septembre 2026, version lue) : « Préserver la voiture thermique au-delà de 2035. Actuellement, l’Europe a décidé d’interdire la vente des voitures thermiques neuves à l’horizon 2035. » ; « Quitter le marché européen de l’électricité » et « En quittant le marché européen de l’électricité, la France pourra réduire le prix de l’électricité par trois ». Ids pos_eol_philippot_projet_2026, pos_pp_philippot_projet_pdf et pos_enr_philippot_projet_pdf retirés (même URL), fusionnés ici."
+  },
+  {
+    "id": "pos_fdp_dlf_economie_finances",
+    "organisme": "Debout la France",
+    "titre": "Projet — Économie et finances (dont « Nos 10 mesures pour assainir les finances publiques »)",
+    "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-12-15",
+    "type": "programme",
+    "note": "[Question dépense publique] Page modifiée le 15 décembre 2026 (métadonnées) ; elle contient « Le financement du programme présidentiel 2027 ». On y lit : « Ce déficit est le produit d’un excès de dépenses » ; « Sur les 1 700 milliards d’euros formant la dépense publique, il est possible d’économiser 40 milliards par an au terme de 5 ans » ; financement : « 140 Md€ Économies et recettes nouvelles », « 90 Md€ Dépenses nouvelles et baisses d’impôts ». Codage +1 : économies explicites sur la dépense, mais compensées en partie par des dépenses nouvelles ; aucun objectif de niveau global. [Question déficit] Page lue le 2026-12-17 : intertitre « Le déficit public retombe à 3 % dès 2030 » ; graphique « Ratio déficit public / PIB, en % : […] 2029 −3,7 %, 2030 −2,9 %, 2031 −2,2 %, 2032 −2,0 % ». La page n'est pas datée ; le livret PDF lié (https://www.debout-la-france.fr/wp-content/uploads/2026/12/Economie-et-finances-2026_12-15_-Livret.pdf) a pour date de création le 15 décembre 2026 (métadonnées du fichier). [Question impôts de production] Date de dernière modification lue dans les métadonnées de la page (2026-12-15). Parmi les « 10 mesures pour créer et relocaliser 2 millions d'emplois » : « Baisser les impôts de production » ; dans le tableau « Le financement du programme présidentiel 2027 », la ligne « Réduire les impôts de production » vaut 5 (Md€) pour chaque année de 2027-28 à 2031-32. (Source fusionnée lors de la consolidation du thème : mêmes URL, ids pos_def3_dupont_aignan_economie, pos_iprod_nda_economie_travail retirés.)"
+  },
+  {
+    "id": "pos_fdp_equinoxe_contre_budget_2027",
+    "organisme": "Parti Équinoxe",
+    "titre": "Notre contre-budget 2027",
+    "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-11-22",
+    "type": "programme",
+    "note": "Page de présentation du contre-budget (PDF : https://parti-equinoxe.fr/wp-content/uploads/2026/11/Parti-Equinoxe-Contre-budget-2027.pdf, daté « Novembre 2026 », créé le 22 novembre 2026). Chiffres clés lus : « −46 Mds d’euros de dépenses », « +59 Mds d’euros de recettes », « +25 Mds pour notre avenir », « +7 Mds pour le pouvoir d’achat » ; « Nous réduisons la dépense sans coups de rabot aveugles » ; « Dépenser mieux, pas seulement moins ». Codage +1 : baisse de dépense explicite mais partielle (réinvestissement de 32 Md€), contre-budget limité à 2027."
+  }
+]

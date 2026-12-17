@@ -1,0 +1,496 @@
+{
+  "id": "energie_eolien_terrestre",
+  "theme_id": "energie",
+  "intitule": "Faut-il poursuivre le développement de l'éolien terrestre ?",
+  "contexte": "Fin juin 2026, la France comptait 24,4 GW d'éoliennes terrestres raccordées, et l'éolien (terrestre et en mer) a couvert 10,9 % de la consommation d'électricité en 2025. La programmation de l'énergie publiée en février 2026 privilégie le renouvellement des parcs existants et plafonne jusqu'à fin 2028 le rythme de soutien public à l'éolien terrestre ; le gouvernement indique viser 40 GW en 2035. Dans le même temps, la consommation d'électricité stagne et RTE décrit un système en surcapacité à court terme.",
+  "indicateurs": [
+    "energie_eolien_terrestre_puissance",
+    "energie_eolien_part_consommation"
+  ],
+  "question_estimation": {
+    "indicateur_id": "energie_eolien_part_consommation",
+    "enonce": "Selon toi, quelle part de la consommation d'électricité en France l'éolien (terrestre et en mer) a-t-il couverte en 2025 ?",
+    "periode": "2025"
+  },
+  "arguments_pour": [
+    {
+      "texte": "Selon la CRE, les capacités renouvelables (éolien et solaire) installées entre 2020 et 2025 ont fait baisser le prix de marché de 16,1 €/MWh en 2025, soit environ 8 Md€ d'économies sur la facture annuelle des consommateurs ; dans une crise simultanée du gaz et du nucléaire, la baisse simulée atteint 27 €/MWh.",
+      "nature": "projection",
+      "source_ids": [
+        "ene_cre_economie_systeme_2026"
+      ]
+    },
+    {
+      "texte": "RTE estime que l'éolien terrestre « participe même à baisser substantiellement le coût complet de production » si l'électrification est rapide, car son profil de production suit mieux la hausse de la consommation, et qu'arrêter complètement les renouvelables écarterait toute décarbonation rapide d'ici 5 à 10 ans.",
+      "nature": "projection",
+      "source_ids": [
+        "ene_rte_bp2025"
+      ]
+    },
+    {
+      "texte": "Les renouvelables servent d'assurance en cas de panne du nucléaire, comme en 2022 où la France a importé 16,5 TWh net : dans un tel scénario, la CRE estime que les capacités ajoutées depuis 2020 éviteraient 1,7 Md€ d'importations d'électricité.",
+      "nature": "projection",
+      "source_ids": [
+        "ene_cre_economie_systeme_2026"
+      ]
+    }
+  ],
+  "arguments_contre": [
+    {
+      "texte": "À consommation égale, la CRE estime que les renouvelables ajoutées entre 2020 et 2025 ont alourdi le coût complet du système électrique de 2,7 Md€ en 2025 (48,0 Md€ contre 45,3 Md€, près de 5 %) : hors période de crise, le système actuel est « plus coûteux pour la collectivité ».",
+      "nature": "projection",
+      "source_ids": [
+        "ene_cre_economie_systeme_2026"
+      ]
+    },
+    {
+      "texte": "La consommation stagne et RTE décrit un système « surcapacitaire » d'ici 2027. Si l'électrification reste lente, la surcapacité augmenterait le coût complet par MWh d'environ 7 % d'ici 2030, et l'électricité exportée serait vendue autour de 35 à 50 €/MWh, sous les coûts de production de long terme.",
+      "nature": "projection",
+      "source_ids": [
+        "ene_rte_bp2025"
+      ]
+    },
+    {
+      "texte": "Les éoliennes terrestres transforment durablement les paysages et le cadre de vie des riverains ; leur implantation devrait dépendre d'abord de l'accord des habitants et des communes concernés plutôt que d'objectifs nationaux.",
+      "nature": "valeur",
+      "source_ids": []
+    }
+  ],
+  "consensus_experts": "partiel",
+  "consensus_note": "RTE et la CRE s'accordent sur le fait que les renouvelables, éolien terrestre compris, font baisser les prix de marché et protègent en cas de crise, et RTE juge qu'arrêter complètement leur développement empêcherait une décarbonation rapide. Les deux organismes relèvent aussi un surcoût pour le système hors crise et un risque de surcapacité si la consommation n'augmente pas : le rythme de développement fait débat, pas son principe.",
+  "consensus_source_ids": [
+    "ene_rte_bp2025",
+    "ene_cre_economie_systeme_2026"
+  ],
+  "cout_estime": null,
+  "arbitrage_avec": [
+    "energie_nouveaux_reacteurs"
+  ],
+  "positions": [
+    {
+      "candidat_id": "parti_rn",
+      "valeur": -2,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "Instaurer un moratoire de dix ans sur les nouveaux projets éoliens, sur terre comme en mer, y compris pour l'extension des parcs existants.",
+      "citation_courte": "instaurer un moratoire de dix ans sur l’installation de nouveaux projets éoliens terrestres et maritimes",
+      "source_ids": [
+        "pos_eol_an_amdt_ii3195_plf2026"
+      ],
+      "date": "2025-11-19",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_rn",
+      "valeur": -2,
+      "origine": "vote",
+      "via_parti": false,
+      "proposition_anonymisee": "A voté pour un amendement qui mettait fin définitivement à l'autorisation de tout nouveau projet éolien, terrestre ou en mer (juin 2025).",
+      "source_ids": [
+        "pos_eol_an_scrutin_2579",
+        "pos_eol_an_amdt_447"
+      ],
+      "date": "2025-06-19",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_renaissance",
+      "valeur": 1,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Accélérer l'éolien, comme l'hydraulique, le solaire, les gaz renouvelables et la géoénergie, en parallèle d'une relance du nucléaire.",
+      "citation_courte": "L'hydraulique, le solaire, l'éolien, les gaz renouvelables et la géoénergie doivent accélérer aussi.",
+      "source_ids": [
+        "pos_enr_attal_plan_energie",
+        "reg_renaissance_le_parti"
+      ],
+      "date": "2026-12-12",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_renaissance",
+      "valeur": 1,
+      "origine": "vote",
+      "via_parti": false,
+      "proposition_anonymisee": "A voté contre un amendement qui mettait fin définitivement à l'autorisation de tout nouveau projet éolien, terrestre ou en mer (juin 2025).",
+      "source_ids": [
+        "pos_eol_an_scrutin_2579",
+        "pos_eol_an_amdt_447"
+      ],
+      "date": "2025-06-19",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_lfi",
+      "valeur": 2,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "Déployer massivement l'éolien, terrestre comme en mer, et le solaire, dans le cadre d'un passage à 100 % d'énergies renouvelables.",
+      "citation_courte": "exige évidemment le déploiement massif du solaire et de l’éolien, terrestre comme maritime",
+      "source_ids": [
+        "pos_eol_lfi_reponse_terra_nova",
+        "reg_prog_melenchon_2027"
+      ],
+      "date": "2026-11-26",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_lfi",
+      "valeur": 1,
+      "origine": "vote",
+      "via_parti": false,
+      "proposition_anonymisee": "A voté contre un amendement qui mettait fin définitivement à l'autorisation de tout nouveau projet éolien, terrestre ou en mer (juin 2025).",
+      "source_ids": [
+        "pos_eol_an_scrutin_2579",
+        "pos_eol_an_amdt_447"
+      ],
+      "date": "2025-06-19",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_ps",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_nfp_legislatives_2024"
+      ],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "parti_ps",
+      "valeur": 1,
+      "origine": "vote",
+      "via_parti": false,
+      "proposition_anonymisee": "A voté contre un amendement qui mettait fin définitivement à l'autorisation de tout nouveau projet éolien, terrestre ou en mer (juin 2025).",
+      "source_ids": [
+        "pos_eol_an_scrutin_2579",
+        "pos_eol_an_amdt_447"
+      ],
+      "date": "2025-06-19",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_lr",
+      "valeur": -1,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "Arrêter les subventions publiques à l'éolien et au photovoltaïque et laisser le marché arbitrer entre les sources d'électricité.",
+      "citation_courte": "Il n’y a donc aucune raison de continuer de les financer par des subventions publiques.",
+      "source_ids": [
+        "pos_th35_lr_tribune_energie_2025"
+      ],
+      "date": "2025-07-02",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_lr",
+      "valeur": -2,
+      "origine": "vote",
+      "via_parti": false,
+      "proposition_anonymisee": "A voté pour un amendement qui mettait fin définitivement à l'autorisation de tout nouveau projet éolien, terrestre ou en mer (juin 2025).",
+      "source_ids": [
+        "pos_eol_an_scrutin_2579",
+        "pos_eol_an_amdt_447"
+      ],
+      "date": "2025-06-19",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_ecologistes",
+      "valeur": 2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Amplifier les filières de production renouvelable, dont les parcs éoliens terrestres et en mer, par un soutien fiscal et réglementaire.",
+      "citation_courte": "Structurer et amplifier les filières françaises et européennes de production d’énergies renouvelables",
+      "source_ids": [
+        "pos_th35_ecologistes_programme_2026"
+      ],
+      "date": "2026-07-15",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_ecologistes",
+      "valeur": 1,
+      "origine": "vote",
+      "via_parti": false,
+      "proposition_anonymisee": "A voté contre un amendement qui mettait fin définitivement à l'autorisation de tout nouveau projet éolien, terrestre ou en mer (juin 2025).",
+      "source_ids": [
+        "pos_eol_an_scrutin_2579",
+        "pos_eol_an_amdt_447"
+      ],
+      "date": "2025-06-19",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_modem",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "parti_modem",
+      "valeur": 1,
+      "origine": "vote",
+      "via_parti": false,
+      "proposition_anonymisee": "A voté contre un amendement qui mettait fin définitivement à l'autorisation de tout nouveau projet éolien, terrestre ou en mer (juin 2025).",
+      "source_ids": [
+        "pos_eol_an_scrutin_2579",
+        "pos_eol_an_amdt_447"
+      ],
+      "date": "2025-06-19",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_horizons",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "pos_enr_philippe_energie",
+        "pos_fdp_horizons_organisation"
+      ],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_horizons",
+      "valeur": 1,
+      "origine": "vote",
+      "via_parti": false,
+      "proposition_anonymisee": "A voté contre un amendement qui mettait fin définitivement à l'autorisation de tout nouveau projet éolien, terrestre ou en mer (juin 2025).",
+      "source_ids": [
+        "pos_eol_an_scrutin_2579",
+        "pos_eol_an_amdt_447"
+      ],
+      "date": "2025-06-19",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_pcf",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_nfp_legislatives_2024"
+      ],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "parti_udr",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "parti_udr",
+      "valeur": -2,
+      "origine": "vote",
+      "via_parti": false,
+      "proposition_anonymisee": "A voté pour un amendement qui mettait fin définitivement à l'autorisation de tout nouveau projet éolien, terrestre ou en mer (juin 2025).",
+      "source_ids": [
+        "pos_eol_an_scrutin_2579",
+        "pos_eol_an_amdt_447"
+      ],
+      "date": "2025-06-19",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_marine_le_pen",
+      "valeur": -2,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "Instaurer un moratoire de dix ans sur les nouveaux projets éoliens, sur terre comme en mer, y compris pour l'extension des parcs existants.",
+      "citation_courte": "instaurer un moratoire de dix ans sur l’installation de nouveaux projets éoliens terrestres et maritimes",
+      "source_ids": [
+        "pos_eol_an_amdt_ii3195_plf2026"
+      ],
+      "date": "2025-11-19",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_jean_luc_melenchon",
+      "valeur": 2,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "Déployer massivement l'éolien, terrestre comme en mer, et le solaire, dans le cadre d'un passage à 100 % d'énergies renouvelables.",
+      "citation_courte": "exige évidemment le déploiement massif du solaire et de l’éolien, terrestre comme maritime",
+      "source_ids": [
+        "pos_eol_lfi_reponse_terra_nova",
+        "reg_prog_melenchon_2027"
+      ],
+      "date": "2026-11-26",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_raphael_glucksmann",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "pos_enr_glucksmann_souverainete"
+      ],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_gabriel_attal",
+      "valeur": 1,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Accélérer l'éolien, comme l'hydraulique, le solaire, les gaz renouvelables et la géoénergie, en parallèle d'une relance du nucléaire.",
+      "citation_courte": "L'hydraulique, le solaire, l'éolien, les gaz renouvelables et la géoénergie doivent accélérer aussi.",
+      "source_ids": [
+        "pos_enr_attal_plan_energie"
+      ],
+      "date": "2026-12-12",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_edouard_philippe",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "pos_enr_philippe_energie"
+      ],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_bruno_retailleau",
+      "valeur": -1,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Ne plus accorder d'argent public aux nouveaux projets éoliens et solaires ; ceux qui sont rentables sans aide resteraient autorisés.",
+      "citation_courte": "Plus un euro public pour de nouveaux projets éoliens et solaires",
+      "source_ids": [
+        "pos_eol_retailleau_mesure_85"
+      ],
+      "date": "2026-09-22",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_fabien_roussel",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_roussel_2027"
+      ],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_nathalie_arthaud",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_arthaud_2027"
+      ],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_anasse_kazib",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_kazib_2027"
+      ],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_delphine_batho",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "pos_eol_batho_beaute"
+      ],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_antoine_mikolajczak",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_mikolajczak_2027"
+      ],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_clara_egger",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "pos_enr_egger_programme_pdf"
+      ],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_juan_branco",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_branco_2027"
+      ],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_natacha_polony",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_polony_2027"
+      ],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_dominique_de_villepin",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "pos_enr_villepin_chapitre1"
+      ],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_david_lisnard",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_lisnard_2027"
+      ],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_nicolas_dupont_aignan",
+      "valeur": -1,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Cesser de consacrer des fonds publics au solaire et à l'éolien et réorienter ces sommes vers l'isolation des logements et le nucléaire.",
+      "citation_courte": "redéployer les 4 milliards gâchés dans le solaire et l’éolien sur des filières d’avenir",
+      "source_ids": [
+        "pos_eol_dlf_environnement_energie",
+        "reg_prog_dupont_aignan_2027"
+      ],
+      "date": "2025-10-29",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_florian_philippot",
+      "valeur": -2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Arrêter définitivement toute nouvelle éolienne, sur terre comme en mer, et engager le démantèlement des éoliennes déjà installées.",
+      "citation_courte": "il n’y a aucune raison de poursuivre le développement des éoliennes en France",
+      "source_ids": [
+        "pos_fdp_philippot_projet_pdf",
+        "reg_prog_philippot_2027"
+      ],
+      "date": "2026-09-24",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_eric_zemmour",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_zemmour_2027"
+      ],
+      "statut": "non_positionne"
+    }
+  ],
+  "date_maj": "2026-12-17"
+}

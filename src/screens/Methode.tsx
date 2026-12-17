@@ -1,4 +1,7 @@
 import { href } from '../router'
+import { accord } from '../engine/util'
+import type { ValeurPosition } from '../content/schemas'
+import { libellePosition } from '../util/libelles'
 import './pages.css'
 
 /**
@@ -6,13 +9,14 @@ import './pages.css'
  * avec un joueur et une « Proposition X » imaginaires. Les résultats affichés sont calculés ici,
  * avec les mêmes formules que le moteur (src/engine/score.ts).
  */
-const EXEMPLE = [
-  { question: 'Question 1 (thème « Alpha »)', joueur: 2, candidat: 1 as number | null, importance: 2, poidsTheme: 1 },
-  { question: 'Question 2 (thème « Bêta »)', joueur: -1, candidat: 2 as number | null, importance: 1, poidsTheme: 0.5 },
-  { question: 'Question 3 (thème « Bêta »)', joueur: 0, candidat: null as number | null, importance: 3, poidsTheme: 0.5 },
+const EXEMPLE: Array<{ question: string; joueur: ValeurPosition; candidat: ValeurPosition | null; importance: number; poidsTheme: number }> = [
+  { question: 'Question 1 (thème « Alpha »)', joueur: 2, candidat: 1, importance: 2, poidsTheme: 1 },
+  { question: 'Question 2 (thème « Bêta »)', joueur: -1, candidat: 2, importance: 1, poidsTheme: 0.5 },
+  { question: 'Question 3 (thème « Bêta »)', joueur: 0, candidat: null, importance: 3, poidsTheme: 0.5 },
 ]
 
-const accord = (pj: number, pc: number) => 1 - Math.abs(pj - pc) / 4
+/** Échelle des positions, de -2 à +2 (table « nuance contre désaccord », calculée par le moteur). */
+const ECHELLE: ValeurPosition[] = [-2, -1, 0, 1, 2]
 
 function calculExemple() {
   const lignes = EXEMPLE.map((l) => ({
@@ -91,6 +95,46 @@ couverture(c) = nb de questions où c est positionné
           Le détail par thème compte les questions « en accord » : celles où l’écart est de 0 ou 1 cran (accord ≥ 0,75).
         </li>
       </ul>
+
+      <h3>Nuance contre désaccord</h3>
+      <p>
+        Le tableau donne l’accord pour chaque paire de positions (ligne : ta position ; colonne : celle du candidat ou du
+        parti). Chaque cran d’écart retire 25 points, quel que soit l’endroit de l’échelle où il se trouve.
+      </p>
+      <div className="table-defile" role="region" aria-label="Tableau de l’accord selon les deux positions" tabIndex={0}>
+        <table>
+          <caption className="discret">Accord selon ta position (lignes) et celle du candidat ou du parti (colonnes)</caption>
+          <thead>
+            <tr>
+              <th scope="col">Toi \ Candidat</th>
+              {ECHELLE.map((pc) => (
+                <th key={pc} scope="col" title={libellePosition(pc)}>{signe(pc)}</th>
+              ))}
+            </tr>
+          </thead>
+          <tbody>
+            {ECHELLE.map((pj) => (
+              <tr key={pj}>
+                <th scope="row" title={libellePosition(pj)}>{signe(pj)}</th>
+                {ECHELLE.map((pc) => (
+                  <td key={pc}>{pct(accord(pj, pc))}</td>
+                ))}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Conséquence : « plutôt pour » face à « plutôt contre » (+1 / -1), deux camps opposés, donne le même accord (
+        {pct(accord(1, -1))}) que « fortement pour » face à « neutre » (+2 / 0), une différence d’intensité sans
+        opposition ({pct(accord(2, 0))}). L’échelle traite donc une nuance et un désaccord de camp de la même façon
+        lorsqu’ils sont séparés par le même nombre de crans.
+      </p>
+      <p>
+        Une échelle alternative, qui creuserait l’écart entre deux camps opposés, est <strong>à l’étude</strong>. Elle
+        n’est <strong>pas utilisée</strong> : tous les scores affichés reposent sur l’échelle ci-dessus. Si elle devait
+        être adoptée, cette page le dirait et la décrirait.
+      </p>
 
       <h3>Seules les positions vérifiées comptent</h3>
       <p>

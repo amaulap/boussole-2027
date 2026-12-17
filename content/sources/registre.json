@@ -1,0 +1,289 @@
+[
+  {
+    "id": "reg_an_effectifs_groupes",
+    "organisme": "Assemblée nationale",
+    "titre": "Effectif des groupes politiques — XVIIe législature",
+    "url": "https://www2.assemblee-nationale.fr/instances/liste/groupes_politiques/effectif",
+    "date_consultation": "2026-12-17",
+    "type": "statistique_officielle",
+    "note": "Tableau lu le 2026-12-17 (la page n'affiche pas de date). 11 groupes, 562 députés membres ou apparentés d'un groupe, 12 non-inscrits, 574 sièges pourvus, 3 vacants, 577 sièges."
+  },
+  {
+    "id": "reg_an_modifications_groupes_2026",
+    "organisme": "Assemblée nationale",
+    "titre": "Modifications à la composition des groupes — 2026",
+    "url": "https://www2.assemblee-nationale.fr/17/les-groupes-politiques/modifications-a-la-composition-des-groupes/2026",
+    "date_consultation": "2026-12-17",
+    "type": "statistique_officielle",
+    "note": "Dernière modification lue : 9 décembre 2026 (Journal officiel du 10 décembre 2026). La page est toujours celle de la XVIIe législature : pas de dissolution depuis 2024."
+  },
+  {
+    "id": "reg_an_opendata_deputes_organes",
+    "organisme": "Assemblée nationale (open data)",
+    "titre": "Députés actifs, mandats actifs et organes — fichier AMO10 (JSON), XVIIe législature",
+    "url": "https://data.assemblee-nationale.fr/static/openData/repository/17/amo/deputes_actifs_mandats_actifs_organes/AMO10_deputes_actifs_mandats_actifs_organes.json.zip",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-12-17",
+    "type": "statistique_officielle",
+    "note": "Fichier listé sur https://data.assemblee-nationale.fr/acteurs/deputes-en-exercice (en-tête Last-Modified : 17 décembre 2026). Utilisé pour le « parti politique de rattachement financier » (organes de type PARPOL) de chaque député, croisé avec son groupe : décompte détaillé dans docs/REGISTRE_CANDIDATS.md."
+  },
+  {
+    "id": "reg_renaissance_le_parti",
+    "organisme": "Renaissance",
+    "titre": "Qui sommes-nous ? — Renaissance, parti politique français",
+    "url": "https://parti-renaissance.fr/le-parti",
+    "date_consultation": "2026-12-17",
+    "type": "declaration",
+    "note": "Page institutionnelle du parti. Elle cite parmi les membres de droit « Gabriel Attal, Ancien Premier ministre et Président du groupe Ensemble pour la République à l'Assemblée nationale » (lien parti / groupe)."
+  },
+  {
+    "id": "reg_modem_accueil",
+    "organisme": "Mouvement démocrate (MoDem)",
+    "titre": "Mouvement Démocrate — page d'accueil",
+    "url": "https://www.mouvementdemocrate.fr/",
+    "date_consultation": "2026-12-17",
+    "type": "declaration",
+    "note": "Page du parti. Elle présente « Marc Fesneau, Président du groupe Les Démocrates à l'Assemblée nationale, premier vice-président du Mouvement Démocrate » (lien parti / groupe)."
+  },
+  {
+    "id": "reg_presse_franceinfo_candidats_2027",
+    "organisme": "franceinfo",
+    "titre": "Portraits : qui sont les candidats déclarés à l'élection présidentielle de 2027 ?",
+    "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+    "date_consultation": "2026-12-17",
+    "type": "presse",
+    "note": "Liste « 37 candidats au 03/12/2026 » (et 8 retirés). Sert à dater le statut « déclaré ». Marine Tondelier y figure encore : elle n'est plus candidate depuis l'accord des Écologistes avec LFI (voir reg_presse_lcp_ecologistes_lfi)."
+  },
+  {
+    "id": "reg_presse_lcp_primaire_glucksmann",
+    "organisme": "LCP",
+    "titre": "Primaire socialiste : vainqueur dès le 1er tour, Raphaël Glucksmann sera le candidat de la gauche sociale-démocrate à la présidentielle",
+    "url": "https://lcp.fr/actualites/primaire-socialiste-vainqueur-des-le-1er-tour-raphael-glucksmann-sera-le-candidat-de-la",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-10-11",
+    "type": "presse",
+    "note": "L'article décrit Raphaël Glucksmann comme « le candidat qui sera soutenu par le Parti socialiste et Place publique »."
+  },
+  {
+    "id": "reg_presse_lcp_ecologistes_lfi",
+    "organisme": "LCP",
+    "titre": "Présidentielle 2027 : les Écologistes approuvent leur accord de coalition avec La France insoumise à 67 %",
+    "url": "https://lcp.fr/actualites/presidentielle-2027-les-ecologistes-approuvent-leur-accord-de-coalition-avec-la-france",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-12-13",
+    "type": "presse",
+    "note": "Les adhérents des Écologistes approuvent l'accord de coalition avec LFI ; Marine Tondelier : « On va faire campagne de toutes nos forces pour que Jean-Luc Mélenchon soit au deuxième tour »."
+  },
+  {
+    "id": "reg_lfi_annonce_avenir_en_commun_2027",
+    "organisme": "La France insoumise",
+    "titre": "Sortie de l'Avenir en commun, le programme de la Nouvelle France, ce vendredi 6 novembre",
+    "url": "https://lafranceinsoumise.fr/2026/11/02/avenir-en-commun-nouvelle-france/",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-11-02",
+    "type": "declaration",
+    "note": "Annonce du parti : « C'est le programme de gouvernement de la France insoumise, porté par son candidat à l'élection présidentielle de 2027 : Jean-Luc Mélenchon » ; sortie en librairie le 6 novembre 2026."
+  },
+  {
+    "id": "reg_prog_melenchon_2027",
+    "organisme": "La France insoumise / campagne Mélenchon 2027",
+    "titre": "L'Avenir en commun — le programme de la Nouvelle France (table des matières)",
+    "url": "https://melenchon2027.fr/programme/livre",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-11-06",
+    "type": "programme",
+    "note": "Programme complet de LFI et de son candidat (5e édition). Date de sortie lue sur reg_lfi_annonce_avenir_en_commun_2027."
+  },
+  {
+    "id": "reg_prog_lepen_2027",
+    "organisme": "Campagne Marine Le Pen 2027",
+    "titre": "Le journal de campagne — actualités et communiqués (plans thématiques)",
+    "url": "https://marinelepen.com/actualites",
+    "date_consultation": "2026-12-17",
+    "type": "programme",
+    "note": "Pas de programme complet publié au 2026-12-17 : plans présentés un par un (budget, logement, retraites, Outre-mer…), chacun dans un article du journal de campagne."
+  },
+  {
+    "id": "reg_prog_lepen_2027_budget",
+    "organisme": "Campagne Marine Le Pen 2027",
+    "titre": "Marine Le Pen présente un plan de redressement budgétaire pour la France",
+    "url": "https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-10-06",
+    "type": "programme",
+    "note": "Plan thématique (finances publiques) de la candidate."
+  },
+  {
+    "id": "reg_prog_attal_2027",
+    "organisme": "Campagne Gabriel Attal 2027",
+    "titre": "Mon programme pour la présidentielle — Prenons un temps d'avance",
+    "url": "https://attalpresident.fr/programme",
+    "date_consultation": "2026-12-17",
+    "type": "programme",
+    "note": "La page indique « Programme en construction, complété au fil de la campagne » et « Mis à jour le 12 décembre 2026 »."
+  },
+  {
+    "id": "reg_prog_philippe_2027",
+    "organisme": "Campagne Édouard Philippe 2027 (Horizons)",
+    "titre": "Le programme — Avec Édouard 2027",
+    "url": "https://www.edouardphilippe.fr/programme",
+    "date_consultation": "2026-12-17",
+    "type": "programme",
+    "note": "Livret « volume 1 » et pages thématiques ; la page indique « Mise à jour le 30 novembre 2026 ». Programme publié par volumes, pas encore complet."
+  },
+  {
+    "id": "reg_prog_retailleau_2027",
+    "organisme": "Campagne Bruno Retailleau 2027 (Les Républicains)",
+    "titre": "Le projet — Mon projet pour la France",
+    "url": "https://www.avecretailleau.fr/projet",
+    "date_consultation": "2026-12-17",
+    "type": "programme",
+    "note": "Projet présenté thème par thème ; certains thèmes (justice, sécurité) sont marqués « À venir » au 2026-12-17."
+  },
+  {
+    "id": "reg_prog_roussel_2027",
+    "organisme": "Campagne Fabien Roussel 2027 (PCF)",
+    "titre": "Nos propositions — site de campagne de Fabien Roussel",
+    "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+    "date_consultation": "2026-12-17",
+    "type": "programme",
+    "note": "Liste de propositions sur le site de campagne (premières propositions, pas un programme complet)."
+  },
+  {
+    "id": "reg_prog_glucksmann_2027",
+    "organisme": "Campagne Raphaël Glucksmann 2027",
+    "titre": "Révolution écologique : les premiers 100 jours (livret, première partie)",
+    "url": "https://glucks2027.fr/revolution-ecologique/",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-11-09",
+    "type": "programme",
+    "note": "Livret de 24 pages présenté le lundi 9 novembre 2026 (première partie du programme, publié par livrets)."
+  },
+  {
+    "id": "reg_prog_zemmour_2027",
+    "organisme": "Campagne Éric Zemmour (Reconquête)",
+    "titre": "Nos priorités pour les Français",
+    "url": "https://www.ericzemmour.fr/priorites",
+    "date_consultation": "2026-12-17",
+    "type": "programme",
+    "note": "Cinq priorités et leurs mesures (premières propositions, pas un programme complet)."
+  },
+  {
+    "id": "reg_prog_lisnard_2027",
+    "organisme": "Nouvelle Énergie",
+    "titre": "Le programme de Nouvelle Énergie pour 2027",
+    "url": "https://www.unenouvelleenergie.fr/notre-programme/",
+    "date_consultation": "2026-12-17",
+    "type": "programme",
+    "note": "Programme du mouvement de David Lisnard, en trois axes."
+  },
+  {
+    "id": "reg_prog_dupont_aignan_2027",
+    "organisme": "Debout la France",
+    "titre": "Le Projet de Debout La France",
+    "url": "https://www.debout-la-france.fr/notre-projet/",
+    "date_consultation": "2026-12-17",
+    "type": "programme",
+    "note": "Projet du parti par thèmes ; la page indique que le programme est en cours d'actualisation pour 2027 (articles mis à jour marqués « Projet 2027 »)."
+  },
+  {
+    "id": "reg_prog_batho_2027",
+    "organisme": "Campagne Delphine Batho 2027 (Génération écologie)",
+    "titre": "Priorités de Delphine Batho — Programme présidentiel 2027",
+    "url": "https://www.delphinebatho.fr/priorites/",
+    "date_consultation": "2026-12-17",
+    "type": "programme",
+    "note": "Quatre priorités (premières propositions, pas un programme complet)."
+  },
+  {
+    "id": "reg_prog_villepin_2027",
+    "organisme": "La France humaniste",
+    "titre": "Réussir à nouveau : le programme de Dominique de Villepin pour 2027",
+    "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+    "date_consultation": "2026-12-17",
+    "type": "programme",
+    "note": "Programme présenté par la page comme « 258 propositions en 25 chapitres »."
+  },
+  {
+    "id": "reg_prog_philippot_2027",
+    "organisme": "Les Patriotes",
+    "titre": "Projet pour la France (version 2026 v2)",
+    "url": "https://les-patriotes.fr/projetpourlafrance/",
+    "date_consultation": "2026-12-17",
+    "type": "programme",
+    "note": "Projet du mouvement de Florian Philippot, téléchargeable en PDF depuis la page (« Projet pour la France 2026 v2 »)."
+  },
+  {
+    "id": "reg_prog_polony_2027",
+    "organisme": "Campagne Natacha Polony 2027",
+    "titre": "Le projet — Natacha Polony (« Nous sommes la France »)",
+    "url": "https://www.npolony.fr/projet",
+    "date_consultation": "2026-12-17",
+    "type": "programme",
+    "note": "15 mesures (premiers engagements) et livres thématiques publiés au fur et à mesure (2 disponibles au 2026-12-17)."
+  },
+  {
+    "id": "reg_prog_kazib_2027",
+    "organisme": "Campagne Anasse Kazib 2027 (Révolution permanente)",
+    "titre": "Programme d'Anasse Kazib pour la présidentielle 2027",
+    "url": "https://anasse2027.fr/programme",
+    "date_consultation": "2026-12-17",
+    "type": "programme",
+    "note": "La page indique « Le programme 2027 est en cours d'élaboration » et publie les premières mesures (6 axes) et un dépliant de campagne."
+  },
+  {
+    "id": "reg_prog_mikolajczak_2027",
+    "organisme": "Parti Équinoxe",
+    "titre": "Parti Équinoxe — Programme 2027 (« Renouer avec notre avenir »)",
+    "url": "https://parti-equinoxe.fr/programme-2027/",
+    "date_consultation": "2026-12-17",
+    "type": "programme",
+    "note": "Douze mesures phares et un programme synthétique « L'essentiel » (PDF) ; programme complet annoncé pour les prochains mois."
+  },
+  {
+    "id": "reg_prog_egger_2027",
+    "organisme": "Solution démocratique",
+    "titre": "Programme présidentielle 2027 Solution Démocratique (C. Egger)",
+    "url": "https://solutiondemocratique.fr/programme-presidentielle/",
+    "date_consultation": "2026-12-17",
+    "type": "programme",
+    "note": "La page indique « Notre candidate à l'élection présidentielle 2027 : Clara Egger »."
+  },
+  {
+    "id": "reg_prog_branco_2027",
+    "organisme": "Les Ruches",
+    "titre": "La Voie — Programme de Juan Branco pour 2027",
+    "url": "https://ruches.org/le-projet",
+    "date_consultation": "2026-12-17",
+    "type": "programme"
+  },
+  {
+    "id": "reg_prog_arthaud_2027",
+    "organisme": "Lutte ouvrière",
+    "titre": "Nathalie Arthaud — Présidentielle 2027 (brochure, fête annuelle de Lutte ouvrière, mai 2026)",
+    "url": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf",
+    "date_consultation": "2026-12-17",
+    "type": "programme",
+    "note": "Brochure PDF de 37 pages : « Le programme que défend Nathalie Arthaud lors de l'élection présidentielle 2027 […] » ; « C'est pourquoi je suis candidate »."
+  },
+  {
+    "id": "reg_prog_nfp_legislatives_2024",
+    "organisme": "Nouveau Front populaire (document hébergé par La France insoumise)",
+    "titre": "Contrat de législature du Nouveau Front populaire",
+    "url": "https://lafranceinsoumise.fr/wp-content/uploads/2024/06/PROGRAMME-FRONT-POPULAIRE.pdf",
+    "date_consultation": "2026-12-17",
+    "type": "declaration",
+    "note": "Programme des législatives 2024, commun aux partis du Nouveau Front populaire (dont LFI, PS, Les Écologistes, PCF). PDF de 26 pages (métadonnées relues le 2026-12-17 : fichier créé le 27 juin 2024, version mise en ligne ; le programme a été présenté le 14 juin 2024, date lue dans pos_effp_presse_ap_nfp). Typé « déclaration » et non « programme » à l’intégration du 2026-12-17, comme le prévoit GUIDE_CODAGE §1.4 pour le programme d’une élection précédente (il ne vaut pas programme 2027). [Question effectifs] Texte lu (partie 3 « Les mois suivants ») : « Lancer le rattrapage des postes manquants de fonctionnaires à l'hôpital public, dans le soin et le médico-social, à l'école publique, dans la justice, dans les services et les agences de l'État, en revalorisant les métiers et les salaires » ; aussi « Rétablir les milliers de postes supprimés dans le service public de suivi et de protection de la nature ». Date de présentation (14 juin 2024) lue dans pos_effp_presse_ap_nfp. (Id pos_effp_nfp_contrat_2024 retiré : même URL, fusionné ici.)",
+    "date_publication": "2024-06-14"
+  },
+  {
+    "id": "reg_prog_ensemble_legislatives_2024",
+    "organisme": "Ensemble (coalition Renaissance, MoDem, Horizons…)",
+    "titre": "Notre projet — élections législatives des 30 juin et 7 juillet 2024",
+    "url": "https://doc.ensemble-2024.fr/programme-legislatives-24.pdf",
+    "date_consultation": "2026-12-17",
+    "type": "declaration",
+    "note": "Programme des législatives 2024 de la coalition Ensemble (PDF de 12 pages ; métadonnées relues le 2026-12-17 : créé le 20 juin 2024, le document n’imprime pas de date). Typé « déclaration » et non « programme » à l’intégration du 2026-12-17, comme le prévoit GUIDE_CODAGE §1.4 pour le programme d’une élection précédente. [Question nouveaux réacteurs] Programme des législatives 2024 (élection précédente), utilisé comme déclaration datée selon le guide de codage ; même document que reg_prog_ensemble_legislatives_2024. PDF lu le 2026-12-17 : « Nous mettrons en chantier 14 nouveaux réacteurs nucléaires pour assurer l'indépendance énergétique de la France et aller vers une économie sans carbone. Leur construction sera accélérée grâce à la loi adoptée en 2023. » Date : date de création du PDF (métadonnées, 20 juin 2024), le document n'imprime pas de date. Utilisé pour Renaissance, MoDem et Horizons, faute de programme 2027 de ces partis (les programmes 2027 sont ceux de leurs candidats). [Question marché européen] Programme des législatives 2024 (élection précédente), utilisé comme déclaration datée selon le guide de codage. PDF lu le 2026-12-17 : « Dès cet hiver, nous baisserons les factures d'électricité de 15 %. […] Grâce à la réforme du marché européen de l'électricité que nous avons obtenue, ils bénéficieront de prix inférieurs à nos voisins européens qui tiendra compte de notre énergie d'origine nucléaire. » Date : date de création du PDF (métadonnées, 20 juin 2024), le document n'imprime pas de date. Même document que reg_prog_ensemble_legislatives_2024. Codage -1 : la coalition mise sur la réforme du marché européen, alternative qui exclut d'en sortir, sans rejet explicite de la mesure. (Source fusionnée lors de la consolidation du thème : id pos_eme_ensemble_legislatives_2024 retiré, même URL.) (Id pos_enr_ensemble_legislatives_2024 retiré : même URL, fusionné ici.)",
+    "date_publication": "2024-06-20"
+  }
+]

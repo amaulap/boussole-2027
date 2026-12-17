@@ -1,0 +1,21 @@
+{
+  "id": "finances_reference_budget_etat",
+  "titre": "Dépenses nettes du budget général de l'État",
+  "unite": "Md€/an",
+  "serie": [
+    {
+      "periode": "2025",
+      "valeur": 441.2
+    },
+    {
+      "periode": "2026",
+      "valeur": 452.7
+    }
+  ],
+  "source_ids": [
+    "fin_an_rapport_general_plf2027_t1"
+  ],
+  "nature": "fait",
+  "role": "reference_budget_etat",
+  "note_methodo": "Crédits de paiement du budget général (état B), nets des remboursements et dégrèvements d'impôts d'État ; hors budgets annexes, comptes spéciaux (dont le CAS Pensions) et prélèvements sur recettes au profit de l'UE et des collectivités. 2025 : exécution (441 194 M€, d'après le projet de loi d'approbation des comptes 2025) ; 2026 : montant voté par la loi de finances pour 2026 du 19 février 2026 (452 716 M€). Valeurs arrondies au dixième, lues dans le rapport général de la commission des finances de l'Assemblée sur le PLF 2027 (tome I, tableau « Évolution des dépenses de l'État entre 2025 et 2027 »). Le PLF 2027 prévoit 474 946 M€, mais il n'était pas définitivement adopté au 17 décembre 2026 : ce montant n'est pas repris. Le chiffre de budget.gouv.fr n'a pas pu être lu directement (accès bloqué)."
+}

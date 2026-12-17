@@ -1,0 +1,346 @@
+{
+  "id": "justice_videosurveillance_algo",
+  "theme_id": "justice",
+  "intitule": "Faut-il autoriser de façon permanente l'analyse automatisée par algorithme des images des caméras installées dans l'espace public ?",
+  "contexte": "La loi du 19 mai 2023 (Jeux olympiques) a autorisé à titre expérimental l'analyse par algorithme des images de vidéoprotection pour détecter des événements prédéterminés (intrusion, objet abandonné, mouvement de foule…), sans reconnaissance faciale. La loi du 18 août 2026 a prolongé l'expérimentation jusqu'au 31 décembre 2030 et l'a étendue à certains bâtiments et lieux exposés à des risques graves ; le Conseil constitutionnel l'a validée en limitant à trois mois renouvelables la durée de ces autorisations. La question porte sur son autorisation définitive.",
+  "indicateurs": [
+    "justice_vsa_fausses_alertes_gare_du_nord"
+  ],
+  "question_estimation": {
+    "indicateur_id": "justice_vsa_fausses_alertes_gare_du_nord",
+    "enonce": "Pendant les JO 2024, en gare de Paris-Nord, quelle part des 270 alertes « objet abandonné » déclenchées par l'algorithme étaient des fausses alertes (en %) ?"
+  },
+  "arguments_pour": [
+    {
+      "texte": "Les utilisateurs y trouvent un intérêt : selon le comité d'évaluation, les alertes ont permis dans certains cas de repérer des faits suspects qui ne l'auraient pas été sans l'IA, surtout quand la présence policière ne couvre pas toute la zone ; la RATP fait état de 62 interventions fondées directement sur une alerte.",
+      "nature": "fait",
+      "source_ids": [
+        "jus_comite_eval_vsa_2025"
+      ]
+    },
+    {
+      "texte": "Le cadre a été jugé protecteur des libertés : le comité n'a relevé aucune atteinte aux exigences de la Constitution, du droit de l'Union ou de la loi, et le Conseil constitutionnel a validé la prolongation en 2026, le dispositif excluant toute reconnaissance faciale et toute donnée biométrique.",
+      "nature": "fait",
+      "source_ids": [
+        "jus_comite_eval_vsa_2025",
+        "jus_cc_2026_915_dc"
+      ]
+    }
+  ],
+  "arguments_contre": [
+    {
+      "texte": "Les résultats opérationnels ont été faibles : le comité juge « extrêmement résiduel » le nombre d'interventions dues au seul algorithme (une pour la préfecture de police, quatre pour la SNCF pendant les Jeux olympiques et paralympiques) et relève 62 % de fausses alertes pour les objets abandonnés en gare du Nord.",
+      "nature": "fait",
+      "source_ids": [
+        "jus_comite_eval_vsa_2025"
+      ]
+    },
+    {
+      "texte": "Les preuves manquent pour une généralisation : selon le comité, l'expérimentation, limitée à des événements exceptionnels et à peu de logiciels, « ne permet en aucun cas de se prononcer de façon générale » ; il souligne aussi le risque d'« accoutumance au recours à une telle technologie à des fins de surveillance ».",
+      "nature": "fait",
+      "source_ids": [
+        "jus_comite_eval_vsa_2025"
+      ]
+    }
+  ],
+  "consensus_experts": "partiel",
+  "consensus_note": "Le comité d'évaluation indépendant prévu par la loi (rapport de janvier 2025) conclut à des performances techniques « inégales », à un intérêt opérationnel variable selon les cas d'usage, et n'a relevé aucune atteinte au cadre juridique ; il estime que l'expérimentation ne permet pas de se prononcer de façon générale et que le choix entre abandon, prolongation ou pérennisation est politique. Le Conseil constitutionnel (décision n° 2026-915 DC) a validé la prolongation avec une réserve sur la durée des autorisations.",
+  "consensus_source_ids": [
+    "jus_comite_eval_vsa_2025",
+    "jus_cc_2026_915_dc"
+  ],
+  "cout_estime": null,
+  "arbitrage_avec": [],
+  "positions": [
+    {
+      "candidat_id": "parti_rn",
+      "valeur": 0,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "Prolonger l'expérimentation sans l'étendre à d'autres lieux, et attendre un bilan suffisant avant toute décision de la rendre permanente.",
+      "citation_courte": "avant toute éventuelle pérennisation",
+      "source_ids": [
+        "pos_vsa_an_amdt317_rn",
+        "pos_vsa_an_amdt_cl163_rn"
+      ],
+      "date": "2026-07-01",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_renaissance",
+      "valeur": 2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Rendre permanente l'analyse automatisée des images de vidéoprotection, avec des règles claires pour protéger les libertés.",
+      "citation_courte": "Pérenniser la vidéoprotection algorithmique",
+      "source_ids": [
+        "pos_vsa_attal_perenniser",
+        "reg_renaissance_le_parti"
+      ],
+      "date": "2026-12-12",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_lfi",
+      "valeur": -2,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "Abroger dès maintenant l'autorisation d'analyse automatisée des images, jugée dangereuse pour les libertés.",
+      "citation_courte": "Le déploiement de la vidéosurveillance algorithmique est inquiétant.",
+      "source_ids": [
+        "pos_vsa_an_amdt_cl457_lfi",
+        "pos_vsa_an_ssamdt986_lfi",
+        "pos_vsa_aec2027_libertes"
+      ],
+      "date": "2026-06-18",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_ps",
+      "valeur": -1,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "Ne pas prolonger l'expérimentation au-delà de 2027 et y mettre fin, son utilité n'étant pas démontrée.",
+      "citation_courte": "devraient conduire le Gouvernement à y mettre un terme",
+      "source_ids": [
+        "pos_vsa_an_ssamdt1091_ps",
+        "pos_vsa_an_amdt_cl318_ps"
+      ],
+      "date": "2026-07-09",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_lr",
+      "valeur": 1,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Autoriser dans un cadre légal contrôlé l'analyse d'images par ordinateur pour la sécurité, sans reconnaissance faciale en temps réel.",
+      "citation_courte": "usage de la vision par ordinateur pour la sécurité intérieure",
+      "source_ids": [
+        "pos_vsa_retailleau_vision_ordinateur",
+        "pos_def3_presse_lcp_designation_lr"
+      ],
+      "date": "2026-10-15",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_ecologistes",
+      "valeur": -1,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "Arrêter l'expérimentation fin 2027 comme prévu à l'origine, aucune évaluation n'ayant démontré son efficacité.",
+      "citation_courte": "maintenir au 31 décembre 2027 le terme de l’expérimentation",
+      "source_ids": [
+        "pos_vsa_an_ssamdt1012_eco"
+      ],
+      "date": "2026-07-06",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_modem",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "parti_horizons",
+      "valeur": 2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Utiliser la vidéoprotection assistée par intelligence artificielle pour identifier les auteurs de violences et les criminels.",
+      "citation_courte": "la vidéoprotection avec intelligence artificielle pour identifier les casseurs et les criminels",
+      "source_ids": [
+        "pos_jmin_philippe_securite",
+        "pos_fdp_horizons_organisation"
+      ],
+      "date": "2026-11-18",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_pcf",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "parti_udr",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "pos_vsa_an_amdt847_udr"
+      ],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_marine_le_pen",
+      "valeur": 0,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "Prolonger l'expérimentation sans l'étendre à d'autres lieux, et attendre un bilan suffisant avant toute décision de la rendre permanente.",
+      "citation_courte": "avant toute éventuelle pérennisation",
+      "source_ids": [
+        "pos_vsa_an_amdt317_rn",
+        "pos_vsa_an_amdt_cl163_rn"
+      ],
+      "date": "2026-07-01",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_jean_luc_melenchon",
+      "valeur": -2,
+      "origine": "declaration",
+      "via_parti": true,
+      "proposition_anonymisee": "Abroger dès maintenant l'autorisation d'analyse automatisée des images, jugée dangereuse pour les libertés.",
+      "citation_courte": "Le déploiement de la vidéosurveillance algorithmique est inquiétant.",
+      "source_ids": [
+        "pos_vsa_an_amdt_cl457_lfi",
+        "pos_vsa_an_ssamdt986_lfi",
+        "pos_vsa_aec2027_libertes"
+      ],
+      "date": "2026-06-18",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_raphael_glucksmann",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_gabriel_attal",
+      "valeur": 2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Rendre permanente l'analyse automatisée des images de vidéoprotection, avec des règles claires pour protéger les libertés.",
+      "citation_courte": "Pérenniser la vidéoprotection algorithmique",
+      "source_ids": [
+        "pos_vsa_attal_perenniser"
+      ],
+      "date": "2026-12-12",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_edouard_philippe",
+      "valeur": 2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Utiliser la vidéoprotection assistée par intelligence artificielle pour identifier les auteurs de violences et les criminels.",
+      "citation_courte": "la vidéoprotection avec intelligence artificielle pour identifier les casseurs et les criminels",
+      "source_ids": [
+        "pos_jmin_philippe_securite"
+      ],
+      "date": "2026-11-18",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_bruno_retailleau",
+      "valeur": 1,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Autoriser dans un cadre légal contrôlé l'analyse d'images par ordinateur pour la sécurité, sans reconnaissance faciale en temps réel.",
+      "citation_courte": "usage de la vision par ordinateur pour la sécurité intérieure",
+      "source_ids": [
+        "pos_vsa_retailleau_vision_ordinateur"
+      ],
+      "date": "2026-10-15",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_fabien_roussel",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_nathalie_arthaud",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_anasse_kazib",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_delphine_batho",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_antoine_mikolajczak",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_clara_egger",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_juan_branco",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_natacha_polony",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_dominique_de_villepin",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_david_lisnard",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "pos_altinc_lisnard_securite"
+      ],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_nicolas_dupont_aignan",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_florian_philippot",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_eric_zemmour",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    }
+  ],
+  "date_maj": "2026-12-17"
+}

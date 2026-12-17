@@ -1,0 +1,13 @@
+# Fichiers à télécharger ou pages à lire à la main — positions de `finances_effectifs_fp`
+
+Recherche du 2026-12-17. Ces documents n'ont pas pu être lus (accès bloqué) ou n'ont pas été trouvés en ligne.
+Tant qu'ils ne sont pas lus, la position correspondante reste `a_verifier` ou `non_positionne`, ou repose sur la source
+indiquée dans `content/sources/positions_finances_effectifs_fp.json`.
+
+| # | URL ou document | Ce qu'il faut y lire | Pour quel champ |
+|---|---|---|---|
+| 1 | https://www.lagazettedescommunes.com/etat-et-collectivites/democratie-locale/elections-presidentielles/creation-ou-suppression-de-postes-de-fonctionnaires-comment-se-positionnent-les-candidats-a-la-presidentielle.3U64L5YMERAOXKHBAEFVRRNXMA.html (erreur 403) | Proposition d'Éric Zemmour sur les postes de fonctionnaires (un extrait de moteur de recherche parle de 800 000 postes non remplacés, hors secteurs prioritaires) : citation exacte, date et lieu de la déclaration (émission, meeting) | Position `candidat_eric_zemmour` (aujourd'hui `a_verifier`). Il faut ensuite retrouver la source primaire (vidéo, communiqué, page de campagne) : l'article seul ne suffit pas |
+| 2 | Annexes du contre-budget du Rassemblement national présenté le 6 octobre 2026 (document non trouvé sur rassemblementnational.fr ni sur marinelepen.com) | Ligne « ajustement des effectifs » (collectivités), éventuel objectif chiffré de baisse du nombre d'agents publics | Positions `parti_rn` et `candidat_marine_le_pen` (aujourd'hui fondées sur les propos cités par Acteurs publics et Public Sénat) |
+| 3 | https://fr.qz.com/eric-zemmour-800000-postes-fonction-publique-111226 (erreur 403) | Même information que la ligne 1 | Position `candidat_eric_zemmour` |
+| 4 | Scrutins publics de l'Assemblée nationale sur l'article « plafonds des autorisations d'emplois » du projet de loi de finances pour 2027 (https://www.assemblee-nationale.fr/dyn/17/dossiers/PLF_2027) | Existe-t-il un scrutin public en séance sur un amendement réduisant (ou augmentant) le plafond d'emplois de l'État ? Vote de chaque groupe | Éventuelles positions `origine: "vote"` (aucune trouvée le 2026-12-17 : les amendements repérés ont été examinés en commission, sans vote nominatif) |
+| 5 | Sénat, séance du 1er décembre 2026, amendement n° II-17 (non-remplacement d'un agent de l'État sur deux partant à la retraite, hors missions régaliennes) — https://www.senat.fr/cra/s20261201/s20261201.pdf | Le compte rendu lu indique « L'amendement n°II-17 est adopté », sans scrutin public : il n'y a donc pas de vote par groupe. À vérifier sur la liste des scrutins publics du Sénat si un autre scrutin a porté sur cette mesure | Éventuelles positions `origine: "vote"` |

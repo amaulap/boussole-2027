@@ -234,7 +234,7 @@ export function validateBundle(b: ContentBundle, opts: { strict?: boolean } = {}
   }
   dup(b.themes, 'themes.json')
   dup(b.candidats, 'candidats.json')
-  dup(b.sources, 'sources.json')
+  dup(b.sources, 'sources/*')
   dup(b.indicateurs, 'indicateurs/*')
   dup(b.questions, 'questions/*')
 
@@ -373,7 +373,7 @@ export function validateBundle(b: ContentBundle, opts: { strict?: boolean } = {}
     if (q.arguments_pour.length !== q.arguments_contre.length) warn(f, `nombre d'arguments déséquilibré (${q.arguments_pour.length} pour / ${q.arguments_contre.length} contre)`)
   }
 
-  for (const s of b.sources) if (!used.has(s.id)) warn('sources.json', `source non utilisée : ${s.id}`)
+  for (const s of b.sources) if (!used.has(s.id)) warn('sources/*', `source non utilisée : ${s.id}`)
 
   if (opts.strict) {
     const all: { id: string; factice?: true }[] = [...b.themes, ...b.candidats, ...b.sources, ...b.indicateurs, ...b.questions]

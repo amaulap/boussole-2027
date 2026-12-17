@@ -1,0 +1,71 @@
+[
+  {
+    "id": "pos_eol_an_scrutin_2579",
+    "organisme": "Assemblée nationale",
+    "titre": "Scrutin public n° 2579 sur l'amendement n° 447 de M. Nury après l'article 5 de la proposition de loi portant programmation nationale énergie et climat pour les années 2025 à 2035 (première lecture)",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2579",
+    "date_publication": "2025-06-19",
+    "type": "vote_parlementaire",
+    "note": "Première séance du jeudi 19 juin 2025. Lu le 2026-12-17 (page officielle et fichier open data des scrutins de la XVIIe législature, https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip) : 128 votants, 126 exprimés, 57 pour, 69 contre, 2 abstentions ; amendement rejeté. Par groupe (pour / contre / abstention) : Rassemblement National 52 / 0 / 0 ; Ensemble pour la République 0 / 19 / 0 ; La France insoumise - NFP 0 / 20 / 0 ; Socialistes et apparentés 0 / 8 / 0 ; Droite Républicaine 3 / 0 / 0 ; Écologiste et Social 0 / 10 / 0 ; Les Démocrates 0 / 7 / 0 (dont M. Marc Fesneau, président du groupe) ; Horizons & Indépendants 0 / 4 / 0 ; LIOT 0 / 0 / 1 ; Gauche Démocrate et Républicaine : aucun votant ; UDR 2 / 0 / 0 ; non-inscrits 0 / 1 / 1. Aucun groupe divisé ; participation faible (Droite Républicaine : 3 votants ; UDR : 2 ; Horizons : 4) : la position codée est celle des votants du groupe. Mme Le Pen, M. Attal et M. Ciotti ne figurent pas parmi les votants. Codage : vote pour (fin définitive de tout nouveau projet éolien) = -2 (mesure de sens contraire, groupe unanime) ; vote contre = +1 et non +2, car rejeter un arrêt définitif ne vaut pas soutien actif au développement (on peut par exemple préférer un moratoire temporaire). Contenu de l'amendement : voir pos_eol_an_amdt_447. Le scrutin voisin n° 2580 (amendement n° 486, moratoire temporaire sur l'éolien ET le photovoltaïque, adopté 65-62) n'a pas été retenu car il ne porte pas sur l'éolien seul.",
+    "date_consultation": "2026-12-17"
+  },
+  {
+    "id": "pos_eol_an_amdt_447",
+    "organisme": "Assemblée nationale",
+    "titre": "Amendement n° 447 (M. Nury et des députés du groupe Droite Républicaine) après l'article 5 — proposition de loi n° 1522 (programmation nationale énergie)",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/1522/AN/447.pdf",
+    "date_publication": "2025-06-12",
+    "type": "texte_juridique",
+    "note": "PDF lu le 2026-12-17, daté du 12 juin 2025, sort « Rejeté » (scrutin n° 2579). Dispositif : « il est mis fin de manière définitive à l'instruction, à l'autorisation et à la mise en service de tout nouveau projet d'installation de production d'électricité utilisant l'énergie mécanique du vent éolien, terrestre ou maritime, à l'exception des projets ayant déjà reçu une autorisation administrative préalable » ; les installations existantes fonctionnent jusqu'à la fin de leur durée d'exploitation « sans possibilité de renouvellement ou d'extension ». Exposé : « mettre un terme au développement de nouvelles installations de production d'électricité utilisant l'énergie éolienne ».",
+    "date_consultation": "2026-12-17"
+  },
+  {
+    "id": "pos_eol_an_amdt_ii3195_plf2026",
+    "organisme": "Assemblée nationale",
+    "titre": "Amendement n° II-3195 (M. Bentz, Mme Le Pen et les députés du groupe Rassemblement National) après l'article 69 — projet de loi de finances pour 2026 (n° 1906)",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/1906C/AN/3195.pdf",
+    "date_publication": "2025-11-19",
+    "type": "declaration",
+    "note": "PDF lu le 2026-12-17, daté du 19 novembre 2025 (le sort de l'amendement n'est pas indiqué sur le PDF). Cosignataires : l'ensemble des députés du groupe Rassemblement National, dont « Mme Le Pen » (présidente du groupe). Dispositif : « il est instauré un moratoire sur l'instruction de toute nouvelle demande de permis de construire, relative à des installations de production d'électricité utilisant l'énergie mécanique du vent en mer et sur terre. Ce moratoire s'applique également aux projets d'extension ou de modification substantielle d'installations existantes » ; « instauré pour une durée de dix ans ». Exposé : « Cet amendement vise à instaurer un moratoire de dix ans sur l'installation de nouveaux projets éoliens terrestres et maritimes. » Proposition déposée par le groupe et signée par la candidate, utilisée comme déclaration (guide de codage §1.3). Dans le même sens, plus ancien : amendement n° 410 du 12 juin 2025 (PPL n° 1522), signé de Mme Le Pen et du groupe : « moratoire de dix ans sur la construction d'installations terrestres de production d'électricité utilisant l'énergie mécanique du vent » (https://www.assemblee-nationale.fr/dyn/17/amendements/1522/AN/410.pdf, lu le 2026-12-17, sort « Tombé »). Aucune mesure sur l'éolien n'a été trouvée dans les pages du site de campagne marinelepen.com lues le 2026-12-17 (discours d'Orléans, de Rome, de Bruxelles, plan budgétaire, logement, outre-mer). Codage -2 : proposition inverse (moratoire), explicite.",
+    "date_consultation": "2026-12-17"
+  },
+  {
+    "id": "pos_eol_retailleau_mesure_85",
+    "organisme": "Bruno Retailleau 2027",
+    "titre": "Mesure n° 85 — Cesser de subventionner les éoliennes qui font monter la facture (thème 08 · Électricité)",
+    "url": "https://www.avecretailleau.fr/projet/mesure/cesser-de-subventionner-ce-qui-fait-monter-la-facture-les",
+    "date_publication": "2026-09-22",
+    "type": "programme",
+    "note": "Page lue le 2026-12-17 (« Mis à jour le 22 septembre 2026 » ; publiée le 1er septembre 2026 selon les métadonnées). Passages lus : « Plus un euro public pour de nouveaux projets éoliens et solaires : l'électricité moins chère. » ; « Abroger immédiatement le volet électricité de la PPE 3. Déclarer infructueux les appels d'offres non attribués en photovoltaïque et en éolien en mer » ; « il s'agit bien de la fin des subventions, et non d'un moratoire. Les projets disposant d'un équilibre économique propre pourront être instruits et autorisés, jamais financés par la collectivité » ; « Si la consommation repartait durablement au-delà du +1 % annuel prévu, cette position serait réexaminée. » Codage -1 (et non -2) : opposition explicite au soutien public, mais pas d'interdiction des projets.",
+    "date_consultation": "2026-12-17"
+  },
+  {
+    "id": "pos_eol_lfi_reponse_terra_nova",
+    "organisme": "La France insoumise / campagne Mélenchon 2027",
+    "titre": "Réponse aux mensonges de Terra Nova sur notre programme énergie",
+    "url": "https://melenchon2027.fr/actualites/reponse-aux-mensonges-de-terra-nova-sur-notre-programme-energie/",
+    "date_publication": "2026-11-26",
+    "type": "declaration",
+    "note": "Page du site de campagne lue le 2026-12-17 (publiée le 26 novembre 2026). Passage lu : « Nous annonçons une sortie des énergies fossiles en 2050 et de l'énergie nucléaire en 2060, ce qui compte tenu de tous les scénarios de RTE exige évidemment le déploiement massif du solaire et de l'éolien, terrestre comme maritime. L'un comme l'autre font partie intégrante de « la montée en puissance des énergies renouvelables » inscrite dans le programme. » Le livre-programme (reg_prog_melenchon_2027, chapitre « Organiser le 100 % d'énergies renouvelables », lu le 2026-12-17) ne cite pas l'éolien terrestre : il prévoit « Atteindre le 100 % d'énergies renouvelables au plus tard en 2060 […] par la montée en puissance des énergies renouvelables ». Codage +2 : déploiement « massif » explicitement revendiqué, y compris terrestre.",
+    "date_consultation": "2026-12-17"
+  },
+  {
+    "id": "pos_eol_dlf_environnement_energie",
+    "organisme": "Debout la France",
+    "titre": "Le projet de Debout la France — Environnement et énergie",
+    "url": "https://www.debout-la-france.fr/projet/environnement-energie/",
+    "date_publication": "2025-10-29",
+    "type": "programme",
+    "note": "Page lue le 2026-12-17 (métadonnées : publiée le 15 septembre 2022, modifiée le 29 octobre 2025 ; elle ne porte pas de mention « Projet 2027 », alors que la page d'accueil du projet indique que le programme est en cours d'actualisation pour 2027). Projet du parti du candidat, retenu comme son programme par le registre (reg_prog_dupont_aignan_2027). Mesure lue : « Mettre fin à l'augmentation de la Contribution au service public de l'électricité (CSPE) et redéployer les 4 milliards gâchés dans le solaire et l'éolien sur des filières d'avenir : 3 milliards à destination dans grand programme d'isolation des foyers […] 1 milliard à distribuer sur les projets nucléaires et déchets ». Le texte ajoute : « Une politique tournée vers l'éolien et le photovoltaïque ne pourra jamais tenir ses promesses. » Codage -1 : arrêt du financement, sans interdiction explicite des projets ; la page ne distingue pas l'éolien terrestre et en mer.",
+    "date_consultation": "2026-12-17"
+  },
+  {
+    "id": "pos_eol_batho_beaute",
+    "organisme": "Delphine Batho 2027",
+    "titre": "Priorités — La beauté pour vivre mieux",
+    "url": "https://www.delphinebatho.fr/priorites/la-beaute-pour-vivre-mieux/",
+    "type": "programme",
+    "note": "Page lue le 2026-12-17 (modifiée le 12 novembre 2026). Seule mention de l'éolien trouvée dans les priorités : « 03 Défendre et restaurer les paysages […] les éoliennes jetées en paquet sans écriture paysagère, l'objectif de beauté présidera à de grands changements ». Critique des conditions d'implantation, sans position sur la poursuite du développement : non positionnée.",
+    "date_consultation": "2026-12-17"
+  }
+]

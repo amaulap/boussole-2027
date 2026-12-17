@@ -1,0 +1,393 @@
+{
+  "id": "justice_peines_planchers",
+  "theme_id": "justice",
+  "intitule": "Faut-il instaurer des peines minimales de prison pour certains délits, que le juge ne pourrait écarter que par une décision spécialement motivée ?",
+  "contexte": "De 2007 à 2014, des peines minimales (« peines planchers ») s'appliquaient principalement aux récidivistes : le juge ne pouvait descendre en dessous que par une décision spécialement motivée. La loi du 15 août 2014 les a supprimées. Leur rétablissement fait l'objet de propositions de loi : en novembre 2026, un texte prévoyant une peine minimale de prison ferme dès la première condamnation pour violences volontaires a été discuté à l'Assemblée, puis retiré par son auteur le 27 novembre 2026.",
+  "indicateurs": [
+    "justice_peine_moyenne_recidivistes_2007",
+    "justice_prison_densite"
+  ],
+  "question_estimation": {
+    "indicateur_id": "justice_peine_moyenne_recidivistes_2007",
+    "enonce": "Juste avant les peines planchers (juillet 2007), un récidiviste recevait en moyenne environ 230 jours de prison (ferme et sursis avec mise à l'épreuve). Selon toi, combien de jours un mois plus tard ?",
+    "periode": "août 2007"
+  },
+  "arguments_pour": [
+    {
+      "texte": "Un effet sur la récidive a été mesuré : selon l'IPP, les personnes condamnées à une peine plancher après 2007 ont commis, dans les quatre ans suivant leur sortie, 11 % de délits visés par la loi en moins (estimation par régression) ; cet apprentissage s'observe aussi chez leurs co-condamnés.",
+      "nature": "fait",
+      "source_ids": [
+        "jus_ipp_note105_peines_planchers"
+      ]
+    },
+    {
+      "texte": "Une peine minimale rend la sanction prévisible et égale d'un tribunal à l'autre : l'auteur sait à l'avance ce qu'il encourt, la société affirme que certains actes appellent toujours une réponse ferme, et le juge garde la possibilité de s'en écarter en motivant sa décision.",
+      "nature": "valeur",
+      "source_ids": []
+    }
+  ],
+  "arguments_contre": [
+    {
+      "texte": "L'effet dissuasif global a été faible : l'IPP n'observe aucune baisse de la récidive à court terme après la loi de 2007, et la baisse mesurée ensuite se limite aux délits visés par la loi, les autres délits des mêmes personnes restant inchangés : pas de baisse globale de leur délinquance.",
+      "nature": "fait",
+      "source_ids": [
+        "jus_ipp_note105_peines_planchers"
+      ]
+    },
+    {
+      "texte": "Le coût en prison est important : la peine moyenne des récidivistes est passée d'environ 230 à 430 jours en un mois ; d'après une évaluation ministérielle citée par l'IPP, la loi a ajouté environ 4 000 détenus, soit un coût de l'ordre de 146 M€ par an (estimation basse), alors que la densité carcérale atteint 144,3 % (2026).",
+      "nature": "fait",
+      "source_ids": [
+        "jus_ipp_note105_peines_planchers",
+        "jus_dap_mesure_incarceration_202611"
+      ]
+    }
+  ],
+  "consensus_experts": "partiel",
+  "consensus_note": "Les évaluations quantitatives disponibles (IPP, note n° 105, mars 2024 ; évaluation du ministère de la Justice de 2012 citée par l'IPP) concordent sur une forte hausse des peines et de l'incarcération après 2007 et sur un effet dissuasif global faible. L'interprétation de l'effet ciblé (baisse de 11 % des délits visés chez les condamnés) reste débattue : le rapport n° 3476 de l'Assemblée (novembre 2026) montre que partisans et opposants des peines minimales citent la même étude.",
+  "consensus_source_ids": [
+    "jus_ipp_note105_peines_planchers",
+    "jus_an_rapport3476_peine_minimale"
+  ],
+  "cout_estime": null,
+  "arbitrage_avec": [
+    "justice_alternatives_incarceration"
+  ],
+  "positions": [
+    {
+      "candidat_id": "parti_rn",
+      "valeur": 2,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "Rétablir des peines minimales de prison pour les récidivistes, le trafic de drogue et les violences contre les forces de l'ordre, sauf décision spécialement motivée.",
+      "citation_courte": "tendant à l’instauration de peines planchers pour certains crimes et délits",
+      "source_ids": [
+        "pos_pp_an_ppl262_peines_planchers",
+        "pos_pp_cion_rn_tomatis"
+      ],
+      "date": "2024-09-17",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_renaissance",
+      "valeur": -1,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "S'opposer au rétablissement des peines minimales, jugées inefficaces, et privilégier des peines courtes réellement exécutées et individualisées.",
+      "citation_courte": "Considérant que la rigidité ne fait pas l’autorité, nous ne la soutiendrons pas.",
+      "source_ids": [
+        "pos_pp_cion_epr_marion",
+        "reg_renaissance_le_parti"
+      ],
+      "date": "2026-11-18",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_lfi",
+      "valeur": -2,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "Supprimer le dispositif de peines minimales proposé, au nom de l'individualisation des peines et de la réinsertion des condamnés.",
+      "citation_courte": "Vous faites de l’incarcération la règle et de l’individualisation des peines l’exception",
+      "source_ids": [
+        "pos_pp_an_amdt_cl1_lfi",
+        "pos_pp_cion_lfi_martin"
+      ],
+      "date": "2026-11-12",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_ps",
+      "valeur": -2,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "Refuser les peines minimales et privilégier une réponse pénale individualisée, avec prévention, protection des victimes et réinsertion.",
+      "citation_courte": "L'aggravation systématique des sanctions n'est pas une réponse",
+      "source_ids": [
+        "pos_pp_an_amdt_cl2_soc"
+      ],
+      "date": "2026-11-13",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_lr",
+      "valeur": 2,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "Instaurer des peines minimales de prison ferme dès la première condamnation pour violences volontaires, sauf décision spécialement motivée du juge.",
+      "citation_courte": "garantir l’exécution effective d’une peine minimale dès la première condamnation pour violences volontaires",
+      "source_ids": [
+        "pos_pp_an_ppl3335_peine_minimale",
+        "pos_pp_an_seance_20261126",
+        "pos_pp_senat_rapport219_peines_planchers"
+      ],
+      "date": "2026-10-13",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_ecologistes",
+      "valeur": -2,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "Refuser le rétablissement des peines minimales, jugées inefficaces, au nom du principe d'individualisation des peines.",
+      "citation_courte": "les peines planchers ont déjà fait la démonstration de leur inefficacité",
+      "source_ids": [
+        "pos_pp_an_amdt_cl5_ecos"
+      ],
+      "date": "2026-11-13",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_modem",
+      "valeur": 1,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "Approuver des seuils de peine auxquels le juge peut déroger par décision motivée, mais revoir le texte proposé (mineurs, marge du juge, moyens).",
+      "citation_courte": "laisse au juge la faculté d’y déroger par une décision motivée",
+      "source_ids": [
+        "pos_pp_cion_dem_brocard",
+        "reg_modem_accueil"
+      ],
+      "date": "2026-11-18",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_horizons",
+      "valeur": 1,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "Rétablir des peines minimales pour certaines violences, en récidive ou contre les dépositaires de l'autorité publique, sur une base juridique solide.",
+      "citation_courte": "nous avons défendu le rétablissement des peines minimales pour les violences commises en récidive",
+      "source_ids": [
+        "pos_pp_cion_hor_albertini"
+      ],
+      "date": "2026-11-18",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_pcf",
+      "valeur": -2,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "S'opposer aux peines minimales, jugées contraires à l'individualisation des peines et sans effet prouvé sur la récidive.",
+      "citation_courte": "Nous nous opposons frontalement à cette proposition de loi",
+      "source_ids": [
+        "pos_pp_cion_gdr_faucillon"
+      ],
+      "date": "2026-11-18",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_udr",
+      "valeur": 2,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "Instaurer des peines minimales de prison exécutées dès la première condamnation pour violences, avec des seuils plus élevés que ceux proposés.",
+      "citation_courte": "qui frappe sera puni et la peine sera exécutée",
+      "source_ids": [
+        "pos_pp_cion_udr_ricourt_vaginay"
+      ],
+      "date": "2026-11-18",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_marine_le_pen",
+      "valeur": 2,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "Rétablir des peines minimales de prison pour les récidivistes, le trafic de drogue et les violences contre les forces de l'ordre, sauf décision spécialement motivée.",
+      "citation_courte": "tendant à l’instauration de peines planchers pour certains crimes et délits",
+      "source_ids": [
+        "pos_pp_an_ppl262_peines_planchers"
+      ],
+      "date": "2024-09-17",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_jean_luc_melenchon",
+      "valeur": -2,
+      "origine": "declaration",
+      "via_parti": true,
+      "proposition_anonymisee": "Supprimer le dispositif de peines minimales proposé, au nom de l'individualisation des peines et de la réinsertion des condamnés.",
+      "source_ids": [
+        "pos_pp_an_amdt_cl1_lfi",
+        "pos_pp_cion_lfi_martin"
+      ],
+      "date": "2026-11-12",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_raphael_glucksmann",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_gabriel_attal",
+      "valeur": -1,
+      "origine": "declaration",
+      "via_parti": true,
+      "proposition_anonymisee": "S'opposer au rétablissement des peines minimales, jugées inefficaces, et privilégier des peines courtes réellement exécutées et individualisées.",
+      "source_ids": [
+        "pos_pp_cion_epr_marion",
+        "reg_renaissance_le_parti"
+      ],
+      "date": "2026-11-18",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_edouard_philippe",
+      "valeur": 2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Rétablir les peines minimales, en particulier pour les violences graves et les atteintes aux forces de l'ordre, aux pompiers et aux professeurs.",
+      "citation_courte": "Le rétablissement des peines planchers.",
+      "source_ids": [
+        "pos_prison_philippe_justice"
+      ],
+      "date": "2026-11-18",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_bruno_retailleau",
+      "valeur": 2,
+      "origine": "declaration",
+      "via_parti": true,
+      "proposition_anonymisee": "Instaurer des peines minimales de prison ferme dès la première condamnation pour violences volontaires, sauf décision spécialement motivée du juge.",
+      "source_ids": [
+        "pos_pp_an_ppl3335_peine_minimale",
+        "pos_pp_an_seance_20261126"
+      ],
+      "date": "2026-10-13",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_fabien_roussel",
+      "valeur": -2,
+      "origine": "declaration",
+      "via_parti": true,
+      "proposition_anonymisee": "S'opposer aux peines minimales, jugées contraires à l'individualisation des peines et sans effet prouvé sur la récidive.",
+      "source_ids": [
+        "pos_pp_cion_gdr_faucillon"
+      ],
+      "date": "2026-11-18",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_nathalie_arthaud",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_anasse_kazib",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_delphine_batho",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_antoine_mikolajczak",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_clara_egger",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_juan_branco",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_natacha_polony",
+      "valeur": 2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Instaurer des peines minimales de prison ferme, courtes et incompressibles, dès la première condamnation pour violence, infraction avec arme ou trafic de drogue.",
+      "citation_courte": "Des peines planchers de prison ferme, courtes, immédiates et incompressibles",
+      "source_ids": [
+        "pos_pp_polony_mesures"
+      ],
+      "date": "2026-12-17",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_dominique_de_villepin",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_david_lisnard",
+      "valeur": 2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Rétablir les peines minimales pour les récidivistes et appliquer une sanction, même courte, dès la première infraction.",
+      "citation_courte": "rétablir les peines planchers pour les récidivistes",
+      "source_ids": [
+        "pos_altinc_lisnard_securite"
+      ],
+      "date": "2026-11-17",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_nicolas_dupont_aignan",
+      "valeur": 2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Rétablir et élargir les peines minimales pour toute agression contre policiers, gendarmes, pompiers, enseignants et soignants.",
+      "citation_courte": "Réinstaurer et élargir les peines plancher pour toute agression contre policiers, gendarmes, pompiers, enseignants, soignants.",
+      "source_ids": [
+        "pos_altinc_dlf_justice"
+      ],
+      "date": "2026-12-15",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_florian_philippot",
+      "valeur": 2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Rétablir les peines minimales et généraliser les sanctions dès la première infraction.",
+      "citation_courte": "Il convient donc de réinstaurer les peines planchers",
+      "source_ids": [
+        "pos_fdp_philippot_projet_pdf"
+      ],
+      "date": "2026-09-24",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_eric_zemmour",
+      "valeur": 2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Instaurer des peines minimales et mettre fin aux aménagements de peine.",
+      "citation_courte": "Peines plancher et loi anti-casseurs",
+      "source_ids": [
+        "reg_prog_zemmour_2027"
+      ],
+      "date": "2026-12-17",
+      "statut": "verifie"
+    }
+  ],
+  "date_maj": "2026-12-17"
+}

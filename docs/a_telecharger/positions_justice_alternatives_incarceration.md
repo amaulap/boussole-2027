@@ -1,0 +1,12 @@
+# Documents à trouver ou à lire à la main — positions de `justice_alternatives_incarceration`
+
+Recherche du 2026-12-17. Tant que ces documents ne sont pas lus, la position correspondante reste `a_verifier` (exclue du score) ou `non_positionne`.
+
+| # | Document recherché | Ce qu'il faut y lire | Pour quel champ |
+|---|---|---|---|
+| 1 | Suite de la deuxième lecture à l'Assemblée de la proposition de loi « visant à faire exécuter les peines d'emprisonnement ferme » (texte n° 1655 ; séance annoncée pour le 9 avril 2026 par la presse spécialisée). Le dossier https://www.assemblee-nationale.fr/dyn/17/dossiers/execution_peines_emprisonnement_ferme s'arrête au rapport n° 2614 (1er avril 2026). | Scrutin public éventuel en séance (article 1er ou ensemble) : il serait plus récent que le scrutin n° 1243 du 3 avril 2025 et le remplacerait pour les positions « vote » | Positions `vote` des 10 partis |
+| 2 | Entretien de Bruno Retailleau dans *La France en face* (CNews, 1er juin 2026), vidéo ; seul le court texte d'accompagnement a été lu (`pos_altinc_presse_cnews_retailleau_2026`). Thème « Justice » du site de campagne marqué « À venir » au 2026-12-17. | Position sur l'aménagement des courtes peines (et pas seulement pour les mineurs), citée mot pour mot | `candidat_bruno_retailleau` (aujourd'hui `a_verifier`) |
+| 3 | Entretien de Bruno Retailleau au *Parisien* (octobre 2024, accès payant), connu par `pos_altinc_presse_publicsenat_retailleau_2024` | Citation complète sur les courtes peines et la loi de 2019 | Idem (piste ancienne, propos de ministre) |
+| 4 | Plan « justice » ou « sécurité » de Marine Le Pen s'il est publié sur https://marinelepen.com/actualites (plans publiés un par un ; aucun sur la justice au 2026-12-17) | Position sur les aménagements de peine et les courtes peines | `candidat_marine_le_pen` (aujourd'hui `a_verifier`) |
+| 5 | Livre complet *L'Avenir en commun* (2026), au-delà de la page web du chapitre « Libertés publiques et sûreté » | Une mesure explicite sur les peines alternatives ou l'aménagement des courtes peines (la page web dit seulement « Sortir de la logique du tout carcéral ») | `candidat_jean_luc_melenchon` (aujourd'hui `a_verifier`) |
+| 6 | Livret « justice » de Natacha Polony (rubrique « Justice — En rédaction » sur https://www.npolony.fr/projet) | Position générale sur les aménagements, au-delà de la mesure 10 (violences, armes, narcotrafic) ; date de la mesure | `candidat_natacha_polony` (codée -1, date = date de consultation) |

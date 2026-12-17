@@ -1,0 +1,111 @@
+[
+  {
+    "id": "pos_th35_lfi_plan_automobile",
+    "organisme": "La France insoumise / campagne Mélenchon 2027",
+    "titre": "Les plans d'investissement productif de L'Avenir en commun — Automobile",
+    "url": "https://melenchon2027.fr/programme/plans-investissement/automobile/",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-12-11",
+    "type": "programme",
+    "note": "Page lue le 2026-12-17 (métadonnées : publiée le 10 octobre 2026, modifiée le 11 décembre 2026 ; date retenue : version lue). La page présente les plans d'investissement productif comme « complémentaires de L'Avenir en commun », élaborés « au sein de l'espace programme de la campagne ». Passage lu : « C'est donc la quasi-intégralité de la production des 700 000 voitures thermiques et hybrides fabriquées chaque année qu'il faudra convertir à l'électrique d'ici 2032 […] Cette politique volontariste permettra d'anticiper l'interdiction à la vente des véhicules thermiques neufs prévue pour 2035 par l'Union européenne et de prendre un avantage décisif en amont de cette échéance. » Codage +1 (et non +2) : le texte prend l'échéance 2035 comme cadre et veut la devancer, mais ne dit pas explicitement qu'il faut la maintenir face à la révision en cours."
+  },
+  {
+    "id": "pos_th35_ecologistes_programme_2026",
+    "organisme": "Les Écologistes",
+    "titre": "Pour une prospérité écologique — le nouveau programme des Écologistes (PDF, juillet 2026)",
+    "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-07-15",
+    "type": "programme",
+    "note": "[Question voitures 2035] PDF de 208 pages lié depuis la page « Projet 2027 » du parti (https://lesecologistes.fr/share/page/6ImK65GKUnvibm33WGkjkj/projet). Couverture : « JUILLET 2026 » ; métadonnées : créé le 15 juillet 2026, modifié le 25 août 2026. Partie « 3. Garantir la liberté de se déplacer autrement », mesure « 1. Créer un parc social de voitures électriques » (p. 22) : « Maintenir l'objectif de 100 % de véhicules zéro émission en 2035 pour les ventes de véhicules neufs. » Codage +2 : la mesure est une proposition explicite du programme. [Question taxe carbone] PDF de 208 pages (métadonnées : créé le 15 juillet 2026, modifié le 25 août 2026), lié depuis la page « Projet 2027 » du parti. Recherche dans le texte : aucune occurrence de « taxe carbone », « composante carbone » ou « prix du carbone ». On y lit seulement « Transférer une part de la Contribution Climat Énergie vers les collectivités disposant d’un Plan Climat Air-Énergie Territorial (PCAET) ambitieux » et le refus de l'extension du marché carbone européen aux particuliers. [Consolidation 2026-12-17] PDF relu : mesure 6 du chapitre « Gagner la bataille du climat » : « Structurer et amplifier les filières françaises et européennes de production d’énergies renouvelables. Soutenir fiscalement et réglementairement ces entreprises […] dans les secteurs stratégiques des parcs éoliens offshore et terrestre […] » (question éolien terrestre) ; mesure 7 : « Planifier la sortie du nucléaire. Mettre fin aux nouveaux programmes EPR-2 et SMR extrêmement dispendieux. » (question nouveaux réacteurs). Source fusionnée : id pos_tc_ecologistes_programme_pdf retiré (même URL)."
+  },
+  {
+    "id": "pos_th35_lr_tribune_energie_2025",
+    "organisme": "Les Républicains",
+    "titre": "Rebâtir un parc nucléaire et stopper le financement des renouvelables, notre plan pour l'énergie (tribune publiée sur le site du parti)",
+    "url": "https://republicains.fr/actualites/2025/07/02/rebatir-un-parc-nucleaire-et-stopper-le-financement-des-renouvelables-notre-plan-pour-lenergie/",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2025-07-02",
+    "type": "declaration",
+    "note": "Page lue le 2026-12-17, datée du 02.07.2025. Tribune signée par « Le président LR Bruno Retailleau, le vice-président délégué François-Xavier Bellamy et le vice-président du parti Julien Aubert » (renvoi à LeFigaro.fr). Passage lu : « C'est ce principe [neutralité technologique] qui doit également structurer la nouvelle approche de la décarbonation des véhicules, en sortant d'un agenda qui impose une seule technologie pour la voiture à horizon 2035 : cette réglementation, à laquelle nos députés européens s'étaient opposés, menace toute notre filière automobile […] la règle même doit maintenant être entièrement remise à plat. » Codage -2 : opposition explicite et appuyée à l'objectif 2035, au nom de la neutralité technologique. Aucune prise de position plus récente du parti ou du candidat n'a été trouvée (le thème « Écologie » du projet https://www.avecretailleau.fr/projet est « À venir » au 2026-12-17)."
+  },
+  {
+    "id": "pos_th35_dlf_automobilistes",
+    "organisme": "Debout la France",
+    "titre": "Le projet de Debout la France — Automobilistes et Motards",
+    "url": "https://www.debout-la-france.fr/projet/transport-automobilistes/",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-12-17",
+    "type": "programme",
+    "note": "Page lue le 2026-12-17 (métadonnées : publiée le 15 septembre 2022, modifiée le 17 décembre 2026 ; date retenue : version lue ; la date de rédaction de la mesure elle-même n'est pas connue). Rubrique « SAUVER L'INDUSTRIE AUTOMOBILE FRANÇAISE MENACÉE DE DISPARITION » : « Supprimer l'interdiction des véhicules thermiques à l'horizon 2035 imposée par l'UE. » Codage -2 : proposition inverse de la mesure, explicite. Projet du parti du candidat, retenu comme son programme par le registre (reg_prog_dupont_aignan_2027)."
+  },
+  {
+    "id": "pos_th35_pe_votes_20261215",
+    "organisme": "Parlement européen (portail officiel de données ouvertes)",
+    "titre": "Décisions de la séance plénière du 15 décembre 2026 (MTG-PL-2026-12-15), votes par appel nominal sur le rapport A10-0315/2026 (normes CO2 des véhicules légers neufs) : proposition de rejet (amendements 64= 178=, vote n° 202336) et proposition de la Commission (vote n° 201984)",
+    "url": "https://data.europarl.europa.eu/api/v2/meetings/MTG-PL-2026-12-15/decisions?format=application%2Fld%2Bjson&offset=0&limit=1000",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-12-15",
+    "type": "vote_parlementaire",
+    "note": "Fichier officiel lu le 2026-12-17 (le relevé nominal PV-10-2026-12-15-RCV_FR, xml/pdf/html, renvoie une page de contrôle anti-robot vide : voir docs/a_telecharger/positions_energie_thermique_2035.md). Vote n° 202336, « Proposition de rejet - Am 64= 178= » de la proposition de la Commission (déposée par « Verts/ALE / The Left ») : 92 pour, 542 contre, 13 abstentions, rejetée. Vote n° 201984, « Proposition de la Commission » (texte amendé) : 363 pour, 189 contre, 102 abstentions, adopté ; selon le communiqué du Parlement (ene_pe_position_co2_voitures_2026), ce texte ramène l'objectif 2035 de 100 % à 95 %, dont jusqu'à 7,5 % par des crédits. Rattachement des eurodéputés français à leur parti national : fiches officielles https://data.europarl.europa.eu/api/v2/meps/<identifiant> (adhésion « NATIONAL_POLITICAL_GROUP » en cours au 2026-12-15), pour les 81 eurodéputés français listés par https://data.europarl.europa.eu/api/v2/meps/show-current?country-of-representation=FR ; décompte fait par le rédacteur ; « non votant » = membre absent des trois listes. Rejet (202336) : Les Écologistes 5 pour ; La France insoumise 6 pour (3 non votants) ; Rassemblement national 25 contre (4 non votants) ; Les Républicains 6 contre ; Renaissance 6 contre ; MoDem 3 contre ; Horizons 2 contre ; Parti socialiste 9 contre (1 non votant) ; Place publique 3 contre, dont Raphaël Glucksmann ; Identité Libertés 4 contre ; Reconquête 1 contre ; UDI 1 contre ; sans parti 2 contre. Texte (201984) : Les Écologistes 5 contre ; La France insoumise 6 contre ; Rassemblement national 25 contre ; Les Républicains 5 pour, 1 abstention ; Renaissance 6 pour ; MoDem 3 pour ; Horizons 2 pour ; Parti socialiste 9 pour ; Place publique 3 pour, dont Raphaël Glucksmann ; Identité Libertés 4 abstentions ; Reconquête 1 contre ; UDI 1 pour ; sans parti 2 pour. Codage : voter pour le rejet = maintenir le règlement en vigueur (objectif de 100 %) → +2 si unanime ; voter contre le rejet puis pour le texte à 95 % = soutien à une alternative qui exclut la mesure tout en gardant un objectif élevé → -1 ; voter contre le rejet et contre le texte à 95 % → -2 (refus du maintien sans soutien à l'objectif intermédiaire). Le vote contre le texte final, pris seul, est ambigu (il vient à la fois de partisans du 100 % et d'adversaires de tout objectif) : il ne sert jamais seul au codage."
+  },
+  {
+    "id": "pos_th35_an_scrutin_832",
+    "organisme": "Assemblée nationale",
+    "titre": "Analyse du scrutin n° 832 — amendement de suppression n° 12 de M. Grenon et amendements identiques à l'article 35 du projet de loi portant diverses dispositions d'adaptation au droit de l'Union européenne (première lecture)",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/832",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2025-02-17",
+    "type": "vote_parlementaire",
+    "note": "Lu le 2026-12-17. 65 votants, 64 exprimés, 34 pour, 30 contre, 1 abstention : l'Assemblée a adopté la suppression de l'article. Votes des groupes : RN pour 28 ; EPR pour 1, contre 10 (1 non-votant : la présidente) ; LFI-NFP contre 7 ; SOC contre 3, abstention 1 ; DR pour 2 ; ECOS contre 4 (1 non-votant : président de séance) ; DEM contre 2 ; HOR contre 3 ; LIOT contre 1 ; GDR aucun votant ; UDR pour 2 (sur 16 membres) ; non-inscrits pour 1. Contenu de l'article : voir pos_th35_an_amdt_12 (date du scrutin : séance du lundi 17 février 2025, selon l'article de LCP https://lcp.fr/actualites/fin-de-la-vente-des-voitures-thermiques-neuves-en-2035-l-assemblee-s-y-oppose-lors-d-un, lu le 2026-12-17). Retenu comme vote seulement pour l'UDR, qui n'a pas d'eurodéputé : pour les autres partis, le vote plus récent du Parlement européen du 15/12/2026 (pos_th35_pe_votes_20261215) est retenu."
+  },
+  {
+    "id": "pos_th35_an_amdt_12",
+    "organisme": "Assemblée nationale",
+    "titre": "Amendement n° 12 de M. Grenon à l'article 35 du projet de loi portant diverses dispositions d'adaptation au droit de l'Union européenne (n° 631)",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/0631/AN/12.pdf",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2024-12-03",
+    "type": "vote_parlementaire",
+    "note": "Lu le 2026-12-17 ; mention « Adopté ». Dispositif : « Supprimer cet article. » Exposé sommaire : « cet article vise à aligner la législation nationale sur l'objectif européen d'interdiction de la vente des voitures thermiques d'ici à 2035 » (la loi d'orientation des mobilités fixant 2040). Sert à décrire l'objet du scrutin n° 832."
+  },
+  {
+    "id": "pos_th35_rn_programme_legislatives_2024",
+    "organisme": "Rassemblement national",
+    "titre": "Élections législatives anticipées des 30 juin et 7 juillet 2024 — « Un projet, une méthode » (programme, PDF)",
+    "url": "http://web.archive.org/web/20261207162519/https://rassemblementnational.fr/documents/202406-programme.pdf",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2024-06-25",
+    "type": "declaration",
+    "note": "Programme d'une élection précédente (législatives 2024), utilisé comme déclaration datée. Le site rassemblementnational.fr renvoie une redirection de protection (307) ; le PDF original (https://rassemblementnational.fr/documents/202406-programme.pdf) a été lu le 2026-12-17 dans sa copie archivée du 2026-12-07 (lien trouvé sur une page archivée du site du parti). Date de création du PDF : 25 juin 2024. Chapitre « 6 Défendre la qualité de vie des Français en refusant toute écologie punitive » : « Renoncer à l'interdiction de la vente des voitures à moteur thermique à l'horizon 2035 et inciter les constructeurs français à développer des véhicules propres abordables ». Le programme des européennes 2024 du parti (https://rassemblementnational.fr/documents/202411-programme-europeennes.pdf, copie archivée lue le 2026-12-17) va dans le même sens : « abrogeant les normes européennes absurdes comme l'interdiction de la vente des voitures à moteur thermique en 2035 ». Codage -2 : proposition inverse, explicite."
+  },
+  {
+    "id": "pos_th35_an_amdt_41",
+    "organisme": "Assemblée nationale",
+    "titre": "Amendement n° 41 (M. Renault, Mme Le Pen et les députés du groupe Rassemblement National) à l'article 35 du projet de loi portant diverses dispositions d'adaptation au droit de l'Union européenne (n° 631)",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/0631/AN/41.pdf",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2024-12-04",
+    "type": "declaration",
+    "note": "Lu le 2026-12-17 ; daté du 4 décembre 2024, mention « Adopté » ; « Mme Le Pen » figure parmi les signataires. Dispositif : « Supprimer cet article. » Exposé sommaire : l'article 35 prévoit la mise en cohérence de l'objectif national de 2040 « avec celui adopté à l'échelle européenne dans le cadre du règlement (UE) 2023/851 », objectif qualifié de « pourtant déjà contestable en l'état » ; « le présent amendement vise à supprimer l'article 35 afin de protéger les ménages modestes, les territoires et l'industrie française ». Source complémentaire de la position de la candidate (reprise via le parti)."
+  },
+  {
+    "id": "pos_th35_reconquete_europeennes_2024",
+    "organisme": "Reconquête",
+    "titre": "Notre projet pour l'Europe des nations et de la civilisation — les 92 propositions de Reconquête ! (élections européennes du 9 juin 2024, PDF)",
+    "url": "https://assets.ericzemmour.fr/document/Programme%20Reconqu%C3%AAte%20Europ%C3%A9ennes%202024.pdf",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2024-05-14",
+    "type": "declaration",
+    "note": "Lu le 2026-12-17 ; PDF de 18 pages hébergé sur le site du candidat, date de création 14 mai 2024 ; la couverture porte « liste soutenue par ÉRIC ZEMMOUR » (tête de liste : Marion Maréchal, qui a depuis quitté le parti). Programme d'une élection précédente du parti présidé par le candidat, utilisé comme déclaration datée. Rubrique sur les normes : « Abroger toutes les directives et règlements du Pacte vert » ; « Supprimer l'interdiction de la vente de véhicules thermiques à l'horizon 2035 ». Codage -2 : proposition inverse, explicite. Les « priorités » 2027 du candidat (reg_prog_zemmour_2027) ne traitent pas le sujet."
+  },
+  {
+    "id": "pos_th35_pcf_empreinte_2050",
+    "organisme": "Parti communiste français",
+    "titre": "Empreinte 2050 — plan climat pour la France (PDF, novembre 2023)",
+    "url": "http://23.pcf.fr/sites/default/files/20231106-pcf-plan_climat-empreinte_2050.pdf",
+    "date_consultation": "2026-12-17",
+    "type": "declaration",
+    "note": "NON LU : le 2026-12-17, ce lien (trouvé par recherche web) renvoie « 503 Backend fetch failed » et l'adresse équivalente sur www.pcf.fr une erreur 404 ; aucune copie archivée. L'extrait du moteur de recherche (non vérifié) indique que le scénario retient « l'arrêt de la vente en France des véhicules légers thermiques ou hybrides neufs en 2035 ». Piste seulement : position a_verifier, exclue du score."
+  }
+]

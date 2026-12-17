@@ -1,0 +1,579 @@
+{
+  "id": "energie_nouveaux_reacteurs",
+  "theme_id": "energie",
+  "intitule": "Faut-il construire de nouveaux réacteurs nucléaires ?",
+  "contexte": "Le nucléaire a fourni 68,1 % de l'électricité produite en France métropolitaine en 2025. La programmation pluriannuelle de l'énergie, fixée par décret le 12 février 2026, prévoit six réacteurs EPR2 et huit en option. Le 10 décembre 2026, le conseil d'administration d'EDF a autorisé la décision d'investissement pour les six premiers (Penly, Gravelines, Bugey), sur la base d'un devis de 72,8 Md€ (euros 2020), sous réserve de l'accord de la Commission européenne sur les aides d'État et d'une garantie prévue par la loi de finances pour 2027. EDF vise une première mise en service en 2038.",
+  "indicateurs": [
+    "energie_part_nucleaire_production",
+    "energie_cout_epr2_estimations",
+    "energie_cout_systeme_electrique_2060"
+  ],
+  "question_estimation": {
+    "indicateur_id": "energie_part_nucleaire_production",
+    "enonce": "Selon toi, quelle part de l'électricité produite en France métropolitaine en 2025 venait du nucléaire ?",
+    "periode": "2025"
+  },
+  "arguments_pour": [
+    {
+      "texte": "RTE conclut « avec un bon niveau de confiance » que garder au moins 40 GW de nucléaire grâce à de nouveaux réacteurs peut coûter moins cher à long terme qu'un système 100 % renouvelable, qui exige beaucoup de stockage et de réseaux : environ 59 à 66 Md€ par an en 2060 pour ses scénarios avec nouveaux réacteurs, contre 71 à 80 Md€ sans.",
+      "nature": "projection",
+      "source_ids": [
+        "ene_rte_fe2050"
+      ]
+    },
+    {
+      "texte": "Le parc actuel vieillit : RTE envisage la fermeture des réacteurs de deuxième génération à partir de la décennie 2040. Comme un EPR2 demande plus de dix ans (premier réacteur visé en 2038 pour une décision prise fin 2026), il faut décider dès maintenant pour disposer d'une production pilotable et bas carbone au moment où ces fermetures commenceront.",
+      "nature": "projection",
+      "source_ids": [
+        "ene_rte_bp2025",
+        "ene_edf_fid_epr2_2026"
+      ]
+    },
+    {
+      "texte": "Un parc nucléaire national renforce la souveraineté énergétique : une électricité pilotable, produite sur le territoire et peu émettrice réduit la dépendance aux combustibles fossiles importés et aux aléas de la météo.",
+      "nature": "valeur",
+      "source_ids": []
+    }
+  ],
+  "arguments_contre": [
+    {
+      "texte": "La Cour des comptes constate une « dérive systématique des calendriers et des coûts » des EPR : Flamanville 3 a coûté au total environ 23,7 Md€ (euros 2023), et le coût estimé des six EPR2 est passé de 51,7 Md€ en 2022 à 67,4 Md€ fin 2023, puis 72,8 Md€ en 2025 (euros 2020). Elle juge que l'accumulation des risques « pourrait conduire à un échec du programme ».",
+      "nature": "fait",
+      "source_ids": [
+        "ene_ccomptes_epr_2025",
+        "ene_ccomptes_epr_2025_cp",
+        "ene_edf_devis_epr2_2025"
+      ]
+    },
+    {
+      "texte": "L'intérêt économique dépend du coût de financement : selon RTE, avec un coût du capital supérieur de trois points, un scénario avec nouveaux réacteurs coûterait autant que le meilleur scénario 100 % renouvelable. Le programme repose d'ailleurs sur un prêt public couvrant 60 % du devis et un prix garanti d'environ 100 €/MWh (euros 2024) pendant 40 ans.",
+      "nature": "projection",
+      "source_ids": [
+        "ene_rte_fe2050",
+        "ene_edf_fid_epr2_2026"
+      ]
+    },
+    {
+      "texte": "Le nucléaire produit des déchets radioactifs à gérer sur des durées très longues et comporte un risque d'accident, faible mais aux conséquences lourdes ; on peut préférer investir dans des sources bas carbone plus rapides à installer et plus faciles à répartir sur le territoire.",
+      "nature": "valeur",
+      "source_ids": []
+    }
+  ],
+  "consensus_experts": "partiel",
+  "consensus_note": "RTE, gestionnaire du réseau, juge la construction de nouveaux réacteurs pertinente économiquement à long terme, sous condition d'un financement comparable aux autres technologies bas carbone, et estime que nucléaire et renouvelables sont tous deux nécessaires à une décarbonation rapide. La Cour des comptes souligne des risques persistants de coûts et de délais et une rentabilité non établie à la date de son rapport (janvier 2025). Ces organismes s'accordent sur le besoin de production bas carbone, pas sur le coût du nouveau nucléaire.",
+  "consensus_source_ids": [
+    "ene_rte_fe2050",
+    "ene_rte_bp2025",
+    "ene_ccomptes_epr_2025"
+  ],
+  "cout_estime": null,
+  "arbitrage_avec": [
+    "finances_deficit_3pct",
+    "energie_eolien_terrestre"
+  ],
+  "positions": [
+    {
+      "candidat_id": "parti_rn",
+      "valeur": 2,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "Inscrire dans la loi la construction de nouveaux réacteurs : au moins 12 GW engagés d'ici 2026, 12 GW d'ici 2030 et 46 GW d'ici 2035.",
+      "citation_courte": "De construire de nouveaux réacteurs nucléaires avec pour l’objectif",
+      "source_ids": [
+        "pos_enr_an_amdt148_rn_2025"
+      ],
+      "date": "2025-06-11",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_rn",
+      "valeur": 2,
+      "origine": "vote",
+      "via_parti": false,
+      "proposition_anonymisee": "A voté pour la loi de 2023 qui accélère la construction de nouveaux réacteurs nucléaires près des sites existants.",
+      "source_ids": [
+        "pos_enr_an_scrutin_1533_2023"
+      ],
+      "date": "2023-05-16",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_renaissance",
+      "valeur": 2,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "Mettre en chantier quatorze nouveaux réacteurs nucléaires, dont la construction sera accélérée par la loi adoptée en 2023.",
+      "citation_courte": "Nous mettrons en chantier 14 nouveaux réacteurs nucléaires",
+      "source_ids": [
+        "reg_prog_ensemble_legislatives_2024"
+      ],
+      "date": "2024-06-20",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_renaissance",
+      "valeur": 2,
+      "origine": "vote",
+      "via_parti": false,
+      "proposition_anonymisee": "A voté pour la loi de 2023 qui accélère la construction de nouveaux réacteurs nucléaires près des sites existants.",
+      "source_ids": [
+        "pos_enr_an_scrutin_1533_2023"
+      ],
+      "date": "2023-05-16",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_lfi",
+      "valeur": -2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Arrêter le programme de nouveaux réacteurs et fermer progressivement les centrales existantes, sans les prolonger au-delà de 60 ans.",
+      "citation_courte": "arrêter le programme de nouveau nucléaire (EPR2)",
+      "source_ids": [
+        "pos_eme_lfi_aec_energie",
+        "reg_prog_melenchon_2027"
+      ],
+      "date": "2026-11-06",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_lfi",
+      "valeur": -2,
+      "origine": "vote",
+      "via_parti": false,
+      "proposition_anonymisee": "A voté contre la loi de 2023 qui accélère la construction de nouveaux réacteurs nucléaires près des sites existants.",
+      "source_ids": [
+        "pos_enr_an_scrutin_1533_2023"
+      ],
+      "date": "2023-05-16",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_ps",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_ps",
+      "valeur": 0,
+      "origine": "vote",
+      "via_parti": false,
+      "proposition_anonymisee": "S'est abstenu sur la loi de 2023 qui accélère la construction de nouveaux réacteurs, préférant trancher ce choix dans une loi de programmation de l'énergie.",
+      "source_ids": [
+        "pos_enr_an_scrutin_1533_2023",
+        "pos_enr_an_cr_seance_16052023"
+      ],
+      "date": "2023-05-16",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_lr",
+      "valeur": 1,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "Faire de la reconstruction d'un parc nucléaire la priorité, en commençant par prolonger les centrales actuelles.",
+      "citation_courte": "Notre priorité doit être de rebâtir un parc nucléaire",
+      "source_ids": [
+        "pos_th35_lr_tribune_energie_2025"
+      ],
+      "date": "2025-07-02",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_lr",
+      "valeur": 2,
+      "origine": "vote",
+      "via_parti": false,
+      "proposition_anonymisee": "A voté pour la loi de 2023 qui accélère la construction de nouveaux réacteurs nucléaires près des sites existants.",
+      "source_ids": [
+        "pos_enr_an_scrutin_1533_2023"
+      ],
+      "date": "2023-05-16",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_ecologistes",
+      "valeur": -2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Planifier la sortie du nucléaire : arrêter les nouveaux programmes de grands et de petits réacteurs, et étaler sur vingt ans l'arrêt du parc.",
+      "citation_courte": "Mettre fin aux nouveaux programmes EPR-2 et SMR extrêmement dispendieux",
+      "source_ids": [
+        "pos_th35_ecologistes_programme_2026"
+      ],
+      "date": "2026-07-15",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_ecologistes",
+      "valeur": -2,
+      "origine": "vote",
+      "via_parti": false,
+      "proposition_anonymisee": "A voté contre la loi de 2023 qui accélère la construction de nouveaux réacteurs nucléaires près des sites existants.",
+      "source_ids": [
+        "pos_enr_an_scrutin_1533_2023"
+      ],
+      "date": "2023-05-16",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_modem",
+      "valeur": 2,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "Mettre en chantier quatorze nouveaux réacteurs nucléaires, dont la construction sera accélérée par la loi adoptée en 2023.",
+      "citation_courte": "Nous mettrons en chantier 14 nouveaux réacteurs nucléaires",
+      "source_ids": [
+        "reg_prog_ensemble_legislatives_2024"
+      ],
+      "date": "2024-06-20",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_modem",
+      "valeur": 2,
+      "origine": "vote",
+      "via_parti": false,
+      "proposition_anonymisee": "A voté pour la loi de 2023 qui accélère la construction de nouveaux réacteurs nucléaires près des sites existants.",
+      "source_ids": [
+        "pos_enr_an_scrutin_1533_2023"
+      ],
+      "date": "2023-05-16",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_horizons",
+      "valeur": 2,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "Mettre en chantier quatorze nouveaux réacteurs nucléaires, dont la construction sera accélérée par la loi adoptée en 2023.",
+      "citation_courte": "Nous mettrons en chantier 14 nouveaux réacteurs nucléaires",
+      "source_ids": [
+        "reg_prog_ensemble_legislatives_2024"
+      ],
+      "date": "2024-06-20",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_horizons",
+      "valeur": 2,
+      "origine": "vote",
+      "via_parti": false,
+      "proposition_anonymisee": "A voté pour la loi de 2023 qui accélère la construction de nouveaux réacteurs nucléaires près des sites existants.",
+      "source_ids": [
+        "pos_enr_an_scrutin_1533_2023"
+      ],
+      "date": "2023-05-16",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_pcf",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "parti_pcf",
+      "valeur": 1,
+      "origine": "vote",
+      "via_parti": false,
+      "proposition_anonymisee": "A voté majoritairement pour la loi de 2023 qui accélère la construction de nouveaux réacteurs, avec de nombreuses voix contre ou abstentions.",
+      "source_ids": [
+        "pos_enr_an_scrutin_1533_2023"
+      ],
+      "date": "2023-05-16",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_udr",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "parti_udr",
+      "valeur": 2,
+      "origine": "vote",
+      "via_parti": false,
+      "proposition_anonymisee": "A voté pour inscrire dans la loi de nouvelles capacités nucléaires (27 GW d'ici 2050, dont au moins 10 GW engagés d'ici 2026).",
+      "source_ids": [
+        "pos_enr_an_scrutin_2521_2025"
+      ],
+      "date": "2025-06-18",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_marine_le_pen",
+      "valeur": 2,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "Inscrire dans la loi la construction de nouveaux réacteurs : au moins 12 GW engagés d'ici 2026, 12 GW d'ici 2030 et 46 GW d'ici 2035.",
+      "citation_courte": "De construire de nouveaux réacteurs nucléaires avec pour l’objectif",
+      "source_ids": [
+        "pos_enr_an_amdt148_rn_2025"
+      ],
+      "date": "2025-06-11",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_marine_le_pen",
+      "valeur": 2,
+      "origine": "vote",
+      "via_parti": false,
+      "proposition_anonymisee": "A voté pour la loi de 2023 qui accélère la construction de nouveaux réacteurs nucléaires près des sites existants.",
+      "source_ids": [
+        "pos_enr_an_scrutin_1533_2023"
+      ],
+      "date": "2023-05-16",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_jean_luc_melenchon",
+      "valeur": -2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Arrêter le programme de nouveaux réacteurs et fermer progressivement les centrales existantes, sans les prolonger au-delà de 60 ans.",
+      "citation_courte": "arrêter le programme de nouveau nucléaire (EPR2)",
+      "source_ids": [
+        "pos_eme_lfi_aec_energie",
+        "reg_prog_melenchon_2027"
+      ],
+      "date": "2026-11-06",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_raphael_glucksmann",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "pos_enr_glucksmann_souverainete"
+      ],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_gabriel_attal",
+      "valeur": 2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Confirmer la commande de quatorze nouveaux réacteurs et accélérer leur construction en série, avec l'objectif d'un réacteur construit par an.",
+      "citation_courte": "confirmer la commande des 14 EPR 2",
+      "source_ids": [
+        "pos_enr_attal_plan_energie",
+        "reg_prog_attal_2027"
+      ],
+      "date": "2026-12-12",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_edouard_philippe",
+      "valeur": 2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Lancer huit nouveaux réacteurs en plus des six déjà prévus, soit quatorze, aux côtés du développement des renouvelables.",
+      "citation_courte": "lancer 8 EPR supplémentaires, en plus des 6 déjà prévus, soit 14 nouveaux réacteurs",
+      "source_ids": [
+        "pos_enr_philippe_energie"
+      ],
+      "date": "2026-11-18",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_bruno_retailleau",
+      "valeur": 2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Construire les six réacteurs prévus dans les coûts et délais, puis en commander huit de plus si l'avancement est satisfaisant.",
+      "citation_courte": "Construire les EPR2 dans les coûts et délais prévus",
+      "source_ids": [
+        "pos_enr_retailleau_mesure_83"
+      ],
+      "date": "2026-09-22",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_bruno_retailleau",
+      "valeur": 2,
+      "origine": "vote",
+      "via_parti": false,
+      "proposition_anonymisee": "A voté pour la loi de 2023 qui accélère la construction de nouveaux réacteurs nucléaires près des sites existants.",
+      "source_ids": [
+        "pos_enr_senat_scrutin_281_2023"
+      ],
+      "date": "2023-05-09",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_fabien_roussel",
+      "valeur": 2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Construire vingt grands réacteurs et douze petits réacteurs d'ici 2050, pour doubler la production décarbonée.",
+      "citation_courte": "avec la construction de 20 EPR2 et de 12 petits réacteurs d'ici 2050",
+      "source_ids": [
+        "reg_prog_roussel_2027"
+      ],
+      "date": "2026-11-30",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_fabien_roussel",
+      "valeur": 2,
+      "origine": "vote",
+      "via_parti": false,
+      "proposition_anonymisee": "A voté pour la loi de 2023 qui accélère la construction de nouveaux réacteurs nucléaires près des sites existants.",
+      "source_ids": [
+        "pos_enr_an_scrutin_1533_2023"
+      ],
+      "date": "2023-05-16",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_nathalie_arthaud",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_anasse_kazib",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_delphine_batho",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_delphine_batho",
+      "valeur": -2,
+      "origine": "vote",
+      "via_parti": false,
+      "proposition_anonymisee": "A voté contre la loi de 2023 qui accélère la construction de nouveaux réacteurs nucléaires près des sites existants.",
+      "source_ids": [
+        "pos_enr_an_scrutin_1533_2023"
+      ],
+      "date": "2023-05-16",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_antoine_mikolajczak",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_clara_egger",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "pos_enr_egger_programme_pdf"
+      ],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_juan_branco",
+      "valeur": 2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Construire quatorze grands réacteurs et développer une filière intégrée de réacteurs à neutrons rapides.",
+      "citation_courte": "Construction de 14 EPR 2, développement d’une filière intégrée RNR-NA",
+      "source_ids": [
+        "reg_prog_branco_2027"
+      ],
+      "date": "2026-12-17",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_natacha_polony",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_dominique_de_villepin",
+      "valeur": 1,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Poursuivre la construction des six réacteurs prévus, mais évaluer l'ensemble des coûts et options avant d'en lancer d'autres.",
+      "citation_courte": "Il faudra poursuivre le programme des six EPR2",
+      "source_ids": [
+        "pos_enr_villepin_chapitre1",
+        "pos_def3_presse_lcp_villepin"
+      ],
+      "date": "2026-11-20",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_david_lisnard",
+      "valeur": 2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Construire des réacteurs de nouvelle génération et déployer des petits réacteurs, tout en prolongeant les centrales actuelles jusqu'à 60 ans.",
+      "citation_courte": "construction d’EPR de nouvelle génération, déploiement de mini-réacteurs nucléaires",
+      "source_ids": [
+        "pos_enr_lisnard_renouveau_civique"
+      ],
+      "date": "2026-12-17",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_nicolas_dupont_aignan",
+      "valeur": 1,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Construire un premier prototype de réacteur au thorium d'ici 2035 et soutenir les réacteurs de quatrième génération pour relancer le nucléaire.",
+      "citation_courte": "Construire le premier prototype de réacteur nucléaire à thorium d’ici 2035",
+      "source_ids": [
+        "pos_enr_dlf_sciences",
+        "reg_prog_dupont_aignan_2027"
+      ],
+      "date": "2024-02-05",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_nicolas_dupont_aignan",
+      "valeur": 2,
+      "origine": "vote",
+      "via_parti": false,
+      "proposition_anonymisee": "A voté pour la loi de 2023 qui accélère la construction de nouveaux réacteurs nucléaires près des sites existants.",
+      "source_ids": [
+        "pos_enr_an_scrutin_1533_2023"
+      ],
+      "date": "2023-05-16",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_florian_philippot",
+      "valeur": 1,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Lancer un plan d'investissement massif dans le nucléaire de nouvelle génération et dans l'hydroélectricité.",
+      "citation_courte": "plan d’investissement massif dans le nucléaire de nouvelle génération",
+      "source_ids": [
+        "pos_fdp_philippot_projet_pdf",
+        "reg_prog_philippot_2027"
+      ],
+      "date": "2026-09-24",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_eric_zemmour",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    }
+  ],
+  "date_maj": "2026-12-17"
+}

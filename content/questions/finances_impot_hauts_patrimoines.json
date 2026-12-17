@@ -1,0 +1,517 @@
+{
+  "id": "finances_impot_hauts_patrimoines",
+  "theme_id": "finances",
+  "intitule": "Faut-il instaurer un impôt minimum sur les plus grands patrimoines ?",
+  "contexte": "Un impôt plancher de 2 % sur les patrimoines de plus de 100 millions d'euros (dit « taxe Zucman ») a été adopté par l'Assemblée le 20 février 2025, puis rejeté par le Sénat le 12 juin 2025. Un amendement reprenant ce dispositif dans le budget 2027 a été rejeté par l'Assemblée le 16 octobre 2026 (35 voix pour, 70 contre). Depuis 2025 existe une contribution différentielle visant une imposition minimale de 20 % des plus hauts revenus, et non du patrimoine.",
+  "indicateurs": [
+    "finances_part_patrimoine_top10"
+  ],
+  "question_estimation": {
+    "indicateur_id": "finances_part_patrimoine_top10",
+    "enonce": "Selon toi, quelle part du patrimoine brut de l'ensemble des ménages les 10 % les mieux dotés détenaient-ils début 2024 ?",
+    "periode": "2024"
+  },
+  "arguments_pour": [
+    {
+      "texte": "Selon l'Institut des politiques publiques (données 2016), le taux effectif d'imposition, tous impôts directs compris, passe de 46 % du revenu économique pour les 0,1 % de foyers les plus riches à 26 % pour les 0,0002 % les plus riches : l'impôt devient régressif tout en haut.",
+      "nature": "fait",
+      "source_ids": [
+        "fin_senat_rapport_689_impot_plancher"
+      ]
+    },
+    {
+      "texte": "L'exil fiscal resterait limité : selon une étude publiée par le CAE, un point d'imposition effective en plus entraîne à long terme le départ de 0,02 à 0,23 % des hauts patrimoines, avec un effet jugé marginal sur l'économie française.",
+      "nature": "fait",
+      "source_ids": [
+        "fin_cae_focus_118_exil_fiscal"
+      ]
+    },
+    {
+      "texte": "Le rendement pourrait être important : son concepteur, Gabriel Zucman, l'évalue entre 15 et 25 Md€ par an pour 1 600 à 1 800 foyers, ce qui pèserait dans la réduction du déficit.",
+      "nature": "projection",
+      "source_ids": [
+        "fin_senat_rapport_689_impot_plancher"
+      ]
+    }
+  ],
+  "arguments_contre": [
+    {
+      "texte": "Les contribuables très aisés adaptent leur patrimoine et leurs revenus : dans les pays scandinaves étudiés, ces réactions réduisent de 74 % la recette mécanique attendue des impôts sur le patrimoine, selon l'étude publiée par le CAE.",
+      "nature": "fait",
+      "source_ids": [
+        "fin_cae_focus_118_exil_fiscal"
+      ]
+    },
+    {
+      "texte": "Le précédent récent invite à la prudence : la contribution différentielle sur les hauts revenus, censée rapporter 2,0 Md€, n'aurait produit que 0,4 Md€ en 2025 selon une première estimation de la Cour des comptes, qui y voit des comportements d'adaptation.",
+      "nature": "fait",
+      "source_ids": [
+        "fin_ccomptes_spfp_2026"
+      ]
+    },
+    {
+      "texte": "Le dispositif est juridiquement fragile : le Conseil constitutionnel n'a validé un taux de 1,8 % sur le patrimoine qu'avec un plafonnement en fonction des revenus, absent ici ; et en tenant compte de l'impôt sur les sociétés, le rendement tomberait à 2 ou 3 Md€ selon un économiste entendu par le Sénat.",
+      "nature": "fait",
+      "source_ids": [
+        "fin_senat_rapport_689_impot_plancher"
+      ]
+    }
+  ],
+  "consensus_experts": "divise",
+  "consensus_note": "Les économistes divergent. Les travaux de l'IPP et du CAE établissent une baisse du taux effectif d'imposition au sommet et un exil fiscal limité, mais le même Focus du CAE souligne l'ampleur des réactions d'optimisation. Les estimations de rendement vont de 2 à 3 Md€ à 15 à 25 Md€ selon les hypothèses (rapport du Sénat, qui a recommandé le rejet).",
+  "consensus_source_ids": [
+    "fin_senat_rapport_689_impot_plancher",
+    "fin_cae_focus_118_exil_fiscal",
+    "fin_ccomptes_spfp_2026"
+  ],
+  "cout_estime": null,
+  "arbitrage_avec": [
+    "finances_deficit_3pct"
+  ],
+  "positions": [
+    {
+      "candidat_id": "parti_rn",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "pos_ihp_presse_franceinfo_rn_zucman_2025"
+      ],
+      "statut": "a_verifier",
+      "origine": "declaration"
+    },
+    {
+      "candidat_id": "parti_rn",
+      "valeur": -2,
+      "origine": "vote",
+      "via_parti": false,
+      "proposition_anonymisee": "A voté contre un impôt plancher de 2 % sur les patrimoines de plus de 100 millions d'euros (budget 2027).",
+      "source_ids": [
+        "fin_an_scrutin_8859_plf2027",
+        "fin_an_amendement_i2566_plf2027"
+      ],
+      "date": "2026-10-16",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_renaissance",
+      "valeur": -1,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "S'engager à n'augmenter aucun impôt pendant le quinquennat et à financer le redressement par des économies.",
+      "citation_courte": "Aucun impôt n'augmente pendant cinq ans.",
+      "source_ids": [
+        "pos_ihp_attal_aucune_hausse_impots",
+        "reg_prog_attal_2027",
+        "reg_renaissance_le_parti"
+      ],
+      "date": "2026-12-12",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_renaissance",
+      "valeur": -2,
+      "origine": "vote",
+      "via_parti": false,
+      "proposition_anonymisee": "A voté contre un impôt plancher de 2 % sur les patrimoines de plus de 100 millions d'euros (budget 2027).",
+      "source_ids": [
+        "fin_an_scrutin_8859_plf2027",
+        "fin_an_amendement_i2566_plf2027"
+      ],
+      "date": "2026-10-16",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_lfi",
+      "valeur": 2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Instaurer un impôt plancher annuel de 2 % sur les patrimoines de plus de 100 millions d'euros, en plus d'un impôt sur la fortune rétabli et renforcé.",
+      "citation_courte": "Introduire une garantie d’impôt de 2 % sur le patrimoine des centimillionaires",
+      "source_ids": [
+        "pos_iprod_lfi_programme_economie_ch2",
+        "reg_lfi_annonce_avenir_en_commun_2027"
+      ],
+      "date": "2026-11-06",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_lfi",
+      "valeur": 2,
+      "origine": "vote",
+      "via_parti": false,
+      "proposition_anonymisee": "A voté pour un impôt plancher de 2 % sur les patrimoines de plus de 100 millions d'euros (budget 2027).",
+      "source_ids": [
+        "fin_an_scrutin_8859_plf2027",
+        "fin_an_amendement_i2566_plf2027"
+      ],
+      "date": "2026-10-16",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_ps",
+      "valeur": 2,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "Faire de l'impôt minimum sur les très grandes fortunes l'une des priorités de recettes du budget.",
+      "citation_courte": "taxe Zucman, taxation des héritages très élevés, taxe sur les géants du numérique",
+      "source_ids": [
+        "pos_ihp_ps_priorites_budget_2027"
+      ],
+      "date": "2026-09-24",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_ps",
+      "valeur": 2,
+      "origine": "vote",
+      "via_parti": false,
+      "proposition_anonymisee": "A voté pour un impôt plancher de 2 % sur les patrimoines de plus de 100 millions d'euros (budget 2027).",
+      "source_ids": [
+        "fin_an_scrutin_8859_plf2027",
+        "fin_an_amendement_i2566_plf2027"
+      ],
+      "date": "2026-10-16",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_lr",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "parti_lr",
+      "valeur": -2,
+      "origine": "vote",
+      "via_parti": false,
+      "proposition_anonymisee": "A voté contre un impôt plancher de 2 % sur les patrimoines de plus de 100 millions d'euros (budget 2027).",
+      "source_ids": [
+        "fin_an_scrutin_8859_plf2027",
+        "fin_an_amendement_i2566_plf2027"
+      ],
+      "date": "2026-10-16",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_ecologistes",
+      "valeur": 2,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "Instaurer un impôt plancher garantissant que les patrimoines de plus de 100 millions d'euros paient chaque année au moins 2 % de leur valeur en impôts.",
+      "citation_courte": "afin de s’assurer qu’ils paient au moins 2 % de leur fortune en impôts",
+      "source_ids": [
+        "pos_ihp_an_ppl_768",
+        "fin_senat_dossier_ppl_impot_plancher"
+      ],
+      "date": "2025-01-07",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_ecologistes",
+      "valeur": 2,
+      "origine": "vote",
+      "via_parti": false,
+      "proposition_anonymisee": "A voté pour un impôt plancher de 2 % sur les patrimoines de plus de 100 millions d'euros (budget 2027).",
+      "source_ids": [
+        "fin_an_scrutin_8859_plf2027",
+        "fin_an_amendement_i2566_plf2027"
+      ],
+      "date": "2026-10-16",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_modem",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "pos_def3_modem_dossier_budget_2027"
+      ],
+      "statut": "a_verifier",
+      "origine": "declaration"
+    },
+    {
+      "candidat_id": "parti_modem",
+      "valeur": -2,
+      "origine": "vote",
+      "via_parti": false,
+      "proposition_anonymisee": "A voté contre un impôt plancher de 2 % sur les patrimoines de plus de 100 millions d'euros (budget 2027).",
+      "source_ids": [
+        "fin_an_scrutin_8859_plf2027",
+        "fin_an_amendement_i2566_plf2027"
+      ],
+      "date": "2026-10-16",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_horizons",
+      "valeur": -1,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "S'engager à ne créer aucun nouvel impôt pendant le quinquennat.",
+      "citation_courte": "Ne créer aucun nouvel impôt pendant cinq ans.",
+      "source_ids": [
+        "pos_def3_philippe_comptes_publics",
+        "reg_prog_philippe_2027",
+        "pos_fdp_horizons_organisation"
+      ],
+      "date": "2026-11-30",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_horizons",
+      "valeur": -2,
+      "origine": "vote",
+      "via_parti": false,
+      "proposition_anonymisee": "A voté contre un impôt plancher de 2 % sur les patrimoines de plus de 100 millions d'euros (budget 2027).",
+      "source_ids": [
+        "fin_an_scrutin_8859_plf2027",
+        "fin_an_amendement_i2566_plf2027"
+      ],
+      "date": "2026-10-16",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_pcf",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "pos_ihp_pcf_communistes_patronat_2025",
+        "pos_ihp_pcf_cn_resolution_communes_2025"
+      ],
+      "statut": "a_verifier",
+      "origine": "declaration"
+    },
+    {
+      "candidat_id": "parti_pcf",
+      "valeur": 2,
+      "origine": "vote",
+      "via_parti": false,
+      "proposition_anonymisee": "A voté pour un impôt plancher de 2 % sur les patrimoines de plus de 100 millions d'euros (budget 2027).",
+      "source_ids": [
+        "fin_an_scrutin_8859_plf2027",
+        "fin_an_amendement_i2566_plf2027"
+      ],
+      "date": "2026-10-16",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_udr",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "parti_udr",
+      "valeur": -2,
+      "origine": "vote",
+      "via_parti": false,
+      "proposition_anonymisee": "A voté contre un impôt plancher de 2 % sur les patrimoines de plus de 100 millions d'euros (budget 2027).",
+      "source_ids": [
+        "fin_an_scrutin_8859_plf2027",
+        "fin_an_amendement_i2566_plf2027"
+      ],
+      "date": "2026-10-16",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_marine_le_pen",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_lepen_2027_budget",
+        "pos_ihp_presse_franceinfo_rn_zucman_2025"
+      ],
+      "statut": "a_verifier",
+      "origine": "programme"
+    },
+    {
+      "candidat_id": "candidat_jean_luc_melenchon",
+      "valeur": 2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Instaurer un impôt plancher annuel de 2 % sur les patrimoines de plus de 100 millions d'euros, en plus d'un impôt sur la fortune rétabli et renforcé.",
+      "citation_courte": "Introduire une garantie d’impôt de 2 % sur le patrimoine des centimillionaires",
+      "source_ids": [
+        "pos_iprod_lfi_programme_economie_ch2",
+        "reg_lfi_annonce_avenir_en_commun_2027"
+      ],
+      "date": "2026-11-06",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_raphael_glucksmann",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "pos_ihp_glucksmann_livret_revolution_ecologique"
+      ],
+      "statut": "a_verifier",
+      "origine": "programme"
+    },
+    {
+      "candidat_id": "candidat_gabriel_attal",
+      "valeur": -1,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "S'engager à n'augmenter aucun impôt pendant le quinquennat et à financer le redressement par des économies.",
+      "citation_courte": "Aucun impôt n'augmente pendant cinq ans.",
+      "source_ids": [
+        "pos_ihp_attal_aucune_hausse_impots",
+        "reg_prog_attal_2027"
+      ],
+      "date": "2026-12-12",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_edouard_philippe",
+      "valeur": -1,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "S'engager à ne créer aucun nouvel impôt pendant le quinquennat.",
+      "citation_courte": "Ne créer aucun nouvel impôt pendant cinq ans.",
+      "source_ids": [
+        "pos_def3_philippe_comptes_publics",
+        "reg_prog_philippe_2027"
+      ],
+      "date": "2026-11-18",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_bruno_retailleau",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_fabien_roussel",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_nathalie_arthaud",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_anasse_kazib",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_delphine_batho",
+      "valeur": 2,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "Instaurer un impôt plancher garantissant que les patrimoines de plus de 100 millions d'euros paient chaque année au moins 2 % de leur valeur en impôts.",
+      "citation_courte": "afin de s’assurer qu’ils paient au moins 2 % de leur fortune en impôts",
+      "source_ids": [
+        "pos_ihp_an_ppl_768",
+        "fin_senat_dossier_ppl_impot_plancher"
+      ],
+      "date": "2025-01-07",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_antoine_mikolajczak",
+      "valeur": 1,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Rétablir un impôt sur la fortune hors biens professionnels et ajouter une contribution de 0,3 % sur le patrimoine professionnel des très grandes fortunes.",
+      "citation_courte": "Une contribution de 0,3% s’applique en plus au patrimoine professionnel des très grandes fortunes",
+      "source_ids": [
+        "pos_fdp_equinoxe_contre_budget_2027",
+        "reg_prog_mikolajczak_2027"
+      ],
+      "date": "2026-11-22",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_clara_egger",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_juan_branco",
+      "valeur": 1,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Rétablir un impôt annuel sur la fortune, avec un mécanisme de précompte sur les droits de succession.",
+      "citation_courte": "Rétablissement de l’ISF avec un mécanisme de précompte sur les droits de succession",
+      "source_ids": [
+        "reg_prog_branco_2027"
+      ],
+      "date": "2026-12-17",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_natacha_polony",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "pos_pp_polony_mesures"
+      ],
+      "statut": "a_verifier",
+      "origine": "programme"
+    },
+    {
+      "candidat_id": "candidat_dominique_de_villepin",
+      "valeur": 1,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Rétablir un impôt annuel sur la fortune, selon un barème proche de celui de 2016.",
+      "citation_courte": "En rétablissant l’Impôt sur la Fortune, suivant un barème proche de celui de 2016",
+      "source_ids": [
+        "reg_prog_villepin_2027",
+        "pos_def3_presse_lcp_villepin"
+      ],
+      "date": "2026-11-20",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_david_lisnard",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_nicolas_dupont_aignan",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_florian_philippot",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_eric_zemmour",
+      "valeur": -2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Supprimer l'impôt sur la fortune existant ainsi que les droits de succession.",
+      "citation_courte": "la fin des droits de succession et de l’impôt sur la fortune",
+      "source_ids": [
+        "reg_prog_zemmour_2027"
+      ],
+      "date": "2026-12-17",
+      "statut": "verifie"
+    }
+  ],
+  "date_maj": "2026-12-17"
+}

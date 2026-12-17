@@ -1,0 +1,433 @@
+{
+  "id": "justice_alternatives_incarceration",
+  "theme_id": "justice",
+  "intitule": "Faut-il privilégier les peines alternatives (bracelet électronique, travail d'intérêt général) à la prison pour les courtes peines ?",
+  "contexte": "Depuis la loi du 23 mars 2019 (« bloc-peine »), une peine de prison ferme de moins de six mois doit être aménagée sauf impossibilité, et une peine de six mois à un an doit l'être si la situation du condamné le permet. Au 1er novembre 2026, 16 778 personnes étaient placées en détention à domicile sous surveillance électronique. Une proposition de loi revenant sur ces règles a été adoptée par l'Assemblée (avril 2025) et le Sénat (juillet 2025) ; en deuxième lecture, la commission des lois de l'Assemblée l'a rejetée le 1er avril 2026, et aucune adoption définitive n'a pu être vérifiée.",
+  "indicateurs": [
+    "justice_recidive_sortants_1an",
+    "justice_part_peines_6mois_1an",
+    "justice_ddse_sous_ecrou"
+  ],
+  "question_estimation": {
+    "indicateur_id": "justice_recidive_sortants_1an",
+    "enonce": "Selon toi, quelle part des personnes sorties de prison en 2020 ont de nouveau été condamnées pour des faits commis dans l'année (en %) ?"
+  },
+  "arguments_pour": [
+    {
+      "texte": "Les aménagements réduisent la récidive : la Cour des comptes mesure, trois ans après, une récidive inférieure de 9 à 19 points pour la surveillance électronique par rapport aux sorties « sèches », avantage confirmé après correction des profils ; l'IPP recense des études françaises concordantes.",
+      "nature": "fait",
+      "source_ids": [
+        "jus_cdc_execution_sanctions_2026",
+        "jus_ipp_note120_amenagements"
+      ]
+    },
+    {
+      "texte": "Elles coûtent beaucoup moins cher : selon la Cour des comptes, une détention à domicile sous surveillance électronique coûtait 2 788 € au total en 2022, autant qu'un peu moins de 21 jours de prison, alors qu'elle dure en moyenne environ six mois.",
+      "nature": "fait",
+      "source_ids": [
+        "jus_cdc_execution_sanctions_2026"
+      ]
+    },
+    {
+      "texte": "La prison seule récidive beaucoup : 34,2 % des sortants de 2020 ont été de nouveau condamnés pour des faits commis dans l'année ; le taux atteint 36,9 % après une sortie sans aménagement, contre 29,9 % après une sortie aménagée (écart brut).",
+      "nature": "fait",
+      "source_ids": [
+        "jus_sser_irj27_recidive_sortants"
+      ]
+    }
+  ],
+  "arguments_contre": [
+    {
+      "texte": "Le système actuel a eu des effets pervers : selon le rapport du Sénat, le seuil a été « repoussé vers des peines plus longues » (peines de six mois à un an : 27 786 en 2019, 41 947 en 2024) et 18 000 condamnés à de la prison ferme n'étaient pas détenus au 1er avril 2025.",
+      "nature": "fait",
+      "source_ids": [
+        "jus_senat_rapport780_courtes_peines"
+      ]
+    },
+    {
+      "texte": "L'avantage mesuré tient en partie au profil des bénéficiaires : selon l'IPP, à caractéristiques égales, l'écart de récidive pour la libération conditionnelle passe de 23,6 à 9,5 points ; pour le travail d'intérêt général, la Cour mesure une récidive proche de la prison, près de 60 % à cinq ans.",
+      "nature": "fait",
+      "source_ids": [
+        "jus_ipp_note120_amenagements",
+        "jus_cdc_execution_sanctions_2026"
+      ]
+    },
+    {
+      "texte": "Une peine doit être exécutée telle qu'elle est prononcée : quand une condamnation à de la prison ferme ne conduit pas en prison, la sanction perd de sa lisibilité et de sa crédibilité, pour la victime comme pour l'auteur.",
+      "nature": "valeur",
+      "source_ids": []
+    }
+  ],
+  "consensus_experts": "partiel",
+  "consensus_note": "Les travaux disponibles (IPP, note n° 120, décembre 2025 ; Cour des comptes, décembre 2026) s'accordent sur un point : la surveillance électronique et la libération conditionnelle réduisent la récidive par rapport à la détention ferme, même après correction des différences de profil ; le travail d'intérêt général fait à peu près jeu égal avec la prison. Les mêmes travaux et le rapport du Sénat n° 780 relèvent un risque d'allongement des peines prononcées lorsque l'aménagement est systématisé. Le débat porte sur les règles d'aménagement plus que sur l'intérêt des alternatives.",
+  "consensus_source_ids": [
+    "jus_ipp_note120_amenagements",
+    "jus_cdc_execution_sanctions_2026",
+    "jus_senat_rapport780_courtes_peines"
+  ],
+  "cout_estime": null,
+  "arbitrage_avec": [
+    "justice_places_prison",
+    "justice_peines_planchers"
+  ],
+  "positions": [
+    {
+      "candidat_id": "parti_rn",
+      "valeur": -2,
+      "origine": "vote",
+      "via_parti": false,
+      "proposition_anonymisee": "A voté pour l'article supprimant le principe d'aménagement des peines de prison ferme d'un an ou moins (avril 2025).",
+      "source_ids": [
+        "pos_altinc_an_scrutin_1243",
+        "pos_altinc_an_rapport_1187",
+        "pos_altinc_an_ta91",
+        "pos_altinc_an_cr_cion_lois_20260401"
+      ],
+      "date": "2025-04-03",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_renaissance",
+      "valeur": -2,
+      "origine": "vote",
+      "via_parti": false,
+      "proposition_anonymisee": "A voté pour l'article supprimant le principe d'aménagement des peines de prison ferme d'un an ou moins (avril 2025).",
+      "source_ids": [
+        "pos_altinc_an_scrutin_1243",
+        "pos_altinc_an_rapport_1187",
+        "pos_altinc_an_ta91",
+        "pos_altinc_an_cr_cion_lois_20260401"
+      ],
+      "date": "2025-04-03",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_lfi",
+      "valeur": 2,
+      "origine": "vote",
+      "via_parti": false,
+      "proposition_anonymisee": "A voté contre l'article supprimant le principe d'aménagement des peines de prison ferme d'un an ou moins (avril 2025).",
+      "source_ids": [
+        "pos_altinc_an_scrutin_1243",
+        "pos_altinc_an_rapport_1187",
+        "pos_altinc_an_ta91",
+        "pos_altinc_an_cr_cion_lois_20260401"
+      ],
+      "date": "2025-04-03",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_ps",
+      "valeur": 2,
+      "origine": "vote",
+      "via_parti": false,
+      "proposition_anonymisee": "A voté contre l'article supprimant le principe d'aménagement des peines de prison ferme d'un an ou moins (avril 2025).",
+      "source_ids": [
+        "pos_altinc_an_scrutin_1243",
+        "pos_altinc_an_rapport_1187",
+        "pos_altinc_an_ta91",
+        "pos_altinc_an_cr_cion_lois_20260401"
+      ],
+      "date": "2025-04-03",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_lr",
+      "valeur": -2,
+      "origine": "vote",
+      "via_parti": false,
+      "proposition_anonymisee": "A voté pour l'article supprimant le principe d'aménagement des peines de prison ferme d'un an ou moins (avril 2025).",
+      "source_ids": [
+        "pos_altinc_an_scrutin_1243",
+        "pos_altinc_an_rapport_1187",
+        "pos_altinc_an_ta91",
+        "pos_altinc_an_cr_cion_lois_20260401"
+      ],
+      "date": "2025-04-03",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_ecologistes",
+      "valeur": 2,
+      "origine": "vote",
+      "via_parti": false,
+      "proposition_anonymisee": "A voté contre l'article supprimant le principe d'aménagement des peines de prison ferme d'un an ou moins (avril 2025).",
+      "source_ids": [
+        "pos_altinc_an_scrutin_1243",
+        "pos_altinc_an_rapport_1187",
+        "pos_altinc_an_ta91",
+        "pos_altinc_an_cr_cion_lois_20260401"
+      ],
+      "date": "2025-04-03",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_modem",
+      "valeur": -2,
+      "origine": "vote",
+      "via_parti": false,
+      "proposition_anonymisee": "A voté pour l'article supprimant le principe d'aménagement des peines de prison ferme d'un an ou moins (avril 2025).",
+      "source_ids": [
+        "pos_altinc_an_scrutin_1243",
+        "pos_altinc_an_rapport_1187",
+        "pos_altinc_an_ta91",
+        "pos_altinc_an_cr_cion_lois_20260401"
+      ],
+      "date": "2025-04-03",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_horizons",
+      "valeur": -2,
+      "origine": "vote",
+      "via_parti": false,
+      "proposition_anonymisee": "A voté pour l'article supprimant le principe d'aménagement des peines de prison ferme d'un an ou moins (avril 2025).",
+      "source_ids": [
+        "pos_altinc_an_scrutin_1243",
+        "pos_altinc_an_rapport_1187",
+        "pos_altinc_an_ta91",
+        "pos_altinc_an_cr_cion_lois_20260401"
+      ],
+      "date": "2025-04-03",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_pcf",
+      "valeur": 1,
+      "origine": "vote",
+      "via_parti": false,
+      "proposition_anonymisee": "A voté contre l'article supprimant le principe d'aménagement des peines de prison ferme d'un an ou moins (avril 2025).",
+      "source_ids": [
+        "pos_altinc_an_scrutin_1243",
+        "pos_altinc_an_rapport_1187",
+        "pos_altinc_an_ta91",
+        "pos_altinc_an_cr_cion_lois_20260401"
+      ],
+      "date": "2025-04-03",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_udr",
+      "valeur": -2,
+      "origine": "vote",
+      "via_parti": false,
+      "proposition_anonymisee": "A voté pour l'article supprimant le principe d'aménagement des peines de prison ferme d'un an ou moins (avril 2025).",
+      "source_ids": [
+        "pos_altinc_an_scrutin_1243",
+        "pos_altinc_an_rapport_1187",
+        "pos_altinc_an_ta91",
+        "pos_altinc_an_cr_cion_lois_20260401"
+      ],
+      "date": "2025-04-03",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_marine_le_pen",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "pos_altinc_lepen_discours_orleans",
+        "reg_prog_lepen_2027"
+      ],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_jean_luc_melenchon",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "pos_prison_melenchon_aec_ch2",
+        "reg_prog_melenchon_2027"
+      ],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_raphael_glucksmann",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_glucksmann_2027"
+      ],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_gabriel_attal",
+      "valeur": -1,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Supprimer les aménagements de peine pour les multirécidivistes, ainsi que les remises de peine.",
+      "citation_courte": "Supprimer les remises de peine, ainsi que les aménagements de peine pour les multirécidivistes",
+      "source_ids": [
+        "pos_altinc_attal_remises_amenagements"
+      ],
+      "date": "2026-12-12",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_edouard_philippe",
+      "valeur": -2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Prononcer des peines de prison courtes dès la première infraction et créer des places de prison dédiées aux courtes peines.",
+      "citation_courte": "Des peines de prison courtes, dès la première infraction.",
+      "source_ids": [
+        "pos_prison_philippe_justice"
+      ],
+      "date": "2026-11-18",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_bruno_retailleau",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "pos_altinc_presse_cnews_retailleau_2026",
+        "pos_altinc_presse_publicsenat_retailleau_2024",
+        "reg_prog_retailleau_2027"
+      ],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_fabien_roussel",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_roussel_2027"
+      ],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_nathalie_arthaud",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_arthaud_2027"
+      ],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_anasse_kazib",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_kazib_2027"
+      ],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_delphine_batho",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_batho_2027"
+      ],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_antoine_mikolajczak",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_mikolajczak_2027"
+      ],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_clara_egger",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_egger_2027"
+      ],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_juan_branco",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "pos_fdp_branco_la_voie_pdf",
+        "reg_prog_branco_2027"
+      ],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_natacha_polony",
+      "valeur": -1,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Instaurer des peines minimales de prison ferme courtes, immédiates et incompressibles dès la première condamnation pour violence, infraction avec arme ou trafic de stupéfiants.",
+      "citation_courte": "peines planchers de prison ferme, courtes, immédiates et incompressibles",
+      "source_ids": [
+        "pos_pp_polony_mesures",
+        "reg_prog_polony_2027"
+      ],
+      "date": "2026-12-17",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_dominique_de_villepin",
+      "valeur": -1,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Systématiser les incarcérations courtes en établissements à sécurité réduite, avec semi-liberté et bracelet électronique en complément, et faciliter les travaux d'intérêt général.",
+      "citation_courte": "en systématisant les incarcérations courtes",
+      "source_ids": [
+        "pos_altinc_villepin_chapitre3",
+        "pos_def3_presse_lcp_villepin"
+      ],
+      "date": "2026-11-20",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_david_lisnard",
+      "valeur": -2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Mettre fin aux aménagements de peine décidés dès l'audience et appliquer une sanction, même courte, dès la première infraction.",
+      "citation_courte": "mettre fin aux aménagements dès l’audience",
+      "source_ids": [
+        "pos_altinc_lisnard_securite"
+      ],
+      "date": "2026-11-17",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_nicolas_dupont_aignan",
+      "valeur": -2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Abroger les règles de 2019 sur l'aménagement des peines de prison ferme d'un an ou moins et incarcérer en principe dès l'audience.",
+      "citation_courte": "Abroger la loi du 23 mars 2019 de laxisme judiciaire",
+      "source_ids": [
+        "pos_altinc_dlf_justice"
+      ],
+      "date": "2026-12-15",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_florian_philippot",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "pos_fdp_philippot_projet_pdf",
+        "reg_prog_philippot_2027"
+      ],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_eric_zemmour",
+      "valeur": -2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Mettre fin aux aménagements de peine.",
+      "citation_courte": "Fin des aménagements de peine",
+      "source_ids": [
+        "reg_prog_zemmour_2027"
+      ],
+      "date": "2026-12-17",
+      "statut": "verifie"
+    }
+  ],
+  "date_maj": "2026-12-17"
+}

@@ -7,13 +7,16 @@ Il est validé par les schémas zod de `src/content/schemas.ts` et par `validate
 npm run validate-content          # lancé automatiquement avant chaque build : 0 erreur exigée
 npm run validate-content:strict   # refuse en plus tout contenu FACTICE (à utiliser dès la phase 3)
 npm run check-sources             # rapport : positions anciennes ou à vérifier, sources anciennes, contenu factice
+npm run compare-echelles          # compare les classements des échelles d'accord linéaire / camp → docs/COMPARAISON_ECHELLES.md
 ```
 
 Licence du contenu : CC BY-SA (le code est sous MIT).
 
-> **État actuel (phase 2) : tout le contenu est FACTICE.** Chaque entité porte `"factice": true`, chaque texte
-> commence par « FACTICE — », chaque URL est en `https://example.org/factice/…` et chaque nombre est rond et inventé.
-> Ce contenu ne sert qu'à faire fonctionner les écrans. Il sera remplacé en phase 3.
+> **État actuel (fin de phase 3, intégration du 2026-12-17) : 3 thèmes rédigés** (finances, énergie, justice ;
+> 16 questions, 33 indicateurs, 29 candidats/partis). Le contenu FACTICE de la phase 2 vit dans
+> `src/test/fixtures/content-factice/` et ne sert qu'aux tests de l'UI (via `src/test/contenuFactice.ts`). Le contenu
+> réel est désormais validé en **mode strict** partout : `npm run build` (prebuild), `npm test` (`content.test.ts`)
+> et `npm run validate-content:strict` exigent 0 erreur et aucun contenu factice. Bilan : `docs/PHASE3_RAPPORT.md`.
 
 ---
 
@@ -45,12 +48,22 @@ Licence du contenu : CC BY-SA (le code est sous MIT).
 content/
   themes.json             thèmes (id, titre, description, icone, ordre)
   candidats.json          candidats ET partis (type "candidat" | "parti")
-  sources.json            registre unique de toutes les sources
+  sources/<fichier>.json  registre des sources, réparti en plusieurs fichiers (ex. sources/registre.json)
+  sources.json            (facultatif) fichier de sources supplémentaire, fusionné avec sources/*.json
   indicateurs/<id>.json   une série chiffrée par fichier (nom du fichier = id)
   questions/<id>.json     une question par fichier (nom du fichier = id)
 ```
 
 Les identifiants sont en `snake_case` minuscule (`[a-z0-9_]+`). Les dates sont au format `AAAA-MM-JJ`.
+
+### Registre des sources (plusieurs fichiers, un seul registre)
+
+Chaque fichier `sources/*.json` (et `sources.json` s'il existe) contient un tableau de sources. Tous ces fichiers
+forment **un seul registre logique** : un id de source doit être unique **tous fichiers confondus** (sinon erreur,
+qui nomme les fichiers en cause), et toute source peut être citée depuis n'importe quelle question ou indicateur.
+Répartir les sources par fichier évite les conflits quand plusieurs personnes rédigent en parallèle. Convention de
+préfixes d'ids : `reg_` (registre des candidats et partis), `fin_` / `ene_` / `jus_` (thèmes), `pos_<question>_`
+(positions d'une question). Réutiliser une source existante plutôt que la recréer.
 
 ### Conventions
 
@@ -77,11 +90,10 @@ ordre de grandeur du budget de l'État. Cet ordre de grandeur est un indicateur 
 
 - l'app le retrouve par son champ **`"role": "reference_budget_etat"`** (un seul indicateur peut porter ce rôle),
   jamais par un id écrit dans le code ;
-- indicateur actuel (FACTICE) : `indicateurs/factice_reference_budget_etat.json` (unité `Md€/an`, valeur ronde inventée) ;
+- aucun indicateur réel ne porte encore ce rôle (l'indicateur factice des tests est dans `src/test/fixtures/`) ;
 - l'app utilise la valeur la plus récente de sa série et affiche sa source ;
 - si aucun indicateur ne porte ce rôle, l'app affiche « donnée non disponible » (aucune valeur de repli dans le code) ;
-- en phase 3, il sera remplacé par un indicateur réel (loi de finances) portant le même rôle : aucune modification du
-  code n'est nécessaire.
+- en phase 3, un indicateur réel (loi de finances) portera ce rôle : aucune modification du code n'est nécessaire.
 
 ### Statut des positions et score
 
@@ -92,7 +104,8 @@ par `npm run check-sources`.
 
 ## 3. Ajouter une question
 
-1. Vérifier que chaque source existe dans `sources.json` ; sinon l'ajouter (organisme, titre, URL, date de consultation, type).
+1. Vérifier que chaque source existe dans le registre (`sources/*.json`) ; sinon l'ajouter dans le fichier de son
+   périmètre (organisme, titre, URL, date de consultation, type), avec un id unique tous fichiers confondus.
 2. Ajouter les indicateurs utilisés dans `indicateurs/<id>.json`, chaque valeur recopiée de la source citée.
 3. Créer `questions/<id>.json` (nom du fichier = id) avec :
    - `intitule` neutre (un partisan de chaque camp doit pouvoir l'accepter), une seule dimension ;

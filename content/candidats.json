@@ -1,68 +1,323 @@
 [
   {
-    "id": "factice_parti_x",
+    "id": "parti_rn",
     "type": "parti",
-    "nom": "Parti FACTICE X",
-    "groupe_an": "Groupe FACTICE X",
+    "nom": "Rassemblement national",
+    "groupe_an": "Rassemblement National",
     "statut_declaration": "sans_objet",
-    "statut_source_ids": [],
-    "date_maj": "2026-12-17",
-    "factice": true
+    "statut_source_ids": [
+      "reg_an_effectifs_groupes",
+      "reg_an_opendata_deputes_organes"
+    ],
+    "date_maj": "2026-12-17"
   },
   {
-    "id": "factice_parti_y",
+    "id": "parti_renaissance",
     "type": "parti",
-    "nom": "Parti FACTICE Y",
-    "groupe_an": "Groupe FACTICE Y",
+    "nom": "Renaissance",
+    "groupe_an": "Ensemble pour la République",
     "statut_declaration": "sans_objet",
-    "statut_source_ids": [],
-    "date_maj": "2026-12-17",
-    "factice": true
+    "statut_source_ids": [
+      "reg_an_effectifs_groupes",
+      "reg_renaissance_le_parti"
+    ],
+    "date_maj": "2026-12-17"
   },
   {
-    "id": "factice_candidat_a",
+    "id": "parti_lfi",
+    "type": "parti",
+    "nom": "La France insoumise",
+    "groupe_an": "La France insoumise - Nouveau Front Populaire",
+    "statut_declaration": "sans_objet",
+    "statut_source_ids": [
+      "reg_an_effectifs_groupes",
+      "reg_an_opendata_deputes_organes"
+    ],
+    "date_maj": "2026-12-17"
+  },
+  {
+    "id": "parti_ps",
+    "type": "parti",
+    "nom": "Parti socialiste",
+    "groupe_an": "Socialistes et apparentés",
+    "statut_declaration": "sans_objet",
+    "statut_source_ids": [
+      "reg_an_effectifs_groupes",
+      "reg_an_opendata_deputes_organes"
+    ],
+    "date_maj": "2026-12-17"
+  },
+  {
+    "id": "parti_lr",
+    "type": "parti",
+    "nom": "Les Républicains",
+    "groupe_an": "Droite Républicaine",
+    "statut_declaration": "sans_objet",
+    "statut_source_ids": [
+      "reg_an_effectifs_groupes",
+      "reg_an_opendata_deputes_organes"
+    ],
+    "date_maj": "2026-12-17"
+  },
+  {
+    "id": "parti_ecologistes",
+    "type": "parti",
+    "nom": "Les Écologistes",
+    "groupe_an": "Écologiste et Social",
+    "statut_declaration": "sans_objet",
+    "statut_source_ids": [
+      "reg_an_effectifs_groupes",
+      "reg_an_opendata_deputes_organes"
+    ],
+    "date_maj": "2026-12-17"
+  },
+  {
+    "id": "parti_modem",
+    "type": "parti",
+    "nom": "Mouvement démocrate (MoDem)",
+    "groupe_an": "Les Démocrates",
+    "statut_declaration": "sans_objet",
+    "statut_source_ids": [
+      "reg_an_effectifs_groupes",
+      "reg_modem_accueil"
+    ],
+    "date_maj": "2026-12-17"
+  },
+  {
+    "id": "parti_horizons",
+    "type": "parti",
+    "nom": "Horizons",
+    "groupe_an": "Horizons & Indépendants",
+    "statut_declaration": "sans_objet",
+    "statut_source_ids": [
+      "reg_an_effectifs_groupes",
+      "reg_an_opendata_deputes_organes"
+    ],
+    "date_maj": "2026-12-17"
+  },
+  {
+    "id": "parti_pcf",
+    "type": "parti",
+    "nom": "Parti communiste français",
+    "groupe_an": "Gauche Démocrate et Républicaine",
+    "statut_declaration": "sans_objet",
+    "statut_source_ids": [
+      "reg_an_effectifs_groupes",
+      "reg_an_opendata_deputes_organes"
+    ],
+    "date_maj": "2026-12-17"
+  },
+  {
+    "id": "parti_udr",
+    "type": "parti",
+    "nom": "Union des droites pour la République",
+    "groupe_an": "Union des droites pour la République",
+    "statut_declaration": "sans_objet",
+    "statut_source_ids": [
+      "reg_an_effectifs_groupes",
+      "reg_an_opendata_deputes_organes"
+    ],
+    "date_maj": "2026-12-17"
+  },
+  {
+    "id": "candidat_marine_le_pen",
     "type": "candidat",
-    "nom": "Candidat·e FACTICE A",
-    "parti_id": "factice_parti_x",
+    "nom": "Marine Le Pen",
+    "parti_id": "parti_rn",
     "statut_declaration": "declare",
     "statut_source_ids": [
-      "factice_source_declaration"
+      "reg_presse_franceinfo_candidats_2027"
     ],
-    "date_maj": "2026-12-17",
-    "factice": true
+    "date_maj": "2026-12-17"
   },
   {
-    "id": "factice_candidat_b",
+    "id": "candidat_jean_luc_melenchon",
     "type": "candidat",
-    "nom": "Candidat·e FACTICE B",
-    "statut_declaration": "pressenti",
-    "statut_source_ids": [
-      "factice_source_declaration"
-    ],
-    "date_maj": "2026-12-17",
-    "factice": true
-  },
-  {
-    "id": "factice_candidat_c",
-    "type": "candidat",
-    "nom": "Candidat·e FACTICE C",
+    "nom": "Jean-Luc Mélenchon",
+    "parti_id": "parti_lfi",
     "statut_declaration": "declare",
     "statut_source_ids": [
-      "factice_source_declaration"
+      "reg_presse_franceinfo_candidats_2027",
+      "reg_lfi_annonce_avenir_en_commun_2027"
     ],
-    "date_maj": "2026-09-10",
-    "factice": true
+    "date_maj": "2026-12-17"
   },
   {
-    "id": "factice_candidat_d",
+    "id": "candidat_raphael_glucksmann",
     "type": "candidat",
-    "nom": "Candidat·e FACTICE D (sans programme : positions du parti Y)",
-    "parti_id": "factice_parti_y",
-    "statut_declaration": "pressenti",
+    "nom": "Raphaël Glucksmann",
+    "parti_id": "parti_ps",
+    "statut_declaration": "declare",
     "statut_source_ids": [
-      "factice_source_declaration"
+      "reg_presse_franceinfo_candidats_2027",
+      "reg_presse_lcp_primaire_glucksmann"
     ],
-    "date_maj": "2026-12-17",
-    "factice": true
+    "date_maj": "2026-12-17"
+  },
+  {
+    "id": "candidat_gabriel_attal",
+    "type": "candidat",
+    "nom": "Gabriel Attal",
+    "parti_id": "parti_renaissance",
+    "statut_declaration": "declare",
+    "statut_source_ids": [
+      "reg_presse_franceinfo_candidats_2027"
+    ],
+    "date_maj": "2026-12-17"
+  },
+  {
+    "id": "candidat_edouard_philippe",
+    "type": "candidat",
+    "nom": "Édouard Philippe",
+    "parti_id": "parti_horizons",
+    "statut_declaration": "declare",
+    "statut_source_ids": [
+      "reg_presse_franceinfo_candidats_2027"
+    ],
+    "date_maj": "2026-12-17"
+  },
+  {
+    "id": "candidat_bruno_retailleau",
+    "type": "candidat",
+    "nom": "Bruno Retailleau",
+    "parti_id": "parti_lr",
+    "statut_declaration": "declare",
+    "statut_source_ids": [
+      "reg_presse_franceinfo_candidats_2027"
+    ],
+    "date_maj": "2026-12-17"
+  },
+  {
+    "id": "candidat_fabien_roussel",
+    "type": "candidat",
+    "nom": "Fabien Roussel",
+    "parti_id": "parti_pcf",
+    "statut_declaration": "declare",
+    "statut_source_ids": [
+      "reg_presse_franceinfo_candidats_2027"
+    ],
+    "date_maj": "2026-12-17"
+  },
+  {
+    "id": "candidat_nathalie_arthaud",
+    "type": "candidat",
+    "nom": "Nathalie Arthaud",
+    "statut_declaration": "declare",
+    "statut_source_ids": [
+      "reg_presse_franceinfo_candidats_2027",
+      "reg_prog_arthaud_2027"
+    ],
+    "date_maj": "2026-12-17"
+  },
+  {
+    "id": "candidat_anasse_kazib",
+    "type": "candidat",
+    "nom": "Anasse Kazib",
+    "statut_declaration": "declare",
+    "statut_source_ids": [
+      "reg_presse_franceinfo_candidats_2027"
+    ],
+    "date_maj": "2026-12-17"
+  },
+  {
+    "id": "candidat_delphine_batho",
+    "type": "candidat",
+    "nom": "Delphine Batho",
+    "statut_declaration": "declare",
+    "statut_source_ids": [
+      "reg_presse_franceinfo_candidats_2027"
+    ],
+    "date_maj": "2026-12-17"
+  },
+  {
+    "id": "candidat_antoine_mikolajczak",
+    "type": "candidat",
+    "nom": "Antoine Mikolajczak",
+    "statut_declaration": "declare",
+    "statut_source_ids": [
+      "reg_presse_franceinfo_candidats_2027"
+    ],
+    "date_maj": "2026-12-17"
+  },
+  {
+    "id": "candidat_clara_egger",
+    "type": "candidat",
+    "nom": "Clara Egger",
+    "statut_declaration": "declare",
+    "statut_source_ids": [
+      "reg_presse_franceinfo_candidats_2027",
+      "reg_prog_egger_2027"
+    ],
+    "date_maj": "2026-12-17"
+  },
+  {
+    "id": "candidat_juan_branco",
+    "type": "candidat",
+    "nom": "Juan Branco",
+    "statut_declaration": "declare",
+    "statut_source_ids": [
+      "reg_presse_franceinfo_candidats_2027"
+    ],
+    "date_maj": "2026-12-17"
+  },
+  {
+    "id": "candidat_natacha_polony",
+    "type": "candidat",
+    "nom": "Natacha Polony",
+    "statut_declaration": "declare",
+    "statut_source_ids": [
+      "reg_presse_franceinfo_candidats_2027"
+    ],
+    "date_maj": "2026-12-17"
+  },
+  {
+    "id": "candidat_dominique_de_villepin",
+    "type": "candidat",
+    "nom": "Dominique de Villepin",
+    "statut_declaration": "declare",
+    "statut_source_ids": [
+      "reg_presse_franceinfo_candidats_2027"
+    ],
+    "date_maj": "2026-12-17"
+  },
+  {
+    "id": "candidat_david_lisnard",
+    "type": "candidat",
+    "nom": "David Lisnard",
+    "statut_declaration": "declare",
+    "statut_source_ids": [
+      "reg_presse_franceinfo_candidats_2027"
+    ],
+    "date_maj": "2026-12-17"
+  },
+  {
+    "id": "candidat_nicolas_dupont_aignan",
+    "type": "candidat",
+    "nom": "Nicolas Dupont-Aignan",
+    "statut_declaration": "declare",
+    "statut_source_ids": [
+      "reg_presse_franceinfo_candidats_2027"
+    ],
+    "date_maj": "2026-12-17"
+  },
+  {
+    "id": "candidat_florian_philippot",
+    "type": "candidat",
+    "nom": "Florian Philippot",
+    "statut_declaration": "declare",
+    "statut_source_ids": [
+      "reg_presse_franceinfo_candidats_2027"
+    ],
+    "date_maj": "2026-12-17"
+  },
+  {
+    "id": "candidat_eric_zemmour",
+    "type": "candidat",
+    "nom": "Éric Zemmour",
+    "statut_declaration": "declare",
+    "statut_source_ids": [
+      "reg_presse_franceinfo_candidats_2027"
+    ],
+    "date_maj": "2026-12-17"
   }
 ]

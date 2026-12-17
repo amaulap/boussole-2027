@@ -35,6 +35,7 @@ import type { Bascule, ComputeBascules, OptionsScore, PoidsThemes, Reponse } fro
 import { classer, computeScores } from './score'
 import {
   accord,
+  echelleDe,
   poidsTheme,
   positionRetenue,
   premierDe,
@@ -90,6 +91,7 @@ export function coefficients(
   opts?: OptionsScore,
 ): Coefficients[] {
   const statuts = statutsRetenus(opts)
+  const echelle = echelleDe(opts)
   const repondues = questionsRepondues(questions, reponses)
   const n = repondues.length
   return sansDoublons(candidatIds).map((candidatId) => {
@@ -99,7 +101,7 @@ export function coefficients(
       const pc = positionRetenue(question, candidatId, statuts)
       if (pc === null) continue
       nbPos++
-      const acc = accord(position_joueur, pc)
+      const acc = accord(position_joueur, pc, echelle)
       if (question.theme_id === themeId) {
         k.b += acc * importance
         k.d += importance

@@ -1,0 +1,28 @@
+{
+  "id": "finances_part_patrimoine_top10",
+  "titre": "Part du patrimoine brut total détenue par les 10 % des ménages les mieux dotés",
+  "unite": "%",
+  "serie": [
+    {
+      "periode": "2015",
+      "valeur": 47.8
+    },
+    {
+      "periode": "2018",
+      "valeur": 46.4
+    },
+    {
+      "periode": "2021",
+      "valeur": 47.1
+    },
+    {
+      "periode": "2024",
+      "valeur": 47.9
+    }
+  ],
+  "source_ids": [
+    "fin_insee_repartition_patrimoine"
+  ],
+  "nature": "fait",
+  "note_methodo": "Patrimoine brut (immobilier, financier, professionnel, sans déduction des dettes) déclaré dans l'enquête Histoire de vie et Patrimoine de l'Insee, réalisée tous les trois ans (mesure en début d'année). Champ : ménages vivant dans un logement ordinaire, France hors Mayotte. Ce tableau ne renseigne pas spécifiquement sur les patrimoines supérieurs à 100 M€ visés par les projets d'impôt plancher. Même tableau : part des 1 % les mieux dotés = 15,9 % (2015), 15,2 % (2018), 15,4 % (2021), 15,4 % (2024)."
+}

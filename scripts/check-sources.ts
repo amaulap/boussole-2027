@@ -19,10 +19,10 @@
  * Options : --date=AAAA-MM-JJ (date de référence, défaut : aujourd'hui), --jours=N (seuil, défaut 60).
  * Code de sortie : toujours 0 (c'est un rapport), sauf contenu illisible (JSON invalide) ou option invalide.
  */
-import { existsSync, readFileSync, readdirSync } from 'node:fs'
-import { join, resolve } from 'node:path'
+import { resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { parseContent, type RawContent } from '../src/content/parse'
+import { parseContent } from '../src/content/parse'
+import { lireContenuBrut } from './lire-contenu'
 import type { ContentBundle } from '../src/content/schemas'
 
 export const SEUIL_JOURS_DEFAUT = 60
@@ -180,28 +180,8 @@ export function lireOptions(argv: string[], now = new Date()): { date: string; s
   return { date, seuil }
 }
 
-/** Lit le dossier /content tel quel (même lecture que scripts/validate-content.ts). */
-export function lireContenuBrut(root: string): RawContent {
-  const json = (p: string): unknown => {
-    try {
-      return JSON.parse(readFileSync(p, 'utf8'))
-    } catch (e) {
-      throw new Error(`${p} : JSON invalide (${(e as Error).message})`)
-    }
-  }
-  const dir = (d: string): Record<string, unknown> => {
-    const abs = join(root, d)
-    if (!existsSync(abs)) return {}
-    return Object.fromEntries(readdirSync(abs).filter((f) => f.endsWith('.json')).map((f) => [`${d}/${f}`, json(join(abs, f))]))
-  }
-  return {
-    themes: json(join(root, 'themes.json')),
-    candidats: json(join(root, 'candidats.json')),
-    sources: json(join(root, 'sources.json')),
-    indicateurs: dir('indicateurs'),
-    questions: dir('questions'),
-  }
-}
+/** Lecture du dossier /content : voir ./lire-contenu.ts (registre des sources multi-fichiers). */
+export { lireContenuBrut }
 
 function main() {
   try {

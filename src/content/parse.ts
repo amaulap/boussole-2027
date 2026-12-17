@@ -10,7 +10,12 @@ import {
 export interface RawContent {
   themes: unknown
   candidats: unknown
-  sources: unknown
+  /**
+   * Registre des sources, réparti en plusieurs fichiers : nom de fichier -> contenu (tableau de sources).
+   * Ex. { 'sources.json': [...], 'sources/registre.json': [...] }. Le registre reste unique logiquement :
+   * un id présent dans deux fichiers (ou deux fois dans un même fichier) est une erreur.
+   */
+  sources: Record<string, unknown>
   /** nom de fichier -> contenu */
   indicateurs: Record<string, unknown>
   questions: Record<string, unknown>
@@ -31,7 +36,14 @@ export function parseContent(raw: RawContent, opts: { strict?: boolean } = {}): 
 
   const themes = one(ThemesFile, raw.themes, 'themes.json') ?? []
   const candidats = one(CandidatsFile, raw.candidats, 'candidats.json') ?? []
-  const sources = one(SourcesFile, raw.sources, 'sources.json') ?? []
+  // Registre des sources : concaténation des fichiers, dans l'ordre des noms de fichiers.
+  const fichiersSources = Object.keys(raw.sources).sort()
+  const fichiersDe = new Map<string, string[]>()
+  const sources = fichiersSources.flatMap((f) => {
+    const xs = one(SourcesFile, raw.sources[f], f) ?? []
+    for (const s of xs) fichiersDe.set(s.id, [...(fichiersDe.get(s.id) ?? []), f])
+    return xs
+  })
   const indicateurs = Object.entries(raw.indicateurs)
     .map(([f, d]) => one(Indicateur, d, f))
     .filter((x): x is z.infer<typeof Indicateur> => x !== null)
@@ -47,6 +59,11 @@ export function parseContent(raw: RawContent, opts: { strict?: boolean } = {}): 
   }
 
   const bundle: ContentBundle = { themes, candidats, sources, indicateurs, questions }
-  issues.push(...validateBundle(bundle, opts))
+  // Doublon d'id dans le registre : on précise les fichiers concernés.
+  for (const i of validateBundle(bundle, opts)) {
+    const m = i.fichier === 'sources/*' && /^id en double : (.+)$/.exec(i.message)
+    const fs = m ? [...new Set(fichiersDe.get(m[1]) ?? [])] : []
+    issues.push(fs.length ? { ...i, message: `${i.message} (${fs.join(', ')})` } : i)
+  }
   return { bundle, issues }
 }

@@ -1,0 +1,92 @@
+[
+  {
+    "id": "pos_eme_lepen_bruxelles",
+    "organisme": "Campagne de Marine Le Pen",
+    "titre": "Déplacement à Bruxelles – Pour une Renaissance européenne",
+    "url": "https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-10-14",
+    "type": "declaration",
+    "note": "Article du journal de campagne lu le 2026-12-17, daté du 14 octobre 2026 (discours de la candidate à Bruxelles le mercredi 14 octobre 2026). Partie « Une Europe du pouvoir d'achat : électricité, TVA et Euratom » : « Marine Le Pen renégociera avec nos partenaires la fixation du prix de l'électricité. La France fixera elle-même son prix intérieur et négociera ses ventes. » Codage +2 : la mesure est proposée explicitement."
+  },
+  {
+    "id": "pos_eme_rn_groupe_communique_2023",
+    "organisme": "Groupe Rassemblement National à l'Assemblée nationale",
+    "titre": "Réforme du marché européen de l'électricité : la France pénalisée ! (communiqué)",
+    "url": "https://deputes-rn.fr/article/reforme-du-marche-europeen-de-lelectricite-la-france-penalisee",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2023-10-19",
+    "type": "declaration",
+    "note": "Communiqué du groupe signé Alexandre Loubet, daté du 19 octobre 2023, lu le 2026-12-17 : « Le Rassemblement National propose de baisser les factures énergétiques en reprenant le contrôle des prix : nous voulons rétablir un système français de fixation du prix de l'électricité, qui rapproche le montant des factures du coût de production en France. » Source ancienne, citée en complément du sous-amendement de juin 2025 (pos_eme_an_ssamdt762_rn)."
+  },
+  {
+    "id": "pos_eme_an_ssamdt762_rn",
+    "organisme": "Assemblée nationale",
+    "titre": "Sous-amendement n° 762 (M. Jean-Philippe Tanguy et les membres du groupe Rassemblement National) à l'amendement n° 371, proposition de loi n° 1522 (programmation nationale énergie)",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/1522/AN/762.pdf",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2025-06-16",
+    "type": "declaration",
+    "note": "PDF lu le 2026-12-17 (sort : « Adopté »), daté du 16 juin 2025, « présenté par M. Jean-Philippe Tanguy et les membres du groupe Rassemblement National ». Il insère après le mot « sortie » les mots « des règles de fixation du prix » dans l'amendement n° 371 (« Favoriser la sortie du marché européen de l'énergie […] », voir pos_eme_an_amdt371_gdr). Exposé : « Cet amendement vise à préciser le cadre dans lequel doit s'opérer la sortie faisant l'objet du présent amendement. » Proposition déposée par le groupe, utilisée comme déclaration du parti."
+  },
+  {
+    "id": "pos_eme_an_amdt371_gdr",
+    "organisme": "Assemblée nationale",
+    "titre": "Amendement n° 371 (M. Brugerolles et les députés du groupe GDR), proposition de loi n° 1522 (programmation nationale énergie)",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/1522/AN/371.pdf",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2025-06-12",
+    "type": "declaration",
+    "note": "PDF lu le 2026-12-17 (sort : « Adopté »), daté du 12 juin 2025, présenté par M. Brugerolles, M. Peu, Mme Bourouaha, M. Bénard, M. Castor, Mme Faucillon, Mme K/Bidi, Mme Lebon, M. Lecoq, M. Maillot, M. Maurel, M. Monnet, M. Nadeau, Mme Reid Arbelot, M. Rimane, M. Sansu et M. Tjibaou. Texte : « 3 ter A Favoriser la sortie du marché européen de l'énergie et assurer une maîtrise publique intégrée du secteur énergétique. » Proposition déposée par le groupe, utilisée comme déclaration du parti. Le vote de l'amendement (scrutin public n° 2446 du 16 juin 2025, adopté par 119 voix contre 68) n'est pas utilisé comme position : le texte voté associe la sortie des règles de fixation du prix à la maîtrise publique intégrée du secteur et au monopole public du nucléaire (sous-amendements n° 762 et n° 758), il ne porte donc pas exactement sur la mesure."
+  },
+  {
+    "id": "pos_eme_lfi_aec_energie",
+    "organisme": "La France insoumise / campagne Mélenchon 2027",
+    "titre": "L'Avenir en commun — « Pour une bifurcation écologique et sociale », chapitre 3",
+    "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-11-06",
+    "type": "programme",
+    "note": "Page lue le 2026-12-17 : « Remettre en place des tarifs réglementés de l'énergie, calculés à partir des coûts de production, pour les particuliers comme pour les entreprises, les collectivités locales et les bailleurs sociaux […] » ; « Annuler la libéralisation du marché de l'électricité et du gaz […] ». À lire avec le chapitre « Un monde ordonné » (pos_def3_melenchon_aec_europe), qui demande « La sortie coordonnée du marché européen de l'énergie ». Date : sortie du programme le 6 novembre 2026 (reg_lfi_annonce_avenir_en_commun_2027)."
+  },
+  {
+    "id": "pos_eme_roussel_prix_energie",
+    "organisme": "Campagne de Fabien Roussel",
+    "titre": "Proposition « Diminution de 30 % des prix du gaz et de l'électricité »",
+    "url": "https://www.fabienroussel2027.fr/pages/6xDKxBBXCBTEznQxPJm2CE/diminution-de-30-des-prix-du-gaz-et-de-l-electricite",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-11-20",
+    "type": "programme",
+    "note": "Page lue le 2026-12-17 : « Pour baisser les prix de 30%, il propose de sortir de ce marché, qu'il juge spéculatif, afin que la France fixe ses prix selon ses propres coûts de production, et de baisser la TVA sur l'énergie. » (« ce marché » : « le marché européen de l'électricité, où les prix suivent ceux du gaz »). La page n'affiche pas de date : date de dernière modification lue dans ses métadonnées (dateModified 2026-11-20). Même texte sur la page de liste reg_prog_roussel_2027."
+  },
+  {
+    "id": "pos_eme_retailleau_mesure_87",
+    "organisme": "Campagne de Bruno Retailleau",
+    "titre": "Projet — mesure n° 87 « Stabiliser le prix de l'électricité »",
+    "url": "https://www.avecretailleau.fr/projet/mesure/stabiliser-le-prix-de-l-electricite",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-09-22",
+    "type": "programme",
+    "note": "Page lue le 2026-12-17, « Mis à jour le 22 septembre 2026 ». Accroche : « Un prix indexé sur nos coûts de production, plus sur les marchés. » Engagement : « instaurer un contrat pour différence bidirectionnel entre EDF et les fournisseurs : quand les prix de marché dépassent le prix de référence fixé par la CRE, les excédents sont reversés aux consommateurs ; quand ils sont inférieurs, EDF reçoit une compensation. » Le livret « Électricité » du candidat (PDF de 40 pages, lié depuis la page du thème) ne parle pas de sortir du marché européen. Codage +1 : prix payé par les consommateurs indexé sur les coûts de production nationaux, par un mécanisme de compensation qui laisse subsister les prix de marché (pas de sortie du marché proposée)."
+  },
+  {
+    "id": "pos_eme_villepin_chapitre12",
+    "organisme": "La France humaniste (mouvement de Dominique de Villepin)",
+    "titre": "Réussir à nouveau — Chapitre 12 « Rendre aux Français le pouvoir de vivre », proposition 116",
+    "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-12.html",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-11-20",
+    "type": "programme",
+    "note": "Page lue le 2026-12-17 : « Proposition 116. Donner accès aux ménages et aux entreprises à un prix avantageux de l'électricité […] grâce à des “contrats pour différence” (CfD) permettant de garantir aux consommateurs pour 95 % de leur facture électrique des prix proches du coût de production du parc électrique français, nucléaire et renouvelable, au lieu de dépendre des prix du marché européen […] ». La page n'est pas datée : date de publication du programme lue dans l'article de LCP pos_def3_presse_lcp_villepin (publié le 20 novembre 2026, jour de la déclaration de candidature). Codage +1 : prix payé par les consommateurs détaché des prix du marché européen par des contrats pour différence, sans sortie du marché proposée."
+  },
+  {
+    "id": "pos_eme_dlf_affaires_europeennes",
+    "organisme": "Debout la France",
+    "titre": "Projet — Affaires européennes",
+    "url": "https://www.debout-la-france.fr/projet/affaires-europeennes/",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-11-25",
+    "type": "programme",
+    "note": "Page lue le 2026-12-17 (date de modification dans les métadonnées : 25 novembre 2026) : « Sortir du marché européen de l'électricité en rétablissant un prix national comme l'Espagne et le Portugal ont su le faire. » Même proposition sur la page Économie et finances (pos_fdp_dlf_economie_finances, modifiée le 15 décembre 2026) : « Diviser par 2 le prix de l'électricité dès la première année en : Sortant du marché européen de fixation du prix de l'électricité. Rétablissant le monopole de production et de distribution d'EDF. Fixant un tarif réglementé national (un tarif de 11 centimes d'euro/kWh, soit 110 € le MWh, sera garanti contractuellement). »"
+  }
+]

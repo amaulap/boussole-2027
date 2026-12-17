@@ -1,0 +1,20 @@
+{
+  "id": "justice_ddse_sous_ecrou",
+  "titre": "Personnes écrouées en détention à domicile sous surveillance électronique (DDSE), au 1er novembre",
+  "unite": "personnes",
+  "serie": [
+    {
+      "periode": "2025",
+      "valeur": 16789
+    },
+    {
+      "periode": "2026",
+      "valeur": 16778
+    }
+  ],
+  "source_ids": [
+    "jus_dap_mesure_incarceration_202611"
+  ],
+  "nature": "fait",
+  "note_methodo": "Ligne « DDSE sous écrou » du tableau « Répartition des écroués » (indicateurs clés au 1er novembre 2026 et au 1er novembre 2025). Personnes écrouées mais non détenues ; n'inclut pas les autres mesures alternatives (travail d'intérêt général, sursis probatoire…)."
+}

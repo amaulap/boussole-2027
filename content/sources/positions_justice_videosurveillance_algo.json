@@ -1,0 +1,110 @@
+[
+  {
+    "id": "pos_vsa_attal_perenniser",
+    "organisme": "Campagne de Gabriel Attal",
+    "titre": "Programme — mesure « Pérenniser la vidéoprotection algorithmique »",
+    "url": "https://attalpresident.fr/programme/mesures/perenniser-videoprotection-algorithmique",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-12-02",
+    "type": "programme",
+    "note": "Page lue le 2026-12-17 : titre « Pérenniser la vidéoprotection algorithmique » ; « Gabriel Attal veut pérenniser cette vidéoprotection algorithmique, avec des règles claires pour protéger les libertés. » ; « Ces outils ne reconnaissent pas les visages. » Publiée le 2 décembre 2026, « Mis à jour le 12 décembre 2026 » (date retenue). Mesure n° 17 de la rubrique « Sécurité et ordre public » de https://attalpresident.fr/programme. Rattachement au parti : reg_renaissance_le_parti."
+  },
+  {
+    "id": "pos_vsa_retailleau_vision_ordinateur",
+    "organisme": "Campagne de Bruno Retailleau",
+    "titre": "Projet — mesure « Répondre à la guerre informationnelle » (thème « L'IA »)",
+    "url": "https://www.avecretailleau.fr/projet/mesure/repondre-a-la-guerre-informationnelle",
+    "date_consultation": "2026-12-17",
+    "type": "programme",
+    "note": "Page lue le 2026-12-17 (« Mis à jour le 15 octobre 2026 », date retenue). Engagement : « Autoriser dans un cadre légal et contrôlé l'usage de la vision par ordinateur pour la sécurité intérieure », avec « interdiction expresse de la reconnaissance faciale en temps réel dans l'espace public » (surveillance de masse). Explication : « Ces technologies servent à retrouver un enfant disparu, à identifier un colis abandonné » ; « une technologie au service d'une enquête, jamais au service d'une surveillance généralisée ». Codé +1 et non +2 : la mesure vise la « vision par ordinateur » en général, sans citer les caméras de l'espace public ni la détection en temps réel, et avec des conditions. Lecture faite par un outil qui tronque les citations longues : paragraphe complet à relire (docs/a_telecharger/positions_justice_videosurveillance_algo.md). Rattachement au parti LR : pos_def3_presse_lcp_designation_lr."
+  },
+  {
+    "id": "pos_vsa_an_amdt317_rn",
+    "organisme": "Assemblée nationale",
+    "titre": "Amendement n° 317 (art. 19) au projet de loi visant à offrir des réponses immédiates aux phénomènes troublant l'ordre public, la sécurité et la tranquillité de nos concitoyens (n° 2984), déposé par M. Taverne et les députés du groupe Rassemblement National",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/2984/AN/317.pdf",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-07-01",
+    "type": "declaration",
+    "note": "Amendement déposé le 1er juillet 2026 (sort : tombé), cosigné par Mme Marine Le Pen (la page de l'amendement, https://www.assemblee-nationale.fr/dyn/17/amendements/2984/AN/317, la présente comme « Membre du groupe Rassemblement National »). Il rétablit la prolongation jusqu'au 31 décembre 2030 sans l'extension à d'autres lieux. Exposé : « La prolongation de l'expérimentation jusqu'en 2030 […] paraît légitime, afin que les autorités et le législateur puissent disposer du recul suffisant sur l'efficacité opérationnelle du dispositif et sur les garanties apportées en matière de protection des libertés publiques avant toute éventuelle pérennisation. » Codé 0 : position intermédiaire explicite (poursuivre l'expérimentation, pas de décision sur la pérennisation)."
+  },
+  {
+    "id": "pos_vsa_an_amdt_cl163_rn",
+    "organisme": "Assemblée nationale",
+    "titre": "Amendement n° CL163 (art. 19) au projet de loi visant à offrir des réponses immédiates aux phénomènes troublant l'ordre public, la sécurité et la tranquillité de nos concitoyens (n° 2850), commission des lois, déposé par M. Taverne et les députés du groupe Rassemblement National",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/2850/CION_LOIS/CL163.pdf",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-06-18",
+    "type": "declaration",
+    "note": "Amendement du 18 juin 2026 (sort : tombé), cosigné par Mme Le Pen. Exposé : la prolongation « jusqu'au 31 décembre 2030 apparaît utile afin de protéger les grands événements » ; « le groupe Rassemblement National souhaite donc supprimer ces dispositions, afin de limiter cette expérimentation aux seuls événements dont l'ampleur permet de justifier de cet usage. » Complète pos_vsa_an_amdt317_rn."
+  },
+  {
+    "id": "pos_vsa_an_amdt_cl457_lfi",
+    "organisme": "Assemblée nationale",
+    "titre": "Amendement n° CL457 (art. 19) au projet de loi visant à offrir des réponses immédiates aux phénomènes troublant l'ordre public, la sécurité et la tranquillité de nos concitoyens (n° 2850), commission des lois, déposé par M. Bernalicis et les députés du groupe La France insoumise",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/2850/CION_LOIS/CL457.pdf",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-06-18",
+    "type": "declaration",
+    "note": "Amendement du 18 juin 2026 (sort : tombé), cosigné par tous les députés du groupe dont Mme Panot. Dispositif : « L'article 10 de la loi n°2023-380 du 19 mai 2023 […] est abrogé. » Exposé : « Le déploiement de la vidéosurveillance algorithmique est inquiétant. » ; « Nous rappelons notre opposition ferme au développement de la technopolice […] utilisation d'algorithmes « intelligents », etc. Notre programme l'Avenir en commun prévoit de mettre un terme à cette fuite en avant ». Codé -2 : proposition inverse (abrogation immédiate)."
+  },
+  {
+    "id": "pos_vsa_an_ssamdt986_lfi",
+    "organisme": "Assemblée nationale",
+    "titre": "Sous-amendement n° 986 à l'amendement n° 907 (art. 19) du projet de loi visant à offrir des réponses immédiates aux phénomènes troublant l'ordre public, la sécurité et la tranquillité de nos concitoyens (n° 2984), déposé par M. Bernalicis et les députés du groupe La France insoumise",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/2984/AN/986.pdf",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-07-06",
+    "type": "declaration",
+    "note": "Sous-amendement « de repli » du 6 juillet 2026 (rejeté, scrutin public n° 8193 du 10 juillet 2026). L'exposé reprend : « Nous rappelons notre opposition ferme au développement de la technopolice ». Confirme la position de pos_vsa_an_amdt_cl457_lfi en séance."
+  },
+  {
+    "id": "pos_vsa_aec2027_libertes",
+    "organisme": "La France insoumise / Mélenchon 2027",
+    "titre": "L'Avenir en commun (édition 2027) — Partie 5, chapitre 2 « Libertés publiques et sûreté »",
+    "url": "https://melenchon2027.fr/?p=26660",
+    "date_consultation": "2026-12-17",
+    "type": "programme",
+    "note": "Page lue le 2026-12-17 (pas de date affichée ; sortie du programme : reg_lfi_annonce_avenir_en_commun_2027). Sous « Une police de proximité au service de la sûreté des citoyens » : « Interdire la reconnaissance faciale et les dispositifs de « techno­police » », motivé par la surveillance biométrique généralisée dans l'espace public. La page ne cite ni la vidéosurveillance ni les algorithmes : elle sert de complément, le lien avec l'analyse algorithmique des images étant fait par le groupe lui-même dans pos_vsa_an_amdt_cl457_lfi."
+  },
+  {
+    "id": "pos_vsa_an_ssamdt1091_ps",
+    "organisme": "Assemblée nationale",
+    "titre": "Sous-amendement n° 1091 à l'amendement n° 907 (art. 19) du projet de loi visant à offrir des réponses immédiates aux phénomènes troublant l'ordre public, la sécurité et la tranquillité de nos concitoyens (n° 2984), déposé par M. Vicot et les membres du groupe Socialistes et apparentés",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/2984/AN/1091.pdf",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-07-09",
+    "type": "declaration",
+    "note": "Sous-amendement du 9 juillet 2026 (rejeté), cosigné notamment par M. Vallaud et « les membres du groupe Socialistes et apparentés ». Il remplace 2030 par 2027. Exposé : « Cette expérimentation a produit des résultats désormais connus et qui devraient conduire le Gouvernement à y mettre un terme. » ; « Alors que l'utilité concrète de cette technologie n'est pas démontrée, les risques pour nos libertés sont avérées. » Codé -1 : opposition explicite, mais la proposition est de laisser l'expérimentation s'éteindre fin 2027, pas de l'abroger."
+  },
+  {
+    "id": "pos_vsa_an_amdt_cl318_ps",
+    "organisme": "Assemblée nationale",
+    "titre": "Amendement n° CL318 (art. 19) au projet de loi visant à offrir des réponses immédiates aux phénomènes troublant l'ordre public, la sécurité et la tranquillité de nos concitoyens (n° 2850), commission des lois, déposé par M. Vicot et les membres du groupe Socialistes et apparentés",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/2850/CION_LOIS/CL318.pdf",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-06-18",
+    "type": "declaration",
+    "note": "Amendement de suppression de l'article 19 (prolongation), adopté en commission le 18 juin 2026 (l'article a ensuite été rétabli en séance). Exposé : « Cet amendement du groupe Socialistes et apparentés vise à supprimer l'article prolongeant l'expérimentation de la vidéo surveillance algorithmique » ; « Inefficace et dangereuse... mais le Gouvernement s'acharne à prolonger une solution qui ne fonctionne pas. »"
+  },
+  {
+    "id": "pos_vsa_an_ssamdt1012_eco",
+    "organisme": "Assemblée nationale",
+    "titre": "Sous-amendement n° 1012 à l'amendement n° 907 (art. 19) du projet de loi visant à offrir des réponses immédiates aux phénomènes troublant l'ordre public, la sécurité et la tranquillité de nos concitoyens (n° 2984), déposé par M. Amirshahi et les députés du groupe Écologiste et Social",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/2984/AN/1012.pdf",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-07-06",
+    "type": "declaration",
+    "note": "Sous-amendement du 6 juillet 2026 (rejeté), cosigné notamment par Mme Chatelain. Il remplace 2030 par 2027. Exposé : « Ce sous-amendement du groupe Écologiste et Social vise à maintenir au 31 décembre 2027 le terme de l’expérimentation de la vidéosurveillance algorithmique. À ce jour, aucune évaluation n’a démontré de manière convaincante l’efficacité de ce dispositif au regard des objectifs qui lui sont assignés. » Codé -1 (fin de l'expérimentation en 2027, sans abrogation). Le programme des Écologistes de juillet 2026 (https://marinetondelier.fr/s/Programme-2027.pdf, lu) dit seulement « Encadrer la vidéosurveillance et renforcer la présence humaine. Interdire la reconnaissance faciale et évaluer de manière indépendante les dispositifs de vidéosurveillance en lien avec la Défenseure des droits. », sans viser l'analyse algorithmique."
+  },
+  {
+    "id": "pos_vsa_an_amdt847_udr",
+    "organisme": "Assemblée nationale",
+    "titre": "Amendement n° 847 (art. 19) au projet de loi visant à offrir des réponses immédiates aux phénomènes troublant l'ordre public, la sécurité et la tranquillité de nos concitoyens (n° 2984), déposé par M. Ciotti et les députés du groupe UDR",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/2984/AN/847.pdf",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-07-02",
+    "type": "declaration",
+    "note": "Amendement du 2 juillet 2026 (non soutenu). Exposé : « Cet amendement du Groupe UDR rétablit la prolongation et l’extension encadrées de l’expérimentation de vidéosurveillance algorithmique, dispositif opérationnellement utile, dans la rédaction sénatoriale. » Soutien à une expérimentation prolongée jusqu'en 2030 ; rien sur une autorisation permanente : piste seulement (a_verifier)."
+  }
+]

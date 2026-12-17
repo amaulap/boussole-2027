@@ -1,0 +1,32 @@
+{
+  "id": "justice_recidive_sortants_1an",
+  "titre": "Récidive à un an des sortants de prison (part des condamnés libérés à nouveau condamnés pour des faits commis dans l'année)",
+  "unite": "%",
+  "serie": [
+    {
+      "periode": "2016",
+      "valeur": 33.2
+    },
+    {
+      "periode": "2017",
+      "valeur": 33.4
+    },
+    {
+      "periode": "2018",
+      "valeur": 33.1
+    },
+    {
+      "periode": "2019",
+      "valeur": 31.7
+    },
+    {
+      "periode": "2020",
+      "valeur": 34.2
+    }
+  ],
+  "source_ids": [
+    "jus_sser_irj27_recidive_sortants"
+  ],
+  "nature": "fait",
+  "note_methodo": "Période = année de sortie de prison. « Récidive » au sens large de la publication : nouvelle infraction commise dans l'année suivant la libération et ayant donné lieu à une condamnation ou à une composition pénale, pas nécessairement pour des faits identiques. Champ : condamnés détenus libérés entre 2016 et 2020 (les personnes aménagées avant toute détention sont exclues). Les années 2019 et 2020 sont perturbées par la crise sanitaire. Tableau p. 2 : 35,6 % (sortants 2016) et 36,9 % (sortants 2020) après une sortie sèche, contre 27,7 % et 29,9 % après une sortie avec aménagement ; ces écarts bruts ne tiennent pas compte des différences de profil."
+}

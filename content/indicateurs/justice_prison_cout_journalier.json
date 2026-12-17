@@ -1,0 +1,16 @@
+{
+  "id": "justice_prison_cout_journalier",
+  "titre": "Coût moyen d'une journée de détention",
+  "unite": "€/jour",
+  "serie": [
+    {
+      "periode": "2024",
+      "valeur": 129.33
+    }
+  ],
+  "source_ids": [
+    "jus_an_qe13927_cout_detention"
+  ],
+  "nature": "fait",
+  "note_methodo": "Chiffre donné par le ministère de la Justice dans sa réponse à la question écrite n° 13927 (JO du 26 mai 2026) : 129,33 € en 2024, dont 95,48 € de dépenses de personnel et 33,86 € de dépenses d'exploitation. Par type d'établissement : 118,16 € en maison d'arrêt, 128,39 € en centre pénitentiaire, 133,75 € en centre de détention, 262,27 € en maison centrale, 94,02 € en centre de semi-liberté, 699,03 € en établissement pour mineurs. N'inclut pas l'investissement immobilier : la Cour des comptes, en intégrant une part des dépenses immobilières, obtient environ 142 € pour 2022 (note « L'exécution des sanctions pénales », décembre 2026)."
+}

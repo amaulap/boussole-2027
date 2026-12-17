@@ -4,7 +4,7 @@
  * les mêmes règles (questions retenues, positions retenues, poids, départage).
  */
 import type { Position, Question, ValeurPosition } from '../content/schemas'
-import type { OptionsScore, PoidsThemes, Reponse } from './types'
+import type { Echelle, OptionsScore, PoidsThemes, Reponse } from './types'
 
 /**
  * Tolérance de comparaison des scores. Deux scores dont l'écart est inférieur sont considérés
@@ -29,10 +29,31 @@ export function importanceBornee(r: Reponse): number {
   return Math.min(3, Math.max(0, i))
 }
 
-/** accord = 1 - |pj - pc| / 4, entre 0 et 1. */
-export function accord(pj: ValeurPosition, pc: ValeurPosition): number {
-  return 1 - Math.abs(pj - pc) / 4
+/**
+ * Tables des échelles : valeur numérique de chaque position (-2..+2) et écart maximal.
+ * accord = 1 - |valeur(pj) - valeur(pc)| / ecart_max, entre 0 et 1.
+ * - 'lineaire' (cahier §5, utilisée par l'app) : chaque cran d'écart retire 0,25.
+ * - 'camp' (à l'étude) : passer de 0 à ±1 coûte 2 et de ±1 à ±2 coûte 1, si bien qu'un
+ *   désaccord de camp (+1 / -1 : accord 1/3) pèse plus qu'une nuance d'intensité (+2 / 0 : 1/2).
+ */
+export const ECHELLES: Readonly<Record<Echelle, { valeurs: Readonly<Record<ValeurPosition, number>>; ecart_max: number }>> = {
+  lineaire: { valeurs: { [-2]: -2, [-1]: -1, 0: 0, 1: 1, 2: 2 }, ecart_max: 4 },
+  camp: { valeurs: { [-2]: -3, [-1]: -2, 0: 0, 1: 2, 2: 3 }, ecart_max: 6 },
 }
+
+/** Échelle retenue (défaut : 'lineaire'). */
+export function echelleDe(opts?: OptionsScore): Echelle {
+  return opts?.echelle ?? 'lineaire'
+}
+
+/** Accord entre deux positions selon l'échelle (défaut linéaire : 1 - |pj - pc| / 4), entre 0 et 1. */
+export function accord(pj: ValeurPosition, pc: ValeurPosition, echelle: Echelle = 'lineaire'): number {
+  const { valeurs, ecart_max } = ECHELLES[echelle]
+  return 1 - Math.abs(valeurs[pj] - valeurs[pc]) / ecart_max
+}
+
+/** Écart maximal (en crans de -2..+2) pour qu'une question compte comme « en accord ». */
+export const ECART_ACCORD_MAX = 1
 
 /** Une question répondue (hors « je ne sais pas »), avec la réponse du joueur. */
 export interface QuestionRepondue {

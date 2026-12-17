@@ -1,0 +1,16 @@
+{
+  "id": "justice_vsa_fausses_alertes_gare_du_nord",
+  "titre": "Part de fausses alertes de la détection automatique d'objets abandonnés en gare de Paris-Nord pendant les Jeux olympiques 2024",
+  "unite": "%",
+  "serie": [
+    {
+      "periode": "2024 (JO)",
+      "valeur": 62
+    }
+  ],
+  "source_ids": [
+    "jus_comite_eval_vsa_2025"
+  ],
+  "nature": "fait",
+  "note_methodo": "Rapport du comité d'évaluation (janvier 2025), p. 55 : « La SNCF recense ainsi, pour ce cas d'usage, 62 % de faux positifs (168 / 270) ». Sur les 102 « vrais positifs », 81 étaient des objets d'entretien ; seules 21 alertes ont été jugées pertinentes par la SNCF. Un seul cas d'usage dans un seul lieu : ne mesure pas la performance de l'ensemble des cas d'usage (le comité juge les performances « inégales, très variables » selon les cas d'usage et les caméras)."
+}

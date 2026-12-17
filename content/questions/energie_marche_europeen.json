@@ -1,0 +1,410 @@
+{
+  "id": "energie_marche_europeen",
+  "theme_id": "energie",
+  "intitule": "Faut-il que la France fixe ses prix de l'électricité en dehors du marché européen ?",
+  "contexte": "La France est reliée à ses voisins par environ 20 GW d'interconnexions et ses prix de gros se forment dans le marché européen de l'électricité, dont la réforme a été adoptée par le Parlement européen en avril 2024. L'ARENH, l'accès régulé des fournisseurs à une partie de la production nucléaire historique d'EDF, a pris fin le 31 décembre 2025. Depuis 2026, les revenus du parc nucléaire historique d'EDF au-delà de 78 €/MWh, puis de 110 €/MWh, sont taxés pour être reversés aux consommateurs ; la CRE estime toutefois ces revenus sous ces seuils pour 2026 et 2027, si bien qu'aucun reversement n'est prévu.",
+  "indicateurs": [
+    "energie_prix_electricite_menages",
+    "energie_solde_echanges_electricite"
+  ],
+  "question_estimation": {
+    "indicateur_id": "energie_solde_echanges_electricite",
+    "enonce": "Selon toi, combien de TWh d'électricité la France a-t-elle exportés de plus qu'elle n'en a importés en 2025 ?",
+    "periode": "2025"
+  },
+  "arguments_pour": [
+    {
+      "texte": "La CRE reconnaît que, lorsque la France exporte, l'intégration européenne peut faire monter le prix payé en France : selon sa simulation, 1 GW d'interconnexion de plus vers l'Italie augmenterait les prix de marché français d'environ 3 €/MWh, soit 1,3 Md€ de plus pour les consommateurs. Or le parc nucléaire historique coûte environ 60,3 €/MWh selon la CRE.",
+      "nature": "projection",
+      "source_ids": [
+        "ene_cre_economie_systeme_2026",
+        "ene_cre_deliberation_vnu_2025"
+      ]
+    },
+    {
+      "texte": "Au premier semestre 2026, un ménage français payait son électricité 0,2485 €/kWh toutes taxes, contre 0,1946 €/kWh au premier semestre 2021, alors que la production nationale est décarbonée à plus de 95 % et que les exportations battent des records : pour les partisans d'un prix national, les consommateurs ne profitent pas assez du faible coût du parc français.",
+      "nature": "fait",
+      "source_ids": [
+        "ene_eurostat_prix_menages",
+        "ene_rte_bilan_2025_principaux"
+      ]
+    },
+    {
+      "texte": "Le prix de l'électricité est un choix de politique économique et sociale : il devrait être décidé par des autorités nationales responsables devant les électeurs, plutôt que résulter de règles de marché communes à 27 pays aux mix énergétiques très différents.",
+      "nature": "valeur",
+      "source_ids": []
+    }
+  ],
+  "arguments_contre": [
+    {
+      "texte": "Le marché européen a sécurisé l'approvisionnement pendant la crise de 2022 : la France a importé 16,5 TWh net sur l'année et, le 8 décembre 2022, les importations ont couvert jusqu'à 22 % de la consommation nationale. Un système isolé aurait dû faire face seul à l'indisponibilité de son parc nucléaire.",
+      "nature": "fait",
+      "source_ids": [
+        "ene_cre_economie_systeme_2026"
+      ]
+    },
+    {
+      "texte": "L'intégration rapporte : en 2025, la France a exporté 92,3 TWh net ; selon la CRE, ces exportations ont valorisé environ 5,4 Md€ de production et réduit la facture énergétique du pays d'environ 7 Md€, et 1,7 Md€ de recettes d'interconnexion ont allégé les coûts de réseau payés par les consommateurs.",
+      "nature": "fait",
+      "source_ids": [
+        "ene_cre_economie_systeme_2026",
+        "ene_rte_bilan_2025_principaux"
+      ]
+    },
+    {
+      "texte": "Un partage national de la rente nucléaire existe déjà dans le cadre européen : 50 % puis 90 % des revenus du parc historique au-delà de 78 et 110 €/MWh sont taxés et reversés aux consommateurs. Pour 2026, la CRE estime ces revenus à 66,08 €/MWh, proches du coût complet du parc (60,3 €/MWh) : les prix actuels n'excèdent pas ces seuils.",
+      "nature": "fait",
+      "source_ids": [
+        "ene_cre_deliberation_vnu_2025",
+        "ene_cre_minoration_2026",
+        "ene_cre_minoration_2027"
+      ]
+    }
+  ],
+  "consensus_experts": "partiel",
+  "consensus_note": "La Commission de régulation de l'énergie (CRE) conclut que les interconnexions et le marché européen profitent globalement à la France (sécurité d'approvisionnement, recettes, exportations), tout en relevant qu'en période d'exportation ils peuvent faire monter le prix payé par les consommateurs français. Aucune autre synthèse d'experts n'a été lue pour cette fiche.",
+  "consensus_source_ids": [
+    "ene_cre_economie_systeme_2026"
+  ],
+  "cout_estime": null,
+  "arbitrage_avec": [
+    "europe_primaute_droit"
+  ],
+  "positions": [
+    {
+      "candidat_id": "parti_rn",
+      "valeur": 2,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "Sortir des règles européennes de fixation du prix de l'électricité et rétablir un prix national proche des coûts de production.",
+      "citation_courte": "nous voulons rétablir un système français de fixation du prix de l'électricité",
+      "source_ids": [
+        "pos_eme_an_ssamdt762_rn",
+        "pos_eme_an_amdt371_gdr",
+        "pos_eme_rn_groupe_communique_2023"
+      ],
+      "date": "2025-06-16",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_renaissance",
+      "valeur": -1,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "S'appuyer sur la réforme du marché européen de l'électricité pour obtenir des prix inférieurs à ceux des pays voisins.",
+      "citation_courte": "Grâce à la réforme du marché européen de l’électricité que nous avons obtenue",
+      "source_ids": [
+        "reg_prog_ensemble_legislatives_2024",
+        "reg_renaissance_le_parti"
+      ],
+      "date": "2024-06-20",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_lfi",
+      "valeur": 2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Sortir de façon coordonnée du marché européen de l'énergie et rétablir des tarifs réglementés calculés sur les coûts de production.",
+      "citation_courte": "La sortie coordonnée du marché européen de l’énergie",
+      "source_ids": [
+        "pos_eme_lfi_aec_energie",
+        "pos_def3_melenchon_aec_europe",
+        "reg_prog_melenchon_2027",
+        "reg_lfi_annonce_avenir_en_commun_2027"
+      ],
+      "date": "2026-11-06",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_ps",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_nfp_legislatives_2024"
+      ],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "parti_lr",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "parti_ecologistes",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_nfp_legislatives_2024",
+        "pos_fdp_coalition_lfi_ecologistes"
+      ],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "parti_modem",
+      "valeur": -1,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "S'appuyer sur la réforme du marché européen de l'électricité pour obtenir des prix inférieurs à ceux des pays voisins.",
+      "citation_courte": "Grâce à la réforme du marché européen de l’électricité que nous avons obtenue",
+      "source_ids": [
+        "reg_prog_ensemble_legislatives_2024",
+        "reg_modem_accueil"
+      ],
+      "date": "2024-06-20",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_horizons",
+      "valeur": -1,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "S'appuyer sur la réforme du marché européen de l'électricité pour obtenir des prix inférieurs à ceux des pays voisins.",
+      "citation_courte": "Grâce à la réforme du marché européen de l’électricité que nous avons obtenue",
+      "source_ids": [
+        "reg_prog_ensemble_legislatives_2024"
+      ],
+      "date": "2024-06-20",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_pcf",
+      "valeur": 2,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "Favoriser la sortie du marché européen de l'énergie et assurer une maîtrise publique intégrée du secteur énergétique.",
+      "citation_courte": "Favoriser la sortie du marché européen de l’énergie",
+      "source_ids": [
+        "pos_eme_an_amdt371_gdr"
+      ],
+      "date": "2025-06-12",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_udr",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_marine_le_pen",
+      "valeur": 2,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "Renégocier les règles européennes pour que la France fixe elle-même son prix intérieur de l'électricité et négocie ses ventes.",
+      "citation_courte": "La France fixera elle-même son prix intérieur et négociera ses ventes.",
+      "source_ids": [
+        "pos_eme_lepen_bruxelles",
+        "reg_prog_lepen_2027"
+      ],
+      "date": "2026-10-14",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_jean_luc_melenchon",
+      "valeur": 2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Sortir de façon coordonnée du marché européen de l'énergie et rétablir des tarifs réglementés calculés sur les coûts de production.",
+      "citation_courte": "La sortie coordonnée du marché européen de l’énergie",
+      "source_ids": [
+        "pos_eme_lfi_aec_energie",
+        "pos_def3_melenchon_aec_europe",
+        "reg_prog_melenchon_2027"
+      ],
+      "date": "2026-11-06",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_raphael_glucksmann",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_glucksmann_2027",
+        "pos_ihp_glucksmann_livret_revolution_ecologique"
+      ],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_gabriel_attal",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_attal_2027"
+      ],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_edouard_philippe",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_philippe_2027"
+      ],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_bruno_retailleau",
+      "valeur": 1,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Indexer, par un contrat pour différence, le prix payé par les consommateurs sur les coûts du parc nucléaire plutôt que sur les prix de marché.",
+      "citation_courte": "Un prix indexé sur nos coûts de production, plus sur les marchés.",
+      "source_ids": [
+        "pos_eme_retailleau_mesure_87",
+        "reg_prog_retailleau_2027"
+      ],
+      "date": "2026-09-22",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_fabien_roussel",
+      "valeur": 2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Sortir du marché européen de l'électricité pour que les prix soient fixés selon les coûts de production nationaux.",
+      "citation_courte": "afin que la France fixe ses prix selon ses propres coûts de production",
+      "source_ids": [
+        "pos_eme_roussel_prix_energie",
+        "reg_prog_roussel_2027"
+      ],
+      "date": "2026-11-20",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_nathalie_arthaud",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_arthaud_2027"
+      ],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_anasse_kazib",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_kazib_2027"
+      ],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_delphine_batho",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_batho_2027"
+      ],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_antoine_mikolajczak",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_mikolajczak_2027"
+      ],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_clara_egger",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_egger_2027"
+      ],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_juan_branco",
+      "valeur": 2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Sortir du marché européen de l'électricité et nationaliser la distribution, avec des tarifs modulés selon la consommation.",
+      "citation_courte": "Sortie du marché européen de l’électricité.",
+      "source_ids": [
+        "pos_fdp_branco_la_voie_pdf",
+        "reg_prog_branco_2027"
+      ],
+      "date": "2026-05-27",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_natacha_polony",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_polony_2027",
+        "pos_pp_polony_mesures"
+      ],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_dominique_de_villepin",
+      "valeur": 1,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Garantir aux consommateurs, par des contrats pour différence, des prix proches du coût de production national plutôt que ceux du marché européen.",
+      "citation_courte": "au lieu de dépendre des prix du marché européen",
+      "source_ids": [
+        "pos_eme_villepin_chapitre12",
+        "pos_def3_presse_lcp_villepin",
+        "reg_prog_villepin_2027"
+      ],
+      "date": "2026-11-20",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_david_lisnard",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_lisnard_2027"
+      ],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_nicolas_dupont_aignan",
+      "valeur": 2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Sortir du marché européen de fixation du prix de l'électricité et instaurer un tarif réglementé national garanti.",
+      "citation_courte": "Sortant du marché européen de fixation du prix de l’électricité.",
+      "source_ids": [
+        "pos_fdp_dlf_economie_finances",
+        "pos_eme_dlf_affaires_europeennes",
+        "reg_prog_dupont_aignan_2027"
+      ],
+      "date": "2026-12-15",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_florian_philippot",
+      "valeur": 2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Quitter le marché européen de l'électricité pour revenir à des règles nationales de fixation du prix.",
+      "citation_courte": "Quitter le marché européen de l’électricité.",
+      "source_ids": [
+        "pos_fdp_philippot_projet_pdf",
+        "reg_prog_philippot_2027"
+      ],
+      "date": "2026-09-24",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_eric_zemmour",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_zemmour_2027"
+      ],
+      "statut": "non_positionne"
+    }
+  ],
+  "date_maj": "2026-12-17"
+}

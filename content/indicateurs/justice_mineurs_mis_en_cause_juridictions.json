@@ -1,0 +1,32 @@
+{
+  "id": "justice_mineurs_mis_en_cause_juridictions",
+  "titre": "Mineurs mis en cause dans des affaires pénales dont les juridictions pour mineurs ont été saisies",
+  "unite": "mineurs-affaires",
+  "serie": [
+    {
+      "periode": "2021",
+      "valeur": 45290
+    },
+    {
+      "periode": "2022",
+      "valeur": 44429
+    },
+    {
+      "periode": "2023",
+      "valeur": 48120
+    },
+    {
+      "periode": "2024",
+      "valeur": 47634
+    },
+    {
+      "periode": "2025",
+      "valeur": 47404
+    }
+  ],
+  "source_ids": [
+    "jus_rsj2026_juridictions_mineurs"
+  ],
+  "nature": "fait",
+  "note_methodo": "Références statistiques Justice 2026, fiche 15.2, tableau 1b, ligne « Mineurs mis en cause dans des affaires pénales ». Unité « mineur-affaire » : un mineur poursuivi dans deux affaires compte deux fois. 2024 révisé, 2025 provisoire. Ne mesure que les saisines des juges et tribunaux pour enfants, pas l'ensemble de la délinquance des mineurs (affaires classées ou traitées par alternatives aux poursuites exclues). Selon la même fiche, les 16-17 ans représentent 58 % des mineurs mis en cause. Réforme du code de la justice pénale des mineurs entrée en vigueur le 30 septembre 2021."
+}

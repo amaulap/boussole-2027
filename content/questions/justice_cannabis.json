@@ -1,0 +1,327 @@
+{
+  "id": "justice_cannabis",
+  "theme_id": "justice",
+  "intitule": "Faut-il légaliser la vente de cannabis à usage récréatif aux adultes, sous contrôle de l'État ?",
+  "contexte": "En France, l'usage de cannabis est un délit depuis la loi du 31 décembre 1970. Depuis 2019 (généralisation en septembre 2020), il peut être sanctionné par une amende forfaitaire délictuelle, dont la loi du 18 août 2026 a porté le montant de 200 à 500 €. En 2023, 10,8 % des 18-64 ans déclaraient en avoir consommé dans l'année. L'Uruguay (2013), le Canada et plusieurs États des États-Unis ont légalisé une vente encadrée.",
+  "indicateurs": [
+    "justice_cannabis_usage_annee_18_64",
+    "justice_cannabis_usage_15_34_ue"
+  ],
+  "question_estimation": {
+    "indicateur_id": "justice_cannabis_usage_annee_18_64",
+    "enonce": "Selon toi, quelle part des 18-64 ans a consommé du cannabis au moins une fois dans l'année, en 2023 (en %) ?"
+  },
+  "arguments_pour": [
+    {
+      "texte": "L'interdiction n'a pas fait reculer la consommation : l'usage dans l'année des 18-64 ans est passé de 4,4 % en 1992 à 10,8 % en 2023, et en 2021 la France avait le taux le plus élevé de l'UE chez les 15-34 ans (21,8 %, contre 15,4 % en moyenne).",
+      "nature": "fait",
+      "source_ids": [
+        "jus_ofdt_tendances164_eropp2023",
+        "jus_ofdt_synthese_cannabis"
+      ]
+    },
+    {
+      "texte": "Un marché légal rapporterait au lieu de coûter : le Conseil d'analyse économique (2019) estimait les recettes fiscales à 2 à 2,8 Md€ par an selon le volume vendu, alors que la lutte contre le cannabis coûtait 568 M€ de dépense publique, dont 70 % pour l'action policière, sans compter les cotisations sociales des emplois créés.",
+      "nature": "projection",
+      "source_ids": [
+        "jus_cae_note52_cannabis"
+      ]
+    }
+  ],
+  "arguments_contre": [
+    {
+      "texte": "Les effets sanitaires observés à l'étranger inquiètent : l'Académie nationale de médecine relève en Ontario (Canada) une hausse de 12 à 22 % des hospitalisations dues au cannabis chez les adultes, et au Canada et une part de nouveaux cas de schizophrénie associés à son usage passée de 3,7 % à 10,3 % après la légalisation.",
+      "nature": "fait",
+      "source_ids": [
+        "jus_anm_cannabis_2025"
+      ]
+    },
+    {
+      "texte": "La légalisation n'a pas fait disparaître le marché illégal et a pu accroître l'usage : selon l'Académie de médecine, la consommation a augmenté au Canada et aux États-Unis ; le CAE note lui-même au Canada une forte hausse du nombre d'usagers chez les hommes de 45 à 65 ans.",
+      "nature": "fait",
+      "source_ids": [
+        "jus_anm_cannabis_2025",
+        "jus_cae_note52_cannabis"
+      ]
+    }
+  ],
+  "consensus_experts": "divise",
+  "consensus_note": "Les institutions d'expertise s'opposent : la note du Conseil d'analyse économique (2019, publiée sous la responsabilité de ses auteurs, économistes) recommande une légalisation encadrée par un monopole public pour protéger les mineurs et assécher les trafics ; l'Académie nationale de médecine (communiqué du 9 avril 2025) recommande de maintenir l'interdiction en raison des effets sanitaires observés dans les pays qui ont légalisé.",
+  "consensus_source_ids": [
+    "jus_cae_note52_cannabis",
+    "jus_anm_cannabis_2025"
+  ],
+  "cout_estime": null,
+  "arbitrage_avec": [],
+  "positions": [
+    {
+      "candidat_id": "parti_rn",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "pos_canna_an_amdt306_ripost"
+      ],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_renaissance",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "pos_canna_presse_fi_rapport_2025"
+      ],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lfi",
+      "valeur": 2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Légaliser la production, la vente et la consommation de cannabis récréatif dans le cadre d'un monopole public, les taxes perçues finançant la prévention des addictions.",
+      "citation_courte": "Légaliser et encadrer par un monopole d’État la consommation, la production et la vente",
+      "source_ids": [
+        "pos_canna_lfi_plan_sante",
+        "reg_lfi_annonce_avenir_en_commun_2027"
+      ],
+      "date": "2026-11-06",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_ps",
+      "valeur": 1,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Confier à une convention citoyenne la question de la légalisation du cannabis, une légalisation devant s'accompagner d'un contrôle strict de l'État sur la production et la vente.",
+      "citation_courte": "La légalisation devra aller de pair avec un contrôle étatique strict",
+      "source_ids": [
+        "pos_canna_ps_projet_securites"
+      ],
+      "date": "2026-06-11",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_lr",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "pos_canna_an_qg418_retailleau"
+      ],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_ecologistes",
+      "valeur": 2,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "Légaliser et encadrer la production, la vente et la consommation de cannabis, dans des conditions permettant de lutter contre l'addiction.",
+      "citation_courte": "Nous légaliserons et encadrerons la consommation, la production et la vente de cannabis",
+      "source_ids": [
+        "pos_fdp_coalition_lfi_ecologistes",
+        "reg_presse_lcp_ecologistes_lfi"
+      ],
+      "date": "2026-12-13",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_modem",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "parti_horizons",
+      "valeur": -2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Ne pas légaliser ni dépénaliser le cannabis, renforcer la prévention et sanctionner les consommateurs par une amende proportionnelle à leurs revenus.",
+      "citation_courte": "Non, ni dépénalisation ni légalisation.",
+      "source_ids": [
+        "pos_canna_philippe_sante",
+        "pos_fdp_horizons_organisation"
+      ],
+      "date": "2026-11-30",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_pcf",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "parti_udr",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_marine_le_pen",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "pos_canna_an_amdt306_ripost"
+      ],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_jean_luc_melenchon",
+      "valeur": 2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Légaliser la production, la vente et la consommation de cannabis récréatif dans le cadre d'un monopole public, les taxes perçues finançant la prévention des addictions.",
+      "citation_courte": "Légaliser et encadrer par un monopole d’État la consommation, la production et la vente",
+      "source_ids": [
+        "pos_canna_lfi_plan_sante",
+        "reg_prog_melenchon_2027"
+      ],
+      "date": "2026-11-06",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_raphael_glucksmann",
+      "valeur": 0,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "Organiser une convention citoyenne sur la politique en matière de drogues, notamment sur la question de la légalisation du cannabis.",
+      "citation_courte": "Organiser une convention citoyenne sur la politique vis-à-vis des drogues",
+      "source_ids": [
+        "pos_canna_placepublique_acte1",
+        "pos_canna_presse_publicsenat_acte1"
+      ],
+      "date": "2025-06-23",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_gabriel_attal",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "pos_canna_presse_fi_rapport_2025"
+      ],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_edouard_philippe",
+      "valeur": -2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Ne pas légaliser ni dépénaliser le cannabis, renforcer la prévention et sanctionner les consommateurs par une amende proportionnelle à leurs revenus.",
+      "citation_courte": "Non, ni dépénalisation ni légalisation.",
+      "source_ids": [
+        "pos_canna_philippe_sante"
+      ],
+      "date": "2026-11-30",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_bruno_retailleau",
+      "valeur": -2,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "Maintenir l'interdiction du cannabis et refuser sa légalisation, jugée inefficace contre la consommation comme contre les trafics.",
+      "citation_courte": "Donc, la légalisation, c'est non !",
+      "source_ids": [
+        "pos_canna_an_qg418_retailleau"
+      ],
+      "date": "2025-02-19",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_fabien_roussel",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_nathalie_arthaud",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_anasse_kazib",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_delphine_batho",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_antoine_mikolajczak",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_clara_egger",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_juan_branco",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_branco_2027"
+      ],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_natacha_polony",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_dominique_de_villepin",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_david_lisnard",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_nicolas_dupont_aignan",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_florian_philippot",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_eric_zemmour",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    }
+  ],
+  "date_maj": "2026-12-17"
+}

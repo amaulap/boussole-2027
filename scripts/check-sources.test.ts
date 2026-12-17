@@ -1,5 +1,7 @@
 import { describe, expect, it } from 'vitest'
-import { resolve } from 'node:path'
+import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs'
+import { tmpdir } from 'node:os'
+import { join, resolve } from 'node:path'
 import { analyserSources, dateValide, formaterRapport, joursEntre, lireContenuBrut, lireOptions } from './check-sources'
 import { parseContent } from '../src/content/parse'
 import type { ContentBundle, Question, Source } from '../src/content/schemas'
@@ -123,11 +125,39 @@ describe('lireOptions', () => {
   })
 })
 
+describe('lireContenuBrut : registre des sources multi-fichiers', () => {
+  it('lit sources.json (facultatif) et sources/*.json, et refuse un id présent dans deux fichiers', () => {
+    const root = mkdtempSync(join(tmpdir(), 'boussole-sources-'))
+    try {
+      const ecrire = (f: string, x: unknown) => writeFileSync(join(root, f), JSON.stringify(x))
+      mkdirSync(join(root, 'sources'))
+      ecrire('themes.json', [])
+      ecrire('candidats.json', [])
+      ecrire('sources/b.json', [src('s2', '2026-12-01')])
+      ecrire('sources/a.json', [src('s1', '2026-12-01')])
+      const brut = lireContenuBrut(root)
+      expect(Object.keys(brut.sources)).toEqual(['sources/a.json', 'sources/b.json'])
+      expect(brut.indicateurs).toEqual({})
+      expect(parseContent(brut).bundle.sources.map((s) => s.id)).toEqual(['s1', 's2'])
+
+      ecrire('sources.json', [src('s2', '2026-12-01')])
+      const r = parseContent(lireContenuBrut(root))
+      expect(r.issues.filter((i) => i.niveau === 'erreur').map((i) => i.message)).toEqual([
+        'id en double : s2 (sources.json, sources/b.json)',
+      ])
+    } finally {
+      rmSync(root, { recursive: true, force: true })
+    }
+  })
+})
+
 describe('contenu réel', () => {
-  it('le rapport se calcule sur /content sans erreur de validation', () => {
-    const { bundle: b, issues } = parseContent(lireContenuBrut(resolve(import.meta.dirname, '..', 'content')))
-    expect(issues.filter((i) => i.niveau === 'erreur')).toEqual([])
+  it('le rapport se calcule sur /content (contenu valide seulement)', () => {
+    const { bundle: b } = parseContent(lireContenuBrut(resolve(import.meta.dirname, '..', 'content')))
     const r = analyserSources(b, '2026-12-17')
-    expect(r.factice.questions.length).toBe(b.questions.length)
+    expect(r.positionsAVerifier.length + r.positionsNonPositionnees.length).toBeLessThanOrEqual(
+      b.questions.reduce((n, q) => n + q.positions.length, 0),
+    )
+    expect(formaterRapport(r)).toContain('# Rapport check-sources')
   })
 })

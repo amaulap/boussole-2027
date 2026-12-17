@@ -1,0 +1,88 @@
+{
+  "id": "energie_prix_electricite_menages",
+  "titre": "Prix de l'électricité pour les ménages (consommation de 2 500 à 4 999 kWh/an), toutes taxes comprises",
+  "unite": "€/kWh",
+  "serie": [
+    {
+      "periode": "2021-S1",
+      "valeur": 0.1946
+    },
+    {
+      "periode": "2021-S2",
+      "valeur": 0.2022
+    },
+    {
+      "periode": "2022-S1",
+      "valeur": 0.2092
+    },
+    {
+      "periode": "2022-S2",
+      "valeur": 0.2204
+    },
+    {
+      "periode": "2023-S1",
+      "valeur": 0.23
+    },
+    {
+      "periode": "2023-S2",
+      "valeur": 0.2591
+    },
+    {
+      "periode": "2024-S1",
+      "valeur": 0.2847
+    },
+    {
+      "periode": "2024-S2",
+      "valeur": 0.2926
+    },
+    {
+      "periode": "2025-S1",
+      "valeur": 0.2671
+    },
+    {
+      "periode": "2025-S2",
+      "valeur": 0.2561
+    },
+    {
+      "periode": "2026-S1",
+      "valeur": 0.2485
+    }
+  ],
+  "source_ids": [
+    "ene_eurostat_prix_menages"
+  ],
+  "nature": "fait",
+  "note_methodo": "Eurostat, jeu nrg_pc_204 : prix semestriel moyen payé par les ménages de la tranche de consommation DC (2 500-4 999 kWh/an), toutes taxes et prélèvements inclus, en euros courants. Inclut abonnement, énergie, réseau et taxes ; les mesures de type « bouclier tarifaire » sont reflétées dans les prix payés. Comparaisons au 1er semestre 2026, même source et même définition.",
+  "comparaisons_ue": [
+    {
+      "pays": "DE",
+      "valeur": 0.3618,
+      "periode": "2026-S1",
+      "source_id": "ene_eurostat_prix_menages"
+    },
+    {
+      "pays": "IT",
+      "valeur": 0.3142,
+      "periode": "2026-S1",
+      "source_id": "ene_eurostat_prix_menages"
+    },
+    {
+      "pays": "ES",
+      "valeur": 0.2509,
+      "periode": "2026-S1",
+      "source_id": "ene_eurostat_prix_menages"
+    },
+    {
+      "pays": "BE",
+      "valeur": 0.3575,
+      "periode": "2026-S1",
+      "source_id": "ene_eurostat_prix_menages"
+    },
+    {
+      "pays": "UE27",
+      "valeur": 0.2832,
+      "periode": "2026-S1",
+      "source_id": "ene_eurostat_prix_menages"
+    }
+  ]
+}

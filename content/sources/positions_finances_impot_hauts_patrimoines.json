@@ -1,0 +1,71 @@
+[
+  {
+    "id": "pos_ihp_ps_priorites_budget_2027",
+    "organisme": "Parti socialiste",
+    "titre": "Les 7 priorités des Socialistes pour le budget 2027",
+    "url": "https://parti-socialiste.fr/vie-parlementaire/les-7-priorites-des-socialistes-pour-le-budget-2027/",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-09-24",
+    "type": "declaration",
+    "note": "Texte publié sur le site du parti (rubrique « Vie parlementaire », 24 septembre 2026). Passage utilisé : financer les priorités « en rétablissant les recettes perdues et de la justice fiscale : taxe Zucman, taxation des héritages très élevés, taxe sur les géants du numérique […] ». La page ne détaille pas le taux ni le seuil."
+  },
+  {
+    "id": "pos_ihp_an_ppl_768",
+    "organisme": "Assemblée nationale",
+    "titre": "Proposition de loi n° 768 instaurant un impôt plancher de 2 % sur le patrimoine des ultra riches (XVIIe législature)",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b0768_proposition-loi.pdf",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2025-01-07",
+    "type": "declaration",
+    "note": "Proposition de loi déposée (déclaration au sens du guide de codage), « enregistré à la Présidence de l'Assemblée nationale le 7 janvier 2025 », « présentée par Mme Eva SAS, Mme Clémentine AUTAIN, les membres du groupe Écologiste et Social », dont la liste (note 1 du texte) comprend Mme Delphine BATHO et Mme Cyrielle CHATELAIN. Exposé des motifs : impôt plancher pour les contribuables « possédant plus de 100 millions d'euros, afin de s'assurer qu'ils paient au moins 2 % de leur fortune en impôts ». Suite de la navette : voir fin_senat_dossier_ppl_impot_plancher."
+  },
+  {
+    "id": "pos_ihp_attal_aucune_hausse_impots",
+    "organisme": "Gabriel Attal 2027 (site de campagne)",
+    "titre": "Aucune hausse d'impôts sur le quinquennat",
+    "url": "https://attalpresident.fr/programme/mesures/aucune-hausse-impots",
+    "date_consultation": "2026-12-17",
+    "type": "programme",
+    "note": "Mesure du programme (priorité 1.3 « Résorber la dette publique »). Passages : « Gabriel Attal s'engage à n'augmenter aucun impôt pendant le quinquennat » ; « Aucun impôt n'augmente pendant cinq ans. ». La page de la mesure n'affiche pas de date propre ; la page programme (reg_prog_attal_2027) indique « Mis à jour le 12 décembre 2026 ». Voir aussi pos_iprod_attal_loi_stabilite (même site) qui rappelle « la suppression de l'ISF, qui ont restauré l'attractivité du pays »."
+  },
+  {
+    "id": "pos_ihp_glucksmann_livret_revolution_ecologique",
+    "organisme": "Raphaël Glucksmann 2027 (site de campagne)",
+    "titre": "Révolution écologique : les premiers 100 jours pour sortir des énergies fossiles (livret programme, première partie, PDF)",
+    "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-11-09",
+    "type": "programme",
+    "note": "PDF de 24 pages (métadonnées : créé le 9 novembre 2026, date de présentation indiquée dans reg_prog_glucksmann_2027). Page 8-9 : « notre contribution exceptionnelle pour l'investissement climatique sur les plus hauts patrimoines […] Cette contribution concernera une infime minorité de foyers, tout en haut de l'échelle des patrimoines, et rapportera 50 milliards d'euros », financée « par une recette exceptionnelle, une seule année ». Le livret ne dit pas s'il soutient ou rejette un impôt minimum annuel."
+  },
+  {
+    "id": "pos_ihp_presse_franceinfo_rn_zucman_2025",
+    "organisme": "franceinfo",
+    "titre": "Édito. Les positions fluctuantes du RN sur la taxe Zucman",
+    "url": "https://www.franceinfo.fr/replay-radio/l-edito-politique/edito-les-positions-fluctuantes-du-rn-sur-la-taxe-zucman_7553287.html",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2025-10-29",
+    "type": "presse",
+    "note": "Éditorial (analyse de journaliste) lu via un outil de résumé : il rapporte, sans guillemets, une phrase de Marine Le Pen à l'Assemblée le 28 octobre 2025 (« la taxe Zucman, c'est non, ni light, ni hard, ni rien du tout »). Source de presse seulement : piste, pas une source primaire. La déclaration originale n'a pas été retrouvée."
+  },
+  {
+    "id": "pos_ihp_pcf_cn_resolution_communes_2025",
+    "organisme": "Parti communiste français",
+    "titre": "Résolution du Conseil national — Communes en danger, services publics menacés : en 2026, mobilisons-nous pour la solidarité !",
+    "url": "https://www.pcf.fr/resolution_cn_communes_services_publics",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2025-11-26",
+    "type": "declaration",
+    "note": "« Publié le 26 novembre 2025 ». Passage : « Droites et extrême droite ont fait le choix du capital et des plus fortunés […] La taxe Zucman aurait pu rapporter plusieurs milliards d'euros par an. » Le texte regrette le rejet sans formuler de proposition explicite."
+  },
+  {
+    "id": "pos_ihp_pcf_communistes_patronat_2025",
+    "organisme": "Parti communiste français",
+    "titre": "Quand le grand patronat sort du bois ! (article d'Igor Zamichiei, CommunisteS n° 1056)",
+    "url": "https://www.pcf.fr/quand_le_grand_patronat_sort_du_bois",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2025-09-30",
+    "type": "declaration",
+    "note": "Article signé publié sur le site national du parti. Passages : « cette taxe n'est pas une révolution […] Elle ne renversera pas l'ordre du capital. Mais elle répond à une demande massive de justice sociale et fiscale » ; la taxe y est décrite comme « un premier pas ». La fonction de l'auteur dans le parti n'a pas été vérifiée pendant cette session."
+  }
+]

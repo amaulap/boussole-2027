@@ -1,0 +1,15 @@
+# Fichiers à télécharger ou pages à lire à la main : positions « energie_eolien_terrestre »
+
+Recherche du 2026-12-17. Tant que ces documents ne sont pas lus, les positions concernées restent `a_verifier` ou
+`non_positionne`.
+
+| # | Où chercher | Ce qu'il faut y lire | Pour quel champ |
+|---|---|---|---|
+| 1 | https://rassemblementnational.fr (les pages renvoient une redirection Sucuri, illisibles en lecture automatique) et futurs plans thématiques de https://marinelepen.com | Programme 2027 du RN / de M. Le Pen sur l'éolien (moratoire, démantèlement en fin de vie). Public Sénat rapporte que S. Chenu, porte-parole, a dit que M. Le Pen veut « démonter les éoliennes arrivées à la fin de leur durée de vie » (https://www.publicsenat.fr/actualites/politique/marine-le-pen-veut-demonter-les-eoliennes-arrivees-a-la-fin-de-leur-duree-de-vie) : article non ouvert, date à lire | `parti_rn`, `candidat_marine_le_pen` (aujourd'hui codés -2 sur l'amendement II-3195 du 19/11/2025) |
+| 2 | Message de D. Lisnard sur X du 26/10/2026 et entretien sur la chaîne YouTube « Et si l'économie sauvait l'écologie ? » (cités par les-energies-renouvelables.eu, 2/11/2026) | Position sur l'éolien terrestre (l'article ne rapporte qu'une opposition à l'appel d'offres éolien en mer AO10 et la phrase « Il ne s'agit pas d'être contre l'éolien ou le solaire ») | `candidat_david_lisnard` (`non_positionne`) |
+| 3 | Livrets suivants du programme de R. Glucksmann (glucks2027.fr) ; site du PS | Mention explicite de l'éolien terrestre (le livret « Révolution écologique » veut « au moins doubler » les capacités renouvelables d'ici 2035 sans citer l'éolien) | `candidat_raphael_glucksmann` (`a_verifier`), `parti_ps` |
+| 4 | Plans détaillés d'É. Philippe / Horizons | Ce que recouvre « développer les renouvelables là où elles sont efficaces » pour l'éolien terrestre | `candidat_edouard_philippe`, `parti_horizons` (`a_verifier`) |
+| 5 | Prises de position de F. Roussel / du PCF | Place de l'éolien terrestre dans le doublement de la production « stable et décarbonée » (le site ne cite que « autant sur les énergies renouvelables que sur le nucléaire ») | `candidat_fabien_roussel` (`a_verifier`), `parti_pcf` |
+| 6 | Programme détaillé de D. de Villepin (lafrancehumaniste.fr) | Mesure explicite sur l'éolien (le programme dit seulement « nucléaire et renouvelable contre les énergies fossiles ») | `candidat_dominique_de_villepin` (`a_verifier`) |
+| 7 | Programme de Reconquête (parti-reconquete.fr) | Position 2026-2027 sur l'éolien (le site ericzemmour.fr/priorites n'en parle pas) | `candidat_eric_zemmour` |
+| 8 | Compte rendu du débat du Sénat sur la PPE 3 (https://www.senat.fr/cra/s20260223/s20260223_mono.html, lu partiellement) | Positions des orateurs de groupe sur l'éolien terrestre. Non retenues : un orateur de groupe au Sénat n'est pas un « responsable habilité du parti » au sens du guide de codage ; à trancher en relecture | `parti_ps`, `parti_pcf`, `parti_modem`, `parti_udr` (promesses `non_positionne`) |

@@ -1,0 +1,376 @@
+{
+  "id": "justice_places_prison",
+  "theme_id": "justice",
+  "intitule": "Faut-il augmenter fortement le nombre de places de prison ?",
+  "contexte": "Au 1er novembre 2026, 91 511 personnes étaient détenues pour 63 434 places (densité de 144,3 %, 179,5 % dans les maisons d'arrêt) et 9 297 dormaient sur un matelas au sol. Le plan « 15 000 places » lancé en 2018 avait livré 5 411 places nettes en septembre 2025, soit 35 % de l'objectif, et son coût prévu est passé de 3,9 à 5,7 Md€. Un plan d'urgence prévoit près de 3 000 places supplémentaires de construction plus simple (192 M€). La Cour des comptes recommande aussi de mobiliser les peines alternatives et un mécanisme de régulation carcérale.",
+  "indicateurs": [
+    "justice_prison_densite",
+    "justice_prison_cout_journalier",
+    "justice_detenus_pour_100000_hab"
+  ],
+  "question_estimation": {
+    "indicateur_id": "justice_prison_cout_journalier",
+    "enonce": "Selon toi, combien coûte en moyenne une journée de détention pour un détenu (en euros) ?"
+  },
+  "arguments_pour": [
+    {
+      "texte": "La surpopulation dégrade les conditions de détention et de travail : au 1er novembre 2026, 58 010 détenus vivaient dans une structure occupée à plus de 150 %, 9 297 dormaient sur un matelas au sol et 31,0 % seulement avaient une cellule individuelle (6 515 et 34,3 % un an plus tôt).",
+      "nature": "fait",
+      "source_ids": [
+        "jus_dap_mesure_incarceration_202611"
+      ]
+    },
+    {
+      "texte": "Les capacités ne suivent pas : entre avril 2025 et avril 2026, les places ont augmenté de 1,6 % quand la population incarcérée augmentait de 6,3 %. La Cour des comptes juge « impérative » l'accélération de la construction des établissements déjà engagée.",
+      "nature": "fait",
+      "source_ids": [
+        "jus_cdc_execution_sanctions_2026"
+      ]
+    },
+    {
+      "texte": "Une peine de prison doit pouvoir être exécutée : selon la Cour des comptes, la saturation conduit à utiliser aménagements et réductions de peine comme outil de gestion des flux, ce qui réduit l'efficacité de la sanction. Des places suffisantes rendent la peine prononcée crédible.",
+      "nature": "fait",
+      "source_ids": [
+        "jus_cdc_execution_sanctions_2026"
+      ]
+    }
+  ],
+  "arguments_contre": [
+    {
+      "texte": "Construire n'a pas résorbé la surpopulation : de novembre 2016 à novembre 2026, les places sont passées de 58 484 à 63 434 (+4 950) et les détenus de 68 560 à 91 511 (+22 951). Selon la Cour des comptes, la réorientation du plan 15 000 ne permettra pas de résorber la surpopulation à court terme.",
+      "nature": "fait",
+      "source_ids": [
+        "jus_dap_mesure_incarceration_202611",
+        "jus_cdc_plan_15000_2025"
+      ]
+    },
+    {
+      "texte": "Le coût est élevé et dérive : le coût prévu du plan 15 000 a augmenté de 46 % (de 3,9 à 5,7 Md€). Selon les estimations produites à la Cour des comptes, une place nette en centre pénitentiaire coûte 450 000 €, à quoi s'ajoutent 129,33 € par jour de détention (2024).",
+      "nature": "fait",
+      "source_ids": [
+        "jus_cdc_plan_15000_2025",
+        "jus_cdc_execution_sanctions_2026",
+        "jus_an_qe13927_cout_detention"
+      ]
+    },
+    {
+      "texte": "Des réponses moins coûteuses existent : selon la Cour des comptes, une détention à domicile sous surveillance électronique coûtait 2 788 € au total en 2022, soit un peu moins de 21 jours de prison, pour une efficacité contre la récidive « au moins équivalente ».",
+      "nature": "fait",
+      "source_ids": [
+        "jus_cdc_execution_sanctions_2026"
+      ]
+    }
+  ],
+  "consensus_experts": "partiel",
+  "consensus_note": "La Cour des comptes (audit flash de décembre 2025 et note de décembre 2026) partage le diagnostic d'une surpopulation sans précédent et juge nécessaire d'accélérer la construction d'un nombre « soutenable » d'établissements, mais estime que la construction seule ne résorbera pas la surpopulation à court terme : elle recommande d'y ajouter un mécanisme législatif de régulation carcérale et un recours accru aux peines alternatives. Le désaccord porte sur la place de la construction parmi ces leviers, pas sur le constat.",
+  "consensus_source_ids": [
+    "jus_cdc_plan_15000_2025",
+    "jus_cdc_execution_sanctions_2026"
+  ],
+  "cout_estime": null,
+  "arbitrage_avec": [
+    "finances_deficit_3pct",
+    "justice_alternatives_incarceration"
+  ],
+  "positions": [
+    {
+      "candidat_id": "parti_rn",
+      "valeur": 1,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "Créer des places de prison supplémentaires, ainsi que des centres de détention réservés aux mineurs.",
+      "citation_courte": "des places de prison seront créées",
+      "source_ids": [
+        "pos_prison_bardella_orleans",
+        "pos_prison_presse_fi_bardella_martinique"
+      ],
+      "date": "2026-10-25",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_renaissance",
+      "valeur": 1,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Construire de nouvelles prisons grâce à une loi d'urgence qui raccourcit les délais et allège les procédures.",
+      "citation_courte": "Construire prisons et centres de rétention par une loi d'urgence",
+      "source_ids": [
+        "pos_prison_attal_prisons",
+        "reg_renaissance_le_parti"
+      ],
+      "date": "2026-12-12",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_lfi",
+      "valeur": -1,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Réduire le recours à l'incarcération et résorber la surpopulation par un mécanisme contraignant de régulation carcérale.",
+      "citation_courte": "Sortir de la logique du tout carcéral",
+      "source_ids": [
+        "pos_prison_melenchon_aec_ch2",
+        "reg_lfi_annonce_avenir_en_commun_2027"
+      ],
+      "date": "2026-11-06",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_ps",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_nfp_legislatives_2024"
+      ],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lr",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "pos_prison_presse_fi_retailleau"
+      ],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_ecologistes",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_nfp_legislatives_2024"
+      ],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_modem",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "parti_horizons",
+      "valeur": 2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Construire 30 000 places de prison destinées aux courtes peines, avec une loi d'accélération des chantiers.",
+      "citation_courte": "Construire 30 000 places de prison pour les peines courtes",
+      "source_ids": [
+        "pos_prison_philippe_justice",
+        "pos_fdp_horizons_organisation"
+      ],
+      "date": "2026-11-18",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_pcf",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "parti_udr",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_marine_le_pen",
+      "valeur": 1,
+      "origine": "declaration",
+      "via_parti": true,
+      "proposition_anonymisee": "Créer des places de prison supplémentaires, ainsi que des centres de détention réservés aux mineurs.",
+      "citation_courte": "des places de prison seront créées",
+      "source_ids": [
+        "pos_prison_bardella_orleans",
+        "pos_prison_presse_fi_bardella_martinique"
+      ],
+      "date": "2026-10-25",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_jean_luc_melenchon",
+      "valeur": -1,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Réduire le recours à l'incarcération et résorber la surpopulation par un mécanisme contraignant de régulation carcérale.",
+      "citation_courte": "Sortir de la logique du tout carcéral",
+      "source_ids": [
+        "pos_prison_melenchon_aec_ch2"
+      ],
+      "date": "2026-11-06",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_raphael_glucksmann",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_gabriel_attal",
+      "valeur": 1,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Construire de nouvelles prisons grâce à une loi d'urgence qui raccourcit les délais et allège les procédures.",
+      "citation_courte": "Construire prisons et centres de rétention par une loi d'urgence",
+      "source_ids": [
+        "pos_prison_attal_prisons"
+      ],
+      "date": "2026-12-12",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_edouard_philippe",
+      "valeur": 2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Construire 30 000 places de prison destinées aux courtes peines, avec une loi d'accélération des chantiers.",
+      "citation_courte": "Construire 30 000 places de prison pour les peines courtes",
+      "source_ids": [
+        "pos_prison_philippe_justice"
+      ],
+      "date": "2026-11-18",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_bruno_retailleau",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "pos_prison_presse_fi_retailleau",
+        "reg_prog_retailleau_2027"
+      ],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_fabien_roussel",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_nathalie_arthaud",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_anasse_kazib",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_delphine_batho",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_antoine_mikolajczak",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_clara_egger",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_juan_branco",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_branco_2027"
+      ],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_natacha_polony",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_dominique_de_villepin",
+      "valeur": 1,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Ouvrir des places en centres de semi-liberté et des centres pénitentiaires à sécurité réduite pour exécuter les courtes peines.",
+      "citation_courte": "en ouvrant des places en centres de semi-liberté",
+      "source_ids": [
+        "reg_prog_villepin_2027",
+        "pos_def3_presse_lcp_villepin"
+      ],
+      "date": "2026-11-20",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_david_lisnard",
+      "valeur": 2,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "Construire 20 000 places de prison en délégation de service public, en faisant contribuer les détenus à leur coût.",
+      "citation_courte": "Nous construirons enfin les vingt mille places de prison",
+      "source_ids": [
+        "pos_prison_lisnard_vingt_mille_places"
+      ],
+      "date": "2026-07-03",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_nicolas_dupont_aignan",
+      "valeur": 2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Créer 40 000 places de prison, dont la moitié par réhabilitation de casernes désaffectées.",
+      "citation_courte": "Créer 40 000 places de prison nouvelles",
+      "source_ids": [
+        "pos_prison_dlf_securite"
+      ],
+      "date": "2026-12-04",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_florian_philippot",
+      "valeur": 2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Construire les dizaines de milliers de places de prison jugées manquantes.",
+      "citation_courte": "Construire les dizaines de milliers de places de prison qui manquent",
+      "source_ids": [
+        "pos_fdp_philippot_projet_pdf"
+      ],
+      "date": "2026-09-24",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_eric_zemmour",
+      "valeur": 2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Construire 100 000 places de prison en 24 mois.",
+      "citation_courte": "construction de 100 000 places de prison en 24 mois",
+      "source_ids": [
+        "reg_prog_zemmour_2027"
+      ],
+      "date": "2026-12-17",
+      "statut": "verifie"
+    }
+  ],
+  "date_maj": "2026-12-17"
+}

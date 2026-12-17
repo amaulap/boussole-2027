@@ -1,0 +1,208 @@
+[
+  {
+    "id": "jus_dap_mesure_incarceration_202611",
+    "organisme": "Ministère de la Justice (DGAP / SSER)",
+    "titre": "Mesure de l'incarcération — Indicateurs clés au 1er novembre 2026",
+    "url": "https://www.justice.gouv.fr/sites/default/files/2026-11/mesure_mensuelle_01112026.pdf",
+    "date_consultation": "2026-12-17",
+    "type": "statistique_officielle",
+    "note": "PDF de 6 pages lu en entier. Page 1 : indicateurs clés (densité, matelas au sol, encellulement, DDSE sous écrou, mineurs détenus) au 1er novembre 2026 et 2025. Page 4 : tableau « Evolution des effectifs » au 1er novembre 2016-2026 (écroués, détenus, places opérationnelles…). Champ : métropole et outre-mer."
+  },
+  {
+    "id": "jus_an_qe13927_cout_detention",
+    "organisme": "Assemblée nationale — réponse du ministère de la Justice",
+    "titre": "Question écrite n° 13927 (17e législature) « Coût de l'incarcération des personnes détenues de nationalité étrangère » — texte de la réponse",
+    "url": "https://questions.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE13927.pdf",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-05-26",
+    "type": "rapport_institutionnel",
+    "note": "Réponse publiée au JO le 26 mai 2026, page 4651. Donne le coût moyen d'une journée de détention en 2024 (129,33 €) et sa décomposition par type d'établissement."
+  },
+  {
+    "id": "jus_cdc_plan_15000_2025",
+    "organisme": "Cour des comptes",
+    "titre": "Le plan 15 000 places de prison : une ambition forte, une concrétisation laborieuse (audit flash)",
+    "url": "https://www.ccomptes.fr/sites/default/files/2025-12/20251217-Plan-15000-places-de-prison.pdf",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2025-12-17",
+    "type": "rapport_institutionnel",
+    "note": "Synthèse p. 6-8 : 5 411 places livrées (35 % des 15 471 prévues) en septembre 2025 ; coût prévisionnel passé de 3,9 Md€ (2019) à 5,7 Md€ (juin 2025), soit +46 %."
+  },
+  {
+    "id": "jus_cdc_execution_sanctions_2026",
+    "organisme": "Cour des comptes",
+    "titre": "L'exécution des sanctions pénales — La surpopulation carcérale, un obstacle à l'efficacité des peines (note thématique, décembre 2026)",
+    "url": "https://www.ccomptes.fr/sites/default/files/2026-11/20261201-note-thematique-Execution-des-sanctions-penales.pdf",
+    "date_consultation": "2026-12-17",
+    "type": "rapport_institutionnel",
+    "note": "Note datée « décembre 2026 ». Lu : « Synthèse » et « Chiffres clés » ; partie 3 B « Accélérer la construction d'un nombre soutenable d'établissements » (coût d'une place nette, plan d'urgence) ; partie 3 C (tableau 3 « Coût de la détention », récidive comparée TIG / DDSE, part des peines de six mois à un an)."
+  },
+  {
+    "id": "jus_eurostat_crim_pris_cap",
+    "organisme": "Eurostat",
+    "titre": "Prison capacity and number of persons held (crim_pris_cap) — extraction FR, DE, IT, ES, BE, NL, 2019-2024",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/crim_pris_cap?format=JSON&lang=EN&geo=FR&geo=DE&geo=IT&geo=ES&geo=BE&geo=NL&sinceTimePeriod=2019",
+    "date_consultation": "2026-12-17",
+    "type": "organisation_internationale",
+    "note": "Jeu de données mis à jour par Eurostat le 2026-04-29. Indicateur lu : PRIS_ACT_CAP (« Actual number of persons held in prison »), unité P_HTHAB (pour 100 000 habitants)."
+  },
+  {
+    "id": "jus_sser_irj27_recidive_sortants",
+    "organisme": "Ministère de la Justice (SSER)",
+    "titre": "Récidive des sortants de prison après un an : des évolutions contrastées en lien avec la crise sanitaire (Infos Rapides Justice n° 27)",
+    "url": "https://www.justice.gouv.fr/sites/default/files/2025-04/Infos_Rapides_Justice_n27.pdf",
+    "date_consultation": "2026-12-17",
+    "type": "statistique_officielle",
+    "note": "Avril 2025. Récidive à un an des sortants 2016 à 2020 (texte p. 1) ; tableaux p. 2 « Part dans la population et récidive des sortants de prison par caractéristiques pénales » (sortie sèche / sortie avec aménagement, colonnes sortants 2016 et 2020)."
+  },
+  {
+    "id": "jus_ipp_note120_amenagements",
+    "organisme": "Institut des politiques publiques (IPP)",
+    "titre": "Aménagement et application des peines (Notes IPP n° 120), A. Ouss et A. Philippe",
+    "url": "https://www.ipp.eu/wp-content/uploads/2025/12/120_Note_IPP_120_amenagements_peines-2.pdf",
+    "date_consultation": "2026-12-17",
+    "type": "etude",
+    "note": "Décembre 2025. Synthèse de travaux académiques (Ouss 2013 ; Henneguelle, Monnery et Kensey 2016 ; Philippe 2022). Écarts de récidive avant / après contrôles : section « Aménagements de peine et récidive »."
+  },
+  {
+    "id": "jus_ipp_note105_peines_planchers",
+    "organisme": "Institut des politiques publiques (IPP)",
+    "titre": "Les peines planchers sont-elles un outil efficace pour éviter la récidive ? (Notes IPP n° 105), A. Ouss et A. Philippe",
+    "url": "https://www.ipp.eu/wp-content/uploads/2024/03/Note_IPP_105_peines_planchers.pdf",
+    "date_consultation": "2026-12-17",
+    "type": "etude",
+    "note": "Mars 2024. Évaluation de la loi du 10 août 2007 à partir du casier judiciaire national (SSER). Sections lues : « Une forte augmentation des sanctions du fait de la réforme », « Une absence d'effets dissuasifs », « Une adaptation à la réforme chez ceux qui l'ont subie », « Un effet important sur le nombre de personnes détenues » et « Conclusion »."
+  },
+  {
+    "id": "jus_senat_rapport780_courtes_peines",
+    "organisme": "Sénat — commission des lois",
+    "titre": "Rapport n° 780 (2024-2025) de M. Stéphane Le Rudulier sur la proposition de loi visant à faire exécuter les peines d'emprisonnement ferme",
+    "url": "https://www.senat.fr/rap/l24-780/l24-7801.pdf",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2025-06-25",
+    "type": "rapport_institutionnel",
+    "note": "« L'essentiel », p. 5-7 : règles d'aménagement issues de la loi du 23 mars 2019, 18 000 condamnés à de la prison ferme non détenus au 1er avril 2025 contre 12 500 au 1er janvier 2021."
+  },
+  {
+    "id": "jus_senat_dossier_ppl_peines_fermes",
+    "organisme": "Sénat",
+    "titre": "Dossier législatif « Faire exécuter les peines d'emprisonnement ferme » (ppl24-519)",
+    "url": "https://www.senat.fr/dossierleg/ppl24-519.html",
+    "date_consultation": "2026-12-17",
+    "type": "texte_juridique",
+    "note": "Page mise à jour le 8 octobre 2026 : adoptée par l'Assemblée nationale le 3 avril 2025, modifiée par le Sénat le 1er juillet 2025, texte rejeté par la commission des lois de l'Assemblée le 1er avril 2026 (deuxième lecture). Aucune adoption définitive n'apparaît sur la page."
+  },
+  {
+    "id": "jus_an_rapport3476_peine_minimale",
+    "organisme": "Assemblée nationale — commission des lois",
+    "titre": "Rapport n° 3476 sur la proposition de loi visant à garantir l'exécution effective d'une peine minimale dès la première condamnation pour violences volontaires",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/rapports/cion_lois/l17b3476_rapport-fond.pdf",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-11-18",
+    "type": "rapport_institutionnel",
+    "note": "Rappel du régime 2007-2014 (abrogé par la loi n° 2014-896 du 15 août 2014) et débat en commission sur l'interprétation de la note IPP n° 105."
+  },
+  {
+    "id": "jus_an_dossier_ppl3335_peine_minimale",
+    "organisme": "Assemblée nationale",
+    "titre": "Dossier législatif « Garantir l'exécution effective d'une peine minimale dès la première condamnation pour violences volontaires » (PPL n° 3335)",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/_garantir_l_execution_effective_d_une_peine_minimale_des_la_premiere_condamnation_pour_violences_volontaires_17e",
+    "date_consultation": "2026-12-17",
+    "type": "texte_juridique",
+    "note": "Déposée le 13 octobre 2026, discutée en séance le 26 novembre 2026, « retiré[e] par son auteur le vendredi 27 novembre 2026 »."
+  },
+  {
+    "id": "jus_cc_2025_886_dc",
+    "organisme": "Conseil constitutionnel",
+    "titre": "Décision n° 2025-886 DC du 19 juin 2025 — Loi visant à renforcer l'autorité de la justice à l'égard des mineurs délinquants et de leurs parents",
+    "url": "https://www.conseil-constitutionnel.fr/decision/2025/2025886DC.htm",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2025-06-19",
+    "type": "texte_juridique",
+    "note": "Paragraphes consacrés à l'article 7 de la loi : rappel de la règle d'atténuation (articles L. 121-5 à L. 121-7 du code de la justice pénale des mineurs, dérogation « à titre exceptionnel » après 16 ans) et censure de cet article ; principe fondamental reconnu par les lois de la République en matière de justice des mineurs."
+  },
+  {
+    "id": "jus_rsj2026_juridictions_mineurs",
+    "organisme": "Ministère de la Justice (SSER)",
+    "titre": "Références statistiques Justice, édition 2026 — fiche 15.2 « Les juridictions pour mineurs »",
+    "url": "https://www.justice.gouv.fr/sites/default/files/2026-11/RSJ2026%2015_2.pdf",
+    "date_consultation": "2026-12-17",
+    "type": "statistique_officielle",
+    "note": "Tableau 1b « Selon le mode de saisine », ligne « Mineurs mis en cause dans des affaires pénales », 2021-2025 (2024 révisé, 2025 provisoire). Unité : mineur-affaire."
+  },
+  {
+    "id": "jus_franceinfo_excuse_minorite_2026",
+    "organisme": "franceinfo",
+    "titre": "Qu'est-ce que l'excuse de minorité, que Laurent Nuñez et Gérald Darmanin remettent en cause ?",
+    "url": "https://www.franceinfo.fr/societe/justice/qu-est-ce-que-l-excuse-de-minorite-que-laurent-nunez-et-gerald-darmanin-remettent-en-cause_7796279.html",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-02-11",
+    "type": "presse",
+    "note": "Sert uniquement à dater la déclaration du ministre de la Justice (franceinfo, 10 février 2026) selon laquelle « il faut changer la Constitution » pour supprimer l'excuse de minorité."
+  },
+  {
+    "id": "jus_cc_2026_915_dc",
+    "organisme": "Conseil constitutionnel",
+    "titre": "Décision n° 2026-915 DC du 14 août 2026 — Loi visant à offrir des réponses immédiates aux phénomènes troublant l'ordre public, la sécurité et la tranquillité de nos concitoyens",
+    "url": "https://www.conseil-constitutionnel.fr/decision/2026/2026915DC.htm",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-08-14",
+    "type": "texte_juridique",
+    "note": "Paragraphes 528 à 546 (article 50 de la loi) : prolongation au 31 décembre 2030 de l'expérimentation de l'article 10 de la loi du 19 mai 2023, extension à certains bâtiments et lieux ouverts au public, réserve d'interprétation (§ 544) limitant la durée de l'autorisation à trois mois renouvelables ; aucune reconnaissance faciale ni donnée biométrique (§ 541)."
+  },
+  {
+    "id": "jus_senat_loi_en_clair_ripost",
+    "organisme": "Sénat",
+    "titre": "La loi en clair — Loi n° 2026-798 du 18 août 2026 visant à offrir des réponses immédiates aux phénomènes troublant l'ordre public, la sécurité et la tranquillité de nos concitoyens",
+    "url": "https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/projet-de-loi-visant-a-offrir-des-reponses-immediates-aux-phenomenes-troublant-lordre-public-la-securite-et-la-tranquillite-de-nos-concitoyens.html",
+    "date_consultation": "2026-12-17",
+    "type": "rapport_institutionnel",
+    "note": "Mentionne la revalorisation « de 200 à 500 euros » de l'amende forfaitaire délictuelle pour usage de stupéfiants et la prolongation / extension de l'expérimentation de la vidéoprotection algorithmique. Texte de Légifrance non accessible (voir docs/a_telecharger/justice.md)."
+  },
+  {
+    "id": "jus_comite_eval_vsa_2025",
+    "organisme": "Comité d'évaluation de l'expérimentation de traitements algorithmiques d'images (loi du 19 mai 2023)",
+    "titre": "Rapport du comité d'évaluation de l'expérimentation de traitements algorithmiques d'images légalement collectées au moyen de systèmes de vidéoprotection",
+    "url": "https://www.vie-publique.fr/files/rapport/pdf/297322.pdf",
+    "date_consultation": "2026-12-17",
+    "type": "rapport_institutionnel",
+    "note": "Rapport de janvier 2025 (122 p.). Lu (numéros de page imprimés) : faux positifs SNCF gare du Nord (p. 55), interventions (p. 63-64), bilan présenté par la RATP (p. 76), synthèse des observations du comité (p. 104-106)."
+  },
+  {
+    "id": "jus_ofdt_tendances164_eropp2023",
+    "organisme": "OFDT (Observatoire français des drogues et des tendances addictives)",
+    "titre": "Les niveaux d'usage des drogues illicites en France en 2023 (Tendances n° 164)",
+    "url": "https://www.ofdt.fr/sites/ofdt/files/2024-06/tendances_164_eropp.pdf",
+    "date_consultation": "2026-12-17",
+    "type": "statistique_officielle",
+    "note": "Juin 2024. Enquête EROPP 2023 (12 490 adultes de 18-64 ans) et Baromètres santé 1992-2021. Figure 1 p. 2 : usage de cannabis au cours des 12 derniers mois parmi les 18-64 ans, 1992-2023."
+  },
+  {
+    "id": "jus_ofdt_synthese_cannabis",
+    "organisme": "OFDT",
+    "titre": "Cannabis (résine, herbe, huile, CBD) — Synthèse des connaissances",
+    "url": "https://www.ofdt.fr/cannabis-resine-herbe-huile-cbd-synthese-des-connaissances-1724",
+    "date_consultation": "2026-12-17",
+    "type": "statistique_officielle",
+    "note": "Rubrique « En comparaison avec les autres pays européens » (usage des 15-34 ans en 2021, d'après le Rapport européen sur les drogues 2023 de l'EMCDDA) et « Cadre légal et orientations publiques récentes » (loi du 31 décembre 1970, amende forfaitaire délictuelle généralisée en septembre 2020)."
+  },
+  {
+    "id": "jus_cae_note52_cannabis",
+    "organisme": "Conseil d'analyse économique (CAE)",
+    "titre": "Cannabis : comment reprendre le contrôle ? (Les notes du CAE n° 52), E. Auriol et P.-Y. Geoffard",
+    "url": "https://cae-eco.fr/static/pdf/cae-note052.pdf",
+    "date_consultation": "2026-12-17",
+    "type": "etude",
+    "note": "Juin 2019. « Cette note est publiée sous la responsabilité des auteurs et n'engage que ceux-ci. » Pages du PDF : dépense publique de lutte contre le cannabis (568 M€) p. 3 ; note de bas de page 18 sur le Canada p. 5 ; recettes fiscales estimées (2 Md€ pour 500 t, 2,8 Md€ pour 700 t) p. 12."
+  },
+  {
+    "id": "jus_anm_cannabis_2025",
+    "organisme": "Académie nationale de médecine",
+    "titre": "Communiqué : La légalisation de l'usage « récréatif » du cannabis causerait de graves problèmes en termes de santé publique",
+    "url": "https://www.academie-medecine.fr/wp-content/uploads/2025/04/COMMUNIQUE-AnM-Prop-loi-Cannabi_s.pdf",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2025-04-09",
+    "type": "rapport_institutionnel",
+    "note": "Communiqué de 3 pages ; cite des études publiées (Myran et al., Addiction 2022 et JAMA Netw Open 2025 ; Caulkins, Addiction 2024…)."
+  }
+]

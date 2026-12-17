@@ -21,7 +21,17 @@ export interface OptionsScore {
    * une position non vérifiée n'entre pas dans le score).
    */
   statutsRetenus?: Array<'verifie' | 'a_verifier'>
+  /**
+   * Échelle de calcul de l'accord (voir ECHELLES dans ./util.ts). Défaut : 'lineaire'
+   * (cahier §5 : accord = 1 - |pj - pc| / 4), seule échelle utilisée par l'app.
+   * 'camp' : échelle alternative À L'ÉTUDE (non utilisée par l'app), qui creuse l'écart entre
+   * deux camps opposés : -2,-1,0,+1,+2 valent -3,-2,0,+2,+3 et accord = 1 - |vj - vc| / 6.
+   */
+  echelle?: Echelle
 }
+
+/** Échelle de calcul de l'accord entre deux positions. */
+export type Echelle = 'lineaire' | 'camp'
 
 export interface DetailQuestion {
   question_id: string
@@ -29,7 +39,7 @@ export interface DetailQuestion {
   position_joueur: ValeurPosition
   /** null si le candidat n'est pas positionné (ou position non retenue) sur cette question. */
   position_candidat: ValeurPosition | null
-  /** accord = 1 - |pj - pc| / 4, null si non positionné */
+  /** accord selon l'échelle (linéaire : 1 - |pj - pc| / 4), null si non positionné */
   accord: number | null
   poids: number
 }
@@ -40,7 +50,7 @@ export interface DetailTheme {
   score: number | null
   nb_positionne: number
   nb_repondues: number
-  /** nb de questions avec accord >= 0.75 (écart de 0 ou 1 cran) */
+  /** nb de questions où l'écart est de 0 ou 1 cran (|pj - pc| <= 1), quelle que soit l'échelle */
   nb_accord: number
 }
 

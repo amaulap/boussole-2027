@@ -1,0 +1,141 @@
+[
+  {
+    "id": "pos_jmin_an_scrutin_797",
+    "organisme": "Assemblée nationale",
+    "titre": "Scrutin public n° 797 sur l'amendement n° 40 de M. Terlier et l'amendement identique suivant à l'article 5 (supprimé) de la proposition de loi visant à restaurer l'autorité de la justice à l'égard des mineurs délinquants et de leurs parents (première lecture)",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/797",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2025-02-13",
+    "type": "vote_parlementaire",
+    "note": "Séance du jeudi 13 février 2025. Lu le 2026-12-17 : 116 votants, 82 pour, 34 contre, 0 abstention ; amendement adopté. Par groupe (pour / contre) : Rassemblement National 24 / 0 ; Ensemble pour la République 42 / 0 (dont M. Gabriel Attal, pour) ; La France insoumise - NFP 0 / 16 ; Socialistes et apparentés 0 / 5 ; Droite Républicaine 2 / 0 ; Écologiste et Social 0 / 12 ; Les Démocrates 4 / 0 ; Horizons & Indépendants 8 / 0 ; LIOT 1 / 0 ; Gauche Démocrate et Républicaine : aucun votant ; UDR 1 / 0 ; non-inscrits 0 / 1. Aucun groupe divisé. Faible participation de certains groupes (Droite Républicaine : 2 votants ; UDR : 1 votant) : la position codée est celle des votants du groupe. Contenu de l'amendement : voir pos_jmin_an_amdt_40."
+  },
+  {
+    "id": "pos_jmin_an_amdt_40",
+    "organisme": "Assemblée nationale",
+    "titre": "Amendement n° 40 (M. Terlier) à l'article 5 — Restaurer l'autorité de la justice à l'égard des mineurs délinquants et de leurs parents (n° 628)",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/0628/AN/40.pdf",
+    "date_consultation": "2026-12-17",
+    "type": "texte_juridique",
+    "note": "Texte de l'amendement mis aux voix au scrutin n° 797 (sort : « Adopté »). Il modifie l'article L. 121-7 du code de la justice pénale des mineurs : suppression des mots « à titre exceptionnel et » ; dispense de motivation spéciale pour certains crimes et délits violents commis en état de récidive légale ; et « Les règles d'atténuation des peines mentionnées aux articles L. 121-5 et L. 121-6 ne s'appliquent pas aux mineurs âgés de plus de seize ans » en cas de nouvelle récidive de ces infractions, sauf décision contraire spécialement motivée. L'amendement identique n° 48 (https://www.assemblee-nationale.fr/dyn/17/amendements/0628/AN/48.pdf) est présenté par « M. Attal » et des députés de son groupe. La disposition, devenue article 7 de la loi, a été censurée par le Conseil constitutionnel (jus_cc_2025_886_dc)."
+  },
+  {
+    "id": "pos_jmin_an_ppl_364_majorite_penale",
+    "organisme": "Assemblée nationale",
+    "titre": "Proposition de loi n° 364 visant à abaisser la majorité pénale à 16 ans",
+    "url": "https://questions.assemblee-nationale.fr/dyn/17/textes/l17b0364_proposition-loi.pdf",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2024-10-15",
+    "type": "declaration",
+    "note": "Enregistrée le 15 octobre 2024, présentée par M. Lionel Tivoli et des députés du groupe Rassemblement National (dont M. Sébastien Chenu). Exposé des motifs : « la responsabilité pénale des délinquants entre 16 et 18 ans doit être alignée sur celle des majeurs » ; l'article unique réserve l'atténuation aux mineurs « de seize ans » et abroge l'article L. 121-7 du code de la justice pénale des mineurs. Complément de la déclaration du président du parti (pos_prison_bardella_orleans)."
+  },
+  {
+    "id": "pos_jmin_attal_excuse_minorite",
+    "organisme": "Campagne de Gabriel Attal (site opéré par le parti Renaissance)",
+    "titre": "Programme — mesure « L'excuse de minorité ne sera plus automatique »",
+    "url": "https://attalpresident.fr/programme/mesures/excuse-de-minorite-attenuee",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-06-10",
+    "type": "programme",
+    "note": "Page lue le 2026-12-17, datée du « 10 juin 2026 » (priorité 2.1 « En finir avec l'impunité et renouer avec la sécurité ») : « Mettre fin au caractère automatique de l'excuse de minorité, qui atténue la peine encourue par un mineur. » ; « L'atténuation de peine liée à la minorité ne s'applique plus automatiquement. » La page ne limite pas la mesure aux 16-18 ans ni aux faits les plus graves. G. Attal est secrétaire général de Renaissance (reg_renaissance_le_parti)."
+  },
+  {
+    "id": "pos_jmin_aec_chapitre_republique_egalite",
+    "organisme": "La France insoumise / campagne Mélenchon 2027",
+    "titre": "L'Avenir en commun — Partie 3 « Mettre en sécurité sociale », chapitre 2 « Une République de l'égalité réelle et des droits nouveaux »",
+    "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2/",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-11-06",
+    "type": "programme",
+    "note": "Page lue le 2026-12-17 : « Revenir sur toutes les mesures qui alignent la justice des mineurs sur celle des adultes, rétablir les principes de l'ordonnance de février 1945 de primauté de l'action éducative sur l'action répressive, et doter la Protection judiciaire de la jeunesse (PJJ) de moyens adaptés ». La page n'affiche pas de date : date de sortie du programme lue sur reg_lfi_annonce_avenir_en_commun_2027. La page ne mentionne pas explicitement l'atténuation de peine : codage -1 (alternative qui exclut la mesure)."
+  },
+  {
+    "id": "pos_jmin_lfi_plan_enfance",
+    "organisme": "La France insoumise / campagne Mélenchon 2027",
+    "titre": "Plan thématique « Enfance » — Comment nous allons garantir les droits des enfants",
+    "url": "https://melenchon2027.fr/plans-thematiques/enfance/",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-11-19",
+    "type": "programme",
+    "note": "Métadonnées : publié le 2026-11-19, modifié le 2026-12-11. Section 1.3 : le gouvernement « en finira avec la pente punitive et autoritaire » dans la justice des enfants ; mesure « Abroger les mesures qui alignent la justice des mineur·es sur celle des adultes pour rétablir les principes de l'ordonnance de février 1945 ». Complément de pos_jmin_aec_chapitre_republique_egalite."
+  },
+  {
+    "id": "pos_jmin_retailleau_institutions",
+    "organisme": "Campagne Bruno Retailleau 2027 (Les Républicains)",
+    "titre": "Le projet — thème « Pour le peuple et par le peuple » (institutions), FAQ",
+    "url": "https://www.avecretailleau.fr/projet/theme/institutions",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-10-15",
+    "type": "programme",
+    "note": "Page lue le 2026-12-17 (métadonnées : modifiée le 2026-10-15). FAQ, Q1 : deux lois, « l'une sur l'immigration, l'autre sur les mineurs délinquants », ont été « vidées de leur substance » ; « Les peines plancher, la réforme de l'excuse de minorité, l'expulsion des étrangers condamnés, les conditions d'accès aux prestations sociales : rien de tout cela n'est possible sans révision constitutionnelle » ; « Je soumettrai cette révision au peuple par référendum dès la rentrée 2027. » Le thème « Justice » du projet est marqué « À venir » au 2026-12-17 : le contenu précis de la réforme n'est pas détaillé, d'où un codage +1."
+  },
+  {
+    "id": "pos_jmin_retailleau_dernier_mot",
+    "organisme": "Campagne Bruno Retailleau 2027 (Les Républicains)",
+    "titre": "Le projet — mesure « Donner le dernier mot au peuple quand une loi est censurée »",
+    "url": "https://www.avecretailleau.fr/projet/mesure/lorsque-le-conseil-constitutionnel-censure-une-loi",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-09-22",
+    "type": "programme",
+    "note": "Page lue le 2026-12-17, « Mis à jour le 22 septembre 2026 » : « en juin 2025, le Conseil constitutionnel a vidé de sa substance la loi sur les mineurs délinquants, attendue par des millions de Français » ; « les dispositions de la loi sur les mineurs délinquants censurées par le Conseil constitutionnel auraient pu être soumises au vote des Français par ce mécanisme ». Complément de pos_jmin_retailleau_institutions."
+  },
+  {
+    "id": "pos_jmin_philippe_securite",
+    "organisme": "Campagne d'Édouard Philippe",
+    "titre": "Programme — Sécurité",
+    "url": "https://www.edouardphilippe.fr/programme/securite",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-11-18",
+    "type": "programme",
+    "note": "Page lue le 2026-12-17, « Dernière mise à jour le 18 novembre 2026 » : « Pour les faits liés au trafic de drogue, il veut lever l'excuse de minorité et permettre la comparution immédiate des mineurs. » La page Justice (pos_prison_philippe_justice) dit de même : « Pour le trafic de drogue, oui. Édouard Philippe veut lever l'excuse de minorité pour les faits liés au narcotrafic ». Mesure limitée au narcotrafic : codage +1 (partiel). [Vidéo algorithmique] Page lue le 2026-12-17 (« Mise à jour le 18 novembre 2026 »). Parmi les propositions clés : « L’utilisation de la vidéoprotection avec intelligence artificielle pour identifier les casseurs et les criminels. » ; dans la foire aux questions : « Il veut aussi utiliser la vidéoprotection avec intelligence artificielle pour identifier les casseurs et les criminels. » et, sur la reconnaissance faciale, « Ces pouvoirs pourront aller jusqu’à l’usage ciblé de la reconnaissance faciale. » (pouvoirs liés à l'état d'urgence contre le narcotrafic). Codé +2 : proposition mise en avant, sans caractère expérimental, et plus large que la mesure (identification). Rattachement au parti Horizons : pos_fdp_horizons_organisation. [Fusion lors de la consolidation du thème justice : id pos_vsa_philippe_securite retiré, même URL.]"
+  },
+  {
+    "id": "pos_jmin_senat_cr_20250325",
+    "organisme": "Sénat",
+    "titre": "Compte rendu analytique de la séance du 25 mars 2025 — Restaurer l'autorité de la justice à l'égard des mineurs délinquants (procédure accélérée)",
+    "url": "https://www.senat.fr/cra/s20250325/s20250325_6.html",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2025-03-25",
+    "type": "declaration",
+    "note": "Discussion générale. Piste seulement (orateurs de groupes sénatoriaux, pas responsables nationaux des partis). M. Ian Brossat (groupe communiste) : « Le texte permettait également de déroger plus facilement à l'atténuation de responsabilité pénale. On interdit aux mineurs de voter, mais on les condamne comme des adultes ! » ; « Nous voterons contre le texte, mais serons attentifs aux modifications qui seront apportées ». Mme Laurence Harribey (socialiste) range parmi les « lignes rouges » l'« inversion du principe d'atténuation des peines pour les mineurs de plus de 16 ans, qui pose un problème de proportionnalité ». Aucun scrutin public sur l'article 5 dans ce compte rendu."
+  },
+  {
+    "id": "pos_jmin_an_rapport_3482",
+    "organisme": "Assemblée nationale — commission des lois",
+    "titre": "Rapport n° 3482 de M. Éric Pauget sur la proposition de loi visant à instaurer la responsabilité pénale des mineurs à 16 ans et renforcer la responsabilité pénale des parents (n° 2561)",
+    "url": "https://www.assemblee-nationale.fr/dyn/opendata/RAPPANR5L17B3482.html",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-11-18",
+    "type": "rapport_institutionnel",
+    "note": "Examen en commission du 18 novembre 2026 : article 1er supprimé, article 2 (atténuation pour les 16 ans et plus en récidive) réécrit. Piste seulement (orateurs des groupes en commission, pas responsables nationaux des partis). SOC (M. Saulignac) : « Le principe d'atténuation en est la traduction ; nous la défendrons. » Dem (Mme Brocard) : « Renverser le principe actuel affaiblirait l'individualisation de la justice » (la proposition « entend supprimer l'atténuation de la peine pour les mineurs de 16 ans récidivistes »). UDR (Mme Ricourt Vaginay) : « Nous voterons les amendements qui tendent à supprimer l'excuse de minorité pour les jeunes de 16 ans et plus, et nous sommes favorables à l'abaissement de la majorité pénale à 16 ans. » GDR (Mme K/Bidi) critique l'article 2, qui « prévoit de supprimer par principe l'atténuation des peines pour les mineurs de 16 à 18 ans en état de récidive légale ». EPR (M. Terlier) : l'article 2 « inverse la logique constitutionnelle » ; « En l'état actuel du texte, nous optons pour l'abstention. » Aucun scrutin public trouvé en séance sur ce texte (listes des scrutins de l'Assemblée consultées pour les 25 et 26 novembre 2026)."
+  },
+  {
+    "id": "pos_jmin_cion_soc_saulignac",
+    "organisme": "Assemblée nationale — commission des lois",
+    "titre": "Rapport n° 3482 — compte rendu des débats : intervention de M. Hervé Saulignac, orateur du groupe Socialistes et apparentés",
+    "url": "https://www.assemblee-nationale.fr/dyn/opendata/RAPPANR5L17B3482.html",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-11-18",
+    "type": "declaration",
+    "note": "Compte rendu de la réunion de la commission des lois du 18 novembre 2026 (proposition de loi n° 2561, M. Pauget), publié dans le rapport n° 3482, lu le 2026-12-17. Discussion générale, sur l'article 2, « qui vise à supprimer par principe l’atténuation des peines pour les mineurs récidivistes de 16 ans et plus » : « Le principe d’atténuation en est la traduction ; nous la défendrons. » Amendement de suppression de l'article 2 : CL2 de M. Saulignac. Codage -1 et non -2 : le texte combattu va au-delà de la mesure (tous les crimes et délits en récidive), valeur la plus modérée retenue. Lien groupe / parti : docs/REGISTRE_CANDIDATS.md."
+  },
+  {
+    "id": "pos_jmin_cion_dem_brocard",
+    "organisme": "Assemblée nationale — commission des lois",
+    "titre": "Rapport n° 3482 — compte rendu des débats : intervention de Mme Blandine Brocard, oratrice du groupe Les Démocrates",
+    "url": "https://www.assemblee-nationale.fr/dyn/opendata/RAPPANR5L17B3482.html",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-11-18",
+    "type": "declaration",
+    "note": "Compte rendu de la réunion de la commission des lois du 18 novembre 2026 (proposition de loi n° 2561, M. Pauget), publié dans le rapport n° 3482, lu le 2026-12-17. « La proposition de loi entend supprimer l’atténuation de la peine pour les mineurs de 16 ans récidivistes. Or le juge peut déjà le faire s’il estime que les faits et la personnalité du mineur l’imposent. Renverser le principe actuel affaiblirait l’individualisation de la justice ». Position la plus récente retenue ; elle remplace la phrase du programme Ensemble 2024 « Nous reverrons l'excuse de minorité » (reg_prog_ensemble_legislatives_2024). Codage -1 : opposition explicite mais nuancée. Lien groupe / parti : reg_modem_accueil."
+  },
+  {
+    "id": "pos_jmin_cion_udr_ricourt_vaginay",
+    "organisme": "Assemblée nationale — commission des lois",
+    "titre": "Rapport n° 3482 — compte rendu des débats : intervention de Mme Sophie Ricourt Vaginay, oratrice du groupe Union des droites pour la République",
+    "url": "https://www.assemblee-nationale.fr/dyn/opendata/RAPPANR5L17B3482.html",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-11-18",
+    "type": "declaration",
+    "note": "Compte rendu de la réunion de la commission des lois du 18 novembre 2026 (proposition de loi n° 2561, M. Pauget), publié dans le rapport n° 3482, lu le 2026-12-17. « Le texte prévoit d’y mettre fin pour les récidivistes de 16 ans et plus, sauf décision exceptionnelle du juge. C’est un pas, mais il reste insuffisant. Nous voulons aller plus loin. Nous voterons les amendements qui tendent à supprimer l’excuse de minorité pour les jeunes de 16 ans et plus, et nous sommes favorables à l’abaissement de la majorité pénale à 16 ans. » ; « le groupe UDR votera pour la proposition de loi ». Mesure plus forte : +2. Lien groupe / parti : docs/REGISTRE_CANDIDATS.md."
+  }
+]

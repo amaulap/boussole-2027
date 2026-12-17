@@ -1,0 +1,357 @@
+{
+  "id": "finances_effectifs_fp",
+  "theme_id": "finances",
+  "intitule": "Faut-il réduire les effectifs de la fonction publique ?",
+  "contexte": "Fin 2024, la fonction publique compte 5,88 millions de personnes selon l'Insee : 2,59 millions dans la fonction publique de l'État, 2,04 millions dans la territoriale et 1,25 million dans l'hospitalière. L'éducation, l'enseignement et la recherche en regroupent 1,14 million, les hôpitaux 1,09 million. Le budget 2027, pas encore définitivement adopté le 17 décembre 2026, prévoit 6 816 emplois en équivalent temps plein de plus pour l'État et ses opérateurs.",
+  "indicateurs": [
+    "finances_effectifs_fonction_publique",
+    "finances_remuneration_publique_pib"
+  ],
+  "question_estimation": {
+    "indicateur_id": "finances_effectifs_fonction_publique",
+    "enonce": "Selon toi, combien de personnes travaillaient dans la fonction publique (État, collectivités, hôpitaux) fin 2024, en milliers ?",
+    "periode": "2024"
+  },
+  "arguments_pour": [
+    {
+      "texte": "La masse salariale publique pèse 12,4 % du PIB en France en 2025, contre 10,3 % en moyenne dans l'UE et 8,5 % en Allemagne (Eurostat) : réduire les effectifs est un levier direct et durable pour contenir la dépense.",
+      "nature": "fait",
+      "source_ids": [
+        "fin_eurostat_remuneration_salaries"
+      ]
+    },
+    {
+      "texte": "Le numérique, la simplification des normes et la suppression de doublons entre État, opérateurs et collectivités doivent permettre de rendre le même service avec moins d'agents ; la sphère publique n'a pas à grandir quand les tâches s'automatisent.",
+      "nature": "valeur",
+      "source_ids": []
+    }
+  ],
+  "arguments_contre": [
+    {
+      "texte": "Près de la moitié des agents travaillent dans l'éducation et la recherche, les hôpitaux, ou l'intérieur et la défense (2,81 millions sur 5,88 fin 2024, calcul à partir de l'Insee) : réduire fortement les effectifs touche ces missions.",
+      "nature": "fait",
+      "source_ids": [
+        "fin_insee_effectifs_fp"
+      ]
+    },
+    {
+      "texte": "La Cour des comptes relève qu'au Portugal, la compression de la masse salariale publique pendant la consolidation a érodé les ressources humaines de fonctions critiques, au point d'un déficit chronique de personnels de santé.",
+      "nature": "fait",
+      "source_ids": [
+        "fin_ccomptes_spfp_2026"
+      ]
+    }
+  ],
+  "consensus_experts": "non_applicable",
+  "consensus_note": "Le nombre souhaitable d'agents publics dépend des missions confiées à l'État, aux collectivités et aux hôpitaux, ce qui relève d'un choix politique. Les comparaisons internationales de masse salariale dépendent aussi de ce que chaque pays produit en régie publique ou délègue au privé.",
+  "consensus_source_ids": [],
+  "cout_estime": null,
+  "arbitrage_avec": [
+    "finances_depense_publique",
+    "sante_lits_hopital",
+    "education_effectifs_classe",
+    "justice_places_prison"
+  ],
+  "positions": [
+    {
+      "candidat_id": "parti_rn",
+      "valeur": 1,
+      "origine": "declaration",
+      "proposition_anonymisee": "Supprimer la plupart des agences de l’État et simplifier l’organisation territoriale, ce qui réduirait le nombre d’agents publics, une partie des départs en retraite n’étant pas remplacée.",
+      "citation_courte": "une diminution du nombre d’agents publics nécessaires",
+      "source_ids": [
+        "pos_effp_lepen_contre_budget_2026",
+        "pos_effp_presse_publicsenat_contre_budget_rn"
+      ],
+      "date": "2026-10-06",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_renaissance",
+      "valeur": 2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Supprimer 100 000 postes dans l’État et les collectivités sur le quinquennat, par départs volontaires et non-remplacement de départs en retraite, sans licenciement, en épargnant l’éducation, les armées, la justice et l’intérieur.",
+      "citation_courte": "Supprimer cent mille postes dans l'État et les collectivités",
+      "source_ids": [
+        "pos_effp_attal_cent_mille_postes",
+        "reg_renaissance_le_parti"
+      ],
+      "date": "2026-07-03",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_lfi",
+      "valeur": -2,
+      "origine": "programme",
+      "proposition_anonymisee": "Lancer des plans pluriannuels de recrutement dans l’éducation, la santé et la justice, et titulariser les contractuels de l’Éducation nationale.",
+      "citation_courte": "Planifier des moyens pour la justice et recruter davantage de fonctionnaires",
+      "source_ids": [
+        "reg_prog_melenchon_2027",
+        "pos_effp_lfi_aec_education",
+        "pos_effp_lfi_aec_sante",
+        "pos_prison_melenchon_aec_ch2",
+        "reg_lfi_annonce_avenir_en_commun_2027"
+      ],
+      "date": "2026-11-06",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_ps",
+      "valeur": -2,
+      "origine": "declaration",
+      "proposition_anonymisee": "Recréer les postes de fonctionnaires jugés manquants à l’hôpital, à l’école, dans la justice et dans les services et agences de l’État.",
+      "citation_courte": "Lancer le rattrapage des postes manquants de fonctionnaires",
+      "source_ids": [
+        "reg_prog_nfp_legislatives_2024",
+        "pos_effp_presse_ap_nfp"
+      ],
+      "date": "2024-06-14",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_lr",
+      "valeur": 2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Ne pas remplacer 400 000 départs en retraite d’agents publics sur le quinquennat, sans licenciement, et supprimer ou réintégrer dans les ministères les agences et opérateurs de l’État.",
+      "citation_courte": "400 000 départs en retraite non remplacés sur le quinquennat sans licenciement",
+      "source_ids": [
+        "pos_effp_retailleau_mesure_117",
+        "pos_fdp_lr_retailleau_interview_aout_2026",
+        "pos_def3_presse_lcp_designation_lr",
+        "pos_effp_lr_retailleau_2025"
+      ],
+      "date": "2026-11-12",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_ecologistes",
+      "valeur": -2,
+      "origine": "declaration",
+      "proposition_anonymisee": "Recréer les postes de fonctionnaires jugés manquants à l’hôpital, à l’école, dans la justice et dans les services et agences de l’État.",
+      "citation_courte": "Lancer le rattrapage des postes manquants de fonctionnaires",
+      "source_ids": [
+        "reg_prog_nfp_legislatives_2024",
+        "pos_effp_presse_ap_nfp"
+      ],
+      "date": "2024-06-14",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_modem",
+      "valeur": null,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "parti_horizons",
+      "valeur": 2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Réduire de 250 000 le nombre de postes de fonctionnaires sur le quinquennat, en ne remplaçant pas un départ en retraite sur trois dans les fonctions de bureau, avec l’appui de l’intelligence artificielle.",
+      "citation_courte": "Réduire de 250 000 le nombre de postes de fonctionnaires sur le quinquennat",
+      "source_ids": [
+        "pos_def3_philippe_comptes_publics",
+        "pos_fdp_horizons_organisation"
+      ],
+      "date": "2026-11-18",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_pcf",
+      "valeur": -2,
+      "origine": "declaration",
+      "proposition_anonymisee": "Recréer les postes de fonctionnaires jugés manquants à l’hôpital, à l’école, dans la justice et dans les services et agences de l’État.",
+      "citation_courte": "Lancer le rattrapage des postes manquants de fonctionnaires",
+      "source_ids": [
+        "reg_prog_nfp_legislatives_2024",
+        "pos_effp_presse_ap_nfp"
+      ],
+      "date": "2024-06-14",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_udr",
+      "valeur": null,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_marine_le_pen",
+      "valeur": 1,
+      "origine": "declaration",
+      "proposition_anonymisee": "Supprimer la plupart des agences de l’État et simplifier l’organisation territoriale, ce qui réduirait le nombre d’agents publics, une partie des départs en retraite n’étant pas remplacée.",
+      "citation_courte": "une diminution du nombre d’agents publics nécessaires",
+      "source_ids": [
+        "pos_effp_lepen_contre_budget_2026",
+        "pos_effp_presse_publicsenat_contre_budget_rn"
+      ],
+      "date": "2026-10-06",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_jean_luc_melenchon",
+      "valeur": -2,
+      "origine": "programme",
+      "proposition_anonymisee": "Lancer des plans pluriannuels de recrutement dans l’éducation, la santé et la justice, et titulariser les contractuels de l’Éducation nationale.",
+      "citation_courte": "Planifier des moyens pour la justice et recruter davantage de fonctionnaires",
+      "source_ids": [
+        "reg_prog_melenchon_2027",
+        "pos_effp_lfi_aec_education",
+        "pos_effp_lfi_aec_sante",
+        "pos_prison_melenchon_aec_ch2",
+        "reg_lfi_annonce_avenir_en_commun_2027"
+      ],
+      "date": "2026-11-06",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_raphael_glucksmann",
+      "valeur": null,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_gabriel_attal",
+      "valeur": 2,
+      "origine": "programme",
+      "proposition_anonymisee": "Supprimer 100 000 postes dans l’État et les collectivités sur le quinquennat, par départs volontaires et non-remplacement de départs en retraite, sans licenciement, en épargnant l’éducation, les armées, la justice et l’intérieur.",
+      "citation_courte": "Supprimer cent mille postes dans l'État et les collectivités",
+      "source_ids": [
+        "pos_effp_attal_cent_mille_postes"
+      ],
+      "date": "2026-07-03",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_edouard_philippe",
+      "valeur": 2,
+      "origine": "programme",
+      "proposition_anonymisee": "Réduire de 250 000 le nombre de postes de fonctionnaires sur le quinquennat, en ne remplaçant pas un départ en retraite sur trois dans les fonctions de bureau, avec l’appui de l’intelligence artificielle.",
+      "citation_courte": "Réduire de 250 000 le nombre de postes de fonctionnaires sur le quinquennat",
+      "source_ids": [
+        "pos_def3_philippe_comptes_publics"
+      ],
+      "date": "2026-11-18",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_bruno_retailleau",
+      "valeur": 2,
+      "origine": "programme",
+      "proposition_anonymisee": "Ne pas remplacer 400 000 départs en retraite d’agents publics sur le quinquennat, sans licenciement, et supprimer ou réintégrer dans les ministères les agences et opérateurs de l’État.",
+      "citation_courte": "400 000 départs en retraite non remplacés sur le quinquennat sans licenciement",
+      "source_ids": [
+        "pos_effp_retailleau_mesure_117"
+      ],
+      "date": "2026-11-12",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_fabien_roussel",
+      "valeur": -2,
+      "origine": "programme",
+      "proposition_anonymisee": "Recruter 90 000 enseignants, ouvrir 100 000 emplois à l’hôpital public et recruter des policiers, gendarmes et douaniers de proximité.",
+      "source_ids": [
+        "reg_prog_roussel_2027"
+      ],
+      "date": "2026-12-17",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_nathalie_arthaud",
+      "valeur": -2,
+      "origine": "programme",
+      "proposition_anonymisee": "Refuser les suppressions d’emplois de l’État et des collectivités et créer tout de suite des centaines de milliers d’emplois dans les hôpitaux, l’éducation et les transports publics.",
+      "citation_courte": "on arriverait à des centaines de milliers d’emplois à créer tout de suite",
+      "source_ids": [
+        "reg_prog_arthaud_2027"
+      ],
+      "date": "2026-06-26",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_anasse_kazib",
+      "valeur": null,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_delphine_batho",
+      "valeur": null,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_antoine_mikolajczak",
+      "valeur": null,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_clara_egger",
+      "valeur": null,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_juan_branco",
+      "valeur": null,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_natacha_polony",
+      "valeur": null,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_dominique_de_villepin",
+      "valeur": 0,
+      "origine": "programme",
+      "proposition_anonymisee": "Stabiliser strictement le nombre de fonctionnaires des trois fonctions publiques et redéployer les gains de productivité vers des recrutements au contact du public.",
+      "citation_courte": "en stabilisant strictement le nombre de fonctionnaires des trois fonctions publiques",
+      "source_ids": [
+        "pos_effp_villepin_chapitre_6",
+        "pos_def3_presse_lcp_villepin"
+      ],
+      "date": "2026-11-20",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_david_lisnard",
+      "valeur": 2,
+      "origine": "declaration",
+      "proposition_anonymisee": "Réduire d’environ 400 000 à 450 000 le nombre d’agents publics sur le quinquennat en ne remplaçant pas une partie des départs, à commencer par les fonctions administratives.",
+      "citation_courte": "à peu près quatre cent mille, quatre cent cinquante mille en moins",
+      "source_ids": [
+        "pos_effp_lisnard_faq_fonctionnaires"
+      ],
+      "date": "2026-11-22",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_nicolas_dupont_aignan",
+      "valeur": null,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_florian_philippot",
+      "valeur": null,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_eric_zemmour",
+      "valeur": null,
+      "source_ids": [
+        "pos_effp_presse_gazette_candidats"
+      ],
+      "statut": "a_verifier"
+    }
+  ],
+  "date_maj": "2026-12-17"
+}

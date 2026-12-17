@@ -1,0 +1,430 @@
+{
+  "id": "energie_thermique_2035",
+  "theme_id": "energie",
+  "intitule": "Faut-il maintenir l'objectif européen de fin de vente des voitures neuves émettant du CO₂ en 2035 ?",
+  "contexte": "Le règlement européen en vigueur impose une baisse de 100 % des émissions de CO₂ des voitures neuves à partir de 2035, ce qui revient à ne plus vendre de voitures neuves essence ou diesel. En décembre 2025, la Commission européenne a proposé de réviser ce règlement. Le 15 décembre 2026, le Parlement européen a adopté sa position : un objectif de 95 % en 2035, dont jusqu'à 7,5 % pourraient être compensés par des crédits liés à l'acier bas carbone produit dans l'UE. Le texte doit encore être négocié avec les États membres.",
+  "indicateurs": [
+    "energie_part_voitures_electriques_neuves",
+    "energie_emissions_transports"
+  ],
+  "question_estimation": {
+    "indicateur_id": "energie_part_voitures_electriques_neuves",
+    "enonce": "Selon toi, quelle part des voitures neuves vendues en France en 2025 étaient 100 % électriques ?",
+    "periode": "2025"
+  },
+  "arguments_pour": [
+    {
+      "texte": "Les transports sont le secteur le moins décarboné : 122,9 MtCO₂e en 2025, à peine sous leur niveau de 1990 (125,4), loin de la cible de 92 MtCO₂e en 2030, et le transport routier pèse 94 % du secteur. Mettre fin aux ventes de moteurs thermiques neufs est le levier le plus direct pour inverser la tendance.",
+      "nature": "fait",
+      "source_ids": [
+        "ene_ministere_secten_2026"
+      ]
+    },
+    {
+      "texte": "Une voiture vendue roule longtemps : en 2025, 30 % du parc avait plus de 15 ans selon le Haut Conseil pour le climat. Des voitures thermiques encore vendues après 2035 circuleraient donc jusque vers 2050, horizon de l'objectif de neutralité carbone.",
+      "nature": "fait",
+      "source_ids": [
+        "ene_hcc_avis_snbc3_2026",
+        "ene_rte_bp2025"
+      ]
+    },
+    {
+      "texte": "Le marché suit déjà : la part des voitures 100 % électriques dans les ventes neuves en France est passée de 1,9 % en 2019 à 19,4 % en 2025, et dépassait 29 % en mai 2026. Un objectif stable donne aux constructeurs la visibilité nécessaire pour investir.",
+      "nature": "fait",
+      "source_ids": [
+        "ene_eurostat_voitures_neuves",
+        "ene_ministere_secten_2026"
+      ]
+    }
+  ],
+  "arguments_contre": [
+    {
+      "texte": "Le rythme reste très inégal en Europe : en 2025, les voitures 100 % électriques ne représentaient que 17,3 % des voitures neuves dans l'UE, 8,7 % en Espagne et 6,1 % en Italie. À neuf ans de l'échéance, imposer 100 % reviendrait, à l'échelle de l'UE, à remplacer plus des quatre cinquièmes des ventes actuelles.",
+      "nature": "fait",
+      "source_ids": [
+        "ene_eurostat_voitures_neuves"
+      ]
+    },
+    {
+      "texte": "Le passage à l'électrique coûte cher aux ménages modestes : selon le Haut Conseil pour le climat, seuls 12 % du surcroît d'investissement nécessaire (dont la voiture électrique) sont rentables et finançables pour le premier décile de revenus, 23 % pour le deuxième et 36 % pour le troisième.",
+      "nature": "fait",
+      "source_ids": [
+        "ene_hcc_avis_snbc3_2026"
+      ]
+    },
+    {
+      "texte": "Fixer l'objectif (réduire les émissions) plutôt que la technologie laisserait aux consommateurs et aux industriels le choix des moyens ; le Parlement européen propose d'ailleurs de compter comme « zéro émission » les véhicules roulant exclusivement aux carburants renouvelables éligibles.",
+      "nature": "valeur",
+      "source_ids": [
+        "ene_pe_position_co2_voitures_2026"
+      ]
+    }
+  ],
+  "consensus_experts": "partiel",
+  "consensus_note": "Le Haut Conseil pour le climat, instance d'experts indépendants, estime qu'un calendrier clair de sortie des énergies fossiles est nécessaire, tout en soulignant le réalisme incertain de la trajectoire des transports et les difficultés de financement des ménages modestes. Aucune autre synthèse d'experts n'a été lue pour cette fiche : ce niveau de consensus est à confirmer lors de la vérification.",
+  "consensus_source_ids": [
+    "ene_hcc_avis_snbc3_2026"
+  ],
+  "cout_estime": null,
+  "arbitrage_avec": [],
+  "positions": [
+    {
+      "candidat_id": "parti_rn",
+      "valeur": -2,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "Supprimer l'interdiction européenne de vente des voitures neuves à moteur thermique à partir de 2035.",
+      "citation_courte": "Renoncer à l’interdiction de la vente des voitures à moteur thermique à l’horizon 2035",
+      "source_ids": [
+        "pos_th35_rn_programme_legislatives_2024"
+      ],
+      "date": "2024-06-25",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_rn",
+      "valeur": -2,
+      "origine": "vote",
+      "via_parti": false,
+      "proposition_anonymisee": "A voté contre le rejet de la révision du règlement, donc contre le maintien de l'objectif de 100 % en 2035, et contre le texte intermédiaire à 95 % (décembre 2026).",
+      "source_ids": [
+        "pos_th35_pe_votes_20261215",
+        "ene_pe_position_co2_voitures_2026"
+      ],
+      "date": "2026-12-15",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_renaissance",
+      "valeur": -1,
+      "origine": "vote",
+      "via_parti": false,
+      "proposition_anonymisee": "A voté contre le rejet de la révision du règlement, puis pour le texte qui ramène l'objectif 2035 de 100 % à 95 % de baisse des émissions des voitures neuves (décembre 2026).",
+      "source_ids": [
+        "pos_th35_pe_votes_20261215",
+        "ene_pe_position_co2_voitures_2026"
+      ],
+      "date": "2026-12-15",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_lfi",
+      "valeur": 1,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Convertir à l'électrique, d'ici 2032, la production nationale de voitures thermiques et hybrides, afin de devancer la fin de vente des voitures thermiques neuves prévue en 2035.",
+      "citation_courte": "permettra d’anticiper l’interdiction à la vente des véhicules thermiques neufs prévue pour 2035",
+      "source_ids": [
+        "pos_th35_lfi_plan_automobile",
+        "reg_prog_melenchon_2027"
+      ],
+      "date": "2026-12-11",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_lfi",
+      "valeur": 2,
+      "origine": "vote",
+      "via_parti": false,
+      "proposition_anonymisee": "A voté pour le rejet de la révision du règlement, donc pour garder l'objectif de 100 % en 2035, puis contre le texte qui le ramène à 95 % (décembre 2026).",
+      "source_ids": [
+        "pos_th35_pe_votes_20261215",
+        "ene_pe_position_co2_voitures_2026"
+      ],
+      "date": "2026-12-15",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_ps",
+      "valeur": -1,
+      "origine": "vote",
+      "via_parti": false,
+      "proposition_anonymisee": "A voté contre le rejet de la révision du règlement, puis pour le texte qui ramène l'objectif 2035 de 100 % à 95 % de baisse des émissions des voitures neuves (décembre 2026).",
+      "source_ids": [
+        "pos_th35_pe_votes_20261215",
+        "ene_pe_position_co2_voitures_2026"
+      ],
+      "date": "2026-12-15",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_lr",
+      "valeur": -2,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "Remettre entièrement à plat la règle européenne de 2035, au nom de la neutralité technologique, plutôt qu'imposer une seule motorisation pour les voitures neuves.",
+      "citation_courte": "en sortant d’un agenda qui impose une seule technologie pour la voiture à horizon 2035",
+      "source_ids": [
+        "pos_th35_lr_tribune_energie_2025"
+      ],
+      "date": "2025-07-02",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_lr",
+      "valeur": -1,
+      "origine": "vote",
+      "via_parti": false,
+      "proposition_anonymisee": "A voté contre le rejet de la révision du règlement, puis pour le texte qui ramène l'objectif 2035 de 100 % à 95 % de baisse des émissions des voitures neuves (décembre 2026).",
+      "source_ids": [
+        "pos_th35_pe_votes_20261215",
+        "ene_pe_position_co2_voitures_2026"
+      ],
+      "date": "2026-12-15",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_ecologistes",
+      "valeur": 2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Maintenir l'objectif de 100 % de voitures neuves zéro émission en 2035, avec une location sociale d'un million de voitures électriques.",
+      "citation_courte": "Maintenir l’objectif de 100 % de véhicules zéro émission en 2035",
+      "source_ids": [
+        "pos_th35_ecologistes_programme_2026"
+      ],
+      "date": "2026-07-15",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_ecologistes",
+      "valeur": 2,
+      "origine": "vote",
+      "via_parti": false,
+      "proposition_anonymisee": "A voté pour le rejet de la révision du règlement, donc pour garder l'objectif de 100 % en 2035, puis contre le texte qui le ramène à 95 % (décembre 2026).",
+      "source_ids": [
+        "pos_th35_pe_votes_20261215",
+        "ene_pe_position_co2_voitures_2026"
+      ],
+      "date": "2026-12-15",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_modem",
+      "valeur": -1,
+      "origine": "vote",
+      "via_parti": false,
+      "proposition_anonymisee": "A voté contre le rejet de la révision du règlement, puis pour le texte qui ramène l'objectif 2035 de 100 % à 95 % de baisse des émissions des voitures neuves (décembre 2026).",
+      "source_ids": [
+        "pos_th35_pe_votes_20261215",
+        "ene_pe_position_co2_voitures_2026"
+      ],
+      "date": "2026-12-15",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_horizons",
+      "valeur": -1,
+      "origine": "vote",
+      "via_parti": false,
+      "proposition_anonymisee": "A voté contre le rejet de la révision du règlement, puis pour le texte qui ramène l'objectif 2035 de 100 % à 95 % de baisse des émissions des voitures neuves (décembre 2026).",
+      "source_ids": [
+        "pos_th35_pe_votes_20261215",
+        "ene_pe_position_co2_voitures_2026"
+      ],
+      "date": "2026-12-15",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_pcf",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "pos_th35_pcf_empreinte_2050"
+      ],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_udr",
+      "valeur": -2,
+      "origine": "vote",
+      "via_parti": false,
+      "proposition_anonymisee": "A voté pour supprimer l'article qui alignait la loi française sur l'objectif européen de fin de vente des voitures thermiques neuves en 2035 (février 2025).",
+      "source_ids": [
+        "pos_th35_an_scrutin_832",
+        "pos_th35_an_amdt_12"
+      ],
+      "date": "2025-02-17",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_marine_le_pen",
+      "valeur": -2,
+      "origine": "declaration",
+      "via_parti": true,
+      "proposition_anonymisee": "Supprimer l'interdiction européenne de vente des voitures neuves à moteur thermique à partir de 2035.",
+      "source_ids": [
+        "pos_th35_rn_programme_legislatives_2024",
+        "pos_th35_an_amdt_41"
+      ],
+      "date": "2024-06-25",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_jean_luc_melenchon",
+      "valeur": 1,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Convertir à l'électrique, d'ici 2032, la production nationale de voitures thermiques et hybrides, afin de devancer la fin de vente des voitures thermiques neuves prévue en 2035.",
+      "citation_courte": "permettra d’anticiper l’interdiction à la vente des véhicules thermiques neufs prévue pour 2035",
+      "source_ids": [
+        "pos_th35_lfi_plan_automobile",
+        "reg_prog_melenchon_2027"
+      ],
+      "date": "2026-12-11",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_raphael_glucksmann",
+      "valeur": -1,
+      "origine": "vote",
+      "via_parti": false,
+      "proposition_anonymisee": "A voté contre le rejet de la révision du règlement, puis pour le texte qui ramène l'objectif 2035 de 100 % à 95 % de baisse des émissions des voitures neuves (décembre 2026).",
+      "source_ids": [
+        "pos_th35_pe_votes_20261215",
+        "ene_pe_position_co2_voitures_2026"
+      ],
+      "date": "2026-12-15",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_gabriel_attal",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_edouard_philippe",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_bruno_retailleau",
+      "valeur": -2,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "Remettre entièrement à plat la règle européenne de 2035, au nom de la neutralité technologique, plutôt qu'imposer une seule motorisation pour les voitures neuves.",
+      "citation_courte": "en sortant d’un agenda qui impose une seule technologie pour la voiture à horizon 2035",
+      "source_ids": [
+        "pos_th35_lr_tribune_energie_2025"
+      ],
+      "date": "2025-07-02",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_fabien_roussel",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_nathalie_arthaud",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_anasse_kazib",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_delphine_batho",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_antoine_mikolajczak",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_clara_egger",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_juan_branco",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_natacha_polony",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_dominique_de_villepin",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_david_lisnard",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "candidat_nicolas_dupont_aignan",
+      "valeur": -2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Supprimer l'interdiction européenne de vente des voitures neuves à moteur thermique à partir de 2035.",
+      "citation_courte": "Supprimer l’interdiction des véhicules thermiques à l’horizon 2035 imposée par l’UE.",
+      "source_ids": [
+        "pos_th35_dlf_automobilistes",
+        "reg_prog_dupont_aignan_2027"
+      ],
+      "date": "2026-12-17",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_florian_philippot",
+      "valeur": -2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Supprimer l'interdiction européenne de vente des voitures neuves à moteur thermique à partir de 2035.",
+      "citation_courte": "Préserver la voiture thermique au-delà de 2035.",
+      "source_ids": [
+        "pos_fdp_philippot_projet_pdf",
+        "reg_prog_philippot_2027"
+      ],
+      "date": "2026-09-24",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_eric_zemmour",
+      "valeur": -2,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "Supprimer l'interdiction européenne de vente des voitures neuves à moteur thermique à partir de 2035.",
+      "citation_courte": "Supprimer l’interdiction de la vente de véhicules thermiques à l’horizon 2035",
+      "source_ids": [
+        "pos_th35_reconquete_europeennes_2024"
+      ],
+      "date": "2024-05-14",
+      "statut": "verifie"
+    }
+  ],
+  "date_maj": "2026-12-17"
+}

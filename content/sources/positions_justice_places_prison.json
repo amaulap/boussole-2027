@@ -1,0 +1,82 @@
+[
+  {
+    "id": "pos_prison_attal_prisons",
+    "organisme": "Campagne de Gabriel Attal (site opéré par le parti Renaissance)",
+    "titre": "Programme — mesure « Construire prisons et centres de rétention par une loi d'urgence »",
+    "url": "https://attalpresident.fr/programme/mesures/prisons-operation-interet-national",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-12-12",
+    "type": "programme",
+    "note": "Page lue le 2026-12-17 : « Voter une loi d'urgence pour construire des prisons et des centres de rétention et, pour les prisons, en finir avec les blocages qui retardent les chantiers de dix ans. » ; « Pour les nouvelles places de prison, il s'agit d'une loi d'exception […] délais contraints, procédures allégées, calendrier tenu. Ces établissements seront classés en opération d'intérêt national ». « Mis à jour le 12 décembre 2026 ». Aucun nombre de places n'est donné : codage +1 (construction explicite, ampleur non chiffrée). Le formulaire de la page indique que les données sont transmises « au parti Renaissance, responsable du traitement » : le site de campagne est opéré par le parti, dont G. Attal est secrétaire général (reg_renaissance_le_parti)."
+  },
+  {
+    "id": "pos_prison_philippe_justice",
+    "organisme": "Campagne d'Édouard Philippe",
+    "titre": "Programme — Justice",
+    "url": "https://www.edouardphilippe.fr/programme/justice",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-11-18",
+    "type": "programme",
+    "note": "Page lue le 2026-12-17 : « Construire 30 000 places de prison pour les peines courtes, avec une loi d’accélération des prisons. » « Dernière mise à jour le 18 novembre 2026 ». Éditeur du site : l'association de financement de la campagne (mentions légales), pas le parti Horizons. [Peines planchers] Page lue le 2026-12-17, « Dernière mise à jour le 18 novembre 2026 ». Propositions phares : « Le rétablissement des peines planchers. Des peines de prison courtes, dès la première infraction. » Questions-réponses : « Édouard Philippe est-il pour les peines planchers ? Oui. Édouard Philippe veut des peines minimales et certaines pour les infractions les plus graves, en particulier les atteintes aux personnes dépositaires de l’autorité publique, comme les pompiers, les policiers et les gendarmes, et les professeurs. » La page Sécurité (https://www.edouardphilippe.fr/programme/securite) ajoute : « rétablir les peines planchers, des peines minimales en dessous desquelles le juge ne peut pas descendre ». [Fusion lors de la consolidation du thème justice : id pos_pp_philippe_justice retiré, même URL.]"
+  },
+  {
+    "id": "pos_prison_lisnard_vingt_mille_places",
+    "organisme": "Nouvelle Énergie (mouvement de David Lisnard)",
+    "titre": "Quel candidat à la présidentielle 2027 propose de construire des places de prison ?",
+    "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-propose-de-construire-des-places-de-prison/",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-11-27",
+    "type": "declaration",
+    "note": "Page du mouvement, « Mis à jour le 27 novembre 2026 ». Elle rapporte la déclaration du meeting de Saint-Raphaël du 3 juillet 2026 : « Nous construirons enfin les vingt mille places de prison », « par délégation de service public et en faisant payer les détenus ». Chiffre affiché : « 20 000 places de prison que David Lisnard s’engage à construire »."
+  },
+  {
+    "id": "pos_prison_dlf_securite",
+    "organisme": "Debout la France",
+    "titre": "Projet — Sécurité (dont « Reconstruire le système pénitentiaire »)",
+    "url": "https://www.debout-la-france.fr/projet/securite/",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-12-04",
+    "type": "programme",
+    "note": "Page modifiée le 4 décembre 2026 (métadonnées). On y lit : « Créer 40 000 places de prison nouvelles et favoriser la dignité et la sécurité des conditions de détention : 20 000 par réhabilitation de casernes désaffectées. 20 000 dans des structures adaptées (courtes peines, femmes, mineurs). »"
+  },
+  {
+    "id": "pos_prison_melenchon_aec_ch2",
+    "organisme": "La France insoumise / campagne Mélenchon 2027",
+    "titre": "L'Avenir en commun — Chapitre 2 : Libertés publiques et sûreté",
+    "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-11-06",
+    "type": "programme",
+    "note": "[Question places de prison] Page lue le 2026-12-17, partie « Une politique de justice efficace » : « Sortir de la logique du tout carcéral, respecter la dignité et les droits des personnes privées de liberté : en finir avec la surpopulation carcérale par la mise en place d’un mécanisme contraignant de régulation carcérale et assurer aux personnes détenues les moyens de se réinsérer dans notre société ». Aucune construction de places n'est proposée dans le chapitre. Codage -1 : alternative à l'extension du parc (régulation), sans rejet explicite de toute construction. Date : sortie du programme le 6 novembre 2026 (reg_lfi_annonce_avenir_en_commun_2027). [Question effectifs de la fonction publique] Texte lu : « Planifier des moyens pour la justice et recruter davantage de fonctionnaires : magistrats, greffiers, agents de la protection judiciaire de la jeunesse ». (Id pos_effp_lfi_aec_justice retiré : même URL, fusionné ici.)"
+  },
+  {
+    "id": "pos_prison_bardella_orleans",
+    "organisme": "Campagne de Marine Le Pen (journal de campagne)",
+    "titre": "Discours de Jordan Bardella à Orléans",
+    "url": "https://marinelepen.com/actualites/discours-de-jordan-bardella-a-orleans",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-10-25",
+    "type": "declaration",
+    "note": "Discours du 25 octobre 2026 de J. Bardella, « réélu à la présidence du Rassemblement National », publié sur le site de campagne de M. Le Pen : « Nous rétablirons la certitude de la peine dès le premier délit : des peines minimales seront instaurées ; la majorité pénale sera abaissée à 16 ans ; des places de prison seront créées et des centres de détention spécifiques aux mineurs permettront des peines immédiates. » Aucun nombre de places dans ce texte : codage +1."
+  },
+  {
+    "id": "pos_prison_presse_fi_bardella_martinique",
+    "organisme": "franceinfo",
+    "titre": "En déplacement en Martinique, Jordan Bardella rappelle le programme du RN concernant les prisons",
+    "url": "https://www.franceinfo.fr/politique/jordan-bardella/jordan-bardella-en-deplacement-aux-antilles-a-visite-la-prison-de-la-martinique_8310657.html",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-12-02",
+    "type": "presse",
+    "note": "Article publié le 02/12/2026 (visite du 1er décembre 2026 au centre pénitentiaire de Ducos). Citation directe du président du RN : « Il nous manque aujourd'hui 30 000 à 40 000 places de prison ». Complément de contexte : la phrase constate un manque mais ne formule pas d'engagement chiffré de construction ; elle n'a pas servi à porter la valeur à +2."
+  },
+  {
+    "id": "pos_prison_presse_fi_retailleau",
+    "organisme": "franceinfo",
+    "titre": "Présidentielle 2027 : Bruno Retailleau veut « économiser 300 000 postes » dans la fonction publique grâce à l'intelligence artificielle",
+    "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-bruno-retailleau-veut-economiser-300-000-postes-dans-la-fonction-publique-grace-a-l-intelligence-artificielle_8279522.html",
+    "date_consultation": "2026-12-17",
+    "date_publication": "2026-11-12",
+    "type": "presse",
+    "note": "Article sur la journée franceinfo « Nos services publics » du jeudi 12 novembre 2026. Phrase de la rédaction, sans guillemets : « Bruno Retailleau veut également construire 40 000 places de prison supplémentaires. » Piste seulement : pas de citation directe ni de source primaire lue (le thème « Justice » du projet est « À venir » sur avecretailleau.fr au 2026-12-17 ; la vidéo de l'émission n'a pas pu être visionnée)."
+  }
+]
