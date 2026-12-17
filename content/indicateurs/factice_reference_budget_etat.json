@@ -1,0 +1,18 @@
+{
+  "id": "factice_reference_budget_etat",
+  "titre": "FACTICE — Ordre de grandeur de référence des dépenses de l'État (démonstration)",
+  "unite": "Md€/an",
+  "serie": [
+    {
+      "periode": "2026",
+      "valeur": 1000
+    }
+  ],
+  "source_ids": [
+    "factice_source_budget"
+  ],
+  "nature": "fait",
+  "note_methodo": "FACTICE — valeur ronde inventée, utilisée uniquement comme point de comparaison par l'enveloppe budgétaire. Ce n'est PAS le budget réel de l'État.",
+  "role": "reference_budget_etat",
+  "factice": true
+}

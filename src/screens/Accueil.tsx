@@ -1,5 +1,88 @@
-// STUB — à implémenter
-export default function Accueil(props: Record<string, unknown>) {
-  void props
-  return <section><h1>Accueil</h1><p>À implémenter.</p></section>
+import { content } from '../content/load'
+import { href } from '../router'
+import './pages.css'
+
+export default function Accueil() {
+  const nbThemes = content.themes.length
+  const nbQuestions = content.questions.length
+  return (
+    <section className="page" aria-labelledby="titre-accueil">
+      <h1 id="titre-accueil">Boussole 2027</h1>
+      <p className="chapo">
+        Un jeu pour te faire un avis <strong>éclairé, sourcé et personnel</strong> avant les élections de 2027.
+        L’app ne te dit jamais pour qui voter : elle rend visibles les faits, les arbitrages et tes propres préférences.
+      </p>
+      <p className="discret">
+        Contenu actuellement chargé : {nbThemes} {nbThemes > 1 ? 'quêtes' : 'quête'}, {nbQuestions}{' '}
+        {nbQuestions > 1 ? 'questions' : 'question'}.
+      </p>
+
+      <div className="actions">
+        <a className="bouton" href={href({ nom: 'carte' })}>Commencer</a>
+      </div>
+
+      <h2>Comment ça marche</h2>
+      <ol>
+        <li><strong>Choisis une quête</strong> : un grand thème (finances publiques, énergie, justice…).</li>
+        <li><strong>Devine un chiffre</strong>, puis découvre la vraie valeur et sa source officielle.</li>
+        <li><strong>Consulte les indicateurs</strong> : évolution dans le temps et comparaisons européennes, chaque fois sourcées.</li>
+        <li>
+          <strong>Lis les arguments pour et contre</strong>, présentés dans un ordre aléatoire, chacun étiqueté
+          « fait », « projection » ou « valeur ».
+        </li>
+        <li>
+          <strong>Découvre des propositions anonymes</strong> (« Proposition A, B, C… ») : tu ne sais pas qui les défend.
+        </li>
+        <li>
+          <strong>Donne ta position</strong> (de « fortement contre » à « fortement pour ») et l’importance que tu accordes
+          à la question. Tu peux aussi répondre « je ne sais pas ».
+        </li>
+        <li>
+          <strong>À la fin, l’anonymat est levé</strong> : tu vois avec qui tu es d’accord, sur quoi, et à quel point ce
+          résultat dépend du poids que tu donnes à chaque thème.
+        </li>
+      </ol>
+
+      <h2>Notre promesse de neutralité</h2>
+      <div className="deux-colonnes">
+        <div>
+          <h3>Ce que l’app fait</h3>
+          <ul>
+            <li>Même présentation pour tous les candidats et tous les partis.</li>
+            <li>Au moins deux arguments pour et deux contre par question, dans leur version la plus solide.</li>
+            <li>Ordre des arguments et des propositions tiré au hasard.</li>
+            <li>Chaque chiffre et chaque position renvoient à une source consultable.</li>
+            <li>La méthode de calcul est entièrement publiée.</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Ce que l’app ne fait jamais</h3>
+          <ul>
+            <li>Te recommander un vote.</li>
+            <li>Afficher un nom, une photo, un logo ou une couleur de parti avant la révélation finale.</li>
+            <li>Inventer un chiffre ou une position : si une source manque, c’est affiché comme tel.</li>
+            <li>Récompenser une opinion plutôt qu’une autre.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div className="encadre" role="note">
+        <p>
+          <strong>Aucune donnée ne quitte ton appareil.</strong> Pas de compte, pas de traqueur, pas de mesure d’audience.
+          Tes réponses restent dans le stockage local de ton navigateur, et tu peux tout effacer à tout moment depuis{' '}
+          <a href={href({ nom: 'parametres' })}>Mes données</a>.
+        </p>
+      </div>
+
+      <h2>Avant de jouer</h2>
+      <ul>
+        <li><a href={href({ nom: 'methode' })}>La méthode</a> : comment le score est calculé, d’où viennent les positions.</li>
+        <li><a href={href({ nom: 'limites' })}>Les limites</a> : ce que l’app ne mesure pas.</li>
+      </ul>
+
+      <div className="actions">
+        <a className="bouton" href={href({ nom: 'carte' })}>Commencer</a>
+      </div>
+    </section>
+  )
 }

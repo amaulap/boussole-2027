@@ -10,13 +10,23 @@
     "factice": true
   },
   {
+    "id": "factice_parti_y",
+    "type": "parti",
+    "nom": "Parti FACTICE Y",
+    "groupe_an": "Groupe FACTICE Y",
+    "statut_declaration": "sans_objet",
+    "statut_source_ids": [],
+    "date_maj": "2026-12-17",
+    "factice": true
+  },
+  {
     "id": "factice_candidat_a",
     "type": "candidat",
     "nom": "Candidat·e FACTICE A",
     "parti_id": "factice_parti_x",
     "statut_declaration": "declare",
     "statut_source_ids": [
-      "factice_source_1"
+      "factice_source_declaration"
     ],
     "date_maj": "2026-12-17",
     "factice": true
@@ -27,7 +37,7 @@
     "nom": "Candidat·e FACTICE B",
     "statut_declaration": "pressenti",
     "statut_source_ids": [
-      "factice_source_1"
+      "factice_source_declaration"
     ],
     "date_maj": "2026-12-17",
     "factice": true
@@ -38,7 +48,19 @@
     "nom": "Candidat·e FACTICE C",
     "statut_declaration": "declare",
     "statut_source_ids": [
-      "factice_source_1"
+      "factice_source_declaration"
+    ],
+    "date_maj": "2026-09-10",
+    "factice": true
+  },
+  {
+    "id": "factice_candidat_d",
+    "type": "candidat",
+    "nom": "Candidat·e FACTICE D (sans programme : positions du parti Y)",
+    "parti_id": "factice_parti_y",
+    "statut_declaration": "pressenti",
+    "statut_source_ids": [
+      "factice_source_declaration"
     ],
     "date_maj": "2026-12-17",
     "factice": true

@@ -3,7 +3,8 @@
  * API minimale, sans dépendance : un store observable + un hook React.
  */
 import { useSyncExternalStore } from 'react'
-import type { ValeurPosition } from '../content/schemas'
+import { z } from 'zod'
+import { ValeurPosition } from '../content/schemas'
 import type { PoidsThemes, Reponse } from '../engine/types'
 
 export const STORAGE_KEY = 'boussole2027:v1'
@@ -50,13 +51,72 @@ export const etatInitial = (): EtatJoueur => ({
   revele: false,
 })
 
+/*
+ * Validation de l'état lu dans localStorage : il peut être corrompu, modifié à la main ou venir d'une
+ * autre version. On répare CHAMP PAR CHAMP (une entrée invalide est écartée, un champ invalide reprend
+ * sa valeur par défaut) plutôt que de faire planter l'app ou de tout jeter.
+ */
+const Importance = z.union([z.literal(0), z.literal(1), z.literal(2), z.literal(3)])
+const ReponseStockee = z.object({ question_id: z.string(), position: ValeurPosition.nullable(), importance: Importance })
+const Etape = z.object({ position: ValeurPosition.nullable(), importance: z.number().min(0).max(3) })
+const EntreeStockee = z.object({
+  date: z.string(),
+  question_id: z.string(),
+  avant: Etape.nullable(),
+  apres: Etape,
+  declencheur: z.string().optional(),
+})
+const EstimationStockee = z.object({
+  question_id: z.string(),
+  indicateur_id: z.string(),
+  valeur_devinee: z.number().refine(Number.isFinite),
+  valeur_reelle: z.number().refine(Number.isFinite),
+})
+
+const estObjet = (x: unknown): x is Record<string, unknown> => typeof x === 'object' && x !== null && !Array.isArray(x)
+
+function dictionnaire<T>(x: unknown, schema: z.ZodType<T>, cleAttendue: (v: T) => string): Record<string, T> {
+  if (!estObjet(x)) return {}
+  const out: Record<string, T> = {}
+  for (const [k, v] of Object.entries(x)) {
+    const r = schema.safeParse(v)
+    if (r.success && cleAttendue(r.data) === k) out[k] = r.data
+  }
+  return out
+}
+
+function liste<T>(x: unknown, schema: z.ZodType<T>): T[] {
+  if (!Array.isArray(x)) return []
+  return x.flatMap((v) => {
+    const r = schema.safeParse(v)
+    return r.success ? [r.data] : []
+  })
+}
+
+/** Ramène un état stocké quelconque à un EtatJoueur valide (exporté pour les tests). */
+export function reparerEtat(brut: unknown): EtatJoueur {
+  if (!estObjet(brut) || brut.version !== 1) return etatInitial()
+  const poids: PoidsThemes = {}
+  if (estObjet(brut.poids))
+    for (const [k, v] of Object.entries(brut.poids))
+      if (typeof v === 'number' && Number.isFinite(v)) poids[k] = Math.min(1, Math.max(0, v))
+  return {
+    version: 1,
+    reponses: dictionnaire(brut.reponses, ReponseStockee, (r) => r.question_id),
+    poids,
+    estimations: dictionnaire(brut.estimations, EstimationStockee, (e) => e.question_id),
+    journal: liste(brut.journal, EntreeStockee),
+    sources_consultees: liste(brut.sources_consultees, z.string()),
+    badges: liste(brut.badges, z.string()),
+    revele: brut.revele === true,
+  }
+}
+
 function lire(): EtatJoueur {
   try {
     const raw = typeof localStorage !== 'undefined' ? localStorage.getItem(STORAGE_KEY) : null
     if (!raw) return etatInitial()
-    const parsed = JSON.parse(raw) as Partial<EtatJoueur>
-    if (parsed.version !== 1) return etatInitial()
-    return { ...etatInitial(), ...parsed }
+    return reparerEtat(JSON.parse(raw))
   } catch {
     return etatInitial()
   }
@@ -64,6 +124,20 @@ function lire(): EtatJoueur {
 
 let etat: EtatJoueur = lire()
 const abonnes = new Set<() => void>()
+
+/**
+ * Plusieurs onglets ouverts : quand un autre onglet modifie ou EFFACE les données, on relit le stockage.
+ * Sans cela, l'état resté en mémoire ici réécrirait au prochain changement des données « effacées ».
+ */
+export function resynchroniser() {
+  etat = lire()
+  abonnes.forEach((f) => f())
+}
+if (typeof window !== 'undefined' && typeof window.addEventListener === 'function') {
+  window.addEventListener('storage', (e) => {
+    if (e.key === STORAGE_KEY || e.key === null) resynchroniser()
+  })
+}
 
 function ecrire(next: EtatJoueur) {
   etat = next

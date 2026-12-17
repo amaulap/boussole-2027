@@ -1,48 +1,49 @@
 {
   "id": "factice_justice_1",
   "theme_id": "justice",
-  "intitule": "Question FACTICE (factice_justice_1) : faut-il faire X ?",
-  "contexte": "FACTICE — contexte de démonstration.",
+  "intitule": "Question FACTICE (factice_justice_1) : faut-il faire la mesure V (justice, n°1) ?",
+  "contexte": "FACTICE — contexte de démonstration de la question factice_justice_1.",
   "indicateurs": [
+    "factice_indicateur_3",
     "factice_indicateur_1"
   ],
   "question_estimation": {
-    "indicateur_id": "factice_indicateur_1",
-    "enonce": "FACTICE — selon toi, quelle est la valeur de l'indicateur ?"
+    "indicateur_id": "factice_indicateur_3",
+    "enonce": "FACTICE — selon toi, quelle est la valeur de « Indicateur FACTICE 3 (coût journalier) » ?"
   },
   "arguments_pour": [
     {
-      "texte": "FACTICE — argument pour n°1 (fait).",
+      "texte": "FACTICE — argument « pour » n°1 (fait) : texte de démonstration sans valeur réelle, pour tester l'affichage.",
       "nature": "fait",
       "source_ids": [
         "factice_source_1"
       ]
     },
     {
-      "texte": "FACTICE — argument pour n°2 (valeur).",
+      "texte": "FACTICE — argument « pour » n°2 (valeur) : texte de démonstration sans valeur réelle, pour tester l'affichage.",
       "nature": "valeur",
       "source_ids": []
     }
   ],
   "arguments_contre": [
     {
-      "texte": "FACTICE — argument contre n°1 (fait).",
-      "nature": "fait",
-      "source_ids": [
-        "factice_source_1"
-      ]
+      "texte": "FACTICE — argument « contre » n°1 (valeur) : texte de démonstration sans valeur réelle, pour tester l'affichage.",
+      "nature": "valeur",
+      "source_ids": []
     },
     {
-      "texte": "FACTICE — argument contre n°2 (projection).",
-      "nature": "projection",
+      "texte": "FACTICE — argument « contre » n°2 (fait) : texte de démonstration sans valeur réelle, pour tester l'affichage.",
+      "nature": "fait",
       "source_ids": [
         "factice_source_1"
       ]
     }
   ],
-  "consensus_experts": "non_applicable",
-  "consensus_note": "FACTICE",
-  "consensus_source_ids": [],
+  "consensus_experts": "partiel",
+  "consensus_note": "FACTICE — experts de démonstration ; consensus « partiel » inventé pour tester l'affichage.",
+  "consensus_source_ids": [
+    "factice_source_rapport"
+  ],
   "cout_estime": null,
   "arbitrage_avec": [],
   "positions": [
@@ -50,7 +51,7 @@
       "candidat_id": "factice_candidat_a",
       "valeur": 1,
       "origine": "programme",
-      "proposition_anonymisee": "FACTICE — proposition de factice_candidat_a",
+      "proposition_anonymisee": "FACTICE — proposition de démonstration : soutenir la mesure sous conditions.",
       "source_ids": [
         "factice_source_2"
       ],
@@ -62,7 +63,8 @@
       "candidat_id": "factice_candidat_b",
       "valeur": 2,
       "origine": "programme",
-      "proposition_anonymisee": "FACTICE — proposition de factice_candidat_b",
+      "proposition_anonymisee": "FACTICE — proposition de démonstration : soutenir pleinement la mesure telle que formulée.",
+      "citation_courte": "FACTICE — citation de démonstration, sans auteur réel.",
       "source_ids": [
         "factice_source_2"
       ],
@@ -74,7 +76,7 @@
       "candidat_id": "factice_candidat_c",
       "valeur": -2,
       "origine": "programme",
-      "proposition_anonymisee": "FACTICE — proposition de factice_candidat_c",
+      "proposition_anonymisee": "FACTICE — proposition de démonstration : s'opposer fermement à la mesure.",
       "source_ids": [
         "factice_source_2"
       ],
@@ -83,12 +85,49 @@
       "factice": true
     },
     {
+      "candidat_id": "factice_candidat_d",
+      "valeur": 0,
+      "origine": "programme",
+      "via_parti": true,
+      "proposition_anonymisee": "FACTICE — proposition de démonstration : retenir une position intermédiaire.",
+      "source_ids": [
+        "factice_source_programme_parti_y"
+      ],
+      "date": "2026-12-17",
+      "statut": "verifie",
+      "factice": true
+    },
+    {
       "candidat_id": "factice_parti_x",
       "valeur": 1,
-      "origine": "programme",
-      "proposition_anonymisee": "FACTICE — proposition de factice_parti_x",
+      "origine": "vote",
+      "proposition_anonymisee": "FACTICE — proposition de démonstration : soutenir la mesure sous conditions.",
       "source_ids": [
-        "factice_source_2"
+        "factice_source_vote"
+      ],
+      "date": "2026-06-30",
+      "statut": "verifie",
+      "factice": true
+    },
+    {
+      "candidat_id": "factice_parti_y",
+      "valeur": 0,
+      "origine": "vote",
+      "proposition_anonymisee": "FACTICE — proposition de démonstration : retenir une position intermédiaire.",
+      "source_ids": [
+        "factice_source_vote"
+      ],
+      "date": "2026-06-30",
+      "statut": "verifie",
+      "factice": true
+    },
+    {
+      "candidat_id": "factice_parti_y",
+      "valeur": 0,
+      "origine": "programme",
+      "proposition_anonymisee": "FACTICE — proposition de démonstration : retenir une position intermédiaire.",
+      "source_ids": [
+        "factice_source_programme_parti_y"
       ],
       "date": "2026-12-17",
       "statut": "verifie",

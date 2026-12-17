@@ -1,0 +1,250 @@
+/*
+ * Styles des pages Accueil, Carte, Méthode, Limites, Mes données.
+ * Neutralité : aucune couleur associée à un parti ; un seul accent, identique pour tout.
+ * Mobile d'abord (360 px), contrastes AA, focus visible.
+ */
+.page {
+  text-align: left;
+  max-width: 46rem;
+  margin: 0 auto;
+  padding: 1rem;
+  box-sizing: border-box;
+  color: var(--text-h, #111);
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
+.page h1 {
+  font-size: 1.75rem;
+  letter-spacing: normal;
+  margin: 0.5rem 0 1rem;
+}
+
+.page h2 {
+  font-size: 1.25rem;
+  margin: 1.75rem 0 0.5rem;
+}
+
+.page h3 {
+  font-size: 1.05rem;
+  margin: 1.25rem 0 0.4rem;
+  color: var(--text-h, #111);
+}
+
+.page p,
+.page li {
+  margin: 0 0 0.6rem;
+}
+
+.page ul,
+.page ol {
+  padding-left: 1.25rem;
+  margin: 0 0 0.75rem;
+}
+
+.page a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.page a:focus-visible,
+.page button:focus-visible,
+.page summary:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 2px;
+}
+
+.page .chapo {
+  font-size: 1.05rem;
+}
+
+.page .encadre {
+  border: 1px solid var(--border, #ccc);
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  margin: 1rem 0;
+  background: var(--code-bg, #f4f4f4);
+}
+
+.page .encadre > :last-child {
+  margin-bottom: 0;
+}
+
+.page .exemple {
+  border-left: 4px solid currentColor;
+}
+
+.page .deux-colonnes {
+  display: grid;
+  gap: 0 1.5rem;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 640px) {
+  .page {
+    padding: 1.5rem;
+  }
+  .page h1 {
+    font-size: 2.25rem;
+  }
+  .page .deux-colonnes {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.page .bouton {
+  display: inline-block;
+  min-height: 44px;
+  padding: 0.6rem 1.25rem;
+  border-radius: 8px;
+  border: 2px solid var(--text-h, #111);
+  background: var(--text-h, #111);
+  color: var(--bg, #fff);
+  font: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  box-sizing: border-box;
+}
+
+.page .bouton.secondaire {
+  background: transparent;
+  color: var(--text-h, #111);
+}
+
+.page .bouton.danger {
+  border-color: var(--erreur, #9b1c1c);
+  background: var(--erreur, #9b1c1c);
+  color: var(--surface, #fff);
+}
+
+.page .actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 1rem 0;
+}
+
+.page pre.formule {
+  font-family: var(--mono, monospace);
+  font-size: 0.9rem;
+  background: var(--code-bg, #f4f4f4);
+  border-radius: 6px;
+  padding: 0.75rem;
+  overflow-x: auto;
+  white-space: pre;
+  margin: 0.5rem 0 1rem;
+}
+
+.page table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 0.95rem;
+  margin: 0.5rem 0 1rem;
+}
+
+.page th,
+.page td {
+  border: 1px solid var(--border, #ccc);
+  padding: 0.35rem 0.5rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+.page .table-defile {
+  overflow-x: auto;
+}
+
+/* Les tableaux et formules défilent horizontalement au lieu de couper nombres et mots n'importe où
+   (`overflow-wrap: anywhere`, hérité de .page, réduirait la largeur minimale des cellules à un caractère). */
+.page table,
+.page pre.formule {
+  overflow-wrap: normal;
+}
+
+.page .table-defile table {
+  min-width: 32rem;
+}
+
+.page .table-defile:focus-visible,
+.page pre.formule:focus-visible {
+  outline: 3px solid var(--focus, currentColor);
+  outline-offset: 2px;
+}
+
+/* Carte des quêtes */
+.quetes {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 1rem;
+}
+
+.page .quete {
+  border: 1px solid var(--border, #ccc);
+  border-radius: 10px;
+  padding: 0.75rem 1rem;
+  margin: 0;
+}
+
+.quete h2 {
+  margin-top: 0;
+  display: flex;
+  gap: 0.5rem;
+  align-items: baseline;
+}
+
+.quete progress {
+  width: 100%;
+  height: 0.75rem;
+  accent-color: var(--text-h, #111);
+}
+
+.quete .questions {
+  list-style: none;
+  padding: 0;
+  margin: 0.5rem 0 0;
+}
+
+.page .quete .questions li {
+  display: flex;
+  gap: 0.5rem;
+  align-items: baseline;
+  margin: 0;
+  padding: 0.4rem 0;
+  border-top: 1px solid var(--border, #ccc);
+}
+
+.quete .etat-question {
+  flex: 0 0 auto;
+  font-size: 0.8rem;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  padding: 0 0.5rem;
+  white-space: nowrap;
+}
+
+.badges {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.page .badges li {
+  border: 1px dashed var(--border, #ccc);
+  border-radius: 8px;
+  padding: 0.5rem 0.75rem;
+  margin: 0;
+}
+
+.page .discret {
+  font-size: 0.9rem;
+  color: var(--text, #555);
+}
+
+.page .statut {
+  font-weight: 600;
+}

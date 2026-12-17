@@ -1,0 +1,155 @@
+/**
+ * <GraphIndicateur indicateur={…} />  et  <IndicateurParId id="…" />
+ * Carte d'un indicateur de /content : titre, nature (fait / projection + hypothèses), courbe d'évolution,
+ * barres de comparaison européenne (avec la France si une valeur de même période existe dans la série),
+ * unité, périodes, note méthodologique, sources dépliables, et un tableau des données (alternative textuelle).
+ * Aucune valeur n'est calculée ni extrapolée : on affiche la série telle qu'elle est dans le contenu.
+ * `IndicateurParId` affiche « donnée non disponible » si l'id est inconnu.
+ */
+import {
+  Bar, BarChart, CartesianGrid, Cell, Line, LineChart, ResponsiveContainer, Tooltip, XAxis, YAxis,
+} from 'recharts'
+import type { Indicateur } from '../content/schemas'
+import { indicateurParId } from '../content/load'
+import { formatNombre, formatValeur } from '../util/format'
+import { nomPays } from '../util/pays'
+import EtiquetteNature from './EtiquetteNature'
+import SourcesDepliables from './SourcesDepliables'
+
+const AXE = { fill: 'var(--texte-muet)', fontSize: 12 }
+
+interface Barre {
+  code: string
+  nom: string
+  valeur: number
+  periode: string
+  france: boolean
+}
+
+/** Barres de comparaison : pays de comparaisons_ue + France si la série a la même période. */
+function barresComparaison(ind: Indicateur): Barre[] {
+  const comp = ind.comparaisons_ue ?? []
+  if (comp.length === 0) return []
+  const barres: Barre[] = comp.map((c) => ({ code: c.pays, nom: `${nomPays(c.pays)} (${c.periode})`, valeur: c.valeur, periode: c.periode, france: c.pays === 'FR' }))
+  const periodes = new Set(comp.map((c) => c.periode))
+  // France : seulement à une période présente dans les comparaisons (jamais de mélange silencieux de périodes).
+  const fr = [...ind.serie].reverse().find((p) => periodes.has(p.periode))
+  if (fr && !comp.some((c) => c.pays === 'FR')) barres.push({ code: 'FR', nom: `France (${fr.periode})`, valeur: fr.valeur, periode: fr.periode, france: true })
+  return barres.sort((a, b) => b.valeur - a.valeur)
+}
+
+function resumeSerie(ind: Indicateur): string {
+  const s = ind.serie
+  const premier = s[0]
+  const dernier = s[s.length - 1]
+  if (s.length === 1) return `${ind.titre} : ${formatValeur(premier.valeur, ind.unite)} en ${premier.periode}.`
+  return `${ind.titre} : de ${formatValeur(premier.valeur, ind.unite)} en ${premier.periode} à ${formatValeur(dernier.valeur, ind.unite)} en ${dernier.periode} (${s.length} points).`
+}
+
+export default function GraphIndicateur({ indicateur: ind }: { indicateur: Indicateur }) {
+  const barres = barresComparaison(ind)
+  const sourcesComp = [...new Set((ind.comparaisons_ue ?? []).map((c) => c.source_id))]
+  const titreId = `ind-${ind.id}`
+  return (
+    <article className="carte indicateur" aria-labelledby={titreId}>
+      <header className="indicateur-entete">
+        <h3 id={titreId}>{ind.titre}</h3>
+        <EtiquetteNature nature={ind.nature} />
+        {ind.factice && <span className="tag-factice">FACTICE</span>}
+      </header>
+      <p className="muet">Unité : {ind.unite}</p>
+      {ind.nature === 'projection' && ind.hypotheses && (
+        <p className="hypotheses"><strong>Hypothèses de la projection :</strong> {ind.hypotheses}</p>
+      )}
+
+      {ind.serie.length > 1 ? (
+        <figure className="graphe">
+          <div role="img" aria-label={`Graphique d’évolution. ${resumeSerie(ind)}`}>
+            <ResponsiveContainer width="100%" height={220}>
+              <LineChart data={ind.serie} margin={{ top: 8, right: 12, bottom: 4, left: 0 }} accessibilityLayer={false}>
+                <CartesianGrid stroke="var(--graphe-grille)" vertical={false} />
+                <XAxis dataKey="periode" tick={AXE} stroke="var(--graphe-axe)" />
+                <YAxis tick={AXE} stroke="var(--graphe-axe)" width={56} tickFormatter={(v: number) => formatNombre(v)} />
+                <Tooltip formatter={(v) => [formatValeur(Number(v), ind.unite), ind.titre]} />
+                <Line type="monotone" dataKey="valeur" stroke="var(--graphe-serie)" strokeWidth={2} dot={{ r: 4, fill: 'var(--graphe-serie)' }} isAnimationActive={false} />
+              </LineChart>
+            </ResponsiveContainer>
+          </div>
+          <figcaption className="muet">Évolution, en {ind.unite}.</figcaption>
+        </figure>
+      ) : (
+        <p className="valeur-unique">{resumeSerie(ind)}</p>
+      )}
+
+      {barres.length > 0 && (
+        <figure className="graphe">
+          <div role="img" aria-label={`Comparaison européenne. ${barres.map((b) => `${b.nom} : ${formatValeur(b.valeur, ind.unite)}`).join(' ; ')}.`}>
+            <ResponsiveContainer width="100%" height={40 + barres.length * 34}>
+              <BarChart data={barres} layout="vertical" margin={{ top: 4, right: 16, bottom: 4, left: 0 }} accessibilityLayer={false}>
+                <CartesianGrid stroke="var(--graphe-grille)" horizontal={false} />
+                <XAxis type="number" tick={AXE} stroke="var(--graphe-axe)" tickFormatter={(v: number) => formatNombre(v)} />
+                <YAxis type="category" dataKey="nom" tick={AXE} stroke="var(--graphe-axe)" width={130} />
+                <Tooltip formatter={(v) => [formatValeur(Number(v), ind.unite), 'Valeur']} />
+                <Bar dataKey="valeur" radius={[0, 4, 4, 0]} isAnimationActive={false}>
+                  {barres.map((b) => (
+                    <Cell key={b.code} fill={b.france ? 'var(--graphe-france)' : 'var(--graphe-serie-clair)'} />
+                  ))}
+                </Bar>
+              </BarChart>
+            </ResponsiveContainer>
+          </div>
+          <figcaption className="muet">
+            Comparaison européenne, en {ind.unite}.{' '}
+            {barres.some((b) => b.france)
+              ? 'La barre la plus contrastée (la plus foncée en mode clair, la plus claire en mode sombre) est la France.'
+              : 'Valeur de la France non disponible pour la même période.'}
+          </figcaption>
+        </figure>
+      )}
+
+      <details className="donnees-tableau">
+        <summary>Voir les données en tableau</summary>
+        <table>
+          <caption className="sr-only">{ind.titre} ({ind.unite})</caption>
+          <thead>
+            <tr><th scope="col">Période</th><th scope="col">Valeur ({ind.unite})</th></tr>
+          </thead>
+          <tbody>
+            {ind.serie.map((p) => (
+              <tr key={p.periode}><td>{p.periode}</td><td>{formatNombre(p.valeur)}</td></tr>
+            ))}
+          </tbody>
+        </table>
+        {barres.length > 0 && (
+          <table>
+            <caption>Comparaison européenne</caption>
+            <thead>
+              <tr><th scope="col">Pays</th><th scope="col">Valeur ({ind.unite})</th></tr>
+            </thead>
+            <tbody>
+              {barres.map((b) => (
+                <tr key={b.code}><td>{b.nom}</td><td>{formatNombre(b.valeur)}</td></tr>
+              ))}
+            </tbody>
+          </table>
+        )}
+      </details>
+
+      <p className="note-methodo"><strong>Note méthodologique :</strong> {ind.note_methodo}</p>
+      <SourcesDepliables ids={ind.source_ids} />
+      {sourcesComp.length > 0 && <SourcesDepliables ids={sourcesComp} libelle="Sources des comparaisons européennes" />}
+    </article>
+  )
+}
+
+export function IndicateurParId({ id }: { id: string }) {
+  const ind = indicateurParId.get(id)
+  if (!ind) {
+    return (
+      <article className="carte indicateur indicateur-absent">
+        <p>Donnée non disponible (indicateur « {id} » absent du contenu).</p>
+      </article>
+    )
+  }
+  return <GraphIndicateur indicateur={ind} />
+}

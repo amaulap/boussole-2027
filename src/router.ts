@@ -11,8 +11,17 @@ export type Route =
   | { nom: 'journal' }
   | { nom: 'parametres' }
 
+/** Décode un segment d'URL ; un segment mal encodé (ex. « %E0 ») est gardé tel quel au lieu de faire planter l'app. */
+function decoder(segment: string): string {
+  try {
+    return decodeURIComponent(segment)
+  } catch {
+    return segment
+  }
+}
+
 export function parseHash(hash: string): Route {
-  const parts = hash.replace(/^#\/?/, '').split('/').filter(Boolean).map(decodeURIComponent)
+  const parts = hash.replace(/^#\/?/, '').split('/').filter(Boolean).map(decoder)
   switch (parts[0]) {
     case 'carte': return { nom: 'carte' }
     case 'question': return parts[1] ? { nom: 'question', id: parts[1] } : { nom: 'carte' }

@@ -71,6 +71,13 @@ export interface Bascule {
   sens: 'hausse' | 'baisse' | null
   /** Nouveau premier après bascule. */
   nouveau_premier: string | null
+  /**
+   * Autre borne de l'intervalle où `nouveau_premier` est en tête, quand la bascule ne tient pas
+   * jusqu'au bout de la plage (1 en hausse, 0 en baisse, bornes incluses). Absent ou null = elle tient
+   * jusqu'au bout. Sinon, elle n'est garantie que strictement entre `seuil` et `limite`
+   * (ex. en baisse, à 0 % le score du nouveau premier peut devenir non calculable).
+   */
+  limite?: number | null
 }
 
 export type ComputeScores = (

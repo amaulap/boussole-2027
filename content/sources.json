@@ -1,20 +1,104 @@
 [
   {
     "id": "factice_source_1",
-    "organisme": "Organisme FACTICE",
-    "titre": "Source FACTICE n°1",
-    "url": "https://example.org/factice/1",
+    "organisme": "Organisme statistique FACTICE",
+    "titre": "FACTICE — Statistiques de démonstration n°1",
+    "url": "https://example.org/factice/source-1",
     "date_consultation": "2026-12-17",
     "type": "statistique_officielle",
     "factice": true
   },
   {
     "id": "factice_source_2",
-    "organisme": "Organisme FACTICE",
-    "titre": "Source FACTICE n°2",
-    "url": "https://example.org/factice/2",
+    "organisme": "Mouvement FACTICE",
+    "titre": "FACTICE — Programme de démonstration des candidat·es FACTICES",
+    "url": "https://example.org/factice/source-2",
     "date_consultation": "2026-12-17",
     "type": "programme",
+    "factice": true
+  },
+  {
+    "id": "factice_source_programme_parti_y",
+    "organisme": "Parti FACTICE Y",
+    "titre": "FACTICE — Programme de démonstration du parti Y",
+    "url": "https://example.org/factice/source-programme-parti-y",
+    "date_consultation": "2026-12-10",
+    "type": "programme",
+    "factice": true
+  },
+  {
+    "id": "factice_source_programme_ancien",
+    "organisme": "Mouvement FACTICE",
+    "titre": "FACTICE — Ancien programme de démonstration (consulté il y a plus de 60 jours)",
+    "url": "https://example.org/factice/source-programme-ancien",
+    "date_consultation": "2026-09-10",
+    "type": "programme",
+    "factice": true
+  },
+  {
+    "id": "factice_source_vote",
+    "organisme": "Assemblée FACTICE",
+    "titre": "FACTICE — Scrutin de démonstration n°1",
+    "url": "https://example.org/factice/source-vote",
+    "date_consultation": "2026-12-01",
+    "date_publication": "2026-06-30",
+    "type": "vote_parlementaire",
+    "factice": true
+  },
+  {
+    "id": "factice_source_ue",
+    "organisme": "Office statistique européen FACTICE",
+    "titre": "FACTICE — Comparaisons européennes de démonstration",
+    "url": "https://example.org/factice/source-ue",
+    "date_consultation": "2026-12-17",
+    "type": "organisation_internationale",
+    "factice": true
+  },
+  {
+    "id": "factice_source_etude",
+    "organisme": "Institut de recherche FACTICE",
+    "titre": "FACTICE — Étude de projection de démonstration",
+    "url": "https://example.org/factice/source-etude",
+    "date_consultation": "2026-12-17",
+    "note": "FACTICE — étude inventée pour tester l'affichage des projections et des coûts.",
+    "type": "etude",
+    "factice": true
+  },
+  {
+    "id": "factice_source_rapport",
+    "organisme": "Cour FACTICE",
+    "titre": "FACTICE — Rapport institutionnel de démonstration (consulté il y a plus de 60 jours)",
+    "url": "https://example.org/factice/source-rapport",
+    "date_consultation": "2026-09-01",
+    "type": "rapport_institutionnel",
+    "factice": true
+  },
+  {
+    "id": "factice_source_declaration",
+    "organisme": "Média FACTICE",
+    "titre": "FACTICE — Déclaration de candidature de démonstration",
+    "url": "https://example.org/factice/source-declaration",
+    "date_consultation": "2026-12-05",
+    "date_publication": "2026-12-01",
+    "type": "declaration",
+    "factice": true
+  },
+  {
+    "id": "factice_source_presse",
+    "organisme": "Journal FACTICE",
+    "titre": "FACTICE — Article de presse de démonstration (position à vérifier)",
+    "url": "https://example.org/factice/source-presse",
+    "date_consultation": "2026-08-15",
+    "type": "presse",
+    "factice": true
+  },
+  {
+    "id": "factice_source_budget",
+    "organisme": "Ministère FACTICE",
+    "titre": "FACTICE — Loi de finances de démonstration",
+    "url": "https://example.org/factice/source-budget",
+    "date_consultation": "2026-12-17",
+    "type": "texte_juridique",
     "factice": true
   }
 ]

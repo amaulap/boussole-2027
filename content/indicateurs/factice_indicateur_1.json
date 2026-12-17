@@ -20,19 +20,31 @@
     "factice_source_1"
   ],
   "nature": "fait",
-  "note_methodo": "FACTICE — valeurs inventées pour tester l'affichage.",
+  "note_methodo": "FACTICE — valeurs inventées pour tester l'affichage (graphique d'évolution et comparaisons européennes).",
   "comparaisons_ue": [
     {
       "pays": "DE",
       "valeur": 90,
       "periode": "2023",
-      "source_id": "factice_source_1"
+      "source_id": "factice_source_ue"
     },
     {
       "pays": "IT",
       "valeur": 130,
       "periode": "2023",
-      "source_id": "factice_source_1"
+      "source_id": "factice_source_ue"
+    },
+    {
+      "pays": "ES",
+      "valeur": 100,
+      "periode": "2023",
+      "source_id": "factice_source_ue"
+    },
+    {
+      "pays": "UE27",
+      "valeur": 110,
+      "periode": "2023",
+      "source_id": "factice_source_ue"
     }
   ],
   "factice": true

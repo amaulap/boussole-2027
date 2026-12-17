@@ -1,0 +1,26 @@
+{
+  "id": "factice_indicateur_projection",
+  "titre": "Indicateur FACTICE de projection",
+  "unite": "unités FACTICES",
+  "serie": [
+    {
+      "periode": "2030",
+      "valeur": 50
+    },
+    {
+      "periode": "2040",
+      "valeur": 100
+    },
+    {
+      "periode": "2050",
+      "valeur": 150
+    }
+  ],
+  "source_ids": [
+    "factice_source_etude"
+  ],
+  "nature": "projection",
+  "hypotheses": "FACTICE — hypothèses de démonstration : croissance constante, aucune rupture technologique, politique inchangée.",
+  "note_methodo": "FACTICE — projection inventée pour tester l'étiquette « projection » et l'affichage des hypothèses.",
+  "factice": true
+}

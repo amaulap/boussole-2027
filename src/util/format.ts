@@ -1,0 +1,49 @@
+/**
+ * Mise en forme française des nombres, écarts et dates. Ne fabrique aucune donnée :
+ * ne fait que présenter des valeurs venues de /content ou saisies par le joueur.
+ */
+
+const nf = new Intl.NumberFormat('fr-FR', { maximumFractionDigits: 2 })
+const nfSigne = new Intl.NumberFormat('fr-FR', { maximumFractionDigits: 2, signDisplay: 'exceptZero' })
+const pct = new Intl.NumberFormat('fr-FR', { maximumFractionDigits: 0, signDisplay: 'exceptZero' })
+
+export function formatNombre(v: number): string {
+  return nf.format(v)
+}
+
+export function formatValeur(v: number, unite: string): string {
+  return `${nf.format(v)} ${unite}`.trim()
+}
+
+export function formatEcart(v: number, unite: string): string {
+  return `${nfSigne.format(v)} ${unite}`.trim()
+}
+
+/** Écart relatif en %, ou null si la référence vaut 0. */
+export function ecartRelatif(devine: number, reel: number): number | null {
+  if (reel === 0) return null
+  return ((devine - reel) / Math.abs(reel)) * 100
+}
+
+export function formatPourcentSigne(p: number): string {
+  return `${pct.format(p)} %`
+}
+
+/** AAAA-MM-JJ -> « 17 décembre 2026 » (sans décalage de fuseau). */
+export function formatDate(iso: string): string {
+  const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(iso)
+  if (!m) return iso
+  const d = new Date(Date.UTC(Number(m[1]), Number(m[2]) - 1, Number(m[3])))
+  return new Intl.DateTimeFormat('fr-FR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(d)
+}
+
+/**
+ * Lit un nombre saisi à la française (« 1 234,5 », « 1234.5 », « -3 »).
+ * Renvoie null si la saisie n'est pas un nombre fini.
+ */
+export function lireNombre(saisie: string): number | null {
+  const s = saisie.replace(/[\s\u00a0\u202f]/g, '').replace(',', '.')
+  if (s === '' || !/^[-+]?(\d+\.?\d*|\.\d+)$/.test(s)) return null
+  const n = Number(s)
+  return Number.isFinite(n) ? n : null
+}

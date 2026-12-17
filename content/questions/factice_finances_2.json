@@ -1,0 +1,150 @@
+{
+  "id": "factice_finances_2",
+  "theme_id": "finances",
+  "intitule": "Question FACTICE (factice_finances_2) : faut-il faire la mesure Y, qui a un coût (finances, n°2) ?",
+  "contexte": "FACTICE — contexte de démonstration de la question factice_finances_2. Cette question porte un coût estimé (FACTICE) qui alimente l'enveloppe budgétaire.",
+  "indicateurs": [
+    "factice_indicateur_2"
+  ],
+  "question_estimation": {
+    "indicateur_id": "factice_indicateur_2",
+    "enonce": "FACTICE — selon toi, quelle est la valeur de « Indicateur FACTICE 2 (pourcentage) » ?"
+  },
+  "arguments_pour": [
+    {
+      "texte": "FACTICE — argument « pour » n°1 (fait) : texte de démonstration sans valeur réelle, pour tester l'affichage.",
+      "nature": "fait",
+      "source_ids": [
+        "factice_source_1"
+      ]
+    },
+    {
+      "texte": "FACTICE — argument « pour » n°2 (projection) : texte de démonstration sans valeur réelle, pour tester l'affichage.",
+      "nature": "projection",
+      "source_ids": [
+        "factice_source_etude"
+      ]
+    },
+    {
+      "texte": "FACTICE — argument « pour » n°3 (valeur) : texte de démonstration sans valeur réelle, pour tester l'affichage.",
+      "nature": "valeur",
+      "source_ids": []
+    }
+  ],
+  "arguments_contre": [
+    {
+      "texte": "FACTICE — argument « contre » n°1 (valeur) : texte de démonstration sans valeur réelle, pour tester l'affichage.",
+      "nature": "valeur",
+      "source_ids": []
+    },
+    {
+      "texte": "FACTICE — argument « contre » n°2 (fait) : texte de démonstration sans valeur réelle, pour tester l'affichage.",
+      "nature": "fait",
+      "source_ids": [
+        "factice_source_1"
+      ]
+    },
+    {
+      "texte": "FACTICE — argument « contre » n°3 (projection) : texte de démonstration sans valeur réelle, pour tester l'affichage.",
+      "nature": "projection",
+      "source_ids": [
+        "factice_source_etude"
+      ]
+    }
+  ],
+  "consensus_experts": "partiel",
+  "consensus_note": "FACTICE — experts de démonstration ; consensus « partiel » inventé pour tester l'affichage.",
+  "consensus_source_ids": [
+    "factice_source_rapport",
+    "factice_source_etude"
+  ],
+  "cout_estime": {
+    "min": 10,
+    "max": 20,
+    "unite": "Md€/an",
+    "source_ids": [
+      "factice_source_etude"
+    ],
+    "note": "FACTICE — fourchette inventée pour tester l'enveloppe budgétaire."
+  },
+  "arbitrage_avec": [
+    "factice_finances_1"
+  ],
+  "positions": [
+    {
+      "candidat_id": "factice_candidat_a",
+      "valeur": 1,
+      "origine": "programme",
+      "proposition_anonymisee": "FACTICE — proposition de démonstration : soutenir la mesure sous conditions.",
+      "source_ids": [
+        "factice_source_2"
+      ],
+      "date": "2026-12-17",
+      "statut": "verifie",
+      "factice": true
+    },
+    {
+      "candidat_id": "factice_candidat_b",
+      "valeur": -2,
+      "origine": "programme",
+      "proposition_anonymisee": "FACTICE — proposition de démonstration : s'opposer fermement à la mesure.",
+      "source_ids": [
+        "factice_source_2"
+      ],
+      "date": "2026-12-17",
+      "statut": "verifie",
+      "factice": true
+    },
+    {
+      "candidat_id": "factice_candidat_c",
+      "valeur": 2,
+      "origine": "programme",
+      "proposition_anonymisee": "FACTICE — proposition de démonstration : soutenir pleinement la mesure telle que formulée.",
+      "source_ids": [
+        "factice_source_2"
+      ],
+      "date": "2026-12-17",
+      "statut": "verifie",
+      "factice": true
+    },
+    {
+      "candidat_id": "factice_candidat_d",
+      "valeur": -1,
+      "origine": "programme",
+      "via_parti": true,
+      "proposition_anonymisee": "FACTICE — proposition de démonstration : s'opposer à la mesure sous sa forme actuelle.",
+      "source_ids": [
+        "factice_source_programme_parti_y"
+      ],
+      "date": "2026-12-17",
+      "statut": "verifie",
+      "factice": true
+    },
+    {
+      "candidat_id": "factice_parti_x",
+      "valeur": 1,
+      "origine": "programme",
+      "proposition_anonymisee": "FACTICE — proposition de démonstration : soutenir la mesure sous conditions.",
+      "source_ids": [
+        "factice_source_2"
+      ],
+      "date": "2026-12-17",
+      "statut": "verifie",
+      "factice": true
+    },
+    {
+      "candidat_id": "factice_parti_y",
+      "valeur": -1,
+      "origine": "programme",
+      "proposition_anonymisee": "FACTICE — proposition de démonstration : s'opposer à la mesure sous sa forme actuelle.",
+      "source_ids": [
+        "factice_source_programme_parti_y"
+      ],
+      "date": "2026-12-17",
+      "statut": "verifie",
+      "factice": true
+    }
+  ],
+  "date_maj": "2026-12-17",
+  "factice": true
+}

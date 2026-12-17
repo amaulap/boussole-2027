@@ -90,6 +90,12 @@ export const Indicateur = z.object({
   hypotheses: z.string().optional(),
   note_methodo: z.string().min(1),
   comparaisons_ue: z.array(ComparaisonUE).optional(),
+  /**
+   * Rôle particulier de l'indicateur dans l'app (au plus un indicateur par rôle, vérifié par validateBundle).
+   * `reference_budget_etat` : ordre de grandeur du budget de l'État utilisé par l'enveloppe budgétaire.
+   * L'app retrouve l'indicateur par ce rôle, jamais par un id écrit dans le code.
+   */
+  role: z.enum(['reference_budget_etat']).optional(),
   factice,
 }).refine((i) => i.nature !== 'projection' || (i.hypotheses && i.hypotheses.length > 0), {
   message: 'une projection doit exposer ses hypothèses',
@@ -192,6 +198,18 @@ export interface ContentBundle {
   questions: Question[]
 }
 
+/** Groupe d'une position : un vote réel est distinct d'une promesse (programme, déclaration, ou sans origine). */
+export function groupePosition(p: Pick<Position, 'origine'>): 'vote' | 'promesse' {
+  return p.origine === 'vote' ? 'vote' : 'promesse'
+}
+
+/** Type de source exigé pour chaque origine de position vérifiée. */
+const TYPE_SOURCE_ORIGINE = {
+  programme: 'programme',
+  declaration: 'declaration',
+  vote: 'vote_parlementaire',
+} as const satisfies Record<NonNullable<Position['origine']>, z.infer<typeof SourceType>>
+
 export interface ValidationIssue {
   niveau: 'erreur' | 'avertissement'
   fichier: string
@@ -221,6 +239,12 @@ export function validateBundle(b: ContentBundle, opts: { strict?: boolean } = {}
   dup(b.questions, 'questions/*')
 
   const sources = new Set(b.sources.map((s) => s.id))
+  const typeSource = new Map(b.sources.map((s) => [s.id, s.type]))
+  /** Vrai si toutes les sources citées (connues) sont de la presse : interdit pour un chiffre. */
+  const quePresse = (ids: string[]) => {
+    const types = ids.map((s) => typeSource.get(s)).filter((t) => t !== undefined)
+    return types.length > 0 && types.every((t) => t === 'presse')
+  }
   const themes = new Set(b.themes.map((t) => t.id))
   const candidats = new Map(b.candidats.map((c) => [c.id, c]))
   const indicateurs = new Map(b.indicateurs.map((i) => [i.id, i]))
@@ -246,8 +270,25 @@ export function validateBundle(b: ContentBundle, opts: { strict?: boolean } = {}
   for (const i of b.indicateurs) {
     const f = `indicateurs/${i.id}`
     checkSources(f, i.source_ids, 'indicateur')
-    for (const c of i.comparaisons_ue ?? []) checkSources(f, [c.source_id], `comparaison ${c.pays}`)
+    if (quePresse(i.source_ids)) err(f, 'un chiffre ne peut pas reposer sur la seule presse : citer la source d’origine (organisme, rapport…)')
+    for (const c of i.comparaisons_ue ?? []) {
+      checkSources(f, [c.source_id], `comparaison ${c.pays}`)
+      if (quePresse([c.source_id])) err(f, `comparaison ${c.pays} : un chiffre ne peut pas reposer sur la seule presse`)
+    }
   }
+  const roles = new Map<string, string[]>()
+  for (const i of b.indicateurs) if (i.role) roles.set(i.role, [...(roles.get(i.role) ?? []), i.id])
+  for (const [role, ids] of roles)
+    if (ids.length > 1) err('indicateurs/*', `rôle « ${role} » porté par plusieurs indicateurs (${ids.join(', ')}) : un seul autorisé`)
+
+  /** Textes qui identifieraient l'auteur d'une proposition pendant la phase à l'aveugle. */
+  // Nom, id ou groupe cherché comme mot entier, sans tenir compte de la casse (« A » ne doit pas
+  // correspondre à chaque « a » du texte).
+  const echapper = (x: string) => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+  const nomsInterdits = b.candidats.flatMap((c) => [c.id, c.nom, ...(c.groupe_an ? [c.groupe_an] : [])])
+    .map((n) => n.trim()).filter((n) => n.length > 0)
+    .map((n) => ({ n, re: new RegExp(`(^|[^\\p{L}\\p{N}_])${echapper(n)}($|[^\\p{L}\\p{N}_])`, 'iu') }))
+  const motParti = /(^|[^\p{L}])partis?([^\p{L}]|$)/iu
 
   for (const q of b.questions) {
     const f = `questions/${q.id}`
@@ -265,19 +306,66 @@ export function validateBundle(b: ContentBundle, opts: { strict?: boolean } = {}
     checkSources(f, q.consensus_source_ids, 'consensus')
     if (q.consensus_experts !== 'non_applicable' && q.consensus_source_ids.length === 0)
       err(f, 'un consensus d’experts (fort/partiel/divisé) doit être sourcé')
-    if (q.cout_estime) checkSources(f, q.cout_estime.source_ids, 'coût estimé')
+    if (q.cout_estime) {
+      checkSources(f, q.cout_estime.source_ids, 'coût estimé')
+      if (quePresse(q.cout_estime.source_ids)) err(f, 'coût estimé : un chiffre ne peut pas reposer sur la seule presse')
+    }
     for (const a of q.arbitrage_avec) {
       if (a === q.id) err(f, 'arbitrage_avec ne peut pas se référencer lui-même')
       else if (!questions.has(a)) warn(f, `arbitrage_avec : question « ${a} » pas encore rédigée`)
     }
+    // Au plus UNE promesse (programme / déclaration, ou position sans origine) et UN vote par candidat :
+    // un vote passé reste distinct d'une promesse (cahier §7). Voir positionRetenue (engine/util.ts).
     const vus = new Set<string>()
     for (const p of q.positions) {
       if (!candidats.has(p.candidat_id)) err(f, `position : candidat inconnu « ${p.candidat_id} »`)
-      if (vus.has(p.candidat_id)) err(f, `position en double pour « ${p.candidat_id} »`)
-      vus.add(p.candidat_id)
+      const cle = `${p.candidat_id}|${groupePosition(p)}`
+      if (vus.has(cle))
+        err(f, `position en double pour « ${p.candidat_id} » (au plus une promesse et un vote par candidat)`)
+      vus.add(cle)
       checkSources(f, p.source_ids, `position ${p.candidat_id}`)
       if (p.statut === 'a_verifier') warn(f, `position ${p.candidat_id} à vérifier`)
+
+      // Source primaire (cahier §1.1) : programme, déclaration datée ou vote au Parlement, cohérente avec l'origine.
+      if (p.statut === 'verifie') {
+        const types = new Set(p.source_ids.map((s) => typeSource.get(s)).filter((t) => t !== undefined))
+        if (![...types].some((t) => t === 'programme' || t === 'declaration' || t === 'vote_parlementaire'))
+          err(f, `position ${p.candidat_id} : une position vérifiée doit citer une source primaire (programme, déclaration ou vote parlementaire)`)
+        else if (p.origine && !types.has(TYPE_SOURCE_ORIGINE[p.origine]))
+          err(f, `position ${p.candidat_id} : origine « ${p.origine} » sans source de type « ${TYPE_SOURCE_ORIGINE[p.origine]} »`)
+      }
+
+      // Anonymat de la proposition pendant la phase à l'aveugle.
+      const texte = p.proposition_anonymisee?.trim()
+      if (texte) {
+        for (const { n, re } of nomsInterdits)
+          if (re.test(texte)) err(f, `position ${p.candidat_id} : la proposition anonymisée contient « ${n} »`)
+        if (motParti.test(texte)) warn(f, `position ${p.candidat_id} : la proposition anonymisée mentionne un parti (indice possible sur son auteur)`)
+      }
+
+      // Position reprise du parti : le parti doit avoir la même position, avec le même texte,
+      // sinon la phase à l'aveugle affiche deux propositions et laisse deviner le lien.
+      if (p.via_parti) {
+        const c = candidats.get(p.candidat_id)
+        const partiId = c?.type === 'candidat' ? c.parti_id : undefined
+        if (c && !partiId) err(f, `position ${p.candidat_id} : via_parti sans parti de rattachement (parti_id)`)
+        else if (partiId) {
+          const pp = q.positions.find((x) => x.candidat_id === partiId && groupePosition(x) === groupePosition(p))
+          if (!pp) err(f, `position ${p.candidat_id} : via_parti, mais le parti « ${partiId} » n'a pas de position correspondante`)
+          else {
+            if (pp.valeur !== p.valeur || pp.statut !== p.statut)
+              err(f, `position ${p.candidat_id} : via_parti, mais valeur ou statut différent de la position du parti « ${partiId} »`)
+            if ((pp.proposition_anonymisee ?? '').trim() !== (texte ?? ''))
+              err(f, `position ${p.candidat_id} : via_parti, la proposition anonymisée doit être identique à celle du parti « ${partiId} »`)
+          }
+        }
+      }
     }
+    // Même niveau d'effort pour chacun (cahier §7) : une entrée par candidat et par parti du registre,
+    // `non_positionne` si aucune source n'a été trouvée (un oubli ne doit pas passer pour une absence de position).
+    for (const c of b.candidats)
+      if (!q.positions.some((p) => p.candidat_id === c.id))
+        err(f, `aucune position pour « ${c.id} » : ajouter une entrée (statut non_positionne si aucune source)`)
     // Équilibre des arguments (longueur comparable) : avertissement si un camp est 1,5× plus long que l'autre.
     const len = (xs: { texte: string }[]) => xs.reduce((s, a) => s + a.texte.length, 0)
     const lp = len(q.arguments_pour), lc = len(q.arguments_contre)
@@ -290,6 +378,9 @@ export function validateBundle(b: ContentBundle, opts: { strict?: boolean } = {}
   if (opts.strict) {
     const all: { id: string; factice?: true }[] = [...b.themes, ...b.candidats, ...b.sources, ...b.indicateurs, ...b.questions]
     for (const x of all) if (x.factice) err('*', `contenu FACTICE interdit en mode strict : ${x.id}`)
+    for (const q of b.questions)
+      for (const p of q.positions)
+        if (p.factice) err(`questions/${q.id}`, `position FACTICE interdite en mode strict : ${p.candidat_id}`)
   }
   return issues
 }

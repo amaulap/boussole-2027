@@ -2,7 +2,7 @@
   {
     "id": "finances",
     "titre": "Finances publiques",
-    "description": "FACTICE — description de démonstration.",
+    "description": "FACTICE — description de démonstration du thème finances publiques.",
     "icone": "💶",
     "ordre": 1,
     "factice": true
@@ -10,7 +10,7 @@
   {
     "id": "energie",
     "titre": "Énergie & climat",
-    "description": "FACTICE — description de démonstration.",
+    "description": "FACTICE — description de démonstration du thème énergie et climat.",
     "icone": "⚡",
     "ordre": 2,
     "factice": true
@@ -18,7 +18,7 @@
   {
     "id": "justice",
     "titre": "Justice & sécurité",
-    "description": "FACTICE — description de démonstration.",
+    "description": "FACTICE — description de démonstration du thème justice et sécurité.",
     "icone": "⚖️",
     "ordre": 3,
     "factice": true
