@@ -191,6 +191,15 @@
       "statut": "verifie"
     },
     {
+      "candidat_id": "parti_place_publique",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "pos_canna_placepublique_acte1"
+      ],
+      "statut": "a_verifier"
+    },
+    {
       "candidat_id": "candidat_marine_le_pen",
       "valeur": 2,
       "origine": "declaration",
@@ -220,8 +229,10 @@
       "candidat_id": "candidat_raphael_glucksmann",
       "valeur": null,
       "via_parti": false,
-      "source_ids": [],
-      "statut": "non_positionne"
+      "source_ids": [
+        "pos_canna_placepublique_acte1"
+      ],
+      "statut": "a_verifier"
     },
     {
       "candidat_id": "candidat_gabriel_attal",
@@ -257,7 +268,8 @@
       "proposition_anonymisee": "Instaurer des peines minimales de prison ferme dès la première condamnation pour violences volontaires, sauf décision spécialement motivée du juge.",
       "source_ids": [
         "pos_pp_an_ppl3335_peine_minimale",
-        "pos_pp_an_seance_20261126"
+        "pos_pp_an_seance_20261126",
+        "pos_pp_senat_rapport219_peines_planchers"
       ],
       "date": "2026-10-13",
       "statut": "verifie"
@@ -389,5 +401,5 @@
       "statut": "verifie"
     }
   ],
-  "date_maj": "2026-12-17"
+  "date_maj": "2026-12-22"
 }

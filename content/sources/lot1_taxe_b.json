@@ -1,0 +1,42 @@
+[
+  {
+    "id": "l1taxeb_arthaud_lo3010_editorial",
+    "organisme": "Lutte ouvrière",
+    "titre": "Lutte ouvrière n° 3010 (10 avril 2026) — éditorial des bulletins d'entreprise du 6 avril « Sauvons notre peau dans ce monde de fous qu'est le capitalisme ! », signé Nathalie Arthaud",
+    "url": "https://lutte-ouvriere.org/medias/journalnumero/fichiers/2026/04/3010-web.pdf",
+    "date_consultation": "2026-12-22",
+    "date_publication": "2026-04-06",
+    "type": "declaration",
+    "note": "PDF du journal lu le 2026-12-22 (page 2). Éditorial des « Bulletins d'entreprise du 6 avril », signé « Nathalie Arthaud », sur la hausse des carburants : « Nombre de politiciens, à commencer par Le Pen et Bardella, ne veulent surtout pas s'en prendre aux profits patronaux et ne dénoncent que les taxes et la TVA. Ces taxes sont certes injustes parce qu'elles pèsent de la même façon sur les riches et les pauvres. Il faudrait les supprimer et forcer la grande bourgeoisie à compenser le manque à gagner pour l'État. Mais, actuellement, […] ne parler que de cela sert de diversion. » La taxe carbone n'est pas nommée : il s'agit des taxes sur les carburants en général."
+  },
+  {
+    "id": "l1taxeb_kazib_programme_2022",
+    "organisme": "Campagne Anasse Kazib (Révolution permanente)",
+    "titre": "Anasse Kazib 2022 : un programme révolutionnaire (programme pour la présidentielle 2022, PDF)",
+    "url": "https://anasse2027.fr/programme/programme-2022.pdf",
+    "date_consultation": "2026-12-22",
+    "date_publication": "2021-11-18",
+    "type": "declaration",
+    "note": "Programme de la campagne présidentielle 2022, mis en lien depuis https://anasse2027.fr/programme (« Télécharger le PDF ») ; la page 2027 indique que le programme 2027 est « en cours d'élaboration ». Typé « déclaration » (GUIDE_CODAGE §1.4 : programme d'une élection précédente). Date : métadonnées du PDF (création le 18 novembre 2021), aucune date imprimée lue. Passage lu (chapitre écologie) : « Le « capitalisme vert », prétexte pour ne rien faire ou pour faire des cadeaux aux patrons et s'en prendre aux travailleurs à coups de taxes carbones et de licenciements verts, est une contradiction dans les termes. » Le programme 2027 provisoire et le dépliant 2027 (https://anasse2027.fr/programme/depliant-anasse-2027.pdf), lus le 2026-12-22, ne parlent ni de taxe carbone ni de taxes sur les carburants."
+  },
+  {
+    "id": "l1taxeb_pcf_tract_carburant",
+    "organisme": "Parti communiste français (campagne Fabien Roussel)",
+    "titre": "Tract « Le prix des carburants explose » — « Avec Fabien Roussel, nous exigeons »",
+    "url": "https://assets.nationbuilder.com/pcf/pages/44150/attachments/original/1789976419/tract_carburant.pdf",
+    "date_consultation": "2026-12-22",
+    "date_publication": "2026-09-17",
+    "type": "declaration",
+    "note": "Tract PDF de 2 pages lu le 2026-12-22 ; date tirée des métadonnées du PDF (création le 17 septembre 2026), aucune date imprimée. Texte : « Avec Fabien Roussel, nous exigeons : • Le blocage du prix des carburants à 1,60 euro le litre. • La baisse des taxes prélevées par l'Etat sur les carburants. • La nationalisation de Total […] ». Complète la proposition de programme pos_eme_roussel_prix_energie (« baisser la TVA sur l'énergie »)."
+  },
+  {
+    "id": "l1taxeb_patriotes_3_octobre_2026",
+    "organisme": "Les Patriotes (mouvement de Florian Philippot)",
+    "titre": "« Le 3 octobre 2026 : toute la France dans la rue ! » (appel à manifester, rubrique Pétitions)",
+    "url": "https://les-patriotes.fr/le-3-octobre-2026-toute-la-france-dans-la-rue/",
+    "date_consultation": "2026-12-22",
+    "date_publication": "2026-09-15",
+    "type": "declaration",
+    "note": "Page lue le 2026-12-22 (datePublished 2026-09-15 dans les métadonnées de la page). Texte : « Prix de l'essence qui explose, bientôt 3 euros le litre, et un gouvernement qui refuse de baisser les taxes ! » ; mots d'ordre : « Baisse immédiate des taxes », « Sortie de l'UE et l'OTAN pour les libertés et la paix », « Macron dehors ! ». Communiqué officiel du mouvement présidé par F. Philippot (son programme 2027 est le « Projet pour la France » du même mouvement, reg_prog_philippot_2027). Le Projet pour la France 2026 v2 (pos_fdp_philippot_projet_pdf), relu le 2026-12-22, ne contient aucune mesure sur la taxe carbone ni sur les taxes sur les carburants."
+  }
+]

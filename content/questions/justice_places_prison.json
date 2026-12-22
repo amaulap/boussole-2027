@@ -178,12 +178,20 @@
       "statut": "non_positionne"
     },
     {
+      "candidat_id": "parti_place_publique",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "pos_canna_placepublique_acte1"
+      ],
+      "statut": "a_verifier"
+    },
+    {
       "candidat_id": "candidat_marine_le_pen",
       "valeur": 1,
       "origine": "declaration",
       "via_parti": true,
       "proposition_anonymisee": "Créer des places de prison supplémentaires, ainsi que des centres de détention réservés aux mineurs.",
-      "citation_courte": "des places de prison seront créées",
       "source_ids": [
         "pos_prison_bardella_orleans",
         "pos_prison_presse_fi_bardella_martinique"
@@ -208,8 +216,10 @@
       "candidat_id": "candidat_raphael_glucksmann",
       "valeur": null,
       "via_parti": false,
-      "source_ids": [],
-      "statut": "non_positionne"
+      "source_ids": [
+        "pos_canna_placepublique_acte1"
+      ],
+      "statut": "a_verifier"
     },
     {
       "candidat_id": "candidat_gabriel_attal",
@@ -372,5 +382,5 @@
       "statut": "verifie"
     }
   ],
-  "date_maj": "2026-12-17"
+  "date_maj": "2026-12-22"
 }

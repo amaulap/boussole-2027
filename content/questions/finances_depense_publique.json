@@ -89,18 +89,6 @@
       "date": "2026-10-06"
     },
     {
-      "candidat_id": "candidat_marine_le_pen",
-      "valeur": 2,
-      "statut": "verifie",
-      "origine": "programme",
-      "proposition_anonymisee": "Ramener la dépense publique sous 50 % du PIB d’ici 2032, avec 140 milliards d’euros d’économies nettes par rapport à 2026.",
-      "citation_courte": "Des dépenses publiques ramenées sous 50 % du PIB d’ici 2032.",
-      "source_ids": [
-        "reg_prog_lepen_2027_budget"
-      ],
-      "date": "2026-10-06"
-    },
-    {
       "candidat_id": "parti_renaissance",
       "valeur": 1,
       "statut": "verifie",
@@ -115,17 +103,62 @@
       "date": "2026-12-12"
     },
     {
-      "candidat_id": "candidat_gabriel_attal",
-      "valeur": 1,
+      "candidat_id": "parti_lfi",
+      "valeur": -2,
       "statut": "verifie",
       "origine": "programme",
-      "proposition_anonymisee": "Réaliser 150 milliards d’euros d’économies, aux deux tiers sur les dépenses sociales, sans hausse d’impôts, pour un déficit sous 3 % avant 2032.",
-      "citation_courte": "Le refroidissement de la dépense publique doit commencer dès le début du quinquennat",
+      "proposition_anonymisee": "Refuser les coupes budgétaires et engager 81,7 milliards d’euros de dépenses nouvelles en 2027, financées par 106,4 milliards de recettes supplémentaires.",
+      "citation_courte": "La stratégie des coupes budgétaires est une impasse",
       "source_ids": [
-        "reg_prog_attal_2027",
-        "pos_def3_attal_deficit_3pct"
+        "pos_fdp_lfi_comptes_publics_2027",
+        "reg_lfi_annonce_avenir_en_commun_2027"
       ],
-      "date": "2026-12-12"
+      "date": "2026-10-14"
+    },
+    {
+      "candidat_id": "parti_ps",
+      "valeur": null,
+      "statut": "a_verifier",
+      "source_ids": [
+        "pos_fdp_presse_moneyvox_contre_budget_ps"
+      ]
+    },
+    {
+      "candidat_id": "parti_lr",
+      "valeur": 2,
+      "statut": "verifie",
+      "origine": "declaration",
+      "proposition_anonymisee": "Réduire la dépense publique, jugée excessive, plutôt que d’augmenter les impôts : l’État absorberait plus de la moitié de la richesse produite.",
+      "citation_courte": "il est pauvre parce qu’il dépense trop",
+      "source_ids": [
+        "pos_fdp_lr_retailleau_interview_aout_2026"
+      ],
+      "date": "2026-08-26"
+    },
+    {
+      "candidat_id": "parti_ecologistes",
+      "valeur": -1,
+      "statut": "verifie",
+      "origine": "declaration",
+      "proposition_anonymisee": "Renforcer considérablement les services publics et mettre fin à la politique de coupes budgétaires qui les touche.",
+      "citation_courte": "la politique des coupes budgétaires dans les services publics est devenue insupportable",
+      "source_ids": [
+        "pos_fdp_coalition_lfi_ecologistes",
+        "reg_presse_lcp_ecologistes_lfi"
+      ],
+      "date": "2026-12-13"
+    },
+    {
+      "candidat_id": "parti_modem",
+      "valeur": 1,
+      "statut": "verifie",
+      "origine": "declaration",
+      "proposition_anonymisee": "Soutenir l’effort d’économies prévu pour 2027 et le renforcer, notamment par une année sans revalorisation des pensions et de la plupart des prestations.",
+      "citation_courte": "Nous soutenons les mesures du Gouvernement et proposons même d’aller plus loin !",
+      "source_ids": [
+        "pos_def3_modem_dossier_budget_2027"
+      ],
+      "date": "2026-10-20"
     },
     {
       "candidat_id": "parti_horizons",
@@ -141,6 +174,77 @@
       "date": "2026-07-05"
     },
     {
+      "candidat_id": "parti_pcf",
+      "valeur": null,
+      "statut": "non_positionne",
+      "source_ids": []
+    },
+    {
+      "candidat_id": "parti_udr",
+      "valeur": null,
+      "statut": "a_verifier",
+      "source_ids": [
+        "pos_fdp_an_qag_1023_ciotti"
+      ]
+    },
+    {
+      "candidat_id": "parti_place_publique",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "pos_canna_placepublique_acte1"
+      ],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_marine_le_pen",
+      "valeur": 2,
+      "statut": "verifie",
+      "origine": "programme",
+      "proposition_anonymisee": "Ramener la dépense publique sous 50 % du PIB d’ici 2032, avec 140 milliards d’euros d’économies nettes par rapport à 2026.",
+      "citation_courte": "Des dépenses publiques ramenées sous 50 % du PIB d’ici 2032.",
+      "source_ids": [
+        "reg_prog_lepen_2027_budget"
+      ],
+      "date": "2026-10-06"
+    },
+    {
+      "candidat_id": "candidat_jean_luc_melenchon",
+      "valeur": -2,
+      "statut": "verifie",
+      "origine": "programme",
+      "proposition_anonymisee": "Refuser les coupes budgétaires et engager 81,7 milliards d’euros de dépenses nouvelles en 2027, financées par 106,4 milliards de recettes supplémentaires.",
+      "citation_courte": "La stratégie des coupes budgétaires est une impasse",
+      "source_ids": [
+        "pos_fdp_lfi_comptes_publics_2027"
+      ],
+      "date": "2026-10-14"
+    },
+    {
+      "candidat_id": "candidat_raphael_glucksmann",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_glucksmann_2027",
+        "l1pp_glucks_200_milliards",
+        "pos_canna_placepublique_acte1"
+      ],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_gabriel_attal",
+      "valeur": 1,
+      "statut": "verifie",
+      "origine": "programme",
+      "proposition_anonymisee": "Réaliser 150 milliards d’euros d’économies, aux deux tiers sur les dépenses sociales, sans hausse d’impôts, pour un déficit sous 3 % avant 2032.",
+      "citation_courte": "Le refroidissement de la dépense publique doit commencer dès le début du quinquennat",
+      "source_ids": [
+        "reg_prog_attal_2027",
+        "pos_def3_attal_deficit_3pct"
+      ],
+      "date": "2026-12-12"
+    },
+    {
       "candidat_id": "candidat_edouard_philippe",
       "valeur": 2,
       "statut": "verifie",
@@ -152,18 +256,6 @@
         "pos_fdp_horizons_discours_5_juillet_2026"
       ],
       "date": "2026-11-18"
-    },
-    {
-      "candidat_id": "parti_lr",
-      "valeur": 2,
-      "statut": "verifie",
-      "origine": "declaration",
-      "proposition_anonymisee": "Réduire la dépense publique, jugée excessive, plutôt que d’augmenter les impôts : l’État absorberait plus de la moitié de la richesse produite.",
-      "citation_courte": "il est pauvre parce qu’il dépense trop",
-      "source_ids": [
-        "pos_fdp_lr_retailleau_interview_aout_2026"
-      ],
-      "date": "2026-08-26"
     },
     {
       "candidat_id": "candidat_bruno_retailleau",
@@ -180,91 +272,11 @@
       "date": "2026-11-12"
     },
     {
-      "candidat_id": "parti_modem",
-      "valeur": 1,
-      "statut": "verifie",
-      "origine": "declaration",
-      "proposition_anonymisee": "Soutenir l’effort d’économies prévu pour 2027 et le renforcer, notamment par une année sans revalorisation des pensions et de la plupart des prestations.",
-      "citation_courte": "Nous soutenons les mesures du Gouvernement et proposons même d’aller plus loin !",
-      "source_ids": [
-        "pos_def3_modem_dossier_budget_2027"
-      ],
-      "date": "2026-10-20"
-    },
-    {
-      "candidat_id": "parti_lfi",
-      "valeur": -2,
-      "statut": "verifie",
-      "origine": "programme",
-      "proposition_anonymisee": "Refuser les coupes budgétaires et engager 81,7 milliards d’euros de dépenses nouvelles en 2027, financées par 106,4 milliards de recettes supplémentaires.",
-      "citation_courte": "La stratégie des coupes budgétaires est une impasse",
-      "source_ids": [
-        "pos_fdp_lfi_comptes_publics_2027",
-        "reg_lfi_annonce_avenir_en_commun_2027"
-      ],
-      "date": "2026-10-14"
-    },
-    {
-      "candidat_id": "candidat_jean_luc_melenchon",
-      "valeur": -2,
-      "statut": "verifie",
-      "origine": "programme",
-      "proposition_anonymisee": "Refuser les coupes budgétaires et engager 81,7 milliards d’euros de dépenses nouvelles en 2027, financées par 106,4 milliards de recettes supplémentaires.",
-      "citation_courte": "La stratégie des coupes budgétaires est une impasse",
-      "source_ids": [
-        "pos_fdp_lfi_comptes_publics_2027"
-      ],
-      "date": "2026-10-14"
-    },
-    {
-      "candidat_id": "parti_ecologistes",
-      "valeur": -1,
-      "statut": "verifie",
-      "origine": "declaration",
-      "proposition_anonymisee": "Renforcer considérablement les services publics et mettre fin à la politique de coupes budgétaires qui les touche.",
-      "citation_courte": "la politique des coupes budgétaires dans les services publics est devenue insupportable",
-      "source_ids": [
-        "pos_fdp_coalition_lfi_ecologistes",
-        "reg_presse_lcp_ecologistes_lfi"
-      ],
-      "date": "2026-12-13"
-    },
-    {
-      "candidat_id": "parti_ps",
-      "valeur": null,
-      "statut": "a_verifier",
-      "source_ids": [
-        "pos_fdp_presse_moneyvox_contre_budget_ps"
-      ]
-    },
-    {
-      "candidat_id": "candidat_raphael_glucksmann",
-      "valeur": null,
-      "statut": "a_verifier",
-      "source_ids": [
-        "reg_prog_glucksmann_2027"
-      ]
-    },
-    {
-      "candidat_id": "parti_pcf",
-      "valeur": null,
-      "statut": "non_positionne",
-      "source_ids": []
-    },
-    {
       "candidat_id": "candidat_fabien_roussel",
       "valeur": null,
       "statut": "a_verifier",
       "source_ids": [
         "reg_prog_roussel_2027"
-      ]
-    },
-    {
-      "candidat_id": "parti_udr",
-      "valeur": null,
-      "statut": "a_verifier",
-      "source_ids": [
-        "pos_fdp_an_qag_1023_ciotti"
       ]
     },
     {
@@ -387,5 +399,5 @@
       "date": "2026-12-17"
     }
   ],
-  "date_maj": "2026-12-17"
+  "date_maj": "2026-12-22"
 }

@@ -102,18 +102,24 @@
       "valeur": null,
       "via_parti": false,
       "source_ids": [
-        "reg_prog_melenchon_2027"
+        "pos_iprod_lfi_programme_economie_ch2",
+        "l1taxea_lfi_plan_pauvrete"
       ],
-      "statut": "non_positionne"
+      "statut": "a_verifier"
     },
     {
       "candidat_id": "parti_ps",
-      "valeur": null,
+      "valeur": 1,
+      "origine": "programme",
       "via_parti": false,
+      "proposition_anonymisee": "Construire une fiscalité du carbone progressive, compensée par une baisse des impôts des classes populaires et dont les ménages modestes et moyens seraient exclus.",
+      "citation_courte": "Construire une fiscalité écologique et du carbone, compensée par une baisse des impôts",
       "source_ids": [
-        "reg_prog_nfp_legislatives_2024"
+        "l1taxea_ps_projet_refaire_societe",
+        "pos_canna_ps_projet_securites"
       ],
-      "statut": "non_positionne"
+      "date": "2026-06-30",
+      "statut": "verifie"
     },
     {
       "candidat_id": "parti_lr",
@@ -150,18 +156,39 @@
     },
     {
       "candidat_id": "parti_pcf",
-      "valeur": null,
+      "valeur": -1,
+      "origine": "declaration",
       "via_parti": false,
+      "proposition_anonymisee": "Bloquer le prix des carburants à 1,60 € le litre et baisser les taxes prélevées par l'État sur les carburants.",
+      "citation_courte": "La baisse des taxes prélevées par l’Etat sur les carburants.",
       "source_ids": [
-        "reg_prog_nfp_legislatives_2024"
+        "l1taxea_pcf_carburants_initiative",
+        "l1taxeb_pcf_tract_carburant"
       ],
-      "statut": "non_positionne"
+      "date": "2026-09-30",
+      "statut": "verifie"
     },
     {
       "candidat_id": "parti_udr",
+      "valeur": -1,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "Ramener la TVA sur les carburants de 20 % à 5,5 %.",
+      "citation_courte": "la réduction à 5,5 % du taux de TVA applicable à ce bien essentiel",
+      "source_ids": [
+        "l1taxea_an_qag_20261028_carbonnel"
+      ],
+      "date": "2026-10-28",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_place_publique",
       "valeur": null,
       "via_parti": false,
-      "source_ids": [],
+      "source_ids": [
+        "pos_canna_placepublique_acte1",
+        "l1pp_glucks_200_milliards"
+      ],
       "statut": "non_positionne"
     },
     {
@@ -182,9 +209,10 @@
       "valeur": null,
       "via_parti": false,
       "source_ids": [
-        "reg_prog_melenchon_2027"
+        "pos_iprod_lfi_programme_economie_ch2",
+        "l1taxea_lfi_plan_pauvrete"
       ],
-      "statut": "non_positionne"
+      "statut": "a_verifier"
     },
     {
       "candidat_id": "candidat_raphael_glucksmann",
@@ -228,30 +256,43 @@
     },
     {
       "candidat_id": "candidat_fabien_roussel",
-      "valeur": null,
+      "valeur": -1,
+      "origine": "programme",
       "via_parti": false,
+      "proposition_anonymisee": "Baisser la TVA sur l'énergie et les taxes prélevées sur les carburants.",
+      "citation_courte": "et de baisser la TVA sur l'énergie",
       "source_ids": [
-        "reg_prog_roussel_2027"
+        "pos_eme_roussel_prix_energie",
+        "l1taxeb_pcf_tract_carburant"
       ],
-      "statut": "non_positionne"
+      "date": "2026-11-20",
+      "statut": "verifie"
     },
     {
       "candidat_id": "candidat_nathalie_arthaud",
-      "valeur": null,
+      "valeur": -1,
+      "origine": "declaration",
       "via_parti": false,
+      "proposition_anonymisee": "Supprimer les taxes sur les carburants, jugées injustes, en faisant compenser la perte de recettes par les plus fortunés.",
+      "citation_courte": "Il faudrait les supprimer et forcer la grande bourgeoisie à compenser le manque à gagner",
       "source_ids": [
-        "reg_prog_arthaud_2027"
+        "l1taxeb_arthaud_lo3010_editorial"
       ],
-      "statut": "non_positionne"
+      "date": "2026-04-06",
+      "statut": "verifie"
     },
     {
       "candidat_id": "candidat_anasse_kazib",
-      "valeur": null,
+      "valeur": -1,
+      "origine": "declaration",
       "via_parti": false,
+      "proposition_anonymisee": "Rejeter les taxes carbone, présentées comme un moyen de faire payer la transition aux travailleurs.",
+      "citation_courte": "s’en prendre aux travailleurs à coups de taxes carbones et de licenciements verts",
       "source_ids": [
-        "reg_prog_kazib_2027"
+        "l1taxeb_kazib_programme_2022"
       ],
-      "statut": "non_positionne"
+      "date": "2021-11-18",
+      "statut": "verifie"
     },
     {
       "candidat_id": "candidat_delphine_batho",
@@ -280,7 +321,8 @@
       "valeur": null,
       "via_parti": false,
       "source_ids": [
-        "reg_prog_egger_2027"
+        "reg_prog_egger_2027",
+        "pos_enr_egger_programme_pdf"
       ],
       "statut": "non_positionne"
     },
@@ -289,9 +331,10 @@
       "valeur": null,
       "via_parti": false,
       "source_ids": [
+        "pos_fdp_branco_la_voie_pdf",
         "reg_prog_branco_2027"
       ],
-      "statut": "non_positionne"
+      "statut": "a_verifier"
     },
     {
       "candidat_id": "candidat_natacha_polony",
@@ -304,12 +347,17 @@
     },
     {
       "candidat_id": "candidat_dominique_de_villepin",
-      "valeur": null,
+      "valeur": 1,
+      "origine": "programme",
       "via_parti": false,
+      "proposition_anonymisee": "Fixer un prix du carbone par un encadrement fiscal des énergies fossiles : relever l'accise quand le carburant passe sous 1,75 € le litre, la baisser au-delà de 2,50 €.",
+      "citation_courte": "En fixant un prix au carbone en France, et autant que possible, dans le monde",
       "source_ids": [
-        "pos_enr_villepin_chapitre1"
+        "pos_enr_villepin_chapitre1",
+        "pos_def3_presse_lcp_villepin"
       ],
-      "statut": "a_verifier"
+      "date": "2026-11-20",
+      "statut": "verifie"
     },
     {
       "candidat_id": "candidat_david_lisnard",
@@ -335,12 +383,17 @@
     },
     {
       "candidat_id": "candidat_florian_philippot",
-      "valeur": null,
+      "valeur": -1,
+      "origine": "declaration",
       "via_parti": false,
+      "proposition_anonymisee": "Baisser immédiatement les taxes sur les carburants.",
+      "citation_courte": "Baisse immédiate des taxes",
       "source_ids": [
+        "l1taxeb_patriotes_3_octobre_2026",
         "reg_prog_philippot_2027"
       ],
-      "statut": "non_positionne"
+      "date": "2026-09-15",
+      "statut": "verifie"
     },
     {
       "candidat_id": "candidat_eric_zemmour",
@@ -356,5 +409,5 @@
       "statut": "verifie"
     }
   ],
-  "date_maj": "2026-12-17"
+  "date_maj": "2026-12-22"
 }

@@ -65,7 +65,7 @@ export default function Limites() {
           toujours les deux ensemble.
         </li>
         <li>
-          <strong>Positions de parti</strong> : faute de programme personnel, la position du parti peut être utilisée (elle
+          <strong>Positions de parti</strong> : faute de position personnelle, celle de son propre parti est utilisée (elle
           est alors étiquetée). Un candidat peut s’en écarter.
         </li>
         <li>

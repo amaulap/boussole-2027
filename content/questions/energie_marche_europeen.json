@@ -118,29 +118,40 @@
     },
     {
       "candidat_id": "parti_ps",
-      "valeur": null,
+      "valeur": 2,
+      "origine": "programme",
       "via_parti": false,
+      "proposition_anonymisee": "Sortir l'électricité de la logique de marché en étendant les tarifs réglementés à tous les consommateurs, le marché étant réservé aux échanges transfrontaliers.",
+      "citation_courte": "Réserver la logique de marché aux échanges transfrontaliers.",
       "source_ids": [
-        "reg_prog_nfp_legislatives_2024"
+        "l1marchea_ps_projet_vivre_libres"
       ],
-      "statut": "non_positionne"
+      "date": "2026-08-11",
+      "statut": "verifie"
     },
     {
       "candidat_id": "parti_lr",
-      "valeur": null,
+      "valeur": 1,
+      "origine": "programme",
       "via_parti": false,
-      "source_ids": [],
-      "statut": "non_positionne"
+      "proposition_anonymisee": "Indexer, par un contrat pour différence, le prix payé par les consommateurs sur les coûts du parc nucléaire plutôt que sur les prix de marché.",
+      "citation_courte": "Un prix indexé sur nos coûts de production, plus sur les marchés.",
+      "source_ids": [
+        "pos_eme_retailleau_mesure_87",
+        "l1marchea_presse_publicsenat_retailleau_bardella"
+      ],
+      "date": "2026-09-22",
+      "statut": "verifie"
     },
     {
       "candidat_id": "parti_ecologistes",
       "valeur": null,
       "via_parti": false,
       "source_ids": [
-        "reg_prog_nfp_legislatives_2024",
-        "pos_fdp_coalition_lfi_ecologistes"
+        "l1marchea_an_cion_eco_cr105_20250602",
+        "l1marchea_ecologistes_socle_europeennes_2024"
       ],
-      "statut": "non_positionne"
+      "statut": "a_verifier"
     },
     {
       "candidat_id": "parti_modem",
@@ -190,6 +201,20 @@
       "statut": "non_positionne"
     },
     {
+      "candidat_id": "parti_place_publique",
+      "valeur": 1,
+      "via_parti": false,
+      "origine": "declaration",
+      "proposition_anonymisee": "Fixer une partie de la facture d'électricité sur le coût de production national, nucléaire et renouvelable, plutôt que sur un prix de marché volatil.",
+      "source_ids": [
+        "pos_canna_placepublique_acte1",
+        "pos_canna_presse_publicsenat_acte1"
+      ],
+      "date": "2025-06-23",
+      "statut": "verifie",
+      "citation_courte": "et non plus sur un prix de marché très volatile et soumis aux aléas géopolitiques"
+    },
+    {
       "candidat_id": "candidat_marine_le_pen",
       "valeur": 2,
       "origine": "declaration",
@@ -220,31 +245,43 @@
     },
     {
       "candidat_id": "candidat_raphael_glucksmann",
-      "valeur": null,
+      "valeur": 1,
+      "origine": "declaration",
       "via_parti": false,
+      "proposition_anonymisee": "Fixer une partie de la facture d'électricité sur le coût de production national, nucléaire et renouvelable, plutôt que sur un prix de marché volatil.",
+      "citation_courte": "et non plus sur un prix de marché très volatile et soumis aux aléas géopolitiques",
       "source_ids": [
-        "reg_prog_glucksmann_2027",
-        "pos_ihp_glucksmann_livret_revolution_ecologique"
+        "pos_canna_placepublique_acte1",
+        "l1marcheb_presse_linkiesta_acte1"
       ],
-      "statut": "non_positionne"
+      "date": "2025-06-23",
+      "statut": "verifie"
     },
     {
       "candidat_id": "candidat_gabriel_attal",
-      "valeur": null,
+      "valeur": -1,
+      "origine": "declaration",
       "via_parti": false,
+      "proposition_anonymisee": "Rester dans le marché européen de l'électricité, dont la sortie exposerait à des coupures et priverait d'exportations, et s'appuyer sur sa réforme.",
+      "citation_courte": "Fallait-il en sortir de manière fracassante comme vous l'avez proposé ? Non",
       "source_ids": [
+        "l1marchea_attal_qag_1784",
         "reg_prog_attal_2027"
       ],
-      "statut": "non_positionne"
+      "date": "2024-04-11",
+      "statut": "verifie"
     },
     {
       "candidat_id": "candidat_edouard_philippe",
-      "valeur": null,
-      "via_parti": false,
+      "valeur": -1,
+      "origine": "declaration",
+      "via_parti": true,
+      "proposition_anonymisee": "S'appuyer sur la réforme du marché européen de l'électricité pour obtenir des prix inférieurs à ceux des pays voisins.",
       "source_ids": [
-        "reg_prog_philippe_2027"
+        "reg_prog_ensemble_legislatives_2024"
       ],
-      "statut": "non_positionne"
+      "date": "2024-06-20",
+      "statut": "verifie"
     },
     {
       "candidat_id": "candidat_bruno_retailleau",
@@ -297,9 +334,10 @@
       "valeur": null,
       "via_parti": false,
       "source_ids": [
+        "l1marcheb_an_ce_souverainete_batho_2023",
         "reg_prog_batho_2027"
       ],
-      "statut": "non_positionne"
+      "statut": "a_verifier"
     },
     {
       "candidat_id": "candidat_antoine_mikolajczak",
@@ -338,10 +376,11 @@
       "valeur": null,
       "via_parti": false,
       "source_ids": [
-        "reg_prog_polony_2027",
-        "pos_pp_polony_mesures"
+        "l1marcheb_polony_cp_20261027",
+        "l1marcheb_polony_meeting_20261212",
+        "reg_prog_polony_2027"
       ],
-      "statut": "non_positionne"
+      "statut": "a_verifier"
     },
     {
       "candidat_id": "candidat_dominique_de_villepin",
@@ -363,7 +402,8 @@
       "valeur": null,
       "via_parti": false,
       "source_ids": [
-        "reg_prog_lisnard_2027"
+        "reg_prog_lisnard_2027",
+        "pos_enr_lisnard_renouveau_civique"
       ],
       "statut": "non_positionne"
     },
@@ -398,13 +438,18 @@
     },
     {
       "candidat_id": "candidat_eric_zemmour",
-      "valeur": null,
+      "valeur": 2,
+      "origine": "declaration",
       "via_parti": false,
+      "proposition_anonymisee": "Sortir du système européen de fixation du prix de l'énergie pour que le prix de l'électricité ne dépende plus de celui du gaz.",
+      "citation_courte": "surtout sortir du système européen du prix de l’énergie",
       "source_ids": [
+        "l1marchea_zemmour_x_20220928",
         "reg_prog_zemmour_2027"
       ],
-      "statut": "non_positionne"
+      "date": "2022-09-28",
+      "statut": "verifie"
     }
   ],
-  "date_maj": "2026-12-17"
+  "date_maj": "2026-12-22"
 }

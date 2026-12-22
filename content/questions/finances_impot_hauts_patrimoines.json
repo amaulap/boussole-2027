@@ -316,6 +316,17 @@
       "statut": "verifie"
     },
     {
+      "candidat_id": "parti_place_publique",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "pos_canna_placepublique_acte1",
+        "l1pp_glucks_200_milliards",
+        "l1pp_glucks_cahier_noel"
+      ],
+      "statut": "a_verifier"
+    },
+    {
       "candidat_id": "candidat_marine_le_pen",
       "valeur": null,
       "via_parti": false,
@@ -344,11 +355,14 @@
       "candidat_id": "candidat_raphael_glucksmann",
       "valeur": null,
       "via_parti": false,
+      "origine": "programme",
       "source_ids": [
-        "pos_ihp_glucksmann_livret_revolution_ecologique"
+        "pos_ihp_glucksmann_livret_revolution_ecologique",
+        "l1pp_glucks_200_milliards",
+        "l1pp_glucks_cahier_noel",
+        "pos_canna_placepublique_acte1"
       ],
-      "statut": "a_verifier",
-      "origine": "programme"
+      "statut": "a_verifier"
     },
     {
       "candidat_id": "candidat_gabriel_attal",
@@ -513,5 +527,5 @@
       "statut": "verifie"
     }
   ],
-  "date_maj": "2026-12-17"
+  "date_maj": "2026-12-22"
 }

@@ -12,7 +12,8 @@ Par ordre de préférence :
    (page officielle du scrutin, avec le vote du groupe ou des élus). Origine `vote`. Un vote est un fait passé,
    distinct d'une promesse.
 3. **Déclaration publique datée** du candidat ou d'un responsable habilité du parti (président, porte-parole
-   officiel) : discours, interview, communiqué, proposition de loi déposée. Origine `declaration`.
+   officiel, orateur désigné du groupe parlementaire avec contexte cité — voir §4) : discours, interview,
+   communiqué, proposition de loi déposée. Origine `declaration`.
    L'article de presse peut servir à dater et localiser la déclaration, mais doit citer explicitement la personne.
 4. Programme d'une élection précédente (législatives 2024, européennes 2024, présidentielle 2022) : **utilisable
    comme `declaration` datée**, en indiquant l'élection dans la note de la source. Il ne vaut pas programme 2027.
@@ -54,8 +55,28 @@ Règles :
 ## 4. Candidat et parti
 
 - Le score compare des **entités** : partis et candidats.
-- Un candidat sans programme peut recevoir la position de son parti avec `via_parti: true`, à condition que la
-  position du parti soit `verifie` ; le texte de la proposition anonymisée est **identique** à celui du parti.
+- **Parti d'un candidat = son `parti_id`** dans `content/candidats.json`, c'est-à-dire le parti dont il est membre
+  ou dirigeant, **jamais un parti qui le soutient sans être le sien** (décision du 2026-12-22 ; ex. Raphaël
+  Glucksmann → Place publique, pas le PS, même si le PS soutient sa candidature).
+- **Reprise automatique (`via_parti`)** : un candidat sans promesse vérifiée sur une question (promesse
+  `non_positionne` ou absente) reçoit la promesse **vérifiée** de son parti, avec `via_parti: true`. On ne l'écrit
+  pas à la main : `npm run appliquer-via-parti` crée les copies (même valeur, statut, origine, date, `source_ids`
+  et proposition anonymisée **identique** ; pas de `citation_courte`), les met à jour quand la position du parti
+  change, et les retire (retour à `non_positionne`) quand le parti n'a plus de promesse vérifiée. Le script est
+  idempotent : le relancer après toute modification d'une position de parti.
+  - Une piste `a_verifier` **propre au candidat** n'est pas écrasée (le script la signale) : la chercher d'abord.
+  - Les votes ne sont jamais copiés (un vote est un fait individuel ou de groupe).
+  - Un candidat dont le parti n'est pas au registre (pas de `parti_id`) ne reçoit aucune copie.
+- **Programme du dirigeant = programme du parti** (décision du 2026-12-22) : le programme 2027 publié par le
+  dirigeant d'un parti (président, co-président) qui en est le candidat vaut position du parti. Coder la position du
+  parti avec la même valeur et le même texte que celle du candidat, et l'indiquer dans la note de la source.
+- **Orateur de groupe = déclaration du parti** (décision du 2026-12-22) : l'intervention de l'orateur désigné d'un
+  groupe parlementaire (en commission, ou en séance quand il parle explicitement au nom du groupe) vaut déclaration
+  du parti qui structure ce groupe, **à condition que le contexte soit cité** dans le titre ou la note de la
+  source : qui parle, pour quel groupe, quelle instance (commission, séance), quelle date, quel texte examiné.
+  Si le groupe est pluripartite (GDR, Écologiste et Social…), vérifier que l'orateur appartient bien au parti codé ;
+  sinon, la position reste `a_verifier`. Un député seulement « apparenté » à un groupe n'engage pas le parti qui le
+  structure, et l'orateur d'un groupe n'engage pas un parti dont les élus n'y sont qu'apparentés.
 
 ## 5. Proposition anonymisée
 

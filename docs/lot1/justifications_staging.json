@@ -1,0 +1,880 @@
+[
+  {
+    "question_id": "energie_marche_europeen",
+    "remplace_existante": true,
+    "position": {
+      "candidat_id": "parti_ps",
+      "valeur": 2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Sortir l'électricité de la logique de marché en étendant les tarifs réglementés à tous les consommateurs, le marché étant réservé aux échanges transfrontaliers.",
+      "citation_courte": "Réserver la logique de marché aux échanges transfrontaliers.",
+      "source_ids": [
+        "l1marchea_ps_projet_vivre_libres"
+      ],
+      "date": "2026-08-11",
+      "statut": "verifie"
+    },
+    "justification": "Projet socialiste (programme du parti adopté par les adhérents), chapitre « Vivre libres », section « Produire de l'énergie propre, sûre et bon marché », 1re proposition : « Sortir l’électricité de la logique de marché pour garantir l’accès de toutes et tous à une énergie abordable, en étendant les tarifs réglementés pour les particuliers, les services publics et les entreprises. Réserver la logique de marché aux échanges transfrontaliers. » Le prix intérieur serait donc fixé hors marché (tarifs réglementés pour tous), le marché ne servant qu'aux échanges avec les voisins : c'est la mesure de l'intitulé, proposée explicitement et en tête de section → +2. Réserve : le texte ne nomme pas le « marché européen » ; si la phase 4 l'exige, +1. Codage identique en substance à celui du RN (+2 : rester dans le marché mais sortir de ses règles de fixation du prix). Date = dernière mise à jour de la page lue (2026-08-11) ; date d'adoption par les adhérents non établie avec certitude (voir note de la source). La phase 3 avait conclu que projet-socialiste.fr « n'a rien donné » : la mesure est dans la page « Vivre libres », pas sur l'accueil. Vote non utilisé ici : scrutin n° 2444 du 16/06/2025 (sous-amendement 762 « sortie des règles européennes de fixation du prix ») : SOC contre 16, abstention 1 (sur 66).",
+    "fichier_staging": "marche_a.json"
+  },
+  {
+    "question_id": "energie_marche_europeen",
+    "remplace_existante": true,
+    "position": {
+      "candidat_id": "parti_lr",
+      "valeur": 1,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Indexer, par un contrat pour différence, le prix payé par les consommateurs sur les coûts du parc nucléaire plutôt que sur les prix de marché.",
+      "citation_courte": "Un prix indexé sur nos coûts de production, plus sur les marchés.",
+      "source_ids": [
+        "pos_eme_retailleau_mesure_87",
+        "l1marchea_presse_publicsenat_retailleau_bardella"
+      ],
+      "date": "2026-09-22",
+      "statut": "verifie"
+    },
+    "justification": "Décision utilisateur du 22/12/2026 : le programme du dirigeant vaut pour son parti. B. Retailleau est président de LR (élu en mai 2025) et candidat investi par les adhérents LR (avril 2026) — faits rapportés par la presse (Public Sénat, LCP), non relus sur un site du parti. Mesure n° 87 de son projet, relue le 2026-12-22 (« Mis à jour le 22 septembre 2026 ») : « Un prix indexé sur nos coûts de production, plus sur les marchés. », par un contrat pour différence bidirectionnel EDF-fournisseurs avec prix de référence fixé par la CRE. Même valeur (+1), même texte, même date que la position du candidat, pour rester cohérent. POINT DOUTEUX À TRANCHER EN PHASE 4 : le 23/04/2026, Public Sénat rapporte que B. Retailleau a jugé sur X que sortir du marché européen de l'électricité est « une fausse piste qui ne ferait pas baisser les prix pour les consommateurs ». Il rejette donc la sortie du marché, tout en voulant un prix indexé sur les coûts. Les contrats pour différence bidirectionnels sont l'outil prévu par la réforme européenne de 2024 : si la phase 4 recode Retailleau (+1 → 0 ou -1), recoder LR de la même façon. Aucun programme propre à LR sur ce point trouvé. Vote non utilisé : scrutin n° 2444 (16/06/2025), DR contre 4 (sur 49).",
+    "fichier_staging": "marche_a.json"
+  },
+  {
+    "question_id": "energie_marche_europeen",
+    "remplace_existante": true,
+    "position": {
+      "candidat_id": "parti_ecologistes",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "l1marchea_an_cion_eco_cr105_20250602",
+        "l1marchea_ecologistes_socle_europeennes_2024"
+      ],
+      "statut": "a_verifier"
+    },
+    "justification": "Piste seulement, formulation indirecte. Commission des affaires économiques de l'AN, lundi 2 juin 2025 (CR n° 105), examen de la PPL programmation énergie : M. Charles Fournier, s'exprimant pour le groupe Écologiste et Social (« nous nous abstiendrons »), sur l'amendement LFI CE167 (exportations) : « nous ne sommes pas favorables à la logique du repli, du chacun chez soi ; nous lui préférons le principe de solidarité électrique à l’échelle européenne », puis défend l'amendement CE359 (« solidarité électrique européenne », qui « implique également la mutualisation des tarifs »). Cela suggère un -1, mais l'échange porte sur les exportations et non sur la fixation du prix intérieur : en coder une valeur serait une déduction. En sens inverse, une motion du Conseil fédéral d'EELV de février 2024 sur le marché de l'électricité (CF-2024-02-1718-MI-marche-electricite.pdf) critique un marché conçu selon « la pensée économique néolibérale » (extrait de résultat de recherche seulement : PDF en 404, non archivé). Socle européennes 2024 lu : rien sur la fixation du prix hors marché européen. Aucun programme 2027 propre au parti (il soutient J.-L. Mélenchon). Vote non utilisé : scrutin n° 2444 (16/06/2025) : EcoS contre 2, abstention 3 (sur 38).",
+    "fichier_staging": "marche_a.json"
+  },
+  {
+    "question_id": "energie_marche_europeen",
+    "remplace_existante": true,
+    "position": {
+      "candidat_id": "parti_udr",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne"
+    },
+    "justification": "Rien trouvé après recherche : recherches web (UDR, É. Ciotti + marché européen / prix de l'électricité ; site udr-officiel.fr signalé hors service en phase 3), amendements du groupe UDR (seul trouvé : CE1 du 14/11/2024 sur la PPL n° 419 « bloquer les prix de l'énergie », qui défend les signaux de prix du marché mais ne parle pas du marché européen : non retenu), comptes rendus de la commission des affaires économiques des 2 au 16 juin 2025 sur la PPL programmation énergie (aucun orateur UDR sur ce point), compte rendu de la 2e séance du 16/06/2025 (applaudissements UDR après les interventions RN, sans prise de parole UDR : non retenu). Vote existant mais non utilisé (promesse demandée) : scrutin n° 2444 du 16/06/2025 sur le sous-amendement 762 (sortir des règles européennes de fixation du prix) : UDR pour 3, contre 1, abstention 1 (sur 16) — https://www.assemblee-nationale.fr/dyn/17/scrutins/2444 ; trop peu de votants pour le guide.",
+    "fichier_staging": "marche_a.json"
+  },
+  {
+    "question_id": "energie_marche_europeen",
+    "remplace_existante": true,
+    "position": {
+      "candidat_id": "candidat_gabriel_attal",
+      "valeur": -1,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "Rester dans le marché européen de l'électricité, dont la sortie exposerait à des coupures et priverait d'exportations, et s'appuyer sur sa réforme.",
+      "citation_courte": "Fallait-il en sortir de manière fracassante comme vous l'avez proposé ? Non",
+      "source_ids": [
+        "l1marchea_attal_qag_1784",
+        "reg_prog_attal_2027"
+      ],
+      "date": "2024-04-11",
+      "statut": "verifie"
+    },
+    "justification": "Position propre du candidat (cherchée avant celle du parti). Réponse de G. Attal, alors Premier ministre, à la question au Gouvernement n° 1784 d'A. Cousin (RN), parue au JO du 11 avril 2024 : refuse explicitement la sortie du marché européen de l'électricité (« risque du blackout », perte des exportations, « Frexit en pièces détachées ») et défend la réforme européenne qui fera payer l'électricité « proche du coût de production ». Codage -1 et non -2 : opposition explicite mais il reconnaît que le marché « n'était pas parfait » et soutient une alternative (la réforme) ; en cas de doute, valeur la plus modérée. Cohérent avec Renaissance (-1). Son programme 2027 (page « plan Messmer 2 », relue le 2026-12-22, mise à jour du 19/12/2026) vise 75 €/MWh pour les ménages et moins de 50 €/MWh pour les entreprises mais ne parle pas du marché européen : il ne contredit pas la déclaration. Date : la page officielle ne donne que la date de parution au JO (11/04/2024) ; la séance a eu lieu ce jour-là ou la veille.",
+    "fichier_staging": "marche_a.json"
+  },
+  {
+    "question_id": "energie_marche_europeen",
+    "remplace_existante": true,
+    "position": {
+      "candidat_id": "candidat_edouard_philippe",
+      "valeur": -1,
+      "origine": "declaration",
+      "via_parti": true,
+      "proposition_anonymisee": "S'appuyer sur la réforme du marché européen de l'électricité pour obtenir des prix inférieurs à ceux des pays voisins.",
+      "citation_courte": "Grâce à la réforme du marché européen de l’électricité que nous avons obtenue",
+      "source_ids": [
+        "reg_prog_ensemble_legislatives_2024",
+        "pos_enr_philippe_energie",
+        "reg_prog_philippe_2027"
+      ],
+      "date": "2024-06-20",
+      "statut": "verifie"
+    },
+    "justification": "Candidat silencieux → position de SON parti (Horizons, -1, verifie), via_parti true, texte identique à celui de parti_horizons. Programme Ensemble des législatives 2024 relu le 2026-12-22 : « Grâce à la réforme du marché européen de l’électricité que nous avons obtenue, ils bénéficieront de prix inférieurs à nos voisins européens ». Recherche de sa position propre : page programme « Énergie » (relue le 2026-12-22, mise à jour du 18/11/2026 : Europe puissance énergétique avec la BEI, 8 EPR supplémentaires, prix du carbone aux frontières, rien sur le prix de l'électricité ni le marché européen) ; recherches web (déclarations, interviews 2025-2026) sans résultat.",
+    "fichier_staging": "marche_a.json"
+  },
+  {
+    "question_id": "energie_marche_europeen",
+    "remplace_existante": true,
+    "position": {
+      "candidat_id": "candidat_david_lisnard",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_lisnard_2027",
+        "pos_enr_lisnard_renouveau_civique"
+      ],
+      "statut": "non_positionne"
+    },
+    "justification": "Rien trouvé après recherche : page « Notre programme » et page « Générer un renouveau civique » relues le 2026-12-22 (nucléaire prioritaire, renouvelables à ramener au droit commun, fiscalité verte à taxation totale constante ; rien sur le prix de l'électricité ni le marché européen) ; recherche interne du site unenouvelleenergie.fr (« électricité » : aucun résultat pertinent) ; recherches web (Lisnard + marché européen / prix de l'électricité / ARENH) sans résultat. Pas de parti du registre : pas de via_parti possible.",
+    "fichier_staging": "marche_a.json"
+  },
+  {
+    "question_id": "energie_marche_europeen",
+    "remplace_existante": true,
+    "position": {
+      "candidat_id": "candidat_eric_zemmour",
+      "valeur": 2,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "Sortir du système européen de fixation du prix de l'énergie pour que le prix de l'électricité ne dépende plus de celui du gaz.",
+      "citation_courte": "surtout sortir du système européen du prix de l’énergie",
+      "source_ids": [
+        "l1marchea_zemmour_x_20220928",
+        "reg_prog_zemmour_2027"
+      ],
+      "date": "2022-09-28",
+      "statut": "verifie"
+    },
+    "justification": "Message d'É. Zemmour sur son compte X officiel, 28/09/2022, lu le 2026-12-22 par l'oEmbed officiel de X : « nous devons rétablir notre parc nucléaire et surtout sortir du système européen du prix de l’énergie. Le prix de l’électricité ne doit plus être indexé sur le prix du gaz. » Proposition explicite et mise en avant (« surtout ») → +2. Continuité : programme Reconquête des européennes 2024 (relu le 2026-12-22, id existant pos_th35_reconquete_europeennes_2024) : « en supprimant les règles de concurrence du marché européen de l’électricité qui obligent notamment EDF à vendre un quart de sa production » (vise l'ARENH, pas la fixation du prix : non utilisé comme source de la valeur) ; Breizh-info (18/09/2023) écrit qu'il a appelé sur BFM TV le 17/09/2023 « à sortir du marché européen de l'électricité » (paraphrase du journaliste, non retenu). RÉSERVE : déclaration de 2022, la plus récente trouvée ; ses 5 priorités 2027 (ericzemmour.fr/priorites, relues le 2026-12-22) ne parlent pas d'électricité. Si la phase 4 juge la déclaration trop ancienne, repasser en a_verifier.",
+    "fichier_staging": "marche_a.json"
+  },
+  {
+    "question_id": "energie_marche_europeen",
+    "remplace_existante": true,
+    "position": {
+      "candidat_id": "candidat_raphael_glucksmann",
+      "valeur": 1,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "Fixer une partie de la facture d'électricité sur le coût de production national, nucléaire et renouvelable, plutôt que sur un prix de marché volatil.",
+      "citation_courte": "et non plus sur un prix de marché très volatile et soumis aux aléas géopolitiques",
+      "source_ids": [
+        "pos_canna_placepublique_acte1",
+        "l1marcheb_presse_linkiesta_acte1"
+      ],
+      "date": "2025-06-23",
+      "statut": "verifie"
+    },
+    "justification": "Projet « Acte un » de Place publique (parti de R. Glucksmann, qui en est co-directeur de la publication), présenté le 23 juin 2025, chantier « Réussir la révolution énergétique pour tous », p. 17 du PDF : « Fixer une partie de la facture des ménages, entreprises, industriels et collectivités sur le coût de production de notre électricité nucléaire et renouvelable, et non plus sur un prix de marché très volatile et soumis aux aléas géopolitiques. » Position propre du candidat (son parti, pas le PS). Codage +1 et non +2 : la mesure ne porte que sur « une partie » de la facture et ne propose pas de sortir du marché européen ; même codage que Retailleau (prix indexé sur les coûts, +1) et Villepin (contrats pour différence, +1). Origine « declaration » : projet de parti antérieur au programme 2027 (GUIDE_CODAGE §1.4). Le livret 2027 « Révolution écologique » (9/11/2026, relu le 2026-12-22, p. 15) ne reprend pas cette mesure mais ne la contredit pas : il promet un moratoire sur les taxes sur l'électricité et que son prix « n'augmente pas plus vite que l'inflation », sans parler du marché. Si la phase 4 juge que le silence du livret 2027 vaut abandon, repasser en a_verifier.",
+    "fichier_staging": "marche_b.json"
+  },
+  {
+    "question_id": "energie_marche_europeen",
+    "remplace_existante": true,
+    "position": {
+      "candidat_id": "candidat_delphine_batho",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "l1marcheb_an_ce_souverainete_batho_2023",
+        "reg_prog_batho_2027"
+      ],
+      "statut": "a_verifier"
+    },
+    "justification": "Piste seulement. Audition du 9 février 2023 devant la commission d'enquête de l'Assemblée sur la souveraineté énergétique (compte rendu n° 42) : D. Batho dénonce « les règles absurdes du marché européen de l'électricité » (prix fixé par le dernier moyen appelé) et regrette que l'Europe n'ait « toujours pas suspendu les règles du marché européen de l'électricité ». Elle critique le marché et demande une suspension décidée à l'échelle européenne, mais ne propose pas explicitement que la France fixe ses prix hors du marché européen ; la déclaration date de 2023. Ses 4 priorités 2027 (delphinebatho.fr/priorites, dont « La sécurité climatique et la paix ») et la première page des actualités (23/11-17/12/2026) ne parlent ni du prix de l'électricité ni du marché. Un article LCP du 13/12/2023 lui prête la phrase « On reste fondamentalement dans une logique d'amendement du marché européen de l'électricité », mais le compte rendu écrit de cette audition (commission des affaires économiques, n° 27) ne contient pas les débats : non retenu (presse seule).",
+    "fichier_staging": "marche_b.json"
+  },
+  {
+    "question_id": "energie_marche_europeen",
+    "remplace_existante": true,
+    "position": {
+      "candidat_id": "candidat_natacha_polony",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "l1marcheb_polony_cp_20261027",
+        "l1marcheb_polony_meeting_20261212",
+        "reg_prog_polony_2027"
+      ],
+      "statut": "a_verifier"
+    },
+    "justification": "Piste forte mais formulation indirecte. Communiqué du 27/10/2026 « Électricité : libérons EDF du dogme européen de la concurrence ! » (électricité « pas un marché comme les autres », « électricité à prix stable et bas », « pas les artifices d'un marché organisé pour la concurrence ») et discours du 12/12/2026 (« Je rendrai à EDF sa vocation de grand service public national monopolistique »). Ces textes s'opposent à la concurrence européenne et veulent un monopole public national, mais aucun ne dit explicitement que la France fixera ses prix hors du marché européen : en coder une valeur serait une déduction. Le livre thématique « Énergie » du projet est « en rédaction » (npolony.fr/projet). Un site de suivi (résultat de recherche) attribue à son livre « La France, corps et âme » (Plon, 2026) une référence à l'Espagne et au Portugal « qui ont quitté ce système » : non lu, non retenu.",
+    "fichier_staging": "marche_b.json"
+  },
+  {
+    "question_id": "energie_nouveaux_reacteurs",
+    "remplace_existante": false,
+    "position": {
+      "candidat_id": "parti_place_publique",
+      "valeur": 1,
+      "via_parti": false,
+      "origine": "declaration",
+      "proposition_anonymisee": "Conforter le nucléaire en assurant la sûreté des centrales existantes et la construction à temps de nouveaux réacteurs.",
+      "source_ids": [
+        "pos_canna_placepublique_acte1",
+        "pos_canna_presse_publicsenat_acte1"
+      ],
+      "date": "2025-06-23",
+      "statut": "verifie",
+      "citation_courte": "en assurant la sûreté des centrales existantes et la construction à temps de nouvelles unités"
+    },
+    "justification": "Projet « Acte un — Notre vision pour la France » de Place publique (PDF de 88 pages, relu le 2026-12-22 ; ours p. 4 du PDF : « Co-directrice et co-directeur de la publication : Aurore Lalucq et Raphaël Glucksmann ») ; présenté le 23 juin 2025 (date lue dans pos_canna_presse_publicsenat_acte1). Projet daté du parti, antérieur au programme 2027 : origine « declaration » (GUIDE_CODAGE §1.4). Chantier 6 « Réussir la révolution énergétique pour tous », p. 17 du PDF : « Conforter le rôle du nucléaire, énergie pilotable et décarbonée, en assurant la sûreté des centrales existantes et la construction à temps de nouvelles unités. » Soutien explicite à la construction de nouvelles unités. Codage +1 et non +2 : la mesure n'est pas mise en avant (le chantier ouvre sur les renouvelables), aucun nombre de réacteurs, et le programme 2027 du co-président (livret du 9/11/2026, pos_enr_glucksmann_souverainete) ne parle que de « pérennisation » et de prolonger les réacteurs existants ; le Cahier de Noël de la campagne (l1pp_glucks_cahier_noel, décembre 2026) indique en mots croisés « le calendrier des nouveaux […] sera fixé après expertise » (soutien conditionnel, cohérent avec +1). NB : la note de la source pos_canna_placepublique_acte1 ne décrit que le passage cannabis ; l'intégrateur doit y ajouter ce passage (même URL que l1marcheb_pp_acte1, doublon à fusionner).",
+    "fichier_staging": "place_publique.json"
+  },
+  {
+    "question_id": "energie_nouveaux_reacteurs",
+    "remplace_existante": true,
+    "position": {
+      "candidat_id": "candidat_raphael_glucksmann",
+      "valeur": 1,
+      "via_parti": false,
+      "origine": "declaration",
+      "proposition_anonymisee": "Conforter le nucléaire en assurant la sûreté des centrales existantes et la construction à temps de nouveaux réacteurs.",
+      "source_ids": [
+        "pos_canna_placepublique_acte1",
+        "pos_canna_presse_publicsenat_acte1",
+        "pos_enr_glucksmann_souverainete"
+      ],
+      "date": "2025-06-23",
+      "statut": "verifie",
+      "citation_courte": "en assurant la sûreté des centrales existantes et la construction à temps de nouvelles unités"
+    },
+    "justification": "Remplace l'actuelle position a_verifier. Même source et même passage que pour parti_place_publique (Acte un, p. 17 du PDF), document dont R. Glucksmann est co-directeur de la publication et qu'il a présenté lui-même le 23 juin 2025 : position propre du candidat (via_parti false), comme pour le cannabis (pos_canna_placepublique_acte1) et le marché européen (staging/marche_b.json). Son livret 2027 (pos_enr_glucksmann_souverainete, relu le 2026-12-22) ne contredit pas : « pérennisation de l'énergie nucléaire », prolongation des réacteurs existants. Le Cahier de Noël (l1pp_glucks_cahier_noel) : « Le nucléaire, on le garde : le calendrier des nouveaux […] sera fixé après expertise » ; la presse (LCP, linfodurable, 25/08/2026, lus le 2026-12-22) rapporte en style indirect qu'il estime qu'il faut de nouveaux EPR mais que la question « reste à discuter » avec Y. Jadot : soutien conditionnel → +1 (pas +2). Texte identique à celui du parti.",
+    "fichier_staging": "place_publique.json"
+  },
+  {
+    "question_id": "energie_eolien_terrestre",
+    "remplace_existante": false,
+    "position": {
+      "candidat_id": "parti_place_publique",
+      "valeur": 1,
+      "via_parti": false,
+      "origine": "declaration",
+      "proposition_anonymisee": "Lancer un plan d'investissement pluriannuel dans toutes les énergies renouvelables, avec des plans régionaux mobilisant notamment le vent et le soleil.",
+      "source_ids": [
+        "pos_canna_placepublique_acte1",
+        "pos_canna_presse_publicsenat_acte1"
+      ],
+      "date": "2025-06-23",
+      "statut": "verifie",
+      "citation_courte": "richesses naturelles du territoire : soleil, vent, rivière, chaleur du sous-sol"
+    },
+    "justification": "Projet « Acte un — Notre vision pour la France » de Place publique (PDF de 88 pages, relu le 2026-12-22 ; ours p. 4 du PDF : « Co-directrice et co-directeur de la publication : Aurore Lalucq et Raphaël Glucksmann ») ; présenté le 23 juin 2025 (date lue dans pos_canna_presse_publicsenat_acte1). Projet daté du parti, antérieur au programme 2027 : origine « declaration » (GUIDE_CODAGE §1.4). Chantier 6, p. 17 du PDF : « Lancer un grand plan d'investissement pluriannuel dans toutes les énergies renouvelables. Élaborer des plans d'investissement à l'échelle régionale basés sur les besoins et richesses naturelles du territoire : soleil, vent, rivière, chaleur du sous-sol, récupération de chaleur, bioénergies, énergies hydrauliques et marines. » Le vent est cité parmi les ressources des plans régionaux (les énergies marines sont citées à part) et le plan porte sur « toutes les énergies renouvelables » : soutien explicite à la poursuite de l'éolien, sans que le mot « éolien terrestre » figure. Codage +1 (et non +2) : pas d'objectif propre à l'éolien terrestre ; c'est le cas limite de ce lot, à relire en phase 4 (repli possible : a_verifier). Le livret 2027 du co-président (« au moins doubler, d'ici 2035 […] les capacités installées de production d'énergie renouvelable », pos_enr_glucksmann_souverainete) ne cite pas l'éolien mais va dans le même sens. NB : la note de la source pos_canna_placepublique_acte1 ne décrit que le passage cannabis ; l'intégrateur doit y ajouter ce passage (même URL que l1marcheb_pp_acte1, doublon à fusionner).",
+    "fichier_staging": "place_publique.json"
+  },
+  {
+    "question_id": "energie_eolien_terrestre",
+    "remplace_existante": true,
+    "position": {
+      "candidat_id": "candidat_raphael_glucksmann",
+      "valeur": 1,
+      "via_parti": false,
+      "origine": "declaration",
+      "proposition_anonymisee": "Lancer un plan d'investissement pluriannuel dans toutes les énergies renouvelables, avec des plans régionaux mobilisant notamment le vent et le soleil.",
+      "source_ids": [
+        "pos_canna_placepublique_acte1",
+        "pos_canna_presse_publicsenat_acte1",
+        "pos_enr_glucksmann_souverainete"
+      ],
+      "date": "2025-06-23",
+      "statut": "verifie",
+      "citation_courte": "richesses naturelles du territoire : soleil, vent, rivière, chaleur du sous-sol"
+    },
+    "justification": "Remplace l'actuelle position a_verifier. Même passage de l'Acte un (co-dirigé et présenté par R. Glucksmann) que pour parti_place_publique ; texte identique. Chantier 6, p. 17 du PDF : « Lancer un grand plan d'investissement pluriannuel dans toutes les énergies renouvelables. Élaborer des plans d'investissement à l'échelle régionale basés sur les besoins et richesses naturelles du territoire : soleil, vent, rivière, chaleur du sous-sol, récupération de chaleur, bioénergies, énergies hydrauliques et marines. » Le vent est cité parmi les ressources des plans régionaux (les énergies marines sont citées à part) et le plan porte sur « toutes les énergies renouvelables » : soutien explicite à la poursuite de l'éolien, sans que le mot « éolien terrestre » figure. Codage +1 (et non +2) : pas d'objectif propre à l'éolien terrestre ; c'est le cas limite de ce lot, à relire en phase 4 (repli possible : a_verifier). Le livret 2027 du co-président (« au moins doubler, d'ici 2035 […] les capacités installées de production d'énergie renouvelable », pos_enr_glucksmann_souverainete) ne cite pas l'éolien mais va dans le même sens. Le premier déplacement de campagne du candidat (25/08/2026) a eu lieu dans un parc éolien de Charente-Maritime, mais la presse lue (LCP, linfodurable) ne rapporte aucune citation de lui sur l'éolien : non utilisé.",
+    "fichier_staging": "place_publique.json"
+  },
+  {
+    "question_id": "energie_marche_europeen",
+    "remplace_existante": false,
+    "position": {
+      "candidat_id": "parti_place_publique",
+      "valeur": 1,
+      "via_parti": false,
+      "origine": "declaration",
+      "proposition_anonymisee": "Fixer une partie de la facture d'électricité sur le coût de production national, nucléaire et renouvelable, plutôt que sur un prix de marché volatil.",
+      "source_ids": [
+        "pos_canna_placepublique_acte1",
+        "pos_canna_presse_publicsenat_acte1"
+      ],
+      "date": "2025-06-23",
+      "statut": "verifie",
+      "citation_courte": "et non plus sur un prix de marché très volatile et soumis aux aléas géopolitiques"
+    },
+    "justification": "Projet « Acte un — Notre vision pour la France » de Place publique (PDF de 88 pages, relu le 2026-12-22 ; ours p. 4 du PDF : « Co-directrice et co-directeur de la publication : Aurore Lalucq et Raphaël Glucksmann ») ; présenté le 23 juin 2025 (date lue dans pos_canna_presse_publicsenat_acte1). Projet daté du parti, antérieur au programme 2027 : origine « declaration » (GUIDE_CODAGE §1.4). Chantier 6, p. 17 du PDF : « Fixer une partie de la facture des ménages, entreprises, industriels et collectivités sur le coût de production de notre électricité nucléaire et renouvelable, et non plus sur un prix de marché très volatile et soumis aux aléas géopolitiques. » +1 et non +2 : « une partie » de la facture seulement, pas de sortie du marché européen ; même codage que les contrats pour différence (Retailleau, Villepin). Texte et valeur identiques à la position de R. Glucksmann proposée par staging/marche_b.json (même source : l1marcheb_pp_acte1, doublon d'URL de pos_canna_placepublique_acte1 ; garder un seul id à l'intégration). La position de R. Glucksmann sur cette question est laissée à marche_b (non dupliquée ici). NB : la note de la source pos_canna_placepublique_acte1 ne décrit que le passage cannabis ; l'intégrateur doit y ajouter ce passage (même URL que l1marcheb_pp_acte1, doublon à fusionner).",
+    "fichier_staging": "place_publique.json"
+  },
+  {
+    "question_id": "energie_taxe_carbone",
+    "remplace_existante": false,
+    "position": {
+      "candidat_id": "parti_place_publique",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "pos_canna_placepublique_acte1",
+        "l1pp_glucks_200_milliards"
+      ],
+      "statut": "non_positionne"
+    },
+    "justification": "Rien sur la composante carbone des taxes sur les carburants et combustibles. Acte un, p. 85 du PDF : « Renforcer la fiscalité écologique, avec la suppression des niches polluantes et des exemptions injustifiables » (porte sur les niches, pas sur le taux de la taxe carbone) ; p. 17 : « Annuler la hausse de taxe sur l'électricité imposée en 2024 ». Livret 2027 du co-président (l1pp_glucks_200_milliards) : fin des exonérations sur le kérosène des vols intérieurs, hausse de la taxe sur les billets d'avion, ciblage des jets privés et yachts ; rien sur la taxe carbone des ménages. Coder une valeur serait une déduction.",
+    "fichier_staging": "place_publique.json"
+  },
+  {
+    "question_id": "energie_thermique_2035",
+    "remplace_existante": false,
+    "position": {
+      "candidat_id": "parti_place_publique",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "pos_canna_placepublique_acte1"
+      ],
+      "statut": "non_positionne"
+    },
+    "justification": "Promesse : rien sur l'objectif 2035. Acte un, chantier 5 (p. 16 du PDF) : soutien à « la petite voiture électrique », leasing social, « objectif de flottes 100 % électriques pour les grandes entreprises et collectivités », sans mention de la fin de vente des voitures thermiques en 2035. Le livret 2027 du co-président non plus (constat du 17/12 confirmé : pas de nouveau livret au 2026-12-22). La position de vote est donnée à part (entrée suivante).",
+    "fichier_staging": "place_publique.json"
+  },
+  {
+    "question_id": "energie_thermique_2035",
+    "remplace_existante": false,
+    "position": {
+      "candidat_id": "parti_place_publique",
+      "valeur": -1,
+      "via_parti": false,
+      "origine": "vote",
+      "proposition_anonymisee": "A voté contre le rejet de la révision du règlement, puis pour le texte qui ramène l'objectif 2035 de 100 % à 95 % de baisse des émissions des voitures neuves (décembre 2026).",
+      "source_ids": [
+        "pos_th35_pe_votes_20261215",
+        "ene_pe_position_co2_voitures_2026"
+      ],
+      "date": "2026-12-15",
+      "statut": "verifie"
+    },
+    "justification": "Vote réel (origine vote) : décompte déjà fait dans la note de pos_th35_pe_votes_20261215 (données ouvertes du Parlement européen, séance du 15/12/2026) : « Place publique 3 contre, dont Raphaël Glucksmann » sur la proposition de rejet (vote n° 202336) et « Place publique 3 pour, dont Raphaël Glucksmann » sur le texte à 95 % (vote n° 201984). Les 3 eurodéputés de Place publique (Glucksmann, Lalucq, Pellerin-Carlin selon l1pp_pp_nos_elus) ont voté de façon unanime. Même règle de codage que pour le PS et R. Glucksmann (-1) ; texte identique à celui de ces deux entités. Non revérifié sur le relevé nominal officiel (PV-10-2026-12-15-RCV, page anti-robot, voir docs/a_telecharger/positions_energie_thermique_2035.md).",
+    "fichier_staging": "place_publique.json"
+  },
+  {
+    "question_id": "finances_deficit_3pct",
+    "remplace_existante": false,
+    "position": {
+      "candidat_id": "parti_place_publique",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "pos_canna_placepublique_acte1",
+        "l1pp_glucks_200_milliards",
+        "l1pp_glucks_cahier_noel"
+      ],
+      "statut": "a_verifier"
+    },
+    "justification": "Piste sans objectif chiffré. Acte un, p. 85 du PDF : « Assainir durablement les finances publiques par une trajectoire crédible de désendettement » et « garantir l'équilibre durable des comptes publics ». Livret 2027 du co-président (l1pp_glucks_200_milliards) : « la stabilisation de la dette à l'horizon 2032 ». Cahier de Noël : « La dette, on ne la creusera pas et on ne fera pas ardoise magique. » Aucun des textes ne cite le seuil de 3 % ni une échéance de déficit : en déduire une valeur serait une invention. À vérifier quand le livret « finances » ou un chiffrage sera publié.",
+    "fichier_staging": "place_publique.json"
+  },
+  {
+    "question_id": "finances_deficit_3pct",
+    "remplace_existante": true,
+    "position": {
+      "candidat_id": "candidat_raphael_glucksmann",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "l1pp_glucks_200_milliards",
+        "l1pp_glucks_cahier_noel",
+        "pos_canna_placepublique_acte1"
+      ],
+      "statut": "a_verifier"
+    },
+    "justification": "Remplace l'actuelle position non_positionne (sans source) par une piste : même constat que pour parti_place_publique (stabilisation de la dette « à l'horizon 2032 », « La dette, on ne la creusera pas », « trajectoire crédible de désendettement ») ; aucun objectif de déficit ni mention des 3 %. Recherches web du 2026-12-22 (interviews, débat Medef d'août 2026) sans déclaration chiffrée trouvée.",
+    "fichier_staging": "place_publique.json"
+  },
+  {
+    "question_id": "finances_depense_publique",
+    "remplace_existante": false,
+    "position": {
+      "candidat_id": "parti_place_publique",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "pos_canna_placepublique_acte1"
+      ],
+      "statut": "a_verifier"
+    },
+    "justification": "Formulation ambiguë. Acte un, p. 85 du PDF : « Nous assumons pleinement un réinvestissement stratégique de la puissance publique » ; « Améliorer l'efficacité de la dépense publique partout […] Il ne s'agit pas pour nous de faire toujours plus, mais de faire mieux » ; « Des investissements aujourd'hui qui permettront à terme une baisse durable des dépenses de l'État » ; « Libérer des marges de manœuvre en supprimant les dépenses inefficaces ». Le texte refuse à la fois l'augmentation indéfinie et ne propose pas de baisser le niveau global de la dépense en part du PIB : ni pour ni contre explicite. Livret 2027 : 200 Md€ d'investissement public sur le quinquennat, sans objectif de dépense totale.",
+    "fichier_staging": "place_publique.json"
+  },
+  {
+    "question_id": "finances_depense_publique",
+    "remplace_existante": true,
+    "position": {
+      "candidat_id": "candidat_raphael_glucksmann",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_glucksmann_2027",
+        "l1pp_glucks_200_milliards",
+        "pos_canna_placepublique_acte1"
+      ],
+      "statut": "a_verifier"
+    },
+    "justification": "Reste a_verifier ; ajoute les pistes lues le 2026-12-22 : livret 2027 (200 Md€ d'argent public sur le quinquennat, « nous financerons chacun de nos engagements ») et Acte un p. 85 (« réinvestissement stratégique de la puissance publique », mais « faire mieux » plutôt que « faire toujours plus » et « baisse durable des dépenses de l'État » à terme). Pas de position explicite sur le niveau global de la dépense en part du PIB.",
+    "fichier_staging": "place_publique.json"
+  },
+  {
+    "question_id": "finances_effectifs_fp",
+    "remplace_existante": false,
+    "position": {
+      "candidat_id": "parti_place_publique",
+      "valeur": -1,
+      "via_parti": false,
+      "origine": "declaration",
+      "proposition_anonymisee": "Recruter des agents publics là où les besoins sont criants, notamment dans la justice et l'administration pénitentiaire, et revaloriser leurs salaires.",
+      "source_ids": [
+        "pos_canna_placepublique_acte1",
+        "pos_canna_presse_publicsenat_acte1"
+      ],
+      "date": "2025-06-23",
+      "statut": "verifie",
+      "citation_courte": "Revaloriser les salaires des agents, recruter là où les besoins sont criants"
+    },
+    "justification": "Projet « Acte un — Notre vision pour la France » de Place publique (PDF de 88 pages, relu le 2026-12-22 ; ours p. 4 du PDF : « Co-directrice et co-directeur de la publication : Aurore Lalucq et Raphaël Glucksmann ») ; présenté le 23 juin 2025 (date lue dans pos_canna_presse_publicsenat_acte1). Projet daté du parti, antérieur au programme 2027 : origine « declaration » (GUIDE_CODAGE §1.4). Chantier « Sauver nos services publics », p. 48 du PDF : « Nos services publics sont trop souvent traités comme une charge à réduire ou à externaliser » ; « Revaloriser les salaires des agents, recruter là où les besoins sont criants et renforcer l'attractivité de la fonction publique ». Chantier 30, p. 61 : « Augmenter les effectifs des services judiciaires et pénitentiaires et les revaloriser. » Opposition à la réduction des effectifs (recrutements ciblés), mais sans plan général de création de postes : -1 et non -2 (le PS, qui propose un rattrapage général des postes manquants, est à -2). NB : la note de la source pos_canna_placepublique_acte1 ne décrit que le passage cannabis ; l'intégrateur doit y ajouter ce passage (même URL que l1marcheb_pp_acte1, doublon à fusionner).",
+    "fichier_staging": "place_publique.json"
+  },
+  {
+    "question_id": "finances_effectifs_fp",
+    "remplace_existante": true,
+    "position": {
+      "candidat_id": "candidat_raphael_glucksmann",
+      "valeur": -1,
+      "via_parti": false,
+      "origine": "declaration",
+      "proposition_anonymisee": "Recruter des agents publics là où les besoins sont criants, notamment dans la justice et l'administration pénitentiaire, et revaloriser leurs salaires.",
+      "source_ids": [
+        "pos_canna_placepublique_acte1",
+        "pos_canna_presse_publicsenat_acte1"
+      ],
+      "date": "2025-06-23",
+      "statut": "verifie",
+      "citation_courte": "Revaloriser les salaires des agents, recruter là où les besoins sont criants"
+    },
+    "justification": "Remplace l'actuelle position non_positionne. Acte un, co-dirigé et présenté par R. Glucksmann le 23/06/2025 (position propre, comme pour le cannabis) ; texte identique au parti. Chantier « Sauver nos services publics », p. 48 du PDF : « Nos services publics sont trop souvent traités comme une charge à réduire ou à externaliser » ; « Revaloriser les salaires des agents, recruter là où les besoins sont criants et renforcer l'attractivité de la fonction publique ». Chantier 30, p. 61 : « Augmenter les effectifs des services judiciaires et pénitentiaires et les revaloriser. » Opposition à la réduction des effectifs (recrutements ciblés), mais sans plan général de création de postes : -1 et non -2 (le PS, qui propose un rattrapage général des postes manquants, est à -2). Sa lettre de candidature (25/08/2026, site du parti) : « Nous redonnerons à l'école, à l'hôpital, aux services publics les moyens de tenir leur promesse » (cohérent, non chiffré).",
+    "fichier_staging": "place_publique.json"
+  },
+  {
+    "question_id": "finances_impot_hauts_patrimoines",
+    "remplace_existante": false,
+    "position": {
+      "candidat_id": "parti_place_publique",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "pos_canna_placepublique_acte1",
+        "l1pp_glucks_200_milliards",
+        "l1pp_glucks_cahier_noel"
+      ],
+      "statut": "a_verifier"
+    },
+    "justification": "Piste. Acte un, p. 85 du PDF : « Effort fiscal nouveau, ciblé sur les très hauts patrimoines et les grands groupes, pour contrer leur optimisation fiscale » et « faire contribuer les ultra-riches à la solidarité nationale » : pas d'impôt minimum explicite. Programme 2027 du co-président (l1pp_glucks_200_milliards, l1pp_glucks_cahier_noel) : « contribution exceptionnelle » sur les patrimoines de plus de 100 millions d'euros, « une seule année » : prélèvement ponctuel, pas un impôt minimum annuel ; il ne rejette pas pour autant l'impôt minimum. Le soutien de R. Glucksmann à la « taxe Zucman » en 2025 n'est connu que par un résumé de recherche (Politis, juin 2025 : l'article ouvert le 2026-12-22 ne contient pas cette citation) et un article d'Il Foglio (25/11/2026, non ouvert) qui dit qu'il est passé de la taxe Zucman à la contribution ponctuelle : à vérifier sur une déclaration datée.",
+    "fichier_staging": "place_publique.json"
+  },
+  {
+    "question_id": "finances_impot_hauts_patrimoines",
+    "remplace_existante": true,
+    "position": {
+      "candidat_id": "candidat_raphael_glucksmann",
+      "valeur": null,
+      "via_parti": false,
+      "origine": "programme",
+      "source_ids": [
+        "pos_ihp_glucksmann_livret_revolution_ecologique",
+        "l1pp_glucks_200_milliards",
+        "l1pp_glucks_cahier_noel",
+        "pos_canna_placepublique_acte1"
+      ],
+      "statut": "a_verifier"
+    },
+    "justification": "Reste a_verifier ; ajoute les sources lues le 2026-12-22 (page « 200 milliards » du livret, Cahier de Noël : contribution exceptionnelle sur les patrimoines de plus de 100 M€, une seule année ; Acte un p. 85 : « Effort fiscal nouveau, ciblé sur les très hauts patrimoines »). Pistes non confirmées : soutien à la taxe Zucman en 2025 puis passage à une contribution ponctuelle (Il Foglio, 25/11/2026, non ouvert). Origine « programme » conservée comme dans la position actuelle.",
+    "fichier_staging": "place_publique.json"
+  },
+  {
+    "question_id": "finances_impots_production",
+    "remplace_existante": false,
+    "position": {
+      "candidat_id": "parti_place_publique",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "pos_canna_placepublique_acte1"
+      ],
+      "statut": "non_positionne"
+    },
+    "justification": "Rien sur la CVAE, la CFE, la C3S ou les impôts de production en général. Acte un, p. 85 du PDF : « Suppression des avantages fiscaux inefficaces ou injustifiés, notamment ceux qui profitent aux grandes entreprises » (niches, pas impôts de production) ; p. 17 et suivantes : aides à l'industrie sans mention de ces impôts. Livret 2027 du co-président : rien.",
+    "fichier_staging": "place_publique.json"
+  },
+  {
+    "question_id": "justice_alternatives_incarceration",
+    "remplace_existante": false,
+    "position": {
+      "candidat_id": "parti_place_publique",
+      "valeur": 1,
+      "via_parti": false,
+      "origine": "declaration",
+      "proposition_anonymisee": "Déployer massivement les travaux d'intérêt général et la justice restaurative, et traiter localement les petits délits par la médiation et des sanctions pédagogiques.",
+      "source_ids": [
+        "pos_canna_placepublique_acte1",
+        "pos_canna_presse_publicsenat_acte1"
+      ],
+      "date": "2025-06-23",
+      "statut": "verifie",
+      "citation_courte": "Déployer massivement la justice restaurative et les travaux d’intérêt général (TIG)"
+    },
+    "justification": "Projet « Acte un — Notre vision pour la France » de Place publique (PDF de 88 pages, relu le 2026-12-22 ; ours p. 4 du PDF : « Co-directrice et co-directeur de la publication : Aurore Lalucq et Raphaël Glucksmann ») ; présenté le 23 juin 2025 (date lue dans pos_canna_presse_publicsenat_acte1). Projet daté du parti, antérieur au programme 2027 : origine « declaration » (GUIDE_CODAGE §1.4). Chantier 30 « Rendre la justice plus proche des citoyens et plus efficace », p. 61 du PDF : « délits mineurs et infractions du quotidien doivent pouvoir être traités localement grâce à la médiation, aux travaux d'intérêt général et aux sanctions pédagogiques » ; « Déployer massivement la justice restaurative et les travaux d'intérêt général (TIG), leviers de réparation et de réinsertion » ; « Lutter contre la surpopulation carcérale en adaptant les peines aux profils des détenus ». Soutien explicite aux peines alternatives ; +1 et non +2 : le texte ne dit pas explicitement qu'elles doivent remplacer la prison pour les courtes peines ni ne parle du bracelet électronique. NB : la note de la source pos_canna_placepublique_acte1 ne décrit que le passage cannabis ; l'intégrateur doit y ajouter ce passage (même URL que l1marcheb_pp_acte1, doublon à fusionner).",
+    "fichier_staging": "place_publique.json"
+  },
+  {
+    "question_id": "justice_alternatives_incarceration",
+    "remplace_existante": true,
+    "position": {
+      "candidat_id": "candidat_raphael_glucksmann",
+      "valeur": 1,
+      "via_parti": false,
+      "origine": "declaration",
+      "proposition_anonymisee": "Déployer massivement les travaux d'intérêt général et la justice restaurative, et traiter localement les petits délits par la médiation et des sanctions pédagogiques.",
+      "source_ids": [
+        "pos_canna_placepublique_acte1",
+        "pos_canna_presse_publicsenat_acte1"
+      ],
+      "date": "2025-06-23",
+      "statut": "verifie",
+      "citation_courte": "Déployer massivement la justice restaurative et les travaux d’intérêt général (TIG)"
+    },
+    "justification": "Remplace l'actuelle position non_positionne. Acte un, co-dirigé et présenté par R. Glucksmann (position propre, comme pour le cannabis) ; texte identique au parti. Chantier 30 « Rendre la justice plus proche des citoyens et plus efficace », p. 61 du PDF : « délits mineurs et infractions du quotidien doivent pouvoir être traités localement grâce à la médiation, aux travaux d'intérêt général et aux sanctions pédagogiques » ; « Déployer massivement la justice restaurative et les travaux d'intérêt général (TIG), leviers de réparation et de réinsertion » ; « Lutter contre la surpopulation carcérale en adaptant les peines aux profils des détenus ». Soutien explicite aux peines alternatives ; +1 et non +2 : le texte ne dit pas explicitement qu'elles doivent remplacer la prison pour les courtes peines ni ne parle du bracelet électronique.",
+    "fichier_staging": "place_publique.json"
+  },
+  {
+    "question_id": "justice_cannabis",
+    "remplace_existante": false,
+    "position": {
+      "candidat_id": "parti_place_publique",
+      "valeur": 0,
+      "via_parti": false,
+      "origine": "declaration",
+      "proposition_anonymisee": "Organiser une convention citoyenne sur la politique en matière de drogues, notamment sur la question de la légalisation du cannabis.",
+      "source_ids": [
+        "pos_canna_placepublique_acte1",
+        "pos_canna_presse_publicsenat_acte1"
+      ],
+      "date": "2025-06-23",
+      "statut": "verifie",
+      "citation_courte": "Organiser une convention citoyenne sur la politique vis-à-vis des drogues"
+    },
+    "justification": "Projet « Acte un — Notre vision pour la France » de Place publique (PDF de 88 pages, relu le 2026-12-22 ; ours p. 4 du PDF : « Co-directrice et co-directeur de la publication : Aurore Lalucq et Raphaël Glucksmann ») ; présenté le 23 juin 2025 (date lue dans pos_canna_presse_publicsenat_acte1). Projet daté du parti, antérieur au programme 2027 : origine « declaration » (GUIDE_CODAGE §1.4). Chantier 29, p. 60 du PDF : « Organiser une convention citoyenne sur la politique vis-à-vis des drogues, notamment la question de la légalisation du cannabis. » Même source, même codage (0 : renvoi explicite à une convention citoyenne) et texte identique à la position actuelle de R. Glucksmann.",
+    "fichier_staging": "place_publique.json"
+  },
+  {
+    "question_id": "justice_mineurs",
+    "remplace_existante": false,
+    "position": {
+      "candidat_id": "parti_place_publique",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "pos_canna_placepublique_acte1"
+      ],
+      "statut": "non_positionne"
+    },
+    "justification": "Rien sur l'atténuation de peine des mineurs. Acte un, chantier 29 (p. 60 du PDF) : prévention (« Agir tôt, surtout auprès des plus jeunes »), programme d'intervention rapide ; le mot « mineurs » n'apparaît que pour la protection en ligne et les « délits mineurs ». Les deux députés du parti sont apparentés au groupe socialiste : l'intervention de l'orateur de ce groupe (pos_jmin_cion_soc_saulignac) vaut pour le PS, pas pour Place publique.",
+    "fichier_staging": "place_publique.json"
+  },
+  {
+    "question_id": "justice_peines_planchers",
+    "remplace_existante": false,
+    "position": {
+      "candidat_id": "parti_place_publique",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "pos_canna_placepublique_acte1"
+      ],
+      "statut": "a_verifier"
+    },
+    "justification": "Piste indirecte. Acte un, chantier « Vivre en sécurité dans le respect de la justice et du droit », p. 59 du PDF : les réponses « doivent aller plus loin que des postures martiales inefficaces » ; « l'adaptation des réponses pénales » ; p. 61 : « adaptant les peines aux profils des détenus ». Logique d'individualisation, mais aucune mention des peines minimales : coder -1 serait une déduction.",
+    "fichier_staging": "place_publique.json"
+  },
+  {
+    "question_id": "justice_peines_planchers",
+    "remplace_existante": true,
+    "position": {
+      "candidat_id": "candidat_raphael_glucksmann",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "pos_canna_placepublique_acte1"
+      ],
+      "statut": "a_verifier"
+    },
+    "justification": "Remplace l'actuelle position non_positionne (sans source) par la même piste que parti_place_publique (Acte un, p. 59 et 61 du PDF : « postures martiales inefficaces », « adaptation des réponses pénales »). Recherche web du 2026-12-22 : aucune déclaration de R. Glucksmann sur les peines planchers trouvée.",
+    "fichier_staging": "place_publique.json"
+  },
+  {
+    "question_id": "justice_places_prison",
+    "remplace_existante": false,
+    "position": {
+      "candidat_id": "parti_place_publique",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "pos_canna_placepublique_acte1"
+      ],
+      "statut": "a_verifier"
+    },
+    "justification": "Piste. Acte un, p. 61 du PDF : « Lutter contre la surpopulation carcérale en adaptant les peines aux profils des détenus, en investissant dans des prisons rénovées et dignes et dans le renforcement des parcours individualisés de réinsertion. » Le texte veut réduire la surpopulation surtout par l'adaptation des peines et investir dans des prisons « rénovées », sans dire s'il faut ou non augmenter le nombre de places : ni +1 ni -1 explicite.",
+    "fichier_staging": "place_publique.json"
+  },
+  {
+    "question_id": "justice_places_prison",
+    "remplace_existante": true,
+    "position": {
+      "candidat_id": "candidat_raphael_glucksmann",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "pos_canna_placepublique_acte1"
+      ],
+      "statut": "a_verifier"
+    },
+    "justification": "Remplace l'actuelle position non_positionne (sans source) par la même piste que parti_place_publique (Acte un, p. 61 du PDF). Cahier de Noël (décembre 2026) : réplique sur l'insécurité centrée sur les policiers et le narcotrafic, rien sur les prisons. Aucune déclaration trouvée sur le nombre de places.",
+    "fichier_staging": "place_publique.json"
+  },
+  {
+    "question_id": "justice_videosurveillance_algo",
+    "remplace_existante": false,
+    "position": {
+      "candidat_id": "parti_place_publique",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "pos_canna_placepublique_acte1"
+      ],
+      "statut": "non_positionne"
+    },
+    "justification": "Rien sur la vidéosurveillance algorithmique ou la reconnaissance faciale dans l'Acte un (recherche plein texte : « surveill », « caméra », « biométr », « faciale » : aucun résultat pertinent), ni dans le livret 2027 du co-président, ni sur les pages « Le projet » et « Les combats » du site du parti (lues le 2026-12-22). Recherche web : rien.",
+    "fichier_staging": "place_publique.json"
+  },
+  {
+    "question_id": "energie_taxe_carbone",
+    "remplace_existante": true,
+    "position": {
+      "candidat_id": "parti_ps",
+      "valeur": 1,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Construire une fiscalité du carbone progressive, compensée par une baisse des impôts des classes populaires et dont les ménages modestes et moyens seraient exclus.",
+      "citation_courte": "Construire une fiscalité écologique et du carbone, compensée par une baisse des impôts",
+      "source_ids": [
+        "l1taxea_ps_projet_refaire_societe",
+        "pos_canna_ps_projet_securites"
+      ],
+      "date": "2026-06-30",
+      "statut": "verifie"
+    },
+    "justification": "Projet socialiste adopté par les militants (le projet du parti, publié sur projet-socialiste.fr), relu le 2026-12-22. Page « Refaire société », propositions fiscales : « Construire une fiscalité écologique et du carbone, compensée par une baisse des impôts touchant les classes populaires. » Page « Être en sécurité(s) » (source existante pos_canna_ps_projet_securites, relue le 2026-12-22), partie sur le fonds de sécurité climatique : « Assurer un financement pérenne et équitable du fonds de sécurité climatique par une fiscalité carbone progressive sur les logements, les véhicules et les entreprises, qui exclut de facto de l’assiette les ménages pauvres et les classes moyennes. » Codage +1 et non +2 : le parti veut construire une fiscalité du carbone, mais sous condition (compensation, assiette progressive qui exclut les ménages modestes et moyens) ; il ne propose ni de reprendre la trajectoire de la composante carbone actuelle ni de montant. Date : présentation publique du projet le 30 juin 2026 (voir la note de la source, année déduite des jours de la semaine). À noter (position plus ancienne, sur un autre plan) : le 7 avril 2026, en pleine flambée des prix, le député socialiste Thierry Sother a cité parmi les propositions socialistes une « baisse des taxes de l’État sur l’essence » (question au Gouvernement, 2e séance du 7 avril 2026, https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2025-2026/deuxieme-seance-du-mardi-07-avril-2026.pdf, lue le 2026-12-22). Depuis, le parti demande surtout l'encadrement des marges des raffineurs (communiqué du 19 octobre 2026) et rejette la baisse de TVA (résolution du bureau national du 31 mars 2026). Le projet, plus récent et plus formel, est retenu ; la phase 4 peut juger que la tension avec la déclaration d'avril justifie un a_verifier.",
+    "fichier_staging": "taxe_a.json"
+  },
+  {
+    "question_id": "energie_taxe_carbone",
+    "remplace_existante": true,
+    "position": {
+      "candidat_id": "parti_pcf",
+      "valeur": -1,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "Bloquer le prix des carburants à 1,60 € le litre et baisser les taxes prélevées par l'État sur les carburants.",
+      "citation_courte": "La baisse des taxes prélevées par l’Etat sur les carburants.",
+      "source_ids": [
+        "l1taxea_pcf_carburants_initiative",
+        "l1taxeb_pcf_tract_carburant"
+      ],
+      "date": "2026-09-30",
+      "statut": "verifie"
+    },
+    "justification": "Article du site national du PCF « Carburants : une section, une initiative du 5 au 11 octobre », publié le 30 septembre 2026, lu le 2026-12-22 : « Avec des propositions précises: bloquer les carburants à 1,60 euro le litre, baisser les taxes prélevées par l’État et nationaliser TotalEnergies et Engie ». Tract national du PCF (source l1taxeb_pcf_tract_carburant d'un autre agent, PDF relu le 2026-12-22) : « Avec Fabien Roussel, nous exigeons : • Le blocage du prix des carburants à 1,60 euro le litre. • La baisse des taxes prélevées par l’Etat sur les carburants. » La citation courte vient du tract. Ce sont des publications du parti lui-même, pas d'un élu isolé. Codage -1 selon la règle déjà appliquée (une baisse des taxes sur les carburants est une mesure de sens contraire à une hausse : RN, Le Pen, Dupont-Aignan, Zemmour, et Roussel dans staging/taxe_b.json). Pas -2 : la composante carbone n'est pas visée explicitement. Le texte anonymisé diffère de celui de Roussel dans taxe_b, qui parle aussi de la TVA sur l'énergie : à harmoniser à l'intégration si l'on veut fusionner les deux. Si la règle « baisse de taxes = -1 » est refusée en phase 4, repasser en a_verifier.",
+    "fichier_staging": "taxe_a.json"
+  },
+  {
+    "question_id": "energie_taxe_carbone",
+    "remplace_existante": true,
+    "position": {
+      "candidat_id": "parti_udr",
+      "valeur": -1,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "Ramener la TVA sur les carburants de 20 % à 5,5 %.",
+      "citation_courte": "la réduction à 5,5 % du taux de TVA applicable à ce bien essentiel",
+      "source_ids": [
+        "l1taxea_an_qag_20261028_carbonnel"
+      ],
+      "date": "2026-10-28",
+      "statut": "verifie"
+    },
+    "justification": "Contexte cité : question au Gouvernement « Prix des carburants », 1re séance du mercredi 28 octobre 2026 à l'Assemblée nationale, posée par M. Pierre-Henri Carbonnel, député du groupe UDR, au nom du groupe : « L’UDR et le RN défendent en particulier la réduction à 5,5 % du taux de TVA applicable à ce bien essentiel. » (le carburant). Compte rendu officiel lu le 2026-12-22. Codage -1 selon la règle des baisses de taxes sur les carburants (comme RN et Zemmour). Point douteux : la décision de l'utilisateur vise les orateurs de groupe EN COMMISSION ; ici, c'est une question au Gouvernement en séance publique, mais le député énonce explicitement la position du parti (« L’UDR … défendent »). Une déclaration directe du président du parti existe (Éric Ciotti sur BFM TV le 20 septembre 2026, demande de TVA à 5,5 % sur les carburants), mais je n'ai pas pu l'ouvrir (CNews et Europe 1 : 403 ; X : 402). Si la phase 4 refuse la question au Gouvernement comme déclaration du parti, repasser en a_verifier.",
+    "fichier_staging": "taxe_a.json"
+  },
+  {
+    "question_id": "energie_taxe_carbone",
+    "remplace_existante": true,
+    "position": {
+      "candidat_id": "parti_lfi",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "pos_iprod_lfi_programme_economie_ch2",
+        "l1taxea_lfi_plan_pauvrete"
+      ],
+      "statut": "a_verifier"
+    },
+    "justification": "Piste seulement. Programme L'Avenir en commun 2027 (7 chapitres des parties « Pour une bifurcation écologique et sociale », « Une économie au service des besoins » et « Mettre en sécurité sociale » relus le 2026-12-22) : aucune mention de taxe carbone, composante carbone, accise ou TICPE. On y lit seulement « Bloquer et encadrer les prix des produits de première nécessité (alimentation, énergie, carburant) » (chapitre « Partager les richesses »). Plan « Comment nous allons abolir la pauvreté » : « Plafonner le prix des carburants à la pompe pour revenir dans un premier temps au prix d’1,70 € le litre tout en plafonnant les marges des raffineurs ». Le 23 septembre 2026, Jean-Luc Mélenchon a jugé inefficace la baisse de TVA sur les carburants et visé les marges (Public Sénat, https://www.publicsenat.fr/actualites/politique/jean-luc-melenchon-denonce-un-gouvernement-depasse-face-a-la-flambee-des-prix-des-carburants, lu le 2026-12-22). Un plafond de prix à la pompe va contre une hausse du prix des carburants mais ne dit rien de la fiscalité. Formulation ambiguë sur la question posée, donc a_verifier et non -1. Recherche infructueuse aussi sur le moteur du site melenchon2027.fr (« taxe carbone », « ETS2 », « marché carbone »).",
+    "fichier_staging": "taxe_a.json"
+  },
+  {
+    "question_id": "energie_taxe_carbone",
+    "remplace_existante": true,
+    "position": {
+      "candidat_id": "candidat_jean_luc_melenchon",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "pos_iprod_lfi_programme_economie_ch2",
+        "l1taxea_lfi_plan_pauvrete"
+      ],
+      "statut": "a_verifier"
+    },
+    "justification": "Même programme que La France insoumise (L'Avenir en commun 2027 est à la fois celui du parti et du candidat). Même piste et même raisonnement que pour parti_lfi : plafonnement du prix des carburants à 1,70 € et blocage des prix, sans position sur la taxe carbone. Déclaration du 23 septembre 2026 (conférence de presse rapportée par Public Sénat) : il critique la baisse de TVA et vise les marges, sans parler de la taxe carbone.",
+    "fichier_staging": "taxe_a.json"
+  },
+  {
+    "question_id": "energie_taxe_carbone",
+    "remplace_existante": true,
+    "position": {
+      "candidat_id": "candidat_fabien_roussel",
+      "valeur": -1,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Baisser la TVA sur l'énergie et les taxes prélevées sur les carburants.",
+      "citation_courte": "et de baisser la TVA sur l'énergie",
+      "source_ids": [
+        "pos_eme_roussel_prix_energie",
+        "l1taxeb_pcf_tract_carburant"
+      ],
+      "date": "2026-11-20",
+      "statut": "verifie"
+    },
+    "justification": "Page de programme « Diminution de 30 % des prix du gaz et de l'électricité » (fabienroussel2027.fr, dateModified 2026-11-20, relue le 2026-12-22) : « il propose de sortir de ce marché […] et de baisser la TVA sur l'énergie ». Le tract du PCF de septembre 2026 (« Avec Fabien Roussel, nous exigeons ») demande aussi « La baisse des taxes prélevées par l'Etat sur les carburants ». Aucune mention de la taxe carbone elle-même. Codage -1 selon la règle déjà appliquée en phase 3 (baisses de taxes sur l'énergie = -1 : Le Pen, RN, Dupont-Aignan, Zemmour) : mesure de sens contraire à une hausse, pas une opposition explicite à la composante carbone, donc pas -2. Date = date de la page de programme. Si la phase 4 refuse la règle « baisse de taxes sur l'énergie = -1 », repasser en a_verifier.",
+    "fichier_staging": "taxe_b.json"
+  },
+  {
+    "question_id": "energie_taxe_carbone",
+    "remplace_existante": true,
+    "position": {
+      "candidat_id": "candidat_nathalie_arthaud",
+      "valeur": -1,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "Supprimer les taxes sur les carburants, jugées injustes, en faisant compenser la perte de recettes par les plus fortunés.",
+      "citation_courte": "Il faudrait les supprimer et forcer la grande bourgeoisie à compenser le manque à gagner",
+      "source_ids": [
+        "l1taxeb_arthaud_lo3010_editorial"
+      ],
+      "date": "2026-04-06",
+      "statut": "verifie"
+    },
+    "justification": "Éditorial signé « Nathalie Arthaud » (bulletins d'entreprise du 6 avril 2026, reproduit p. 2 de Lutte ouvrière n° 3010, PDF lu le 2026-12-22), sur la hausse des carburants : les taxes et la TVA « sont certes injustes parce qu'elles pèsent de la même façon sur les riches et les pauvres. Il faudrait les supprimer et forcer la grande bourgeoisie à compenser le manque à gagner pour l'État. » Elle ajoute que n'en parler « que de cela sert de diversion » (priorité : faire payer les pétroliers). Codage -1 et non -2 : opposition explicite aux taxes sur les carburants, mais la taxe carbone n'est pas nommée et la mesure n'est pas mise en avant. La brochure-programme 2027 (reg_prog_arthaud_2027), relue le 2026-12-22, ne contient ni « carbone » ni taxe sur les carburants.",
+    "fichier_staging": "taxe_b.json"
+  },
+  {
+    "question_id": "energie_taxe_carbone",
+    "remplace_existante": true,
+    "position": {
+      "candidat_id": "candidat_anasse_kazib",
+      "valeur": -1,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "Rejeter les taxes carbone, présentées comme un moyen de faire payer la transition aux travailleurs.",
+      "citation_courte": "s’en prendre aux travailleurs à coups de taxes carbones et de licenciements verts",
+      "source_ids": [
+        "l1taxeb_kazib_programme_2022"
+      ],
+      "date": "2021-11-18",
+      "statut": "verifie"
+    },
+    "justification": "Programme présidentiel 2022 d'A. Kazib (PDF lié depuis anasse2027.fr/programme, lu le 2026-12-22), chapitre écologie : le « capitalisme vert » serait un « prétexte pour ne rien faire ou pour faire des cadeaux aux patrons et s'en prendre aux travailleurs à coups de taxes carbones et de licenciements verts ». Utilisé comme déclaration datée (GUIDE §1.4), faute de position dans le programme 2027 provisoire et le dépliant 2027 (lus, rien sur le sujet). Codage -1 : rejet explicite des taxes carbone, mais formulé comme critique en passant, sans proposition mise en avant. Date = métadonnées du PDF (18/11/2021), aucune date imprimée : point à confirmer en phase 4 (si la date est jugée trop incertaine, repasser en a_verifier).",
+    "fichier_staging": "taxe_b.json"
+  },
+  {
+    "question_id": "energie_taxe_carbone",
+    "remplace_existante": true,
+    "position": {
+      "candidat_id": "candidat_florian_philippot",
+      "valeur": -1,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "Baisser immédiatement les taxes sur les carburants.",
+      "citation_courte": "Baisse immédiate des taxes",
+      "source_ids": [
+        "l1taxeb_patriotes_3_octobre_2026",
+        "reg_prog_philippot_2027"
+      ],
+      "date": "2026-09-15",
+      "statut": "verifie"
+    },
+    "justification": "Appel officiel du mouvement de F. Philippot publié le 15/09/2026 (les-patriotes.fr, lu le 2026-12-22) : « Prix de l'essence qui explose, bientôt 3 euros le litre, et un gouvernement qui refuse de baisser les taxes ! », mot d'ordre « Baisse immédiate des taxes ». Même règle de codage que pour les autres baisses de taxes sur l'énergie (-1). Le Projet pour la France 2026 v2 (PDF relu le 2026-12-22) ne parle ni de taxe carbone ni de fiscalité des carburants (seulement : la fin des voitures thermiques entraînerait une « taxation beaucoup plus lourde de l'électricité »). Point à valider en phase 4 : texte non signé nominativement par F. Philippot (communiqué du mouvement qu'il préside, dont le projet est déjà retenu comme son programme).",
+    "fichier_staging": "taxe_b.json"
+  },
+  {
+    "question_id": "energie_taxe_carbone",
+    "remplace_existante": true,
+    "position": {
+      "candidat_id": "candidat_dominique_de_villepin",
+      "valeur": 1,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Fixer un prix du carbone par un encadrement fiscal des énergies fossiles : relever l'accise quand le carburant passe sous 1,75 € le litre, la baisser au-delà de 2,50 €.",
+      "citation_courte": "En fixant un prix au carbone en France, et autant que possible, dans le monde",
+      "source_ids": [
+        "pos_enr_villepin_chapitre1",
+        "pos_def3_presse_lcp_villepin"
+      ],
+      "date": "2026-11-20",
+      "statut": "verifie"
+    },
+    "justification": "Programme « Réussir à nouveau », chapitre 1 (relu le 2026-12-22), proposition 4 : « En fixant un prix au carbone en France, et autant que possible, dans le monde. C'est le sens d'un encadrement fiscal du prix des produits fossiles, pour atteindre un signal prix durable et incitatif au changement. Le prix du carburant sera plafonné à 2,50 euros par litre, par une réduction des accises en cas de dépassement et maintenu à 1,75 euros par litre par une augmentation respective de l'accise lorsqu'il baissera en dessous. » Proposition 8 : mobiliser « notamment la taxe d'encadrement du prix du carbone ». Codage +1 (et non +2) : soutien explicite à un signal-prix carbone par la fiscalité, mais sous forme de corridor de prix (hausse d'accise seulement sous 1,75 €/l, baisse au-dessus de 2,50 €/l), pas de trajectoire de hausse progressive. Phase 3 l'avait laissé à vérifier en ne lisant que le plafond. Date du programme (20/11/2026) : pos_def3_presse_lcp_villepin. Point à valider en phase 4 : un relecteur pourrait juger 0 (stabilisation du prix plutôt que hausse).",
+    "fichier_staging": "taxe_b.json"
+  },
+  {
+    "question_id": "energie_taxe_carbone",
+    "remplace_existante": true,
+    "position": {
+      "candidat_id": "candidat_juan_branco",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "pos_fdp_branco_la_voie_pdf",
+        "reg_prog_branco_2027"
+      ],
+      "statut": "a_verifier"
+    },
+    "justification": "Projet « La Voie » (PDF ruches.org, créé le 27/05/2026, lu le 2026-12-22), chapitre « L'énergie, l'écologie et les logements » : « Les politiques écologiques Françaises ont paradoxalement été centrées sur la réduction des émissions carbone, alors que la France est un émetteur mineur de CO2 » ; « Aucune dépense supplémentaire ne sera imposée aux ménages sans compensation » ; « Fin de l'exemption de TICPE sur les vols intérieurs ». Rien d'explicite sur la composante carbone : la phrase « sans compensation » suggère une opposition à une hausse non compensée, mais reste ambiguë. Piste (a_verifier), pas de valeur.",
+    "fichier_staging": "taxe_b.json"
+  },
+  {
+    "question_id": "energie_taxe_carbone",
+    "remplace_existante": true,
+    "position": {
+      "candidat_id": "candidat_clara_egger",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_egger_2027",
+        "pos_enr_egger_programme_pdf"
+      ],
+      "statut": "non_positionne"
+    },
+    "justification": "Programme PDF (28 p., lu le 2026-12-22) : chapitres « Écologie » et « Énergie » sans aucune mesure fiscale ; la candidate se veut « arbitre » et prévoit que « Les principales politiques environnementales du gouvernement et du Parlement […] seront systématiquement soumises à référendum ». Absence de position revendiquée sur la mesure : non_positionne (le renvoi au référendum n'est pas un 0 explicite sur cette question). Seule modification : ajout du PDF lu dans source_ids.",
+    "fichier_staging": "taxe_b.json"
+  }
+]

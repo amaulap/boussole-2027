@@ -8,15 +8,16 @@ npm run validate-content          # lancé automatiquement avant chaque build : 
 npm run validate-content:strict   # refuse en plus tout contenu FACTICE (à utiliser dès la phase 3)
 npm run check-sources             # rapport : positions anciennes ou à vérifier, sources anciennes, contenu factice
 npm run compare-echelles          # compare les classements des échelles d'accord linéaire / camp → docs/COMPARAISON_ECHELLES.md
+npm run appliquer-via-parti       # copie la promesse vérifiée du parti vers son candidat silencieux (via_parti) ; idempotent
 ```
 
 Licence du contenu : CC BY-SA (le code est sous MIT).
 
-> **État actuel (fin de phase 3, intégration du 2026-12-17) : 3 thèmes rédigés** (finances, énergie, justice ;
-> 16 questions, 33 indicateurs, 29 candidats/partis). Le contenu FACTICE de la phase 2 vit dans
+> **État actuel (lot 1 de la phase 4, intégration du 2026-12-22) : 3 thèmes rédigés** (finances, énergie, justice ;
+> 16 questions, 33 indicateurs, 30 candidats/partis, dont Place publique ajouté au lot 1). Le contenu FACTICE de la phase 2 vit dans
 > `src/test/fixtures/content-factice/` et ne sert qu'aux tests de l'UI (via `src/test/contenuFactice.ts`). Le contenu
 > réel est désormais validé en **mode strict** partout : `npm run build` (prebuild), `npm test` (`content.test.ts`)
-> et `npm run validate-content:strict` exigent 0 erreur et aucun contenu factice. Bilan : `docs/PHASE3_RAPPORT.md`.
+> et `npm run validate-content:strict` exigent 0 erreur et aucun contenu factice. Bilans : `docs/PHASE3_RAPPORT.md`, `docs/LOT1_RAPPORT.md`.
 
 ---
 
@@ -41,6 +42,10 @@ Licence du contenu : CC BY-SA (le code est sous MIT).
 - Un `cout_estime` doit être sourcé.
 - Les chiffres ne sont **jamais** écrits en dur dans le code de l'app : s'il manque une donnée de référence,
   l'interface affiche « donnée non disponible ».
+- **Décisions de codage du 2026-12-22** (détail : `docs/GUIDE_CODAGE.md` §4) : le programme 2027 du dirigeant d'un
+  parti vaut programme du parti ; l'intervention de l'orateur désigné d'un groupe parlementaire vaut déclaration du
+  parti qui structure ce groupe, à condition que le contexte soit cité (qui, quel groupe, quelle instance, quelle
+  date) ; un candidat silencieux reçoit automatiquement la promesse vérifiée de **son** parti (`via_parti`).
 
 ## 2. Structure
 
@@ -70,7 +75,7 @@ préfixes d'ids : `reg_` (registre des candidats et partis), `fin_` / `ene_` / `
 | Champ | Convention |
 |---|---|
 | `valeur` d'une position | -2 (fortement contre la mesure telle que formulée) … +2 (fortement pour) ; `null` si non positionné |
-| `via_parti` | `true` si la position est celle du parti, utilisée faute de programme du candidat (affichée comme telle après la révélation). Le candidat doit avoir un `parti_id`, et le parti une position de même type (promesse ou vote) avec **la même valeur, le même statut et exactement le même texte** `proposition_anonymisee` (sans ajout du type « (position du parti) ») : la phase à l'aveugle fusionne les deux et ne laisse rien deviner |
+| `via_parti` | `true` si la position est celle du parti, utilisée faute de promesse vérifiée du candidat (affichée comme telle après la révélation). **Uniquement le parti du candidat** (son `parti_id`), jamais un parti qui le soutient sans être le sien. Le parti doit avoir une position de même type avec **la même valeur, le même statut et exactement le même texte** `proposition_anonymisee` (sans ajout du type « (position du parti) ») : la phase à l'aveugle fusionne les deux et ne laisse rien deviner. **Ne pas l'écrire à la main** : `npm run appliquer-via-parti` crée, met à jour et retire ces copies (promesses seulement ; une piste `a_verifier` propre au candidat est conservée). Voir `docs/GUIDE_CODAGE.md` §4 |
 | `origine` | `programme` / `declaration` = promesse ; `vote` = vote réel au Parlement. Par candidat et par question : **au plus une promesse et au plus un vote**. La promesse entre dans le score ; le vote est affiché à part comme position passée (il sert de position seulement s'il n'y a pas de promesse vérifiée) |
 | `citation_courte` | 15 mots maximum |
 | `proposition_anonymisee` | formulation neutre, **sans nom, ni parti, ni indice permettant d'identifier l'auteur**. Erreur si le texte contient (mot entier, casse ignorée) l'id, le nom ou le groupe d'un candidat ou d'un parti du registre ; avertissement s'il contient le mot « parti » |

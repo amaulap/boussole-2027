@@ -76,7 +76,8 @@
       "proposition_anonymisee": "Supprimer l'interdiction européenne de vente des voitures neuves à moteur thermique à partir de 2035.",
       "citation_courte": "Renoncer à l’interdiction de la vente des voitures à moteur thermique à l’horizon 2035",
       "source_ids": [
-        "pos_th35_rn_programme_legislatives_2024"
+        "pos_th35_rn_programme_legislatives_2024",
+        "pos_th35_an_amdt_41"
       ],
       "date": "2024-06-25",
       "statut": "verifie"
@@ -245,6 +246,28 @@
         "pos_th35_an_amdt_12"
       ],
       "date": "2025-02-17",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_place_publique",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "pos_canna_placepublique_acte1"
+      ],
+      "statut": "non_positionne"
+    },
+    {
+      "candidat_id": "parti_place_publique",
+      "valeur": -1,
+      "via_parti": false,
+      "origine": "vote",
+      "proposition_anonymisee": "A voté contre le rejet de la révision du règlement, puis pour le texte qui ramène l'objectif 2035 de 100 % à 95 % de baisse des émissions des voitures neuves (décembre 2026).",
+      "source_ids": [
+        "pos_th35_pe_votes_20261215",
+        "ene_pe_position_co2_voitures_2026"
+      ],
+      "date": "2026-12-15",
       "statut": "verifie"
     },
     {
@@ -426,5 +449,5 @@
       "statut": "verifie"
     }
   ],
-  "date_maj": "2026-12-17"
+  "date_maj": "2026-12-22"
 }

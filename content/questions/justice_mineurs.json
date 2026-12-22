@@ -297,12 +297,20 @@
       "statut": "verifie"
     },
     {
+      "candidat_id": "parti_place_publique",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "pos_canna_placepublique_acte1"
+      ],
+      "statut": "non_positionne"
+    },
+    {
       "candidat_id": "candidat_marine_le_pen",
       "valeur": 2,
       "origine": "declaration",
       "via_parti": true,
       "proposition_anonymisee": "Abaisser la majorité pénale à 16 ans, afin que les 16-18 ans encourent les mêmes peines que les majeurs.",
-      "citation_courte": "la majorité pénale sera abaissée à 16 ans",
       "source_ids": [
         "pos_prison_bardella_orleans",
         "pos_jmin_an_ppl_364_majorite_penale"
@@ -522,5 +530,5 @@
       "statut": "verifie"
     }
   ],
-  "date_maj": "2026-12-17"
+  "date_maj": "2026-12-22"
 }

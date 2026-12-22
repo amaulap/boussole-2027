@@ -178,6 +178,20 @@
       "statut": "non_positionne"
     },
     {
+      "candidat_id": "parti_place_publique",
+      "valeur": -1,
+      "via_parti": false,
+      "origine": "declaration",
+      "proposition_anonymisee": "Recruter des agents publics là où les besoins sont criants, notamment dans la justice et l'administration pénitentiaire, et revaloriser leurs salaires.",
+      "source_ids": [
+        "pos_canna_placepublique_acte1",
+        "pos_canna_presse_publicsenat_acte1"
+      ],
+      "date": "2025-06-23",
+      "statut": "verifie",
+      "citation_courte": "Revaloriser les salaires des agents, recruter là où les besoins sont criants"
+    },
+    {
       "candidat_id": "candidat_marine_le_pen",
       "valeur": 1,
       "origine": "declaration",
@@ -208,9 +222,17 @@
     },
     {
       "candidat_id": "candidat_raphael_glucksmann",
-      "valeur": null,
-      "source_ids": [],
-      "statut": "non_positionne"
+      "valeur": -1,
+      "via_parti": false,
+      "origine": "declaration",
+      "proposition_anonymisee": "Recruter des agents publics là où les besoins sont criants, notamment dans la justice et l'administration pénitentiaire, et revaloriser leurs salaires.",
+      "source_ids": [
+        "pos_canna_placepublique_acte1",
+        "pos_canna_presse_publicsenat_acte1"
+      ],
+      "date": "2025-06-23",
+      "statut": "verifie",
+      "citation_courte": "Revaloriser les salaires des agents, recruter là où les besoins sont criants"
     },
     {
       "candidat_id": "candidat_gabriel_attal",
@@ -353,5 +375,5 @@
       "statut": "a_verifier"
     }
   ],
-  "date_maj": "2026-12-17"
+  "date_maj": "2026-12-22"
 }

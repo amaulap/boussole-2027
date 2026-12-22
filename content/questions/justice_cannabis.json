@@ -158,6 +158,20 @@
       "statut": "non_positionne"
     },
     {
+      "candidat_id": "parti_place_publique",
+      "valeur": 0,
+      "via_parti": false,
+      "origine": "declaration",
+      "proposition_anonymisee": "Organiser une convention citoyenne sur la politique en matière de drogues, notamment sur la question de la légalisation du cannabis.",
+      "source_ids": [
+        "pos_canna_placepublique_acte1",
+        "pos_canna_presse_publicsenat_acte1"
+      ],
+      "date": "2025-06-23",
+      "statut": "verifie",
+      "citation_courte": "Organiser une convention citoyenne sur la politique vis-à-vis des drogues"
+    },
+    {
       "candidat_id": "candidat_marine_le_pen",
       "valeur": null,
       "via_parti": false,
@@ -323,5 +337,5 @@
       "statut": "non_positionne"
     }
   ],
-  "date_maj": "2026-12-17"
+  "date_maj": "2026-12-22"
 }

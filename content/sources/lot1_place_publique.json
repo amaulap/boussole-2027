@@ -1,0 +1,57 @@
+[
+  {
+    "id": "l1pp_pp_trombinoscope",
+    "organisme": "Place publique",
+    "titre": "Notre organisation (trombinoscope des instances du parti)",
+    "url": "https://place-publique.eu/trombinoscope",
+    "date_consultation": "2026-12-22",
+    "type": "declaration",
+    "note": "Page officielle du parti lue le 2026-12-22 (non datée), lien « Notre organisation » du pied de page de place-publique.eu. Rubrique « Co-présidence » : « Raphaël Glucksmann — Co-Président » ; « Aurore Lalucq — Co-présidente ». Mêmes mentions dans la rubrique « Assemblée Politique Nationale ». Établit que R. Glucksmann dirige aujourd'hui Place publique (co-président). La lettre de candidature publiée sur le site du parti le 25 août 2026 (https://place-publique.eu/posts/2fgDdljEIy36rgxBjRyiQZ/raphael-glucksmann-sa-lettre-aux-francais, lue le même jour) est aussi signée « Raphaël Glucksmann, Co-Président »."
+  },
+  {
+    "id": "l1pp_pp_nos_elus",
+    "organisme": "Place publique",
+    "titre": "Nos élus — parlementaires et élus locaux de Place publique",
+    "url": "https://place-publique.eu/pages/3jXB7eODOrjUl2x99Q7azY/nos-elus",
+    "date_consultation": "2026-12-22",
+    "type": "declaration",
+    "note": "Page officielle lue le 2026-12-22 (non datée). « Nos parlementaires » : Parlement européen : Raphaël Glucksmann, Aurore Lalucq, Thomas Pellerin-Carlin ; Sénat : Bernard Jomier (Paris), Grégory Blanc (Maine-et-Loire) ; Assemblée nationale : « Rousseau Aurélien - 7e circonscription des Yvelines (78) » et « Houlié Sacha - 2e circonscription de la Vienne (86) ». Le groupe de ces deux députés est lu sur leurs fiches officielles (l1pp_an_depute_rousseau, l1pp_an_depute_houlie)."
+  },
+  {
+    "id": "l1pp_an_depute_rousseau",
+    "organisme": "Assemblée nationale",
+    "titre": "Fiche du député Aurélien Rousseau (Yvelines, 7e circonscription), XVIIe législature",
+    "url": "https://www.assemblee-nationale.fr/dyn/deputes/PA826635",
+    "date_consultation": "2026-12-22",
+    "type": "statistique_officielle",
+    "note": "Fiche officielle lue le 2026-12-22 : « Socialistes et apparentés » ; « Apparenté au groupe » ; « Rattachement au titre du financement de la vie politique : Parti socialiste ». Le député est présenté comme élu de Place publique par le site du parti (l1pp_pp_nos_elus) ; son rattachement financier est le PS (rattachement financier ≠ adhésion, voir docs/REGISTRE_CANDIDATS.md)."
+  },
+  {
+    "id": "l1pp_an_depute_houlie",
+    "organisme": "Assemblée nationale",
+    "titre": "Fiche du député Sacha Houlié (Vienne, 2e circonscription), XVIIe législature",
+    "url": "https://www.assemblee-nationale.fr/dyn/deputes/PA722150",
+    "date_consultation": "2026-12-22",
+    "type": "statistique_officielle",
+    "note": "Fiche officielle lue le 2026-12-22 : « Socialistes et apparentés » ; « Apparenté au groupe » ; « Rattachement au titre du financement de la vie politique : Régions et peuples solidaires ». Le député figure parmi les élus de Place publique sur le site du parti (l1pp_pp_nos_elus)."
+  },
+  {
+    "id": "l1pp_glucks_200_milliards",
+    "organisme": "Campagne Raphaël Glucksmann 2027",
+    "titre": "Révolution écologique — « 200 milliards d'euros sur cinq ans » (livret programme, partie financement, page web)",
+    "url": "https://glucks2027.fr/revolution-ecologique/200-milliards/",
+    "date_consultation": "2026-12-22",
+    "date_publication": "2026-11-09",
+    "type": "programme",
+    "note": "Page lue le 2026-12-22 (partie du livret « Révolution écologique » présenté le 9 novembre 2026, voir reg_prog_glucksmann_2027 ; page WordPress mise à jour le 10/12/2026 selon l'API du site). Passages : « Notre plan vise à permettre à la fois la neutralité carbone en 2050 et la stabilisation de la dette à l'horizon 2032. » ; « C'est le sens de notre contribution exceptionnelle pour l'investissement climatique sur les plus hauts patrimoines […] Cette contribution concernera une infime minorité de foyers, tout en haut de l'échelle des patrimoines, et rapportera 50 milliards d'euros. » ; financement « par une recette exceptionnelle, une seule année ». Aucun objectif chiffré de déficit, aucun impôt minimum annuel. Contrôle du 2026-12-22 : la liste des pages du site (API WordPress) ne contient aucun nouveau livret depuis le 9 novembre 2026 ; seules pages programme : celles du livret « Révolution écologique »."
+  },
+  {
+    "id": "l1pp_glucks_cahier_noel",
+    "organisme": "Campagne Raphaël Glucksmann 2027",
+    "titre": "Cahier de Noël — Glucks' Président 2027 (PDF, 24 pages, « décembre 2026 »)",
+    "url": "https://cahierdenoel.glucks2027.fr/telecharger/",
+    "date_consultation": "2026-12-22",
+    "type": "declaration",
+    "note": "Document de campagne (jeux et « arguments pour passer les fêtes ») lié depuis la page d'accueil de glucks2027.fr, PDF lu le 2026-12-22 ; couverture « décembre 2026 », date exacte de mise en ligne inconnue. Passages : réplique 13 : « Chaque mesure sera financée. « La dette, on ne la creusera pas et on ne fera pas ardoise magique. » » ; réplique 9 et chapitre 3 : « 200 milliards d'investissement sur le quinquennat, financés par une contribution exceptionnelle sur les patrimoines de plus de 100 millions d'euros » ; QCM : la contribution exceptionnelle est payée par « Les patrimoines de plus de 100 M€ » ; mots croisés, définition 14 : « Le nucléaire, on le garde : le calendrier des nouveaux […] sera fixé après expertise (9) » (le mot à trouver, 9 lettres, n'est pas imprimé : « réacteurs » est une déduction, non une citation). Document ludique : sert de piste et de recoupement, jamais seul pour une position vérifiée."
+  }
+]

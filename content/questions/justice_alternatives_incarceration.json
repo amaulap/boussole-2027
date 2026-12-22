@@ -222,6 +222,20 @@
       "statut": "verifie"
     },
     {
+      "candidat_id": "parti_place_publique",
+      "valeur": 1,
+      "via_parti": false,
+      "origine": "declaration",
+      "proposition_anonymisee": "Déployer massivement les travaux d'intérêt général et la justice restaurative, et traiter localement les petits délits par la médiation et des sanctions pédagogiques.",
+      "source_ids": [
+        "pos_canna_placepublique_acte1",
+        "pos_canna_presse_publicsenat_acte1"
+      ],
+      "date": "2025-06-23",
+      "statut": "verifie",
+      "citation_courte": "Déployer massivement la justice restaurative et les travaux d’intérêt général (TIG)"
+    },
+    {
       "candidat_id": "candidat_marine_le_pen",
       "valeur": null,
       "via_parti": false,
@@ -243,12 +257,17 @@
     },
     {
       "candidat_id": "candidat_raphael_glucksmann",
-      "valeur": null,
+      "valeur": 1,
       "via_parti": false,
+      "origine": "declaration",
+      "proposition_anonymisee": "Déployer massivement les travaux d'intérêt général et la justice restaurative, et traiter localement les petits délits par la médiation et des sanctions pédagogiques.",
       "source_ids": [
-        "reg_prog_glucksmann_2027"
+        "pos_canna_placepublique_acte1",
+        "pos_canna_presse_publicsenat_acte1"
       ],
-      "statut": "non_positionne"
+      "date": "2025-06-23",
+      "statut": "verifie",
+      "citation_courte": "Déployer massivement la justice restaurative et les travaux d’intérêt général (TIG)"
     },
     {
       "candidat_id": "candidat_gabriel_attal",
@@ -429,5 +448,5 @@
       "statut": "verifie"
     }
   ],
-  "date_maj": "2026-12-17"
+  "date_maj": "2026-12-22"
 }

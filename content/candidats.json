@@ -120,6 +120,20 @@
     "date_maj": "2026-12-17"
   },
   {
+    "id": "parti_place_publique",
+    "type": "parti",
+    "nom": "Place publique",
+    "groupe_an": "Socialistes et apparentés",
+    "statut_declaration": "sans_objet",
+    "statut_source_ids": [
+      "l1pp_pp_trombinoscope",
+      "l1pp_pp_nos_elus",
+      "l1pp_an_depute_rousseau",
+      "l1pp_an_depute_houlie"
+    ],
+    "date_maj": "2026-12-22"
+  },
+  {
     "id": "candidat_marine_le_pen",
     "type": "candidat",
     "nom": "Marine Le Pen",
@@ -146,7 +160,7 @@
     "id": "candidat_raphael_glucksmann",
     "type": "candidat",
     "nom": "Raphaël Glucksmann",
-    "parti_id": "parti_ps",
+    "parti_id": "parti_place_publique",
     "statut_declaration": "declare",
     "statut_source_ids": [
       "reg_presse_franceinfo_candidats_2027",

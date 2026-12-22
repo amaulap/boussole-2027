@@ -4,6 +4,10 @@
 > `content/sources/registre.json`). Données dans `content/candidats.json`.
 > Règle appliquée : **zéro invention**. Une entité n'entre dans le registre que si sa présence est prouvée par une
 > source lue ; un chiffre n'est écrit que s'il a été lu (ou calculé à partir d'un fichier officiel, méthode décrite).
+>
+> **Mise à jour du 2026-12-22** : ajout du parti **Place publique** (`parti_place_publique`) et rattachement de
+> R. Glucksmann à ce parti (et non plus au PS), sur décision de l'utilisateur du 2026-12-22 (voir § 7). Sources de
+> cette mise à jour : ids `l1pp_*` dans `content/sources/lot1_place_publique.json`, consultées le 2026-12-22.
 
 ## 1. Périmètre validé
 
@@ -60,12 +64,12 @@ retenu).
 
 Sièges : 574 pourvus, 3 vacants, 577 au total (`reg_an_effectifs_groupes`).
 
-## 4. Entités retenues (29)
+## 4. Entités retenues (30 depuis le 2026-12-22 ; 29 au 2026-12-17)
 
 Statut « déclaré » daté par `reg_presse_franceinfo_candidats_2027` (liste au 03/12/2026), sauf mention.
 « Programme » = état au 2026-12-17 tel qu'écrit sur la page officielle.
 
-### Partis (10)
+### Partis (11 depuis le 2026-12-22 ; 10 au 2026-12-17)
 
 | id | Nom | Groupe AN | Programme 2027 propre au parti | Programme 2024 en ligne |
 |---|---|---|---|---|
@@ -79,6 +83,7 @@ Statut « déclaré » daté par `reg_presse_franceinfo_candidats_2027` (liste a
 | `parti_horizons` | Horizons | Horizons & Indépendants | non (celui du candidat) | oui, Ensemble 2024 |
 | `parti_pcf` | Parti communiste français | Gauche Démocrate et Républicaine | non (celui du candidat) | oui, NFP 2024 |
 | `parti_udr` | Union des droites pour la République | Union des droites pour la République | non trouvé | à télécharger |
+| `parti_place_publique` (ajouté le 2026-12-22) | Place publique | Socialistes et apparentés (ses 2 députés y sont **apparentés**) | non (celui de son co-président R. Glucksmann) ; projet du parti « Acte un » (23/06/2025, `pos_canna_placepublique_acte1`) | européennes 2024 : liste « Réveiller l'Europe » ; seule une version « facile à lire » a été ouverte (elle ne nomme pas les partis) : programme complet non lu, caractère commun PS–Place publique non vérifié sur source officielle |
 
 ### Candidats (19)
 
@@ -86,7 +91,7 @@ Statut « déclaré » daté par `reg_presse_franceinfo_candidats_2027` (liste a
 |---|---|---|---|---|
 | `candidat_marine_le_pen` | Marine Le Pen | `parti_rn` | partiel : plans thématiques un par un (budget, logement, retraites, Outre-mer…) | https://marinelepen.com/actualites (`reg_prog_lepen_2027`, `reg_prog_lepen_2027_budget`) |
 | `candidat_jean_luc_melenchon` | Jean-Luc Mélenchon | `parti_lfi` | oui, complet (sorti le 6/11/2026) | https://melenchon2027.fr/programme/livre (`reg_prog_melenchon_2027`) |
-| `candidat_raphael_glucksmann` | Raphaël Glucksmann | `parti_ps` (soutien ; son parti est Place publique) | partiel : livret 1 « Révolution écologique » (9/11/2026) | https://glucks2027.fr/revolution-ecologique/ (`reg_prog_glucksmann_2027`) |
+| `candidat_raphael_glucksmann` | Raphaël Glucksmann | `parti_place_publique` (son parti, dont il est co-président, `l1pp_pp_trombinoscope`) ; **soutenu par le PS** (`reg_presse_lcp_primaire_glucksmann`), sans que le PS soit son parti | partiel : livret 1 « Révolution écologique » (9/11/2026) ; aucun nouveau livret au 2026-12-22 | https://glucks2027.fr/revolution-ecologique/ (`reg_prog_glucksmann_2027`) |
 | `candidat_gabriel_attal` | Gabriel Attal | `parti_renaissance` | partiel : « en construction », mis à jour le 12/12/2026 | https://attalpresident.fr/programme (`reg_prog_attal_2027`) |
 | `candidat_edouard_philippe` | Édouard Philippe | `parti_horizons` | partiel : volume 1, mis à jour le 30/11/2026 | https://www.edouardphilippe.fr/programme (`reg_prog_philippe_2027`) |
 | `candidat_bruno_retailleau` | Bruno Retailleau | `parti_lr` | partiel : projet par thèmes, justice et sécurité « à venir » | https://www.avecretailleau.fr/projet (`reg_prog_retailleau_2027`) |
@@ -109,9 +114,11 @@ Notes pour les agents « positions » :
 - Les 7 candidats rattachés à un parti du registre ont **tous un programme propre** : leurs positions viennent de ce
   programme ; `via_parti: true` ne sert que si leur programme ne traite pas la question et que le parti a une
   position sourcée (étiquetée comme telle).
-- R. Glucksmann est rattaché à `parti_ps` parce que le PS le **soutient** (`reg_presse_lcp_primaire_glucksmann`) ; ce
-  n'est pas son parti (Place publique, sans groupe à l'Assemblée). Utiliser une position du PS « via parti » pour lui
-  doit rester exceptionnel et explicite.
+- ~~R. Glucksmann est rattaché à `parti_ps` parce que le PS le soutient~~ (état du 2026-12-17). **Depuis le
+  2026-12-22**, R. Glucksmann est rattaché à `parti_place_publique`, son propre parti. Le PS le soutient pour la
+  présidentielle (`reg_presse_lcp_primaire_glucksmann` : « le candidat qui sera soutenu par le Parti socialiste et
+  Place publique ») mais n'est pas son parti : **aucune position du PS ne doit lui être attribuée « via parti »**
+  (décision de l'utilisateur du 2026-12-22, voir § 7).
 - Un programme partiel ne permet pas de conclure qu'un candidat « ne se positionne pas » : sans source, statut
   `non_positionne`, jamais de déduction.
 
@@ -174,3 +181,39 @@ Notes pour les agents « positions » :
 5. **Primaire de la droite et du centre** : piste non vérifiée (citée par Wikipédia d'après La Croix, article non lu) ;
    si elle a lieu, des candidatures pourraient se retirer. À surveiller.
 6. **Programmes 2024 du RN, de LR et de l'UDR** : non trouvés sur un site officiel (voir `a_telecharger/registre.md`).
+
+## 7. Ajout de Place publique (2026-12-22)
+
+**Décision de l'utilisateur (2026-12-22)** : un candidat silencieux sur une question reçoit la position de **son**
+parti (`via_parti`), jamais celle d'un parti qui le soutient sans être le sien. Le parti de R. Glucksmann est Place
+publique, pas le PS. Le programme d'un dirigeant vaut pour son parti.
+
+Entité ajoutée dans `content/candidats.json` :
+
+| Champ | Valeur | Justification (sources lues le 2026-12-22) |
+|---|---|---|
+| `id` / `nom` | `parti_place_publique` / Place publique | nom officiel du parti sur https://place-publique.eu (`l1pp_pp_trombinoscope`) |
+| `groupe_an` | Socialistes et apparentés | les deux députés du parti (Aurélien Rousseau, 7e des Yvelines ; Sacha Houlié, 2e de la Vienne : `l1pp_pp_nos_elus`) sont « Apparenté au groupe » Socialistes et apparentés sur leurs fiches officielles (`l1pp_an_depute_rousseau`, `l1pp_an_depute_houlie`) |
+| `statut_declaration` | `sans_objet` | entité de type parti |
+| `date_maj` | 2026-12-22 | |
+
+Lien Glucksmann → Place publique : la page « Notre organisation » du parti (`l1pp_pp_trombinoscope`) le présente
+comme « Co-Président » (avec Aurore Lalucq, co-présidente) ; sa lettre de candidature du 25 août 2026, publiée sur le
+site du parti, est signée « Raphaël Glucksmann, Co-Président ». `candidat_raphael_glucksmann.parti_id` passe de
+`parti_ps` à `parti_place_publique` (seule modification de sa fiche).
+
+Points d'attention :
+
+- **Groupe partagé avec le PS** : le groupe Socialistes et apparentés reste celui du PS (`parti_ps`, 62 rattachements
+  financiers sur 67). Les deux députés de Place publique n'en sont qu'apparentés, et leurs rattachements financiers
+  sont le PS (A. Rousseau) et Régions et peuples solidaires (S. Houlié) : le décompte AMO10 du § 3 ne permet pas de
+  repérer Place publique. Conséquence de méthode : une intervention de l'orateur du groupe socialiste vaut déclaration
+  du **PS**, pas de Place publique ; les positions de Place publique viennent de ses propres textes (projet « Acte
+  un », 23/06/2025), du programme de son co-président et des votes de ses 3 eurodéputés (R. Glucksmann, A. Lalucq,
+  T. Pellerin-Carlin).
+- **Règle « un parti par groupe » (§ 1)** : Place publique est ajouté par décision explicite de l'utilisateur (parti du
+  candidat), en exception à cette règle ; le parti a aussi 2 sénateurs (B. Jomier, G. Blanc).
+- **Soutien du PS** : conservé comme information (tableau des candidats, § 4) ; il ne crée aucun lien `parti_id`.
+- **Positions** : les 16 positions du parti (et la mise à jour de celles de R. Glucksmann) sont proposées dans
+  `staging/place_publique.json`, à intégrer dans `content/questions/*.json` ; tant qu'elles ne sont pas intégrées,
+  `npm run validate-content` signale une position manquante pour `parti_place_publique` sur chaque question.

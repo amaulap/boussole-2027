@@ -242,9 +242,16 @@ couverture(c) = nb de questions où c est positionné
           distingués des promesses (voir « Promesse ou vote passé » plus haut).
         </li>
         <li>
-          Si un candidat n’a pas encore de programme, la position de son parti peut être utilisée :{' '}
-          <strong>elle est alors étiquetée « position du parti »</strong> après la révélation. Pendant la phase à
-          l’aveugle, elle est fusionnée avec la proposition du parti, pour ne rien laisser deviner.
+          Si un candidat ne s’est pas prononcé sur une question, il reçoit la position vérifiée de{' '}
+          <strong>son propre parti</strong> (celui dont il est membre ou dirigeant, jamais un parti qui le soutient
+          sans être le sien) : <strong>elle est alors étiquetée « position du parti »</strong> après la révélation.
+          Pendant la phase à l’aveugle, elle est fusionnée avec la proposition du parti, pour ne rien laisser deviner.
+        </li>
+        <li>
+          Le programme publié par le dirigeant d’un parti qui en est le candidat vaut programme de ce parti.
+          L’intervention de l’orateur d’un groupe parlementaire (en commission ou au nom du groupe en séance) vaut
+          déclaration du parti qui structure ce groupe ; la source précise alors qui parle, pour quel groupe, devant
+          quelle instance et à quelle date.
         </li>
       </ul>
       <p>Chaque position est accompagnée de sa source et de sa date ; chaque fiche indique sa date de mise à jour.</p>

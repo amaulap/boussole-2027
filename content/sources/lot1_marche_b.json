@@ -1,0 +1,42 @@
+[
+  {
+    "id": "l1marcheb_presse_linkiesta_acte1",
+    "organisme": "Linkiesta",
+    "titre": "Orizzonte 2027 — Il piano di Raphaël Glucksmann per ricostruire la sinistra di governo in Francia",
+    "url": "https://www.linkiesta.it/2025/06/glucksmann-sinistra-francese-governo-visione-2027/",
+    "date_consultation": "2026-12-22",
+    "date_publication": "2025-06-25",
+    "type": "presse",
+    "note": "Article du 25 juin 2025 lu le 2026-12-22, cité seulement pour dater le document l1marcheb_pp_acte1 : « Lunedì 23 giugno, a Parigi, ha presentato un documento di cento pagine » (« Notre vision pour la France »)."
+  },
+  {
+    "id": "l1marcheb_an_ce_souverainete_batho_2023",
+    "organisme": "Assemblée nationale — Commission d'enquête visant à établir les raisons de la perte de souveraineté et d'indépendance énergétique de la France",
+    "titre": "Compte rendu n° 42 — Audition de Mme Delphine Batho, députée, ancienne ministre de l'Écologie (jeudi 9 février 2023)",
+    "url": "https://www.assemblee-nationale.fr/dyn/16/comptes-rendus/ceindener/l16ceindener2223042_compte-rendu.pdf",
+    "date_consultation": "2026-12-22",
+    "date_publication": "2023-02-09",
+    "type": "declaration",
+    "note": "[Question marché européen de l'électricité] PDF lu le 2026-12-22. Propos liminaire de Delphine Batho (présidente de Génération écologie, députée), p. 3 : « Prévisibles également étaient les conséquences des règles absurdes du marché européen de l'électricité, selon lesquelles c'est le dernier moyen entré en production qui détermine le prix. » ; p. 7 : « près d'un an après le déclenchement de la guerre en Ukraine, elle [l'Europe] n'a toujours pas suspendu les règles du marché européen de l'électricité. » Critique explicite des règles du marché et demande de suspension au niveau européen, mais aucune proposition explicite de fixation nationale des prix hors du marché européen. Déclaration ancienne (avant la réforme européenne de 2024 et avant la candidature)."
+  },
+  {
+    "id": "l1marcheb_polony_cp_20261027",
+    "organisme": "Campagne Natacha Polony (« Nous sommes la France »)",
+    "titre": "Communiqué de presse « Électricité : libérons EDF du dogme européen de la concurrence ! » (27 octobre 2026)",
+    "url": "https://api.napo2027.fr/api/v1/presse/public/communiques/7fa1dc1e-1f0b-4439-a5aa-f1b441a0d348.pdf",
+    "date_consultation": "2026-12-22",
+    "date_publication": "2026-10-27",
+    "type": "declaration",
+    "note": "[Question marché européen de l'électricité] PDF lu le 2026-12-22 (lien depuis https://www.npolony.fr/communiques), signé Natacha Polony. Passages : « L'électricité est un bien stratégique, pas un marché comme les autres ! » ; « le dogme européen de la concurrence menace notre souveraineté énergétique » ; « La priorité doit être d'investir dans notre production, de garantir aux Français et à nos entreprises une électricité à prix stable et bas » ; « L'électricité doit servir la Nation, pas les artifices d'un marché organisé pour la concurrence. » Le communiqué vise l'enquête de la Commission sur le financement des EPR2 et un éventuel retour d'un mécanisme de type ARENH ; il ne propose pas explicitement de fixer le prix hors du marché européen."
+  },
+  {
+    "id": "l1marcheb_polony_meeting_20261212",
+    "organisme": "Campagne Natacha Polony (« Nous sommes la France »)",
+    "titre": "Discours du premier meeting (Paris, Espace Charenton, 12 décembre 2026) — section « L'énergie et le nucléaire »",
+    "url": "https://www.npolony.fr/discours/premier-meeting/l-energie-et-le-nucleaire",
+    "date_consultation": "2026-12-22",
+    "date_publication": "2026-12-12",
+    "type": "declaration",
+    "note": "[Question marché européen de l'électricité] Transcription lue le 2026-12-22 (section à 56:20) : « Je rendrai à EDF sa vocation de grand service public national monopolistique, comme le propose Jean-Marc Jancovici, et je relancerai notre programme nucléaire ». Aucune mention du marché européen ni du mode de fixation des prix dans cette section."
+  }
+]

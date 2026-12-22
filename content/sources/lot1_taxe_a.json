@@ -1,0 +1,42 @@
+[
+  {
+    "id": "l1taxea_ps_projet_refaire_societe",
+    "organisme": "Parti socialiste",
+    "titre": "Le projet socialiste — « Refaire société »",
+    "url": "https://projet-socialiste.fr/projet/refaire-societe/",
+    "date_consultation": "2026-12-22",
+    "date_publication": "2026-06-30",
+    "type": "programme",
+    "note": "[Question taxe carbone] Page lue le 2026-12-22. Liste de propositions sur la fiscalité : « Construire une fiscalité écologique et du carbone, compensée par une baisse des impôts touchant les classes populaires. » La page n'affiche pas de date et n'en donne pas dans ses métadonnées. Date retenue : présentation publique du projet le « mardi 30 juin », lue sur https://projet-socialiste.fr/conference-de-presse-lancement-du-projet-socialiste/ (« Chloé Ridel a rendu public le Projet socialiste adopté par les militant·es ») ; adoption par les militants le « jeudi 25 juin », avec 83 %, lue sur https://projet-socialiste.fr/le-projet-socialiste-adopte-par-les-militantes/ (dateModified 2026-07-03). Ces pages ne donnent pas l'année dans le texte : 2026 est déduit des jours de la semaine (le 25 juin est un jeudi et le 30 juin un mardi en 2026, pas en 2025) et de la date de modification. Leur métadonnée datePublished (2025-06-30) paraît erronée. Un autre agent a lu une date de publication au 2026-06-11 pour la page « Être en sécurité(s) » (pos_canna_ps_projet_securites)."
+  },
+  {
+    "id": "l1taxea_pcf_carburants_initiative",
+    "organisme": "Parti communiste français",
+    "titre": "Carburants : une section, une initiative du 5 au 11 octobre",
+    "url": "https://www.pcf.fr/carburants_une_section_une_initiative_du_5_au_11_octobre",
+    "date_consultation": "2026-12-22",
+    "date_publication": "2026-09-30",
+    "type": "declaration",
+    "note": "[Question taxe carbone] Article d'actualité du site national du PCF, « Publié le 30 septembre 2026 » (datePublished 2026-09-30, dateModified 2026-12-04). Il appelle les sections à une semaine d'action, en présentant « Notre candidat » Fabien Roussel et ses propositions : « Avec des propositions précises: bloquer les carburants à 1,60 euro le litre, baisser les taxes prélevées par l’État et nationaliser TotalEnergies et Engie, aux côtés d’EDF. » La taxe carbone n'est pas nommée. Le tract du parti réutilisé (l1taxeb_pcf_tract_carburant, relu le 2026-12-22) dit : « Avec Fabien Roussel, nous exigeons : […] La baisse des taxes prélevées par l’Etat sur les carburants. »"
+  },
+  {
+    "id": "l1taxea_an_qag_20261028_carbonnel",
+    "organisme": "Assemblée nationale",
+    "titre": "Compte rendu de la première séance du mercredi 28 octobre 2026 — questions au Gouvernement, « Prix des carburants », M. Pierre-Henri Carbonnel (UDR)",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/premiere-seance-du-mercredi-28-octobre-2026",
+    "date_consultation": "2026-12-22",
+    "date_publication": "2026-10-28",
+    "type": "declaration",
+    "note": "[Question taxe carbone] Compte rendu lu le 2026-12-22. Question au Gouvernement « Prix des carburants » posée par M. Pierre-Henri Carbonnel, député du groupe UDR (Union des droites pour la République), qui parle au nom du groupe (« J’adresse toutes les condoléances du groupe UDR… ») : « Nous avons besoin de solutions durables. L’UDR et le RN défendent en particulier la réduction à 5,5 % du taux de TVA applicable à ce bien essentiel. » La taxe carbone n'est pas nommée. Ce n'est pas une intervention en commission mais une question au Gouvernement en séance publique, posée sur le temps du groupe. Piste non lue, bloquée : déclaration de M. Éric Ciotti, président de l'UDR, sur BFM TV le 20 septembre 2026 (TVA sur les carburants de 20 % à 5,5 %), rapportée par CNews et Europe 1 (pages refusées : 403) et publiée sur X (402)."
+  },
+  {
+    "id": "l1taxea_lfi_plan_pauvrete",
+    "organisme": "La France insoumise / campagne Mélenchon 2027",
+    "titre": "Comment nous allons abolir la pauvreté (plan thématique)",
+    "url": "https://melenchon2027.fr/plans-thematiques/pauvrete/",
+    "date_consultation": "2026-12-22",
+    "date_publication": "2026-11-13",
+    "type": "programme",
+    "note": "[Question taxe carbone] Page lue le 2026-12-22 (datePublished 2026-11-13, dateModified 2026-12-11). Mesure d'urgence : « Plafonner le prix des carburants à la pompe pour revenir dans un premier temps au prix d’1,70 € le litre tout en plafonnant les marges des raffineurs […] ». Ni la taxe carbone ni la fiscalité des carburants ne sont nommées : le plafond de prix est une piste, pas une position sur la composante carbone. Le programme (chapitre « Partager les richesses », pos_iprod_lfi_programme_economie_ch2, relu le 2026-12-22) dit seulement : « Bloquer et encadrer les prix des produits de première nécessité (alimentation, énergie, carburant) »."
+  }
+]
