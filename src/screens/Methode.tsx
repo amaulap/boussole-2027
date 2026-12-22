@@ -47,8 +47,8 @@ export default function Methode() {
     <section className="page" aria-labelledby="titre-methode">
       <h1 id="titre-methode">Méthode</h1>
       <p className="chapo">
-        Tout ce qui sert à calculer ton résultat est décrit ici. Le code et le contenu seront publiés en open source
-        (licence MIT prévue pour le code, CC BY-SA pour le contenu) ; cette publication n’est pas encore faite.
+        Tout ce qui sert à calculer ton résultat est décrit ici. Le code est sous licence libre MIT et le contenu
+        sous licence CC BY-SA 4.0 : tout peut être relu, vérifié et réutilisé.
       </p>
 
       <h2>1. Tes réponses</h2>
@@ -289,8 +289,8 @@ couverture(c) = nb de questions où c est positionné
       <h2>9. Signaler une erreur</h2>
       <p>
         Une erreur, une source mal citée, une formulation qui te paraît orientée ? Le guide de contribution
-        (CONTRIBUTING.md, en préparation) expliquera comment la signaler et comment proposer une correction, sources à
-        l’appui.
+        (fichier CONTRIBUTING.md du dépôt du projet) explique comment la signaler et comment proposer une correction,
+        sources à l’appui.
       </p>
 
       <p>

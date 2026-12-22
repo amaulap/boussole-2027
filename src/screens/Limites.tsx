@@ -65,6 +65,16 @@ export default function Limites() {
           toujours les deux ensemble.
         </li>
         <li>
+          <strong>Couverture inégale des candidats</strong> : certains candidats ont publié un programme complet, d’autres
+          un programme partiel ou aucun programme à ce jour. Leur couverture est donc très différente, et un score
+          élevé sur peu de questions ne se compare pas à un score sur toutes.
+        </li>
+        <li>
+          <strong>D’où viennent les positions</strong> : programmes, déclarations publiques ou votes au Parlement, chacun
+          pris à une date donnée. Elles ne sont ni des intentions devinées ni des sondages, et elles ont pu évoluer
+          depuis leur date.
+        </li>
+        <li>
           <strong>Positions de parti</strong> : faute de position personnelle, celle de son propre parti est utilisée (elle
           est alors étiquetée). Un candidat peut s’en écarter.
         </li>
