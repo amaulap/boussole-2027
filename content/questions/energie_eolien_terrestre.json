@@ -101,8 +101,7 @@
       "proposition_anonymisee": "Accélérer l'éolien, comme l'hydraulique, le solaire, les gaz renouvelables et la géoénergie, en parallèle d'une relance du nucléaire.",
       "citation_courte": "L'hydraulique, le solaire, l'éolien, les gaz renouvelables et la géoénergie doivent accélérer aussi.",
       "source_ids": [
-        "pos_enr_attal_plan_energie",
-        "reg_renaissance_le_parti"
+        "pos_enr_attal_plan_energie"
       ],
       "date": "2026-12-12",
       "statut": "verifie"
@@ -128,8 +127,7 @@
       "proposition_anonymisee": "Déployer massivement l'éolien, terrestre comme en mer, et le solaire, dans le cadre d'un passage à 100 % d'énergies renouvelables.",
       "citation_courte": "exige évidemment le déploiement massif du solaire et de l’éolien, terrestre comme maritime",
       "source_ids": [
-        "pos_eol_lfi_reponse_terra_nova",
-        "reg_prog_melenchon_2027"
+        "pos_eol_lfi_reponse_terra_nova"
       ],
       "date": "2026-11-26",
       "statut": "verifie"
@@ -172,14 +170,14 @@
     {
       "candidat_id": "parti_lr",
       "valeur": -1,
-      "origine": "declaration",
+      "origine": "programme",
       "via_parti": false,
-      "proposition_anonymisee": "Arrêter les subventions publiques à l'éolien et au photovoltaïque et laisser le marché arbitrer entre les sources d'électricité.",
-      "citation_courte": "Il n’y a donc aucune raison de continuer de les financer par des subventions publiques.",
+      "proposition_anonymisee": "Ne plus accorder d'argent public aux nouveaux projets éoliens et solaires ; ceux qui sont rentables sans aide resteraient autorisés.",
+      "citation_courte": "Plus un euro public pour de nouveaux projets éoliens et solaires",
       "source_ids": [
-        "pos_th35_lr_tribune_energie_2025"
+        "pos_eol_retailleau_mesure_85"
       ],
-      "date": "2025-07-02",
+      "date": "2026-09-22",
       "statut": "verifie"
     },
     {
@@ -291,7 +289,7 @@
         "pos_eol_an_amdt_447"
       ],
       "date": "2025-06-19",
-      "statut": "verifie"
+      "statut": "a_verifier"
     },
     {
       "candidat_id": "parti_place_publique",
@@ -328,8 +326,7 @@
       "proposition_anonymisee": "Déployer massivement l'éolien, terrestre comme en mer, et le solaire, dans le cadre d'un passage à 100 % d'énergies renouvelables.",
       "citation_courte": "exige évidemment le déploiement massif du solaire et de l’éolien, terrestre comme maritime",
       "source_ids": [
-        "pos_eol_lfi_reponse_terra_nova",
-        "reg_prog_melenchon_2027"
+        "pos_eol_lfi_reponse_terra_nova"
       ],
       "date": "2026-11-26",
       "statut": "verifie"
@@ -342,8 +339,7 @@
       "proposition_anonymisee": "Lancer un plan d'investissement pluriannuel dans toutes les énergies renouvelables, avec des plans régionaux mobilisant notamment le vent et le soleil.",
       "source_ids": [
         "pos_canna_placepublique_acte1",
-        "pos_canna_presse_publicsenat_acte1",
-        "pos_enr_glucksmann_souverainete"
+        "pos_canna_presse_publicsenat_acte1"
       ],
       "date": "2025-06-23",
       "statut": "verifie",
@@ -496,8 +492,7 @@
       "proposition_anonymisee": "Arrêter définitivement toute nouvelle éolienne, sur terre comme en mer, et engager le démantèlement des éoliennes déjà installées.",
       "citation_courte": "il n’y a aucune raison de poursuivre le développement des éoliennes en France",
       "source_ids": [
-        "pos_fdp_philippot_projet_pdf",
-        "reg_prog_philippot_2027"
+        "pos_fdp_philippot_projet_pdf"
       ],
       "date": "2026-09-24",
       "statut": "verifie"

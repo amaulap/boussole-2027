@@ -4,10 +4,6 @@
   "unite": "MtCO₂e",
   "serie": [
     {
-      "periode": "1990",
-      "valeur": 125.4
-    },
-    {
       "periode": "2024",
       "valeur": 125.4
     },
@@ -20,5 +16,5 @@
     "ene_ministere_secten_2026"
   ],
   "nature": "fait",
-  "note_methodo": "Citepa, SECTEN 2026 (fiche du ministère, p. 14) : secteur des transports (routier, aérien et maritime domestiques, ferroviaire). Le transport routier représente 94 % du secteur (117 MtCO₂e en 2024). 2025 = estimation provisoire. La fiche donne aussi des valeurs arrondies (124 et 123 MtCO₂e) dans un autre paragraphe ; les valeurs détaillées sont retenues ici. Cible 2030 indiquée par la même source : 92 MtCO₂e."
+  "note_methodo": "Citepa, SECTEN 2026 (fiche du ministère, p. 14) : secteur des transports (routier, aérien et maritime domestiques, ferroviaire). Le transport routier représente 94 % du secteur (117 MtCO₂e en 2024). 2025 = estimation provisoire. La fiche donne aussi des valeurs arrondies (124 et 123 MtCO₂e) dans un autre paragraphe ; les valeurs détaillées sont retenues ici. Cible 2030 indiquée par la même source : 92 MtCO₂e. Le niveau de 1990 n'est pas repris : la fiche donne 125,4 MtCO₂e pour 1990 comme pour 2024 tout en indiquant « -2 % depuis 1990 » (contradiction signalée lors de la vérification de décembre 2026)."
 }

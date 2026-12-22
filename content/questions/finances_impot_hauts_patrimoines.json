@@ -58,7 +58,7 @@
     }
   ],
   "consensus_experts": "divise",
-  "consensus_note": "Les économistes divergent. Les travaux de l'IPP et du CAE établissent une baisse du taux effectif d'imposition au sommet et un exil fiscal limité, mais le même Focus du CAE souligne l'ampleur des réactions d'optimisation. Les estimations de rendement vont de 2 à 3 Md€ à 15 à 25 Md€ selon les hypothèses (rapport du Sénat, qui a recommandé le rejet).",
+  "consensus_note": "Les économistes divergent. Les travaux de l'IPP cités par le Sénat montrent une baisse du taux effectif d'imposition au sommet, et le Focus du CAE un exil fiscal limité, mais le même Focus du CAE souligne l'ampleur des réactions d'optimisation. Les estimations de rendement vont de 2 à 3 Md€ à 15 à 25 Md€ selon les hypothèses (rapport du Sénat, qui a recommandé le rejet).",
   "consensus_source_ids": [
     "fin_senat_rapport_689_impot_plancher",
     "fin_cae_focus_118_exil_fiscal",
@@ -97,14 +97,12 @@
       "valeur": -1,
       "origine": "programme",
       "via_parti": false,
-      "proposition_anonymisee": "S'engager à n'augmenter aucun impôt pendant le quinquennat et à financer le redressement par des économies.",
+      "proposition_anonymisee": "N’augmenter aucun impôt pendant le quinquennat, ce qui exclut un nouvel impôt sur les grands patrimoines.",
       "citation_courte": "Aucun impôt n'augmente pendant cinq ans.",
       "source_ids": [
-        "pos_ihp_attal_aucune_hausse_impots",
-        "reg_prog_attal_2027",
-        "reg_renaissance_le_parti"
+        "pos_ihp_attal_aucune_hausse_impots"
       ],
-      "date": "2026-12-12",
+      "date": "2026-07-03",
       "statut": "verifie"
     },
     {
@@ -152,12 +150,12 @@
       "valeur": 2,
       "origine": "declaration",
       "via_parti": false,
-      "proposition_anonymisee": "Faire de l'impôt minimum sur les très grandes fortunes l'une des priorités de recettes du budget.",
+      "proposition_anonymisee": "Instaurer l'impôt minimum sur les très grandes fortunes, parmi d'autres recettes de justice fiscale.",
       "citation_courte": "taxe Zucman, taxation des héritages très élevés, taxe sur les géants du numérique",
       "source_ids": [
         "pos_ihp_ps_priorites_budget_2027"
       ],
-      "date": "2026-09-24",
+      "date": "2026-10-01",
       "statut": "verifie"
     },
     {
@@ -251,11 +249,9 @@
       "proposition_anonymisee": "S'engager à ne créer aucun nouvel impôt pendant le quinquennat.",
       "citation_courte": "Ne créer aucun nouvel impôt pendant cinq ans.",
       "source_ids": [
-        "pos_def3_philippe_comptes_publics",
-        "reg_prog_philippe_2027",
-        "pos_fdp_horizons_organisation"
+        "pos_def3_philippe_comptes_publics"
       ],
-      "date": "2026-11-30",
+      "date": "2026-11-18",
       "statut": "verifie"
     },
     {
@@ -293,7 +289,7 @@
         "fin_an_amendement_i2566_plf2027"
       ],
       "date": "2026-10-16",
-      "statut": "verifie"
+      "statut": "a_verifier"
     },
     {
       "candidat_id": "parti_udr",
@@ -369,13 +365,12 @@
       "valeur": -1,
       "origine": "programme",
       "via_parti": false,
-      "proposition_anonymisee": "S'engager à n'augmenter aucun impôt pendant le quinquennat et à financer le redressement par des économies.",
+      "proposition_anonymisee": "N’augmenter aucun impôt pendant le quinquennat, ce qui exclut un nouvel impôt sur les grands patrimoines.",
       "citation_courte": "Aucun impôt n'augmente pendant cinq ans.",
       "source_ids": [
-        "pos_ihp_attal_aucune_hausse_impots",
-        "reg_prog_attal_2027"
+        "pos_ihp_attal_aucune_hausse_impots"
       ],
-      "date": "2026-12-12",
+      "date": "2026-07-03",
       "statut": "verifie"
     },
     {
@@ -386,8 +381,7 @@
       "proposition_anonymisee": "S'engager à ne créer aucun nouvel impôt pendant le quinquennat.",
       "citation_courte": "Ne créer aucun nouvel impôt pendant cinq ans.",
       "source_ids": [
-        "pos_def3_philippe_comptes_publics",
-        "reg_prog_philippe_2027"
+        "pos_def3_philippe_comptes_publics"
       ],
       "date": "2026-11-18",
       "statut": "verifie"
@@ -442,8 +436,7 @@
       "proposition_anonymisee": "Rétablir un impôt sur la fortune hors biens professionnels et ajouter une contribution de 0,3 % sur le patrimoine professionnel des très grandes fortunes.",
       "citation_courte": "Une contribution de 0,3% s’applique en plus au patrimoine professionnel des très grandes fortunes",
       "source_ids": [
-        "pos_fdp_equinoxe_contre_budget_2027",
-        "reg_prog_mikolajczak_2027"
+        "pos_fdp_equinoxe_contre_budget_2027"
       ],
       "date": "2026-11-22",
       "statut": "verifie"
@@ -486,8 +479,8 @@
       "proposition_anonymisee": "Rétablir un impôt annuel sur la fortune, selon un barème proche de celui de 2016.",
       "citation_courte": "En rétablissant l’Impôt sur la Fortune, suivant un barème proche de celui de 2016",
       "source_ids": [
-        "reg_prog_villepin_2027",
-        "pos_def3_presse_lcp_villepin"
+        "pos_def3_presse_lcp_villepin",
+        "pos_enr_villepin_chapitre1"
       ],
       "date": "2026-11-20",
       "statut": "verifie"
@@ -515,7 +508,7 @@
     },
     {
       "candidat_id": "candidat_eric_zemmour",
-      "valeur": -2,
+      "valeur": -1,
       "origine": "programme",
       "via_parti": false,
       "proposition_anonymisee": "Supprimer l'impôt sur la fortune existant ainsi que les droits de succession.",

@@ -76,8 +76,7 @@
       "proposition_anonymisee": "S'opposer au rétablissement des peines minimales, jugées inefficaces, et privilégier des peines courtes réellement exécutées et individualisées.",
       "citation_courte": "Considérant que la rigidité ne fait pas l’autorité, nous ne la soutiendrons pas.",
       "source_ids": [
-        "pos_pp_cion_epr_marion",
-        "reg_renaissance_le_parti"
+        "pos_pp_cion_epr_marion"
       ],
       "date": "2026-11-18",
       "statut": "verifie"
@@ -93,7 +92,7 @@
         "pos_pp_an_amdt_cl1_lfi",
         "pos_pp_cion_lfi_martin"
       ],
-      "date": "2026-11-12",
+      "date": "2026-11-18",
       "statut": "verifie"
     },
     {
@@ -118,8 +117,7 @@
       "citation_courte": "garantir l’exécution effective d’une peine minimale dès la première condamnation pour violences volontaires",
       "source_ids": [
         "pos_pp_an_ppl3335_peine_minimale",
-        "pos_pp_an_seance_20261126",
-        "pos_pp_senat_rapport219_peines_planchers"
+        "pos_pp_an_seance_20261126"
       ],
       "date": "2026-10-13",
       "statut": "verifie"
@@ -145,21 +143,20 @@
       "proposition_anonymisee": "Approuver des seuils de peine auxquels le juge peut déroger par décision motivée, mais revoir le texte proposé (mineurs, marge du juge, moyens).",
       "citation_courte": "laisse au juge la faculté d’y déroger par une décision motivée",
       "source_ids": [
-        "pos_pp_cion_dem_brocard",
-        "reg_modem_accueil"
+        "pos_pp_cion_dem_brocard"
       ],
       "date": "2026-11-18",
-      "statut": "verifie"
+      "statut": "a_verifier"
     },
     {
       "candidat_id": "parti_horizons",
-      "valeur": 1,
-      "origine": "declaration",
+      "valeur": 2,
+      "origine": "programme",
       "via_parti": false,
-      "proposition_anonymisee": "Rétablir des peines minimales pour certaines violences, en récidive ou contre les dépositaires de l'autorité publique, sur une base juridique solide.",
-      "citation_courte": "nous avons défendu le rétablissement des peines minimales pour les violences commises en récidive",
+      "proposition_anonymisee": "Rétablir les peines minimales, en particulier pour les violences graves et les atteintes aux forces de l'ordre, aux pompiers et aux professeurs.",
+      "citation_courte": "Le rétablissement des peines planchers.",
       "source_ids": [
-        "pos_pp_cion_hor_albertini"
+        "pos_prison_philippe_justice"
       ],
       "date": "2026-11-18",
       "statut": "verifie"
@@ -222,7 +219,7 @@
         "pos_pp_an_amdt_cl1_lfi",
         "pos_pp_cion_lfi_martin"
       ],
-      "date": "2026-11-12",
+      "date": "2026-11-18",
       "statut": "verifie"
     },
     {
@@ -241,8 +238,7 @@
       "via_parti": true,
       "proposition_anonymisee": "S'opposer au rétablissement des peines minimales, jugées inefficaces, et privilégier des peines courtes réellement exécutées et individualisées.",
       "source_ids": [
-        "pos_pp_cion_epr_marion",
-        "reg_renaissance_le_parti"
+        "pos_pp_cion_epr_marion"
       ],
       "date": "2026-11-18",
       "statut": "verifie"
@@ -268,8 +264,7 @@
       "proposition_anonymisee": "Instaurer des peines minimales de prison ferme dès la première condamnation pour violences volontaires, sauf décision spécialement motivée du juge.",
       "source_ids": [
         "pos_pp_an_ppl3335_peine_minimale",
-        "pos_pp_an_seance_20261126",
-        "pos_pp_senat_rapport219_peines_planchers"
+        "pos_pp_an_seance_20261126"
       ],
       "date": "2026-10-13",
       "statut": "verifie"
@@ -350,7 +345,7 @@
     },
     {
       "candidat_id": "candidat_david_lisnard",
-      "valeur": 2,
+      "valeur": 1,
       "origine": "programme",
       "via_parti": false,
       "proposition_anonymisee": "Rétablir les peines minimales pour les récidivistes et appliquer une sanction, même courte, dès la première infraction.",

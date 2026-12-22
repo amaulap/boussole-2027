@@ -45,7 +45,7 @@
       ]
     },
     {
-      "texte": "L'effort serait inhabituel : selon la Cour des comptes, revenir sous 3 % dès 2029 exigerait de baisser la dépense primaire de 0,5 % par an en volume, après 37 Md€ de hausses d'impôts, alors qu'elle progressait de 1,0 % par an avant la crise sanitaire.",
+      "texte": "L'effort serait important : selon la Cour des comptes, revenir sous 3 % dès 2029 exigerait de baisser la dépense primaire de 0,5 % par an en volume, après 37 Md€ de hausses d'impôts, alors qu'elle progressait de 1,0 % par an avant la crise sanitaire, même si elle juge cette ampleur « pas inédite ».",
       "nature": "fait",
       "source_ids": [
         "fin_ccomptes_spfp_2026"
@@ -58,7 +58,7 @@
     }
   ],
   "consensus_experts": "partiel",
-  "consensus_note": "La Cour des comptes (rapport de juin 2026) juge le retour sous 3 % indispensable et urgent ; la commission des finances de l'Assemblée souligne la hausse de la charge de la dette. L'OFCE ne conteste pas l'objectif mais chiffre le coût de la consolidation pour la croissance. Le désaccord porte surtout sur le rythme et la composition de l'effort (dépenses ou impôts), moins sur l'objectif lui-même.",
+  "consensus_note": "La Cour des comptes (rapport de juin 2026) juge le retour sous 3 % « indispensable » et presse le Gouvernement de préciser ses objectifs ; la commission des finances de l'Assemblée souligne la hausse de la charge de la dette. L'OFCE chiffre le coût de la consolidation pour la croissance. Le désaccord porte surtout sur le rythme et la composition de l'effort (dépenses ou impôts), moins sur l'objectif lui-même.",
   "consensus_source_ids": [
     "fin_ccomptes_spfp_2026",
     "fin_ofce_prevision_avril_2026",
@@ -99,8 +99,7 @@
       "proposition_anonymisee": "Ramener le déficit public sous 3 % du PIB avant 2032, comme première étape vers l'équilibre des comptes.",
       "citation_courte": "Ramener le déficit public sous la barre des 3 % du PIB avant 2032",
       "source_ids": [
-        "pos_def3_attal_deficit_3pct",
-        "reg_renaissance_le_parti"
+        "pos_def3_attal_deficit_3pct"
       ],
       "date": "2026-11-23",
       "statut": "verifie"
@@ -138,9 +137,7 @@
       "proposition_anonymisee": "Repasser sous 3 % du PIB de déficit en 2031 (2,8 %), puis atteindre 2,2 % en 2032.",
       "citation_courte": "le déficit repasse sous 3 % en 2031 (2,8 %)",
       "source_ids": [
-        "pos_def3_retailleau_reduire_deficit",
-        "pos_def3_presse_lcp_designation_lr",
-        "pos_fdp_lr_retailleau_interview_aout_2026"
+        "pos_def3_retailleau_reduire_deficit"
       ],
       "date": "2026-11-12",
       "statut": "verifie"
@@ -171,8 +168,7 @@
       "proposition_anonymisee": "Ramener le déficit public sous 2,5 % du PIB à la fin du quinquennat, avec une règle d'or adoptée par référendum.",
       "citation_courte": "ramener le déficit sous 2,5 % de la richesse nationale à la fin du quinquennat",
       "source_ids": [
-        "pos_def3_philippe_comptes_publics",
-        "pos_fdp_horizons_organisation"
+        "pos_def3_philippe_comptes_publics"
       ],
       "date": "2026-11-18",
       "statut": "verifie"

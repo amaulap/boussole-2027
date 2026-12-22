@@ -17,7 +17,7 @@ Licence du contenu : CC BY-SA (le code est sous MIT).
 > 16 questions, 33 indicateurs, 30 candidats/partis, dont Place publique ajouté au lot 1). Le contenu FACTICE de la phase 2 vit dans
 > `src/test/fixtures/content-factice/` et ne sert qu'aux tests de l'UI (via `src/test/contenuFactice.ts`). Le contenu
 > réel est désormais validé en **mode strict** partout : `npm run build` (prebuild), `npm test` (`content.test.ts`)
-> et `npm run validate-content:strict` exigent 0 erreur et aucun contenu factice. Bilans : `docs/PHASE3_RAPPORT.md`, `docs/LOT1_RAPPORT.md`.
+> et `npm run validate-content:strict` exigent 0 erreur et aucun contenu factice. Bilans : `docs/PHASE3_RAPPORT.md`, `docs/LOT1_RAPPORT.md`, `docs/VERIFICATION.md` (vérification indépendante de la phase 4).
 
 ---
 

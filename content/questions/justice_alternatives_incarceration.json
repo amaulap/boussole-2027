@@ -2,7 +2,7 @@
   "id": "justice_alternatives_incarceration",
   "theme_id": "justice",
   "intitule": "Faut-il privilégier les peines alternatives (bracelet électronique, travail d'intérêt général) à la prison pour les courtes peines ?",
-  "contexte": "Depuis la loi du 23 mars 2019 (« bloc-peine »), une peine de prison ferme de moins de six mois doit être aménagée sauf impossibilité, et une peine de six mois à un an doit l'être si la situation du condamné le permet. Au 1er novembre 2026, 16 778 personnes étaient placées en détention à domicile sous surveillance électronique. Une proposition de loi revenant sur ces règles a été adoptée par l'Assemblée (avril 2025) et le Sénat (juillet 2025) ; en deuxième lecture, la commission des lois de l'Assemblée l'a rejetée le 1er avril 2026, et aucune adoption définitive n'a pu être vérifiée.",
+  "contexte": "Depuis la loi du 23 mars 2019 (« bloc-peine »), une peine de prison ferme de moins de six mois doit être aménagée sauf impossibilité, et une peine de six mois à un an doit l'être si la situation du condamné le permet. Au 1er novembre 2026, 16 778 personnes étaient placées en détention à domicile sous surveillance électronique. Une proposition de loi revenant sur ces règles, adoptée en 2025 par l'Assemblée et le Sénat, a été rejetée en deuxième lecture par la commission des lois de l'Assemblée le 1er avril 2026, et aucune adoption définitive n'a pu être vérifiée.",
   "indicateurs": [
     "justice_recidive_sortants_1an",
     "justice_part_peines_6mois_1an",
@@ -102,6 +102,18 @@
       "statut": "verifie"
     },
     {
+      "candidat_id": "parti_renaissance",
+      "valeur": -1,
+      "origine": "programme",
+      "proposition_anonymisee": "Supprimer les aménagements de peine pour les multirécidivistes, ainsi que les remises de peine.",
+      "citation_courte": "Supprimer les remises de peine, ainsi que les aménagements de peine pour les multirécidivistes",
+      "source_ids": [
+        "pos_altinc_attal_remises_amenagements"
+      ],
+      "date": "2026-12-12",
+      "statut": "verifie"
+    },
+    {
       "candidat_id": "parti_lfi",
       "valeur": 2,
       "origine": "vote",
@@ -192,6 +204,18 @@
       "statut": "verifie"
     },
     {
+      "candidat_id": "parti_horizons",
+      "valeur": -1,
+      "origine": "programme",
+      "proposition_anonymisee": "Prononcer des peines de prison courtes dès la première infraction et créer des places de prison dédiées aux courtes peines.",
+      "citation_courte": "Des peines de prison courtes, dès la première infraction.",
+      "source_ids": [
+        "pos_prison_philippe_justice"
+      ],
+      "date": "2026-11-18",
+      "statut": "verifie"
+    },
+    {
       "candidat_id": "parti_pcf",
       "valeur": 1,
       "origine": "vote",
@@ -204,7 +228,7 @@
         "pos_altinc_an_cr_cion_lois_20260401"
       ],
       "date": "2025-04-03",
-      "statut": "verifie"
+      "statut": "a_verifier"
     },
     {
       "candidat_id": "parti_udr",
@@ -284,7 +308,7 @@
     },
     {
       "candidat_id": "candidat_edouard_philippe",
-      "valeur": -2,
+      "valeur": -1,
       "origine": "programme",
       "via_parti": false,
       "proposition_anonymisee": "Prononcer des peines de prison courtes dès la première infraction et créer des places de prison dédiées aux courtes peines.",
@@ -400,7 +424,7 @@
     },
     {
       "candidat_id": "candidat_david_lisnard",
-      "valeur": -2,
+      "valeur": -1,
       "origine": "programme",
       "via_parti": false,
       "proposition_anonymisee": "Mettre fin aux aménagements de peine décidés dès l'audience et appliquer une sanction, même courte, dès la première infraction.",

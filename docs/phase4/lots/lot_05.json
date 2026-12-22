@@ -1,0 +1,1293 @@
+[
+ {
+  "source": {
+   "id": "l1pp_pp_nos_elus",
+   "organisme": "Place publique",
+   "titre": "Nos élus — parlementaires et élus locaux de Place publique",
+   "url": "https://place-publique.eu/pages/3jXB7eODOrjUl2x99Q7azY/nos-elus",
+   "date_consultation": "2026-12-22",
+   "type": "declaration",
+   "note": "Page officielle lue le 2026-12-22 (non datée). « Nos parlementaires » : Parlement européen : Raphaël Glucksmann, Aurore Lalucq, Thomas Pellerin-Carlin ; Sénat : Bernard Jomier (Paris), Grégory Blanc (Maine-et-Loire) ; Assemblée nationale : « Rousseau Aurélien - 7e circonscription des Yvelines (78) » et « Houlié Sacha - 2e circonscription de la Vienne (86) ». Le groupe de ces deux députés est lu sur leurs fiches officielles (l1pp_an_depute_rousseau, l1pp_an_depute_houlie)."
+  },
+  "elements": [
+   {
+    "type": "statut_candidature",
+    "entite": "parti_place_publique",
+    "nom": "Place publique",
+    "statut": "sans_objet"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "l1pp_pp_trombinoscope",
+   "organisme": "Place publique",
+   "titre": "Notre organisation (trombinoscope des instances du parti)",
+   "url": "https://place-publique.eu/trombinoscope",
+   "date_consultation": "2026-12-22",
+   "type": "declaration",
+   "note": "Page officielle du parti lue le 2026-12-22 (non datée), lien « Notre organisation » du pied de page de place-publique.eu. Rubrique « Co-présidence » : « Raphaël Glucksmann — Co-Président » ; « Aurore Lalucq — Co-présidente ». Mêmes mentions dans la rubrique « Assemblée Politique Nationale ». Établit que R. Glucksmann dirige aujourd'hui Place publique (co-président). La lettre de candidature publiée sur le site du parti le 25 août 2026 (https://place-publique.eu/posts/2fgDdljEIy36rgxBjRyiQZ/raphael-glucksmann-sa-lettre-aux-francais, lue le même jour) est aussi signée « Raphaël Glucksmann, Co-Président »."
+  },
+  "elements": [
+   {
+    "type": "statut_candidature",
+    "entite": "parti_place_publique",
+    "nom": "Place publique",
+    "statut": "sans_objet"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_canna_placepublique_acte1",
+   "organisme": "Place publique",
+   "titre": "Acte un — notre vision pour la France : les chantiers de Place publique pour redonner vie à la promesse républicaine (PDF)",
+   "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf",
+   "date_consultation": "2026-12-22",
+   "date_publication": "2025-06-23",
+   "type": "declaration",
+   "note": "PDF lu le 2026-12-17 (88 pages ; aucune date imprimée, la date de présentation, 23 juin 2025, est lue sur pos_canna_presse_publicsenat_acte1). Chantier sécurité (vers la p. 60) : « Organiser une convention citoyenne sur la politique vis-à-vis des drogues, notamment la question de la légalisation du cannabis. » Projet du mouvement de R. Glucksmann (Place publique), antérieur à sa candidature ; son livret de programme 2027 (« Révolution écologique », reg_prog_glucksmann_2027, PDF lu le 2026-12-17) ne parle pas du cannabis. Codage 0 : renvoi explicite de la décision à une convention citoyenne, sans prise de parti pour ou contre. | Intégration du lot 1 (2026-12-22) : PDF relu le 2026-12-22 (fusion avec l'ancien id l1marcheb_pp_acte1, même URL). Ours : « Co-directrice et co-directeur de la publication : Aurore Lalucq et Raphaël Glucksmann ». Passages utilisés : chantier 6 « Réussir la révolution énergétique pour tous » (p. 16-17 du PDF) : « Lancer un grand plan d’investissement pluriannuel dans toutes les énergies renouvelables. Élaborer des plans d’investissement à l’échelle régionale basés sur les besoins et richesses naturelles du territoire : soleil, vent, rivière, chaleur du sous-sol, récupération de chaleur, bioénergies, énergies hydrauliques et marines. » ; « Conforter le rôle du nucléaire, énergie pilotable et décarbonée, en assurant la sûreté des centrales existantes et la construction à temps de nouvelles unités. » ; « Fixer une partie de la facture des ménages, entreprises, industriels et collectivités sur le coût de production de notre électricité nucléaire et renouvelable, et non plus sur un prix de marché très volatile et soumis aux aléas géopolitiques. » ; « Annuler la hausse de taxe sur l’électricité imposée en 2024. » Chantier « Sauver nos services publics » (p. 48) : « Revaloriser les salaires des agents, recruter là où les besoins sont criants et renforcer l’attractivité de la fonction publique ». Chantier « Vivre en sécurité » (p. 59-60) : réponses qui « doivent aller plus loin que des postures martiales inefficaces » ; convention citoyenne sur les drogues. Chantier 30 « Rendre la justice plus proche des citoyens et plus efficace » (p. 61) : délits mineurs traités localement « grâce à la médiation, aux travaux d’intérêt général et aux sanctions pédagogiques » ; « Déployer massivement la justice restaurative et les travaux d’intérêt général (TIG) » ; « Lutter contre la surpopulation carcérale en adaptant les peines aux profils des détenus, en investissant dans des prisons rénovées et dignes ». P. 85 (finances) : « Assainir durablement les finances publiques par une trajectoire crédible de désendettement » ; « Effort fiscal nouveau, ciblé sur les très hauts patrimoines et les grands groupes » ; « Renforcer la fiscalité écologique, avec la suppression des niches polluantes et des exemptions injustifiables ». Date : présentation le 23 juin 2025 (pos_canna_presse_publicsenat_acte1 ; l1marcheb_presse_linkiesta_acte1 ; nom de fichier d’origine « 20250623_Projet_placepublique_acte1 ») ; les métadonnées du fichier actuel (15 octobre 2026) correspondent à une nouvelle mise en ligne. Ce n’est pas le programme présidentiel 2027 (le texte se présente comme « le point de départ d’une année de débats ») : type « declaration »."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "energie_eolien_terrestre",
+    "intitule": "Faut-il poursuivre le développement de l'éolien terrestre ?",
+    "entite": "parti_place_publique",
+    "nom": "Place publique",
+    "valeur": 1,
+    "origine": "declaration",
+    "date": "2025-06-23",
+    "proposition_anonymisee": "Lancer un plan d'investissement pluriannuel dans toutes les énergies renouvelables, avec des plans régionaux mobilisant notamment le vent et le soleil.",
+    "citation_courte": "richesses naturelles du territoire : soleil, vent, rivière, chaleur du sous-sol"
+   },
+   {
+    "type": "position",
+    "question": "energie_eolien_terrestre",
+    "intitule": "Faut-il poursuivre le développement de l'éolien terrestre ?",
+    "entite": "candidat_raphael_glucksmann",
+    "nom": "Raphaël Glucksmann",
+    "valeur": 1,
+    "origine": "declaration",
+    "date": "2025-06-23",
+    "proposition_anonymisee": "Lancer un plan d'investissement pluriannuel dans toutes les énergies renouvelables, avec des plans régionaux mobilisant notamment le vent et le soleil.",
+    "citation_courte": "richesses naturelles du territoire : soleil, vent, rivière, chaleur du sous-sol"
+   },
+   {
+    "type": "position",
+    "question": "energie_marche_europeen",
+    "intitule": "Faut-il que la France fixe ses prix de l'électricité en dehors du marché européen ?",
+    "entite": "parti_place_publique",
+    "nom": "Place publique",
+    "valeur": 1,
+    "origine": "declaration",
+    "date": "2025-06-23",
+    "proposition_anonymisee": "Fixer une partie de la facture d'électricité sur le coût de production national, nucléaire et renouvelable, plutôt que sur un prix de marché volatil.",
+    "citation_courte": "et non plus sur un prix de marché très volatile et soumis aux aléas géopolitiques"
+   },
+   {
+    "type": "position",
+    "question": "energie_marche_europeen",
+    "intitule": "Faut-il que la France fixe ses prix de l'électricité en dehors du marché européen ?",
+    "entite": "candidat_raphael_glucksmann",
+    "nom": "Raphaël Glucksmann",
+    "valeur": 1,
+    "origine": "declaration",
+    "date": "2025-06-23",
+    "proposition_anonymisee": "Fixer une partie de la facture d'électricité sur le coût de production national, nucléaire et renouvelable, plutôt que sur un prix de marché volatil.",
+    "citation_courte": "et non plus sur un prix de marché très volatile et soumis aux aléas géopolitiques"
+   },
+   {
+    "type": "position",
+    "question": "justice_alternatives_incarceration",
+    "intitule": "Faut-il privilégier les peines alternatives (bracelet électronique, travail d'intérêt général) à la prison pour les courtes peines ?",
+    "entite": "parti_place_publique",
+    "nom": "Place publique",
+    "valeur": 1,
+    "origine": "declaration",
+    "date": "2025-06-23",
+    "proposition_anonymisee": "Déployer massivement les travaux d'intérêt général et la justice restaurative, et traiter localement les petits délits par la médiation et des sanctions pédagogiques.",
+    "citation_courte": "Déployer massivement la justice restaurative et les travaux d’intérêt général (TIG)"
+   },
+   {
+    "type": "position",
+    "question": "justice_alternatives_incarceration",
+    "intitule": "Faut-il privilégier les peines alternatives (bracelet électronique, travail d'intérêt général) à la prison pour les courtes peines ?",
+    "entite": "candidat_raphael_glucksmann",
+    "nom": "Raphaël Glucksmann",
+    "valeur": 1,
+    "origine": "declaration",
+    "date": "2025-06-23",
+    "proposition_anonymisee": "Déployer massivement les travaux d'intérêt général et la justice restaurative, et traiter localement les petits délits par la médiation et des sanctions pédagogiques.",
+    "citation_courte": "Déployer massivement la justice restaurative et les travaux d’intérêt général (TIG)"
+   },
+   {
+    "type": "position",
+    "question": "justice_cannabis",
+    "intitule": "Faut-il légaliser la vente de cannabis à usage récréatif aux adultes, sous contrôle de l'État ?",
+    "entite": "parti_place_publique",
+    "nom": "Place publique",
+    "valeur": 0,
+    "origine": "declaration",
+    "date": "2025-06-23",
+    "proposition_anonymisee": "Organiser une convention citoyenne sur la politique en matière de drogues, notamment sur la question de la légalisation du cannabis.",
+    "citation_courte": "Organiser une convention citoyenne sur la politique vis-à-vis des drogues"
+   },
+   {
+    "type": "position",
+    "question": "justice_cannabis",
+    "intitule": "Faut-il légaliser la vente de cannabis à usage récréatif aux adultes, sous contrôle de l'État ?",
+    "entite": "candidat_raphael_glucksmann",
+    "nom": "Raphaël Glucksmann",
+    "valeur": 0,
+    "origine": "declaration",
+    "date": "2025-06-23",
+    "proposition_anonymisee": "Organiser une convention citoyenne sur la politique en matière de drogues, notamment sur la question de la légalisation du cannabis.",
+    "citation_courte": "Organiser une convention citoyenne sur la politique vis-à-vis des drogues"
+   },
+   {
+    "type": "position",
+    "question": "energie_nouveaux_reacteurs",
+    "intitule": "Faut-il construire de nouveaux réacteurs nucléaires ?",
+    "entite": "parti_place_publique",
+    "nom": "Place publique",
+    "valeur": 1,
+    "origine": "declaration",
+    "date": "2025-06-23",
+    "proposition_anonymisee": "Conforter le nucléaire en assurant la sûreté des centrales existantes et la construction à temps de nouveaux réacteurs.",
+    "citation_courte": "en assurant la sûreté des centrales existantes et la construction à temps de nouvelles unités"
+   },
+   {
+    "type": "position",
+    "question": "energie_nouveaux_reacteurs",
+    "intitule": "Faut-il construire de nouveaux réacteurs nucléaires ?",
+    "entite": "candidat_raphael_glucksmann",
+    "nom": "Raphaël Glucksmann",
+    "valeur": 1,
+    "origine": "declaration",
+    "date": "2025-06-23",
+    "proposition_anonymisee": "Conforter le nucléaire en assurant la sûreté des centrales existantes et la construction à temps de nouveaux réacteurs.",
+    "citation_courte": "en assurant la sûreté des centrales existantes et la construction à temps de nouvelles unités"
+   },
+   {
+    "type": "position",
+    "question": "finances_effectifs_fp",
+    "intitule": "Faut-il réduire les effectifs de la fonction publique ?",
+    "entite": "parti_place_publique",
+    "nom": "Place publique",
+    "valeur": -1,
+    "origine": "declaration",
+    "date": "2025-06-23",
+    "proposition_anonymisee": "Recruter des agents publics là où les besoins sont criants, notamment dans la justice et l'administration pénitentiaire, et revaloriser leurs salaires.",
+    "citation_courte": "Revaloriser les salaires des agents, recruter là où les besoins sont criants"
+   },
+   {
+    "type": "position",
+    "question": "finances_effectifs_fp",
+    "intitule": "Faut-il réduire les effectifs de la fonction publique ?",
+    "entite": "candidat_raphael_glucksmann",
+    "nom": "Raphaël Glucksmann",
+    "valeur": -1,
+    "origine": "declaration",
+    "date": "2025-06-23",
+    "proposition_anonymisee": "Recruter des agents publics là où les besoins sont criants, notamment dans la justice et l'administration pénitentiaire, et revaloriser leurs salaires.",
+    "citation_courte": "Revaloriser les salaires des agents, recruter là où les besoins sont criants"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "l1marchea_ps_projet_vivre_libres",
+   "organisme": "Parti socialiste",
+   "titre": "Le projet socialiste — « Vivre libres », section « Produire de l'énergie propre, sûre et bon marché »",
+   "url": "https://projet-socialiste.fr/projet/vivre-libres/",
+   "date_consultation": "2026-12-22",
+   "date_publication": "2026-08-11",
+   "type": "programme",
+   "note": "Page lue le 2026-12-22 (date de publication retenue : dernière mise à jour de la page, métadonnée og:updated_time 2026-08-11). Propositions, section « Produire de l'énergie propre, sûre et bon marché » : « Sortir l’électricité de la logique de marché pour garantir l’accès de toutes et tous à une énergie abordable, en étendant les tarifs réglementés pour les particuliers, les services publics et les entreprises. Réserver la logique de marché aux échanges transfrontaliers. » Le projet a été adopté par les adhérents à 83 % un « jeudi 25 juin » selon https://projet-socialiste.fr/le-projet-socialiste-adopte-par-les-militantes/ (lu le 2026-12-22 ; l'année n'est pas écrite dans l'article : le 25 juin tombe un jeudi en 2026, alors que la métadonnée de publication de l'article indique 2025-06-30)."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "energie_marche_europeen",
+    "intitule": "Faut-il que la France fixe ses prix de l'électricité en dehors du marché européen ?",
+    "entite": "parti_ps",
+    "nom": "Parti socialiste",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-08-11",
+    "proposition_anonymisee": "Sortir l'électricité de la logique de marché en étendant les tarifs réglementés à tous les consommateurs, le marché étant réservé aux échanges transfrontaliers.",
+    "citation_courte": "Réserver la logique de marché aux échanges transfrontaliers."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "l1taxea_ps_projet_refaire_societe",
+   "organisme": "Parti socialiste",
+   "titre": "Le projet socialiste — « Refaire société »",
+   "url": "https://projet-socialiste.fr/projet/refaire-societe/",
+   "date_consultation": "2026-12-22",
+   "date_publication": "2026-06-30",
+   "type": "programme",
+   "note": "[Question taxe carbone] Page lue le 2026-12-22. Liste de propositions sur la fiscalité : « Construire une fiscalité écologique et du carbone, compensée par une baisse des impôts touchant les classes populaires. » La page n'affiche pas de date et n'en donne pas dans ses métadonnées. Date retenue : présentation publique du projet le « mardi 30 juin », lue sur https://projet-socialiste.fr/conference-de-presse-lancement-du-projet-socialiste/ (« Chloé Ridel a rendu public le Projet socialiste adopté par les militant·es ») ; adoption par les militants le « jeudi 25 juin », avec 83 %, lue sur https://projet-socialiste.fr/le-projet-socialiste-adopte-par-les-militantes/ (dateModified 2026-07-03). Ces pages ne donnent pas l'année dans le texte : 2026 est déduit des jours de la semaine (le 25 juin est un jeudi et le 30 juin un mardi en 2026, pas en 2025) et de la date de modification. Leur métadonnée datePublished (2025-06-30) paraît erronée. Un autre agent a lu une date de publication au 2026-06-11 pour la page « Être en sécurité(s) » (pos_canna_ps_projet_securites)."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "energie_taxe_carbone",
+    "intitule": "Faut-il reprendre la hausse progressive de la taxe carbone (composante carbone des taxes sur les carburants et combustibles fossiles) ?",
+    "entite": "parti_ps",
+    "nom": "Parti socialiste",
+    "valeur": 1,
+    "origine": "programme",
+    "date": "2026-06-30",
+    "proposition_anonymisee": "Construire une fiscalité du carbone progressive, compensée par une baisse des impôts des classes populaires et dont les ménages modestes et moyens seraient exclus.",
+    "citation_courte": "Construire une fiscalité écologique et du carbone, compensée par une baisse des impôts"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_canna_ps_projet_securites",
+   "organisme": "Parti socialiste",
+   "titre": "Le projet socialiste — « Être en sécurité(s) »",
+   "url": "https://projet-socialiste.fr/projet/etre-en-securites/",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-06-11",
+   "type": "programme",
+   "note": "Page lue le 2026-12-17 (date de publication lue dans les métadonnées de la page : 2026-06-11 ; dernière modification : 2026-08-18). Constat : « Nous devrons aussi refondre notre politique des drogues pour assécher les profits du crime organisé, à partir d’un débat national sur la légalisation du cannabis » ; « la criminalisation de sa production, de sa distribution et de sa consommation enrichit les réseaux de narcotrafiquants ». Propositions : « Lancer une convention citoyenne sur l’usage des drogues et la légalisation du cannabis. La légalisation devra aller de pair avec un contrôle étatique strict sur la production et la commercialisation de cannabis, et le renforcement de la prévention des addictions. » Codage +1 (et non +2) : le texte plaide contre la prohibition et encadre d'avance une légalisation sous contrôle de l'État, mais renvoie la décision à une convention citoyenne. La date d'adoption du projet par les militants n'a pas été lue sur une source officielle."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "justice_cannabis",
+    "intitule": "Faut-il légaliser la vente de cannabis à usage récréatif aux adultes, sous contrôle de l'État ?",
+    "entite": "parti_ps",
+    "nom": "Parti socialiste",
+    "valeur": 1,
+    "origine": "programme",
+    "date": "2026-06-11",
+    "proposition_anonymisee": "Confier à une convention citoyenne la question de la légalisation du cannabis, une légalisation devant s'accompagner d'un contrôle strict de l'État sur la production et la vente.",
+    "citation_courte": "La légalisation devra aller de pair avec un contrôle étatique strict"
+   },
+   {
+    "type": "position",
+    "question": "energie_taxe_carbone",
+    "intitule": "Faut-il reprendre la hausse progressive de la taxe carbone (composante carbone des taxes sur les carburants et combustibles fossiles) ?",
+    "entite": "parti_ps",
+    "nom": "Parti socialiste",
+    "valeur": 1,
+    "origine": "programme",
+    "date": "2026-06-30",
+    "proposition_anonymisee": "Construire une fiscalité du carbone progressive, compensée par une baisse des impôts des classes populaires et dont les ménages modestes et moyens seraient exclus.",
+    "citation_courte": "Construire une fiscalité écologique et du carbone, compensée par une baisse des impôts"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "jus_an_qe13927_cout_detention",
+   "organisme": "Assemblée nationale — réponse du ministère de la Justice",
+   "titre": "Question écrite n° 13927 (17e législature) « Coût de l'incarcération des personnes détenues de nationalité étrangère » — texte de la réponse",
+   "url": "https://questions.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE13927.pdf",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-05-26",
+   "type": "rapport_institutionnel",
+   "note": "Réponse publiée au JO le 26 mai 2026, page 4651. Donne le coût moyen d'une journée de détention en 2024 (129,33 €) et sa décomposition par type d'établissement."
+  },
+  "elements": [
+   {
+    "type": "indicateur",
+    "id": "justice_prison_cout_journalier",
+    "titre": "Coût moyen d'une journée de détention",
+    "unite": "€/jour",
+    "serie": [
+     {
+      "periode": "2024",
+      "valeur": 129.33
+     }
+    ],
+    "nature": "fait",
+    "note_methodo": "Chiffre donné par le ministère de la Justice dans sa réponse à la question écrite n° 13927 (JO du 26 mai 2026) : 129,33 € en 2024, dont 95,48 € de dépenses de personnel et 33,86 € de dépenses d'exploitation. Par type d'établissement : 118,16 € en maison d'arrêt, 128,39 € en centre pénitentiaire, 133,75 € en centre de détention, 262,27 € en maison centrale, 94,02 € en centre de semi-liberté, 699,03 € en établissement pour mineurs. N'inclut pas l'investissement immobilier : la Cour des comptes, en intégrant une part des dépenses immobilières, obtient environ 142 € pour 2022 (note « L'exécution des sanctions pénales », décembre 2026)."
+   },
+   {
+    "type": "argument",
+    "question": "justice_places_prison",
+    "camp": "arguments_contre",
+    "n": 2,
+    "nature": "fait",
+    "texte": "Le coût est élevé et dérive : le coût prévu du plan 15 000 a augmenté de 46 % (de 3,9 à 5,7 Md€). Selon les estimations produites à la Cour des comptes, une place nette en centre pénitentiaire coûte 450 000 €, à quoi s'ajoutent 129,33 € par jour de détention (2024)."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_canna_an_qg418_retailleau",
+   "organisme": "Assemblée nationale",
+   "titre": "Question au Gouvernement n° 418 — Légalisation du cannabis (réponse du ministre de l'intérieur Bruno Retailleau)",
+   "url": "https://questions.assemblee-nationale.fr/dyn/17/questions/QANR5L17QG418.pdf",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2025-02-19",
+   "type": "declaration",
+   "note": "Compte rendu officiel lu le 2026-12-17 (JO du 19 février 2025). B. Retailleau, alors ministre de l'intérieur : « nous sommes opposés à la légalisation du cannabis » ; « la légalisation conduirait à une double défaite » ; « Donc, la légalisation, c'est non ! ». Déclaration faite au nom du Gouvernement, avant qu'il ne devienne président de LR : elle vaut pour le candidat, pas automatiquement pour le parti. Son projet 2027 (reg_prog_retailleau_2027, page « projet » et FAQ consultées le 2026-12-17) ne mentionne pas le cannabis."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "justice_cannabis",
+    "intitule": "Faut-il légaliser la vente de cannabis à usage récréatif aux adultes, sous contrôle de l'État ?",
+    "entite": "candidat_bruno_retailleau",
+    "nom": "Bruno Retailleau",
+    "valeur": -2,
+    "origine": "declaration",
+    "date": "2025-02-19",
+    "proposition_anonymisee": "Maintenir l'interdiction du cannabis et refuser sa légalisation, jugée inefficace contre la consommation comme contre les trafics.",
+    "citation_courte": "Donc, la légalisation, c'est non !"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_jmin_an_ppl_364_majorite_penale",
+   "organisme": "Assemblée nationale",
+   "titre": "Proposition de loi n° 364 visant à abaisser la majorité pénale à 16 ans",
+   "url": "https://questions.assemblee-nationale.fr/dyn/17/textes/l17b0364_proposition-loi.pdf",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2024-10-15",
+   "type": "declaration",
+   "note": "Enregistrée le 15 octobre 2024, présentée par M. Lionel Tivoli et des députés du groupe Rassemblement National (dont M. Sébastien Chenu). Exposé des motifs : « la responsabilité pénale des délinquants entre 16 et 18 ans doit être alignée sur celle des majeurs » ; l'article unique réserve l'atténuation aux mineurs « de seize ans » et abroge l'article L. 121-7 du code de la justice pénale des mineurs. Complément de la déclaration du président du parti (pos_prison_bardella_orleans)."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "justice_mineurs",
+    "intitule": "Faut-il réduire l'atténuation de peine liée à la minorité pour les 16-18 ans auteurs des faits les plus graves ?",
+    "entite": "parti_rn",
+    "nom": "Rassemblement national",
+    "valeur": 2,
+    "origine": "declaration",
+    "date": "2026-10-25",
+    "proposition_anonymisee": "Abaisser la majorité pénale à 16 ans, afin que les 16-18 ans encourent les mêmes peines que les majeurs.",
+    "citation_courte": "la majorité pénale sera abaissée à 16 ans"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_effp_lr_retailleau_2025",
+   "organisme": "Les Républicains (site officiel)",
+   "titre": "Bruno Retailleau : « La France n'est pas condamnée au chaos » (entretien au Figaro Magazine reproduit sur le site du parti)",
+   "url": "https://republicains.fr/actualites/2025/08/28/bruno-retailleau-la-france-nest-pas-condamnee-au-chaos/",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2025-08-28",
+   "type": "declaration",
+   "note": "Page du parti datée du 28 août 2025, présentant Bruno Retailleau comme « président des Républicains » qui « prépare son projet pour la présidentielle de 2027 ». Texte lu : « Il faut être plus ambitieux sur le non-remplacement des fonctionnaires partant à la retraite, dans les fonctions support. Pourquoi attendre 2027 et ne pas commencer dès 2026 ? » ; « je pense qu'il faut réserver le statut de la fonction publique aux fonctions régaliennes ». Position antérieure du parti, conservée pour l'historique. Consolidation du 2026-12-17 : la position retenue pour le parti est désormais celle, plus récente, du programme présidentiel de son président (pos_effp_retailleau_mesure_117, 12 novembre 2026), le site du parti le présentant comme « Président des Républicains » le 26 août 2026 (pos_fdp_lr_retailleau_interview_aout_2026)."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "finances_effectifs_fp",
+    "intitule": "Faut-il réduire les effectifs de la fonction publique ?",
+    "entite": "parti_lr",
+    "nom": "Les Républicains",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-11-12",
+    "proposition_anonymisee": "Ne pas remplacer 400 000 départs en retraite d’agents publics sur le quinquennat, sans licenciement, et supprimer ou réintégrer dans les ministères les agences et opérateurs de l’État.",
+    "citation_courte": "400 000 départs en retraite non remplacés sur le quinquennat sans licenciement"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_fdp_lr_retailleau_interview_aout_2026",
+   "organisme": "Les Républicains",
+   "titre": "Bruno Retailleau : « Je serai le président qui baissera les impôts de succession »",
+   "url": "https://republicains.fr/actualites/2026/08/26/je-serai-le-president-qui-baissera-les-impots-de-succession/",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-08-26",
+   "type": "declaration",
+   "note": "Entretien (paru dans L'Opinion) republié sur le site du parti, où Bruno Retailleau est présenté comme « Président des Républicains ». On y lit : « l’Etat vorace qui dévore plus de la moitié de la richesse produite. C’est tout cela que je veux changer » et « L’Etat n’est pas pauvre parce qu’il taxe trop peu – il est pauvre parce qu’il dépense trop »."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "finances_impots_production",
+    "intitule": "Faut-il poursuivre la baisse des impôts de production pesant sur les entreprises ?",
+    "entite": "parti_lr",
+    "nom": "Les Républicains",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-09-11",
+    "proposition_anonymisee": "Alléger de près de 15 milliards la fiscalité de production : suppression de la C3S et de la CVAE, exonération de la part industrielle de la CFE.",
+    "citation_courte": "près de 15 milliards sur la fiscalité de production, en supprimant la C3S, la CVAE"
+   },
+   {
+    "type": "position",
+    "question": "finances_deficit_3pct",
+    "intitule": "Faut-il ramener le déficit public sous 3 % du PIB d'ici la fin du prochain quinquennat ?",
+    "entite": "parti_lr",
+    "nom": "Les Républicains",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-11-12",
+    "proposition_anonymisee": "Repasser sous 3 % du PIB de déficit en 2031 (2,8 %), puis atteindre 2,2 % en 2032.",
+    "citation_courte": "le déficit repasse sous 3 % en 2031 (2,8 %)"
+   },
+   {
+    "type": "position",
+    "question": "finances_depense_publique",
+    "intitule": "Faut-il baisser le niveau global de la dépense publique (en part du PIB) ?",
+    "entite": "parti_lr",
+    "nom": "Les Républicains",
+    "valeur": 2,
+    "origine": "declaration",
+    "date": "2026-08-26",
+    "proposition_anonymisee": "Réduire la dépense publique, jugée excessive, plutôt que d’augmenter les impôts : l’État absorberait plus de la moitié de la richesse produite.",
+    "citation_courte": "il est pauvre parce qu’il dépense trop"
+   },
+   {
+    "type": "position",
+    "question": "finances_depense_publique",
+    "intitule": "Faut-il baisser le niveau global de la dépense publique (en part du PIB) ?",
+    "entite": "candidat_bruno_retailleau",
+    "nom": "Bruno Retailleau",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-11-12",
+    "proposition_anonymisee": "Réaliser 197 milliards d’euros d’économies d’ici 2032 en réduisant le fonctionnement et le périmètre de l’État, dont 146 milliards pour le déficit.",
+    "citation_courte": "Un État qui veut s'occuper de tout finit par ne plus honorer ses missions essentielles"
+   },
+   {
+    "type": "position",
+    "question": "finances_effectifs_fp",
+    "intitule": "Faut-il réduire les effectifs de la fonction publique ?",
+    "entite": "parti_lr",
+    "nom": "Les Républicains",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-11-12",
+    "proposition_anonymisee": "Ne pas remplacer 400 000 départs en retraite d’agents publics sur le quinquennat, sans licenciement, et supprimer ou réintégrer dans les ministères les agences et opérateurs de l’État.",
+    "citation_courte": "400 000 départs en retraite non remplacés sur le quinquennat sans licenciement"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_th35_lr_tribune_energie_2025",
+   "organisme": "Les Républicains",
+   "titre": "Rebâtir un parc nucléaire et stopper le financement des renouvelables, notre plan pour l'énergie (tribune publiée sur le site du parti)",
+   "url": "https://republicains.fr/actualites/2025/07/02/rebatir-un-parc-nucleaire-et-stopper-le-financement-des-renouvelables-notre-plan-pour-lenergie/",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2025-07-02",
+   "type": "declaration",
+   "note": "Page lue le 2026-12-17, datée du 02.07.2025. Tribune signée par « Le président LR Bruno Retailleau, le vice-président délégué François-Xavier Bellamy et le vice-président du parti Julien Aubert » (renvoi à LeFigaro.fr). Passage lu : « C'est ce principe [neutralité technologique] qui doit également structurer la nouvelle approche de la décarbonation des véhicules, en sortant d'un agenda qui impose une seule technologie pour la voiture à horizon 2035 : cette réglementation, à laquelle nos députés européens s'étaient opposés, menace toute notre filière automobile […] la règle même doit maintenant être entièrement remise à plat. » Codage -2 : opposition explicite et appuyée à l'objectif 2035, au nom de la neutralité technologique. Aucune prise de position plus récente du parti ou du candidat n'a été trouvée (le thème « Écologie » du projet https://www.avecretailleau.fr/projet est « À venir » au 2026-12-17)."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "energie_eolien_terrestre",
+    "intitule": "Faut-il poursuivre le développement de l'éolien terrestre ?",
+    "entite": "parti_lr",
+    "nom": "Les Républicains",
+    "valeur": -1,
+    "origine": "declaration",
+    "date": "2025-07-02",
+    "proposition_anonymisee": "Arrêter les subventions publiques à l'éolien et au photovoltaïque et laisser le marché arbitrer entre les sources d'électricité.",
+    "citation_courte": "Il n’y a donc aucune raison de continuer de les financer par des subventions publiques."
+   },
+   {
+    "type": "position",
+    "question": "energie_thermique_2035",
+    "intitule": "Faut-il maintenir l'objectif européen de fin de vente des voitures neuves émettant du CO₂ en 2035 ?",
+    "entite": "parti_lr",
+    "nom": "Les Républicains",
+    "valeur": -2,
+    "origine": "declaration",
+    "date": "2025-07-02",
+    "proposition_anonymisee": "Remettre entièrement à plat la règle européenne de 2035, au nom de la neutralité technologique, plutôt qu'imposer une seule motorisation pour les voitures neuves.",
+    "citation_courte": "en sortant d’un agenda qui impose une seule technologie pour la voiture à horizon 2035"
+   },
+   {
+    "type": "position",
+    "question": "energie_thermique_2035",
+    "intitule": "Faut-il maintenir l'objectif européen de fin de vente des voitures neuves émettant du CO₂ en 2035 ?",
+    "entite": "candidat_bruno_retailleau",
+    "nom": "Bruno Retailleau",
+    "valeur": -2,
+    "origine": "declaration",
+    "date": "2025-07-02",
+    "proposition_anonymisee": "Remettre entièrement à plat la règle européenne de 2035, au nom de la neutralité technologique, plutôt qu'imposer une seule motorisation pour les voitures neuves.",
+    "citation_courte": "en sortant d’un agenda qui impose une seule technologie pour la voiture à horizon 2035"
+   },
+   {
+    "type": "position",
+    "question": "energie_nouveaux_reacteurs",
+    "intitule": "Faut-il construire de nouveaux réacteurs nucléaires ?",
+    "entite": "parti_lr",
+    "nom": "Les Républicains",
+    "valeur": 1,
+    "origine": "declaration",
+    "date": "2025-07-02",
+    "proposition_anonymisee": "Faire de la reconstruction d'un parc nucléaire la priorité, en commençant par prolonger les centrales actuelles.",
+    "citation_courte": "Notre priorité doit être de rebâtir un parc nucléaire"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_fdp_branco_la_voie_pdf",
+   "organisme": "Les Ruches",
+   "titre": "La Voie — Pour sauver le peuple français (programme, édition 2026-2027, PDF de 59 pages)",
+   "url": "https://ruches.org/projet-1784217879253.pdf",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-05-27",
+   "type": "programme",
+   "note": "[Question dépense publique] PDF lié depuis https://ruches.org/le-projet. Date de publication : date de création du PDF (27 mai 2026), le document n'imprime que « Édition 2026-2027 ». Parmi les priorités (rubrique « Libérer ») : « Baisse des prélèvements obligatoires et des dépenses publiques ». [Question déficit] PDF lié depuis reg_prog_branco_2027, lu le 2026-12-17. Rubrique « Fiscalité et prélèvements » : « Réduction de la charge fiscale sur les foyers par une maîtrise de la politique budgétaire et un objectif d'excédent » ; aucune échéance ni chiffre de déficit. Date de création du fichier (métadonnées) : 27 mai 2026. (Source fusionnée lors de la consolidation du thème : mêmes URL, ids pos_def3_branco_projet_pdf retirés.)"
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "energie_marche_europeen",
+    "intitule": "Faut-il que la France fixe ses prix de l'électricité en dehors du marché européen ?",
+    "entite": "candidat_juan_branco",
+    "nom": "Juan Branco",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-05-27",
+    "proposition_anonymisee": "Sortir du marché européen de l'électricité et nationaliser la distribution, avec des tarifs modulés selon la consommation.",
+    "citation_courte": "Sortie du marché européen de l’électricité."
+   },
+   {
+    "type": "position",
+    "question": "finances_deficit_3pct",
+    "intitule": "Faut-il ramener le déficit public sous 3 % du PIB d'ici la fin du prochain quinquennat ?",
+    "entite": "candidat_juan_branco",
+    "nom": "Juan Branco",
+    "valeur": 1,
+    "origine": "programme",
+    "date": "2026-05-27",
+    "proposition_anonymisee": "Donner à la politique budgétaire un objectif d'excédent, sans échéance ni chiffre de déficit précisés.",
+    "citation_courte": "une maîtrise de la politique budgétaire et un objectif d’excédent"
+   },
+   {
+    "type": "position",
+    "question": "finances_depense_publique",
+    "intitule": "Faut-il baisser le niveau global de la dépense publique (en part du PIB) ?",
+    "entite": "candidat_juan_branco",
+    "nom": "Juan Branco",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-05-27",
+    "proposition_anonymisee": "Baisser à la fois les prélèvements obligatoires et les dépenses publiques, notamment en fusionnant des organismes et opérateurs de l’État.",
+    "citation_courte": "Baisse des prélèvements obligatoires et des dépenses publiques"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "reg_prog_branco_2027",
+   "organisme": "Les Ruches",
+   "titre": "La Voie — Programme de Juan Branco pour 2027",
+   "url": "https://ruches.org/le-projet",
+   "date_consultation": "2026-12-17",
+   "type": "programme"
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "energie_marche_europeen",
+    "intitule": "Faut-il que la France fixe ses prix de l'électricité en dehors du marché européen ?",
+    "entite": "candidat_juan_branco",
+    "nom": "Juan Branco",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-05-27",
+    "proposition_anonymisee": "Sortir du marché européen de l'électricité et nationaliser la distribution, avec des tarifs modulés selon la consommation.",
+    "citation_courte": "Sortie du marché européen de l’électricité."
+   },
+   {
+    "type": "position",
+    "question": "finances_depense_publique",
+    "intitule": "Faut-il baisser le niveau global de la dépense publique (en part du PIB) ?",
+    "entite": "candidat_juan_branco",
+    "nom": "Juan Branco",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-05-27",
+    "proposition_anonymisee": "Baisser à la fois les prélèvements obligatoires et les dépenses publiques, notamment en fusionnant des organismes et opérateurs de l’État.",
+    "citation_courte": "Baisse des prélèvements obligatoires et des dépenses publiques"
+   },
+   {
+    "type": "position",
+    "question": "energie_nouveaux_reacteurs",
+    "intitule": "Faut-il construire de nouveaux réacteurs nucléaires ?",
+    "entite": "candidat_juan_branco",
+    "nom": "Juan Branco",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-12-17",
+    "proposition_anonymisee": "Construire quatorze grands réacteurs et développer une filière intégrée de réacteurs à neutrons rapides.",
+    "citation_courte": "Construction de 14 EPR 2, développement d’une filière intégrée RNR-NA"
+   },
+   {
+    "type": "position",
+    "question": "finances_impot_hauts_patrimoines",
+    "intitule": "Faut-il instaurer un impôt minimum sur les plus grands patrimoines ?",
+    "entite": "candidat_juan_branco",
+    "nom": "Juan Branco",
+    "valeur": 1,
+    "origine": "programme",
+    "date": "2026-12-17",
+    "proposition_anonymisee": "Rétablir un impôt annuel sur la fortune, avec un mécanisme de précompte sur les droits de succession.",
+    "citation_courte": "Rétablissement de l’ISF avec un mécanisme de précompte sur les droits de succession"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "reg_prog_egger_2027",
+   "organisme": "Solution démocratique",
+   "titre": "Programme présidentielle 2027 Solution Démocratique (C. Egger)",
+   "url": "https://solutiondemocratique.fr/programme-presidentielle/",
+   "date_consultation": "2026-12-17",
+   "type": "programme",
+   "note": "La page indique « Notre candidate à l'élection présidentielle 2027 : Clara Egger »."
+  },
+  "elements": [
+   {
+    "type": "statut_candidature",
+    "entite": "candidat_clara_egger",
+    "nom": "Clara Egger",
+    "statut": "declare"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_th35_rn_programme_legislatives_2024",
+   "organisme": "Rassemblement national",
+   "titre": "Élections législatives anticipées des 30 juin et 7 juillet 2024 — « Un projet, une méthode » (programme, PDF)",
+   "url": "http://web.archive.org/web/20261207162519/https://rassemblementnational.fr/documents/202406-programme.pdf",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2024-06-25",
+   "type": "declaration",
+   "note": "Programme d'une élection précédente (législatives 2024), utilisé comme déclaration datée. Le site rassemblementnational.fr renvoie une redirection de protection (307) ; le PDF original (https://rassemblementnational.fr/documents/202406-programme.pdf) a été lu le 2026-12-17 dans sa copie archivée du 2026-12-07 (lien trouvé sur une page archivée du site du parti). Date de création du PDF : 25 juin 2024. Chapitre « 6 Défendre la qualité de vie des Français en refusant toute écologie punitive » : « Renoncer à l'interdiction de la vente des voitures à moteur thermique à l'horizon 2035 et inciter les constructeurs français à développer des véhicules propres abordables ». Le programme des européennes 2024 du parti (https://rassemblementnational.fr/documents/202411-programme-europeennes.pdf, copie archivée lue le 2026-12-17) va dans le même sens : « abrogeant les normes européennes absurdes comme l'interdiction de la vente des voitures à moteur thermique en 2035 ». Codage -2 : proposition inverse, explicite."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "energie_thermique_2035",
+    "intitule": "Faut-il maintenir l'objectif européen de fin de vente des voitures neuves émettant du CO₂ en 2035 ?",
+    "entite": "parti_rn",
+    "nom": "Rassemblement national",
+    "valeur": -2,
+    "origine": "declaration",
+    "date": "2024-06-25",
+    "proposition_anonymisee": "Supprimer l'interdiction européenne de vente des voitures neuves à moteur thermique à partir de 2035.",
+    "citation_courte": "Renoncer à l’interdiction de la vente des voitures à moteur thermique à l’horizon 2035"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "jus_anm_cannabis_2025",
+   "organisme": "Académie nationale de médecine",
+   "titre": "Communiqué : La légalisation de l'usage « récréatif » du cannabis causerait de graves problèmes en termes de santé publique",
+   "url": "https://www.academie-medecine.fr/wp-content/uploads/2025/04/COMMUNIQUE-AnM-Prop-loi-Cannabi_s.pdf",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2025-04-09",
+   "type": "rapport_institutionnel",
+   "note": "Communiqué de 3 pages ; cite des études publiées (Myran et al., Addiction 2022 et JAMA Netw Open 2025 ; Caulkins, Addiction 2024…)."
+  },
+  "elements": [
+   {
+    "type": "argument",
+    "question": "justice_cannabis",
+    "camp": "arguments_contre",
+    "n": 1,
+    "nature": "fait",
+    "texte": "Les effets sanitaires observés à l'étranger inquiètent : l'Académie nationale de médecine relève en Ontario (Canada) une hausse de 12 à 22 % des hospitalisations dues au cannabis chez les adultes, et au Canada et une part de nouveaux cas de schizophrénie associés à son usage passée de 3,7 % à 10,3 % après la légalisation."
+   },
+   {
+    "type": "argument",
+    "question": "justice_cannabis",
+    "camp": "arguments_contre",
+    "n": 2,
+    "nature": "fait",
+    "texte": "La légalisation n'a pas fait disparaître le marché illégal et a pu accroître l'usage : selon l'Académie de médecine, la consommation a augmenté au Canada et aux États-Unis ; le CAE note lui-même au Canada une forte hausse du nombre d'usagers chez les hommes de 45 à 65 ans."
+   },
+   {
+    "type": "consensus",
+    "question": "justice_cannabis",
+    "niveau": "divise",
+    "note": "Les institutions d'expertise s'opposent : la note du Conseil d'analyse économique (2019, publiée sous la responsabilité de ses auteurs, économistes) recommande une légalisation encadrée par un monopole public pour protéger les mineurs et assécher les trafics ; l'Académie nationale de médecine (communiqué du 9 avril 2025) recommande de maintenir l'interdiction en raison des effets sanitaires observés dans les pays qui ont légalisé."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "ene_an_rapport_3179_ets",
+   "organisme": "Assemblée nationale — commission des finances",
+   "titre": "Rapport d'information n° 3179 sur le bilan et les conséquences des crédits carbone européens et les impacts de la réforme du système d'échange de quotas d'émission de l'UE (Mmes Claire Marais-Beuil et Eva Sas)",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/rapports/cion_fin/l17b3179_rapport-information.pdf",
+   "date_publication": "2026-09-16",
+   "type": "rapport_institutionnel",
+   "note": "p. 36-40 : ETS 2 (transport routier, bâtiment, petite industrie) reporté au 1er janvier 2028 (règlement (UE) 2026/66 du 11 mars 2026) ; prix cible 45 €/t (euros 2020) ; projections de prix 2030 : 111,7 à 259 €/t (Vertis), 149 €/t (BloombergNEF) ; étude d'impact de la Commission : hausses de prix des carburants de 10 % à 30 % selon les États membres pour ~48 €/t.",
+   "date_consultation": "2026-12-17"
+  },
+  "elements": [
+   {
+    "type": "argument",
+    "question": "energie_taxe_carbone",
+    "camp": "arguments_pour",
+    "n": 3,
+    "nature": "projection",
+    "texte": "Le marché carbone européen ETS 2 s'appliquera aux carburants et au chauffage dès 2028 ; des études citées par l'Assemblée nationale y prévoient 111,7 à 259 €/t ou 149 €/t en 2030. Une hausse nationale progressive, annoncée à l'avance, étalerait ce choc au lieu de le subir d'un coup."
+   },
+   {
+    "type": "argument",
+    "question": "energie_taxe_carbone",
+    "camp": "arguments_contre",
+    "n": 3,
+    "nature": "projection",
+    "texte": "À partir de 2028, l'ETS 2 ajoutera un prix européen du carbone sur les mêmes carburants et combustibles ; selon l'étude d'impact de la Commission citée par l'Assemblée nationale, un prix d'environ 48 €/t renchérirait les carburants de 10 % à 30 % selon les pays. Une hausse nationale s'y ajouterait."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "fin_an_amendement_i2566_plf2027",
+   "organisme": "Assemblée nationale",
+   "titre": "Amendement n° I-2566 au projet de loi de finances pour 2027 (impôt plancher sur la fortune de 2 % au-delà de 100 M€)",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/3210A/AN/2566",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-10-09",
+   "type": "texte_juridique",
+   "note": "Version PDF lue : https://www.assemblee-nationale.fr/dyn/17/amendements/3210A/AN/2566.pdf . Dispositif : impôt plancher sur la fortune pour les patrimoines supérieurs à 100 M€, égal à la différence positive entre 2 % de la valeur nette taxable et les impôts déjà acquittés. Statut : rejeté."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "finances_impot_hauts_patrimoines",
+    "intitule": "Faut-il instaurer un impôt minimum sur les plus grands patrimoines ?",
+    "entite": "parti_rn",
+    "nom": "Rassemblement national",
+    "valeur": -2,
+    "origine": "vote",
+    "date": "2026-10-16",
+    "proposition_anonymisee": "A voté contre un impôt plancher de 2 % sur les patrimoines de plus de 100 millions d'euros (budget 2027).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "finances_impot_hauts_patrimoines",
+    "intitule": "Faut-il instaurer un impôt minimum sur les plus grands patrimoines ?",
+    "entite": "parti_renaissance",
+    "nom": "Renaissance",
+    "valeur": -2,
+    "origine": "vote",
+    "date": "2026-10-16",
+    "proposition_anonymisee": "A voté contre un impôt plancher de 2 % sur les patrimoines de plus de 100 millions d'euros (budget 2027).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "finances_impot_hauts_patrimoines",
+    "intitule": "Faut-il instaurer un impôt minimum sur les plus grands patrimoines ?",
+    "entite": "parti_lfi",
+    "nom": "La France insoumise",
+    "valeur": 2,
+    "origine": "vote",
+    "date": "2026-10-16",
+    "proposition_anonymisee": "A voté pour un impôt plancher de 2 % sur les patrimoines de plus de 100 millions d'euros (budget 2027).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "finances_impot_hauts_patrimoines",
+    "intitule": "Faut-il instaurer un impôt minimum sur les plus grands patrimoines ?",
+    "entite": "parti_ps",
+    "nom": "Parti socialiste",
+    "valeur": 2,
+    "origine": "vote",
+    "date": "2026-10-16",
+    "proposition_anonymisee": "A voté pour un impôt plancher de 2 % sur les patrimoines de plus de 100 millions d'euros (budget 2027).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "finances_impot_hauts_patrimoines",
+    "intitule": "Faut-il instaurer un impôt minimum sur les plus grands patrimoines ?",
+    "entite": "parti_lr",
+    "nom": "Les Républicains",
+    "valeur": -2,
+    "origine": "vote",
+    "date": "2026-10-16",
+    "proposition_anonymisee": "A voté contre un impôt plancher de 2 % sur les patrimoines de plus de 100 millions d'euros (budget 2027).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "finances_impot_hauts_patrimoines",
+    "intitule": "Faut-il instaurer un impôt minimum sur les plus grands patrimoines ?",
+    "entite": "parti_ecologistes",
+    "nom": "Les Écologistes",
+    "valeur": 2,
+    "origine": "vote",
+    "date": "2026-10-16",
+    "proposition_anonymisee": "A voté pour un impôt plancher de 2 % sur les patrimoines de plus de 100 millions d'euros (budget 2027).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "finances_impot_hauts_patrimoines",
+    "intitule": "Faut-il instaurer un impôt minimum sur les plus grands patrimoines ?",
+    "entite": "parti_modem",
+    "nom": "Mouvement démocrate (MoDem)",
+    "valeur": -2,
+    "origine": "vote",
+    "date": "2026-10-16",
+    "proposition_anonymisee": "A voté contre un impôt plancher de 2 % sur les patrimoines de plus de 100 millions d'euros (budget 2027).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "finances_impot_hauts_patrimoines",
+    "intitule": "Faut-il instaurer un impôt minimum sur les plus grands patrimoines ?",
+    "entite": "parti_horizons",
+    "nom": "Horizons",
+    "valeur": -2,
+    "origine": "vote",
+    "date": "2026-10-16",
+    "proposition_anonymisee": "A voté contre un impôt plancher de 2 % sur les patrimoines de plus de 100 millions d'euros (budget 2027).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "finances_impot_hauts_patrimoines",
+    "intitule": "Faut-il instaurer un impôt minimum sur les plus grands patrimoines ?",
+    "entite": "parti_pcf",
+    "nom": "Parti communiste français",
+    "valeur": 2,
+    "origine": "vote",
+    "date": "2026-10-16",
+    "proposition_anonymisee": "A voté pour un impôt plancher de 2 % sur les patrimoines de plus de 100 millions d'euros (budget 2027).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "finances_impot_hauts_patrimoines",
+    "intitule": "Faut-il instaurer un impôt minimum sur les plus grands patrimoines ?",
+    "entite": "parti_udr",
+    "nom": "Union des droites pour la République",
+    "valeur": -2,
+    "origine": "vote",
+    "date": "2026-10-16",
+    "proposition_anonymisee": "A voté contre un impôt plancher de 2 % sur les patrimoines de plus de 100 millions d'euros (budget 2027).",
+    "citation_courte": null
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "fin_an_rapport_general_plf2027_t1",
+   "organisme": "Assemblée nationale — commission des finances",
+   "titre": "Rapport n° 3291 sur le projet de loi de finances pour 2027, tome I, exposé général (rapporteur général : Philippe Juvin)",
+   "url": "https://www.assemblee-nationale.fr/dyn/docs/RAPPANR5L17B3291-tI.raw",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-10-10",
+   "type": "rapport_institutionnel",
+   "note": "Passages lus : tableau « Évolution des dépenses de l'État entre 2025 et 2027 » (dépenses nettes du budget général, article 57 : 441 194 M€ en 2025, 452 716 M€ en LFI 2026, 474 946 M€ au PLF 2027 ; charge de la dette de l'État : 51 583, 59 276 et 72 934 M€) ; tableau « Évolution de la charge de la dette des administrations publiques en comptabilité nationale selon les hypothèses du PLF pour 2027 » (2023-2030) ; fiche 2 (déficit 2026 prévu à 5,4 % du PIB, objectif 5,0 % en 2027, dette 119,3 % en 2026 et 121,7 % en 2027 selon le PLF ; écart de taux à 10 ans avec l'Allemagne passé d'environ 70 à plus de 150 points de base entre début 2026 et début octobre 2026) ; procédure pour déficit excessif constatée le 26 juillet 2024 ; répartition des dépenses publiques 2024 (retraites 433 Md€ soit 26 %, santé 338 Md€ soit 20 %) ; schéma d'emplois 2027 (+ 8 025 ETP État, – 1 209 ETP opérateurs) ; fraction de TVA affectée aux régions en compensation de la baisse de la CVAE."
+  },
+  "elements": [
+   {
+    "type": "indicateur",
+    "id": "finances_solde_public_pib",
+    "titre": "Solde public (négatif = déficit) des administrations publiques",
+    "unite": "% du PIB",
+    "serie": [
+     {
+      "periode": "1995",
+      "valeur": -5.1
+     },
+     {
+      "periode": "1996",
+      "valeur": -3.9
+     },
+     {
+      "periode": "1997",
+      "valeur": -3.7
+     },
+     {
+      "periode": "1998",
+      "valeur": -2.4
+     },
+     {
+      "periode": "1999",
+      "valeur": -1.5
+     },
+     {
+      "periode": "2000",
+      "valeur": -1.3
+     },
+     {
+      "periode": "2001",
+      "valeur": -1.4
+     },
+     {
+      "periode": "2002",
+      "valeur": -3.2
+     },
+     {
+      "periode": "2003",
+      "valeur": -4.1
+     },
+     {
+      "periode": "2004",
+      "valeur": -3.6
+     },
+     {
+      "periode": "2005",
+      "valeur": -3.5
+     },
+     {
+      "periode": "2006",
+      "valeur": -2.7
+     },
+     {
+      "periode": "2007",
+      "valeur": -3.0
+     },
+     {
+      "periode": "2008",
+      "valeur": -3.5
+     },
+     {
+      "periode": "2009",
+      "valeur": -7.4
+     },
+     {
+      "periode": "2010",
+      "valeur": -7.2
+     },
+     {
+      "periode": "2011",
+      "valeur": -5.3
+     },
+     {
+      "periode": "2012",
+      "valeur": -5.2
+     },
+     {
+      "periode": "2013",
+      "valeur": -4.9
+     },
+     {
+      "periode": "2014",
+      "valeur": -4.6
+     },
+     {
+      "periode": "2015",
+      "valeur": -3.9
+     },
+     {
+      "periode": "2016",
+      "valeur": -3.8
+     },
+     {
+      "periode": "2017",
+      "valeur": -3.4
+     },
+     {
+      "periode": "2018",
+      "valeur": -2.3
+     },
+     {
+      "periode": "2019",
+      "valeur": -2.4
+     },
+     {
+      "periode": "2020",
+      "valeur": -8.9
+     },
+     {
+      "periode": "2021",
+      "valeur": -6.6
+     },
+     {
+      "periode": "2022",
+      "valeur": -4.7
+     },
+     {
+      "periode": "2023",
+      "valeur": -5.4
+     },
+     {
+      "periode": "2024",
+      "valeur": -5.8
+     },
+     {
+      "periode": "2025",
+      "valeur": -5.1
+     }
+    ],
+    "nature": "fait",
+    "note_methodo": "Capacité (+) ou besoin (-) de financement de l'ensemble des administrations publiques (État, organismes divers d'administration centrale, collectivités locales, sécurité sociale), au sens de Maastricht, en comptabilité nationale base 2020. Série France : Insee Première n° 2106, figure 2 (1995-2025). Comparaisons européennes 2025 : Eurostat, gov_10dd_edpt1, indicateur B9, mise à jour du 21 octobre 2026 (Eurostat donne aussi -5,1 pour la France en 2025). Le seuil de 3 % du PIB est le critère de déficit de la procédure européenne pour déficit excessif (rapport général AN sur le PLF 2027, note 84)."
+   },
+   {
+    "type": "indicateur",
+    "id": "finances_reference_budget_etat",
+    "titre": "Dépenses nettes du budget général de l'État",
+    "unite": "Md€/an",
+    "serie": [
+     {
+      "periode": "2025",
+      "valeur": 441.2
+     },
+     {
+      "periode": "2026",
+      "valeur": 452.7
+     }
+    ],
+    "nature": "fait",
+    "note_methodo": "Crédits de paiement du budget général (état B), nets des remboursements et dégrèvements d'impôts d'État ; hors budgets annexes, comptes spéciaux (dont le CAS Pensions) et prélèvements sur recettes au profit de l'UE et des collectivités. 2025 : exécution (441 194 M€, d'après le projet de loi d'approbation des comptes 2025) ; 2026 : montant voté par la loi de finances pour 2026 du 19 février 2026 (452 716 M€). Valeurs arrondies au dixième, lues dans le rapport général de la commission des finances de l'Assemblée sur le PLF 2027 (tome I, tableau « Évolution des dépenses de l'État entre 2025 et 2027 »). Le PLF 2027 prévoit 474 946 M€, mais il n'était pas définitivement adopté au 17 décembre 2026 : ce montant n'est pas repris. Le chiffre de budget.gouv.fr n'a pas pu être lu directement (accès bloqué)."
+   },
+   {
+    "type": "indicateur",
+    "id": "finances_charge_interets_apu",
+    "titre": "Charge d'intérêts de la dette des administrations publiques (constat puis prévision du Gouvernement)",
+    "unite": "Md€",
+    "serie": [
+     {
+      "periode": "2023",
+      "valeur": 53.4
+     },
+     {
+      "periode": "2024",
+      "valeur": 60.1
+     },
+     {
+      "periode": "2025",
+      "valeur": 65.7
+     },
+     {
+      "periode": "2026",
+      "valeur": 79.2
+     },
+     {
+      "periode": "2027",
+      "valeur": 91.2
+     },
+     {
+      "periode": "2028",
+      "valeur": 103.7
+     },
+     {
+      "periode": "2029",
+      "valeur": 114.8
+     },
+     {
+      "periode": "2030",
+      "valeur": 125.8
+     }
+    ],
+    "nature": "projection",
+    "note_methodo": "Comptabilité nationale, ensemble des administrations publiques. Source : rapport général de la commission des finances de l'Assemblée sur le PLF 2027, tome I, tableau « Évolution de la charge de la dette des administrations publiques en comptabilité nationale selon les hypothèses du projet de loi de finances pour 2027 », qui donne aussi ces montants en points de PIB : 1,9 (2023), 2,0 (2024), 2,2 (2025), 2,6 (2026), 2,9 (2027), 3,2 (2028), 3,5 (2029), 3,7 (2030). L'Insee (Insee Première n° 2106, figure 4) publie pour 2025 une charge d'intérêts de 64,7 Md€, hors correction des services d'intermédiation financière (Sifim) : l'écart de périmètre explique la différence avec 65,7 Md€."
+   },
+   {
+    "type": "argument",
+    "question": "finances_impots_production",
+    "camp": "arguments_contre",
+    "n": 2,
+    "nature": "valeur",
+    "texte": "La baisse de la CVAE est compensée aux collectivités par une part de TVA : la recette ne disparaît pas, elle est reportée sur un impôt payé par les consommateurs, et les entreprises contribuent moins aux budgets des territoires où elles sont implantées."
+   },
+   {
+    "type": "argument",
+    "question": "finances_deficit_3pct",
+    "camp": "arguments_pour",
+    "n": 1,
+    "nature": "projection",
+    "texte": "La charge d'intérêts de la dette publique passerait de 65,7 Md€ en 2025 à 125,8 Md€ en 2030 selon les prévisions associées au budget 2027, soit de 2,2 à 3,7 points de PIB : chaque année de déficit élevé réduit les marges pour financer les autres politiques."
+   },
+   {
+    "type": "argument",
+    "question": "finances_deficit_3pct",
+    "camp": "arguments_pour",
+    "n": 2,
+    "nature": "fait",
+    "texte": "L'écart de taux à 10 ans avec l'Allemagne est passé d'environ 0,7 point début 2026 à plus de 1,5 point début octobre 2026, et les taux français sont devenus les plus élevés de la zone euro : la confiance des prêteurs n'est pas acquise."
+   },
+   {
+    "type": "consensus",
+    "question": "finances_deficit_3pct",
+    "niveau": "partiel",
+    "note": "La Cour des comptes (rapport de juin 2026) juge le retour sous 3 % indispensable et urgent ; la commission des finances de l'Assemblée souligne la hausse de la charge de la dette. L'OFCE ne conteste pas l'objectif mais chiffre le coût de la consolidation pour la croissance. Le désaccord porte surtout sur le rythme et la composition de l'effort (dépenses ou impôts), moins sur l'objectif lui-même."
+   },
+   {
+    "type": "argument",
+    "question": "finances_depense_publique",
+    "camp": "arguments_contre",
+    "n": 2,
+    "nature": "fait",
+    "texte": "Près de la moitié de la dépense publique finance les retraites (26 %) et la santé (20 %), ses deux premiers postes : baisser le niveau global en part du PIB suppose de réduire des prestations ou des soins, pas seulement des frais de fonctionnement."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "fin_an_scrutin_8859_plf2027",
+   "organisme": "Assemblée nationale",
+   "titre": "Analyse du scrutin n° 8859 — amendement n° I-2566 et identique après l'article 4 du PLF pour 2027 (impôt plancher sur la fortune)",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/8859",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-10-16",
+   "type": "vote_parlementaire",
+   "note": "Deuxième séance du vendredi 16 octobre 2026 : pour l'adoption 35, contre 70 ; l'Assemblée n'a pas adopté. Le détail des votes par groupe figure sur la page (à exploiter par les agents « positions »)."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "finances_impot_hauts_patrimoines",
+    "intitule": "Faut-il instaurer un impôt minimum sur les plus grands patrimoines ?",
+    "entite": "parti_rn",
+    "nom": "Rassemblement national",
+    "valeur": -2,
+    "origine": "vote",
+    "date": "2026-10-16",
+    "proposition_anonymisee": "A voté contre un impôt plancher de 2 % sur les patrimoines de plus de 100 millions d'euros (budget 2027).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "finances_impot_hauts_patrimoines",
+    "intitule": "Faut-il instaurer un impôt minimum sur les plus grands patrimoines ?",
+    "entite": "parti_renaissance",
+    "nom": "Renaissance",
+    "valeur": -2,
+    "origine": "vote",
+    "date": "2026-10-16",
+    "proposition_anonymisee": "A voté contre un impôt plancher de 2 % sur les patrimoines de plus de 100 millions d'euros (budget 2027).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "finances_impot_hauts_patrimoines",
+    "intitule": "Faut-il instaurer un impôt minimum sur les plus grands patrimoines ?",
+    "entite": "parti_lfi",
+    "nom": "La France insoumise",
+    "valeur": 2,
+    "origine": "vote",
+    "date": "2026-10-16",
+    "proposition_anonymisee": "A voté pour un impôt plancher de 2 % sur les patrimoines de plus de 100 millions d'euros (budget 2027).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "finances_impot_hauts_patrimoines",
+    "intitule": "Faut-il instaurer un impôt minimum sur les plus grands patrimoines ?",
+    "entite": "parti_ps",
+    "nom": "Parti socialiste",
+    "valeur": 2,
+    "origine": "vote",
+    "date": "2026-10-16",
+    "proposition_anonymisee": "A voté pour un impôt plancher de 2 % sur les patrimoines de plus de 100 millions d'euros (budget 2027).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "finances_impot_hauts_patrimoines",
+    "intitule": "Faut-il instaurer un impôt minimum sur les plus grands patrimoines ?",
+    "entite": "parti_lr",
+    "nom": "Les Républicains",
+    "valeur": -2,
+    "origine": "vote",
+    "date": "2026-10-16",
+    "proposition_anonymisee": "A voté contre un impôt plancher de 2 % sur les patrimoines de plus de 100 millions d'euros (budget 2027).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "finances_impot_hauts_patrimoines",
+    "intitule": "Faut-il instaurer un impôt minimum sur les plus grands patrimoines ?",
+    "entite": "parti_ecologistes",
+    "nom": "Les Écologistes",
+    "valeur": 2,
+    "origine": "vote",
+    "date": "2026-10-16",
+    "proposition_anonymisee": "A voté pour un impôt plancher de 2 % sur les patrimoines de plus de 100 millions d'euros (budget 2027).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "finances_impot_hauts_patrimoines",
+    "intitule": "Faut-il instaurer un impôt minimum sur les plus grands patrimoines ?",
+    "entite": "parti_modem",
+    "nom": "Mouvement démocrate (MoDem)",
+    "valeur": -2,
+    "origine": "vote",
+    "date": "2026-10-16",
+    "proposition_anonymisee": "A voté contre un impôt plancher de 2 % sur les patrimoines de plus de 100 millions d'euros (budget 2027).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "finances_impot_hauts_patrimoines",
+    "intitule": "Faut-il instaurer un impôt minimum sur les plus grands patrimoines ?",
+    "entite": "parti_horizons",
+    "nom": "Horizons",
+    "valeur": -2,
+    "origine": "vote",
+    "date": "2026-10-16",
+    "proposition_anonymisee": "A voté contre un impôt plancher de 2 % sur les patrimoines de plus de 100 millions d'euros (budget 2027).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "finances_impot_hauts_patrimoines",
+    "intitule": "Faut-il instaurer un impôt minimum sur les plus grands patrimoines ?",
+    "entite": "parti_pcf",
+    "nom": "Parti communiste français",
+    "valeur": 2,
+    "origine": "vote",
+    "date": "2026-10-16",
+    "proposition_anonymisee": "A voté pour un impôt plancher de 2 % sur les patrimoines de plus de 100 millions d'euros (budget 2027).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "finances_impot_hauts_patrimoines",
+    "intitule": "Faut-il instaurer un impôt minimum sur les plus grands patrimoines ?",
+    "entite": "parti_udr",
+    "nom": "Union des droites pour la République",
+    "valeur": -2,
+    "origine": "vote",
+    "date": "2026-10-16",
+    "proposition_anonymisee": "A voté contre un impôt plancher de 2 % sur les patrimoines de plus de 100 millions d'euros (budget 2027).",
+    "citation_courte": null
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "jus_an_rapport3476_peine_minimale",
+   "organisme": "Assemblée nationale — commission des lois",
+   "titre": "Rapport n° 3476 sur la proposition de loi visant à garantir l'exécution effective d'une peine minimale dès la première condamnation pour violences volontaires",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/rapports/cion_lois/l17b3476_rapport-fond.pdf",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-11-18",
+   "type": "rapport_institutionnel",
+   "note": "Rappel du régime 2007-2014 (abrogé par la loi n° 2014-896 du 15 août 2014) et débat en commission sur l'interprétation de la note IPP n° 105."
+  },
+  "elements": [
+   {
+    "type": "consensus",
+    "question": "justice_peines_planchers",
+    "niveau": "partiel",
+    "note": "Les évaluations quantitatives disponibles (IPP, note n° 105, mars 2024 ; évaluation du ministère de la Justice de 2012 citée par l'IPP) concordent sur une forte hausse des peines et de l'incarcération après 2007 et sur un effet dissuasif global faible. L'interprétation de l'effet ciblé (baisse de 11 % des délits visés chez les condamnés) reste débattue : le rapport n° 3476 de l'Assemblée (novembre 2026) montre que partisans et opposants des peines minimales citent la même étude."
+   }
+  ]
+ }
+]

@@ -1,0 +1,876 @@
+[
+ {
+  "source": {
+   "id": "pos_th35_an_amdt_12",
+   "organisme": "Assemblée nationale",
+   "titre": "Amendement n° 12 de M. Grenon à l'article 35 du projet de loi portant diverses dispositions d'adaptation au droit de l'Union européenne (n° 631)",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/0631/AN/12.pdf",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2024-12-03",
+   "type": "vote_parlementaire",
+   "note": "Lu le 2026-12-17 ; mention « Adopté ». Dispositif : « Supprimer cet article. » Exposé sommaire : « cet article vise à aligner la législation nationale sur l'objectif européen d'interdiction de la vente des voitures thermiques d'ici à 2035 » (la loi d'orientation des mobilités fixant 2040). Sert à décrire l'objet du scrutin n° 832."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "energie_thermique_2035",
+    "intitule": "Faut-il maintenir l'objectif européen de fin de vente des voitures neuves émettant du CO₂ en 2035 ?",
+    "entite": "parti_udr",
+    "nom": "Union des droites pour la République",
+    "valeur": -2,
+    "origine": "vote",
+    "date": "2025-02-17",
+    "proposition_anonymisee": "A voté pour supprimer l'article qui alignait la loi française sur l'objectif européen de fin de vente des voitures thermiques neuves en 2035 (février 2025).",
+    "citation_courte": null
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_th35_an_amdt_41",
+   "organisme": "Assemblée nationale",
+   "titre": "Amendement n° 41 (M. Renault, Mme Le Pen et les députés du groupe Rassemblement National) à l'article 35 du projet de loi portant diverses dispositions d'adaptation au droit de l'Union européenne (n° 631)",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/0631/AN/41.pdf",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2024-12-04",
+   "type": "declaration",
+   "note": "Lu le 2026-12-17 ; daté du 4 décembre 2024, mention « Adopté » ; « Mme Le Pen » figure parmi les signataires. Dispositif : « Supprimer cet article. » Exposé sommaire : l'article 35 prévoit la mise en cohérence de l'objectif national de 2040 « avec celui adopté à l'échelle européenne dans le cadre du règlement (UE) 2023/851 », objectif qualifié de « pourtant déjà contestable en l'état » ; « le présent amendement vise à supprimer l'article 35 afin de protéger les ménages modestes, les territoires et l'industrie française ». Source complémentaire de la position de la candidate (reprise via le parti)."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "energie_thermique_2035",
+    "intitule": "Faut-il maintenir l'objectif européen de fin de vente des voitures neuves émettant du CO₂ en 2035 ?",
+    "entite": "parti_rn",
+    "nom": "Rassemblement national",
+    "valeur": -2,
+    "origine": "declaration",
+    "date": "2024-06-25",
+    "proposition_anonymisee": "Supprimer l'interdiction européenne de vente des voitures neuves à moteur thermique à partir de 2035.",
+    "citation_courte": "Renoncer à l’interdiction de la vente des voitures à moteur thermique à l’horizon 2035"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_th35_an_scrutin_832",
+   "organisme": "Assemblée nationale",
+   "titre": "Analyse du scrutin n° 832 — amendement de suppression n° 12 de M. Grenon et amendements identiques à l'article 35 du projet de loi portant diverses dispositions d'adaptation au droit de l'Union européenne (première lecture)",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/832",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2025-02-17",
+   "type": "vote_parlementaire",
+   "note": "Lu le 2026-12-17. 65 votants, 64 exprimés, 34 pour, 30 contre, 1 abstention : l'Assemblée a adopté la suppression de l'article. Votes des groupes : RN pour 28 ; EPR pour 1, contre 10 (1 non-votant : la présidente) ; LFI-NFP contre 7 ; SOC contre 3, abstention 1 ; DR pour 2 ; ECOS contre 4 (1 non-votant : président de séance) ; DEM contre 2 ; HOR contre 3 ; LIOT contre 1 ; GDR aucun votant ; UDR pour 2 (sur 16 membres) ; non-inscrits pour 1. Contenu de l'article : voir pos_th35_an_amdt_12 (date du scrutin : séance du lundi 17 février 2025, selon l'article de LCP https://lcp.fr/actualites/fin-de-la-vente-des-voitures-thermiques-neuves-en-2035-l-assemblee-s-y-oppose-lors-d-un, lu le 2026-12-17). Retenu comme vote seulement pour l'UDR, qui n'a pas d'eurodéputé : pour les autres partis, le vote plus récent du Parlement européen du 15/12/2026 (pos_th35_pe_votes_20261215) est retenu."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "energie_thermique_2035",
+    "intitule": "Faut-il maintenir l'objectif européen de fin de vente des voitures neuves émettant du CO₂ en 2035 ?",
+    "entite": "parti_udr",
+    "nom": "Union des droites pour la République",
+    "valeur": -2,
+    "origine": "vote",
+    "date": "2025-02-17",
+    "proposition_anonymisee": "A voté pour supprimer l'article qui alignait la loi française sur l'objectif européen de fin de vente des voitures thermiques neuves en 2035 (février 2025).",
+    "citation_courte": null
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_vsa_an_amdt317_rn",
+   "organisme": "Assemblée nationale",
+   "titre": "Amendement n° 317 (art. 19) au projet de loi visant à offrir des réponses immédiates aux phénomènes troublant l'ordre public, la sécurité et la tranquillité de nos concitoyens (n° 2984), déposé par M. Taverne et les députés du groupe Rassemblement National",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/2984/AN/317.pdf",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-07-01",
+   "type": "declaration",
+   "note": "Amendement déposé le 1er juillet 2026 (sort : tombé), cosigné par Mme Marine Le Pen (la page de l'amendement, https://www.assemblee-nationale.fr/dyn/17/amendements/2984/AN/317, la présente comme « Membre du groupe Rassemblement National »). Il rétablit la prolongation jusqu'au 31 décembre 2030 sans l'extension à d'autres lieux. Exposé : « La prolongation de l'expérimentation jusqu'en 2030 […] paraît légitime, afin que les autorités et le législateur puissent disposer du recul suffisant sur l'efficacité opérationnelle du dispositif et sur les garanties apportées en matière de protection des libertés publiques avant toute éventuelle pérennisation. » Codé 0 : position intermédiaire explicite (poursuivre l'expérimentation, pas de décision sur la pérennisation)."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "justice_videosurveillance_algo",
+    "intitule": "Faut-il autoriser de façon permanente l'analyse automatisée par algorithme des images des caméras installées dans l'espace public ?",
+    "entite": "parti_rn",
+    "nom": "Rassemblement national",
+    "valeur": 0,
+    "origine": "declaration",
+    "date": "2026-07-01",
+    "proposition_anonymisee": "Prolonger l'expérimentation sans l'étendre à d'autres lieux, et attendre un bilan suffisant avant toute décision de la rendre permanente.",
+    "citation_courte": "avant toute éventuelle pérennisation"
+   },
+   {
+    "type": "position",
+    "question": "justice_videosurveillance_algo",
+    "intitule": "Faut-il autoriser de façon permanente l'analyse automatisée par algorithme des images des caméras installées dans l'espace public ?",
+    "entite": "candidat_marine_le_pen",
+    "nom": "Marine Le Pen",
+    "valeur": 0,
+    "origine": "declaration",
+    "date": "2026-07-01",
+    "proposition_anonymisee": "Prolonger l'expérimentation sans l'étendre à d'autres lieux, et attendre un bilan suffisant avant toute décision de la rendre permanente.",
+    "citation_courte": "avant toute éventuelle pérennisation"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_vsa_an_amdt_cl163_rn",
+   "organisme": "Assemblée nationale",
+   "titre": "Amendement n° CL163 (art. 19) au projet de loi visant à offrir des réponses immédiates aux phénomènes troublant l'ordre public, la sécurité et la tranquillité de nos concitoyens (n° 2850), commission des lois, déposé par M. Taverne et les députés du groupe Rassemblement National",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/2850/CION_LOIS/CL163.pdf",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-06-18",
+   "type": "declaration",
+   "note": "Amendement du 18 juin 2026 (sort : tombé), cosigné par Mme Le Pen. Exposé : la prolongation « jusqu'au 31 décembre 2030 apparaît utile afin de protéger les grands événements » ; « le groupe Rassemblement National souhaite donc supprimer ces dispositions, afin de limiter cette expérimentation aux seuls événements dont l'ampleur permet de justifier de cet usage. » Complète pos_vsa_an_amdt317_rn."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "justice_videosurveillance_algo",
+    "intitule": "Faut-il autoriser de façon permanente l'analyse automatisée par algorithme des images des caméras installées dans l'espace public ?",
+    "entite": "parti_rn",
+    "nom": "Rassemblement national",
+    "valeur": 0,
+    "origine": "declaration",
+    "date": "2026-07-01",
+    "proposition_anonymisee": "Prolonger l'expérimentation sans l'étendre à d'autres lieux, et attendre un bilan suffisant avant toute décision de la rendre permanente.",
+    "citation_courte": "avant toute éventuelle pérennisation"
+   },
+   {
+    "type": "position",
+    "question": "justice_videosurveillance_algo",
+    "intitule": "Faut-il autoriser de façon permanente l'analyse automatisée par algorithme des images des caméras installées dans l'espace public ?",
+    "entite": "candidat_marine_le_pen",
+    "nom": "Marine Le Pen",
+    "valeur": 0,
+    "origine": "declaration",
+    "date": "2026-07-01",
+    "proposition_anonymisee": "Prolonger l'expérimentation sans l'étendre à d'autres lieux, et attendre un bilan suffisant avant toute décision de la rendre permanente.",
+    "citation_courte": "avant toute éventuelle pérennisation"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_vsa_an_amdt_cl318_ps",
+   "organisme": "Assemblée nationale",
+   "titre": "Amendement n° CL318 (art. 19) au projet de loi visant à offrir des réponses immédiates aux phénomènes troublant l'ordre public, la sécurité et la tranquillité de nos concitoyens (n° 2850), commission des lois, déposé par M. Vicot et les membres du groupe Socialistes et apparentés",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/2850/CION_LOIS/CL318.pdf",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-06-18",
+   "type": "declaration",
+   "note": "Amendement de suppression de l'article 19 (prolongation), adopté en commission le 18 juin 2026 (l'article a ensuite été rétabli en séance). Exposé : « Cet amendement du groupe Socialistes et apparentés vise à supprimer l'article prolongeant l'expérimentation de la vidéo surveillance algorithmique » ; « Inefficace et dangereuse... mais le Gouvernement s'acharne à prolonger une solution qui ne fonctionne pas. »"
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "justice_videosurveillance_algo",
+    "intitule": "Faut-il autoriser de façon permanente l'analyse automatisée par algorithme des images des caméras installées dans l'espace public ?",
+    "entite": "parti_ps",
+    "nom": "Parti socialiste",
+    "valeur": -1,
+    "origine": "declaration",
+    "date": "2026-07-09",
+    "proposition_anonymisee": "Ne pas prolonger l'expérimentation au-delà de 2027 et y mettre fin, son utilité n'étant pas démontrée.",
+    "citation_courte": "devraient conduire le Gouvernement à y mettre un terme"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_vsa_an_amdt_cl457_lfi",
+   "organisme": "Assemblée nationale",
+   "titre": "Amendement n° CL457 (art. 19) au projet de loi visant à offrir des réponses immédiates aux phénomènes troublant l'ordre public, la sécurité et la tranquillité de nos concitoyens (n° 2850), commission des lois, déposé par M. Bernalicis et les députés du groupe La France insoumise",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/2850/CION_LOIS/CL457.pdf",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-06-18",
+   "type": "declaration",
+   "note": "Amendement du 18 juin 2026 (sort : tombé), cosigné par tous les députés du groupe dont Mme Panot. Dispositif : « L'article 10 de la loi n°2023-380 du 19 mai 2023 […] est abrogé. » Exposé : « Le déploiement de la vidéosurveillance algorithmique est inquiétant. » ; « Nous rappelons notre opposition ferme au développement de la technopolice […] utilisation d'algorithmes « intelligents », etc. Notre programme l'Avenir en commun prévoit de mettre un terme à cette fuite en avant ». Codé -2 : proposition inverse (abrogation immédiate)."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "justice_videosurveillance_algo",
+    "intitule": "Faut-il autoriser de façon permanente l'analyse automatisée par algorithme des images des caméras installées dans l'espace public ?",
+    "entite": "parti_lfi",
+    "nom": "La France insoumise",
+    "valeur": -2,
+    "origine": "declaration",
+    "date": "2026-06-18",
+    "proposition_anonymisee": "Abroger dès maintenant l'autorisation d'analyse automatisée des images, jugée dangereuse pour les libertés.",
+    "citation_courte": "Le déploiement de la vidéosurveillance algorithmique est inquiétant."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_vsa_an_ssamdt1012_eco",
+   "organisme": "Assemblée nationale",
+   "titre": "Sous-amendement n° 1012 à l'amendement n° 907 (art. 19) du projet de loi visant à offrir des réponses immédiates aux phénomènes troublant l'ordre public, la sécurité et la tranquillité de nos concitoyens (n° 2984), déposé par M. Amirshahi et les députés du groupe Écologiste et Social",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/2984/AN/1012.pdf",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-07-06",
+   "type": "declaration",
+   "note": "Sous-amendement du 6 juillet 2026 (rejeté), cosigné notamment par Mme Chatelain. Il remplace 2030 par 2027. Exposé : « Ce sous-amendement du groupe Écologiste et Social vise à maintenir au 31 décembre 2027 le terme de l’expérimentation de la vidéosurveillance algorithmique. À ce jour, aucune évaluation n’a démontré de manière convaincante l’efficacité de ce dispositif au regard des objectifs qui lui sont assignés. » Codé -1 (fin de l'expérimentation en 2027, sans abrogation). Le programme des Écologistes de juillet 2026 (https://marinetondelier.fr/s/Programme-2027.pdf, lu) dit seulement « Encadrer la vidéosurveillance et renforcer la présence humaine. Interdire la reconnaissance faciale et évaluer de manière indépendante les dispositifs de vidéosurveillance en lien avec la Défenseure des droits. », sans viser l'analyse algorithmique."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "justice_videosurveillance_algo",
+    "intitule": "Faut-il autoriser de façon permanente l'analyse automatisée par algorithme des images des caméras installées dans l'espace public ?",
+    "entite": "parti_ecologistes",
+    "nom": "Les Écologistes",
+    "valeur": -1,
+    "origine": "declaration",
+    "date": "2026-07-06",
+    "proposition_anonymisee": "Arrêter l'expérimentation fin 2027 comme prévu à l'origine, aucune évaluation n'ayant démontré son efficacité.",
+    "citation_courte": "maintenir au 31 décembre 2027 le terme de l’expérimentation"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_vsa_an_ssamdt1091_ps",
+   "organisme": "Assemblée nationale",
+   "titre": "Sous-amendement n° 1091 à l'amendement n° 907 (art. 19) du projet de loi visant à offrir des réponses immédiates aux phénomènes troublant l'ordre public, la sécurité et la tranquillité de nos concitoyens (n° 2984), déposé par M. Vicot et les membres du groupe Socialistes et apparentés",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/2984/AN/1091.pdf",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-07-09",
+   "type": "declaration",
+   "note": "Sous-amendement du 9 juillet 2026 (rejeté), cosigné notamment par M. Vallaud et « les membres du groupe Socialistes et apparentés ». Il remplace 2030 par 2027. Exposé : « Cette expérimentation a produit des résultats désormais connus et qui devraient conduire le Gouvernement à y mettre un terme. » ; « Alors que l'utilité concrète de cette technologie n'est pas démontrée, les risques pour nos libertés sont avérées. » Codé -1 : opposition explicite, mais la proposition est de laisser l'expérimentation s'éteindre fin 2027, pas de l'abroger."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "justice_videosurveillance_algo",
+    "intitule": "Faut-il autoriser de façon permanente l'analyse automatisée par algorithme des images des caméras installées dans l'espace public ?",
+    "entite": "parti_ps",
+    "nom": "Parti socialiste",
+    "valeur": -1,
+    "origine": "declaration",
+    "date": "2026-07-09",
+    "proposition_anonymisee": "Ne pas prolonger l'expérimentation au-delà de 2027 et y mettre fin, son utilité n'étant pas démontrée.",
+    "citation_courte": "devraient conduire le Gouvernement à y mettre un terme"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_vsa_an_ssamdt986_lfi",
+   "organisme": "Assemblée nationale",
+   "titre": "Sous-amendement n° 986 à l'amendement n° 907 (art. 19) du projet de loi visant à offrir des réponses immédiates aux phénomènes troublant l'ordre public, la sécurité et la tranquillité de nos concitoyens (n° 2984), déposé par M. Bernalicis et les députés du groupe La France insoumise",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/2984/AN/986.pdf",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-07-06",
+   "type": "declaration",
+   "note": "Sous-amendement « de repli » du 6 juillet 2026 (rejeté, scrutin public n° 8193 du 10 juillet 2026). L'exposé reprend : « Nous rappelons notre opposition ferme au développement de la technopolice ». Confirme la position de pos_vsa_an_amdt_cl457_lfi en séance."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "justice_videosurveillance_algo",
+    "intitule": "Faut-il autoriser de façon permanente l'analyse automatisée par algorithme des images des caméras installées dans l'espace public ?",
+    "entite": "parti_lfi",
+    "nom": "La France insoumise",
+    "valeur": -2,
+    "origine": "declaration",
+    "date": "2026-06-18",
+    "proposition_anonymisee": "Abroger dès maintenant l'autorisation d'analyse automatisée des images, jugée dangereuse pour les libertés.",
+    "citation_courte": "Le déploiement de la vidéosurveillance algorithmique est inquiétant."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_def3_retailleau_reduire_deficit",
+   "organisme": "Campagne de Bruno Retailleau",
+   "titre": "Projet — mesure « Réduire le déficit pour retrouver notre souveraineté – 146 Md€ »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/reduire-le-deficit-pour-retrouver-notre-souverainete-146-md",
+   "date_consultation": "2026-12-17",
+   "type": "programme",
+   "note": "Page lue le 2026-12-17 : « le déficit repasse sous 3 % en 2031 (2,8 %) et atteint 2,2 % en 2032, dès 2030 la France dégage un excédent hors intérêts de la dette ». « Mis à jour le 12 novembre 2026 »."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "finances_deficit_3pct",
+    "intitule": "Faut-il ramener le déficit public sous 3 % du PIB d'ici la fin du prochain quinquennat ?",
+    "entite": "parti_lr",
+    "nom": "Les Républicains",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-11-12",
+    "proposition_anonymisee": "Repasser sous 3 % du PIB de déficit en 2031 (2,8 %), puis atteindre 2,2 % en 2032.",
+    "citation_courte": "le déficit repasse sous 3 % en 2031 (2,8 %)"
+   },
+   {
+    "type": "position",
+    "question": "finances_deficit_3pct",
+    "intitule": "Faut-il ramener le déficit public sous 3 % du PIB d'ici la fin du prochain quinquennat ?",
+    "entite": "candidat_bruno_retailleau",
+    "nom": "Bruno Retailleau",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-11-12",
+    "proposition_anonymisee": "Repasser sous 3 % du PIB de déficit en 2031 (2,8 %), puis atteindre 2,2 % en 2032.",
+    "citation_courte": "le déficit repasse sous 3 % en 2031 (2,8 %)"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_effp_retailleau_mesure_117",
+   "organisme": "Bruno Retailleau 2027 (site de campagne)",
+   "titre": "Mesure n° 117 — Faire mieux : le fonctionnement de l'État revu, ses agences supprimées – 56 Md€",
+   "url": "https://www.avecretailleau.fr/projet/mesure/faire-mieux-le-fonctionnement-de-l-etat-revu-ses-agences",
+   "date_consultation": "2026-12-17",
+   "type": "programme",
+   "note": "Page indiquant « Mis à jour le 12 novembre 2026 ». Engagement lu : « 400 000 départs en retraite non remplacés sur le quinquennat sans licenciement, suppression ou rapatriement des 1 153 agences et opérateurs […] » ; financement : « dont 25 Md€ pour les départs en retraite non remplacés »."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "finances_effectifs_fp",
+    "intitule": "Faut-il réduire les effectifs de la fonction publique ?",
+    "entite": "parti_lr",
+    "nom": "Les Républicains",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-11-12",
+    "proposition_anonymisee": "Ne pas remplacer 400 000 départs en retraite d’agents publics sur le quinquennat, sans licenciement, et supprimer ou réintégrer dans les ministères les agences et opérateurs de l’État.",
+    "citation_courte": "400 000 départs en retraite non remplacés sur le quinquennat sans licenciement"
+   },
+   {
+    "type": "position",
+    "question": "finances_effectifs_fp",
+    "intitule": "Faut-il réduire les effectifs de la fonction publique ?",
+    "entite": "candidat_bruno_retailleau",
+    "nom": "Bruno Retailleau",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-11-12",
+    "proposition_anonymisee": "Ne pas remplacer 400 000 départs en retraite d’agents publics sur le quinquennat, sans licenciement, et supprimer ou réintégrer dans les ministères les agences et opérateurs de l’État.",
+    "citation_courte": "400 000 départs en retraite non remplacés sur le quinquennat sans licenciement"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_eme_retailleau_mesure_87",
+   "organisme": "Campagne de Bruno Retailleau",
+   "titre": "Projet — mesure n° 87 « Stabiliser le prix de l'électricité »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/stabiliser-le-prix-de-l-electricite",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-09-22",
+   "type": "programme",
+   "note": "Page lue le 2026-12-17, « Mis à jour le 22 septembre 2026 ». Accroche : « Un prix indexé sur nos coûts de production, plus sur les marchés. » Engagement : « instaurer un contrat pour différence bidirectionnel entre EDF et les fournisseurs : quand les prix de marché dépassent le prix de référence fixé par la CRE, les excédents sont reversés aux consommateurs ; quand ils sont inférieurs, EDF reçoit une compensation. » Le livret « Électricité » du candidat (PDF de 40 pages, lié depuis la page du thème) ne parle pas de sortir du marché européen. Codage +1 : prix payé par les consommateurs indexé sur les coûts de production nationaux, par un mécanisme de compensation qui laisse subsister les prix de marché (pas de sortie du marché proposée)."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "energie_marche_europeen",
+    "intitule": "Faut-il que la France fixe ses prix de l'électricité en dehors du marché européen ?",
+    "entite": "parti_lr",
+    "nom": "Les Républicains",
+    "valeur": 1,
+    "origine": "programme",
+    "date": "2026-09-22",
+    "proposition_anonymisee": "Indexer, par un contrat pour différence, le prix payé par les consommateurs sur les coûts du parc nucléaire plutôt que sur les prix de marché.",
+    "citation_courte": "Un prix indexé sur nos coûts de production, plus sur les marchés."
+   },
+   {
+    "type": "position",
+    "question": "energie_marche_europeen",
+    "intitule": "Faut-il que la France fixe ses prix de l'électricité en dehors du marché européen ?",
+    "entite": "candidat_bruno_retailleau",
+    "nom": "Bruno Retailleau",
+    "valeur": 1,
+    "origine": "programme",
+    "date": "2026-09-22",
+    "proposition_anonymisee": "Indexer, par un contrat pour différence, le prix payé par les consommateurs sur les coûts du parc nucléaire plutôt que sur les prix de marché.",
+    "citation_courte": "Un prix indexé sur nos coûts de production, plus sur les marchés."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_enr_retailleau_mesure_83",
+   "organisme": "Campagne de Bruno Retailleau",
+   "titre": "Mesure n° 83 — Construire les EPR2 dans les coûts et délais prévus",
+   "url": "https://www.avecretailleau.fr/projet/mesure/construire-les-epr2-dans-les-couts-et-delais-prevus",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-09-22",
+   "type": "programme",
+   "note": "Page lue le 2026-12-17 (publiée le 2026-09-01, « Mis à jour le 22 septembre 2026 »). Passages lus : « 6 EPR2 construits dans les délais. Et 8 de plus s'ils le sont. » ; « Veiller à l'avancement des six EPR2, dont le premier doit être mis en service d'ici 2038 […] Si l'avancement des six premiers est satisfaisant, confirmer la commande de huit EPR2 supplémentaires dès les deux premières années du mandat. » Codage +2 : construction des six réacteurs comme mesure explicite du projet, huit autres sous condition d'avancement."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "energie_nouveaux_reacteurs",
+    "intitule": "Faut-il construire de nouveaux réacteurs nucléaires ?",
+    "entite": "candidat_bruno_retailleau",
+    "nom": "Bruno Retailleau",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-09-22",
+    "proposition_anonymisee": "Construire les six réacteurs prévus dans les coûts et délais, puis en commander huit de plus si l'avancement est satisfaisant.",
+    "citation_courte": "Construire les EPR2 dans les coûts et délais prévus"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_eol_retailleau_mesure_85",
+   "organisme": "Bruno Retailleau 2027",
+   "titre": "Mesure n° 85 — Cesser de subventionner les éoliennes qui font monter la facture (thème 08 · Électricité)",
+   "url": "https://www.avecretailleau.fr/projet/mesure/cesser-de-subventionner-ce-qui-fait-monter-la-facture-les",
+   "date_publication": "2026-09-22",
+   "type": "programme",
+   "note": "Page lue le 2026-12-17 (« Mis à jour le 22 septembre 2026 » ; publiée le 1er septembre 2026 selon les métadonnées). Passages lus : « Plus un euro public pour de nouveaux projets éoliens et solaires : l'électricité moins chère. » ; « Abroger immédiatement le volet électricité de la PPE 3. Déclarer infructueux les appels d'offres non attribués en photovoltaïque et en éolien en mer » ; « il s'agit bien de la fin des subventions, et non d'un moratoire. Les projets disposant d'un équilibre économique propre pourront être instruits et autorisés, jamais financés par la collectivité » ; « Si la consommation repartait durablement au-delà du +1 % annuel prévu, cette position serait réexaminée. » Codage -1 (et non -2) : opposition explicite au soutien public, mais pas d'interdiction des projets.",
+   "date_consultation": "2026-12-17"
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "energie_eolien_terrestre",
+    "intitule": "Faut-il poursuivre le développement de l'éolien terrestre ?",
+    "entite": "candidat_bruno_retailleau",
+    "nom": "Bruno Retailleau",
+    "valeur": -1,
+    "origine": "programme",
+    "date": "2026-09-22",
+    "proposition_anonymisee": "Ne plus accorder d'argent public aux nouveaux projets éoliens et solaires ; ceux qui sont rentables sans aide resteraient autorisés.",
+    "citation_courte": "Plus un euro public pour de nouveaux projets éoliens et solaires"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_fdp_retailleau_faire_moins",
+   "organisme": "Campagne Bruno Retailleau 2027 (Les Républicains)",
+   "titre": "Mesure 118 — Faire moins : périmètre revu, politiques au tamis, dispositifs supprimés – 32 Md€",
+   "url": "https://www.avecretailleau.fr/projet/mesure/faire-moins-perimetre-revu-politiques-au-tamis-dispositifs",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-11-12",
+   "type": "programme",
+   "note": "La page indique « Mis à jour le 12 novembre 2026 ». Contexte affiché : « Un État qui veut s'occuper de tout finit par ne plus honorer ses missions essentielles ». Codage +2 : programme d'économies chiffré (197 Md€) et réduction explicite du périmètre de l'État ; le candidat, président des Républicains, écrit aussi que l'État « dévore plus de la moitié de la richesse produite » (voir pos_fdp_lr_retailleau_interview_aout_2026)."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "finances_depense_publique",
+    "intitule": "Faut-il baisser le niveau global de la dépense publique (en part du PIB) ?",
+    "entite": "candidat_bruno_retailleau",
+    "nom": "Bruno Retailleau",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-11-12",
+    "proposition_anonymisee": "Réaliser 197 milliards d’euros d’économies d’ici 2032 en réduisant le fonctionnement et le périmètre de l’État, dont 146 milliards pour le déficit.",
+    "citation_courte": "Un État qui veut s'occuper de tout finit par ne plus honorer ses missions essentielles"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_fdp_retailleau_trajectoire",
+   "organisme": "Campagne Bruno Retailleau 2027 (Les Républicains)",
+   "titre": "Mesure 115 — La trajectoire financière du projet : 197 Md€, dont 146 Md€ pour réduire le déficit",
+   "url": "https://www.avecretailleau.fr/projet/mesure/la-trajectoire-financiere-du-projet-197-md-dont-146-md-pour",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-10-15",
+   "type": "programme",
+   "note": "La page indique « Mis à jour le 15 octobre 2026 ». Engagement lu : « 197 Md€ d'économies en 2032, dont 146 Md€ pour le déficit et 51 Md€ rendus, pour un déficit sous 3 % en 2031 et 2,2 % en 2032, excédent primaire dès 2030 »."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "finances_depense_publique",
+    "intitule": "Faut-il baisser le niveau global de la dépense publique (en part du PIB) ?",
+    "entite": "candidat_bruno_retailleau",
+    "nom": "Bruno Retailleau",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-11-12",
+    "proposition_anonymisee": "Réaliser 197 milliards d’euros d’économies d’ici 2032 en réduisant le fonctionnement et le périmètre de l’État, dont 146 milliards pour le déficit.",
+    "citation_courte": "Un État qui veut s'occuper de tout finit par ne plus honorer ses missions essentielles"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_iprod_retailleau_industrie",
+   "organisme": "Bruno Retailleau (site de campagne)",
+   "titre": "Projet — thème « Industrie et entreprises » (FAQ, question 4)",
+   "url": "https://www.avecretailleau.fr/projet/theme/industrie-entreprises",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-09-11",
+   "type": "programme",
+   "note": "Aucune date n'est affichée sur la page ; la date retenue est celle de dernière modification inscrite dans les métadonnées de la page (dateModified 2026-09-11). Texte lu : « j'engage plus de 25 milliards d'euros d'allègements sur le coût du travail et près de 15 milliards sur la fiscalité de production, en supprimant la C3S, la CVAE, en refondant le forfait social et en exonérant la part industrielle de la CFE »."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "finances_impots_production",
+    "intitule": "Faut-il poursuivre la baisse des impôts de production pesant sur les entreprises ?",
+    "entite": "parti_lr",
+    "nom": "Les Républicains",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-09-11",
+    "proposition_anonymisee": "Alléger de près de 15 milliards la fiscalité de production : suppression de la C3S et de la CVAE, exonération de la part industrielle de la CFE.",
+    "citation_courte": "près de 15 milliards sur la fiscalité de production, en supprimant la C3S, la CVAE"
+   },
+   {
+    "type": "position",
+    "question": "finances_impots_production",
+    "intitule": "Faut-il poursuivre la baisse des impôts de production pesant sur les entreprises ?",
+    "entite": "candidat_bruno_retailleau",
+    "nom": "Bruno Retailleau",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-09-11",
+    "proposition_anonymisee": "Alléger de près de 15 milliards la fiscalité de production : suppression de la C3S et de la CVAE, exonération de la part industrielle de la CFE.",
+    "citation_courte": "près de 15 milliards sur la fiscalité de production, en supprimant la C3S, la CVAE"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_jmin_retailleau_dernier_mot",
+   "organisme": "Campagne Bruno Retailleau 2027 (Les Républicains)",
+   "titre": "Le projet — mesure « Donner le dernier mot au peuple quand une loi est censurée »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/lorsque-le-conseil-constitutionnel-censure-une-loi",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-09-22",
+   "type": "programme",
+   "note": "Page lue le 2026-12-17, « Mis à jour le 22 septembre 2026 » : « en juin 2025, le Conseil constitutionnel a vidé de sa substance la loi sur les mineurs délinquants, attendue par des millions de Français » ; « les dispositions de la loi sur les mineurs délinquants censurées par le Conseil constitutionnel auraient pu être soumises au vote des Français par ce mécanisme ». Complément de pos_jmin_retailleau_institutions."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "justice_mineurs",
+    "intitule": "Faut-il réduire l'atténuation de peine liée à la minorité pour les 16-18 ans auteurs des faits les plus graves ?",
+    "entite": "parti_lr",
+    "nom": "Les Républicains",
+    "valeur": 1,
+    "origine": "programme",
+    "date": "2026-10-15",
+    "proposition_anonymisee": "Réviser la Constitution pour rendre possible une réforme de l'atténuation de peine liée à la minorité, du type de celle censurée en 2025.",
+    "citation_courte": "la réforme de l'excuse de minorité"
+   },
+   {
+    "type": "position",
+    "question": "justice_mineurs",
+    "intitule": "Faut-il réduire l'atténuation de peine liée à la minorité pour les 16-18 ans auteurs des faits les plus graves ?",
+    "entite": "candidat_bruno_retailleau",
+    "nom": "Bruno Retailleau",
+    "valeur": 1,
+    "origine": "programme",
+    "date": "2026-10-15",
+    "proposition_anonymisee": "Réviser la Constitution pour rendre possible une réforme de l'atténuation de peine liée à la minorité, du type de celle censurée en 2025.",
+    "citation_courte": "la réforme de l'excuse de minorité"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_jmin_retailleau_institutions",
+   "organisme": "Campagne Bruno Retailleau 2027 (Les Républicains)",
+   "titre": "Le projet — thème « Pour le peuple et par le peuple » (institutions), FAQ",
+   "url": "https://www.avecretailleau.fr/projet/theme/institutions",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-10-15",
+   "type": "programme",
+   "note": "Page lue le 2026-12-17 (métadonnées : modifiée le 2026-10-15). FAQ, Q1 : deux lois, « l'une sur l'immigration, l'autre sur les mineurs délinquants », ont été « vidées de leur substance » ; « Les peines plancher, la réforme de l'excuse de minorité, l'expulsion des étrangers condamnés, les conditions d'accès aux prestations sociales : rien de tout cela n'est possible sans révision constitutionnelle » ; « Je soumettrai cette révision au peuple par référendum dès la rentrée 2027. » Le thème « Justice » du projet est marqué « À venir » au 2026-12-17 : le contenu précis de la réforme n'est pas détaillé, d'où un codage +1."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "justice_mineurs",
+    "intitule": "Faut-il réduire l'atténuation de peine liée à la minorité pour les 16-18 ans auteurs des faits les plus graves ?",
+    "entite": "parti_lr",
+    "nom": "Les Républicains",
+    "valeur": 1,
+    "origine": "programme",
+    "date": "2026-10-15",
+    "proposition_anonymisee": "Réviser la Constitution pour rendre possible une réforme de l'atténuation de peine liée à la minorité, du type de celle censurée en 2025.",
+    "citation_courte": "la réforme de l'excuse de minorité"
+   },
+   {
+    "type": "position",
+    "question": "justice_mineurs",
+    "intitule": "Faut-il réduire l'atténuation de peine liée à la minorité pour les 16-18 ans auteurs des faits les plus graves ?",
+    "entite": "candidat_bruno_retailleau",
+    "nom": "Bruno Retailleau",
+    "valeur": 1,
+    "origine": "programme",
+    "date": "2026-10-15",
+    "proposition_anonymisee": "Réviser la Constitution pour rendre possible une réforme de l'atténuation de peine liée à la minorité, du type de celle censurée en 2025.",
+    "citation_courte": "la réforme de l'excuse de minorité"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_vsa_retailleau_vision_ordinateur",
+   "organisme": "Campagne de Bruno Retailleau",
+   "titre": "Projet — mesure « Répondre à la guerre informationnelle » (thème « L'IA »)",
+   "url": "https://www.avecretailleau.fr/projet/mesure/repondre-a-la-guerre-informationnelle",
+   "date_consultation": "2026-12-17",
+   "type": "programme",
+   "note": "Page lue le 2026-12-17 (« Mis à jour le 15 octobre 2026 », date retenue). Engagement : « Autoriser dans un cadre légal et contrôlé l'usage de la vision par ordinateur pour la sécurité intérieure », avec « interdiction expresse de la reconnaissance faciale en temps réel dans l'espace public » (surveillance de masse). Explication : « Ces technologies servent à retrouver un enfant disparu, à identifier un colis abandonné » ; « une technologie au service d'une enquête, jamais au service d'une surveillance généralisée ». Codé +1 et non +2 : la mesure vise la « vision par ordinateur » en général, sans citer les caméras de l'espace public ni la détection en temps réel, et avec des conditions. Lecture faite par un outil qui tronque les citations longues : paragraphe complet à relire (docs/a_telecharger/positions_justice_videosurveillance_algo.md). Rattachement au parti LR : pos_def3_presse_lcp_designation_lr."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "justice_videosurveillance_algo",
+    "intitule": "Faut-il autoriser de façon permanente l'analyse automatisée par algorithme des images des caméras installées dans l'espace public ?",
+    "entite": "parti_lr",
+    "nom": "Les Républicains",
+    "valeur": 1,
+    "origine": "programme",
+    "date": "2026-10-15",
+    "proposition_anonymisee": "Autoriser dans un cadre légal contrôlé l'analyse d'images par ordinateur pour la sécurité, sans reconnaissance faciale en temps réel.",
+    "citation_courte": "usage de la vision par ordinateur pour la sécurité intérieure"
+   },
+   {
+    "type": "position",
+    "question": "justice_videosurveillance_algo",
+    "intitule": "Faut-il autoriser de façon permanente l'analyse automatisée par algorithme des images des caméras installées dans l'espace public ?",
+    "entite": "candidat_bruno_retailleau",
+    "nom": "Bruno Retailleau",
+    "valeur": 1,
+    "origine": "programme",
+    "date": "2026-10-15",
+    "proposition_anonymisee": "Autoriser dans un cadre légal contrôlé l'analyse d'images par ordinateur pour la sécurité, sans reconnaissance faciale en temps réel.",
+    "citation_courte": "usage de la vision par ordinateur pour la sécurité intérieure"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "reg_prog_retailleau_2027",
+   "organisme": "Campagne Bruno Retailleau 2027 (Les Républicains)",
+   "titre": "Le projet — Mon projet pour la France",
+   "url": "https://www.avecretailleau.fr/projet",
+   "date_consultation": "2026-12-17",
+   "type": "programme",
+   "note": "Projet présenté thème par thème ; certains thèmes (justice, sécurité) sont marqués « À venir » au 2026-12-17."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "energie_marche_europeen",
+    "intitule": "Faut-il que la France fixe ses prix de l'électricité en dehors du marché européen ?",
+    "entite": "candidat_bruno_retailleau",
+    "nom": "Bruno Retailleau",
+    "valeur": 1,
+    "origine": "programme",
+    "date": "2026-09-22",
+    "proposition_anonymisee": "Indexer, par un contrat pour différence, le prix payé par les consommateurs sur les coûts du parc nucléaire plutôt que sur les prix de marché.",
+    "citation_courte": "Un prix indexé sur nos coûts de production, plus sur les marchés."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "fin_cae_note_53_impots_production",
+   "organisme": "Conseil d'analyse économique (CAE)",
+   "titre": "Les impôts sur (ou contre) la production — Note n° 53 (Philippe Martin, Alain Trannoy)",
+   "url": "https://www.cae-eco.fr/staticfiles/pdf/cae-note053.pdf",
+   "date_consultation": "2026-12-17",
+   "type": "etude",
+   "note": "Note publiée sous la responsabilité des auteurs (juin 2019). Résumé lu : impôts sur la production = 0,5 % de la valeur ajoutée des entreprises en Allemagne et 3,6 % en France, « le plus haut niveau en Europe hormis la Grèce » ; recommandation de supprimer en priorité la C3S puis de programmer la suppression de la CVAE ; la CFE « ne semble pas causer de distorsions majeures »."
+  },
+  "elements": [
+   {
+    "type": "argument",
+    "question": "finances_impots_production",
+    "camp": "arguments_pour",
+    "n": 1,
+    "nature": "fait",
+    "texte": "Ces impôts frappent l'entreprise avant tout bénéfice : selon une note du Conseil d'analyse économique (2019), ils pesaient 3,6 % de la valeur ajoutée des entreprises en France contre 0,5 % en Allemagne, et figurent parmi les impôts les plus nuisibles à la productivité et aux exportations."
+   },
+   {
+    "type": "consensus",
+    "question": "finances_impots_production",
+    "niveau": "partiel",
+    "note": "Une note du Conseil d'analyse économique (2019) juge ces impôts particulièrement nuisibles et recommandait de supprimer la C3S puis la CVAE, en jugeant la cotisation foncière peu distorsive. L'évaluation empirique de l'IPP (2025) ne trouve pas d'effet mesurable et robuste des baisses de 2021, en partie à cause du contexte de crise sanitaire : le diagnostic théorique est partagé, l'effet concret reste incertain."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "ene_ccomptes_epr_2025",
+   "organisme": "Cour des comptes",
+   "titre": "La filière EPR : une dynamique nouvelle, des risques persistants (rapport public thématique)",
+   "url": "https://www.ccomptes.fr/sites/default/files/2025-01/20250114-La-filiere-EPR%20-une-dynamique-nouvelle-des-risques-persistants.pdf",
+   "date_publication": "2025-01-14",
+   "type": "rapport_institutionnel",
+   "note": "Synthèse p. 9 du PDF (Flamanville 3 : coût total ~23,7 Md€2023 ; « l'accumulation de risques et de contraintes pourrait conduire à un échec du programme EPR2 ») ; p. 31-32 (EPR2 : 51,7 Md€2020 en 2022, 67,4 Md€2020 fin 2023, overnight hors coût de financement).",
+   "date_consultation": "2026-12-17"
+  },
+  "elements": [
+   {
+    "type": "indicateur",
+    "id": "energie_cout_epr2_estimations",
+    "titre": "Coût de construction estimé des six premiers réacteurs EPR2, selon la date de l'estimation",
+    "unite": "Md€ (euros 2020)",
+    "serie": [
+     {
+      "periode": "Estimation 2022",
+      "valeur": 51.7
+     },
+     {
+      "periode": "Estimation fin 2023",
+      "valeur": 67.4
+     },
+     {
+      "periode": "Devis décembre 2025",
+      "valeur": 72.8
+     }
+    ],
+    "nature": "projection",
+    "note_methodo": "Cour des comptes, La filière EPR (janvier 2025), p. 31-32 du PDF : 51,7 Md€2020 (chiffrage du gouvernement de février 2022) puis 67,4 Md€2020 (chiffrage EDF fin 2023, soit +30 %). EDF, communiqués du 18/12/2025 et du 10/12/2026 : 72,8 Md€2020. Les montants ne sont pas des dépenses budgétaires annuelles de l'État : le financement prévu repose sur un prêt public couvrant 60 % du devis et un contrat pour différence (EDF, 10/12/2026)."
+   },
+   {
+    "type": "argument",
+    "question": "energie_nouveaux_reacteurs",
+    "camp": "arguments_contre",
+    "n": 1,
+    "nature": "fait",
+    "texte": "La Cour des comptes constate une « dérive systématique des calendriers et des coûts » des EPR : Flamanville 3 a coûté au total environ 23,7 Md€ (euros 2023), et le coût estimé des six EPR2 est passé de 51,7 Md€ en 2022 à 67,4 Md€ fin 2023, puis 72,8 Md€ en 2025 (euros 2020). Elle juge que l'accumulation des risques « pourrait conduire à un échec du programme »."
+   },
+   {
+    "type": "consensus",
+    "question": "energie_nouveaux_reacteurs",
+    "niveau": "partiel",
+    "note": "RTE, gestionnaire du réseau, juge la construction de nouveaux réacteurs pertinente économiquement à long terme, sous condition d'un financement comparable aux autres technologies bas carbone, et estime que nucléaire et renouvelables sont tous deux nécessaires à une décarbonation rapide. La Cour des comptes souligne des risques persistants de coûts et de délais et une rentabilité non établie à la date de son rapport (janvier 2025). Ces organismes s'accordent sur le besoin de production bas carbone, pas sur le coût du nouveau nucléaire."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "ene_ccomptes_epr_2025_cp",
+   "organisme": "Cour des comptes",
+   "titre": "Communiqué de presse — La filière EPR : une dynamique nouvelle, des risques persistants",
+   "url": "https://www.ccomptes.fr/sites/default/files/2025-01/20250114-CP-Fili--re-EPR-Vdef.pdf",
+   "date_publication": "2025-01-14",
+   "type": "rapport_institutionnel",
+   "note": "« dérive systématique des calendriers et des coûts » ; « la rentabilité du programme EPR 2 reste à ce jour inconnue » ; réforme du marché européen adoptée par le Parlement européen en avril 2024.",
+   "date_consultation": "2026-12-17"
+  },
+  "elements": [
+   {
+    "type": "argument",
+    "question": "energie_nouveaux_reacteurs",
+    "camp": "arguments_contre",
+    "n": 1,
+    "nature": "fait",
+    "texte": "La Cour des comptes constate une « dérive systématique des calendriers et des coûts » des EPR : Flamanville 3 a coûté au total environ 23,7 Md€ (euros 2023), et le coût estimé des six EPR2 est passé de 51,7 Md€ en 2022 à 67,4 Md€ fin 2023, puis 72,8 Md€ en 2025 (euros 2020). Elle juge que l'accumulation des risques « pourrait conduire à un échec du programme »."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "jus_cdc_execution_sanctions_2026",
+   "organisme": "Cour des comptes",
+   "titre": "L'exécution des sanctions pénales — La surpopulation carcérale, un obstacle à l'efficacité des peines (note thématique, décembre 2026)",
+   "url": "https://www.ccomptes.fr/sites/default/files/2026-11/20261201-note-thematique-Execution-des-sanctions-penales.pdf",
+   "date_consultation": "2026-12-17",
+   "type": "rapport_institutionnel",
+   "note": "Note datée « décembre 2026 ». Lu : « Synthèse » et « Chiffres clés » ; partie 3 B « Accélérer la construction d'un nombre soutenable d'établissements » (coût d'une place nette, plan d'urgence) ; partie 3 C (tableau 3 « Coût de la détention », récidive comparée TIG / DDSE, part des peines de six mois à un an)."
+  },
+  "elements": [
+   {
+    "type": "indicateur",
+    "id": "justice_part_peines_6mois_1an",
+    "titre": "Part des peines de six mois à un an parmi les peines de prison ferme prononcées",
+    "unite": "%",
+    "serie": [
+     {
+      "periode": "2017",
+      "valeur": 27
+     },
+     {
+      "periode": "2024",
+      "valeur": 42
+     }
+    ],
+    "nature": "fait",
+    "note_methodo": "Cour des comptes, note « L'exécution des sanctions pénales » (décembre 2026), partie 3 C : « l'augmentation de la part des peines de six mois à un an s'accélère fortement, passant de 27 % des quanta fermes prononcés en 2017 à 42 % en 2024 ». Seules ces deux années sont données dans le texte. La loi du 23 mars 2019, entrée en vigueur en 2020, impose en principe l'aménagement des peines de moins de six mois."
+   },
+   {
+    "type": "argument",
+    "question": "justice_alternatives_incarceration",
+    "camp": "arguments_pour",
+    "n": 1,
+    "nature": "fait",
+    "texte": "Les aménagements réduisent la récidive : la Cour des comptes mesure, trois ans après, une récidive inférieure de 9 à 19 points pour la surveillance électronique par rapport aux sorties « sèches », avantage confirmé après correction des profils ; l'IPP recense des études françaises concordantes."
+   },
+   {
+    "type": "argument",
+    "question": "justice_alternatives_incarceration",
+    "camp": "arguments_pour",
+    "n": 2,
+    "nature": "fait",
+    "texte": "Elles coûtent beaucoup moins cher : selon la Cour des comptes, une détention à domicile sous surveillance électronique coûtait 2 788 € au total en 2022, autant qu'un peu moins de 21 jours de prison, alors qu'elle dure en moyenne environ six mois."
+   },
+   {
+    "type": "argument",
+    "question": "justice_alternatives_incarceration",
+    "camp": "arguments_contre",
+    "n": 2,
+    "nature": "fait",
+    "texte": "L'avantage mesuré tient en partie au profil des bénéficiaires : selon l'IPP, à caractéristiques égales, l'écart de récidive pour la libération conditionnelle passe de 23,6 à 9,5 points ; pour le travail d'intérêt général, la Cour mesure une récidive proche de la prison, près de 60 % à cinq ans."
+   },
+   {
+    "type": "consensus",
+    "question": "justice_alternatives_incarceration",
+    "niveau": "partiel",
+    "note": "Les travaux disponibles (IPP, note n° 120, décembre 2025 ; Cour des comptes, décembre 2026) s'accordent sur un point : la surveillance électronique et la libération conditionnelle réduisent la récidive par rapport à la détention ferme, même après correction des différences de profil ; le travail d'intérêt général fait à peu près jeu égal avec la prison. Les mêmes travaux et le rapport du Sénat n° 780 relèvent un risque d'allongement des peines prononcées lorsque l'aménagement est systématisé. Le débat porte sur les règles d'aménagement plus que sur l'intérêt des alternatives."
+   },
+   {
+    "type": "argument",
+    "question": "justice_places_prison",
+    "camp": "arguments_pour",
+    "n": 2,
+    "nature": "fait",
+    "texte": "Les capacités ne suivent pas : entre avril 2025 et avril 2026, les places ont augmenté de 1,6 % quand la population incarcérée augmentait de 6,3 %. La Cour des comptes juge « impérative » l'accélération de la construction des établissements déjà engagée."
+   },
+   {
+    "type": "argument",
+    "question": "justice_places_prison",
+    "camp": "arguments_pour",
+    "n": 3,
+    "nature": "fait",
+    "texte": "Une peine de prison doit pouvoir être exécutée : selon la Cour des comptes, la saturation conduit à utiliser aménagements et réductions de peine comme outil de gestion des flux, ce qui réduit l'efficacité de la sanction. Des places suffisantes rendent la peine prononcée crédible."
+   },
+   {
+    "type": "argument",
+    "question": "justice_places_prison",
+    "camp": "arguments_contre",
+    "n": 2,
+    "nature": "fait",
+    "texte": "Le coût est élevé et dérive : le coût prévu du plan 15 000 a augmenté de 46 % (de 3,9 à 5,7 Md€). Selon les estimations produites à la Cour des comptes, une place nette en centre pénitentiaire coûte 450 000 €, à quoi s'ajoutent 129,33 € par jour de détention (2024)."
+   },
+   {
+    "type": "argument",
+    "question": "justice_places_prison",
+    "camp": "arguments_contre",
+    "n": 3,
+    "nature": "fait",
+    "texte": "Des réponses moins coûteuses existent : selon la Cour des comptes, une détention à domicile sous surveillance électronique coûtait 2 788 € au total en 2022, soit un peu moins de 21 jours de prison, pour une efficacité contre la récidive « au moins équivalente »."
+   },
+   {
+    "type": "consensus",
+    "question": "justice_places_prison",
+    "niveau": "partiel",
+    "note": "La Cour des comptes (audit flash de décembre 2025 et note de décembre 2026) partage le diagnostic d'une surpopulation sans précédent et juge nécessaire d'accélérer la construction d'un nombre « soutenable » d'établissements, mais estime que la construction seule ne résorbera pas la surpopulation à court terme : elle recommande d'y ajouter un mécanisme législatif de régulation carcérale et un recours accru aux peines alternatives. Le désaccord porte sur la place de la construction parmi ces leviers, pas sur le constat."
+   }
+  ]
+ }
+]

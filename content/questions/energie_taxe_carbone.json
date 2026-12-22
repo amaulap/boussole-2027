@@ -38,7 +38,7 @@
   ],
   "arguments_contre": [
     {
-      "texte": "Le Haut Conseil pour le climat relève que les ménages modestes n'ont pas les moyens de changer d'équipement : seuls 12 % du surcroît d'investissement nécessaire (voiture électrique, pompe à chaleur, isolation) sont rentables et finançables pour le premier décile de revenus. Renchérir les énergies fossiles les pénaliserait sans alternative.",
+      "texte": "Le Haut Conseil pour le climat relève que les ménages modestes n'ont pas les moyens de changer d'équipement : seuls 12 % du surcroît d'investissement nécessaire (voiture électrique, pompe à chaleur, isolation) sont rentables et finançables pour le premier décile de revenus. Pour ces ménages, une hausse du prix des énergies fossiles arriverait avant toute alternative accessible.",
       "nature": "fait",
       "source_ids": [
         "ene_hcc_avis_snbc3_2026"
@@ -88,13 +88,12 @@
       "valeur": -1,
       "origine": "programme",
       "via_parti": false,
-      "proposition_anonymisee": "Ne relever aucun impôt pendant le quinquennat : le redressement des comptes passe par les économies.",
+      "proposition_anonymisee": "N’augmenter aucun impôt pendant le quinquennat, ce qui exclut de relever la composante carbone.",
       "citation_courte": "Aucun impôt n'augmente pendant cinq ans.",
       "source_ids": [
-        "pos_ihp_attal_aucune_hausse_impots",
-        "reg_renaissance_le_parti"
+        "pos_ihp_attal_aucune_hausse_impots"
       ],
-      "date": "2026-11-23",
+      "date": "2026-07-03",
       "statut": "verifie"
     },
     {
@@ -112,11 +111,10 @@
       "valeur": 1,
       "origine": "programme",
       "via_parti": false,
-      "proposition_anonymisee": "Construire une fiscalité du carbone progressive, compensée par une baisse des impôts des classes populaires et dont les ménages modestes et moyens seraient exclus.",
+      "proposition_anonymisee": "Construire une fiscalité écologique et du carbone, compensée par une baisse des impôts qui pèsent sur les classes populaires.",
       "citation_courte": "Construire une fiscalité écologique et du carbone, compensée par une baisse des impôts",
       "source_ids": [
-        "l1taxea_ps_projet_refaire_societe",
-        "pos_canna_ps_projet_securites"
+        "l1taxea_ps_projet_refaire_societe"
       ],
       "date": "2026-06-30",
       "statut": "verifie"
@@ -159,8 +157,8 @@
       "valeur": -1,
       "origine": "declaration",
       "via_parti": false,
-      "proposition_anonymisee": "Bloquer le prix des carburants à 1,60 € le litre et baisser les taxes prélevées par l'État sur les carburants.",
-      "citation_courte": "La baisse des taxes prélevées par l’Etat sur les carburants.",
+      "proposition_anonymisee": "Plafonner le prix des carburants et baisser les taxes prélevées par l’État sur les carburants.",
+      "citation_courte": "baisser les taxes prélevées par l’État",
       "source_ids": [
         "l1taxea_pcf_carburants_initiative",
         "l1taxeb_pcf_tract_carburant"
@@ -173,7 +171,7 @@
       "valeur": -1,
       "origine": "declaration",
       "via_parti": false,
-      "proposition_anonymisee": "Ramener la TVA sur les carburants de 20 % à 5,5 %.",
+      "proposition_anonymisee": "Ramener la TVA sur les carburants à 5,5 %.",
       "citation_courte": "la réduction à 5,5 % du taux de TVA applicable à ce bien essentiel",
       "source_ids": [
         "l1taxea_an_qag_20261028_carbonnel"
@@ -228,12 +226,12 @@
       "valeur": -1,
       "origine": "programme",
       "via_parti": false,
-      "proposition_anonymisee": "Ne relever aucun impôt pendant le quinquennat : le redressement des comptes passe par les économies.",
+      "proposition_anonymisee": "N’augmenter aucun impôt pendant le quinquennat, ce qui exclut de relever la composante carbone.",
       "citation_courte": "Aucun impôt n'augmente pendant cinq ans.",
       "source_ids": [
         "pos_ihp_attal_aucune_hausse_impots"
       ],
-      "date": "2026-11-23",
+      "date": "2026-07-03",
       "statut": "verifie"
     },
     {
@@ -257,15 +255,14 @@
     {
       "candidat_id": "candidat_fabien_roussel",
       "valeur": -1,
-      "origine": "programme",
+      "origine": "declaration",
       "via_parti": false,
-      "proposition_anonymisee": "Baisser la TVA sur l'énergie et les taxes prélevées sur les carburants.",
-      "citation_courte": "et de baisser la TVA sur l'énergie",
+      "proposition_anonymisee": "Plafonner le prix des carburants et baisser les taxes prélevées par l’État sur les carburants.",
+      "citation_courte": "La baisse des taxes prélevées par l’Etat sur les carburants.",
       "source_ids": [
-        "pos_eme_roussel_prix_energie",
         "l1taxeb_pcf_tract_carburant"
       ],
-      "date": "2026-11-20",
+      "date": "2026-09-17",
       "statut": "verifie"
     },
     {
@@ -283,7 +280,7 @@
     },
     {
       "candidat_id": "candidat_anasse_kazib",
-      "valeur": -1,
+      "valeur": -2,
       "origine": "declaration",
       "via_parti": false,
       "proposition_anonymisee": "Rejeter les taxes carbone, présentées comme un moyen de faire payer la transition aux travailleurs.",
@@ -347,8 +344,7 @@
     },
     {
       "candidat_id": "candidat_dominique_de_villepin",
-      "valeur": 1,
-      "origine": "programme",
+      "valeur": null,
       "via_parti": false,
       "proposition_anonymisee": "Fixer un prix du carbone par un encadrement fiscal des énergies fossiles : relever l'accise quand le carburant passe sous 1,75 € le litre, la baisser au-delà de 2,50 €.",
       "citation_courte": "En fixant un prix au carbone en France, et autant que possible, dans le monde",
@@ -356,8 +352,7 @@
         "pos_enr_villepin_chapitre1",
         "pos_def3_presse_lcp_villepin"
       ],
-      "date": "2026-11-20",
-      "statut": "verifie"
+      "statut": "a_verifier"
     },
     {
       "candidat_id": "candidat_david_lisnard",
@@ -389,8 +384,7 @@
       "proposition_anonymisee": "Baisser immédiatement les taxes sur les carburants.",
       "citation_courte": "Baisse immédiate des taxes",
       "source_ids": [
-        "l1taxeb_patriotes_3_octobre_2026",
-        "reg_prog_philippot_2027"
+        "l1taxeb_patriotes_3_octobre_2026"
       ],
       "date": "2026-09-15",
       "statut": "verifie"

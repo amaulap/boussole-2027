@@ -30,7 +30,7 @@
       ]
     },
     {
-      "texte": "Des baisses ciblées sont possibles sans dégrader le service : la Cour cite le Portugal, où la dépense publique d'éducation est passée de 6,5 % du PIB en 2009 à 4,3 % en 2023 sans dégradation des résultats, les scores PISA ayant progressé de 2006 à 2018.",
+      "texte": "Des baisses ciblées sont possibles sans dégrader le service : la Cour cite le Portugal, où la dépense publique d'éducation est passée de 6,5 % du PIB en 2009 à 4,3 % en 2023 ; selon la Cour, les résultats ne se sont pas dégradés (scores PISA en hausse de 2006 à 2018, dernière période qu'elle cite).",
       "nature": "fait",
       "source_ids": [
         "fin_ccomptes_spfp_2026"
@@ -46,7 +46,7 @@
       ]
     },
     {
-      "texte": "Près de la moitié de la dépense publique finance les retraites (26 %) et la santé (20 %), ses deux premiers postes : baisser le niveau global en part du PIB suppose de réduire des prestations ou des soins, pas seulement des frais de fonctionnement.",
+      "texte": "Près de la moitié de la dépense publique finance les retraites (26 %) et la santé (20 %), ses deux premiers postes : baisser le niveau global en part du PIB pèserait donc largement sur ces prestations, et pas seulement sur les frais de fonctionnement.",
       "nature": "fait",
       "source_ids": [
         "fin_an_rapport_general_plf2027_t1"
@@ -61,7 +61,7 @@
     }
   ],
   "consensus_experts": "non_applicable",
-  "consensus_note": "Le niveau souhaitable de dépense publique dépend de choix collectifs (ce qui est financé par l'impôt ou laissé au privé, niveau des retraites et de l'assurance maladie) : il n'existe pas de niveau optimal établi par les économistes. Les institutions divergent surtout sur la méthode de redressement : la Cour des comptes plaide pour un effort porté par la dépense, l'OFCE chiffre l'effet récessif de court terme des économies de dépense.",
+  "consensus_note": "Le niveau souhaitable de dépense publique dépend de choix collectifs (ce qui est financé par l'impôt ou laissé au privé, niveau des retraites et de l'assurance maladie) : il n'existe pas de niveau optimal établi par les économistes. Les institutions divergent surtout sur la méthode de redressement : la Cour des comptes chiffre l'effort de dépense nécessaire au retour sous 3 % après les hausses d'impôts déjà votées, l'OFCE chiffre l'effet récessif de court terme des économies de dépense.",
   "consensus_source_ids": [
     "fin_ccomptes_spfp_2026",
     "fin_ofce_prevision_avril_2026"
@@ -84,30 +84,29 @@
       "proposition_anonymisee": "Ramener la dépense publique sous 50 % du PIB d’ici 2032, avec 140 milliards d’euros d’économies nettes par rapport à 2026.",
       "citation_courte": "Des dépenses publiques ramenées sous 50 % du PIB d’ici 2032.",
       "source_ids": [
-        "reg_prog_lepen_2027_budget"
+        "reg_prog_lepen_2027_budget",
+        "pos_effp_lepen_contre_budget_2026"
       ],
       "date": "2026-10-06"
     },
     {
       "candidat_id": "parti_renaissance",
-      "valeur": 1,
+      "valeur": 2,
       "statut": "verifie",
       "origine": "programme",
-      "proposition_anonymisee": "Réaliser 150 milliards d’euros d’économies, aux deux tiers sur les dépenses sociales, sans hausse d’impôts, pour un déficit sous 3 % avant 2032.",
+      "proposition_anonymisee": "Réaliser 150 milliards d’euros d’économies, aux deux tiers sur les dépenses sociales, pour un déficit sous 3 % avant 2032.",
       "citation_courte": "Le refroidissement de la dépense publique doit commencer dès le début du quinquennat",
       "source_ids": [
-        "reg_prog_attal_2027",
-        "pos_def3_attal_deficit_3pct",
-        "reg_renaissance_le_parti"
+        "pos_def3_attal_deficit_3pct"
       ],
-      "date": "2026-12-12"
+      "date": "2026-11-23"
     },
     {
       "candidat_id": "parti_lfi",
       "valeur": -2,
       "statut": "verifie",
       "origine": "programme",
-      "proposition_anonymisee": "Refuser les coupes budgétaires et engager 81,7 milliards d’euros de dépenses nouvelles en 2027, financées par 106,4 milliards de recettes supplémentaires.",
+      "proposition_anonymisee": "Refuser les coupes budgétaires et engager environ 80 milliards d’euros de dépenses nouvelles en 2027, financées par environ 105 milliards de recettes supplémentaires.",
       "citation_courte": "La stratégie des coupes budgétaires est une impasse",
       "source_ids": [
         "pos_fdp_lfi_comptes_publics_2027",
@@ -127,17 +126,18 @@
       "candidat_id": "parti_lr",
       "valeur": 2,
       "statut": "verifie",
-      "origine": "declaration",
-      "proposition_anonymisee": "Réduire la dépense publique, jugée excessive, plutôt que d’augmenter les impôts : l’État absorberait plus de la moitié de la richesse produite.",
-      "citation_courte": "il est pauvre parce qu’il dépense trop",
+      "origine": "programme",
+      "proposition_anonymisee": "Réaliser 197 milliards d’euros d’économies d’ici 2032 en réduisant le fonctionnement et le périmètre de l’État, dont 146 milliards pour le déficit.",
+      "citation_courte": "Un État qui veut s'occuper de tout finit par ne plus honorer ses missions essentielles",
       "source_ids": [
-        "pos_fdp_lr_retailleau_interview_aout_2026"
+        "pos_fdp_retailleau_trajectoire",
+        "pos_fdp_retailleau_faire_moins"
       ],
-      "date": "2026-08-26"
+      "date": "2026-11-12"
     },
     {
       "candidat_id": "parti_ecologistes",
-      "valeur": -1,
+      "valeur": -2,
       "statut": "verifie",
       "origine": "declaration",
       "proposition_anonymisee": "Renforcer considérablement les services publics et mettre fin à la politique de coupes budgétaires qui les touche.",
@@ -164,14 +164,13 @@
       "candidat_id": "parti_horizons",
       "valeur": 2,
       "statut": "verifie",
-      "origine": "declaration",
-      "proposition_anonymisee": "Rétablir les comptes publics en baissant la dépense plutôt qu’en augmentant les impôts.",
-      "citation_courte": "en baissant la dépense plutôt qu’en augmentant les impôts",
+      "origine": "programme",
+      "proposition_anonymisee": "Réaliser près de 150 milliards d’euros d’économies, pour moitié sur les dépenses sociales, sans nouvel impôt.",
+      "citation_courte": "près de 150 milliards d'économies",
       "source_ids": [
-        "pos_fdp_horizons_discours_5_juillet_2026",
-        "pos_fdp_horizons_organisation"
+        "pos_def3_philippe_comptes_publics"
       ],
-      "date": "2026-07-05"
+      "date": "2026-11-18"
     },
     {
       "candidat_id": "parti_pcf",
@@ -213,7 +212,7 @@
       "valeur": -2,
       "statut": "verifie",
       "origine": "programme",
-      "proposition_anonymisee": "Refuser les coupes budgétaires et engager 81,7 milliards d’euros de dépenses nouvelles en 2027, financées par 106,4 milliards de recettes supplémentaires.",
+      "proposition_anonymisee": "Refuser les coupes budgétaires et engager environ 80 milliards d’euros de dépenses nouvelles en 2027, financées par environ 105 milliards de recettes supplémentaires.",
       "citation_courte": "La stratégie des coupes budgétaires est une impasse",
       "source_ids": [
         "pos_fdp_lfi_comptes_publics_2027"
@@ -233,27 +232,25 @@
     },
     {
       "candidat_id": "candidat_gabriel_attal",
-      "valeur": 1,
+      "valeur": 2,
       "statut": "verifie",
       "origine": "programme",
-      "proposition_anonymisee": "Réaliser 150 milliards d’euros d’économies, aux deux tiers sur les dépenses sociales, sans hausse d’impôts, pour un déficit sous 3 % avant 2032.",
+      "proposition_anonymisee": "Réaliser 150 milliards d’euros d’économies, aux deux tiers sur les dépenses sociales, pour un déficit sous 3 % avant 2032.",
       "citation_courte": "Le refroidissement de la dépense publique doit commencer dès le début du quinquennat",
       "source_ids": [
-        "reg_prog_attal_2027",
         "pos_def3_attal_deficit_3pct"
       ],
-      "date": "2026-12-12"
+      "date": "2026-11-23"
     },
     {
       "candidat_id": "candidat_edouard_philippe",
       "valeur": 2,
       "statut": "verifie",
       "origine": "programme",
-      "proposition_anonymisee": "Réaliser près de 150 milliards d’euros d’économies, pour moitié sur les dépenses sociales, sans nouvel impôt, en baissant la dépense plutôt que les prélèvements.",
-      "citation_courte": "en baissant la dépense plutôt qu’en augmentant les impôts",
+      "proposition_anonymisee": "Réaliser près de 150 milliards d’euros d’économies, pour moitié sur les dépenses sociales, sans nouvel impôt.",
+      "citation_courte": "près de 150 milliards d'économies",
       "source_ids": [
-        "pos_def3_philippe_comptes_publics",
-        "pos_fdp_horizons_discours_5_juillet_2026"
+        "pos_def3_philippe_comptes_publics"
       ],
       "date": "2026-11-18"
     },
@@ -266,8 +263,7 @@
       "citation_courte": "Un État qui veut s'occuper de tout finit par ne plus honorer ses missions essentielles",
       "source_ids": [
         "pos_fdp_retailleau_trajectoire",
-        "pos_fdp_retailleau_faire_moins",
-        "pos_fdp_lr_retailleau_interview_aout_2026"
+        "pos_fdp_retailleau_faire_moins"
       ],
       "date": "2026-11-12"
     },
@@ -310,7 +306,7 @@
       "valeur": 1,
       "statut": "verifie",
       "origine": "programme",
-      "proposition_anonymisee": "Réduire la dépense de 46 milliards d’euros en 2027, surtout en renonçant à des revalorisations, tout en réinvestissant ou rendant 32 milliards.",
+      "proposition_anonymisee": "Réduire la dépense de 46 milliards d’euros en 2027 sans coupes aveugles, tout en réinvestissant 32 milliards.",
       "citation_courte": "Nous réduisons la dépense sans coups de rabot aveugles",
       "source_ids": [
         "pos_fdp_equinoxe_contre_budget_2027"
@@ -381,8 +377,7 @@
       "proposition_anonymisee": "Redresser les comptes sans hausse d’impôts, d’abord en réduisant le train de vie de l’État et les dépenses jugées inutiles, à côté de recettes nouvelles.",
       "citation_courte": "la solution devra d’abord venir d’une réduction du train de vie de l’Etat",
       "source_ids": [
-        "pos_fdp_philippot_projet_pdf",
-        "reg_prog_philippot_2027"
+        "pos_fdp_philippot_projet_pdf"
       ],
       "date": "2026-09-24"
     },

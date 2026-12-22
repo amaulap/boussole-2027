@@ -2,7 +2,7 @@
   "id": "energie_marche_europeen",
   "theme_id": "energie",
   "intitule": "Faut-il que la France fixe ses prix de l'électricité en dehors du marché européen ?",
-  "contexte": "La France est reliée à ses voisins par environ 20 GW d'interconnexions et ses prix de gros se forment dans le marché européen de l'électricité, dont la réforme a été adoptée par le Parlement européen en avril 2024. L'ARENH, l'accès régulé des fournisseurs à une partie de la production nucléaire historique d'EDF, a pris fin le 31 décembre 2025. Depuis 2026, les revenus du parc nucléaire historique d'EDF au-delà de 78 €/MWh, puis de 110 €/MWh, sont taxés pour être reversés aux consommateurs ; la CRE estime toutefois ces revenus sous ces seuils pour 2026 et 2027, si bien qu'aucun reversement n'est prévu.",
+  "contexte": "La France est reliée à ses voisins par environ 20 GW d'interconnexions et ses prix de gros se forment dans le marché européen de l'électricité, dont la réforme a été adoptée par le Parlement européen en avril 2024. L'ARENH (accès régulé au nucléaire historique d'EDF) a pris fin le 31 décembre 2025. Depuis 2026, les revenus du parc nucléaire historique d'EDF au-delà de 78 €/MWh, puis de 110 €/MWh, sont taxés pour être reversés aux consommateurs ; la CRE estime toutefois ces revenus sous ces seuils pour 2026 et 2027, si bien qu'aucun reversement n'est prévu.",
   "indicateurs": [
     "energie_prix_electricite_menages",
     "energie_solde_echanges_electricite"
@@ -22,7 +22,7 @@
       ]
     },
     {
-      "texte": "Au premier semestre 2026, un ménage français payait son électricité 0,2485 €/kWh toutes taxes, contre 0,1946 €/kWh au premier semestre 2021, alors que la production nationale est décarbonée à plus de 95 % et que les exportations battent des records : pour les partisans d'un prix national, les consommateurs ne profitent pas assez du faible coût du parc français.",
+      "texte": "Au premier semestre 2026, un ménage français payait son électricité 0,2485 €/kWh toutes taxes (euros courants), contre 0,1946 €/kWh au premier semestre 2021, alors que la production nationale est décarbonée à plus de 95 % et que les exportations battent des records (RTE). Le prix payé ne suit donc pas le coût de production national.",
       "nature": "fait",
       "source_ids": [
         "ene_eurostat_prix_menages",
@@ -80,10 +80,9 @@
       "citation_courte": "nous voulons rétablir un système français de fixation du prix de l'électricité",
       "source_ids": [
         "pos_eme_an_ssamdt762_rn",
-        "pos_eme_an_amdt371_gdr",
         "pos_eme_rn_groupe_communique_2023"
       ],
-      "date": "2025-06-16",
+      "date": "2023-10-19",
       "statut": "verifie"
     },
     {
@@ -94,8 +93,7 @@
       "proposition_anonymisee": "S'appuyer sur la réforme du marché européen de l'électricité pour obtenir des prix inférieurs à ceux des pays voisins.",
       "citation_courte": "Grâce à la réforme du marché européen de l’électricité que nous avons obtenue",
       "source_ids": [
-        "reg_prog_ensemble_legislatives_2024",
-        "reg_renaissance_le_parti"
+        "reg_prog_ensemble_legislatives_2024"
       ],
       "date": "2024-06-20",
       "statut": "verifie"
@@ -110,7 +108,6 @@
       "source_ids": [
         "pos_eme_lfi_aec_energie",
         "pos_def3_melenchon_aec_europe",
-        "reg_prog_melenchon_2027",
         "reg_lfi_annonce_avenir_en_commun_2027"
       ],
       "date": "2026-11-06",
@@ -126,7 +123,7 @@
       "source_ids": [
         "l1marchea_ps_projet_vivre_libres"
       ],
-      "date": "2026-08-11",
+      "date": "2026-06-11",
       "statut": "verifie"
     },
     {
@@ -137,8 +134,7 @@
       "proposition_anonymisee": "Indexer, par un contrat pour différence, le prix payé par les consommateurs sur les coûts du parc nucléaire plutôt que sur les prix de marché.",
       "citation_courte": "Un prix indexé sur nos coûts de production, plus sur les marchés.",
       "source_ids": [
-        "pos_eme_retailleau_mesure_87",
-        "l1marchea_presse_publicsenat_retailleau_bardella"
+        "pos_eme_retailleau_mesure_87"
       ],
       "date": "2026-09-22",
       "statut": "verifie"
@@ -161,8 +157,7 @@
       "proposition_anonymisee": "S'appuyer sur la réforme du marché européen de l'électricité pour obtenir des prix inférieurs à ceux des pays voisins.",
       "citation_courte": "Grâce à la réforme du marché européen de l’électricité que nous avons obtenue",
       "source_ids": [
-        "reg_prog_ensemble_legislatives_2024",
-        "reg_modem_accueil"
+        "reg_prog_ensemble_legislatives_2024"
       ],
       "date": "2024-06-20",
       "statut": "verifie"
@@ -222,8 +217,7 @@
       "proposition_anonymisee": "Renégocier les règles européennes pour que la France fixe elle-même son prix intérieur de l'électricité et négocie ses ventes.",
       "citation_courte": "La France fixera elle-même son prix intérieur et négociera ses ventes.",
       "source_ids": [
-        "pos_eme_lepen_bruxelles",
-        "reg_prog_lepen_2027"
+        "pos_eme_lepen_bruxelles"
       ],
       "date": "2026-10-14",
       "statut": "verifie"
@@ -237,8 +231,7 @@
       "citation_courte": "La sortie coordonnée du marché européen de l’énergie",
       "source_ids": [
         "pos_eme_lfi_aec_energie",
-        "pos_def3_melenchon_aec_europe",
-        "reg_prog_melenchon_2027"
+        "pos_def3_melenchon_aec_europe"
       ],
       "date": "2026-11-06",
       "statut": "verifie"
@@ -265,8 +258,7 @@
       "proposition_anonymisee": "Rester dans le marché européen de l'électricité, dont la sortie exposerait à des coupures et priverait d'exportations, et s'appuyer sur sa réforme.",
       "citation_courte": "Fallait-il en sortir de manière fracassante comme vous l'avez proposé ? Non",
       "source_ids": [
-        "l1marchea_attal_qag_1784",
-        "reg_prog_attal_2027"
+        "l1marchea_attal_qag_1784"
       ],
       "date": "2024-04-11",
       "statut": "verifie"
@@ -291,8 +283,7 @@
       "proposition_anonymisee": "Indexer, par un contrat pour différence, le prix payé par les consommateurs sur les coûts du parc nucléaire plutôt que sur les prix de marché.",
       "citation_courte": "Un prix indexé sur nos coûts de production, plus sur les marchés.",
       "source_ids": [
-        "pos_eme_retailleau_mesure_87",
-        "reg_prog_retailleau_2027"
+        "pos_eme_retailleau_mesure_87"
       ],
       "date": "2026-09-22",
       "statut": "verifie"
@@ -391,8 +382,7 @@
       "citation_courte": "au lieu de dépendre des prix du marché européen",
       "source_ids": [
         "pos_eme_villepin_chapitre12",
-        "pos_def3_presse_lcp_villepin",
-        "reg_prog_villepin_2027"
+        "pos_def3_presse_lcp_villepin"
       ],
       "date": "2026-11-20",
       "statut": "verifie"
@@ -430,8 +420,7 @@
       "proposition_anonymisee": "Quitter le marché européen de l'électricité pour revenir à des règles nationales de fixation du prix.",
       "citation_courte": "Quitter le marché européen de l’électricité.",
       "source_ids": [
-        "pos_fdp_philippot_projet_pdf",
-        "reg_prog_philippot_2027"
+        "pos_fdp_philippot_projet_pdf"
       ],
       "date": "2026-09-24",
       "statut": "verifie"
@@ -444,8 +433,7 @@
       "proposition_anonymisee": "Sortir du système européen de fixation du prix de l'énergie pour que le prix de l'électricité ne dépende plus de celui du gaz.",
       "citation_courte": "surtout sortir du système européen du prix de l’énergie",
       "source_ids": [
-        "l1marchea_zemmour_x_20220928",
-        "reg_prog_zemmour_2027"
+        "l1marchea_zemmour_x_20220928"
       ],
       "date": "2022-09-28",
       "statut": "verifie"

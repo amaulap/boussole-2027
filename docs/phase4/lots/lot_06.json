@@ -1,0 +1,1112 @@
+[
+ {
+  "source": {
+   "id": "l1marchea_attal_qag_1784",
+   "organisme": "Assemblée nationale",
+   "titre": "Question au Gouvernement n° 1784 « Marché européen de l'électricité » (Mme Annick Cousin, RN) — réponse de M. Gabriel Attal, Premier ministre",
+   "url": "https://www.assemblee-nationale.fr/dyn/16/questions/QANR5L16QG1784",
+   "date_consultation": "2026-12-22",
+   "date_publication": "2024-04-11",
+   "type": "declaration",
+   "note": "Version PDF lue le 2026-12-22 (https://www.assemblee-nationale.fr/dyn/16/questions/QANR5L16QG1784.pdf). 16e législature, question posée en séance, « parue au Journal officiel du 11 avril 2024 ». Réponse de G. Attal : « Le marché européen de l'électricité était-il parfait ? Non, et nous l'avons toujours dit. Fallait-il en sortir de manière fracassante comme vous l'avez proposé ? Non, car ce serait courir le risque du blackout à certaines périodes » ; « Sortir du marché européen de l'électricité aurait également pour conséquence que nous ne puissions plus exporter de l'électricité » ; « C'est parce que le marché européen de l'électricité n'est pas parfait que nous l'avons fait évoluer » ; la réforme fera payer l'électricité « à un coût maîtrisé, proche du coût de production du bouquet énergétique »."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "energie_marche_europeen",
+    "intitule": "Faut-il que la France fixe ses prix de l'électricité en dehors du marché européen ?",
+    "entite": "candidat_gabriel_attal",
+    "nom": "Gabriel Attal",
+    "valeur": -1,
+    "origine": "declaration",
+    "date": "2024-04-11",
+    "proposition_anonymisee": "Rester dans le marché européen de l'électricité, dont la sortie exposerait à des coupures et priverait d'exportations, et s'appuyer sur sa réforme.",
+    "citation_courte": "Fallait-il en sortir de manière fracassante comme vous l'avez proposé ? Non"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "l1pp_an_depute_houlie",
+   "organisme": "Assemblée nationale",
+   "titre": "Fiche du député Sacha Houlié (Vienne, 2e circonscription), XVIIe législature",
+   "url": "https://www.assemblee-nationale.fr/dyn/deputes/PA722150",
+   "date_consultation": "2026-12-22",
+   "type": "statistique_officielle",
+   "note": "Fiche officielle lue le 2026-12-22 : « Socialistes et apparentés » ; « Apparenté au groupe » ; « Rattachement au titre du financement de la vie politique : Régions et peuples solidaires ». Le député figure parmi les élus de Place publique sur le site du parti (l1pp_pp_nos_elus)."
+  },
+  "elements": [
+   {
+    "type": "statut_candidature",
+    "entite": "parti_place_publique",
+    "nom": "Place publique",
+    "statut": "sans_objet"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "l1pp_an_depute_rousseau",
+   "organisme": "Assemblée nationale",
+   "titre": "Fiche du député Aurélien Rousseau (Yvelines, 7e circonscription), XVIIe législature",
+   "url": "https://www.assemblee-nationale.fr/dyn/deputes/PA826635",
+   "date_consultation": "2026-12-22",
+   "type": "statistique_officielle",
+   "note": "Fiche officielle lue le 2026-12-22 : « Socialistes et apparentés » ; « Apparenté au groupe » ; « Rattachement au titre du financement de la vie politique : Parti socialiste ». Le député est présenté comme élu de Place publique par le site du parti (l1pp_pp_nos_elus) ; son rattachement financier est le PS (rattachement financier ≠ adhésion, voir docs/REGISTRE_CANDIDATS.md)."
+  },
+  "elements": [
+   {
+    "type": "statut_candidature",
+    "entite": "parti_place_publique",
+    "nom": "Place publique",
+    "statut": "sans_objet"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "l1taxea_an_qag_20261028_carbonnel",
+   "organisme": "Assemblée nationale",
+   "titre": "Compte rendu de la première séance du mercredi 28 octobre 2026 — questions au Gouvernement, « Prix des carburants », M. Pierre-Henri Carbonnel (UDR)",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/premiere-seance-du-mercredi-28-octobre-2026",
+   "date_consultation": "2026-12-22",
+   "date_publication": "2026-10-28",
+   "type": "declaration",
+   "note": "[Question taxe carbone] Compte rendu lu le 2026-12-22. Question au Gouvernement « Prix des carburants » posée par M. Pierre-Henri Carbonnel, député du groupe UDR (Union des droites pour la République), qui parle au nom du groupe (« J’adresse toutes les condoléances du groupe UDR… ») : « Nous avons besoin de solutions durables. L’UDR et le RN défendent en particulier la réduction à 5,5 % du taux de TVA applicable à ce bien essentiel. » La taxe carbone n'est pas nommée. Ce n'est pas une intervention en commission mais une question au Gouvernement en séance publique, posée sur le temps du groupe. Piste non lue, bloquée : déclaration de M. Éric Ciotti, président de l'UDR, sur BFM TV le 20 septembre 2026 (TVA sur les carburants de 20 % à 5,5 %), rapportée par CNews et Europe 1 (pages refusées : 403) et publiée sur X (402)."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "energie_taxe_carbone",
+    "intitule": "Faut-il reprendre la hausse progressive de la taxe carbone (composante carbone des taxes sur les carburants et combustibles fossiles) ?",
+    "entite": "parti_udr",
+    "nom": "Union des droites pour la République",
+    "valeur": -1,
+    "origine": "declaration",
+    "date": "2026-10-28",
+    "proposition_anonymisee": "Ramener la TVA sur les carburants de 20 % à 5,5 %.",
+    "citation_courte": "la réduction à 5,5 % du taux de TVA applicable à ce bien essentiel"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_altinc_an_cr_cion_lois_20260401",
+   "organisme": "Assemblée nationale — commission des lois",
+   "titre": "Commission des lois de l'Assemblée nationale, compte rendu n° 48, mercredi 1er avril 2026 — interventions des orateurs des groupes sur la proposition de loi, modifiée par le Sénat, visant à faire exécuter les peines d'emprisonnement ferme (n° 1655, M. Loïc Kervran, rapporteur)",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/cion_lois/l17cion_lois2526048_compte-rendu.pdf",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-04-01",
+   "type": "declaration",
+   "note": "Complément des positions « vote ». Relu le 2026-12-22. Contexte : commission des lois de l'Assemblée nationale présidée par M. Florent Boudié, séance de 9 heures du 1er avril 2026, deuxième lecture (journée réservée du groupe Horizons & indépendants) ; le compte rendu orthographie le rapporteur « Kervan ». Interventions faites après l'annonce « Nous en venons aux interventions des orateurs des groupes » (p. 3-9), un orateur désigné par groupe : Mme Sylvie Josserand (RN) ne dit pas comment votera le groupe mais annonce que « le groupe Rassemblement national propose d’amender la proposition de loi » pour durcir le texte (suppression des aménagements pour récidivistes, « retour au principe de l’incarcération ») ; Mme Sandrine Lalanne (EPR) : « Nous partageons la philosophie de cette proposition », avec une réserve sur la surpopulation carcérale ; M. Jean-François Coulomme (LFI-NFP) : « nous nous opposerons fermement à ce texte » ; M. Sacha Houlié (SOC) : texte aux « effets désastreux » ; M. Emmanuel Duplessy (EcoS) : « Non, une alternative à l’incarcération n’est pas du laxisme » ; Mme Anne Bergantz (Dem) : « Nous soutenons donc l’adoption de ce texte » ; M. Xavier Albertini (HOR) : le groupe a inscrit le texte dans sa niche ; M. Paul Molac (LIOT) : « nous ne soutiendrons pas votre PPL » ; Mme Elsa Faucillon (GDR) : « Il existe un panel de peines alternatives qui peuvent se substituer aux courtes peines » ; Mme Hanane Mansouri (UDR) : « nous voterons toutefois en sa faveur » ; M. Patrick Hetzel (DR) : « nous voterons en sa faveur ». La commission a adopté l'article 1er non modifié, rejeté l'article 2 puis l'ensemble du texte."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "justice_alternatives_incarceration",
+    "intitule": "Faut-il privilégier les peines alternatives (bracelet électronique, travail d'intérêt général) à la prison pour les courtes peines ?",
+    "entite": "parti_rn",
+    "nom": "Rassemblement national",
+    "valeur": -2,
+    "origine": "vote",
+    "date": "2025-04-03",
+    "proposition_anonymisee": "A voté pour l'article supprimant le principe d'aménagement des peines de prison ferme d'un an ou moins (avril 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "justice_alternatives_incarceration",
+    "intitule": "Faut-il privilégier les peines alternatives (bracelet électronique, travail d'intérêt général) à la prison pour les courtes peines ?",
+    "entite": "parti_renaissance",
+    "nom": "Renaissance",
+    "valeur": -2,
+    "origine": "vote",
+    "date": "2025-04-03",
+    "proposition_anonymisee": "A voté pour l'article supprimant le principe d'aménagement des peines de prison ferme d'un an ou moins (avril 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "justice_alternatives_incarceration",
+    "intitule": "Faut-il privilégier les peines alternatives (bracelet électronique, travail d'intérêt général) à la prison pour les courtes peines ?",
+    "entite": "parti_lfi",
+    "nom": "La France insoumise",
+    "valeur": 2,
+    "origine": "vote",
+    "date": "2025-04-03",
+    "proposition_anonymisee": "A voté contre l'article supprimant le principe d'aménagement des peines de prison ferme d'un an ou moins (avril 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "justice_alternatives_incarceration",
+    "intitule": "Faut-il privilégier les peines alternatives (bracelet électronique, travail d'intérêt général) à la prison pour les courtes peines ?",
+    "entite": "parti_ps",
+    "nom": "Parti socialiste",
+    "valeur": 2,
+    "origine": "vote",
+    "date": "2025-04-03",
+    "proposition_anonymisee": "A voté contre l'article supprimant le principe d'aménagement des peines de prison ferme d'un an ou moins (avril 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "justice_alternatives_incarceration",
+    "intitule": "Faut-il privilégier les peines alternatives (bracelet électronique, travail d'intérêt général) à la prison pour les courtes peines ?",
+    "entite": "parti_lr",
+    "nom": "Les Républicains",
+    "valeur": -2,
+    "origine": "vote",
+    "date": "2025-04-03",
+    "proposition_anonymisee": "A voté pour l'article supprimant le principe d'aménagement des peines de prison ferme d'un an ou moins (avril 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "justice_alternatives_incarceration",
+    "intitule": "Faut-il privilégier les peines alternatives (bracelet électronique, travail d'intérêt général) à la prison pour les courtes peines ?",
+    "entite": "parti_ecologistes",
+    "nom": "Les Écologistes",
+    "valeur": 2,
+    "origine": "vote",
+    "date": "2025-04-03",
+    "proposition_anonymisee": "A voté contre l'article supprimant le principe d'aménagement des peines de prison ferme d'un an ou moins (avril 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "justice_alternatives_incarceration",
+    "intitule": "Faut-il privilégier les peines alternatives (bracelet électronique, travail d'intérêt général) à la prison pour les courtes peines ?",
+    "entite": "parti_modem",
+    "nom": "Mouvement démocrate (MoDem)",
+    "valeur": -2,
+    "origine": "vote",
+    "date": "2025-04-03",
+    "proposition_anonymisee": "A voté pour l'article supprimant le principe d'aménagement des peines de prison ferme d'un an ou moins (avril 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "justice_alternatives_incarceration",
+    "intitule": "Faut-il privilégier les peines alternatives (bracelet électronique, travail d'intérêt général) à la prison pour les courtes peines ?",
+    "entite": "parti_horizons",
+    "nom": "Horizons",
+    "valeur": -2,
+    "origine": "vote",
+    "date": "2025-04-03",
+    "proposition_anonymisee": "A voté pour l'article supprimant le principe d'aménagement des peines de prison ferme d'un an ou moins (avril 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "justice_alternatives_incarceration",
+    "intitule": "Faut-il privilégier les peines alternatives (bracelet électronique, travail d'intérêt général) à la prison pour les courtes peines ?",
+    "entite": "parti_pcf",
+    "nom": "Parti communiste français",
+    "valeur": 1,
+    "origine": "vote",
+    "date": "2025-04-03",
+    "proposition_anonymisee": "A voté contre l'article supprimant le principe d'aménagement des peines de prison ferme d'un an ou moins (avril 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "justice_alternatives_incarceration",
+    "intitule": "Faut-il privilégier les peines alternatives (bracelet électronique, travail d'intérêt général) à la prison pour les courtes peines ?",
+    "entite": "parti_udr",
+    "nom": "Union des droites pour la République",
+    "valeur": -2,
+    "origine": "vote",
+    "date": "2025-04-03",
+    "proposition_anonymisee": "A voté pour l'article supprimant le principe d'aménagement des peines de prison ferme d'un an ou moins (avril 2025).",
+    "citation_courte": null
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_altinc_an_rapport_1187",
+   "organisme": "Assemblée nationale — commission des lois",
+   "titre": "Rapport n° 1187 de M. Loïc Kervran sur la proposition de loi visant à faire exécuter les peines d'emprisonnement ferme (n° 374)",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/rapports/cion_lois/l17b1187_rapport-fond.pdf",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2025-03-26",
+   "type": "rapport_institutionnel",
+   "note": "PDF de 66 pages ; lus : présentation de la proposition (p. 12-13) et commentaire de l'article 1er. L'article 1er « abroge les dispositions de l'article 132-19 du code pénal qui privilégient la mise en œuvre de mesures d'aménagement pour une peine inférieure ou égale à un an d'emprisonnement ferme », supprime l'interdiction des peines fermes d'un mois ou moins et porte le seuil d'aménagement d'un à deux ans ; « les mesures d'aménagement constituent par conséquent une simple faculté et non plus une obligation pour le tribunal correctionnel »."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "justice_alternatives_incarceration",
+    "intitule": "Faut-il privilégier les peines alternatives (bracelet électronique, travail d'intérêt général) à la prison pour les courtes peines ?",
+    "entite": "parti_rn",
+    "nom": "Rassemblement national",
+    "valeur": -2,
+    "origine": "vote",
+    "date": "2025-04-03",
+    "proposition_anonymisee": "A voté pour l'article supprimant le principe d'aménagement des peines de prison ferme d'un an ou moins (avril 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "justice_alternatives_incarceration",
+    "intitule": "Faut-il privilégier les peines alternatives (bracelet électronique, travail d'intérêt général) à la prison pour les courtes peines ?",
+    "entite": "parti_renaissance",
+    "nom": "Renaissance",
+    "valeur": -2,
+    "origine": "vote",
+    "date": "2025-04-03",
+    "proposition_anonymisee": "A voté pour l'article supprimant le principe d'aménagement des peines de prison ferme d'un an ou moins (avril 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "justice_alternatives_incarceration",
+    "intitule": "Faut-il privilégier les peines alternatives (bracelet électronique, travail d'intérêt général) à la prison pour les courtes peines ?",
+    "entite": "parti_lfi",
+    "nom": "La France insoumise",
+    "valeur": 2,
+    "origine": "vote",
+    "date": "2025-04-03",
+    "proposition_anonymisee": "A voté contre l'article supprimant le principe d'aménagement des peines de prison ferme d'un an ou moins (avril 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "justice_alternatives_incarceration",
+    "intitule": "Faut-il privilégier les peines alternatives (bracelet électronique, travail d'intérêt général) à la prison pour les courtes peines ?",
+    "entite": "parti_ps",
+    "nom": "Parti socialiste",
+    "valeur": 2,
+    "origine": "vote",
+    "date": "2025-04-03",
+    "proposition_anonymisee": "A voté contre l'article supprimant le principe d'aménagement des peines de prison ferme d'un an ou moins (avril 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "justice_alternatives_incarceration",
+    "intitule": "Faut-il privilégier les peines alternatives (bracelet électronique, travail d'intérêt général) à la prison pour les courtes peines ?",
+    "entite": "parti_lr",
+    "nom": "Les Républicains",
+    "valeur": -2,
+    "origine": "vote",
+    "date": "2025-04-03",
+    "proposition_anonymisee": "A voté pour l'article supprimant le principe d'aménagement des peines de prison ferme d'un an ou moins (avril 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "justice_alternatives_incarceration",
+    "intitule": "Faut-il privilégier les peines alternatives (bracelet électronique, travail d'intérêt général) à la prison pour les courtes peines ?",
+    "entite": "parti_ecologistes",
+    "nom": "Les Écologistes",
+    "valeur": 2,
+    "origine": "vote",
+    "date": "2025-04-03",
+    "proposition_anonymisee": "A voté contre l'article supprimant le principe d'aménagement des peines de prison ferme d'un an ou moins (avril 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "justice_alternatives_incarceration",
+    "intitule": "Faut-il privilégier les peines alternatives (bracelet électronique, travail d'intérêt général) à la prison pour les courtes peines ?",
+    "entite": "parti_modem",
+    "nom": "Mouvement démocrate (MoDem)",
+    "valeur": -2,
+    "origine": "vote",
+    "date": "2025-04-03",
+    "proposition_anonymisee": "A voté pour l'article supprimant le principe d'aménagement des peines de prison ferme d'un an ou moins (avril 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "justice_alternatives_incarceration",
+    "intitule": "Faut-il privilégier les peines alternatives (bracelet électronique, travail d'intérêt général) à la prison pour les courtes peines ?",
+    "entite": "parti_horizons",
+    "nom": "Horizons",
+    "valeur": -2,
+    "origine": "vote",
+    "date": "2025-04-03",
+    "proposition_anonymisee": "A voté pour l'article supprimant le principe d'aménagement des peines de prison ferme d'un an ou moins (avril 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "justice_alternatives_incarceration",
+    "intitule": "Faut-il privilégier les peines alternatives (bracelet électronique, travail d'intérêt général) à la prison pour les courtes peines ?",
+    "entite": "parti_pcf",
+    "nom": "Parti communiste français",
+    "valeur": 1,
+    "origine": "vote",
+    "date": "2025-04-03",
+    "proposition_anonymisee": "A voté contre l'article supprimant le principe d'aménagement des peines de prison ferme d'un an ou moins (avril 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "justice_alternatives_incarceration",
+    "intitule": "Faut-il privilégier les peines alternatives (bracelet électronique, travail d'intérêt général) à la prison pour les courtes peines ?",
+    "entite": "parti_udr",
+    "nom": "Union des droites pour la République",
+    "valeur": -2,
+    "origine": "vote",
+    "date": "2025-04-03",
+    "proposition_anonymisee": "A voté pour l'article supprimant le principe d'aménagement des peines de prison ferme d'un an ou moins (avril 2025).",
+    "citation_courte": null
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_altinc_an_scrutin_1243",
+   "organisme": "Assemblée nationale",
+   "titre": "Analyse du scrutin n° 1243 — article premier de la proposition de loi visant à faire exécuter les peines d'emprisonnement ferme (première lecture), deuxième séance du jeudi 3 avril 2025",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/1243",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2025-04-03",
+   "type": "vote_parlementaire",
+   "note": "Lu le 2026-12-17. 116 votants, 114 exprimés, 74 pour, 40 contre, 2 abstentions : article adopté. Votes des groupes : RN pour 23 ; EPR pour 7, contre 1, abstention 2 (2 non-votants : présidente et président de séance) ; LFI-NFP contre 19 ; SOC contre 9 ; DR pour 5 ; ECOS contre 8 ; DEM pour 5, contre 1 (mise au point : Mme Louise Morel « avait voulu voter pour ») ; HOR pour 28 ; LIOT pour 2 ; GDR contre 1 (un seul votant sur 17 membres) ; UDR pour 4 ; non-inscrits contre 1. Contenu de l'article : voir pos_altinc_an_rapport_1187 et pos_altinc_an_ta91. Le Sénat a adopté l'ensemble du texte le 1er juillet 2025 (scrutin n° 334, https://www.senat.fr/scrutin-public/2024/scr2024-334.html, lu le 2026-12-17 : 205 pour, 100 contre) ; en deuxième lecture, la commission des lois de l'Assemblée a rejeté le texte le 1er avril 2026 ; aucun scrutin public de deuxième lecture en séance n'a été trouvé."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "justice_alternatives_incarceration",
+    "intitule": "Faut-il privilégier les peines alternatives (bracelet électronique, travail d'intérêt général) à la prison pour les courtes peines ?",
+    "entite": "parti_rn",
+    "nom": "Rassemblement national",
+    "valeur": -2,
+    "origine": "vote",
+    "date": "2025-04-03",
+    "proposition_anonymisee": "A voté pour l'article supprimant le principe d'aménagement des peines de prison ferme d'un an ou moins (avril 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "justice_alternatives_incarceration",
+    "intitule": "Faut-il privilégier les peines alternatives (bracelet électronique, travail d'intérêt général) à la prison pour les courtes peines ?",
+    "entite": "parti_renaissance",
+    "nom": "Renaissance",
+    "valeur": -2,
+    "origine": "vote",
+    "date": "2025-04-03",
+    "proposition_anonymisee": "A voté pour l'article supprimant le principe d'aménagement des peines de prison ferme d'un an ou moins (avril 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "justice_alternatives_incarceration",
+    "intitule": "Faut-il privilégier les peines alternatives (bracelet électronique, travail d'intérêt général) à la prison pour les courtes peines ?",
+    "entite": "parti_lfi",
+    "nom": "La France insoumise",
+    "valeur": 2,
+    "origine": "vote",
+    "date": "2025-04-03",
+    "proposition_anonymisee": "A voté contre l'article supprimant le principe d'aménagement des peines de prison ferme d'un an ou moins (avril 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "justice_alternatives_incarceration",
+    "intitule": "Faut-il privilégier les peines alternatives (bracelet électronique, travail d'intérêt général) à la prison pour les courtes peines ?",
+    "entite": "parti_ps",
+    "nom": "Parti socialiste",
+    "valeur": 2,
+    "origine": "vote",
+    "date": "2025-04-03",
+    "proposition_anonymisee": "A voté contre l'article supprimant le principe d'aménagement des peines de prison ferme d'un an ou moins (avril 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "justice_alternatives_incarceration",
+    "intitule": "Faut-il privilégier les peines alternatives (bracelet électronique, travail d'intérêt général) à la prison pour les courtes peines ?",
+    "entite": "parti_lr",
+    "nom": "Les Républicains",
+    "valeur": -2,
+    "origine": "vote",
+    "date": "2025-04-03",
+    "proposition_anonymisee": "A voté pour l'article supprimant le principe d'aménagement des peines de prison ferme d'un an ou moins (avril 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "justice_alternatives_incarceration",
+    "intitule": "Faut-il privilégier les peines alternatives (bracelet électronique, travail d'intérêt général) à la prison pour les courtes peines ?",
+    "entite": "parti_ecologistes",
+    "nom": "Les Écologistes",
+    "valeur": 2,
+    "origine": "vote",
+    "date": "2025-04-03",
+    "proposition_anonymisee": "A voté contre l'article supprimant le principe d'aménagement des peines de prison ferme d'un an ou moins (avril 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "justice_alternatives_incarceration",
+    "intitule": "Faut-il privilégier les peines alternatives (bracelet électronique, travail d'intérêt général) à la prison pour les courtes peines ?",
+    "entite": "parti_modem",
+    "nom": "Mouvement démocrate (MoDem)",
+    "valeur": -2,
+    "origine": "vote",
+    "date": "2025-04-03",
+    "proposition_anonymisee": "A voté pour l'article supprimant le principe d'aménagement des peines de prison ferme d'un an ou moins (avril 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "justice_alternatives_incarceration",
+    "intitule": "Faut-il privilégier les peines alternatives (bracelet électronique, travail d'intérêt général) à la prison pour les courtes peines ?",
+    "entite": "parti_horizons",
+    "nom": "Horizons",
+    "valeur": -2,
+    "origine": "vote",
+    "date": "2025-04-03",
+    "proposition_anonymisee": "A voté pour l'article supprimant le principe d'aménagement des peines de prison ferme d'un an ou moins (avril 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "justice_alternatives_incarceration",
+    "intitule": "Faut-il privilégier les peines alternatives (bracelet électronique, travail d'intérêt général) à la prison pour les courtes peines ?",
+    "entite": "parti_pcf",
+    "nom": "Parti communiste français",
+    "valeur": 1,
+    "origine": "vote",
+    "date": "2025-04-03",
+    "proposition_anonymisee": "A voté contre l'article supprimant le principe d'aménagement des peines de prison ferme d'un an ou moins (avril 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "justice_alternatives_incarceration",
+    "intitule": "Faut-il privilégier les peines alternatives (bracelet électronique, travail d'intérêt général) à la prison pour les courtes peines ?",
+    "entite": "parti_udr",
+    "nom": "Union des droites pour la République",
+    "valeur": -2,
+    "origine": "vote",
+    "date": "2025-04-03",
+    "proposition_anonymisee": "A voté pour l'article supprimant le principe d'aménagement des peines de prison ferme d'un an ou moins (avril 2025).",
+    "citation_courte": null
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_altinc_an_ta91",
+   "organisme": "Assemblée nationale",
+   "titre": "Texte adopté n° 91 — proposition de loi visant à faire exécuter les peines d'emprisonnement ferme, adoptée en première lecture le 3 avril 2025",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0091_texte-adopte-seance.pdf",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2025-04-03",
+   "type": "texte_juridique",
+   "note": "PDF de 5 pages lu en entier. Article 1er : modifie l'article 132-19 du code pénal (suppression de la seconde phrase du premier alinéa et du deuxième alinéa ; nouveau troisième alinéa : « Lorsque la juridiction de jugement prononce une peine inférieure ou égale à deux ans d'emprisonnement, elle peut décider que cette peine fera l'objet d'une des mesures d'aménagement […] »)."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "justice_alternatives_incarceration",
+    "intitule": "Faut-il privilégier les peines alternatives (bracelet électronique, travail d'intérêt général) à la prison pour les courtes peines ?",
+    "entite": "parti_rn",
+    "nom": "Rassemblement national",
+    "valeur": -2,
+    "origine": "vote",
+    "date": "2025-04-03",
+    "proposition_anonymisee": "A voté pour l'article supprimant le principe d'aménagement des peines de prison ferme d'un an ou moins (avril 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "justice_alternatives_incarceration",
+    "intitule": "Faut-il privilégier les peines alternatives (bracelet électronique, travail d'intérêt général) à la prison pour les courtes peines ?",
+    "entite": "parti_renaissance",
+    "nom": "Renaissance",
+    "valeur": -2,
+    "origine": "vote",
+    "date": "2025-04-03",
+    "proposition_anonymisee": "A voté pour l'article supprimant le principe d'aménagement des peines de prison ferme d'un an ou moins (avril 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "justice_alternatives_incarceration",
+    "intitule": "Faut-il privilégier les peines alternatives (bracelet électronique, travail d'intérêt général) à la prison pour les courtes peines ?",
+    "entite": "parti_lfi",
+    "nom": "La France insoumise",
+    "valeur": 2,
+    "origine": "vote",
+    "date": "2025-04-03",
+    "proposition_anonymisee": "A voté contre l'article supprimant le principe d'aménagement des peines de prison ferme d'un an ou moins (avril 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "justice_alternatives_incarceration",
+    "intitule": "Faut-il privilégier les peines alternatives (bracelet électronique, travail d'intérêt général) à la prison pour les courtes peines ?",
+    "entite": "parti_ps",
+    "nom": "Parti socialiste",
+    "valeur": 2,
+    "origine": "vote",
+    "date": "2025-04-03",
+    "proposition_anonymisee": "A voté contre l'article supprimant le principe d'aménagement des peines de prison ferme d'un an ou moins (avril 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "justice_alternatives_incarceration",
+    "intitule": "Faut-il privilégier les peines alternatives (bracelet électronique, travail d'intérêt général) à la prison pour les courtes peines ?",
+    "entite": "parti_lr",
+    "nom": "Les Républicains",
+    "valeur": -2,
+    "origine": "vote",
+    "date": "2025-04-03",
+    "proposition_anonymisee": "A voté pour l'article supprimant le principe d'aménagement des peines de prison ferme d'un an ou moins (avril 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "justice_alternatives_incarceration",
+    "intitule": "Faut-il privilégier les peines alternatives (bracelet électronique, travail d'intérêt général) à la prison pour les courtes peines ?",
+    "entite": "parti_ecologistes",
+    "nom": "Les Écologistes",
+    "valeur": 2,
+    "origine": "vote",
+    "date": "2025-04-03",
+    "proposition_anonymisee": "A voté contre l'article supprimant le principe d'aménagement des peines de prison ferme d'un an ou moins (avril 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "justice_alternatives_incarceration",
+    "intitule": "Faut-il privilégier les peines alternatives (bracelet électronique, travail d'intérêt général) à la prison pour les courtes peines ?",
+    "entite": "parti_modem",
+    "nom": "Mouvement démocrate (MoDem)",
+    "valeur": -2,
+    "origine": "vote",
+    "date": "2025-04-03",
+    "proposition_anonymisee": "A voté pour l'article supprimant le principe d'aménagement des peines de prison ferme d'un an ou moins (avril 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "justice_alternatives_incarceration",
+    "intitule": "Faut-il privilégier les peines alternatives (bracelet électronique, travail d'intérêt général) à la prison pour les courtes peines ?",
+    "entite": "parti_horizons",
+    "nom": "Horizons",
+    "valeur": -2,
+    "origine": "vote",
+    "date": "2025-04-03",
+    "proposition_anonymisee": "A voté pour l'article supprimant le principe d'aménagement des peines de prison ferme d'un an ou moins (avril 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "justice_alternatives_incarceration",
+    "intitule": "Faut-il privilégier les peines alternatives (bracelet électronique, travail d'intérêt général) à la prison pour les courtes peines ?",
+    "entite": "parti_pcf",
+    "nom": "Parti communiste français",
+    "valeur": 1,
+    "origine": "vote",
+    "date": "2025-04-03",
+    "proposition_anonymisee": "A voté contre l'article supprimant le principe d'aménagement des peines de prison ferme d'un an ou moins (avril 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "justice_alternatives_incarceration",
+    "intitule": "Faut-il privilégier les peines alternatives (bracelet électronique, travail d'intérêt général) à la prison pour les courtes peines ?",
+    "entite": "parti_udr",
+    "nom": "Union des droites pour la République",
+    "valeur": -2,
+    "origine": "vote",
+    "date": "2025-04-03",
+    "proposition_anonymisee": "A voté pour l'article supprimant le principe d'aménagement des peines de prison ferme d'un an ou moins (avril 2025).",
+    "citation_courte": null
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_eme_an_amdt371_gdr",
+   "organisme": "Assemblée nationale",
+   "titre": "Amendement n° 371 (M. Brugerolles et les députés du groupe GDR), proposition de loi n° 1522 (programmation nationale énergie)",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/1522/AN/371.pdf",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2025-06-12",
+   "type": "declaration",
+   "note": "PDF lu le 2026-12-17 (sort : « Adopté »), daté du 12 juin 2025, présenté par M. Brugerolles, M. Peu, Mme Bourouaha, M. Bénard, M. Castor, Mme Faucillon, Mme K/Bidi, Mme Lebon, M. Lecoq, M. Maillot, M. Maurel, M. Monnet, M. Nadeau, Mme Reid Arbelot, M. Rimane, M. Sansu et M. Tjibaou. Texte : « 3 ter A Favoriser la sortie du marché européen de l'énergie et assurer une maîtrise publique intégrée du secteur énergétique. » Proposition déposée par le groupe, utilisée comme déclaration du parti. Le vote de l'amendement (scrutin public n° 2446 du 16 juin 2025, adopté par 119 voix contre 68) n'est pas utilisé comme position : le texte voté associe la sortie des règles de fixation du prix à la maîtrise publique intégrée du secteur et au monopole public du nucléaire (sous-amendements n° 762 et n° 758), il ne porte donc pas exactement sur la mesure."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "energie_marche_europeen",
+    "intitule": "Faut-il que la France fixe ses prix de l'électricité en dehors du marché européen ?",
+    "entite": "parti_rn",
+    "nom": "Rassemblement national",
+    "valeur": 2,
+    "origine": "declaration",
+    "date": "2025-06-16",
+    "proposition_anonymisee": "Sortir des règles européennes de fixation du prix de l'électricité et rétablir un prix national proche des coûts de production.",
+    "citation_courte": "nous voulons rétablir un système français de fixation du prix de l'électricité"
+   },
+   {
+    "type": "position",
+    "question": "energie_marche_europeen",
+    "intitule": "Faut-il que la France fixe ses prix de l'électricité en dehors du marché européen ?",
+    "entite": "parti_pcf",
+    "nom": "Parti communiste français",
+    "valeur": 2,
+    "origine": "declaration",
+    "date": "2025-06-12",
+    "proposition_anonymisee": "Favoriser la sortie du marché européen de l'énergie et assurer une maîtrise publique intégrée du secteur énergétique.",
+    "citation_courte": "Favoriser la sortie du marché européen de l’énergie"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_eme_an_ssamdt762_rn",
+   "organisme": "Assemblée nationale",
+   "titre": "Sous-amendement n° 762 (M. Jean-Philippe Tanguy et les membres du groupe Rassemblement National) à l'amendement n° 371, proposition de loi n° 1522 (programmation nationale énergie)",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/1522/AN/762.pdf",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2025-06-16",
+   "type": "declaration",
+   "note": "PDF lu le 2026-12-17 (sort : « Adopté »), daté du 16 juin 2025, « présenté par M. Jean-Philippe Tanguy et les membres du groupe Rassemblement National ». Il insère après le mot « sortie » les mots « des règles de fixation du prix » dans l'amendement n° 371 (« Favoriser la sortie du marché européen de l'énergie […] », voir pos_eme_an_amdt371_gdr). Exposé : « Cet amendement vise à préciser le cadre dans lequel doit s'opérer la sortie faisant l'objet du présent amendement. » Proposition déposée par le groupe, utilisée comme déclaration du parti."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "energie_marche_europeen",
+    "intitule": "Faut-il que la France fixe ses prix de l'électricité en dehors du marché européen ?",
+    "entite": "parti_rn",
+    "nom": "Rassemblement national",
+    "valeur": 2,
+    "origine": "declaration",
+    "date": "2025-06-16",
+    "proposition_anonymisee": "Sortir des règles européennes de fixation du prix de l'électricité et rétablir un prix national proche des coûts de production.",
+    "citation_courte": "nous voulons rétablir un système français de fixation du prix de l'électricité"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_enr_an_amdt148_rn_2025",
+   "organisme": "Assemblée nationale (amendement de députés du groupe Rassemblement National)",
+   "titre": "Amendement n° 148 (rect.) après l'article 3 — proposition de loi n° 1522 de programmation nationale dans le secteur de l'énergie",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/1522/AN/148.pdf",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2025-06-11",
+   "type": "declaration",
+   "note": "PDF lu le 2026-12-17, daté du 11 juin 2025, sort : « Tombé ». Présenté par M. Amblard et une liste de députés du groupe RN dont « Mme Le Pen ». Texte : « 5° bis De construire de nouveaux réacteurs nucléaires avec pour l'objectif : – la construction d'au moins 12 gigawatts de nouvelles capacités soit engagée au plus tard d'ici 2026 […] – la construction d'au moins 12 gigawatts […] au plus tard d'ici 2030 […] – la construction d'au moins 46 gigawatts de nouvelles capacités soit engagée au plus tard d'ici 2035 ». Exposé : « Le renouvellement du parc nucléaire est une nécessité. » Un sous-amendement n° 830 du 17 juin 2025, présenté par « M. Amblard et les membres du groupe Rassemblement National » (https://www.assemblee-nationale.fr/dyn/17/amendements/1522/AN/830.pdf, lu le 2026-12-17), propose aussi « De construire de nouveaux réacteurs nucléaires » (16 GW engagés d'ici 2026, 16 GW d'ici 2030, 16 GW à partir de 2035). Aucun plan thématique 2027 de marinelepen.com lu le 2026-12-17 (budget, Bruxelles, Outre-mer, discours d'Orléans et de Rome) ne traite de la construction de réacteurs en France."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "energie_nouveaux_reacteurs",
+    "intitule": "Faut-il construire de nouveaux réacteurs nucléaires ?",
+    "entite": "parti_rn",
+    "nom": "Rassemblement national",
+    "valeur": 2,
+    "origine": "declaration",
+    "date": "2025-06-11",
+    "proposition_anonymisee": "Inscrire dans la loi la construction de nouveaux réacteurs : au moins 12 GW engagés d'ici 2026, 12 GW d'ici 2030 et 46 GW d'ici 2035.",
+    "citation_courte": "De construire de nouveaux réacteurs nucléaires avec pour l’objectif"
+   },
+   {
+    "type": "position",
+    "question": "energie_nouveaux_reacteurs",
+    "intitule": "Faut-il construire de nouveaux réacteurs nucléaires ?",
+    "entite": "candidat_marine_le_pen",
+    "nom": "Marine Le Pen",
+    "valeur": 2,
+    "origine": "declaration",
+    "date": "2025-06-11",
+    "proposition_anonymisee": "Inscrire dans la loi la construction de nouveaux réacteurs : au moins 12 GW engagés d'ici 2026, 12 GW d'ici 2030 et 46 GW d'ici 2035.",
+    "citation_courte": "De construire de nouveaux réacteurs nucléaires avec pour l’objectif"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_enr_an_cr_seance_16052023",
+   "organisme": "Assemblée nationale",
+   "titre": "Assemblée nationale, séance publique du mardi 16 mai 2023 (1re séance) — intervention de Mme Marie-Noëlle Battistel (groupe Socialistes et apparentés) en discussion générale sur le texte de la CMP du projet de loi d'accélération du nucléaire (compte rendu intégral)",
+   "url": "https://www.assemblee-nationale.fr/dyn/16/comptes-rendus/seance/session-ordinaire-de-2022-2023/premiere-seance-du-mardi-16-mai-2023.pdf",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2023-05-16",
+   "type": "declaration",
+   "note": "Contexte : séance publique de l'Assemblée nationale, 1re séance du mardi 16 mai 2023, discussion générale sur le texte de la commission mixte paritaire du projet de loi relatif à l'accélération des procédures liées à la construction de nouvelles installations nucléaires (p. 4615-4616 du Journal officiel, lien ci-dessus) ; relu le 2026-12-22. Mme Marie-Noëlle Battistel intervient comme première oratrice de la discussion générale et annonce le vote du groupe (« Applaudissements sur les bancs du groupe SOC ») ; il s'agit d'une intervention en discussion générale, non d'une explication de vote proprement dite (le titre antérieur le disait à tort). Le débat « sur le bien-fondé d'un nouveau programme de réacteurs nucléaires » aurait dû se tenir dans la loi de programmation énergie-climat ; « les articles 1er D et 1er comportent des références à la construction de quatorze réacteurs, qui n'ont pas leur place dans ce texte » ; « Soucieux de ne renoncer à aucune option et de conserver toutes les marges de manœuvre nécessaires à l'élaboration du prochain projet de loi sur l'énergie et le climat, le groupe Socialistes et apparentés s'abstiendra sur ce texte. » Abstention revendiquée et motivée : codée 0."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "energie_nouveaux_reacteurs",
+    "intitule": "Faut-il construire de nouveaux réacteurs nucléaires ?",
+    "entite": "parti_ps",
+    "nom": "Parti socialiste",
+    "valeur": 0,
+    "origine": "vote",
+    "date": "2023-05-16",
+    "proposition_anonymisee": "S'est abstenu sur la loi de 2023 qui accélère la construction de nouveaux réacteurs, préférant trancher ce choix dans une loi de programmation de l'énergie.",
+    "citation_courte": null
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_enr_an_scrutin_1533_2023",
+   "organisme": "Assemblée nationale",
+   "titre": "Analyse du scrutin n°1533 (16e législature) — ensemble du projet de loi relatif à l'accélération des procédures liées à la construction de nouvelles installations nucléaires (texte de la commission mixte paritaire)",
+   "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/1533",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2023-05-16",
+   "type": "vote_parlementaire",
+   "note": "Page lue le 2026-12-17. Première séance du mardi 16 mai 2023 (vote qui vaut adoption définitive par le Parlement). Pour 399, contre 100, abstention 39. Votes des groupes lus sur la page : Renaissance pour 159 (non votant 1) ; Rassemblement National pour 84 ; LFI-NUPES contre 72 ; Les Républicains pour 59 ; Démocrate (MoDem et Indépendants) pour 40, contre 1 (non votant 1) ; Socialistes et apparentés abstention 30 ; Horizons et apparentés pour 29 ; Écologiste-NUPES contre 23 ; Gauche démocrate et républicaine-NUPES pour 10, contre 4, abstention 4 ; LIOT pour 15, abstention 5 ; non-inscrits pour 3. Votes nominatifs lus : Mme Marine Le Pen (RN) pour ; M. Fabien Roussel (GDR) pour ; Mme Delphine Batho (Écologiste-NUPES) contre ; M. Nicolas Dupont-Aignan (non inscrit) pour. Les groupes de la 16e législature sont rattachés aux partis du registre (RN, Renaissance, LFI, PS, LR, Écologistes, MoDem, Horizons, PCF pour le groupe GDR). Vote choisi parce que l'intitulé même du texte porte sur la construction de nouvelles installations nucléaires. Le texte comporte aussi des mesures sur le fonctionnement des installations existantes et supprime l'objectif de 50 % de nucléaire en 2035."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "energie_nouveaux_reacteurs",
+    "intitule": "Faut-il construire de nouveaux réacteurs nucléaires ?",
+    "entite": "parti_rn",
+    "nom": "Rassemblement national",
+    "valeur": 2,
+    "origine": "vote",
+    "date": "2023-05-16",
+    "proposition_anonymisee": "A voté pour la loi de 2023 qui accélère la construction de nouveaux réacteurs nucléaires près des sites existants.",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "energie_nouveaux_reacteurs",
+    "intitule": "Faut-il construire de nouveaux réacteurs nucléaires ?",
+    "entite": "parti_renaissance",
+    "nom": "Renaissance",
+    "valeur": 2,
+    "origine": "vote",
+    "date": "2023-05-16",
+    "proposition_anonymisee": "A voté pour la loi de 2023 qui accélère la construction de nouveaux réacteurs nucléaires près des sites existants.",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "energie_nouveaux_reacteurs",
+    "intitule": "Faut-il construire de nouveaux réacteurs nucléaires ?",
+    "entite": "parti_lfi",
+    "nom": "La France insoumise",
+    "valeur": -2,
+    "origine": "vote",
+    "date": "2023-05-16",
+    "proposition_anonymisee": "A voté contre la loi de 2023 qui accélère la construction de nouveaux réacteurs nucléaires près des sites existants.",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "energie_nouveaux_reacteurs",
+    "intitule": "Faut-il construire de nouveaux réacteurs nucléaires ?",
+    "entite": "parti_ps",
+    "nom": "Parti socialiste",
+    "valeur": 0,
+    "origine": "vote",
+    "date": "2023-05-16",
+    "proposition_anonymisee": "S'est abstenu sur la loi de 2023 qui accélère la construction de nouveaux réacteurs, préférant trancher ce choix dans une loi de programmation de l'énergie.",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "energie_nouveaux_reacteurs",
+    "intitule": "Faut-il construire de nouveaux réacteurs nucléaires ?",
+    "entite": "parti_lr",
+    "nom": "Les Républicains",
+    "valeur": 2,
+    "origine": "vote",
+    "date": "2023-05-16",
+    "proposition_anonymisee": "A voté pour la loi de 2023 qui accélère la construction de nouveaux réacteurs nucléaires près des sites existants.",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "energie_nouveaux_reacteurs",
+    "intitule": "Faut-il construire de nouveaux réacteurs nucléaires ?",
+    "entite": "parti_ecologistes",
+    "nom": "Les Écologistes",
+    "valeur": -2,
+    "origine": "vote",
+    "date": "2023-05-16",
+    "proposition_anonymisee": "A voté contre la loi de 2023 qui accélère la construction de nouveaux réacteurs nucléaires près des sites existants.",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "energie_nouveaux_reacteurs",
+    "intitule": "Faut-il construire de nouveaux réacteurs nucléaires ?",
+    "entite": "parti_modem",
+    "nom": "Mouvement démocrate (MoDem)",
+    "valeur": 2,
+    "origine": "vote",
+    "date": "2023-05-16",
+    "proposition_anonymisee": "A voté pour la loi de 2023 qui accélère la construction de nouveaux réacteurs nucléaires près des sites existants.",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "energie_nouveaux_reacteurs",
+    "intitule": "Faut-il construire de nouveaux réacteurs nucléaires ?",
+    "entite": "parti_horizons",
+    "nom": "Horizons",
+    "valeur": 2,
+    "origine": "vote",
+    "date": "2023-05-16",
+    "proposition_anonymisee": "A voté pour la loi de 2023 qui accélère la construction de nouveaux réacteurs nucléaires près des sites existants.",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "energie_nouveaux_reacteurs",
+    "intitule": "Faut-il construire de nouveaux réacteurs nucléaires ?",
+    "entite": "parti_pcf",
+    "nom": "Parti communiste français",
+    "valeur": 1,
+    "origine": "vote",
+    "date": "2023-05-16",
+    "proposition_anonymisee": "A voté majoritairement pour la loi de 2023 qui accélère la construction de nouveaux réacteurs, avec de nombreuses voix contre ou abstentions.",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "energie_nouveaux_reacteurs",
+    "intitule": "Faut-il construire de nouveaux réacteurs nucléaires ?",
+    "entite": "candidat_marine_le_pen",
+    "nom": "Marine Le Pen",
+    "valeur": 2,
+    "origine": "vote",
+    "date": "2023-05-16",
+    "proposition_anonymisee": "A voté pour la loi de 2023 qui accélère la construction de nouveaux réacteurs nucléaires près des sites existants.",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "energie_nouveaux_reacteurs",
+    "intitule": "Faut-il construire de nouveaux réacteurs nucléaires ?",
+    "entite": "candidat_fabien_roussel",
+    "nom": "Fabien Roussel",
+    "valeur": 2,
+    "origine": "vote",
+    "date": "2023-05-16",
+    "proposition_anonymisee": "A voté pour la loi de 2023 qui accélère la construction de nouveaux réacteurs nucléaires près des sites existants.",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "energie_nouveaux_reacteurs",
+    "intitule": "Faut-il construire de nouveaux réacteurs nucléaires ?",
+    "entite": "candidat_delphine_batho",
+    "nom": "Delphine Batho",
+    "valeur": -2,
+    "origine": "vote",
+    "date": "2023-05-16",
+    "proposition_anonymisee": "A voté contre la loi de 2023 qui accélère la construction de nouveaux réacteurs nucléaires près des sites existants.",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "energie_nouveaux_reacteurs",
+    "intitule": "Faut-il construire de nouveaux réacteurs nucléaires ?",
+    "entite": "candidat_nicolas_dupont_aignan",
+    "nom": "Nicolas Dupont-Aignan",
+    "valeur": 2,
+    "origine": "vote",
+    "date": "2023-05-16",
+    "proposition_anonymisee": "A voté pour la loi de 2023 qui accélère la construction de nouveaux réacteurs nucléaires près des sites existants.",
+    "citation_courte": null
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_enr_an_scrutin_2521_2025",
+   "organisme": "Assemblée nationale",
+   "titre": "Analyse du scrutin n°2521 (17e législature) — amendement n° 503 rétablissant l'article 3 de la proposition de loi portant programmation nationale énergie et climat (objectifs nucléaires)",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2521",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2025-06-18",
+   "type": "vote_parlementaire",
+   "note": "Page lue le 2026-12-17. Première séance du mercredi 18 juin 2025. Pour 163, contre 90, abstention 1 : adopté. Votes des groupes : RN pour 86 ; EPR pour 30, abstention 1 ; LFI-NFP contre 41 ; Socialistes contre 28 ; Droite Républicaine pour 14 ; Écologiste et Social contre 19 ; Les Démocrates pour 11 ; Horizons & Indépendants pour 9 ; LIOT pour 4 ; GDR pour 2 ; UDR pour 6 (sur 16 membres : MM. Allegret-Pilot, Chaix, Mme D'Intorni, MM. Fayssat, Michoux, Mme Ricourt Vaginay) ; non-inscrits pour 1, contre 2. L'amendement n° 503 (lu le 2026-12-17 : https://www.assemblee-nationale.fr/dyn/17/amendements/1522/AN/503.pdf) inscrit notamment dans le code de l'énergie l'objectif « De tendre vers 27 gigawatts de nouvelles capacités installées de production d'électricité d'origine nucléaire à l'horizon 2050 », avec au moins 10 GW engagés au plus tard en 2026 et 13 GW supplémentaires au plus tard en 2030 ; il comporte aussi le maintien du parc existant, le retraitement des combustibles et un démonstrateur de réacteur à neutrons rapides. Utilisé seulement pour l'UDR, qui n'existait pas lors du vote de 2023 (scrutin n°1533). Le texte entier a ensuite été rejeté le 24 juin 2025."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "energie_nouveaux_reacteurs",
+    "intitule": "Faut-il construire de nouveaux réacteurs nucléaires ?",
+    "entite": "parti_udr",
+    "nom": "Union des droites pour la République",
+    "valeur": 2,
+    "origine": "vote",
+    "date": "2025-06-18",
+    "proposition_anonymisee": "A voté pour inscrire dans la loi de nouvelles capacités nucléaires (27 GW d'ici 2050, dont au moins 10 GW engagés d'ici 2026).",
+    "citation_courte": null
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_eol_an_amdt_447",
+   "organisme": "Assemblée nationale",
+   "titre": "Amendement n° 447 (M. Nury et des députés du groupe Droite Républicaine) après l'article 5 — proposition de loi n° 1522 (programmation nationale énergie)",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/1522/AN/447.pdf",
+   "date_publication": "2025-06-12",
+   "type": "texte_juridique",
+   "note": "PDF lu le 2026-12-17, daté du 12 juin 2025, sort « Rejeté » (scrutin n° 2579). Dispositif : « il est mis fin de manière définitive à l'instruction, à l'autorisation et à la mise en service de tout nouveau projet d'installation de production d'électricité utilisant l'énergie mécanique du vent éolien, terrestre ou maritime, à l'exception des projets ayant déjà reçu une autorisation administrative préalable » ; les installations existantes fonctionnent jusqu'à la fin de leur durée d'exploitation « sans possibilité de renouvellement ou d'extension ». Exposé : « mettre un terme au développement de nouvelles installations de production d'électricité utilisant l'énergie éolienne ».",
+   "date_consultation": "2026-12-17"
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "energie_eolien_terrestre",
+    "intitule": "Faut-il poursuivre le développement de l'éolien terrestre ?",
+    "entite": "parti_rn",
+    "nom": "Rassemblement national",
+    "valeur": -2,
+    "origine": "vote",
+    "date": "2025-06-19",
+    "proposition_anonymisee": "A voté pour un amendement qui mettait fin définitivement à l'autorisation de tout nouveau projet éolien, terrestre ou en mer (juin 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "energie_eolien_terrestre",
+    "intitule": "Faut-il poursuivre le développement de l'éolien terrestre ?",
+    "entite": "parti_renaissance",
+    "nom": "Renaissance",
+    "valeur": 1,
+    "origine": "vote",
+    "date": "2025-06-19",
+    "proposition_anonymisee": "A voté contre un amendement qui mettait fin définitivement à l'autorisation de tout nouveau projet éolien, terrestre ou en mer (juin 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "energie_eolien_terrestre",
+    "intitule": "Faut-il poursuivre le développement de l'éolien terrestre ?",
+    "entite": "parti_lfi",
+    "nom": "La France insoumise",
+    "valeur": 1,
+    "origine": "vote",
+    "date": "2025-06-19",
+    "proposition_anonymisee": "A voté contre un amendement qui mettait fin définitivement à l'autorisation de tout nouveau projet éolien, terrestre ou en mer (juin 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "energie_eolien_terrestre",
+    "intitule": "Faut-il poursuivre le développement de l'éolien terrestre ?",
+    "entite": "parti_ps",
+    "nom": "Parti socialiste",
+    "valeur": 1,
+    "origine": "vote",
+    "date": "2025-06-19",
+    "proposition_anonymisee": "A voté contre un amendement qui mettait fin définitivement à l'autorisation de tout nouveau projet éolien, terrestre ou en mer (juin 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "energie_eolien_terrestre",
+    "intitule": "Faut-il poursuivre le développement de l'éolien terrestre ?",
+    "entite": "parti_lr",
+    "nom": "Les Républicains",
+    "valeur": -2,
+    "origine": "vote",
+    "date": "2025-06-19",
+    "proposition_anonymisee": "A voté pour un amendement qui mettait fin définitivement à l'autorisation de tout nouveau projet éolien, terrestre ou en mer (juin 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "energie_eolien_terrestre",
+    "intitule": "Faut-il poursuivre le développement de l'éolien terrestre ?",
+    "entite": "parti_ecologistes",
+    "nom": "Les Écologistes",
+    "valeur": 1,
+    "origine": "vote",
+    "date": "2025-06-19",
+    "proposition_anonymisee": "A voté contre un amendement qui mettait fin définitivement à l'autorisation de tout nouveau projet éolien, terrestre ou en mer (juin 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "energie_eolien_terrestre",
+    "intitule": "Faut-il poursuivre le développement de l'éolien terrestre ?",
+    "entite": "parti_modem",
+    "nom": "Mouvement démocrate (MoDem)",
+    "valeur": 1,
+    "origine": "vote",
+    "date": "2025-06-19",
+    "proposition_anonymisee": "A voté contre un amendement qui mettait fin définitivement à l'autorisation de tout nouveau projet éolien, terrestre ou en mer (juin 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "energie_eolien_terrestre",
+    "intitule": "Faut-il poursuivre le développement de l'éolien terrestre ?",
+    "entite": "parti_horizons",
+    "nom": "Horizons",
+    "valeur": 1,
+    "origine": "vote",
+    "date": "2025-06-19",
+    "proposition_anonymisee": "A voté contre un amendement qui mettait fin définitivement à l'autorisation de tout nouveau projet éolien, terrestre ou en mer (juin 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "energie_eolien_terrestre",
+    "intitule": "Faut-il poursuivre le développement de l'éolien terrestre ?",
+    "entite": "parti_udr",
+    "nom": "Union des droites pour la République",
+    "valeur": -2,
+    "origine": "vote",
+    "date": "2025-06-19",
+    "proposition_anonymisee": "A voté pour un amendement qui mettait fin définitivement à l'autorisation de tout nouveau projet éolien, terrestre ou en mer (juin 2025).",
+    "citation_courte": null
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_eol_an_amdt_ii3195_plf2026",
+   "organisme": "Assemblée nationale",
+   "titre": "Amendement n° II-3195 (M. Bentz, Mme Le Pen et les députés du groupe Rassemblement National) après l'article 69 — projet de loi de finances pour 2026 (n° 1906)",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/1906C/AN/3195.pdf",
+   "date_publication": "2025-11-19",
+   "type": "declaration",
+   "note": "PDF lu le 2026-12-17, daté du 19 novembre 2025 (le sort de l'amendement n'est pas indiqué sur le PDF). Cosignataires : l'ensemble des députés du groupe Rassemblement National, dont « Mme Le Pen » (présidente du groupe). Dispositif : « il est instauré un moratoire sur l'instruction de toute nouvelle demande de permis de construire, relative à des installations de production d'électricité utilisant l'énergie mécanique du vent en mer et sur terre. Ce moratoire s'applique également aux projets d'extension ou de modification substantielle d'installations existantes » ; « instauré pour une durée de dix ans ». Exposé : « Cet amendement vise à instaurer un moratoire de dix ans sur l'installation de nouveaux projets éoliens terrestres et maritimes. » Proposition déposée par le groupe et signée par la candidate, utilisée comme déclaration (guide de codage §1.3). Dans le même sens, plus ancien : amendement n° 410 du 12 juin 2025 (PPL n° 1522), signé de Mme Le Pen et du groupe : « moratoire de dix ans sur la construction d'installations terrestres de production d'électricité utilisant l'énergie mécanique du vent » (https://www.assemblee-nationale.fr/dyn/17/amendements/1522/AN/410.pdf, lu le 2026-12-17, sort « Tombé »). Aucune mesure sur l'éolien n'a été trouvée dans les pages du site de campagne marinelepen.com lues le 2026-12-17 (discours d'Orléans, de Rome, de Bruxelles, plan budgétaire, logement, outre-mer). Codage -2 : proposition inverse (moratoire), explicite.",
+   "date_consultation": "2026-12-17"
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "energie_eolien_terrestre",
+    "intitule": "Faut-il poursuivre le développement de l'éolien terrestre ?",
+    "entite": "parti_rn",
+    "nom": "Rassemblement national",
+    "valeur": -2,
+    "origine": "declaration",
+    "date": "2025-11-19",
+    "proposition_anonymisee": "Instaurer un moratoire de dix ans sur les nouveaux projets éoliens, sur terre comme en mer, y compris pour l'extension des parcs existants.",
+    "citation_courte": "instaurer un moratoire de dix ans sur l’installation de nouveaux projets éoliens terrestres et maritimes"
+   },
+   {
+    "type": "position",
+    "question": "energie_eolien_terrestre",
+    "intitule": "Faut-il poursuivre le développement de l'éolien terrestre ?",
+    "entite": "candidat_marine_le_pen",
+    "nom": "Marine Le Pen",
+    "valeur": -2,
+    "origine": "declaration",
+    "date": "2025-11-19",
+    "proposition_anonymisee": "Instaurer un moratoire de dix ans sur les nouveaux projets éoliens, sur terre comme en mer, y compris pour l'extension des parcs existants.",
+    "citation_courte": "instaurer un moratoire de dix ans sur l’installation de nouveaux projets éoliens terrestres et maritimes"
+   }
+  ]
+ }
+]

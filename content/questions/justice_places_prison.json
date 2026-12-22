@@ -2,7 +2,7 @@
   "id": "justice_places_prison",
   "theme_id": "justice",
   "intitule": "Faut-il augmenter fortement le nombre de places de prison ?",
-  "contexte": "Au 1er novembre 2026, 91 511 personnes étaient détenues pour 63 434 places (densité de 144,3 %, 179,5 % dans les maisons d'arrêt) et 9 297 dormaient sur un matelas au sol. Le plan « 15 000 places » lancé en 2018 avait livré 5 411 places nettes en septembre 2025, soit 35 % de l'objectif, et son coût prévu est passé de 3,9 à 5,7 Md€. Un plan d'urgence prévoit près de 3 000 places supplémentaires de construction plus simple (192 M€). La Cour des comptes recommande aussi de mobiliser les peines alternatives et un mécanisme de régulation carcérale.",
+  "contexte": "Au 1er novembre 2026, 91 511 personnes étaient détenues pour 63 434 places (densité de 144,3 %, 179,5 % dans les maisons d'arrêt) et 9 297 dormaient sur un matelas au sol. Le plan « 15 000 places » lancé en 2018 avait livré 5 411 places nettes en septembre 2025 (35 % de l'objectif). Un plan d'urgence prévoit près de 3 000 places supplémentaires de construction plus simple (192 M€).",
   "indicateurs": [
     "justice_prison_densite",
     "justice_prison_cout_journalier",
@@ -81,8 +81,7 @@
       "proposition_anonymisee": "Créer des places de prison supplémentaires, ainsi que des centres de détention réservés aux mineurs.",
       "citation_courte": "des places de prison seront créées",
       "source_ids": [
-        "pos_prison_bardella_orleans",
-        "pos_prison_presse_fi_bardella_martinique"
+        "pos_prison_bardella_orleans"
       ],
       "date": "2026-10-25",
       "statut": "verifie"
@@ -95,8 +94,7 @@
       "proposition_anonymisee": "Construire de nouvelles prisons grâce à une loi d'urgence qui raccourcit les délais et allège les procédures.",
       "citation_courte": "Construire prisons et centres de rétention par une loi d'urgence",
       "source_ids": [
-        "pos_prison_attal_prisons",
-        "reg_renaissance_le_parti"
+        "pos_prison_attal_prisons"
       ],
       "date": "2026-12-12",
       "statut": "verifie"
@@ -157,8 +155,7 @@
       "proposition_anonymisee": "Construire 30 000 places de prison destinées aux courtes peines, avec une loi d'accélération des chantiers.",
       "citation_courte": "Construire 30 000 places de prison pour les peines courtes",
       "source_ids": [
-        "pos_prison_philippe_justice",
-        "pos_fdp_horizons_organisation"
+        "pos_prison_philippe_justice"
       ],
       "date": "2026-11-18",
       "statut": "verifie"
@@ -193,8 +190,7 @@
       "via_parti": true,
       "proposition_anonymisee": "Créer des places de prison supplémentaires, ainsi que des centres de détention réservés aux mineurs.",
       "source_ids": [
-        "pos_prison_bardella_orleans",
-        "pos_prison_presse_fi_bardella_martinique"
+        "pos_prison_bardella_orleans"
       ],
       "date": "2026-10-25",
       "statut": "verifie"
@@ -323,8 +319,8 @@
       "proposition_anonymisee": "Ouvrir des places en centres de semi-liberté et des centres pénitentiaires à sécurité réduite pour exécuter les courtes peines.",
       "citation_courte": "en ouvrant des places en centres de semi-liberté",
       "source_ids": [
-        "reg_prog_villepin_2027",
-        "pos_def3_presse_lcp_villepin"
+        "pos_def3_presse_lcp_villepin",
+        "pos_altinc_villepin_chapitre3"
       ],
       "date": "2026-11-20",
       "statut": "verifie"
@@ -373,7 +369,7 @@
       "valeur": 2,
       "origine": "programme",
       "via_parti": false,
-      "proposition_anonymisee": "Construire 100 000 places de prison en 24 mois.",
+      "proposition_anonymisee": "Construire 100 000 places de prison en deux ans.",
       "citation_courte": "construction de 100 000 places de prison en 24 mois",
       "source_ids": [
         "reg_prog_zemmour_2027"

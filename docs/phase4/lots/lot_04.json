@@ -1,0 +1,1225 @@
+[
+ {
+  "source": {
+   "id": "l1taxeb_arthaud_lo3010_editorial",
+   "organisme": "Lutte ouvrière",
+   "titre": "Lutte ouvrière n° 3010 (10 avril 2026) — éditorial des bulletins d'entreprise du 6 avril « Sauvons notre peau dans ce monde de fous qu'est le capitalisme ! », signé Nathalie Arthaud",
+   "url": "https://lutte-ouvriere.org/medias/journalnumero/fichiers/2026/04/3010-web.pdf",
+   "date_consultation": "2026-12-22",
+   "date_publication": "2026-04-06",
+   "type": "declaration",
+   "note": "PDF du journal lu le 2026-12-22 (page 2). Éditorial des « Bulletins d'entreprise du 6 avril », signé « Nathalie Arthaud », sur la hausse des carburants : « Nombre de politiciens, à commencer par Le Pen et Bardella, ne veulent surtout pas s'en prendre aux profits patronaux et ne dénoncent que les taxes et la TVA. Ces taxes sont certes injustes parce qu'elles pèsent de la même façon sur les riches et les pauvres. Il faudrait les supprimer et forcer la grande bourgeoisie à compenser le manque à gagner pour l'État. Mais, actuellement, […] ne parler que de cela sert de diversion. » La taxe carbone n'est pas nommée : il s'agit des taxes sur les carburants en général."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "energie_taxe_carbone",
+    "intitule": "Faut-il reprendre la hausse progressive de la taxe carbone (composante carbone des taxes sur les carburants et combustibles fossiles) ?",
+    "entite": "candidat_nathalie_arthaud",
+    "nom": "Nathalie Arthaud",
+    "valeur": -1,
+    "origine": "declaration",
+    "date": "2026-04-06",
+    "proposition_anonymisee": "Supprimer les taxes sur les carburants, jugées injustes, en faisant compenser la perte de recettes par les plus fortunés.",
+    "citation_courte": "Il faudrait les supprimer et forcer la grande bourgeoisie à compenser le manque à gagner"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_eme_lepen_bruxelles",
+   "organisme": "Campagne de Marine Le Pen",
+   "titre": "Déplacement à Bruxelles – Pour une Renaissance européenne",
+   "url": "https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-10-14",
+   "type": "declaration",
+   "note": "Article du journal de campagne lu le 2026-12-17, daté du 14 octobre 2026 (discours de la candidate à Bruxelles le mercredi 14 octobre 2026). Partie « Une Europe du pouvoir d'achat : électricité, TVA et Euratom » : « Marine Le Pen renégociera avec nos partenaires la fixation du prix de l'électricité. La France fixera elle-même son prix intérieur et négociera ses ventes. » Codage +2 : la mesure est proposée explicitement."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "energie_marche_europeen",
+    "intitule": "Faut-il que la France fixe ses prix de l'électricité en dehors du marché européen ?",
+    "entite": "candidat_marine_le_pen",
+    "nom": "Marine Le Pen",
+    "valeur": 2,
+    "origine": "declaration",
+    "date": "2026-10-14",
+    "proposition_anonymisee": "Renégocier les règles européennes pour que la France fixe elle-même son prix intérieur de l'électricité et négocie ses ventes.",
+    "citation_courte": "La France fixera elle-même son prix intérieur et négociera ses ventes."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_prison_bardella_orleans",
+   "organisme": "Campagne de Marine Le Pen (journal de campagne)",
+   "titre": "Discours de Jordan Bardella à Orléans",
+   "url": "https://marinelepen.com/actualites/discours-de-jordan-bardella-a-orleans",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-10-25",
+   "type": "declaration",
+   "note": "Discours du 25 octobre 2026 de J. Bardella, « réélu à la présidence du Rassemblement National », publié sur le site de campagne de M. Le Pen : « Nous rétablirons la certitude de la peine dès le premier délit : des peines minimales seront instaurées ; la majorité pénale sera abaissée à 16 ans ; des places de prison seront créées et des centres de détention spécifiques aux mineurs permettront des peines immédiates. » Aucun nombre de places dans ce texte : codage +1."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "justice_places_prison",
+    "intitule": "Faut-il augmenter fortement le nombre de places de prison ?",
+    "entite": "parti_rn",
+    "nom": "Rassemblement national",
+    "valeur": 1,
+    "origine": "declaration",
+    "date": "2026-10-25",
+    "proposition_anonymisee": "Créer des places de prison supplémentaires, ainsi que des centres de détention réservés aux mineurs.",
+    "citation_courte": "des places de prison seront créées"
+   },
+   {
+    "type": "position",
+    "question": "justice_mineurs",
+    "intitule": "Faut-il réduire l'atténuation de peine liée à la minorité pour les 16-18 ans auteurs des faits les plus graves ?",
+    "entite": "parti_rn",
+    "nom": "Rassemblement national",
+    "valeur": 2,
+    "origine": "declaration",
+    "date": "2026-10-25",
+    "proposition_anonymisee": "Abaisser la majorité pénale à 16 ans, afin que les 16-18 ans encourent les mêmes peines que les majeurs.",
+    "citation_courte": "la majorité pénale sera abaissée à 16 ans"
+   },
+   {
+    "type": "position",
+    "question": "energie_taxe_carbone",
+    "intitule": "Faut-il reprendre la hausse progressive de la taxe carbone (composante carbone des taxes sur les carburants et combustibles fossiles) ?",
+    "entite": "parti_rn",
+    "nom": "Rassemblement national",
+    "valeur": -1,
+    "origine": "declaration",
+    "date": "2026-10-25",
+    "proposition_anonymisee": "Ramener la TVA sur les carburants, le gaz, l'électricité et le fioul de 20 % à 5,5 %.",
+    "citation_courte": "ramènerons la TVA sur les carburants, le gaz, l’électricité et le fioul"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "reg_prog_lepen_2027",
+   "organisme": "Campagne Marine Le Pen 2027",
+   "titre": "Le journal de campagne — actualités et communiqués (plans thématiques)",
+   "url": "https://marinelepen.com/actualites",
+   "date_consultation": "2026-12-17",
+   "type": "programme",
+   "note": "Pas de programme complet publié au 2026-12-17 : plans présentés un par un (budget, logement, retraites, Outre-mer…), chacun dans un article du journal de campagne."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "energie_marche_europeen",
+    "intitule": "Faut-il que la France fixe ses prix de l'électricité en dehors du marché européen ?",
+    "entite": "candidat_marine_le_pen",
+    "nom": "Marine Le Pen",
+    "valeur": 2,
+    "origine": "declaration",
+    "date": "2026-10-14",
+    "proposition_anonymisee": "Renégocier les règles européennes pour que la France fixe elle-même son prix intérieur de l'électricité et négocie ses ventes.",
+    "citation_courte": "La France fixera elle-même son prix intérieur et négociera ses ventes."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "reg_prog_lepen_2027_budget",
+   "organisme": "Campagne Marine Le Pen 2027",
+   "titre": "Marine Le Pen présente un plan de redressement budgétaire pour la France",
+   "url": "https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-10-06",
+   "type": "programme",
+   "note": "Plan thématique (finances publiques) de la candidate."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "finances_impots_production",
+    "intitule": "Faut-il poursuivre la baisse des impôts de production pesant sur les entreprises ?",
+    "entite": "candidat_marine_le_pen",
+    "nom": "Marine Le Pen",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-10-06",
+    "proposition_anonymisee": "Baisser les impôts de production de 20 milliards d'euros dans le cadre d'un plan de compétitivité.",
+    "citation_courte": "20 milliards de baisse des impôts de production"
+   },
+   {
+    "type": "position",
+    "question": "finances_depense_publique",
+    "intitule": "Faut-il baisser le niveau global de la dépense publique (en part du PIB) ?",
+    "entite": "parti_rn",
+    "nom": "Rassemblement national",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-10-06",
+    "proposition_anonymisee": "Ramener la dépense publique sous 50 % du PIB d’ici 2032, avec 140 milliards d’euros d’économies nettes par rapport à 2026.",
+    "citation_courte": "Des dépenses publiques ramenées sous 50 % du PIB d’ici 2032."
+   },
+   {
+    "type": "position",
+    "question": "finances_depense_publique",
+    "intitule": "Faut-il baisser le niveau global de la dépense publique (en part du PIB) ?",
+    "entite": "candidat_marine_le_pen",
+    "nom": "Marine Le Pen",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-10-06",
+    "proposition_anonymisee": "Ramener la dépense publique sous 50 % du PIB d’ici 2032, avec 140 milliards d’euros d’économies nettes par rapport à 2026.",
+    "citation_courte": "Des dépenses publiques ramenées sous 50 % du PIB d’ici 2032."
+   },
+   {
+    "type": "position",
+    "question": "energie_taxe_carbone",
+    "intitule": "Faut-il reprendre la hausse progressive de la taxe carbone (composante carbone des taxes sur les carburants et combustibles fossiles) ?",
+    "entite": "candidat_marine_le_pen",
+    "nom": "Marine Le Pen",
+    "valeur": -1,
+    "origine": "programme",
+    "date": "2026-10-06",
+    "proposition_anonymisee": "Baisser la TVA sur les énergies et sur les produits de première nécessité.",
+    "citation_courte": "Baisse de la TVA sur les énergies et les produits de première nécessité."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_canna_lfi_plan_sante",
+   "organisme": "La France insoumise / campagne Mélenchon 2027",
+   "titre": "Reconstruire notre système de santé — Les plans thématiques de L'Avenir en commun, édition 2027 (PDF)",
+   "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+   "date_consultation": "2026-12-17",
+   "type": "programme",
+   "note": "PDF lu le 2026-12-17 (40 pages ; métadonnées : créé le 2 novembre 2026). Section 2.10 « Développer la prévention des addictions et la santé sexuelle » (p. 34) : « Légaliser et encadrer par un monopole d’État la consommation, la production et la vente de cannabis à des fins récréatives dans des conditions permettant de lutter contre l’addiction » ; « Affecter les recettes des taxes sur le cannabis à des programmes de lutte contre les addictions ». Plan thématique du programme L'Avenir en commun 2027, sorti le 6 novembre 2026 (reg_lfi_annonce_avenir_en_commun_2027). Codage +2 : proposition explicite de la mesure (vente légale sous monopole d'État)."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "justice_cannabis",
+    "intitule": "Faut-il légaliser la vente de cannabis à usage récréatif aux adultes, sous contrôle de l'État ?",
+    "entite": "parti_lfi",
+    "nom": "La France insoumise",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-11-06",
+    "proposition_anonymisee": "Légaliser la production, la vente et la consommation de cannabis récréatif dans le cadre d'un monopole public, les taxes perçues finançant la prévention des addictions.",
+    "citation_courte": "Légaliser et encadrer par un monopole d’État la consommation, la production et la vente"
+   },
+   {
+    "type": "position",
+    "question": "justice_cannabis",
+    "intitule": "Faut-il légaliser la vente de cannabis à usage récréatif aux adultes, sous contrôle de l'État ?",
+    "entite": "candidat_jean_luc_melenchon",
+    "nom": "Jean-Luc Mélenchon",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-11-06",
+    "proposition_anonymisee": "Légaliser la production, la vente et la consommation de cannabis récréatif dans le cadre d'un monopole public, les taxes perçues finançant la prévention des addictions.",
+    "citation_courte": "Légaliser et encadrer par un monopole d’État la consommation, la production et la vente"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_def3_melenchon_aec_europe",
+   "organisme": "La France insoumise",
+   "titre": "L'Avenir en commun (2027) — « Un monde ordonné », chapitre 1 : la construction d'un bloc de bifurcation en Europe",
+   "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1/",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-11-06",
+   "type": "programme",
+   "note": "Page lue le 2026-12-17 : parmi les changements de politique européenne recherchés, « La suspension pour tous des règles budgétaires des 3 % de déficit, comme pendant la crise du Covid-19 ». Programme de LFI et de son candidat (reg_lfi_annonce_avenir_en_commun_2027), sorti le 6 novembre 2026."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "energie_marche_europeen",
+    "intitule": "Faut-il que la France fixe ses prix de l'électricité en dehors du marché européen ?",
+    "entite": "parti_lfi",
+    "nom": "La France insoumise",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-11-06",
+    "proposition_anonymisee": "Sortir de façon coordonnée du marché européen de l'énergie et rétablir des tarifs réglementés calculés sur les coûts de production.",
+    "citation_courte": "La sortie coordonnée du marché européen de l’énergie"
+   },
+   {
+    "type": "position",
+    "question": "energie_marche_europeen",
+    "intitule": "Faut-il que la France fixe ses prix de l'électricité en dehors du marché européen ?",
+    "entite": "candidat_jean_luc_melenchon",
+    "nom": "Jean-Luc Mélenchon",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-11-06",
+    "proposition_anonymisee": "Sortir de façon coordonnée du marché européen de l'énergie et rétablir des tarifs réglementés calculés sur les coûts de production.",
+    "citation_courte": "La sortie coordonnée du marché européen de l’énergie"
+   },
+   {
+    "type": "position",
+    "question": "finances_deficit_3pct",
+    "intitule": "Faut-il ramener le déficit public sous 3 % du PIB d'ici la fin du prochain quinquennat ?",
+    "entite": "parti_lfi",
+    "nom": "La France insoumise",
+    "valeur": -1,
+    "origine": "programme",
+    "date": "2026-11-06",
+    "proposition_anonymisee": "Obtenir la suspension, pour tous les pays européens, des règles budgétaires limitant le déficit à 3 % du PIB.",
+    "citation_courte": "La suspension pour tous des règles budgétaires des 3 % de déficit"
+   },
+   {
+    "type": "position",
+    "question": "finances_deficit_3pct",
+    "intitule": "Faut-il ramener le déficit public sous 3 % du PIB d'ici la fin du prochain quinquennat ?",
+    "entite": "candidat_jean_luc_melenchon",
+    "nom": "Jean-Luc Mélenchon",
+    "valeur": -1,
+    "origine": "programme",
+    "date": "2026-11-06",
+    "proposition_anonymisee": "Obtenir la suspension, pour tous les pays européens, des règles budgétaires limitant le déficit à 3 % du PIB.",
+    "citation_courte": "La suspension pour tous des règles budgétaires des 3 % de déficit"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_effp_lfi_aec_education",
+   "organisme": "La France insoumise (site de campagne Mélenchon 2027)",
+   "titre": "L'Avenir en commun (2027) — Chapitre 2 : Élever le niveau d'éducation et de savoirs",
+   "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+   "date_consultation": "2026-12-17",
+   "type": "programme",
+   "note": "Textes lus : « Adopter un plan pluriannuel de recrutement pour l'ensemble des concours, avec un dispositif de pré-recrutement au métier d'enseignant […] » ; « Titulariser l'ensemble des personnels contractuels de l'Éducation nationale » ; « Mettre fin à la précarité des contractuels et jeunes chercheurs […] par un plan pluriannuel de recrutement de titulaires dans toutes les catégories ». Date du programme (sortie le 6 novembre 2026) lue sur reg_lfi_annonce_avenir_en_commun_2027."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "finances_effectifs_fp",
+    "intitule": "Faut-il réduire les effectifs de la fonction publique ?",
+    "entite": "parti_lfi",
+    "nom": "La France insoumise",
+    "valeur": -2,
+    "origine": "programme",
+    "date": "2026-11-06",
+    "proposition_anonymisee": "Lancer des plans pluriannuels de recrutement dans l’éducation, la santé et la justice, et titulariser les contractuels de l’Éducation nationale.",
+    "citation_courte": "Planifier des moyens pour la justice et recruter davantage de fonctionnaires"
+   },
+   {
+    "type": "position",
+    "question": "finances_effectifs_fp",
+    "intitule": "Faut-il réduire les effectifs de la fonction publique ?",
+    "entite": "candidat_jean_luc_melenchon",
+    "nom": "Jean-Luc Mélenchon",
+    "valeur": -2,
+    "origine": "programme",
+    "date": "2026-11-06",
+    "proposition_anonymisee": "Lancer des plans pluriannuels de recrutement dans l’éducation, la santé et la justice, et titulariser les contractuels de l’Éducation nationale.",
+    "citation_courte": "Planifier des moyens pour la justice et recruter davantage de fonctionnaires"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_effp_lfi_aec_sante",
+   "organisme": "La France insoumise (site de campagne Mélenchon 2027)",
+   "titre": "L'Avenir en commun (2027) — Chapitre 4 : Faire de la santé un enjeu global",
+   "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4",
+   "date_consultation": "2026-12-17",
+   "type": "programme",
+   "note": "Textes lus : « Engager un plan pluriannuel de recrutement des professionnels du soin et du médico-social (médecins, infirmières, aides-soignantes et personnels administratifs) » ; « Recruter des médecins publics »."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "finances_effectifs_fp",
+    "intitule": "Faut-il réduire les effectifs de la fonction publique ?",
+    "entite": "parti_lfi",
+    "nom": "La France insoumise",
+    "valeur": -2,
+    "origine": "programme",
+    "date": "2026-11-06",
+    "proposition_anonymisee": "Lancer des plans pluriannuels de recrutement dans l’éducation, la santé et la justice, et titulariser les contractuels de l’Éducation nationale.",
+    "citation_courte": "Planifier des moyens pour la justice et recruter davantage de fonctionnaires"
+   },
+   {
+    "type": "position",
+    "question": "finances_effectifs_fp",
+    "intitule": "Faut-il réduire les effectifs de la fonction publique ?",
+    "entite": "candidat_jean_luc_melenchon",
+    "nom": "Jean-Luc Mélenchon",
+    "valeur": -2,
+    "origine": "programme",
+    "date": "2026-11-06",
+    "proposition_anonymisee": "Lancer des plans pluriannuels de recrutement dans l’éducation, la santé et la justice, et titulariser les contractuels de l’Éducation nationale.",
+    "citation_courte": "Planifier des moyens pour la justice et recruter davantage de fonctionnaires"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_eme_lfi_aec_energie",
+   "organisme": "La France insoumise / campagne Mélenchon 2027",
+   "titre": "L'Avenir en commun — « Pour une bifurcation écologique et sociale », chapitre 3",
+   "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-11-06",
+   "type": "programme",
+   "note": "Page lue le 2026-12-17 : « Remettre en place des tarifs réglementés de l'énergie, calculés à partir des coûts de production, pour les particuliers comme pour les entreprises, les collectivités locales et les bailleurs sociaux […] » ; « Annuler la libéralisation du marché de l'électricité et du gaz […] ». À lire avec le chapitre « Un monde ordonné » (pos_def3_melenchon_aec_europe), qui demande « La sortie coordonnée du marché européen de l'énergie ». Date : sortie du programme le 6 novembre 2026 (reg_lfi_annonce_avenir_en_commun_2027)."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "energie_marche_europeen",
+    "intitule": "Faut-il que la France fixe ses prix de l'électricité en dehors du marché européen ?",
+    "entite": "parti_lfi",
+    "nom": "La France insoumise",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-11-06",
+    "proposition_anonymisee": "Sortir de façon coordonnée du marché européen de l'énergie et rétablir des tarifs réglementés calculés sur les coûts de production.",
+    "citation_courte": "La sortie coordonnée du marché européen de l’énergie"
+   },
+   {
+    "type": "position",
+    "question": "energie_marche_europeen",
+    "intitule": "Faut-il que la France fixe ses prix de l'électricité en dehors du marché européen ?",
+    "entite": "candidat_jean_luc_melenchon",
+    "nom": "Jean-Luc Mélenchon",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-11-06",
+    "proposition_anonymisee": "Sortir de façon coordonnée du marché européen de l'énergie et rétablir des tarifs réglementés calculés sur les coûts de production.",
+    "citation_courte": "La sortie coordonnée du marché européen de l’énergie"
+   },
+   {
+    "type": "position",
+    "question": "energie_nouveaux_reacteurs",
+    "intitule": "Faut-il construire de nouveaux réacteurs nucléaires ?",
+    "entite": "parti_lfi",
+    "nom": "La France insoumise",
+    "valeur": -2,
+    "origine": "programme",
+    "date": "2026-11-06",
+    "proposition_anonymisee": "Arrêter le programme de nouveaux réacteurs et fermer progressivement les centrales existantes, sans les prolonger au-delà de 60 ans.",
+    "citation_courte": "arrêter le programme de nouveau nucléaire (EPR2)"
+   },
+   {
+    "type": "position",
+    "question": "energie_nouveaux_reacteurs",
+    "intitule": "Faut-il construire de nouveaux réacteurs nucléaires ?",
+    "entite": "candidat_jean_luc_melenchon",
+    "nom": "Jean-Luc Mélenchon",
+    "valeur": -2,
+    "origine": "programme",
+    "date": "2026-11-06",
+    "proposition_anonymisee": "Arrêter le programme de nouveaux réacteurs et fermer progressivement les centrales existantes, sans les prolonger au-delà de 60 ans.",
+    "citation_courte": "arrêter le programme de nouveau nucléaire (EPR2)"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_eol_lfi_reponse_terra_nova",
+   "organisme": "La France insoumise / campagne Mélenchon 2027",
+   "titre": "Réponse aux mensonges de Terra Nova sur notre programme énergie",
+   "url": "https://melenchon2027.fr/actualites/reponse-aux-mensonges-de-terra-nova-sur-notre-programme-energie/",
+   "date_publication": "2026-11-26",
+   "type": "declaration",
+   "note": "Page du site de campagne lue le 2026-12-17 (publiée le 26 novembre 2026). Passage lu : « Nous annonçons une sortie des énergies fossiles en 2050 et de l'énergie nucléaire en 2060, ce qui compte tenu de tous les scénarios de RTE exige évidemment le déploiement massif du solaire et de l'éolien, terrestre comme maritime. L'un comme l'autre font partie intégrante de « la montée en puissance des énergies renouvelables » inscrite dans le programme. » Le livre-programme (reg_prog_melenchon_2027, chapitre « Organiser le 100 % d'énergies renouvelables », lu le 2026-12-17) ne cite pas l'éolien terrestre : il prévoit « Atteindre le 100 % d'énergies renouvelables au plus tard en 2060 […] par la montée en puissance des énergies renouvelables ». Codage +2 : déploiement « massif » explicitement revendiqué, y compris terrestre.",
+   "date_consultation": "2026-12-17"
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "energie_eolien_terrestre",
+    "intitule": "Faut-il poursuivre le développement de l'éolien terrestre ?",
+    "entite": "parti_lfi",
+    "nom": "La France insoumise",
+    "valeur": 2,
+    "origine": "declaration",
+    "date": "2026-11-26",
+    "proposition_anonymisee": "Déployer massivement l'éolien, terrestre comme en mer, et le solaire, dans le cadre d'un passage à 100 % d'énergies renouvelables.",
+    "citation_courte": "exige évidemment le déploiement massif du solaire et de l’éolien, terrestre comme maritime"
+   },
+   {
+    "type": "position",
+    "question": "energie_eolien_terrestre",
+    "intitule": "Faut-il poursuivre le développement de l'éolien terrestre ?",
+    "entite": "candidat_jean_luc_melenchon",
+    "nom": "Jean-Luc Mélenchon",
+    "valeur": 2,
+    "origine": "declaration",
+    "date": "2026-11-26",
+    "proposition_anonymisee": "Déployer massivement l'éolien, terrestre comme en mer, et le solaire, dans le cadre d'un passage à 100 % d'énergies renouvelables.",
+    "citation_courte": "exige évidemment le déploiement massif du solaire et de l’éolien, terrestre comme maritime"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_fdp_coalition_lfi_ecologistes",
+   "organisme": "La France insoumise et Les Écologistes",
+   "titre": "Élections présidentielle et législatives de 2027 : protocole d'accord et accord de coalition entre La France insoumise et Les Écologistes",
+   "url": "https://melenchon2027.fr/programme/les-accords-de-coalition/",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-12-01",
+   "type": "declaration",
+   "note": "Texte publié le 1er décembre 2026 (métadonnées de la page) ; approuvé par 67 % des adhérents des Écologistes le 13 décembre 2026 (reg_presse_lcp_ecologistes_lfi). Partie 4 « Renforcer les services publics » : « La France a besoin de renforcer considérablement ses services publics » et « la politique des coupes budgétaires dans les services publics est devenue insupportable ». Codage -1 (et non -2) pour Les Écologistes : l'opposition explicite vise les coupes dans les services publics, le texte ne se prononce pas sur le niveau global de la dépense."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "justice_cannabis",
+    "intitule": "Faut-il légaliser la vente de cannabis à usage récréatif aux adultes, sous contrôle de l'État ?",
+    "entite": "parti_ecologistes",
+    "nom": "Les Écologistes",
+    "valeur": 2,
+    "origine": "declaration",
+    "date": "2026-12-13",
+    "proposition_anonymisee": "Légaliser et encadrer la production, la vente et la consommation de cannabis, dans des conditions permettant de lutter contre l'addiction.",
+    "citation_courte": "Nous légaliserons et encadrerons la consommation, la production et la vente de cannabis"
+   },
+   {
+    "type": "position",
+    "question": "finances_depense_publique",
+    "intitule": "Faut-il baisser le niveau global de la dépense publique (en part du PIB) ?",
+    "entite": "parti_ecologistes",
+    "nom": "Les Écologistes",
+    "valeur": -1,
+    "origine": "declaration",
+    "date": "2026-12-13",
+    "proposition_anonymisee": "Renforcer considérablement les services publics et mettre fin à la politique de coupes budgétaires qui les touche.",
+    "citation_courte": "la politique des coupes budgétaires dans les services publics est devenue insupportable"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_fdp_lfi_comptes_publics_2027",
+   "organisme": "La France insoumise / campagne Mélenchon 2027",
+   "titre": "Comment nous allons remettre de l'ordre dans les comptes publics (PDF, 24 pages)",
+   "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-10-14",
+   "type": "programme",
+   "note": "Document présentant « les grandes orientations budgétaires que la France insoumise propose pour l’année 2027 » (il précise ne pas être un chiffrage complet de L'Avenir en commun). Bilan lu p. 14 : « 106,4 milliards d’euros de recettes », « 81,7 milliards de dépenses », « 24,7 milliards de réduction du déficit ». Chapitre 4 : « La stratégie des coupes budgétaires est une impasse ». Date de publication : date de création du PDF (14 octobre 2026), non imprimée sur le document."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "finances_depense_publique",
+    "intitule": "Faut-il baisser le niveau global de la dépense publique (en part du PIB) ?",
+    "entite": "parti_lfi",
+    "nom": "La France insoumise",
+    "valeur": -2,
+    "origine": "programme",
+    "date": "2026-10-14",
+    "proposition_anonymisee": "Refuser les coupes budgétaires et engager 81,7 milliards d’euros de dépenses nouvelles en 2027, financées par 106,4 milliards de recettes supplémentaires.",
+    "citation_courte": "La stratégie des coupes budgétaires est une impasse"
+   },
+   {
+    "type": "position",
+    "question": "finances_depense_publique",
+    "intitule": "Faut-il baisser le niveau global de la dépense publique (en part du PIB) ?",
+    "entite": "candidat_jean_luc_melenchon",
+    "nom": "Jean-Luc Mélenchon",
+    "valeur": -2,
+    "origine": "programme",
+    "date": "2026-10-14",
+    "proposition_anonymisee": "Refuser les coupes budgétaires et engager 81,7 milliards d’euros de dépenses nouvelles en 2027, financées par 106,4 milliards de recettes supplémentaires.",
+    "citation_courte": "La stratégie des coupes budgétaires est une impasse"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_iprod_lfi_programme_economie_ch2",
+   "organisme": "La France insoumise",
+   "titre": "L'Avenir en commun (programme 2027) — partie « Une économie au service des besoins », chapitre 2",
+   "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-11-06",
+   "type": "programme",
+   "note": "Mesure lue : « Rendre l'impôt plus juste en remplaçant la cotisation sur la valeur ajoutée des entreprises (CVAE) par un nouvel impôt sur les entreprises, dont la progressivité sera fonction du chiffre d'affaires et de l'empreinte écologique globale, pour financer l'action des éco-régions ». Date de publication : sortie du programme le 6 novembre 2026 (reg_lfi_annonce_avenir_en_commun_2027)."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "finances_impots_production",
+    "intitule": "Faut-il poursuivre la baisse des impôts de production pesant sur les entreprises ?",
+    "entite": "parti_lfi",
+    "nom": "La France insoumise",
+    "valeur": -1,
+    "origine": "programme",
+    "date": "2026-11-06",
+    "proposition_anonymisee": "Remplacer la CVAE par un nouvel impôt sur les entreprises, progressif selon le chiffre d'affaires et l'empreinte écologique.",
+    "citation_courte": "remplaçant la cotisation sur la valeur ajoutée des entreprises (CVAE) par un nouvel impôt"
+   },
+   {
+    "type": "position",
+    "question": "finances_impots_production",
+    "intitule": "Faut-il poursuivre la baisse des impôts de production pesant sur les entreprises ?",
+    "entite": "candidat_jean_luc_melenchon",
+    "nom": "Jean-Luc Mélenchon",
+    "valeur": -1,
+    "origine": "programme",
+    "date": "2026-11-06",
+    "proposition_anonymisee": "Remplacer la CVAE par un nouvel impôt sur les entreprises, progressif selon le chiffre d'affaires et l'empreinte écologique.",
+    "citation_courte": "remplaçant la cotisation sur la valeur ajoutée des entreprises (CVAE) par un nouvel impôt"
+   },
+   {
+    "type": "position",
+    "question": "finances_impot_hauts_patrimoines",
+    "intitule": "Faut-il instaurer un impôt minimum sur les plus grands patrimoines ?",
+    "entite": "parti_lfi",
+    "nom": "La France insoumise",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-11-06",
+    "proposition_anonymisee": "Instaurer un impôt plancher annuel de 2 % sur les patrimoines de plus de 100 millions d'euros, en plus d'un impôt sur la fortune rétabli et renforcé.",
+    "citation_courte": "Introduire une garantie d’impôt de 2 % sur le patrimoine des centimillionaires"
+   },
+   {
+    "type": "position",
+    "question": "finances_impot_hauts_patrimoines",
+    "intitule": "Faut-il instaurer un impôt minimum sur les plus grands patrimoines ?",
+    "entite": "candidat_jean_luc_melenchon",
+    "nom": "Jean-Luc Mélenchon",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-11-06",
+    "proposition_anonymisee": "Instaurer un impôt plancher annuel de 2 % sur les patrimoines de plus de 100 millions d'euros, en plus d'un impôt sur la fortune rétabli et renforcé.",
+    "citation_courte": "Introduire une garantie d’impôt de 2 % sur le patrimoine des centimillionaires"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_jmin_aec_chapitre_republique_egalite",
+   "organisme": "La France insoumise / campagne Mélenchon 2027",
+   "titre": "L'Avenir en commun — Partie 3 « Mettre en sécurité sociale », chapitre 2 « Une République de l'égalité réelle et des droits nouveaux »",
+   "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2/",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-11-06",
+   "type": "programme",
+   "note": "Page lue le 2026-12-17 : « Revenir sur toutes les mesures qui alignent la justice des mineurs sur celle des adultes, rétablir les principes de l'ordonnance de février 1945 de primauté de l'action éducative sur l'action répressive, et doter la Protection judiciaire de la jeunesse (PJJ) de moyens adaptés ». La page n'affiche pas de date : date de sortie du programme lue sur reg_lfi_annonce_avenir_en_commun_2027. La page ne mentionne pas explicitement l'atténuation de peine : codage -1 (alternative qui exclut la mesure)."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "justice_mineurs",
+    "intitule": "Faut-il réduire l'atténuation de peine liée à la minorité pour les 16-18 ans auteurs des faits les plus graves ?",
+    "entite": "parti_lfi",
+    "nom": "La France insoumise",
+    "valeur": -1,
+    "origine": "programme",
+    "date": "2026-11-06",
+    "proposition_anonymisee": "Revenir sur toutes les mesures qui rapprochent la justice des mineurs de celle des adultes et rétablir la primauté de l'éducatif sur le répressif.",
+    "citation_courte": "Revenir sur toutes les mesures qui alignent la justice des mineurs sur celle des adultes"
+   },
+   {
+    "type": "position",
+    "question": "justice_mineurs",
+    "intitule": "Faut-il réduire l'atténuation de peine liée à la minorité pour les 16-18 ans auteurs des faits les plus graves ?",
+    "entite": "candidat_jean_luc_melenchon",
+    "nom": "Jean-Luc Mélenchon",
+    "valeur": -1,
+    "origine": "programme",
+    "date": "2026-11-06",
+    "proposition_anonymisee": "Revenir sur toutes les mesures qui rapprochent la justice des mineurs de celle des adultes et rétablir la primauté de l'éducatif sur le répressif.",
+    "citation_courte": "Revenir sur toutes les mesures qui alignent la justice des mineurs sur celle des adultes"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_jmin_lfi_plan_enfance",
+   "organisme": "La France insoumise / campagne Mélenchon 2027",
+   "titre": "Plan thématique « Enfance » — Comment nous allons garantir les droits des enfants",
+   "url": "https://melenchon2027.fr/plans-thematiques/enfance/",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-11-19",
+   "type": "programme",
+   "note": "Métadonnées : publié le 2026-11-19, modifié le 2026-12-11. Section 1.3 : le gouvernement « en finira avec la pente punitive et autoritaire » dans la justice des enfants ; mesure « Abroger les mesures qui alignent la justice des mineur·es sur celle des adultes pour rétablir les principes de l'ordonnance de février 1945 ». Complément de pos_jmin_aec_chapitre_republique_egalite."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "justice_mineurs",
+    "intitule": "Faut-il réduire l'atténuation de peine liée à la minorité pour les 16-18 ans auteurs des faits les plus graves ?",
+    "entite": "parti_lfi",
+    "nom": "La France insoumise",
+    "valeur": -1,
+    "origine": "programme",
+    "date": "2026-11-06",
+    "proposition_anonymisee": "Revenir sur toutes les mesures qui rapprochent la justice des mineurs de celle des adultes et rétablir la primauté de l'éducatif sur le répressif.",
+    "citation_courte": "Revenir sur toutes les mesures qui alignent la justice des mineurs sur celle des adultes"
+   },
+   {
+    "type": "position",
+    "question": "justice_mineurs",
+    "intitule": "Faut-il réduire l'atténuation de peine liée à la minorité pour les 16-18 ans auteurs des faits les plus graves ?",
+    "entite": "candidat_jean_luc_melenchon",
+    "nom": "Jean-Luc Mélenchon",
+    "valeur": -1,
+    "origine": "programme",
+    "date": "2026-11-06",
+    "proposition_anonymisee": "Revenir sur toutes les mesures qui rapprochent la justice des mineurs de celle des adultes et rétablir la primauté de l'éducatif sur le répressif.",
+    "citation_courte": "Revenir sur toutes les mesures qui alignent la justice des mineurs sur celle des adultes"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_prison_melenchon_aec_ch2",
+   "organisme": "La France insoumise / campagne Mélenchon 2027",
+   "titre": "L'Avenir en commun — Chapitre 2 : Libertés publiques et sûreté",
+   "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-11-06",
+   "type": "programme",
+   "note": "[Question places de prison] Page lue le 2026-12-17, partie « Une politique de justice efficace » : « Sortir de la logique du tout carcéral, respecter la dignité et les droits des personnes privées de liberté : en finir avec la surpopulation carcérale par la mise en place d’un mécanisme contraignant de régulation carcérale et assurer aux personnes détenues les moyens de se réinsérer dans notre société ». Aucune construction de places n'est proposée dans le chapitre. Codage -1 : alternative à l'extension du parc (régulation), sans rejet explicite de toute construction. Date : sortie du programme le 6 novembre 2026 (reg_lfi_annonce_avenir_en_commun_2027). [Question effectifs de la fonction publique] Texte lu : « Planifier des moyens pour la justice et recruter davantage de fonctionnaires : magistrats, greffiers, agents de la protection judiciaire de la jeunesse ». (Id pos_effp_lfi_aec_justice retiré : même URL, fusionné ici.)"
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "justice_places_prison",
+    "intitule": "Faut-il augmenter fortement le nombre de places de prison ?",
+    "entite": "parti_lfi",
+    "nom": "La France insoumise",
+    "valeur": -1,
+    "origine": "programme",
+    "date": "2026-11-06",
+    "proposition_anonymisee": "Réduire le recours à l'incarcération et résorber la surpopulation par un mécanisme contraignant de régulation carcérale.",
+    "citation_courte": "Sortir de la logique du tout carcéral"
+   },
+   {
+    "type": "position",
+    "question": "justice_places_prison",
+    "intitule": "Faut-il augmenter fortement le nombre de places de prison ?",
+    "entite": "candidat_jean_luc_melenchon",
+    "nom": "Jean-Luc Mélenchon",
+    "valeur": -1,
+    "origine": "programme",
+    "date": "2026-11-06",
+    "proposition_anonymisee": "Réduire le recours à l'incarcération et résorber la surpopulation par un mécanisme contraignant de régulation carcérale.",
+    "citation_courte": "Sortir de la logique du tout carcéral"
+   },
+   {
+    "type": "position",
+    "question": "finances_effectifs_fp",
+    "intitule": "Faut-il réduire les effectifs de la fonction publique ?",
+    "entite": "parti_lfi",
+    "nom": "La France insoumise",
+    "valeur": -2,
+    "origine": "programme",
+    "date": "2026-11-06",
+    "proposition_anonymisee": "Lancer des plans pluriannuels de recrutement dans l’éducation, la santé et la justice, et titulariser les contractuels de l’Éducation nationale.",
+    "citation_courte": "Planifier des moyens pour la justice et recruter davantage de fonctionnaires"
+   },
+   {
+    "type": "position",
+    "question": "finances_effectifs_fp",
+    "intitule": "Faut-il réduire les effectifs de la fonction publique ?",
+    "entite": "candidat_jean_luc_melenchon",
+    "nom": "Jean-Luc Mélenchon",
+    "valeur": -2,
+    "origine": "programme",
+    "date": "2026-11-06",
+    "proposition_anonymisee": "Lancer des plans pluriannuels de recrutement dans l’éducation, la santé et la justice, et titulariser les contractuels de l’Éducation nationale.",
+    "citation_courte": "Planifier des moyens pour la justice et recruter davantage de fonctionnaires"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_th35_lfi_plan_automobile",
+   "organisme": "La France insoumise / campagne Mélenchon 2027",
+   "titre": "Les plans d'investissement productif de L'Avenir en commun — Automobile",
+   "url": "https://melenchon2027.fr/programme/plans-investissement/automobile/",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-12-11",
+   "type": "programme",
+   "note": "Page lue le 2026-12-17 (métadonnées : publiée le 10 octobre 2026, modifiée le 11 décembre 2026 ; date retenue : version lue). La page présente les plans d'investissement productif comme « complémentaires de L'Avenir en commun », élaborés « au sein de l'espace programme de la campagne ». Passage lu : « C'est donc la quasi-intégralité de la production des 700 000 voitures thermiques et hybrides fabriquées chaque année qu'il faudra convertir à l'électrique d'ici 2032 […] Cette politique volontariste permettra d'anticiper l'interdiction à la vente des véhicules thermiques neufs prévue pour 2035 par l'Union européenne et de prendre un avantage décisif en amont de cette échéance. » Codage +1 (et non +2) : le texte prend l'échéance 2035 comme cadre et veut la devancer, mais ne dit pas explicitement qu'il faut la maintenir face à la révision en cours."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "energie_thermique_2035",
+    "intitule": "Faut-il maintenir l'objectif européen de fin de vente des voitures neuves émettant du CO₂ en 2035 ?",
+    "entite": "parti_lfi",
+    "nom": "La France insoumise",
+    "valeur": 1,
+    "origine": "programme",
+    "date": "2026-12-11",
+    "proposition_anonymisee": "Convertir à l'électrique, d'ici 2032, la production nationale de voitures thermiques et hybrides, afin de devancer la fin de vente des voitures thermiques neuves prévue en 2035.",
+    "citation_courte": "permettra d’anticiper l’interdiction à la vente des véhicules thermiques neufs prévue pour 2035"
+   },
+   {
+    "type": "position",
+    "question": "energie_thermique_2035",
+    "intitule": "Faut-il maintenir l'objectif européen de fin de vente des voitures neuves émettant du CO₂ en 2035 ?",
+    "entite": "candidat_jean_luc_melenchon",
+    "nom": "Jean-Luc Mélenchon",
+    "valeur": 1,
+    "origine": "programme",
+    "date": "2026-12-11",
+    "proposition_anonymisee": "Convertir à l'électrique, d'ici 2032, la production nationale de voitures thermiques et hybrides, afin de devancer la fin de vente des voitures thermiques neuves prévue en 2035.",
+    "citation_courte": "permettra d’anticiper l’interdiction à la vente des véhicules thermiques neufs prévue pour 2035"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_vsa_aec2027_libertes",
+   "organisme": "La France insoumise / Mélenchon 2027",
+   "titre": "L'Avenir en commun (édition 2027) — Partie 5, chapitre 2 « Libertés publiques et sûreté »",
+   "url": "https://melenchon2027.fr/?p=26660",
+   "date_consultation": "2026-12-17",
+   "type": "programme",
+   "note": "Page lue le 2026-12-17 (pas de date affichée ; sortie du programme : reg_lfi_annonce_avenir_en_commun_2027). Sous « Une police de proximité au service de la sûreté des citoyens » : « Interdire la reconnaissance faciale et les dispositifs de « techno­police » », motivé par la surveillance biométrique généralisée dans l'espace public. La page ne cite ni la vidéosurveillance ni les algorithmes : elle sert de complément, le lien avec l'analyse algorithmique des images étant fait par le groupe lui-même dans pos_vsa_an_amdt_cl457_lfi."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "justice_videosurveillance_algo",
+    "intitule": "Faut-il autoriser de façon permanente l'analyse automatisée par algorithme des images des caméras installées dans l'espace public ?",
+    "entite": "parti_lfi",
+    "nom": "La France insoumise",
+    "valeur": -2,
+    "origine": "declaration",
+    "date": "2026-06-18",
+    "proposition_anonymisee": "Abroger dès maintenant l'autorisation d'analyse automatisée des images, jugée dangereuse pour les libertés.",
+    "citation_courte": "Le déploiement de la vidéosurveillance algorithmique est inquiétant."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "reg_prog_melenchon_2027",
+   "organisme": "La France insoumise / campagne Mélenchon 2027",
+   "titre": "L'Avenir en commun — le programme de la Nouvelle France (table des matières)",
+   "url": "https://melenchon2027.fr/programme/livre",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-11-06",
+   "type": "programme",
+   "note": "Programme complet de LFI et de son candidat (5e édition). Date de sortie lue sur reg_lfi_annonce_avenir_en_commun_2027."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "energie_eolien_terrestre",
+    "intitule": "Faut-il poursuivre le développement de l'éolien terrestre ?",
+    "entite": "parti_lfi",
+    "nom": "La France insoumise",
+    "valeur": 2,
+    "origine": "declaration",
+    "date": "2026-11-26",
+    "proposition_anonymisee": "Déployer massivement l'éolien, terrestre comme en mer, et le solaire, dans le cadre d'un passage à 100 % d'énergies renouvelables.",
+    "citation_courte": "exige évidemment le déploiement massif du solaire et de l’éolien, terrestre comme maritime"
+   },
+   {
+    "type": "position",
+    "question": "energie_eolien_terrestre",
+    "intitule": "Faut-il poursuivre le développement de l'éolien terrestre ?",
+    "entite": "candidat_jean_luc_melenchon",
+    "nom": "Jean-Luc Mélenchon",
+    "valeur": 2,
+    "origine": "declaration",
+    "date": "2026-11-26",
+    "proposition_anonymisee": "Déployer massivement l'éolien, terrestre comme en mer, et le solaire, dans le cadre d'un passage à 100 % d'énergies renouvelables.",
+    "citation_courte": "exige évidemment le déploiement massif du solaire et de l’éolien, terrestre comme maritime"
+   },
+   {
+    "type": "position",
+    "question": "energie_marche_europeen",
+    "intitule": "Faut-il que la France fixe ses prix de l'électricité en dehors du marché européen ?",
+    "entite": "parti_lfi",
+    "nom": "La France insoumise",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-11-06",
+    "proposition_anonymisee": "Sortir de façon coordonnée du marché européen de l'énergie et rétablir des tarifs réglementés calculés sur les coûts de production.",
+    "citation_courte": "La sortie coordonnée du marché européen de l’énergie"
+   },
+   {
+    "type": "position",
+    "question": "energie_marche_europeen",
+    "intitule": "Faut-il que la France fixe ses prix de l'électricité en dehors du marché européen ?",
+    "entite": "candidat_jean_luc_melenchon",
+    "nom": "Jean-Luc Mélenchon",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-11-06",
+    "proposition_anonymisee": "Sortir de façon coordonnée du marché européen de l'énergie et rétablir des tarifs réglementés calculés sur les coûts de production.",
+    "citation_courte": "La sortie coordonnée du marché européen de l’énergie"
+   },
+   {
+    "type": "position",
+    "question": "justice_cannabis",
+    "intitule": "Faut-il légaliser la vente de cannabis à usage récréatif aux adultes, sous contrôle de l'État ?",
+    "entite": "candidat_jean_luc_melenchon",
+    "nom": "Jean-Luc Mélenchon",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-11-06",
+    "proposition_anonymisee": "Légaliser la production, la vente et la consommation de cannabis récréatif dans le cadre d'un monopole public, les taxes perçues finançant la prévention des addictions.",
+    "citation_courte": "Légaliser et encadrer par un monopole d’État la consommation, la production et la vente"
+   },
+   {
+    "type": "position",
+    "question": "energie_thermique_2035",
+    "intitule": "Faut-il maintenir l'objectif européen de fin de vente des voitures neuves émettant du CO₂ en 2035 ?",
+    "entite": "parti_lfi",
+    "nom": "La France insoumise",
+    "valeur": 1,
+    "origine": "programme",
+    "date": "2026-12-11",
+    "proposition_anonymisee": "Convertir à l'électrique, d'ici 2032, la production nationale de voitures thermiques et hybrides, afin de devancer la fin de vente des voitures thermiques neuves prévue en 2035.",
+    "citation_courte": "permettra d’anticiper l’interdiction à la vente des véhicules thermiques neufs prévue pour 2035"
+   },
+   {
+    "type": "position",
+    "question": "energie_thermique_2035",
+    "intitule": "Faut-il maintenir l'objectif européen de fin de vente des voitures neuves émettant du CO₂ en 2035 ?",
+    "entite": "candidat_jean_luc_melenchon",
+    "nom": "Jean-Luc Mélenchon",
+    "valeur": 1,
+    "origine": "programme",
+    "date": "2026-12-11",
+    "proposition_anonymisee": "Convertir à l'électrique, d'ici 2032, la production nationale de voitures thermiques et hybrides, afin de devancer la fin de vente des voitures thermiques neuves prévue en 2035.",
+    "citation_courte": "permettra d’anticiper l’interdiction à la vente des véhicules thermiques neufs prévue pour 2035"
+   },
+   {
+    "type": "position",
+    "question": "finances_impots_production",
+    "intitule": "Faut-il poursuivre la baisse des impôts de production pesant sur les entreprises ?",
+    "entite": "candidat_jean_luc_melenchon",
+    "nom": "Jean-Luc Mélenchon",
+    "valeur": -1,
+    "origine": "programme",
+    "date": "2026-11-06",
+    "proposition_anonymisee": "Remplacer la CVAE par un nouvel impôt sur les entreprises, progressif selon le chiffre d'affaires et l'empreinte écologique.",
+    "citation_courte": "remplaçant la cotisation sur la valeur ajoutée des entreprises (CVAE) par un nouvel impôt"
+   },
+   {
+    "type": "position",
+    "question": "energie_nouveaux_reacteurs",
+    "intitule": "Faut-il construire de nouveaux réacteurs nucléaires ?",
+    "entite": "parti_lfi",
+    "nom": "La France insoumise",
+    "valeur": -2,
+    "origine": "programme",
+    "date": "2026-11-06",
+    "proposition_anonymisee": "Arrêter le programme de nouveaux réacteurs et fermer progressivement les centrales existantes, sans les prolonger au-delà de 60 ans.",
+    "citation_courte": "arrêter le programme de nouveau nucléaire (EPR2)"
+   },
+   {
+    "type": "position",
+    "question": "energie_nouveaux_reacteurs",
+    "intitule": "Faut-il construire de nouveaux réacteurs nucléaires ?",
+    "entite": "candidat_jean_luc_melenchon",
+    "nom": "Jean-Luc Mélenchon",
+    "valeur": -2,
+    "origine": "programme",
+    "date": "2026-11-06",
+    "proposition_anonymisee": "Arrêter le programme de nouveaux réacteurs et fermer progressivement les centrales existantes, sans les prolonger au-delà de 60 ans.",
+    "citation_courte": "arrêter le programme de nouveau nucléaire (EPR2)"
+   },
+   {
+    "type": "position",
+    "question": "finances_effectifs_fp",
+    "intitule": "Faut-il réduire les effectifs de la fonction publique ?",
+    "entite": "parti_lfi",
+    "nom": "La France insoumise",
+    "valeur": -2,
+    "origine": "programme",
+    "date": "2026-11-06",
+    "proposition_anonymisee": "Lancer des plans pluriannuels de recrutement dans l’éducation, la santé et la justice, et titulariser les contractuels de l’Éducation nationale.",
+    "citation_courte": "Planifier des moyens pour la justice et recruter davantage de fonctionnaires"
+   },
+   {
+    "type": "position",
+    "question": "finances_effectifs_fp",
+    "intitule": "Faut-il réduire les effectifs de la fonction publique ?",
+    "entite": "candidat_jean_luc_melenchon",
+    "nom": "Jean-Luc Mélenchon",
+    "valeur": -2,
+    "origine": "programme",
+    "date": "2026-11-06",
+    "proposition_anonymisee": "Lancer des plans pluriannuels de recrutement dans l’éducation, la santé et la justice, et titulariser les contractuels de l’Éducation nationale.",
+    "citation_courte": "Planifier des moyens pour la justice et recruter davantage de fonctionnaires"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_fdp_equinoxe_contre_budget_2027",
+   "organisme": "Parti Équinoxe",
+   "titre": "Notre contre-budget 2027",
+   "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-11-22",
+   "type": "programme",
+   "note": "Page de présentation du contre-budget (PDF : https://parti-equinoxe.fr/wp-content/uploads/2026/11/Parti-Equinoxe-Contre-budget-2027.pdf, daté « Novembre 2026 », créé le 22 novembre 2026). Chiffres clés lus : « −46 Mds d’euros de dépenses », « +59 Mds d’euros de recettes », « +25 Mds pour notre avenir », « +7 Mds pour le pouvoir d’achat » ; « Nous réduisons la dépense sans coups de rabot aveugles » ; « Dépenser mieux, pas seulement moins ». Codage +1 : baisse de dépense explicite mais partielle (réinvestissement de 32 Md€), contre-budget limité à 2027."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "finances_depense_publique",
+    "intitule": "Faut-il baisser le niveau global de la dépense publique (en part du PIB) ?",
+    "entite": "candidat_antoine_mikolajczak",
+    "nom": "Antoine Mikolajczak",
+    "valeur": 1,
+    "origine": "programme",
+    "date": "2026-11-22",
+    "proposition_anonymisee": "Réduire la dépense de 46 milliards d’euros en 2027, surtout en renonçant à des revalorisations, tout en réinvestissant ou rendant 32 milliards.",
+    "citation_courte": "Nous réduisons la dépense sans coups de rabot aveugles"
+   },
+   {
+    "type": "position",
+    "question": "finances_impot_hauts_patrimoines",
+    "intitule": "Faut-il instaurer un impôt minimum sur les plus grands patrimoines ?",
+    "entite": "candidat_antoine_mikolajczak",
+    "nom": "Antoine Mikolajczak",
+    "valeur": 1,
+    "origine": "programme",
+    "date": "2026-11-22",
+    "proposition_anonymisee": "Rétablir un impôt sur la fortune hors biens professionnels et ajouter une contribution de 0,3 % sur le patrimoine professionnel des très grandes fortunes.",
+    "citation_courte": "Une contribution de 0,3% s’applique en plus au patrimoine professionnel des très grandes fortunes"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "reg_prog_mikolajczak_2027",
+   "organisme": "Parti Équinoxe",
+   "titre": "Parti Équinoxe — Programme 2027 (« Renouer avec notre avenir »)",
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "date_consultation": "2026-12-17",
+   "type": "programme",
+   "note": "Douze mesures phares et un programme synthétique « L'essentiel » (PDF) ; programme complet annoncé pour les prochains mois."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "energie_taxe_carbone",
+    "intitule": "Faut-il reprendre la hausse progressive de la taxe carbone (composante carbone des taxes sur les carburants et combustibles fossiles) ?",
+    "entite": "candidat_antoine_mikolajczak",
+    "nom": "Antoine Mikolajczak",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-12-13",
+    "proposition_anonymisee": "Relever progressivement le prix du carbone sur les énergies fossiles jusqu'à au moins 100 € par tonne de CO₂ en 2030, en reversant 80 % des recettes aux ménages.",
+    "citation_courte": "en visant a minima 100€/tCO2e à horizon 2030"
+   },
+   {
+    "type": "position",
+    "question": "finances_impot_hauts_patrimoines",
+    "intitule": "Faut-il instaurer un impôt minimum sur les plus grands patrimoines ?",
+    "entite": "candidat_antoine_mikolajczak",
+    "nom": "Antoine Mikolajczak",
+    "valeur": 1,
+    "origine": "programme",
+    "date": "2026-11-22",
+    "proposition_anonymisee": "Rétablir un impôt sur la fortune hors biens professionnels et ajouter une contribution de 0,3 % sur le patrimoine professionnel des très grandes fortunes.",
+    "citation_courte": "Une contribution de 0,3% s’applique en plus au patrimoine professionnel des très grandes fortunes"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "reg_renaissance_le_parti",
+   "organisme": "Renaissance",
+   "titre": "Qui sommes-nous ? — Renaissance, parti politique français",
+   "url": "https://parti-renaissance.fr/le-parti",
+   "date_consultation": "2026-12-17",
+   "type": "declaration",
+   "note": "Page institutionnelle du parti. Elle cite parmi les membres de droit « Gabriel Attal, Ancien Premier ministre et Président du groupe Ensemble pour la République à l'Assemblée nationale » (lien parti / groupe)."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "justice_peines_planchers",
+    "intitule": "Faut-il instaurer des peines minimales de prison pour certains délits, que le juge ne pourrait écarter que par une décision spécialement motivée ?",
+    "entite": "parti_renaissance",
+    "nom": "Renaissance",
+    "valeur": -1,
+    "origine": "declaration",
+    "date": "2026-11-18",
+    "proposition_anonymisee": "S'opposer au rétablissement des peines minimales, jugées inefficaces, et privilégier des peines courtes réellement exécutées et individualisées.",
+    "citation_courte": "Considérant que la rigidité ne fait pas l’autorité, nous ne la soutiendrons pas."
+   },
+   {
+    "type": "position",
+    "question": "energie_eolien_terrestre",
+    "intitule": "Faut-il poursuivre le développement de l'éolien terrestre ?",
+    "entite": "parti_renaissance",
+    "nom": "Renaissance",
+    "valeur": 1,
+    "origine": "programme",
+    "date": "2026-12-12",
+    "proposition_anonymisee": "Accélérer l'éolien, comme l'hydraulique, le solaire, les gaz renouvelables et la géoénergie, en parallèle d'une relance du nucléaire.",
+    "citation_courte": "L'hydraulique, le solaire, l'éolien, les gaz renouvelables et la géoénergie doivent accélérer aussi."
+   },
+   {
+    "type": "position",
+    "question": "energie_marche_europeen",
+    "intitule": "Faut-il que la France fixe ses prix de l'électricité en dehors du marché européen ?",
+    "entite": "parti_renaissance",
+    "nom": "Renaissance",
+    "valeur": -1,
+    "origine": "declaration",
+    "date": "2024-06-20",
+    "proposition_anonymisee": "S'appuyer sur la réforme du marché européen de l'électricité pour obtenir des prix inférieurs à ceux des pays voisins.",
+    "citation_courte": "Grâce à la réforme du marché européen de l’électricité que nous avons obtenue"
+   },
+   {
+    "type": "position",
+    "question": "finances_impots_production",
+    "intitule": "Faut-il poursuivre la baisse des impôts de production pesant sur les entreprises ?",
+    "entite": "parti_renaissance",
+    "nom": "Renaissance",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-08-27",
+    "proposition_anonymisee": "Mener à son terme la suppression de la CVAE et poursuivre la baisse des impôts de production.",
+    "citation_courte": "Il veut mener enfin à terme la suppression de la CVAE"
+   },
+   {
+    "type": "position",
+    "question": "finances_deficit_3pct",
+    "intitule": "Faut-il ramener le déficit public sous 3 % du PIB d'ici la fin du prochain quinquennat ?",
+    "entite": "parti_renaissance",
+    "nom": "Renaissance",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-11-23",
+    "proposition_anonymisee": "Ramener le déficit public sous 3 % du PIB avant 2032, comme première étape vers l'équilibre des comptes.",
+    "citation_courte": "Ramener le déficit public sous la barre des 3 % du PIB avant 2032"
+   },
+   {
+    "type": "position",
+    "question": "justice_places_prison",
+    "intitule": "Faut-il augmenter fortement le nombre de places de prison ?",
+    "entite": "parti_renaissance",
+    "nom": "Renaissance",
+    "valeur": 1,
+    "origine": "programme",
+    "date": "2026-12-12",
+    "proposition_anonymisee": "Construire de nouvelles prisons grâce à une loi d'urgence qui raccourcit les délais et allège les procédures.",
+    "citation_courte": "Construire prisons et centres de rétention par une loi d'urgence"
+   },
+   {
+    "type": "position",
+    "question": "justice_mineurs",
+    "intitule": "Faut-il réduire l'atténuation de peine liée à la minorité pour les 16-18 ans auteurs des faits les plus graves ?",
+    "entite": "parti_renaissance",
+    "nom": "Renaissance",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-06-10",
+    "proposition_anonymisee": "Mettre fin au caractère automatique de l'atténuation de peine liée à la minorité.",
+    "citation_courte": "Mettre fin au caractère automatique de l'excuse de minorité"
+   },
+   {
+    "type": "position",
+    "question": "finances_depense_publique",
+    "intitule": "Faut-il baisser le niveau global de la dépense publique (en part du PIB) ?",
+    "entite": "parti_renaissance",
+    "nom": "Renaissance",
+    "valeur": 1,
+    "origine": "programme",
+    "date": "2026-12-12",
+    "proposition_anonymisee": "Réaliser 150 milliards d’euros d’économies, aux deux tiers sur les dépenses sociales, sans hausse d’impôts, pour un déficit sous 3 % avant 2032.",
+    "citation_courte": "Le refroidissement de la dépense publique doit commencer dès le début du quinquennat"
+   },
+   {
+    "type": "position",
+    "question": "energie_taxe_carbone",
+    "intitule": "Faut-il reprendre la hausse progressive de la taxe carbone (composante carbone des taxes sur les carburants et combustibles fossiles) ?",
+    "entite": "parti_renaissance",
+    "nom": "Renaissance",
+    "valeur": -1,
+    "origine": "programme",
+    "date": "2026-11-23",
+    "proposition_anonymisee": "Ne relever aucun impôt pendant le quinquennat : le redressement des comptes passe par les économies.",
+    "citation_courte": "Aucun impôt n'augmente pendant cinq ans."
+   },
+   {
+    "type": "position",
+    "question": "finances_effectifs_fp",
+    "intitule": "Faut-il réduire les effectifs de la fonction publique ?",
+    "entite": "parti_renaissance",
+    "nom": "Renaissance",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-07-03",
+    "proposition_anonymisee": "Supprimer 100 000 postes dans l’État et les collectivités sur le quinquennat, par départs volontaires et non-remplacement de départs en retraite, sans licenciement, en épargnant l’éducation, les armées, la justice et l’intérieur.",
+    "citation_courte": "Supprimer cent mille postes dans l'État et les collectivités"
+   },
+   {
+    "type": "position",
+    "question": "justice_videosurveillance_algo",
+    "intitule": "Faut-il autoriser de façon permanente l'analyse automatisée par algorithme des images des caméras installées dans l'espace public ?",
+    "entite": "parti_renaissance",
+    "nom": "Renaissance",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-12-12",
+    "proposition_anonymisee": "Rendre permanente l'analyse automatisée des images de vidéoprotection, avec des règles claires pour protéger les libertés.",
+    "citation_courte": "Pérenniser la vidéoprotection algorithmique"
+   },
+   {
+    "type": "position",
+    "question": "finances_impot_hauts_patrimoines",
+    "intitule": "Faut-il instaurer un impôt minimum sur les plus grands patrimoines ?",
+    "entite": "parti_renaissance",
+    "nom": "Renaissance",
+    "valeur": -1,
+    "origine": "programme",
+    "date": "2026-12-12",
+    "proposition_anonymisee": "S'engager à n'augmenter aucun impôt pendant le quinquennat et à financer le redressement par des économies.",
+    "citation_courte": "Aucun impôt n'augmente pendant cinq ans."
+   },
+   {
+    "type": "statut_candidature",
+    "entite": "parti_renaissance",
+    "nom": "Renaissance",
+    "statut": "sans_objet"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_ihp_ps_priorites_budget_2027",
+   "organisme": "Parti socialiste",
+   "titre": "Les 7 priorités des Socialistes pour le budget 2027",
+   "url": "https://parti-socialiste.fr/vie-parlementaire/les-7-priorites-des-socialistes-pour-le-budget-2027/",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-09-24",
+   "type": "declaration",
+   "note": "Texte publié sur le site du parti (rubrique « Vie parlementaire », 24 septembre 2026). Passage utilisé : financer les priorités « en rétablissant les recettes perdues et de la justice fiscale : taxe Zucman, taxation des héritages très élevés, taxe sur les géants du numérique […] ». La page ne détaille pas le taux ni le seuil."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "finances_impot_hauts_patrimoines",
+    "intitule": "Faut-il instaurer un impôt minimum sur les plus grands patrimoines ?",
+    "entite": "parti_ps",
+    "nom": "Parti socialiste",
+    "valeur": 2,
+    "origine": "declaration",
+    "date": "2026-09-24",
+    "proposition_anonymisee": "Faire de l'impôt minimum sur les très grandes fortunes l'une des priorités de recettes du budget.",
+    "citation_courte": "taxe Zucman, taxation des héritages très élevés, taxe sur les géants du numérique"
+   }
+  ]
+ }
+]

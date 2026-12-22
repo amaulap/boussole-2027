@@ -60,8 +60,7 @@
       "proposition_anonymisee": "Supprimer la plupart des agences de l’État et simplifier l’organisation territoriale, ce qui réduirait le nombre d’agents publics, une partie des départs en retraite n’étant pas remplacée.",
       "citation_courte": "une diminution du nombre d’agents publics nécessaires",
       "source_ids": [
-        "pos_effp_lepen_contre_budget_2026",
-        "pos_effp_presse_publicsenat_contre_budget_rn"
+        "pos_effp_lepen_contre_budget_2026"
       ],
       "date": "2026-10-06",
       "statut": "verifie"
@@ -74,8 +73,7 @@
       "proposition_anonymisee": "Supprimer 100 000 postes dans l’État et les collectivités sur le quinquennat, par départs volontaires et non-remplacement de départs en retraite, sans licenciement, en épargnant l’éducation, les armées, la justice et l’intérieur.",
       "citation_courte": "Supprimer cent mille postes dans l'État et les collectivités",
       "source_ids": [
-        "pos_effp_attal_cent_mille_postes",
-        "reg_renaissance_le_parti"
+        "pos_effp_attal_cent_mille_postes"
       ],
       "date": "2026-07-03",
       "statut": "verifie"
@@ -87,7 +85,6 @@
       "proposition_anonymisee": "Lancer des plans pluriannuels de recrutement dans l’éducation, la santé et la justice, et titulariser les contractuels de l’Éducation nationale.",
       "citation_courte": "Planifier des moyens pour la justice et recruter davantage de fonctionnaires",
       "source_ids": [
-        "reg_prog_melenchon_2027",
         "pos_effp_lfi_aec_education",
         "pos_effp_lfi_aec_sante",
         "pos_prison_melenchon_aec_ch2",
@@ -117,10 +114,7 @@
       "proposition_anonymisee": "Ne pas remplacer 400 000 départs en retraite d’agents publics sur le quinquennat, sans licenciement, et supprimer ou réintégrer dans les ministères les agences et opérateurs de l’État.",
       "citation_courte": "400 000 départs en retraite non remplacés sur le quinquennat sans licenciement",
       "source_ids": [
-        "pos_effp_retailleau_mesure_117",
-        "pos_fdp_lr_retailleau_interview_aout_2026",
-        "pos_def3_presse_lcp_designation_lr",
-        "pos_effp_lr_retailleau_2025"
+        "pos_effp_retailleau_mesure_117"
       ],
       "date": "2026-11-12",
       "statut": "verifie"
@@ -152,8 +146,7 @@
       "proposition_anonymisee": "Réduire de 250 000 le nombre de postes de fonctionnaires sur le quinquennat, en ne remplaçant pas un départ en retraite sur trois dans les fonctions de bureau, avec l’appui de l’intelligence artificielle.",
       "citation_courte": "Réduire de 250 000 le nombre de postes de fonctionnaires sur le quinquennat",
       "source_ids": [
-        "pos_def3_philippe_comptes_publics",
-        "pos_fdp_horizons_organisation"
+        "pos_def3_philippe_comptes_publics"
       ],
       "date": "2026-11-18",
       "statut": "verifie"
@@ -198,8 +191,7 @@
       "proposition_anonymisee": "Supprimer la plupart des agences de l’État et simplifier l’organisation territoriale, ce qui réduirait le nombre d’agents publics, une partie des départs en retraite n’étant pas remplacée.",
       "citation_courte": "une diminution du nombre d’agents publics nécessaires",
       "source_ids": [
-        "pos_effp_lepen_contre_budget_2026",
-        "pos_effp_presse_publicsenat_contre_budget_rn"
+        "pos_effp_lepen_contre_budget_2026"
       ],
       "date": "2026-10-06",
       "statut": "verifie"
@@ -211,7 +203,6 @@
       "proposition_anonymisee": "Lancer des plans pluriannuels de recrutement dans l’éducation, la santé et la justice, et titulariser les contractuels de l’Éducation nationale.",
       "citation_courte": "Planifier des moyens pour la justice et recruter davantage de fonctionnaires",
       "source_ids": [
-        "reg_prog_melenchon_2027",
         "pos_effp_lfi_aec_education",
         "pos_effp_lfi_aec_sante",
         "pos_prison_melenchon_aec_ch2",
@@ -285,7 +276,7 @@
       "candidat_id": "candidat_nathalie_arthaud",
       "valeur": -2,
       "origine": "programme",
-      "proposition_anonymisee": "Refuser les suppressions d’emplois de l’État et des collectivités et créer tout de suite des centaines de milliers d’emplois dans les hôpitaux, l’éducation et les transports publics.",
+      "proposition_anonymisee": "Créer tout de suite des centaines de milliers d’emplois publics dans les hôpitaux, les Ehpad, l’éducation et les transports publics.",
       "citation_courte": "on arriverait à des centaines de milliers d’emplois à créer tout de suite",
       "source_ids": [
         "reg_prog_arthaud_2027"

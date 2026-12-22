@@ -1,0 +1,1050 @@
+[
+ {
+  "source": {
+   "id": "pos_effp_lepen_contre_budget_2026",
+   "organisme": "Marine Le Pen et le Rassemblement national, conférence de presse du 6 octobre 2026 (propos cités par Acteurs publics)",
+   "titre": "La réforme de l'État et des collectivités au cœur des économies programmées par le RN",
+   "url": "https://acteurspublics.fr/articles/la-reforme-de-letat-et-des-collectivites-au-coeur-des-economies-programmees-par-le-rn/",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-10-06",
+   "type": "declaration",
+   "note": "Déclaration publique datée, localisée par un article de presse qui la cite mot pour mot (GUIDE_CODAGE §1.3) ; le document original du contre-budget n'a pas été trouvé en ligne (voir docs/a_telecharger/positions_finances_effectifs_fp.md). Propos de Marine Le Pen lors de la présentation du contre-budget du Rassemblement national, avec Jordan Bardella, président du RN : « L'ensemble de ces politiques de rationalisation aura pour conséquence une diminution du nombre d'agents publics nécessaires. Si certains seront réaffectés pour augmenter le service aux usagers, d'autres ne seront pas remplacés lors de leur départ en retraite. » L'article mentionne aussi un « ajustement des effectifs » des collectivités chiffré par le RN à 3,75 milliards d'euros d'ici 2031. Le plan publié sur le site de la candidate (reg_prog_lepen_2027_budget) annonce la suppression de « la plus grande partie des agences » sans parler d'effectifs."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "finances_effectifs_fp",
+    "intitule": "Faut-il réduire les effectifs de la fonction publique ?",
+    "entite": "parti_rn",
+    "nom": "Rassemblement national",
+    "valeur": 1,
+    "origine": "declaration",
+    "date": "2026-10-06",
+    "proposition_anonymisee": "Supprimer la plupart des agences de l’État et simplifier l’organisation territoriale, ce qui réduirait le nombre d’agents publics, une partie des départs en retraite n’étant pas remplacée.",
+    "citation_courte": "une diminution du nombre d’agents publics nécessaires"
+   },
+   {
+    "type": "position",
+    "question": "finances_effectifs_fp",
+    "intitule": "Faut-il réduire les effectifs de la fonction publique ?",
+    "entite": "candidat_marine_le_pen",
+    "nom": "Marine Le Pen",
+    "valeur": 1,
+    "origine": "declaration",
+    "date": "2026-10-06",
+    "proposition_anonymisee": "Supprimer la plupart des agences de l’État et simplifier l’organisation territoriale, ce qui réduirait le nombre d’agents publics, une partie des départs en retraite n’étant pas remplacée.",
+    "citation_courte": "une diminution du nombre d’agents publics nécessaires"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_effp_presse_ap_nfp",
+   "organisme": "Acteurs publics",
+   "titre": "Hausse de 10 % du point d'indice et recrutement de fonctionnaires au programme du Nouveau Front populaire",
+   "url": "https://acteurspublics.fr/articles/hausse-de-10-du-point-dindice-et-recrutement-de-fonctionnaires-au-programme-du-nouveau-front-populaire/",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2024-06-14",
+   "type": "presse",
+   "note": "Sert à dater le programme : « Dans son programme présenté ce vendredi 14 juin, l'alliance de la gauche pour les élections législatives […] promet notamment une hausse de 10 % du point d'indice ou encore des recrutements massifs pour “reconstruire” les services publics » (article publié le 14 juin 2024)."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "finances_effectifs_fp",
+    "intitule": "Faut-il réduire les effectifs de la fonction publique ?",
+    "entite": "parti_ps",
+    "nom": "Parti socialiste",
+    "valeur": -2,
+    "origine": "declaration",
+    "date": "2024-06-14",
+    "proposition_anonymisee": "Recréer les postes de fonctionnaires jugés manquants à l’hôpital, à l’école, dans la justice et dans les services et agences de l’État.",
+    "citation_courte": "Lancer le rattrapage des postes manquants de fonctionnaires"
+   },
+   {
+    "type": "position",
+    "question": "finances_effectifs_fp",
+    "intitule": "Faut-il réduire les effectifs de la fonction publique ?",
+    "entite": "parti_ecologistes",
+    "nom": "Les Écologistes",
+    "valeur": -2,
+    "origine": "declaration",
+    "date": "2024-06-14",
+    "proposition_anonymisee": "Recréer les postes de fonctionnaires jugés manquants à l’hôpital, à l’école, dans la justice et dans les services et agences de l’État.",
+    "citation_courte": "Lancer le rattrapage des postes manquants de fonctionnaires"
+   },
+   {
+    "type": "position",
+    "question": "finances_effectifs_fp",
+    "intitule": "Faut-il réduire les effectifs de la fonction publique ?",
+    "entite": "parti_pcf",
+    "nom": "Parti communiste français",
+    "valeur": -2,
+    "origine": "declaration",
+    "date": "2024-06-14",
+    "proposition_anonymisee": "Recréer les postes de fonctionnaires jugés manquants à l’hôpital, à l’école, dans la justice et dans les services et agences de l’État.",
+    "citation_courte": "Lancer le rattrapage des postes manquants de fonctionnaires"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "ene_ineris_decret_ppe3",
+   "organisme": "INERIS (base AIDA, reproduction du Journal officiel)",
+   "titre": "Décret n° 2026-76 du 12 février 2026 relatif à la programmation pluriannuelle de l'énergie",
+   "url": "https://aida.ineris.fr/reglementation/decret-ndeg-2026-76-120226-relatif-a-programmation-pluriannuelle-lenergie",
+   "date_publication": "2026-02-13",
+   "type": "texte_juridique",
+   "note": "Art. 2 : jusqu'au 31/12/2028, rythmes de soutien public à l'éolien terrestre et au photovoltaïque plafonnés au niveau du décret n° 2020-456 ; révision simplifiée possible en 2027. Art. 3 : renouvellement des parcs éoliens terrestres existants privilégié. L'annexe chiffrée (sur Légifrance, inaccessible) n'a pas été lue.",
+   "date_consultation": "2026-12-17"
+  },
+  "elements": [
+   {
+    "type": "indicateur",
+    "id": "energie_eolien_terrestre_puissance",
+    "titre": "Puissance éolienne terrestre raccordée (fin de période)",
+    "unite": "GW",
+    "serie": [
+     {
+      "periode": "2022",
+      "valeur": 20.4
+     },
+     {
+      "periode": "2023",
+      "valeur": 22.0
+     },
+     {
+      "periode": "2024",
+      "valeur": 23.5
+     },
+     {
+      "periode": "2025",
+      "valeur": 24.1
+     },
+     {
+      "periode": "30/06/2026",
+      "valeur": 24.4
+     }
+    ],
+    "nature": "fait",
+    "note_methodo": "Puissance du parc éolien terrestre au 31 décembre de chaque année (au 30 juin pour 2026), telle que publiée dans le tableau de bord trimestriel du SDES de la période (première publication, non révisée ensuite ici). Les chiffres de RTE (France métropolitaine, 23,9 GW fin 2025) diffèrent légèrement par le périmètre et la date d'arrêté. Objectif : le ministre chargé de l'énergie a indiqué au Sénat le 23/02/2026 viser 40 GW en 2035 (« Sur les 40 gigawatts visés en 2035, 24 sont déjà installés »). Le décret PPE du 12/02/2026 (art. 2 et 3) plafonne jusqu'à fin 2028 le rythme de soutien public à l'éolien terrestre et privilégie le renouvellement des parcs existants."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "l1taxeb_kazib_programme_2022",
+   "organisme": "Campagne Anasse Kazib (Révolution permanente)",
+   "titre": "Anasse Kazib 2022 : un programme révolutionnaire (programme pour la présidentielle 2022, PDF)",
+   "url": "https://anasse2027.fr/programme/programme-2022.pdf",
+   "date_consultation": "2026-12-22",
+   "date_publication": "2021-11-18",
+   "type": "declaration",
+   "note": "Programme de la campagne présidentielle 2022, mis en lien depuis https://anasse2027.fr/programme (« Télécharger le PDF ») ; la page 2027 indique que le programme 2027 est « en cours d'élaboration ». Typé « déclaration » (GUIDE_CODAGE §1.4 : programme d'une élection précédente). Date : métadonnées du PDF (création le 18 novembre 2021), aucune date imprimée lue. Passage lu (chapitre écologie) : « Le « capitalisme vert », prétexte pour ne rien faire ou pour faire des cadeaux aux patrons et s'en prendre aux travailleurs à coups de taxes carbones et de licenciements verts, est une contradiction dans les termes. » Le programme 2027 provisoire et le dépliant 2027 (https://anasse2027.fr/programme/depliant-anasse-2027.pdf), lus le 2026-12-22, ne parlent ni de taxe carbone ni de taxes sur les carburants."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "energie_taxe_carbone",
+    "intitule": "Faut-il reprendre la hausse progressive de la taxe carbone (composante carbone des taxes sur les carburants et combustibles fossiles) ?",
+    "entite": "candidat_anasse_kazib",
+    "nom": "Anasse Kazib",
+    "valeur": -1,
+    "origine": "declaration",
+    "date": "2021-11-18",
+    "proposition_anonymisee": "Rejeter les taxes carbone, présentées comme un moyen de faire payer la transition aux travailleurs.",
+    "citation_courte": "s’en prendre aux travailleurs à coups de taxes carbones et de licenciements verts"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "reg_prog_kazib_2027",
+   "organisme": "Campagne Anasse Kazib 2027 (Révolution permanente)",
+   "titre": "Programme d'Anasse Kazib pour la présidentielle 2027",
+   "url": "https://anasse2027.fr/programme",
+   "date_consultation": "2026-12-17",
+   "type": "programme",
+   "note": "La page indique « Le programme 2027 est en cours d'élaboration » et publie les premières mesures (6 axes) et un dépliant de campagne."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "finances_depense_publique",
+    "intitule": "Faut-il baisser le niveau global de la dépense publique (en part du PIB) ?",
+    "entite": "candidat_anasse_kazib",
+    "nom": "Anasse Kazib",
+    "valeur": -2,
+    "origine": "programme",
+    "date": "2026-12-17",
+    "proposition_anonymisee": "Refuser l’austérité et investir massivement dans les services publics, avec la revalorisation de toutes les allocations.",
+    "citation_courte": "Investissements massifs dans les services publics"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_th35_reconquete_europeennes_2024",
+   "organisme": "Reconquête",
+   "titre": "Notre projet pour l'Europe des nations et de la civilisation — les 92 propositions de Reconquête ! (élections européennes du 9 juin 2024, PDF)",
+   "url": "https://assets.ericzemmour.fr/document/Programme%20Reconqu%C3%AAte%20Europ%C3%A9ennes%202024.pdf",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2024-05-14",
+   "type": "declaration",
+   "note": "Lu le 2026-12-17 ; PDF de 18 pages hébergé sur le site du candidat, date de création 14 mai 2024 ; la couverture porte « liste soutenue par ÉRIC ZEMMOUR » (tête de liste : Marion Maréchal, qui a depuis quitté le parti). Programme d'une élection précédente du parti présidé par le candidat, utilisé comme déclaration datée. Rubrique sur les normes : « Abroger toutes les directives et règlements du Pacte vert » ; « Supprimer l'interdiction de la vente de véhicules thermiques à l'horizon 2035 ». Codage -2 : proposition inverse, explicite. Les « priorités » 2027 du candidat (reg_prog_zemmour_2027) ne traitent pas le sujet."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "energie_thermique_2035",
+    "intitule": "Faut-il maintenir l'objectif européen de fin de vente des voitures neuves émettant du CO₂ en 2035 ?",
+    "entite": "candidat_eric_zemmour",
+    "nom": "Éric Zemmour",
+    "valeur": -2,
+    "origine": "declaration",
+    "date": "2024-05-14",
+    "proposition_anonymisee": "Supprimer l'interdiction européenne de vente des voitures neuves à moteur thermique à partir de 2035.",
+    "citation_courte": "Supprimer l’interdiction de la vente de véhicules thermiques à l’horizon 2035"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "l1taxeb_pcf_tract_carburant",
+   "organisme": "Parti communiste français (campagne Fabien Roussel)",
+   "titre": "Tract « Le prix des carburants explose » — « Avec Fabien Roussel, nous exigeons »",
+   "url": "https://assets.nationbuilder.com/pcf/pages/44150/attachments/original/1789976419/tract_carburant.pdf",
+   "date_consultation": "2026-12-22",
+   "date_publication": "2026-09-17",
+   "type": "declaration",
+   "note": "Tract PDF de 2 pages lu le 2026-12-22 ; date tirée des métadonnées du PDF (création le 17 septembre 2026), aucune date imprimée. Texte : « Avec Fabien Roussel, nous exigeons : • Le blocage du prix des carburants à 1,60 euro le litre. • La baisse des taxes prélevées par l'Etat sur les carburants. • La nationalisation de Total […] ». Complète la proposition de programme pos_eme_roussel_prix_energie (« baisser la TVA sur l'énergie »)."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "energie_taxe_carbone",
+    "intitule": "Faut-il reprendre la hausse progressive de la taxe carbone (composante carbone des taxes sur les carburants et combustibles fossiles) ?",
+    "entite": "parti_pcf",
+    "nom": "Parti communiste français",
+    "valeur": -1,
+    "origine": "declaration",
+    "date": "2026-09-30",
+    "proposition_anonymisee": "Bloquer le prix des carburants à 1,60 € le litre et baisser les taxes prélevées par l'État sur les carburants.",
+    "citation_courte": "La baisse des taxes prélevées par l’Etat sur les carburants."
+   },
+   {
+    "type": "position",
+    "question": "energie_taxe_carbone",
+    "intitule": "Faut-il reprendre la hausse progressive de la taxe carbone (composante carbone des taxes sur les carburants et combustibles fossiles) ?",
+    "entite": "candidat_fabien_roussel",
+    "nom": "Fabien Roussel",
+    "valeur": -1,
+    "origine": "programme",
+    "date": "2026-11-20",
+    "proposition_anonymisee": "Baisser la TVA sur l'énergie et les taxes prélevées sur les carburants.",
+    "citation_courte": "et de baisser la TVA sur l'énergie"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "ene_rte_bilan_2025_complet",
+   "organisme": "RTE (Réseau de transport d'électricité)",
+   "titre": "Bilan électrique 2025 — Rapport complet",
+   "url": "https://assets.rte-france.com/analyse-et-donnees/2026-03/BE2025%20-%20Rapport%20Complet.pdf",
+   "type": "statistique_officielle",
+   "note": "Figure 2.2 (production 2025 par filière : nucléaire 373,0 TWh / 68,1 %) ; partie « production nucléaire » (+11,3 TWh par rapport à 2024 ; part entre 63 et 77 % sur dix ans) ; éolien terrestre (43,9 TWh, parc 23,9 GW, rythme ralenti pour la 3e année).",
+   "date_consultation": "2026-12-17"
+  },
+  "elements": [
+   {
+    "type": "indicateur",
+    "id": "energie_part_nucleaire_production",
+    "titre": "Part du nucléaire dans la production d'électricité (France métropolitaine)",
+    "unite": "% de la production",
+    "serie": [
+     {
+      "periode": "2024",
+      "valeur": 67.1
+     },
+     {
+      "periode": "2025",
+      "valeur": 68.1
+     }
+    ],
+    "nature": "fait",
+    "note_methodo": "Production nucléaire rapportée à la production totale d'électricité en France métropolitaine (RTE). 2025 : valeur publiée par RTE (373,0 TWh / 68,1 %, Bilan électrique 2025, rapport complet, figure 2.2). 2024 : calcul à partir des valeurs RTE — production nucléaire 2024 = 373,0 - 11,3 = 361,7 TWh (« +11,3 TWh par rapport à 2024 ») et production totale 2024 = 539,3 TWh (Principaux résultats, graphique p. 9) : 361,7 / 539,3 = 67,1 %. RTE indique que cette part a varié « entre 63 et 77 % sur les dix dernières années ». N'inclut pas les territoires d'outre-mer."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "ene_rte_bilan_2025_principaux",
+   "organisme": "RTE (Réseau de transport d'électricité)",
+   "titre": "Bilan électrique 2025 — Principaux résultats",
+   "url": "https://assets.rte-france.com/prod/public/2026-02/Bilan-electrique-2025-principaux-resultats.pdf",
+   "type": "statistique_officielle",
+   "note": "Production 2025 : p. 8-9 ; échanges et solde exportateur (92,3 TWh, 89 TWh en 2024), valorisation 5,4 Md€ : p. 14.",
+   "date_consultation": "2026-12-17"
+  },
+  "elements": [
+   {
+    "type": "indicateur",
+    "id": "energie_part_nucleaire_production",
+    "titre": "Part du nucléaire dans la production d'électricité (France métropolitaine)",
+    "unite": "% de la production",
+    "serie": [
+     {
+      "periode": "2024",
+      "valeur": 67.1
+     },
+     {
+      "periode": "2025",
+      "valeur": 68.1
+     }
+    ],
+    "nature": "fait",
+    "note_methodo": "Production nucléaire rapportée à la production totale d'électricité en France métropolitaine (RTE). 2025 : valeur publiée par RTE (373,0 TWh / 68,1 %, Bilan électrique 2025, rapport complet, figure 2.2). 2024 : calcul à partir des valeurs RTE — production nucléaire 2024 = 373,0 - 11,3 = 361,7 TWh (« +11,3 TWh par rapport à 2024 ») et production totale 2024 = 539,3 TWh (Principaux résultats, graphique p. 9) : 361,7 / 539,3 = 67,1 %. RTE indique que cette part a varié « entre 63 et 77 % sur les dix dernières années ». N'inclut pas les territoires d'outre-mer."
+   },
+   {
+    "type": "indicateur",
+    "id": "energie_solde_echanges_electricite",
+    "titre": "Solde des échanges d'électricité de la France (positif = exportations nettes)",
+    "unite": "TWh",
+    "serie": [
+     {
+      "periode": "2022",
+      "valeur": -16.5
+     },
+     {
+      "periode": "2024",
+      "valeur": 89
+     },
+     {
+      "periode": "2025",
+      "valeur": 92.3
+     }
+    ],
+    "nature": "fait",
+    "note_methodo": "Solde net annuel des échanges physiques et commerciaux d'électricité avec les pays voisins. 2022 : 16,5 TWh d'importations nettes (CRE, Économie du système électrique, p. 40), année de forte indisponibilité du parc nucléaire. 2024 : 89 TWh et 2025 : 92,3 TWh (RTE, Bilan électrique 2025, principaux résultats, p. 14 ; 2025 confirmé par la CRE, p. 38 : 103,6 TWh d'exportations et 11,3 TWh d'importations). La France dispose d'environ 20 GW de capacités d'interconnexion (CRE, p. 38). 2023 non retenu faute de valeur lue."
+   },
+   {
+    "type": "argument",
+    "question": "energie_marche_europeen",
+    "camp": "arguments_pour",
+    "n": 2,
+    "nature": "fait",
+    "texte": "Au premier semestre 2026, un ménage français payait son électricité 0,2485 €/kWh toutes taxes, contre 0,1946 €/kWh au premier semestre 2021, alors que la production nationale est décarbonée à plus de 95 % et que les exportations battent des records : pour les partisans d'un prix national, les consommateurs ne profitent pas assez du faible coût du parc français."
+   },
+   {
+    "type": "argument",
+    "question": "energie_marche_europeen",
+    "camp": "arguments_contre",
+    "n": 2,
+    "nature": "fait",
+    "texte": "L'intégration rapporte : en 2025, la France a exporté 92,3 TWh net ; selon la CRE, ces exportations ont valorisé environ 5,4 Md€ de production et réduit la facture énergétique du pays d'environ 7 Md€, et 1,7 Md€ de recettes d'interconnexion ont allégé les coûts de réseau payés par les consommateurs."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "ene_rte_bp2025",
+   "organisme": "RTE (Réseau de transport d'électricité)",
+   "titre": "Bilan prévisionnel 2025-2035 — Principaux résultats",
+   "url": "https://assets.rte-france.com/prod/public/2025-12/2025-12-16-bilan-previsionnel-principaux-resultats-2025.pdf",
+   "date_publication": "2025-12-16",
+   "type": "rapport_institutionnel",
+   "note": "p. 6 (fermer des réacteurs ou arrêter les renouvelables « écarterait la possibilité d'une décarbonation rapide ») ; p. 13 (système « surcapacitaire » à l'horizon 2027) ; p. 27 (fermeture des réacteurs de 2e génération à envisager à partir de la décennie 2040) ; p. 61 (surcapacité : coût complet par MWh +7 % d'ici 2030 en décarbonation lente ; exports valorisés 35-50 €/MWh) ; p. 64 (éolien terrestre). Pages du PDF.",
+   "date_consultation": "2026-12-17"
+  },
+  "elements": [
+   {
+    "type": "argument",
+    "question": "energie_eolien_terrestre",
+    "camp": "arguments_pour",
+    "n": 2,
+    "nature": "projection",
+    "texte": "RTE estime que l'éolien terrestre « participe même à baisser substantiellement le coût complet de production » si l'électrification est rapide, car son profil de production suit mieux la hausse de la consommation, et qu'arrêter complètement les renouvelables écarterait toute décarbonation rapide d'ici 5 à 10 ans."
+   },
+   {
+    "type": "argument",
+    "question": "energie_eolien_terrestre",
+    "camp": "arguments_contre",
+    "n": 2,
+    "nature": "projection",
+    "texte": "La consommation stagne et RTE décrit un système « surcapacitaire » d'ici 2027. Si l'électrification reste lente, la surcapacité augmenterait le coût complet par MWh d'environ 7 % d'ici 2030, et l'électricité exportée serait vendue autour de 35 à 50 €/MWh, sous les coûts de production de long terme."
+   },
+   {
+    "type": "consensus",
+    "question": "energie_eolien_terrestre",
+    "niveau": "partiel",
+    "note": "RTE et la CRE s'accordent sur le fait que les renouvelables, éolien terrestre compris, font baisser les prix de marché et protègent en cas de crise, et RTE juge qu'arrêter complètement leur développement empêcherait une décarbonation rapide. Les deux organismes relèvent aussi un surcoût pour le système hors crise et un risque de surcapacité si la consommation n'augmente pas : le rythme de développement fait débat, pas son principe."
+   },
+   {
+    "type": "argument",
+    "question": "energie_thermique_2035",
+    "camp": "arguments_pour",
+    "n": 2,
+    "nature": "fait",
+    "texte": "Une voiture vendue roule longtemps : en 2025, 30 % du parc avait plus de 15 ans selon le Haut Conseil pour le climat. Des voitures thermiques encore vendues après 2035 circuleraient donc jusque vers 2050, horizon de l'objectif de neutralité carbone."
+   },
+   {
+    "type": "argument",
+    "question": "energie_nouveaux_reacteurs",
+    "camp": "arguments_pour",
+    "n": 2,
+    "nature": "projection",
+    "texte": "Le parc actuel vieillit : RTE envisage la fermeture des réacteurs de deuxième génération à partir de la décennie 2040. Comme un EPR2 demande plus de dix ans (premier réacteur visé en 2038 pour une décision prise fin 2026), il faut décider dès maintenant pour disposer d'une production pilotable et bas carbone au moment où ces fermetures commenceront."
+   },
+   {
+    "type": "consensus",
+    "question": "energie_nouveaux_reacteurs",
+    "niveau": "partiel",
+    "note": "RTE, gestionnaire du réseau, juge la construction de nouveaux réacteurs pertinente économiquement à long terme, sous condition d'un financement comparable aux autres technologies bas carbone, et estime que nucléaire et renouvelables sont tous deux nécessaires à une décarbonation rapide. La Cour des comptes souligne des risques persistants de coûts et de délais et une rentabilité non établie à la date de son rapport (janvier 2025). Ces organismes s'accordent sur le besoin de production bas carbone, pas sur le coût du nouveau nucléaire."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_altinc_attal_remises_amenagements",
+   "organisme": "Campagne Gabriel Attal 2027",
+   "titre": "Supprimer les remises de peine et les aménagements des multirécidivistes (mesure du programme)",
+   "url": "https://attalpresident.fr/programme/mesures/supprimer-juge-application-peines",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-12-12",
+   "type": "programme",
+   "note": "Page lue le 2026-12-17 ; elle indique « Mis à jour le 12 décembre 2026 » (date retenue) et date la mesure dans l'actualité au 2 août 2026. Texte : « Supprimer les remises de peine, ainsi que les aménagements de peine pour les multirécidivistes, pour que la peine prononcée soit la peine exécutée. » La page voisine https://attalpresident.fr/programme/mesures/suppression-juge-application-peines (lue) ajoute : « Les aménagements de peine seront supprimés pour les multirécidivistes. » Aucune mesure sur les courtes peines en général."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "justice_alternatives_incarceration",
+    "intitule": "Faut-il privilégier les peines alternatives (bracelet électronique, travail d'intérêt général) à la prison pour les courtes peines ?",
+    "entite": "candidat_gabriel_attal",
+    "nom": "Gabriel Attal",
+    "valeur": -1,
+    "origine": "programme",
+    "date": "2026-12-12",
+    "proposition_anonymisee": "Supprimer les aménagements de peine pour les multirécidivistes, ainsi que les remises de peine.",
+    "citation_courte": "Supprimer les remises de peine, ainsi que les aménagements de peine pour les multirécidivistes"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_def3_attal_deficit_3pct",
+   "organisme": "Campagne de Gabriel Attal",
+   "titre": "Programme — mesure « Ramener le déficit sous 3% avant 2032 »",
+   "url": "https://attalpresident.fr/programme/mesures/deficit-sous-trois-pour-cent",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-07-03",
+   "type": "programme",
+   "note": "[Question déficit] Page lue le 2026-12-17 : « Ramener le déficit public sous la barre des 3 % du PIB avant 2032, première étape avant l'équilibre. » Datée du 3 juillet 2026, « Mis à jour le 23 novembre 2026 ». La même page présente G. Attal comme « patron de Renaissance » ; la page officielle du parti (reg_renaissance_le_parti) le nomme secrétaire général. [Question dépense publique] Page de mesure (publiée le 3 juillet 2026, modifiée le 23 novembre 2026 selon les métadonnées de la page). On y lit : « Repasser sous les 3 % avant 2032 exige 150 milliards d'euros d'économies, dont les deux tiers sur les dépenses sociales » et « Le refroidissement de la dépense publique doit commencer dès le début du quinquennat ». La page présente aussi Gabriel Attal comme « patron de Renaissance et candidat à la présidentielle ». Codage +1 (et non +2) : économies chiffrées sans hausse d'impôts, mais aucun objectif explicite de baisse de la dépense en niveau ou en part du PIB. (Source fusionnée lors de la consolidation du thème : mêmes URL, ids pos_fdp_attal_deficit_3pct retirés.)"
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "finances_deficit_3pct",
+    "intitule": "Faut-il ramener le déficit public sous 3 % du PIB d'ici la fin du prochain quinquennat ?",
+    "entite": "parti_renaissance",
+    "nom": "Renaissance",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-11-23",
+    "proposition_anonymisee": "Ramener le déficit public sous 3 % du PIB avant 2032, comme première étape vers l'équilibre des comptes.",
+    "citation_courte": "Ramener le déficit public sous la barre des 3 % du PIB avant 2032"
+   },
+   {
+    "type": "position",
+    "question": "finances_deficit_3pct",
+    "intitule": "Faut-il ramener le déficit public sous 3 % du PIB d'ici la fin du prochain quinquennat ?",
+    "entite": "candidat_gabriel_attal",
+    "nom": "Gabriel Attal",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-11-23",
+    "proposition_anonymisee": "Ramener le déficit public sous 3 % du PIB avant 2032, comme première étape vers l'équilibre des comptes.",
+    "citation_courte": "Ramener le déficit public sous la barre des 3 % du PIB avant 2032"
+   },
+   {
+    "type": "position",
+    "question": "finances_depense_publique",
+    "intitule": "Faut-il baisser le niveau global de la dépense publique (en part du PIB) ?",
+    "entite": "parti_renaissance",
+    "nom": "Renaissance",
+    "valeur": 1,
+    "origine": "programme",
+    "date": "2026-12-12",
+    "proposition_anonymisee": "Réaliser 150 milliards d’euros d’économies, aux deux tiers sur les dépenses sociales, sans hausse d’impôts, pour un déficit sous 3 % avant 2032.",
+    "citation_courte": "Le refroidissement de la dépense publique doit commencer dès le début du quinquennat"
+   },
+   {
+    "type": "position",
+    "question": "finances_depense_publique",
+    "intitule": "Faut-il baisser le niveau global de la dépense publique (en part du PIB) ?",
+    "entite": "candidat_gabriel_attal",
+    "nom": "Gabriel Attal",
+    "valeur": 1,
+    "origine": "programme",
+    "date": "2026-12-12",
+    "proposition_anonymisee": "Réaliser 150 milliards d’euros d’économies, aux deux tiers sur les dépenses sociales, sans hausse d’impôts, pour un déficit sous 3 % avant 2032.",
+    "citation_courte": "Le refroidissement de la dépense publique doit commencer dès le début du quinquennat"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_effp_attal_cent_mille_postes",
+   "organisme": "Gabriel Attal 2027 (site de campagne)",
+   "titre": "Cent mille postes en moins dans l'État et les collectivités (fiche mesure du programme)",
+   "url": "https://attalpresident.fr/programme/mesures/cent-mille-postes-en-moins",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-07-03",
+   "type": "programme",
+   "note": "Fiche mesure datée du 3 juillet 2026 sur la page. Texte lu : « Supprimer cent mille postes dans l'État et les collectivités, par départs volontaires et non-remplacement, sans licenciement » ; « Quatre ministères sont entièrement épargnés : l'Éducation nationale, les Armées, la Justice et l'Intérieur »."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "finances_effectifs_fp",
+    "intitule": "Faut-il réduire les effectifs de la fonction publique ?",
+    "entite": "parti_renaissance",
+    "nom": "Renaissance",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-07-03",
+    "proposition_anonymisee": "Supprimer 100 000 postes dans l’État et les collectivités sur le quinquennat, par départs volontaires et non-remplacement de départs en retraite, sans licenciement, en épargnant l’éducation, les armées, la justice et l’intérieur.",
+    "citation_courte": "Supprimer cent mille postes dans l'État et les collectivités"
+   },
+   {
+    "type": "position",
+    "question": "finances_effectifs_fp",
+    "intitule": "Faut-il réduire les effectifs de la fonction publique ?",
+    "entite": "candidat_gabriel_attal",
+    "nom": "Gabriel Attal",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-07-03",
+    "proposition_anonymisee": "Supprimer 100 000 postes dans l’État et les collectivités sur le quinquennat, par départs volontaires et non-remplacement de départs en retraite, sans licenciement, en épargnant l’éducation, les armées, la justice et l’intérieur.",
+    "citation_courte": "Supprimer cent mille postes dans l'État et les collectivités"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_enr_attal_plan_energie",
+   "organisme": "Campagne de Gabriel Attal",
+   "titre": "Mesure « plan Messmer 2 » — Mon programme pour la présidentielle",
+   "url": "https://attalpresident.fr/programme/mesures/plan-messmer-2",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-09-23",
+   "type": "programme",
+   "note": "[Question nouveaux réacteurs] Page lue le 2026-12-17 (métadonnée dateModified 2026-12-12). Passage lu : « Gabriel Attal veut confirmer la commande des 14 EPR 2, accélérer leur production et sécuriser le programme, avec une vraie capacité de construction en série et l'objectif d'atteindre un réacteur construit par an. » La page d'ensemble du programme (reg_prog_attal_2027, lue le même jour) résume : « Un plan Messmer II viserait la neutralité carbone en 2050, avec six EPR2 de plus que le programme déjà lancé. » Les deux formulations ne donnent pas le même décompte ; la proposition anonymisée reprend celle de la page de la mesure. [Question éolien terrestre] Page lue le 2026-12-17 (mesure datée du 23 septembre 2026, modifiée le 12 décembre 2026 selon les métadonnées). Passage lu : « L'hydraulique, le solaire, l'éolien, les gaz renouvelables et la géoénergie doivent accélérer aussi. » La page thématique Énergie (https://attalpresident.fr/programme/thematiques/energie) précise : « L'investissement porterait à la fois sur le nucléaire et sur les renouvelables. » Codage +1 (et non +2) : le texte parle de « l'éolien » sans distinguer terrestre et en mer, et la mesure est centrée sur le nucléaire ; aucun objectif chiffré pour l'éolien terrestre. [Consolidation 2026-12-17] Page relue : publiée le « 23 septembre 2026 », « Mis à jour le 12 décembre 2026 » ; les deux passages (14 EPR 2 ; « l'éolien […] doivent accélérer aussi ») figurent dans la version lue. Les positions issues de cette page sont datées du 2026-12-12 (version lue). Source fusionnée : id pos_eol_attal_plan_messmer_2 retiré (même URL)."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "energie_eolien_terrestre",
+    "intitule": "Faut-il poursuivre le développement de l'éolien terrestre ?",
+    "entite": "parti_renaissance",
+    "nom": "Renaissance",
+    "valeur": 1,
+    "origine": "programme",
+    "date": "2026-12-12",
+    "proposition_anonymisee": "Accélérer l'éolien, comme l'hydraulique, le solaire, les gaz renouvelables et la géoénergie, en parallèle d'une relance du nucléaire.",
+    "citation_courte": "L'hydraulique, le solaire, l'éolien, les gaz renouvelables et la géoénergie doivent accélérer aussi."
+   },
+   {
+    "type": "position",
+    "question": "energie_eolien_terrestre",
+    "intitule": "Faut-il poursuivre le développement de l'éolien terrestre ?",
+    "entite": "candidat_gabriel_attal",
+    "nom": "Gabriel Attal",
+    "valeur": 1,
+    "origine": "programme",
+    "date": "2026-12-12",
+    "proposition_anonymisee": "Accélérer l'éolien, comme l'hydraulique, le solaire, les gaz renouvelables et la géoénergie, en parallèle d'une relance du nucléaire.",
+    "citation_courte": "L'hydraulique, le solaire, l'éolien, les gaz renouvelables et la géoénergie doivent accélérer aussi."
+   },
+   {
+    "type": "position",
+    "question": "energie_nouveaux_reacteurs",
+    "intitule": "Faut-il construire de nouveaux réacteurs nucléaires ?",
+    "entite": "candidat_gabriel_attal",
+    "nom": "Gabriel Attal",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-12-12",
+    "proposition_anonymisee": "Confirmer la commande de quatorze nouveaux réacteurs et accélérer leur construction en série, avec l'objectif d'un réacteur construit par an.",
+    "citation_courte": "confirmer la commande des 14 EPR 2"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_ihp_attal_aucune_hausse_impots",
+   "organisme": "Gabriel Attal 2027 (site de campagne)",
+   "titre": "Aucune hausse d'impôts sur le quinquennat",
+   "url": "https://attalpresident.fr/programme/mesures/aucune-hausse-impots",
+   "date_consultation": "2026-12-17",
+   "type": "programme",
+   "note": "Mesure du programme (priorité 1.3 « Résorber la dette publique »). Passages : « Gabriel Attal s'engage à n'augmenter aucun impôt pendant le quinquennat » ; « Aucun impôt n'augmente pendant cinq ans. ». La page de la mesure n'affiche pas de date propre ; la page programme (reg_prog_attal_2027) indique « Mis à jour le 12 décembre 2026 ». Voir aussi pos_iprod_attal_loi_stabilite (même site) qui rappelle « la suppression de l'ISF, qui ont restauré l'attractivité du pays »."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "energie_taxe_carbone",
+    "intitule": "Faut-il reprendre la hausse progressive de la taxe carbone (composante carbone des taxes sur les carburants et combustibles fossiles) ?",
+    "entite": "parti_renaissance",
+    "nom": "Renaissance",
+    "valeur": -1,
+    "origine": "programme",
+    "date": "2026-11-23",
+    "proposition_anonymisee": "Ne relever aucun impôt pendant le quinquennat : le redressement des comptes passe par les économies.",
+    "citation_courte": "Aucun impôt n'augmente pendant cinq ans."
+   },
+   {
+    "type": "position",
+    "question": "energie_taxe_carbone",
+    "intitule": "Faut-il reprendre la hausse progressive de la taxe carbone (composante carbone des taxes sur les carburants et combustibles fossiles) ?",
+    "entite": "candidat_gabriel_attal",
+    "nom": "Gabriel Attal",
+    "valeur": -1,
+    "origine": "programme",
+    "date": "2026-11-23",
+    "proposition_anonymisee": "Ne relever aucun impôt pendant le quinquennat : le redressement des comptes passe par les économies.",
+    "citation_courte": "Aucun impôt n'augmente pendant cinq ans."
+   },
+   {
+    "type": "position",
+    "question": "finances_impot_hauts_patrimoines",
+    "intitule": "Faut-il instaurer un impôt minimum sur les plus grands patrimoines ?",
+    "entite": "parti_renaissance",
+    "nom": "Renaissance",
+    "valeur": -1,
+    "origine": "programme",
+    "date": "2026-12-12",
+    "proposition_anonymisee": "S'engager à n'augmenter aucun impôt pendant le quinquennat et à financer le redressement par des économies.",
+    "citation_courte": "Aucun impôt n'augmente pendant cinq ans."
+   },
+   {
+    "type": "position",
+    "question": "finances_impot_hauts_patrimoines",
+    "intitule": "Faut-il instaurer un impôt minimum sur les plus grands patrimoines ?",
+    "entite": "candidat_gabriel_attal",
+    "nom": "Gabriel Attal",
+    "valeur": -1,
+    "origine": "programme",
+    "date": "2026-12-12",
+    "proposition_anonymisee": "S'engager à n'augmenter aucun impôt pendant le quinquennat et à financer le redressement par des économies.",
+    "citation_courte": "Aucun impôt n'augmente pendant cinq ans."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_iprod_attal_loi_stabilite",
+   "organisme": "Gabriel Attal (site de campagne)",
+   "titre": "Mesure « Une loi de paix fiscale et normative sur 5 ans »",
+   "url": "https://attalpresident.fr/programme/mesures/loi-de-stabilite-fiscale",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-08-27",
+   "type": "programme",
+   "note": "Page datée du 27 août 2026. Texte lu : « Il veut mener enfin à terme la suppression de la CVAE, un impôt de production qui pénalise les entreprises françaises face à leurs concurrentes allemandes » ; « La CVAE, impôt qui pèse sur la production et nous désavantage, disparaît. » La mesure « Aucune hausse d'impôts pendant 5 ans » (https://attalpresident.fr/programme/mesures/aucune-hausse-impots, datée du 3 juillet 2026, lue le 2026-12-17) ajoute : « poursuivre la baisse des impôts de production »."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "finances_impots_production",
+    "intitule": "Faut-il poursuivre la baisse des impôts de production pesant sur les entreprises ?",
+    "entite": "parti_renaissance",
+    "nom": "Renaissance",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-08-27",
+    "proposition_anonymisee": "Mener à son terme la suppression de la CVAE et poursuivre la baisse des impôts de production.",
+    "citation_courte": "Il veut mener enfin à terme la suppression de la CVAE"
+   },
+   {
+    "type": "position",
+    "question": "finances_impots_production",
+    "intitule": "Faut-il poursuivre la baisse des impôts de production pesant sur les entreprises ?",
+    "entite": "candidat_gabriel_attal",
+    "nom": "Gabriel Attal",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-08-27",
+    "proposition_anonymisee": "Mener à son terme la suppression de la CVAE et poursuivre la baisse des impôts de production.",
+    "citation_courte": "Il veut mener enfin à terme la suppression de la CVAE"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_jmin_attal_excuse_minorite",
+   "organisme": "Campagne de Gabriel Attal (site opéré par le parti Renaissance)",
+   "titre": "Programme — mesure « L'excuse de minorité ne sera plus automatique »",
+   "url": "https://attalpresident.fr/programme/mesures/excuse-de-minorite-attenuee",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-06-10",
+   "type": "programme",
+   "note": "Page lue le 2026-12-17, datée du « 10 juin 2026 » (priorité 2.1 « En finir avec l'impunité et renouer avec la sécurité ») : « Mettre fin au caractère automatique de l'excuse de minorité, qui atténue la peine encourue par un mineur. » ; « L'atténuation de peine liée à la minorité ne s'applique plus automatiquement. » La page ne limite pas la mesure aux 16-18 ans ni aux faits les plus graves. G. Attal est secrétaire général de Renaissance (reg_renaissance_le_parti)."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "justice_mineurs",
+    "intitule": "Faut-il réduire l'atténuation de peine liée à la minorité pour les 16-18 ans auteurs des faits les plus graves ?",
+    "entite": "parti_renaissance",
+    "nom": "Renaissance",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-06-10",
+    "proposition_anonymisee": "Mettre fin au caractère automatique de l'atténuation de peine liée à la minorité.",
+    "citation_courte": "Mettre fin au caractère automatique de l'excuse de minorité"
+   },
+   {
+    "type": "position",
+    "question": "justice_mineurs",
+    "intitule": "Faut-il réduire l'atténuation de peine liée à la minorité pour les 16-18 ans auteurs des faits les plus graves ?",
+    "entite": "candidat_gabriel_attal",
+    "nom": "Gabriel Attal",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-06-10",
+    "proposition_anonymisee": "Mettre fin au caractère automatique de l'atténuation de peine liée à la minorité.",
+    "citation_courte": "Mettre fin au caractère automatique de l'excuse de minorité"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_prison_attal_prisons",
+   "organisme": "Campagne de Gabriel Attal (site opéré par le parti Renaissance)",
+   "titre": "Programme — mesure « Construire prisons et centres de rétention par une loi d'urgence »",
+   "url": "https://attalpresident.fr/programme/mesures/prisons-operation-interet-national",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-12-12",
+   "type": "programme",
+   "note": "Page lue le 2026-12-17 : « Voter une loi d'urgence pour construire des prisons et des centres de rétention et, pour les prisons, en finir avec les blocages qui retardent les chantiers de dix ans. » ; « Pour les nouvelles places de prison, il s'agit d'une loi d'exception […] délais contraints, procédures allégées, calendrier tenu. Ces établissements seront classés en opération d'intérêt national ». « Mis à jour le 12 décembre 2026 ». Aucun nombre de places n'est donné : codage +1 (construction explicite, ampleur non chiffrée). Le formulaire de la page indique que les données sont transmises « au parti Renaissance, responsable du traitement » : le site de campagne est opéré par le parti, dont G. Attal est secrétaire général (reg_renaissance_le_parti)."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "justice_places_prison",
+    "intitule": "Faut-il augmenter fortement le nombre de places de prison ?",
+    "entite": "parti_renaissance",
+    "nom": "Renaissance",
+    "valeur": 1,
+    "origine": "programme",
+    "date": "2026-12-12",
+    "proposition_anonymisee": "Construire de nouvelles prisons grâce à une loi d'urgence qui raccourcit les délais et allège les procédures.",
+    "citation_courte": "Construire prisons et centres de rétention par une loi d'urgence"
+   },
+   {
+    "type": "position",
+    "question": "justice_places_prison",
+    "intitule": "Faut-il augmenter fortement le nombre de places de prison ?",
+    "entite": "candidat_gabriel_attal",
+    "nom": "Gabriel Attal",
+    "valeur": 1,
+    "origine": "programme",
+    "date": "2026-12-12",
+    "proposition_anonymisee": "Construire de nouvelles prisons grâce à une loi d'urgence qui raccourcit les délais et allège les procédures.",
+    "citation_courte": "Construire prisons et centres de rétention par une loi d'urgence"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_vsa_attal_perenniser",
+   "organisme": "Campagne de Gabriel Attal",
+   "titre": "Programme — mesure « Pérenniser la vidéoprotection algorithmique »",
+   "url": "https://attalpresident.fr/programme/mesures/perenniser-videoprotection-algorithmique",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-12-02",
+   "type": "programme",
+   "note": "Page lue le 2026-12-17 : titre « Pérenniser la vidéoprotection algorithmique » ; « Gabriel Attal veut pérenniser cette vidéoprotection algorithmique, avec des règles claires pour protéger les libertés. » ; « Ces outils ne reconnaissent pas les visages. » Publiée le 2 décembre 2026, « Mis à jour le 12 décembre 2026 » (date retenue). Mesure n° 17 de la rubrique « Sécurité et ordre public » de https://attalpresident.fr/programme. Rattachement au parti : reg_renaissance_le_parti."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "justice_videosurveillance_algo",
+    "intitule": "Faut-il autoriser de façon permanente l'analyse automatisée par algorithme des images des caméras installées dans l'espace public ?",
+    "entite": "parti_renaissance",
+    "nom": "Renaissance",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-12-12",
+    "proposition_anonymisee": "Rendre permanente l'analyse automatisée des images de vidéoprotection, avec des règles claires pour protéger les libertés.",
+    "citation_courte": "Pérenniser la vidéoprotection algorithmique"
+   },
+   {
+    "type": "position",
+    "question": "justice_videosurveillance_algo",
+    "intitule": "Faut-il autoriser de façon permanente l'analyse automatisée par algorithme des images des caméras installées dans l'espace public ?",
+    "entite": "candidat_gabriel_attal",
+    "nom": "Gabriel Attal",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-12-12",
+    "proposition_anonymisee": "Rendre permanente l'analyse automatisée des images de vidéoprotection, avec des règles claires pour protéger les libertés.",
+    "citation_courte": "Pérenniser la vidéoprotection algorithmique"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "reg_prog_attal_2027",
+   "organisme": "Campagne Gabriel Attal 2027",
+   "titre": "Mon programme pour la présidentielle — Prenons un temps d'avance",
+   "url": "https://attalpresident.fr/programme",
+   "date_consultation": "2026-12-17",
+   "type": "programme",
+   "note": "La page indique « Programme en construction, complété au fil de la campagne » et « Mis à jour le 12 décembre 2026 »."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "energie_marche_europeen",
+    "intitule": "Faut-il que la France fixe ses prix de l'électricité en dehors du marché européen ?",
+    "entite": "candidat_gabriel_attal",
+    "nom": "Gabriel Attal",
+    "valeur": -1,
+    "origine": "declaration",
+    "date": "2024-04-11",
+    "proposition_anonymisee": "Rester dans le marché européen de l'électricité, dont la sortie exposerait à des coupures et priverait d'exportations, et s'appuyer sur sa réforme.",
+    "citation_courte": "Fallait-il en sortir de manière fracassante comme vous l'avez proposé ? Non"
+   },
+   {
+    "type": "position",
+    "question": "finances_depense_publique",
+    "intitule": "Faut-il baisser le niveau global de la dépense publique (en part du PIB) ?",
+    "entite": "parti_renaissance",
+    "nom": "Renaissance",
+    "valeur": 1,
+    "origine": "programme",
+    "date": "2026-12-12",
+    "proposition_anonymisee": "Réaliser 150 milliards d’euros d’économies, aux deux tiers sur les dépenses sociales, sans hausse d’impôts, pour un déficit sous 3 % avant 2032.",
+    "citation_courte": "Le refroidissement de la dépense publique doit commencer dès le début du quinquennat"
+   },
+   {
+    "type": "position",
+    "question": "finances_depense_publique",
+    "intitule": "Faut-il baisser le niveau global de la dépense publique (en part du PIB) ?",
+    "entite": "candidat_gabriel_attal",
+    "nom": "Gabriel Attal",
+    "valeur": 1,
+    "origine": "programme",
+    "date": "2026-12-12",
+    "proposition_anonymisee": "Réaliser 150 milliards d’euros d’économies, aux deux tiers sur les dépenses sociales, sans hausse d’impôts, pour un déficit sous 3 % avant 2032.",
+    "citation_courte": "Le refroidissement de la dépense publique doit commencer dès le début du quinquennat"
+   },
+   {
+    "type": "position",
+    "question": "energie_nouveaux_reacteurs",
+    "intitule": "Faut-il construire de nouveaux réacteurs nucléaires ?",
+    "entite": "candidat_gabriel_attal",
+    "nom": "Gabriel Attal",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-12-12",
+    "proposition_anonymisee": "Confirmer la commande de quatorze nouveaux réacteurs et accélérer leur construction en série, avec l'objectif d'un réacteur construit par an.",
+    "citation_courte": "confirmer la commande des 14 EPR 2"
+   },
+   {
+    "type": "position",
+    "question": "finances_impot_hauts_patrimoines",
+    "intitule": "Faut-il instaurer un impôt minimum sur les plus grands patrimoines ?",
+    "entite": "parti_renaissance",
+    "nom": "Renaissance",
+    "valeur": -1,
+    "origine": "programme",
+    "date": "2026-12-12",
+    "proposition_anonymisee": "S'engager à n'augmenter aucun impôt pendant le quinquennat et à financer le redressement par des économies.",
+    "citation_courte": "Aucun impôt n'augmente pendant cinq ans."
+   },
+   {
+    "type": "position",
+    "question": "finances_impot_hauts_patrimoines",
+    "intitule": "Faut-il instaurer un impôt minimum sur les plus grands patrimoines ?",
+    "entite": "candidat_gabriel_attal",
+    "nom": "Gabriel Attal",
+    "valeur": -1,
+    "origine": "programme",
+    "date": "2026-12-12",
+    "proposition_anonymisee": "S'engager à n'augmenter aucun impôt pendant le quinquennat et à financer le redressement par des économies.",
+    "citation_courte": "Aucun impôt n'augmente pendant cinq ans."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "ene_cae_note50_2019",
+   "organisme": "Conseil d'analyse économique (CAE)",
+   "titre": "Pour le climat : une taxe juste, pas juste une taxe — communiqué de presse de la note n° 50 (D. Bureau, F. Henriet, K. Schubert)",
+   "url": "https://cae-eco.fr/static/pdf/communique_de_presse_note050.pdf",
+   "date_publication": "2019-03-20",
+   "type": "etude",
+   "note": "« La fiscalité environnementale est pour les économistes le meilleur instrument » ; recommandation de reprendre la hausse de la contribution climat-énergie en redistribuant l'intégralité des recettes aux ménages.",
+   "date_consultation": "2026-12-17"
+  },
+  "elements": [
+   {
+    "type": "argument",
+    "question": "energie_taxe_carbone",
+    "camp": "arguments_pour",
+    "n": 1,
+    "nature": "fait",
+    "texte": "Les émissions françaises n'ont baissé que de 2,1 % en 2025, à 359,4 MtCO₂e (estimation provisoire) ; pour atteindre l'objectif de 273,5 MtCO₂e en 2030, il faudrait environ -5 % par an. Le Conseil d'analyse économique juge le signal-prix « incontournable » pour changer les investissements et les comportements."
+   },
+   {
+    "type": "argument",
+    "question": "energie_taxe_carbone",
+    "camp": "arguments_pour",
+    "n": 2,
+    "nature": "projection",
+    "texte": "Pour les économistes du Conseil d'analyse économique, la fiscalité environnementale est « le meilleur instrument » car elle atteint un objectif de réduction au moindre coût ; ils montrent qu'en reversant toute la recette aux ménages selon leurs revenus et leur lieu de vie, une hausse peut limiter le nombre de perdants parmi les ménages modestes."
+   },
+   {
+    "type": "consensus",
+    "question": "energie_taxe_carbone",
+    "niveau": "partiel",
+    "note": "Les économistes du Conseil d'analyse économique considèrent la tarification du carbone comme l'instrument le plus efficace, à condition de redistribuer les recettes pour la rendre juste. Le Haut Conseil pour le climat demande de « préciser le rôle de la fiscalité des énergies et du signal-prix » et souligne les difficultés d'investissement des ménages modestes. L'accord porte sur l'outil, pas sur son calendrier ni sur son acceptabilité sociale."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "fin_cae_focus_118_exil_fiscal",
+   "organisme": "Conseil d'analyse économique (CAE)",
+   "titre": "Fiscalité du capital : quels sont les effets de l'exil fiscal sur l'économie ? — Focus n° 118 (Bach, Bozio, Grimprel, Guillouzouic, Landais, Malgouyres)",
+   "url": "https://cae-eco.fr/static/pdf/Focus_118_emigration_fiscale_250725_v2.pdf",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2025-07-25",
+   "type": "etude",
+   "note": "Publié sous la responsabilité des auteurs. Passages utilisés : une hausse d'un point de l'imposition effective entraîne une expatriation supplémentaire à long terme de 0,02 à 0,23 % des hauts patrimoines ; effet économique jugé marginal. Conclusion : dans le contexte scandinave (Jakobsen et al., 2024), les réponses comportementales réduisent les recettes de l'imposition du patrimoine ou des revenus du capital de 74 % par rapport à l'effet mécanique."
+  },
+  "elements": [
+   {
+    "type": "argument",
+    "question": "finances_impot_hauts_patrimoines",
+    "camp": "arguments_pour",
+    "n": 2,
+    "nature": "fait",
+    "texte": "L'exil fiscal resterait limité : selon une étude publiée par le CAE, un point d'imposition effective en plus entraîne à long terme le départ de 0,02 à 0,23 % des hauts patrimoines, avec un effet jugé marginal sur l'économie française."
+   },
+   {
+    "type": "argument",
+    "question": "finances_impot_hauts_patrimoines",
+    "camp": "arguments_contre",
+    "n": 1,
+    "nature": "fait",
+    "texte": "Les contribuables très aisés adaptent leur patrimoine et leurs revenus : dans les pays scandinaves étudiés, ces réactions réduisent de 74 % la recette mécanique attendue des impôts sur le patrimoine, selon l'étude publiée par le CAE."
+   },
+   {
+    "type": "consensus",
+    "question": "finances_impot_hauts_patrimoines",
+    "niveau": "divise",
+    "note": "Les économistes divergent. Les travaux de l'IPP et du CAE établissent une baisse du taux effectif d'imposition au sommet et un exil fiscal limité, mais le même Focus du CAE souligne l'ampleur des réactions d'optimisation. Les estimations de rendement vont de 2 à 3 Md€ à 15 à 25 Md€ selon les hypothèses (rapport du Sénat, qui a recommandé le rejet)."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "jus_cae_note52_cannabis",
+   "organisme": "Conseil d'analyse économique (CAE)",
+   "titre": "Cannabis : comment reprendre le contrôle ? (Les notes du CAE n° 52), E. Auriol et P.-Y. Geoffard",
+   "url": "https://cae-eco.fr/static/pdf/cae-note052.pdf",
+   "date_consultation": "2026-12-17",
+   "type": "etude",
+   "note": "Juin 2019. « Cette note est publiée sous la responsabilité des auteurs et n'engage que ceux-ci. » Pages du PDF : dépense publique de lutte contre le cannabis (568 M€) p. 3 ; note de bas de page 18 sur le Canada p. 5 ; recettes fiscales estimées (2 Md€ pour 500 t, 2,8 Md€ pour 700 t) p. 12."
+  },
+  "elements": [
+   {
+    "type": "argument",
+    "question": "justice_cannabis",
+    "camp": "arguments_pour",
+    "n": 2,
+    "nature": "projection",
+    "texte": "Un marché légal rapporterait au lieu de coûter : le Conseil d'analyse économique (2019) estimait les recettes fiscales à 2 à 2,8 Md€ par an selon le volume vendu, alors que la lutte contre le cannabis coûtait 568 M€ de dépense publique, dont 70 % pour l'action policière, sans compter les cotisations sociales des emplois créés."
+   },
+   {
+    "type": "argument",
+    "question": "justice_cannabis",
+    "camp": "arguments_contre",
+    "n": 2,
+    "nature": "fait",
+    "texte": "La légalisation n'a pas fait disparaître le marché illégal et a pu accroître l'usage : selon l'Académie de médecine, la consommation a augmenté au Canada et aux États-Unis ; le CAE note lui-même au Canada une forte hausse du nombre d'usagers chez les hommes de 45 à 65 ans."
+   },
+   {
+    "type": "consensus",
+    "question": "justice_cannabis",
+    "niveau": "divise",
+    "note": "Les institutions d'expertise s'opposent : la note du Conseil d'analyse économique (2019, publiée sous la responsabilité de ses auteurs, économistes) recommande une légalisation encadrée par un monopole public pour protéger les mineurs et assécher les trafics ; l'Académie nationale de médecine (communiqué du 9 avril 2025) recommande de maintenir l'interdiction en raison des effets sanitaires observés dans les pays qui ont légalisé."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "reg_an_opendata_deputes_organes",
+   "organisme": "Assemblée nationale (open data)",
+   "titre": "Députés actifs, mandats actifs et organes — fichier AMO10 (JSON), XVIIe législature",
+   "url": "https://data.assemblee-nationale.fr/static/openData/repository/17/amo/deputes_actifs_mandats_actifs_organes/AMO10_deputes_actifs_mandats_actifs_organes.json.zip",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-12-17",
+   "type": "statistique_officielle",
+   "note": "Fichier listé sur https://data.assemblee-nationale.fr/acteurs/deputes-en-exercice (en-tête Last-Modified : 17 décembre 2026). Utilisé pour le « parti politique de rattachement financier » (organes de type PARPOL) de chaque député, croisé avec son groupe : décompte détaillé dans docs/REGISTRE_CANDIDATS.md."
+  },
+  "elements": [
+   {
+    "type": "statut_candidature",
+    "entite": "parti_rn",
+    "nom": "Rassemblement national",
+    "statut": "sans_objet"
+   },
+   {
+    "type": "statut_candidature",
+    "entite": "parti_lfi",
+    "nom": "La France insoumise",
+    "statut": "sans_objet"
+   },
+   {
+    "type": "statut_candidature",
+    "entite": "parti_ps",
+    "nom": "Parti socialiste",
+    "statut": "sans_objet"
+   },
+   {
+    "type": "statut_candidature",
+    "entite": "parti_lr",
+    "nom": "Les Républicains",
+    "statut": "sans_objet"
+   },
+   {
+    "type": "statut_candidature",
+    "entite": "parti_ecologistes",
+    "nom": "Les Écologistes",
+    "statut": "sans_objet"
+   },
+   {
+    "type": "statut_candidature",
+    "entite": "parti_horizons",
+    "nom": "Horizons",
+    "statut": "sans_objet"
+   },
+   {
+    "type": "statut_candidature",
+    "entite": "parti_pcf",
+    "nom": "Parti communiste français",
+    "statut": "sans_objet"
+   },
+   {
+    "type": "statut_candidature",
+    "entite": "parti_udr",
+    "nom": "Union des droites pour la République",
+    "statut": "sans_objet"
+   }
+  ]
+ }
+]

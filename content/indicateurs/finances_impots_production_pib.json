@@ -49,8 +49,7 @@
     }
   ],
   "source_ids": [
-    "fin_eurostat_impots_production_d29",
-    "fin_ipp_rapport_60_impots_production"
+    "fin_eurostat_impots_production_d29"
   ],
   "nature": "fait",
   "note_methodo": "Catégorie D29 des comptes nationaux (« autres impôts sur la production ») perçue par les administrations publiques et les institutions de l'UE : impôts fonciers des entreprises, cotisation sur la valeur ajoutée (CVAE), contribution sociale de solidarité des sociétés (C3S), impôts sur la masse salariale (versement mobilité, taxe sur les salaires…), etc. Exclut la TVA et les autres impôts sur les produits. Les comparaisons entre pays dépendent du classement des impôts sur la masse salariale : la Suède, où ils sont élevés, atteint 10,1 % du PIB en 2024 selon la même source. Des réductions de CVAE, de CFE et de taxe foncière des locaux industriels ont été décidées dans les lois de finances pour 2021 et 2022 (rapport IPP n° 60). Source : Eurostat, gov_10a_taxag, mise à jour du 5 novembre 2026.",

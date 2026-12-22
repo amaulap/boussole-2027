@@ -2,7 +2,7 @@
   "id": "justice_videosurveillance_algo",
   "theme_id": "justice",
   "intitule": "Faut-il autoriser de façon permanente l'analyse automatisée par algorithme des images des caméras installées dans l'espace public ?",
-  "contexte": "La loi du 19 mai 2023 (Jeux olympiques) a autorisé à titre expérimental l'analyse par algorithme des images de vidéoprotection pour détecter des événements prédéterminés (intrusion, objet abandonné, mouvement de foule…), sans reconnaissance faciale. La loi du 18 août 2026 a prolongé l'expérimentation jusqu'au 31 décembre 2030 et l'a étendue à certains bâtiments et lieux exposés à des risques graves ; le Conseil constitutionnel l'a validée en limitant à trois mois renouvelables la durée de ces autorisations. La question porte sur son autorisation définitive.",
+  "contexte": "La loi du 19 mai 2023 (Jeux olympiques) a autorisé à titre expérimental l'analyse par algorithme des images de vidéosurveillance pour détecter des événements prédéterminés (intrusion, objet abandonné, mouvement de foule…), sans reconnaissance faciale. La loi du 18 août 2026 a prolongé l'expérimentation jusqu'au 31 décembre 2030 et l'a étendue à certains bâtiments et lieux exposés à des risques graves ; le Conseil constitutionnel l'a validée en limitant à trois mois renouvelables la durée de ces autorisations. La question porte sur son autorisation définitive.",
   "indicateurs": [
     "justice_vsa_fausses_alertes_gare_du_nord"
   ],
@@ -71,11 +71,10 @@
       "valeur": 2,
       "origine": "programme",
       "via_parti": false,
-      "proposition_anonymisee": "Rendre permanente l'analyse automatisée des images de vidéoprotection, avec des règles claires pour protéger les libertés.",
+      "proposition_anonymisee": "Rendre permanente l'analyse automatisée des images de vidéosurveillance, avec des règles claires pour protéger les libertés.",
       "citation_courte": "Pérenniser la vidéoprotection algorithmique",
       "source_ids": [
-        "pos_vsa_attal_perenniser",
-        "reg_renaissance_le_parti"
+        "pos_vsa_attal_perenniser"
       ],
       "date": "2026-12-12",
       "statut": "verifie"
@@ -117,8 +116,7 @@
       "proposition_anonymisee": "Autoriser dans un cadre légal contrôlé l'analyse d'images par ordinateur pour la sécurité, sans reconnaissance faciale en temps réel.",
       "citation_courte": "usage de la vision par ordinateur pour la sécurité intérieure",
       "source_ids": [
-        "pos_vsa_retailleau_vision_ordinateur",
-        "pos_def3_presse_lcp_designation_lr"
+        "pos_vsa_retailleau_vision_ordinateur"
       ],
       "date": "2026-10-15",
       "statut": "verifie"
@@ -148,11 +146,10 @@
       "valeur": 2,
       "origine": "programme",
       "via_parti": false,
-      "proposition_anonymisee": "Utiliser la vidéoprotection assistée par intelligence artificielle pour identifier les auteurs de violences et les criminels.",
+      "proposition_anonymisee": "Utiliser la vidéosurveillance assistée par intelligence artificielle pour identifier les auteurs de violences et les criminels.",
       "citation_courte": "la vidéoprotection avec intelligence artificielle pour identifier les casseurs et les criminels",
       "source_ids": [
-        "pos_jmin_philippe_securite",
-        "pos_fdp_horizons_organisation"
+        "pos_jmin_philippe_securite"
       ],
       "date": "2026-11-18",
       "statut": "verifie"
@@ -222,7 +219,7 @@
       "valeur": 2,
       "origine": "programme",
       "via_parti": false,
-      "proposition_anonymisee": "Rendre permanente l'analyse automatisée des images de vidéoprotection, avec des règles claires pour protéger les libertés.",
+      "proposition_anonymisee": "Rendre permanente l'analyse automatisée des images de vidéosurveillance, avec des règles claires pour protéger les libertés.",
       "citation_courte": "Pérenniser la vidéoprotection algorithmique",
       "source_ids": [
         "pos_vsa_attal_perenniser"
@@ -235,7 +232,7 @@
       "valeur": 2,
       "origine": "programme",
       "via_parti": false,
-      "proposition_anonymisee": "Utiliser la vidéoprotection assistée par intelligence artificielle pour identifier les auteurs de violences et les criminels.",
+      "proposition_anonymisee": "Utiliser la vidéosurveillance assistée par intelligence artificielle pour identifier les auteurs de violences et les criminels.",
       "citation_courte": "la vidéoprotection avec intelligence artificielle pour identifier les casseurs et les criminels",
       "source_ids": [
         "pos_jmin_philippe_securite"

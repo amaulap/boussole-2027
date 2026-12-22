@@ -21,7 +21,7 @@
       ]
     },
     {
-      "texte": "Un marché légal rapporterait au lieu de coûter : le Conseil d'analyse économique (2019) estimait les recettes fiscales à 2 à 2,8 Md€ par an selon le volume vendu, alors que la lutte contre le cannabis coûtait 568 M€ de dépense publique, dont 70 % pour l'action policière, sans compter les cotisations sociales des emplois créés.",
+      "texte": "Un marché légal sous monopole public permettrait, selon le Conseil d'analyse économique (2019), d'assécher les trafics et de mieux protéger les mineurs ; il estimait aussi les recettes fiscales à 2 à 2,8 Md€ par an selon le volume vendu, alors que la lutte contre le cannabis coûtait 568 M€ de dépense publique, dont 70 % pour l'action policière.",
       "nature": "projection",
       "source_ids": [
         "jus_cae_note52_cannabis"
@@ -30,14 +30,14 @@
   ],
   "arguments_contre": [
     {
-      "texte": "Les effets sanitaires observés à l'étranger inquiètent : l'Académie nationale de médecine relève en Ontario (Canada) une hausse de 12 à 22 % des hospitalisations dues au cannabis chez les adultes, et au Canada et une part de nouveaux cas de schizophrénie associés à son usage passée de 3,7 % à 10,3 % après la légalisation.",
+      "texte": "Les effets sanitaires observés à l'étranger inquiètent : l'Académie nationale de médecine relève en Ontario (Canada) une hausse de 12 à 22 % des hospitalisations dues au cannabis chez les adultes et, au Canada, une part de nouveaux cas de schizophrénie associés à son usage passée de 3,7 % à 10,3 % après la légalisation.",
       "nature": "fait",
       "source_ids": [
         "jus_anm_cannabis_2025"
       ]
     },
     {
-      "texte": "La légalisation n'a pas fait disparaître le marché illégal et a pu accroître l'usage : selon l'Académie de médecine, la consommation a augmenté au Canada et aux États-Unis ; le CAE note lui-même au Canada une forte hausse du nombre d'usagers chez les hommes de 45 à 65 ans.",
+      "texte": "La légalisation n'a pas fait disparaître le marché illégal et a pu accroître l'usage : selon l'Académie de médecine, la consommation a augmenté au Canada et aux États-Unis ; le CAE note aussi au Canada une forte hausse du nombre d'usagers, limitée toutefois aux hommes de 45 à 65 ans.",
       "nature": "fait",
       "source_ids": [
         "jus_anm_cannabis_2025",
@@ -137,8 +137,7 @@
       "proposition_anonymisee": "Ne pas légaliser ni dépénaliser le cannabis, renforcer la prévention et sanctionner les consommateurs par une amende proportionnelle à leurs revenus.",
       "citation_courte": "Non, ni dépénalisation ni légalisation.",
       "source_ids": [
-        "pos_canna_philippe_sante",
-        "pos_fdp_horizons_organisation"
+        "pos_canna_philippe_sante"
       ],
       "date": "2026-11-30",
       "statut": "verifie"
@@ -188,8 +187,7 @@
       "proposition_anonymisee": "Légaliser la production, la vente et la consommation de cannabis récréatif dans le cadre d'un monopole public, les taxes perçues finançant la prévention des addictions.",
       "citation_courte": "Légaliser et encadrer par un monopole d’État la consommation, la production et la vente",
       "source_ids": [
-        "pos_canna_lfi_plan_sante",
-        "reg_prog_melenchon_2027"
+        "pos_canna_lfi_plan_sante"
       ],
       "date": "2026-11-06",
       "statut": "verifie"

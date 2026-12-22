@@ -2,7 +2,7 @@
   "id": "energie_nouveaux_reacteurs",
   "theme_id": "energie",
   "intitule": "Faut-il construire de nouveaux réacteurs nucléaires ?",
-  "contexte": "Le nucléaire a fourni 68,1 % de l'électricité produite en France métropolitaine en 2025. La programmation pluriannuelle de l'énergie, fixée par décret le 12 février 2026, prévoit six réacteurs EPR2 et huit en option. Le 10 décembre 2026, le conseil d'administration d'EDF a autorisé la décision d'investissement pour les six premiers (Penly, Gravelines, Bugey), sur la base d'un devis de 72,8 Md€ (euros 2020), sous réserve de l'accord de la Commission européenne sur les aides d'État et d'une garantie prévue par la loi de finances pour 2027. EDF vise une première mise en service en 2038.",
+  "contexte": "Le nucléaire a fourni 68,1 % de l'électricité produite en France métropolitaine en 2025. La programmation pluriannuelle de l'énergie, fixée par décret le 12 février 2026, prévoit six réacteurs EPR2 et huit en option. Le 10 décembre 2026, le conseil d'administration d'EDF a autorisé la décision d'investissement pour les six premiers (Penly, Gravelines, Bugey), sur la base d'un devis de 72,8 Md€ (euros 2020), sous réserve de l'accord européen sur les aides d'État. EDF vise une première mise en service en 2038.",
   "indicateurs": [
     "energie_part_nucleaire_production",
     "energie_cout_epr2_estimations",
@@ -64,7 +64,8 @@
   "consensus_source_ids": [
     "ene_rte_fe2050",
     "ene_rte_bp2025",
-    "ene_ccomptes_epr_2025"
+    "ene_ccomptes_epr_2025",
+    "ene_ccomptes_epr_2025_cp"
   ],
   "cout_estime": null,
   "arbitrage_avec": [
@@ -130,8 +131,7 @@
       "proposition_anonymisee": "Arrêter le programme de nouveaux réacteurs et fermer progressivement les centrales existantes, sans les prolonger au-delà de 60 ans.",
       "citation_courte": "arrêter le programme de nouveau nucléaire (EPR2)",
       "source_ids": [
-        "pos_eme_lfi_aec_energie",
-        "reg_prog_melenchon_2027"
+        "pos_eme_lfi_aec_energie"
       ],
       "date": "2026-11-06",
       "statut": "verifie"
@@ -170,15 +170,15 @@
     },
     {
       "candidat_id": "parti_lr",
-      "valeur": 1,
-      "origine": "declaration",
+      "valeur": 2,
+      "origine": "programme",
       "via_parti": false,
-      "proposition_anonymisee": "Faire de la reconstruction d'un parc nucléaire la priorité, en commençant par prolonger les centrales actuelles.",
-      "citation_courte": "Notre priorité doit être de rebâtir un parc nucléaire",
+      "proposition_anonymisee": "Construire les six réacteurs prévus dans les coûts et délais, puis en commander huit de plus si l'avancement est satisfaisant.",
+      "citation_courte": "Construire les EPR2 dans les coûts et délais prévus",
       "source_ids": [
-        "pos_th35_lr_tribune_energie_2025"
+        "pos_enr_retailleau_mesure_83"
       ],
-      "date": "2025-07-02",
+      "date": "2026-09-22",
       "statut": "verifie"
     },
     {
@@ -246,14 +246,14 @@
     {
       "candidat_id": "parti_horizons",
       "valeur": 2,
-      "origine": "declaration",
+      "origine": "programme",
       "via_parti": false,
-      "proposition_anonymisee": "Mettre en chantier quatorze nouveaux réacteurs nucléaires, dont la construction sera accélérée par la loi adoptée en 2023.",
-      "citation_courte": "Nous mettrons en chantier 14 nouveaux réacteurs nucléaires",
+      "proposition_anonymisee": "Lancer huit nouveaux réacteurs en plus des six déjà prévus, soit quatorze, aux côtés du développement des renouvelables.",
+      "citation_courte": "lancer 8 EPR supplémentaires, en plus des 6 déjà prévus, soit 14 nouveaux réacteurs",
       "source_ids": [
-        "reg_prog_ensemble_legislatives_2024"
+        "pos_enr_philippe_energie"
       ],
-      "date": "2024-06-20",
+      "date": "2026-11-18",
       "statut": "verifie"
     },
     {
@@ -353,8 +353,7 @@
       "proposition_anonymisee": "Arrêter le programme de nouveaux réacteurs et fermer progressivement les centrales existantes, sans les prolonger au-delà de 60 ans.",
       "citation_courte": "arrêter le programme de nouveau nucléaire (EPR2)",
       "source_ids": [
-        "pos_eme_lfi_aec_energie",
-        "reg_prog_melenchon_2027"
+        "pos_eme_lfi_aec_energie"
       ],
       "date": "2026-11-06",
       "statut": "verifie"
@@ -367,8 +366,7 @@
       "proposition_anonymisee": "Conforter le nucléaire en assurant la sûreté des centrales existantes et la construction à temps de nouveaux réacteurs.",
       "source_ids": [
         "pos_canna_placepublique_acte1",
-        "pos_canna_presse_publicsenat_acte1",
-        "pos_enr_glucksmann_souverainete"
+        "pos_canna_presse_publicsenat_acte1"
       ],
       "date": "2025-06-23",
       "statut": "verifie",
@@ -382,8 +380,7 @@
       "proposition_anonymisee": "Confirmer la commande de quatorze nouveaux réacteurs et accélérer leur construction en série, avec l'objectif d'un réacteur construit par an.",
       "citation_courte": "confirmer la commande des 14 EPR 2",
       "source_ids": [
-        "pos_enr_attal_plan_energie",
-        "reg_prog_attal_2027"
+        "pos_enr_attal_plan_energie"
       ],
       "date": "2026-12-12",
       "statut": "verifie"
@@ -575,14 +572,13 @@
     },
     {
       "candidat_id": "candidat_florian_philippot",
-      "valeur": 1,
+      "valeur": 2,
       "origine": "programme",
       "via_parti": false,
       "proposition_anonymisee": "Lancer un plan d'investissement massif dans le nucléaire de nouvelle génération et dans l'hydroélectricité.",
       "citation_courte": "plan d’investissement massif dans le nucléaire de nouvelle génération",
       "source_ids": [
-        "pos_fdp_philippot_projet_pdf",
-        "reg_prog_philippot_2027"
+        "pos_fdp_philippot_projet_pdf"
       ],
       "date": "2026-09-24",
       "statut": "verifie"

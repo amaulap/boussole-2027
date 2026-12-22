@@ -1,0 +1,1187 @@
+[
+ {
+  "source": {
+   "id": "jus_sser_irj27_recidive_sortants",
+   "organisme": "Ministère de la Justice (SSER)",
+   "titre": "Récidive des sortants de prison après un an : des évolutions contrastées en lien avec la crise sanitaire (Infos Rapides Justice n° 27)",
+   "url": "https://www.justice.gouv.fr/sites/default/files/2025-04/Infos_Rapides_Justice_n27.pdf",
+   "date_consultation": "2026-12-17",
+   "type": "statistique_officielle",
+   "note": "Avril 2025. Récidive à un an des sortants 2016 à 2020 (texte p. 1) ; tableaux p. 2 « Part dans la population et récidive des sortants de prison par caractéristiques pénales » (sortie sèche / sortie avec aménagement, colonnes sortants 2016 et 2020)."
+  },
+  "elements": [
+   {
+    "type": "indicateur",
+    "id": "justice_recidive_sortants_1an",
+    "titre": "Récidive à un an des sortants de prison (part des condamnés libérés à nouveau condamnés pour des faits commis dans l'année)",
+    "unite": "%",
+    "serie": [
+     {
+      "periode": "2016",
+      "valeur": 33.2
+     },
+     {
+      "periode": "2017",
+      "valeur": 33.4
+     },
+     {
+      "periode": "2018",
+      "valeur": 33.1
+     },
+     {
+      "periode": "2019",
+      "valeur": 31.7
+     },
+     {
+      "periode": "2020",
+      "valeur": 34.2
+     }
+    ],
+    "nature": "fait",
+    "note_methodo": "Période = année de sortie de prison. « Récidive » au sens large de la publication : nouvelle infraction commise dans l'année suivant la libération et ayant donné lieu à une condamnation ou à une composition pénale, pas nécessairement pour des faits identiques. Champ : condamnés détenus libérés entre 2016 et 2020 (les personnes aménagées avant toute détention sont exclues). Les années 2019 et 2020 sont perturbées par la crise sanitaire. Tableau p. 2 : 35,6 % (sortants 2016) et 36,9 % (sortants 2020) après une sortie sèche, contre 27,7 % et 29,9 % après une sortie avec aménagement ; ces écarts bruts ne tiennent pas compte des différences de profil."
+   },
+   {
+    "type": "argument",
+    "question": "justice_alternatives_incarceration",
+    "camp": "arguments_pour",
+    "n": 3,
+    "nature": "fait",
+    "texte": "La prison seule récidive beaucoup : 34,2 % des sortants de 2020 ont été de nouveau condamnés pour des faits commis dans l'année ; le taux atteint 36,9 % après une sortie sans aménagement, contre 29,9 % après une sortie aménagée (écart brut)."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "l1marcheb_presse_linkiesta_acte1",
+   "organisme": "Linkiesta",
+   "titre": "Orizzonte 2027 — Il piano di Raphaël Glucksmann per ricostruire la sinistra di governo in Francia",
+   "url": "https://www.linkiesta.it/2025/06/glucksmann-sinistra-francese-governo-visione-2027/",
+   "date_consultation": "2026-12-22",
+   "date_publication": "2025-06-25",
+   "type": "presse",
+   "note": "Article du 25 juin 2025 lu le 2026-12-22, cité seulement pour dater le document l1marcheb_pp_acte1 : « Lunedì 23 giugno, a Parigi, ha presentato un documento di cento pagine » (« Notre vision pour la France »)."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "energie_marche_europeen",
+    "intitule": "Faut-il que la France fixe ses prix de l'électricité en dehors du marché européen ?",
+    "entite": "candidat_raphael_glucksmann",
+    "nom": "Raphaël Glucksmann",
+    "valeur": 1,
+    "origine": "declaration",
+    "date": "2025-06-23",
+    "proposition_anonymisee": "Fixer une partie de la facture d'électricité sur le coût de production national, nucléaire et renouvelable, plutôt que sur un prix de marché volatil.",
+    "citation_courte": "et non plus sur un prix de marché très volatile et soumis aux aléas géopolitiques"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "reg_prog_arthaud_2027",
+   "organisme": "Lutte ouvrière",
+   "titre": "Nathalie Arthaud — Présidentielle 2027 (brochure, fête annuelle de Lutte ouvrière, mai 2026)",
+   "url": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf",
+   "date_consultation": "2026-12-17",
+   "type": "programme",
+   "note": "Brochure PDF de 37 pages : « Le programme que défend Nathalie Arthaud lors de l'élection présidentielle 2027 […] » ; « C'est pourquoi je suis candidate »."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "finances_effectifs_fp",
+    "intitule": "Faut-il réduire les effectifs de la fonction publique ?",
+    "entite": "candidat_nathalie_arthaud",
+    "nom": "Nathalie Arthaud",
+    "valeur": -2,
+    "origine": "programme",
+    "date": "2026-06-26",
+    "proposition_anonymisee": "Refuser les suppressions d’emplois de l’État et des collectivités et créer tout de suite des centaines de milliers d’emplois dans les hôpitaux, l’éducation et les transports publics.",
+    "citation_courte": "on arriverait à des centaines de milliers d’emplois à créer tout de suite"
+   },
+   {
+    "type": "statut_candidature",
+    "entite": "candidat_nathalie_arthaud",
+    "nom": "Nathalie Arthaud",
+    "statut": "declare"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_def3_modem_dossier_budget_2027",
+   "organisme": "Groupe Les Démocrates (Assemblée nationale)",
+   "titre": "Dossier de presse · Budget 2027 · Le pacte des générations",
+   "url": "https://www.mouvementdemocrate.fr/system/files/documents/VBQDossier_de_presse_%C2%B7_Budget_2027_%C2%B7_Le_pacte_des_ge%CC%81ne%CC%81rations.pdf",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-10-20",
+   "type": "declaration",
+   "note": "[Question déficit] Dossier du groupe parlementaire (octobre 2026), publié sur le site du MoDem le 20 octobre 2026 : « Il faut tenir l'objectif de réduction du déficit à 4,8% du PIB » (2027) ; aucun objectif de 3 % ni échéance au-delà de 2027. Piste seulement. [Question dépense publique] Dossier publié le 20 octobre 2026 sur le site du MoDem (page « Budget 2027 : dossier de presse du groupe Les Démocrates », https://www.mouvementdemocrate.fr/nos-parlementaires/budget-2027-dossier-de-presse-du-groupe-les-democrates-image-8534-image), avec un édito de Marc Fesneau, « président du groupe Les Démocrates et premier vice-président du MoDem ». On y lit : « BUDGET 2027 ? NOS ÉCONOMIES ! », « Nous soutenons les mesures du Gouvernement et proposons même d’aller plus loin ! », l'« année blanche » (pas de revalorisation du barème de l'IR, des pensions et des prestations hors AAH et prestations familiales en 2027) et 13,51 Md€ « économisés » (économies et recettes mêlées). Codage +1 : soutien explicite à l'effort d'économies, sans objectif de dépense en part du PIB. (Source fusionnée lors de la consolidation du thème : mêmes URL, ids pos_fdp_modem_dossier_budget_2027 retirés.)"
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "finances_depense_publique",
+    "intitule": "Faut-il baisser le niveau global de la dépense publique (en part du PIB) ?",
+    "entite": "parti_modem",
+    "nom": "Mouvement démocrate (MoDem)",
+    "valeur": 1,
+    "origine": "declaration",
+    "date": "2026-10-20",
+    "proposition_anonymisee": "Soutenir l’effort d’économies prévu pour 2027 et le renforcer, notamment par une année sans revalorisation des pensions et de la plupart des prestations.",
+    "citation_courte": "Nous soutenons les mesures du Gouvernement et proposons même d’aller plus loin !"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "reg_modem_accueil",
+   "organisme": "Mouvement démocrate (MoDem)",
+   "titre": "Mouvement Démocrate — page d'accueil",
+   "url": "https://www.mouvementdemocrate.fr/",
+   "date_consultation": "2026-12-17",
+   "type": "declaration",
+   "note": "Page du parti. Elle présente « Marc Fesneau, Président du groupe Les Démocrates à l'Assemblée nationale, premier vice-président du Mouvement Démocrate » (lien parti / groupe)."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "justice_peines_planchers",
+    "intitule": "Faut-il instaurer des peines minimales de prison pour certains délits, que le juge ne pourrait écarter que par une décision spécialement motivée ?",
+    "entite": "parti_modem",
+    "nom": "Mouvement démocrate (MoDem)",
+    "valeur": 1,
+    "origine": "declaration",
+    "date": "2026-11-18",
+    "proposition_anonymisee": "Approuver des seuils de peine auxquels le juge peut déroger par décision motivée, mais revoir le texte proposé (mineurs, marge du juge, moyens).",
+    "citation_courte": "laisse au juge la faculté d’y déroger par une décision motivée"
+   },
+   {
+    "type": "position",
+    "question": "energie_marche_europeen",
+    "intitule": "Faut-il que la France fixe ses prix de l'électricité en dehors du marché européen ?",
+    "entite": "parti_modem",
+    "nom": "Mouvement démocrate (MoDem)",
+    "valeur": -1,
+    "origine": "declaration",
+    "date": "2024-06-20",
+    "proposition_anonymisee": "S'appuyer sur la réforme du marché européen de l'électricité pour obtenir des prix inférieurs à ceux des pays voisins.",
+    "citation_courte": "Grâce à la réforme du marché européen de l’électricité que nous avons obtenue"
+   },
+   {
+    "type": "position",
+    "question": "justice_mineurs",
+    "intitule": "Faut-il réduire l'atténuation de peine liée à la minorité pour les 16-18 ans auteurs des faits les plus graves ?",
+    "entite": "parti_modem",
+    "nom": "Mouvement démocrate (MoDem)",
+    "valeur": -1,
+    "origine": "declaration",
+    "date": "2026-11-18",
+    "proposition_anonymisee": "Refuser d'inverser le principe d'atténuation de peine pour les mineurs de 16 ans récidivistes, le juge pouvant déjà l'écarter au cas par cas.",
+    "citation_courte": "Renverser le principe actuel affaiblirait l’individualisation de la justice"
+   },
+   {
+    "type": "statut_candidature",
+    "entite": "parti_modem",
+    "nom": "Mouvement démocrate (MoDem)",
+    "statut": "sans_objet"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_pp_polony_mesures",
+   "organisme": "Campagne de Natacha Polony",
+   "titre": "Projet — Les 15 mesures",
+   "url": "https://www.npolony.fr/projet/mesures",
+   "date_consultation": "2026-12-17",
+   "type": "programme",
+   "note": "[Questions peines minimales et alternatives à l’incarcération] Page lue le 2026-12-17 (non datée) : « Des peines planchers de prison ferme, courtes, immédiates et incompressibles seront instaurées dès la première condamnation pour violence physique volontaire, infraction commise avec une arme ou narcotrafic, sans attendre la récidive. » La date retenue pour la position est celle de la consultation. Cette même mesure 10 sert aussi à la question justice_alternatives_incarceration (codage -1 : prison ferme courte et immédiate pour ces seules infractions). [Questions impôts de production, impôt sur les hauts patrimoines, marché européen] Texte lu : « Une refonte du financement de notre protection sociale, par un basculement progressif des cotisations sociales vers une CSG à assiette élargie. L'objectif est de moins taxer le travail et la production […] ». La mesure porte sur les cotisations sociales, pas sur les impôts de production au sens de la question : piste seulement. (Id pos_iprod_polony_mesures retiré : même URL, fusionné ici.)"
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "justice_peines_planchers",
+    "intitule": "Faut-il instaurer des peines minimales de prison pour certains délits, que le juge ne pourrait écarter que par une décision spécialement motivée ?",
+    "entite": "candidat_natacha_polony",
+    "nom": "Natacha Polony",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-12-17",
+    "proposition_anonymisee": "Instaurer des peines minimales de prison ferme, courtes et incompressibles, dès la première condamnation pour violence, infraction avec arme ou trafic de drogue.",
+    "citation_courte": "Des peines planchers de prison ferme, courtes, immédiates et incompressibles"
+   },
+   {
+    "type": "position",
+    "question": "justice_alternatives_incarceration",
+    "intitule": "Faut-il privilégier les peines alternatives (bracelet électronique, travail d'intérêt général) à la prison pour les courtes peines ?",
+    "entite": "candidat_natacha_polony",
+    "nom": "Natacha Polony",
+    "valeur": -1,
+    "origine": "programme",
+    "date": "2026-12-17",
+    "proposition_anonymisee": "Instaurer des peines minimales de prison ferme courtes, immédiates et incompressibles dès la première condamnation pour violence, infraction avec arme ou trafic de stupéfiants.",
+    "citation_courte": "peines planchers de prison ferme, courtes, immédiates et incompressibles"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "reg_prog_polony_2027",
+   "organisme": "Campagne Natacha Polony 2027",
+   "titre": "Le projet — Natacha Polony (« Nous sommes la France »)",
+   "url": "https://www.npolony.fr/projet",
+   "date_consultation": "2026-12-17",
+   "type": "programme",
+   "note": "15 mesures (premiers engagements) et livres thématiques publiés au fur et à mesure (2 disponibles au 2026-12-17)."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "justice_alternatives_incarceration",
+    "intitule": "Faut-il privilégier les peines alternatives (bracelet électronique, travail d'intérêt général) à la prison pour les courtes peines ?",
+    "entite": "candidat_natacha_polony",
+    "nom": "Natacha Polony",
+    "valeur": -1,
+    "origine": "programme",
+    "date": "2026-12-17",
+    "proposition_anonymisee": "Instaurer des peines minimales de prison ferme courtes, immédiates et incompressibles dès la première condamnation pour violence, infraction avec arme ou trafic de stupéfiants.",
+    "citation_courte": "peines planchers de prison ferme, courtes, immédiates et incompressibles"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "fin_ofce_prevision_avril_2026",
+   "organisme": "OFCE (Sciences Po)",
+   "titre": "Le déficit public devrait diminuer en 2026 et 2027 — Prévisions de l'OFCE d'avril 2026 (partie finances publiques)",
+   "url": "https://www.ofce.sciences-po.fr/prev/prev2603/france/fipu.html",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-04-08",
+   "type": "etude",
+   "note": "Institut de recherche économique. Passages utilisés : section « Ajustement budgétaire : une réduction du déficit mais aussi de la croissance » (multiplicateurs de court terme des économies structurelles sur l'État, les collectivités et la sécurité sociale compris entre 0,7 et 0,8 ; réduction structurelle de la dépense diminuant la croissance de 0,4 point ; au total croissance abaissée de 0,5 point de PIB en 2026 par la politique budgétaire) ; loi de finances pour 2026 promulguée le 19 février 2026 ; « annulation de la suppression progressive de la CVAE (1,3 milliard d'euros) » en 2026."
+  },
+  "elements": [
+   {
+    "type": "argument",
+    "question": "finances_deficit_3pct",
+    "camp": "arguments_contre",
+    "n": 1,
+    "nature": "projection",
+    "texte": "Réduire le déficit freine l'activité à court terme : l'OFCE estime que la politique budgétaire a abaissé la croissance de 0,5 point de PIB en 2026, les économies de dépense ayant un multiplicateur de 0,7 à 0,8. Une croissance plus faible réduit aussi les recettes."
+   },
+   {
+    "type": "consensus",
+    "question": "finances_deficit_3pct",
+    "niveau": "partiel",
+    "note": "La Cour des comptes (rapport de juin 2026) juge le retour sous 3 % indispensable et urgent ; la commission des finances de l'Assemblée souligne la hausse de la charge de la dette. L'OFCE ne conteste pas l'objectif mais chiffre le coût de la consolidation pour la croissance. Le désaccord porte surtout sur le rythme et la composition de l'effort (dépenses ou impôts), moins sur l'objectif lui-même."
+   },
+   {
+    "type": "argument",
+    "question": "finances_depense_publique",
+    "camp": "arguments_contre",
+    "n": 1,
+    "nature": "projection",
+    "texte": "Les économies de dépense pèsent sur l'activité : l'OFCE estime leur multiplicateur de court terme entre 0,7 et 0,8, et la réduction structurelle de la dépense aurait retiré 0,4 point de croissance en 2026. Une partie de l'économie réalisée est ainsi perdue en recettes."
+   },
+   {
+    "type": "consensus",
+    "question": "finances_depense_publique",
+    "niveau": "non_applicable",
+    "note": "Le niveau souhaitable de dépense publique dépend de choix collectifs (ce qui est financé par l'impôt ou laissé au privé, niveau des retraites et de l'assurance maladie) : il n'existe pas de niveau optimal établi par les économistes. Les institutions divergent surtout sur la méthode de redressement : la Cour des comptes plaide pour un effort porté par la dépense, l'OFCE chiffre l'effet récessif de court terme des économies de dépense."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "jus_ofdt_synthese_cannabis",
+   "organisme": "OFDT",
+   "titre": "Cannabis (résine, herbe, huile, CBD) — Synthèse des connaissances",
+   "url": "https://www.ofdt.fr/cannabis-resine-herbe-huile-cbd-synthese-des-connaissances-1724",
+   "date_consultation": "2026-12-17",
+   "type": "statistique_officielle",
+   "note": "Rubrique « En comparaison avec les autres pays européens » (usage des 15-34 ans en 2021, d'après le Rapport européen sur les drogues 2023 de l'EMCDDA) et « Cadre légal et orientations publiques récentes » (loi du 31 décembre 1970, amende forfaitaire délictuelle généralisée en septembre 2020)."
+  },
+  "elements": [
+   {
+    "type": "indicateur",
+    "id": "justice_cannabis_usage_15_34_ue",
+    "titre": "Usage de cannabis dans l'année parmi les 15-34 ans : France et moyenne de l'UE",
+    "unite": "%",
+    "serie": [
+     {
+      "periode": "2021",
+      "valeur": 21.8
+     }
+    ],
+    "nature": "fait",
+    "note_methodo": "OFDT, synthèse « Cannabis », rubrique « En comparaison avec les autres pays européens », d'après le Rapport européen sur les drogues 2023 de l'EMCDDA : « La consommation de cannabis en 2021 parmi les habitants de l'Union Européenne âgés de 15 à 34 ans est estimée à 15,4 %, allant de 3,4 % en Hongrie à 21,8 % en France. » Les enquêtes nationales n'ont pas toutes lieu la même année. Les valeurs des autres pays (Allemagne, Italie, Espagne…) n'ont pas pu être lues : le site de l'agence européenne était inaccessible (voir docs/a_telecharger/justice.md)."
+   },
+   {
+    "type": "comparaison_ue",
+    "indicateur": "justice_cannabis_usage_15_34_ue",
+    "unite": "%",
+    "pays": "UE27",
+    "valeur": 15.4,
+    "periode": "2021",
+    "source_id": "jus_ofdt_synthese_cannabis"
+   },
+   {
+    "type": "comparaison_ue",
+    "indicateur": "justice_cannabis_usage_15_34_ue",
+    "unite": "%",
+    "pays": "HU",
+    "valeur": 3.4,
+    "periode": "2021",
+    "source_id": "jus_ofdt_synthese_cannabis"
+   },
+   {
+    "type": "argument",
+    "question": "justice_cannabis",
+    "camp": "arguments_pour",
+    "n": 1,
+    "nature": "fait",
+    "texte": "L'interdiction n'a pas fait reculer la consommation : l'usage dans l'année des 18-64 ans est passé de 4,4 % en 1992 à 10,8 % en 2023, et en 2021 la France avait le taux le plus élevé de l'UE chez les 15-34 ans (21,8 %, contre 15,4 % en moyenne)."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "jus_ofdt_tendances164_eropp2023",
+   "organisme": "OFDT (Observatoire français des drogues et des tendances addictives)",
+   "titre": "Les niveaux d'usage des drogues illicites en France en 2023 (Tendances n° 164)",
+   "url": "https://www.ofdt.fr/sites/ofdt/files/2024-06/tendances_164_eropp.pdf",
+   "date_consultation": "2026-12-17",
+   "type": "statistique_officielle",
+   "note": "Juin 2024. Enquête EROPP 2023 (12 490 adultes de 18-64 ans) et Baromètres santé 1992-2021. Figure 1 p. 2 : usage de cannabis au cours des 12 derniers mois parmi les 18-64 ans, 1992-2023."
+  },
+  "elements": [
+   {
+    "type": "indicateur",
+    "id": "justice_cannabis_usage_annee_18_64",
+    "titre": "Usage de cannabis au cours des 12 derniers mois parmi les 18-64 ans",
+    "unite": "%",
+    "serie": [
+     {
+      "periode": "1992",
+      "valeur": 4.4
+     },
+     {
+      "periode": "1995",
+      "valeur": 4.9
+     },
+     {
+      "periode": "2000",
+      "valeur": 7.6
+     },
+     {
+      "periode": "2005",
+      "valeur": 7.6
+     },
+     {
+      "periode": "2010",
+      "valeur": 8.0
+     },
+     {
+      "periode": "2014",
+      "valeur": 10.6
+     },
+     {
+      "periode": "2017",
+      "valeur": 11.0
+     },
+     {
+      "periode": "2021",
+      "valeur": 10.6
+     },
+     {
+      "periode": "2023",
+      "valeur": 10.8
+     }
+    ],
+    "nature": "fait",
+    "note_methodo": "OFDT, Tendances n° 164, figure 1 (« Usage au cours des 12 derniers mois », 18-64 ans). 1992, 2014 et 2023 : valeurs citées dans le texte ; 2017 : tableau 1 ; autres années : étiquettes de données de la figure 1. Sources : Baromètres de Santé publique France 1992-2021 (exploitation OFDT) et enquête EROPP 2023 (France hexagonale). Déclaratif ; les changements d'enquête limitent la comparabilité fine."
+   },
+   {
+    "type": "argument",
+    "question": "justice_cannabis",
+    "camp": "arguments_pour",
+    "n": 1,
+    "nature": "fait",
+    "texte": "L'interdiction n'a pas fait reculer la consommation : l'usage dans l'année des 18-64 ans est passé de 4,4 % en 1992 à 10,8 % en 2023, et en 2021 la France avait le taux le plus élevé de l'UE chez les 15-34 ans (21,8 %, contre 15,4 % en moyenne)."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "l1taxea_pcf_carburants_initiative",
+   "organisme": "Parti communiste français",
+   "titre": "Carburants : une section, une initiative du 5 au 11 octobre",
+   "url": "https://www.pcf.fr/carburants_une_section_une_initiative_du_5_au_11_octobre",
+   "date_consultation": "2026-12-22",
+   "date_publication": "2026-09-30",
+   "type": "declaration",
+   "note": "[Question taxe carbone] Article d'actualité du site national du PCF, « Publié le 30 septembre 2026 » (datePublished 2026-09-30, dateModified 2026-12-04). Il appelle les sections à une semaine d'action, en présentant « Notre candidat » Fabien Roussel et ses propositions : « Avec des propositions précises: bloquer les carburants à 1,60 euro le litre, baisser les taxes prélevées par l’État et nationaliser TotalEnergies et Engie, aux côtés d’EDF. » La taxe carbone n'est pas nommée. Le tract du parti réutilisé (l1taxeb_pcf_tract_carburant, relu le 2026-12-22) dit : « Avec Fabien Roussel, nous exigeons : […] La baisse des taxes prélevées par l’Etat sur les carburants. »"
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "energie_taxe_carbone",
+    "intitule": "Faut-il reprendre la hausse progressive de la taxe carbone (composante carbone des taxes sur les carburants et combustibles fossiles) ?",
+    "entite": "parti_pcf",
+    "nom": "Parti communiste français",
+    "valeur": -1,
+    "origine": "declaration",
+    "date": "2026-09-30",
+    "proposition_anonymisee": "Bloquer le prix des carburants à 1,60 € le litre et baisser les taxes prélevées par l'État sur les carburants.",
+    "citation_courte": "La baisse des taxes prélevées par l’Etat sur les carburants."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "l1marchea_presse_publicsenat_retailleau_bardella",
+   "organisme": "Public Sénat",
+   "titre": "Marché européen de l'électricité : sortie ou réforme ? Les paradoxes de la normalisation du RN (Louis Mollier-Sabet)",
+   "url": "https://www.publicsenat.fr/actualites/politique/marche-europeen-de-lelectricite-sortie-ou-reforme-les-paradoxes-de-la-normalisation-du-rn",
+   "date_consultation": "2026-12-22",
+   "date_publication": "2026-04-23",
+   "type": "presse",
+   "note": "Article lu le 2026-12-22. Rapporte un message de Bruno Retailleau sur X, première semaine de sa campagne de candidat investi par LR, en réponse à Jordan Bardella : sortir du marché européen de l'électricité « C'est une fausse piste qui ne ferait pas baisser les prix pour les consommateurs. » et « La France est le premier exportateur mondial d'électricité. » Le message X d'origine n'a pas été ouvert."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "energie_marche_europeen",
+    "intitule": "Faut-il que la France fixe ses prix de l'électricité en dehors du marché européen ?",
+    "entite": "parti_lr",
+    "nom": "Les Républicains",
+    "valeur": 1,
+    "origine": "programme",
+    "date": "2026-09-22",
+    "proposition_anonymisee": "Indexer, par un contrat pour différence, le prix payé par les consommateurs sur les coûts du parc nucléaire plutôt que sur les prix de marché.",
+    "citation_courte": "Un prix indexé sur nos coûts de production, plus sur les marchés."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_canna_presse_publicsenat_acte1",
+   "organisme": "Public Sénat",
+   "titre": "Présidentielle : pas candidat « pour le moment », Raphaël Glucksmann trace son chemin et défend sa vision pour le pays",
+   "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-pas-candidat-pour-le-moment-raphael-glucksmann-trace-son-chemin-et-defend-sa-vision-pour-le-pays",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2025-06-23",
+   "type": "presse",
+   "note": "Article du 23/06/2025 : R. Glucksmann présente « ce lundi matin » à la presse la « vision pour le pays » de Place publique, fruit de « 9 mois de réflexion » (« acte 1 »). Sert uniquement à dater pos_canna_placepublique_acte1 ; l'article ne parle pas du cannabis."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "energie_eolien_terrestre",
+    "intitule": "Faut-il poursuivre le développement de l'éolien terrestre ?",
+    "entite": "parti_place_publique",
+    "nom": "Place publique",
+    "valeur": 1,
+    "origine": "declaration",
+    "date": "2025-06-23",
+    "proposition_anonymisee": "Lancer un plan d'investissement pluriannuel dans toutes les énergies renouvelables, avec des plans régionaux mobilisant notamment le vent et le soleil.",
+    "citation_courte": "richesses naturelles du territoire : soleil, vent, rivière, chaleur du sous-sol"
+   },
+   {
+    "type": "position",
+    "question": "energie_eolien_terrestre",
+    "intitule": "Faut-il poursuivre le développement de l'éolien terrestre ?",
+    "entite": "candidat_raphael_glucksmann",
+    "nom": "Raphaël Glucksmann",
+    "valeur": 1,
+    "origine": "declaration",
+    "date": "2025-06-23",
+    "proposition_anonymisee": "Lancer un plan d'investissement pluriannuel dans toutes les énergies renouvelables, avec des plans régionaux mobilisant notamment le vent et le soleil.",
+    "citation_courte": "richesses naturelles du territoire : soleil, vent, rivière, chaleur du sous-sol"
+   },
+   {
+    "type": "position",
+    "question": "energie_marche_europeen",
+    "intitule": "Faut-il que la France fixe ses prix de l'électricité en dehors du marché européen ?",
+    "entite": "parti_place_publique",
+    "nom": "Place publique",
+    "valeur": 1,
+    "origine": "declaration",
+    "date": "2025-06-23",
+    "proposition_anonymisee": "Fixer une partie de la facture d'électricité sur le coût de production national, nucléaire et renouvelable, plutôt que sur un prix de marché volatil.",
+    "citation_courte": "et non plus sur un prix de marché très volatile et soumis aux aléas géopolitiques"
+   },
+   {
+    "type": "position",
+    "question": "justice_alternatives_incarceration",
+    "intitule": "Faut-il privilégier les peines alternatives (bracelet électronique, travail d'intérêt général) à la prison pour les courtes peines ?",
+    "entite": "parti_place_publique",
+    "nom": "Place publique",
+    "valeur": 1,
+    "origine": "declaration",
+    "date": "2025-06-23",
+    "proposition_anonymisee": "Déployer massivement les travaux d'intérêt général et la justice restaurative, et traiter localement les petits délits par la médiation et des sanctions pédagogiques.",
+    "citation_courte": "Déployer massivement la justice restaurative et les travaux d’intérêt général (TIG)"
+   },
+   {
+    "type": "position",
+    "question": "justice_alternatives_incarceration",
+    "intitule": "Faut-il privilégier les peines alternatives (bracelet électronique, travail d'intérêt général) à la prison pour les courtes peines ?",
+    "entite": "candidat_raphael_glucksmann",
+    "nom": "Raphaël Glucksmann",
+    "valeur": 1,
+    "origine": "declaration",
+    "date": "2025-06-23",
+    "proposition_anonymisee": "Déployer massivement les travaux d'intérêt général et la justice restaurative, et traiter localement les petits délits par la médiation et des sanctions pédagogiques.",
+    "citation_courte": "Déployer massivement la justice restaurative et les travaux d’intérêt général (TIG)"
+   },
+   {
+    "type": "position",
+    "question": "justice_cannabis",
+    "intitule": "Faut-il légaliser la vente de cannabis à usage récréatif aux adultes, sous contrôle de l'État ?",
+    "entite": "parti_place_publique",
+    "nom": "Place publique",
+    "valeur": 0,
+    "origine": "declaration",
+    "date": "2025-06-23",
+    "proposition_anonymisee": "Organiser une convention citoyenne sur la politique en matière de drogues, notamment sur la question de la légalisation du cannabis.",
+    "citation_courte": "Organiser une convention citoyenne sur la politique vis-à-vis des drogues"
+   },
+   {
+    "type": "position",
+    "question": "justice_cannabis",
+    "intitule": "Faut-il légaliser la vente de cannabis à usage récréatif aux adultes, sous contrôle de l'État ?",
+    "entite": "candidat_raphael_glucksmann",
+    "nom": "Raphaël Glucksmann",
+    "valeur": 0,
+    "origine": "declaration",
+    "date": "2025-06-23",
+    "proposition_anonymisee": "Organiser une convention citoyenne sur la politique en matière de drogues, notamment sur la question de la légalisation du cannabis.",
+    "citation_courte": "Organiser une convention citoyenne sur la politique vis-à-vis des drogues"
+   },
+   {
+    "type": "position",
+    "question": "energie_nouveaux_reacteurs",
+    "intitule": "Faut-il construire de nouveaux réacteurs nucléaires ?",
+    "entite": "parti_place_publique",
+    "nom": "Place publique",
+    "valeur": 1,
+    "origine": "declaration",
+    "date": "2025-06-23",
+    "proposition_anonymisee": "Conforter le nucléaire en assurant la sûreté des centrales existantes et la construction à temps de nouveaux réacteurs.",
+    "citation_courte": "en assurant la sûreté des centrales existantes et la construction à temps de nouvelles unités"
+   },
+   {
+    "type": "position",
+    "question": "energie_nouveaux_reacteurs",
+    "intitule": "Faut-il construire de nouveaux réacteurs nucléaires ?",
+    "entite": "candidat_raphael_glucksmann",
+    "nom": "Raphaël Glucksmann",
+    "valeur": 1,
+    "origine": "declaration",
+    "date": "2025-06-23",
+    "proposition_anonymisee": "Conforter le nucléaire en assurant la sûreté des centrales existantes et la construction à temps de nouveaux réacteurs.",
+    "citation_courte": "en assurant la sûreté des centrales existantes et la construction à temps de nouvelles unités"
+   },
+   {
+    "type": "position",
+    "question": "finances_effectifs_fp",
+    "intitule": "Faut-il réduire les effectifs de la fonction publique ?",
+    "entite": "parti_place_publique",
+    "nom": "Place publique",
+    "valeur": -1,
+    "origine": "declaration",
+    "date": "2025-06-23",
+    "proposition_anonymisee": "Recruter des agents publics là où les besoins sont criants, notamment dans la justice et l'administration pénitentiaire, et revaloriser leurs salaires.",
+    "citation_courte": "Revaloriser les salaires des agents, recruter là où les besoins sont criants"
+   },
+   {
+    "type": "position",
+    "question": "finances_effectifs_fp",
+    "intitule": "Faut-il réduire les effectifs de la fonction publique ?",
+    "entite": "candidat_raphael_glucksmann",
+    "nom": "Raphaël Glucksmann",
+    "valeur": -1,
+    "origine": "declaration",
+    "date": "2025-06-23",
+    "proposition_anonymisee": "Recruter des agents publics là où les besoins sont criants, notamment dans la justice et l'administration pénitentiaire, et revaloriser leurs salaires.",
+    "citation_courte": "Revaloriser les salaires des agents, recruter là où les besoins sont criants"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_effp_presse_publicsenat_contre_budget_rn",
+   "organisme": "Public Sénat",
+   "titre": "140 milliards d'euros d'économies d'ici 2032 : l'effort radical proposé par Marine Le Pen pour redresser les finances publiques",
+   "url": "https://www.publicsenat.fr/actualites/politique/140-milliards-deuros-deconomies-dici-2032-leffort-radical-propose-par-marine-le-pen-pour-redresser-les-f",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-10-06",
+   "type": "presse",
+   "note": "Confirme la conférence de presse du 6 octobre 2026 au siège du RN (Marine Le Pen, Jordan Bardella, Jean-Philippe Tanguy) et cite les annexes du contre-budget : « L'ajustement des effectifs à la suite de la rationalisation des compétences des collectivités » (baisse de dépenses de 800 millions d'euros selon le document du RN)."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "finances_effectifs_fp",
+    "intitule": "Faut-il réduire les effectifs de la fonction publique ?",
+    "entite": "parti_rn",
+    "nom": "Rassemblement national",
+    "valeur": 1,
+    "origine": "declaration",
+    "date": "2026-10-06",
+    "proposition_anonymisee": "Supprimer la plupart des agences de l’État et simplifier l’organisation territoriale, ce qui réduirait le nombre d’agents publics, une partie des départs en retraite n’étant pas remplacée.",
+    "citation_courte": "une diminution du nombre d’agents publics nécessaires"
+   },
+   {
+    "type": "position",
+    "question": "finances_effectifs_fp",
+    "intitule": "Faut-il réduire les effectifs de la fonction publique ?",
+    "entite": "candidat_marine_le_pen",
+    "nom": "Marine Le Pen",
+    "valeur": 1,
+    "origine": "declaration",
+    "date": "2026-10-06",
+    "proposition_anonymisee": "Supprimer la plupart des agences de l’État et simplifier l’organisation territoriale, ce qui réduirait le nombre d’agents publics, une partie des départs en retraite n’étant pas remplacée.",
+    "citation_courte": "une diminution du nombre d’agents publics nécessaires"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "ene_senat_debat_ppe3_2026",
+   "organisme": "Sénat",
+   "titre": "Compte rendu analytique de la séance du 23 février 2026 — débat sur la programmation pluriannuelle de l'énergie",
+   "url": "https://www.senat.fr/cra/s20260223/s20260223_mono.html",
+   "date_publication": "2026-02-23",
+   "type": "declaration",
+   "note": "Roland Lescure, ministre de l'économie, des finances et de la souveraineté industrielle, énergétique et numérique : « Sur les 40 gigawatts visés en 2035, 24 sont déjà installés » (éolien terrestre) ; « Nous privilégions la remotorisation des éoliennes terrestres existantes ». Daniel Gremillet (sénateur) : « quatorze réacteurs EPR2, contre six dans la PPE 3 et huit en option ».",
+   "date_consultation": "2026-12-17"
+  },
+  "elements": [
+   {
+    "type": "indicateur",
+    "id": "energie_eolien_terrestre_puissance",
+    "titre": "Puissance éolienne terrestre raccordée (fin de période)",
+    "unite": "GW",
+    "serie": [
+     {
+      "periode": "2022",
+      "valeur": 20.4
+     },
+     {
+      "periode": "2023",
+      "valeur": 22.0
+     },
+     {
+      "periode": "2024",
+      "valeur": 23.5
+     },
+     {
+      "periode": "2025",
+      "valeur": 24.1
+     },
+     {
+      "periode": "30/06/2026",
+      "valeur": 24.4
+     }
+    ],
+    "nature": "fait",
+    "note_methodo": "Puissance du parc éolien terrestre au 31 décembre de chaque année (au 30 juin pour 2026), telle que publiée dans le tableau de bord trimestriel du SDES de la période (première publication, non révisée ensuite ici). Les chiffres de RTE (France métropolitaine, 23,9 GW fin 2025) diffèrent légèrement par le périmètre et la date d'arrêté. Objectif : le ministre chargé de l'énergie a indiqué au Sénat le 23/02/2026 viser 40 GW en 2035 (« Sur les 40 gigawatts visés en 2035, 24 sont déjà installés »). Le décret PPE du 12/02/2026 (art. 2 et 3) plafonne jusqu'à fin 2028 le rythme de soutien public à l'éolien terrestre et privilégie le renouvellement des parcs existants."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "fin_senat_dossier_ppl_impot_plancher",
+   "organisme": "Sénat",
+   "titre": "Dossier législatif — Proposition de loi instaurant un impôt plancher de 2 % sur le patrimoine des ultrariches (ppl24-380)",
+   "url": "https://www.senat.fr/dossier-legislatif/ppl24-380.html",
+   "date_consultation": "2026-12-17",
+   "type": "texte_juridique",
+   "note": "Dépôt à l'Assemblée le 7 janvier 2025 ; adoption par l'Assemblée en séance le 20 février 2025 (texte n° 58) ; rejet par le Sénat en séance le 12 juin 2025 ; transmis en deuxième lecture à l'Assemblée (texte n° 1579)."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "finances_impot_hauts_patrimoines",
+    "intitule": "Faut-il instaurer un impôt minimum sur les plus grands patrimoines ?",
+    "entite": "parti_ecologistes",
+    "nom": "Les Écologistes",
+    "valeur": 2,
+    "origine": "declaration",
+    "date": "2025-01-07",
+    "proposition_anonymisee": "Instaurer un impôt plancher garantissant que les patrimoines de plus de 100 millions d'euros paient chaque année au moins 2 % de leur valeur en impôts.",
+    "citation_courte": "afin de s’assurer qu’ils paient au moins 2 % de leur fortune en impôts"
+   },
+   {
+    "type": "position",
+    "question": "finances_impot_hauts_patrimoines",
+    "intitule": "Faut-il instaurer un impôt minimum sur les plus grands patrimoines ?",
+    "entite": "candidat_delphine_batho",
+    "nom": "Delphine Batho",
+    "valeur": 2,
+    "origine": "declaration",
+    "date": "2025-01-07",
+    "proposition_anonymisee": "Instaurer un impôt plancher garantissant que les patrimoines de plus de 100 millions d'euros paient chaque année au moins 2 % de leur valeur en impôts.",
+    "citation_courte": "afin de s’assurer qu’ils paient au moins 2 % de leur fortune en impôts"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "fin_senat_rapport_689_impot_plancher",
+   "organisme": "Sénat — commission des finances",
+   "titre": "Rapport n° 689 (2024-2025) sur la proposition de loi instaurant un impôt plancher de 2 % sur le patrimoine des ultrariches (rapporteur : Emmanuel Capus)",
+   "url": "https://www.senat.fr/rap/l24-689/l24-6891.pdf",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2025-06-04",
+   "type": "rapport_institutionnel",
+   "note": "Rapport de la commission (qui a proposé le rejet). Il rapporte la note IPP n° 92 (Bach, Bozio, Guillouzouic, Malgouyres, juin 2023, données 2016) : taux effectif d'imposition tous impôts directs compris passant de 46 % pour les 0,1 % de foyers les plus riches à 26 % pour les 0,0002 % les plus riches, en rapportant les impôts au « revenu économique ». Il rapporte l'estimation de Gabriel Zucman (rendement de 15 à 25 Md€, environ 20 Md€, 1 600 à 1 800 foyers) et celle d'Antoine Levy (2 à 3 Md€ si l'impôt sur les sociétés est pris en compte). Il rappelle la jurisprudence du Conseil constitutionnel : taux de 0,5 % admis sans plafonnement (décision 2011-638 DC), taux de 1,8 % validé seulement avec plafonnement (décision 2012-662 DC)."
+  },
+  "elements": [
+   {
+    "type": "argument",
+    "question": "finances_impot_hauts_patrimoines",
+    "camp": "arguments_pour",
+    "n": 1,
+    "nature": "fait",
+    "texte": "Selon l'Institut des politiques publiques (données 2016), le taux effectif d'imposition, tous impôts directs compris, passe de 46 % du revenu économique pour les 0,1 % de foyers les plus riches à 26 % pour les 0,0002 % les plus riches : l'impôt devient régressif tout en haut."
+   },
+   {
+    "type": "argument",
+    "question": "finances_impot_hauts_patrimoines",
+    "camp": "arguments_pour",
+    "n": 3,
+    "nature": "projection",
+    "texte": "Le rendement pourrait être important : son concepteur, Gabriel Zucman, l'évalue entre 15 et 25 Md€ par an pour 1 600 à 1 800 foyers, ce qui pèserait dans la réduction du déficit."
+   },
+   {
+    "type": "argument",
+    "question": "finances_impot_hauts_patrimoines",
+    "camp": "arguments_contre",
+    "n": 3,
+    "nature": "fait",
+    "texte": "Le dispositif est juridiquement fragile : le Conseil constitutionnel n'a validé un taux de 1,8 % sur le patrimoine qu'avec un plafonnement en fonction des revenus, absent ici ; et en tenant compte de l'impôt sur les sociétés, le rendement tomberait à 2 ou 3 Md€ selon un économiste entendu par le Sénat."
+   },
+   {
+    "type": "consensus",
+    "question": "finances_impot_hauts_patrimoines",
+    "niveau": "divise",
+    "note": "Les économistes divergent. Les travaux de l'IPP et du CAE établissent une baisse du taux effectif d'imposition au sommet et un exil fiscal limité, mais le même Focus du CAE souligne l'ampleur des réactions d'optimisation. Les estimations de rendement vont de 2 à 3 Md€ à 15 à 25 Md€ selon les hypothèses (rapport du Sénat, qui a recommandé le rejet)."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "jus_senat_rapport780_courtes_peines",
+   "organisme": "Sénat — commission des lois",
+   "titre": "Rapport n° 780 (2024-2025) de M. Stéphane Le Rudulier sur la proposition de loi visant à faire exécuter les peines d'emprisonnement ferme",
+   "url": "https://www.senat.fr/rap/l24-780/l24-7801.pdf",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2025-06-25",
+   "type": "rapport_institutionnel",
+   "note": "« L'essentiel », p. 5-7 : règles d'aménagement issues de la loi du 23 mars 2019, 18 000 condamnés à de la prison ferme non détenus au 1er avril 2025 contre 12 500 au 1er janvier 2021."
+  },
+  "elements": [
+   {
+    "type": "argument",
+    "question": "justice_alternatives_incarceration",
+    "camp": "arguments_contre",
+    "n": 1,
+    "nature": "fait",
+    "texte": "Le système actuel a eu des effets pervers : selon le rapport du Sénat, le seuil a été « repoussé vers des peines plus longues » (peines de six mois à un an : 27 786 en 2019, 41 947 en 2024) et 18 000 condamnés à de la prison ferme n'étaient pas détenus au 1er avril 2025."
+   },
+   {
+    "type": "consensus",
+    "question": "justice_alternatives_incarceration",
+    "niveau": "partiel",
+    "note": "Les travaux disponibles (IPP, note n° 120, décembre 2025 ; Cour des comptes, décembre 2026) s'accordent sur un point : la surveillance électronique et la libération conditionnelle réduisent la récidive par rapport à la détention ferme, même après correction des différences de profil ; le travail d'intérêt général fait à peu près jeu égal avec la prison. Les mêmes travaux et le rapport du Sénat n° 780 relèvent un risque d'allongement des peines prononcées lorsque l'aménagement est systématisé. Le débat porte sur les règles d'aménagement plus que sur l'intérêt des alternatives."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_enr_senat_scrutin_281_2023",
+   "organisme": "Sénat",
+   "titre": "Scrutin n°281 — séance du 9 mai 2023 — ensemble du texte de la CMP sur le projet de loi d'accélération des procédures liées à la construction de nouvelles installations nucléaires",
+   "url": "https://www.senat.fr/scrutin-public/2022/scr2022-281.html",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2023-05-09",
+   "type": "vote_parlementaire",
+   "note": "Page lue le 2026-12-17. 343 votants, 328 suffrages exprimés, 315 pour, 13 contre, 15 abstentions : adopté. Groupe Les Républicains : 145 sénateurs, pour 144, ne prend pas part au vote 1 (le président du Sénat) ; M. Bruno Retailleau figure parmi les votes pour. Groupe Socialiste, Écologiste et Républicain : pour 62, contre 1 (non utilisé pour le PS, dont la position de vote retenue est celle du groupe à l'Assemblée)."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "energie_nouveaux_reacteurs",
+    "intitule": "Faut-il construire de nouveaux réacteurs nucléaires ?",
+    "entite": "candidat_bruno_retailleau",
+    "nom": "Bruno Retailleau",
+    "valeur": 2,
+    "origine": "vote",
+    "date": "2023-05-09",
+    "proposition_anonymisee": "A voté pour la loi de 2023 qui accélère la construction de nouveaux réacteurs nucléaires près des sites existants.",
+    "citation_courte": null
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_pp_senat_rapport219_peines_planchers",
+   "organisme": "Sénat — commission des lois",
+   "titre": "Rapport n° 219 (2026-2027) de Mme Jacqueline Eustache-Brinio sur la proposition de loi visant à instaurer des peines planchers pour les crimes et délits commis contre les membres de la force publique et les pompiers — dont l'intervention de M. Marc-Philippe Daubresse (groupe Les Républicains) en commission des lois du Sénat le 2 décembre 2026",
+   "url": "https://www.senat.fr/rap/l26-219/l26-219_mono.html",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-12-02",
+   "type": "rapport_institutionnel",
+   "note": "Relu le 2026-12-22 (synthèse et compte rendu « Examen en commission — mercredi 2 décembre 2026 », commission des lois du Sénat présidée par Mme Muriel Jourda). M. Marc-Philippe Daubresse, sénateur LR, vice-président de la commission, n'est pas présenté comme orateur désigné (le compte rendu de commission du Sénat ne désigne pas d'orateurs de groupe) mais engage explicitement son groupe : « pour sa part, la majorité sénatoriale, et singulièrement le groupe Les Républicains, y est favorable, sous réserve du respect des conditions rappelées par la rapporteure ». Le rapport rappelle que le Sénat a adopté le 31 janvier 2017 la proposition de loi n° 126 (2016-2017) de François-Noël Buffet et Bruno Retailleau, dont l’article 8 rétablissait des peines minimales. La commission a proposé de ne pas adopter ce texte du groupe UNT, jugé « insuffisamment abouti » ; en séance, le 10 décembre 2026, l’article unique a été supprimé (scrutin n° 260, https://www.senat.fr/scrutin-public/2026/scr2026-260.html : 326 pour la suppression, dont 123 sénateurs LR, 18 contre). Ce scrutin n’est pas retenu comme vote sur la question : il porte sur un dispositif particulier (victimes limitées aux forces de l’ordre et pompiers, dérogation réservée à des « garanties exceptionnelles d’insertion ou de réinsertion », suppression des règles d’aménagement des courtes peines), que la commission rejette sans rejeter le principe."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "justice_peines_planchers",
+    "intitule": "Faut-il instaurer des peines minimales de prison pour certains délits, que le juge ne pourrait écarter que par une décision spécialement motivée ?",
+    "entite": "parti_lr",
+    "nom": "Les Républicains",
+    "valeur": 2,
+    "origine": "declaration",
+    "date": "2026-10-13",
+    "proposition_anonymisee": "Instaurer des peines minimales de prison ferme dès la première condamnation pour violences volontaires, sauf décision spécialement motivée du juge.",
+    "citation_courte": "garantir l’exécution effective d’une peine minimale dès la première condamnation pour violences volontaires"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "ene_sdes_eolien_t2_2026",
+   "organisme": "SDES (ministère de la Transition écologique)",
+   "titre": "Tableau de bord : éolien — Deuxième trimestre 2026",
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/tableau-de-bord-eolien-deuxieme-trimestre-2026",
+   "date_publication": "2026-09-04",
+   "type": "statistique_officielle",
+   "date_consultation": "2026-12-17"
+  },
+  "elements": [
+   {
+    "type": "indicateur",
+    "id": "energie_eolien_terrestre_puissance",
+    "titre": "Puissance éolienne terrestre raccordée (fin de période)",
+    "unite": "GW",
+    "serie": [
+     {
+      "periode": "2022",
+      "valeur": 20.4
+     },
+     {
+      "periode": "2023",
+      "valeur": 22.0
+     },
+     {
+      "periode": "2024",
+      "valeur": 23.5
+     },
+     {
+      "periode": "2025",
+      "valeur": 24.1
+     },
+     {
+      "periode": "30/06/2026",
+      "valeur": 24.4
+     }
+    ],
+    "nature": "fait",
+    "note_methodo": "Puissance du parc éolien terrestre au 31 décembre de chaque année (au 30 juin pour 2026), telle que publiée dans le tableau de bord trimestriel du SDES de la période (première publication, non révisée ensuite ici). Les chiffres de RTE (France métropolitaine, 23,9 GW fin 2025) diffèrent légèrement par le périmètre et la date d'arrêté. Objectif : le ministre chargé de l'énergie a indiqué au Sénat le 23/02/2026 viser 40 GW en 2035 (« Sur les 40 gigawatts visés en 2035, 24 sont déjà installés »). Le décret PPE du 12/02/2026 (art. 2 et 3) plafonne jusqu'à fin 2028 le rythme de soutien public à l'éolien terrestre et privilégie le renouvellement des parcs existants."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "ene_sdes_eolien_t4_2022",
+   "organisme": "SDES (ministère de la Transition écologique)",
+   "titre": "Tableau de bord : éolien — Quatrième trimestre 2022",
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/tableau-de-bord-eolien-quatrieme-trimestre-2022-0",
+   "date_publication": "2023-02-24",
+   "type": "statistique_officielle",
+   "date_consultation": "2026-12-17"
+  },
+  "elements": [
+   {
+    "type": "indicateur",
+    "id": "energie_eolien_terrestre_puissance",
+    "titre": "Puissance éolienne terrestre raccordée (fin de période)",
+    "unite": "GW",
+    "serie": [
+     {
+      "periode": "2022",
+      "valeur": 20.4
+     },
+     {
+      "periode": "2023",
+      "valeur": 22.0
+     },
+     {
+      "periode": "2024",
+      "valeur": 23.5
+     },
+     {
+      "periode": "2025",
+      "valeur": 24.1
+     },
+     {
+      "periode": "30/06/2026",
+      "valeur": 24.4
+     }
+    ],
+    "nature": "fait",
+    "note_methodo": "Puissance du parc éolien terrestre au 31 décembre de chaque année (au 30 juin pour 2026), telle que publiée dans le tableau de bord trimestriel du SDES de la période (première publication, non révisée ensuite ici). Les chiffres de RTE (France métropolitaine, 23,9 GW fin 2025) diffèrent légèrement par le périmètre et la date d'arrêté. Objectif : le ministre chargé de l'énergie a indiqué au Sénat le 23/02/2026 viser 40 GW en 2035 (« Sur les 40 gigawatts visés en 2035, 24 sont déjà installés »). Le décret PPE du 12/02/2026 (art. 2 et 3) plafonne jusqu'à fin 2028 le rythme de soutien public à l'éolien terrestre et privilégie le renouvellement des parcs existants."
+   },
+   {
+    "type": "indicateur",
+    "id": "energie_eolien_part_consommation",
+    "titre": "Part de la consommation d'électricité couverte par la production éolienne (terrestre et en mer)",
+    "unite": "% de la consommation",
+    "serie": [
+     {
+      "periode": "2022",
+      "valeur": 8.3
+     },
+     {
+      "periode": "2024",
+      "valeur": 10.5
+     },
+     {
+      "periode": "2025",
+      "valeur": 10.9
+     }
+    ],
+    "nature": "fait",
+    "note_methodo": "Production éolienne annuelle (terrestre et en mer) rapportée à la consommation électrique française, telle qu'indiquée dans les tableaux de bord éolien du SDES du 4e trimestre (2025 : 10,9 %, soit +0,3 point par rapport à 2024). Le tableau de bord du 4e trimestre 2023 ne donnait pas cette part : 2023 absent. Périmètre (métropole ou France entière) non précisé par la source."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "ene_sdes_eolien_t4_2023",
+   "organisme": "SDES (ministère de la Transition écologique)",
+   "titre": "Tableau de bord : éolien — Quatrième trimestre 2023",
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/tableau-de-bord-eolien-quatrieme-trimestre-2023-0",
+   "date_publication": "2024-02-23",
+   "type": "statistique_officielle",
+   "date_consultation": "2026-12-17"
+  },
+  "elements": [
+   {
+    "type": "indicateur",
+    "id": "energie_eolien_terrestre_puissance",
+    "titre": "Puissance éolienne terrestre raccordée (fin de période)",
+    "unite": "GW",
+    "serie": [
+     {
+      "periode": "2022",
+      "valeur": 20.4
+     },
+     {
+      "periode": "2023",
+      "valeur": 22.0
+     },
+     {
+      "periode": "2024",
+      "valeur": 23.5
+     },
+     {
+      "periode": "2025",
+      "valeur": 24.1
+     },
+     {
+      "periode": "30/06/2026",
+      "valeur": 24.4
+     }
+    ],
+    "nature": "fait",
+    "note_methodo": "Puissance du parc éolien terrestre au 31 décembre de chaque année (au 30 juin pour 2026), telle que publiée dans le tableau de bord trimestriel du SDES de la période (première publication, non révisée ensuite ici). Les chiffres de RTE (France métropolitaine, 23,9 GW fin 2025) diffèrent légèrement par le périmètre et la date d'arrêté. Objectif : le ministre chargé de l'énergie a indiqué au Sénat le 23/02/2026 viser 40 GW en 2035 (« Sur les 40 gigawatts visés en 2035, 24 sont déjà installés »). Le décret PPE du 12/02/2026 (art. 2 et 3) plafonne jusqu'à fin 2028 le rythme de soutien public à l'éolien terrestre et privilégie le renouvellement des parcs existants."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "ene_sdes_eolien_t4_2024",
+   "organisme": "SDES (ministère de la Transition écologique)",
+   "titre": "Tableau de bord : éolien — Quatrième trimestre 2024",
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/tableau-de-bord-eolien-quatrieme-trimestre-2024-0",
+   "date_publication": "2025-02-27",
+   "type": "statistique_officielle",
+   "date_consultation": "2026-12-17"
+  },
+  "elements": [
+   {
+    "type": "indicateur",
+    "id": "energie_eolien_terrestre_puissance",
+    "titre": "Puissance éolienne terrestre raccordée (fin de période)",
+    "unite": "GW",
+    "serie": [
+     {
+      "periode": "2022",
+      "valeur": 20.4
+     },
+     {
+      "periode": "2023",
+      "valeur": 22.0
+     },
+     {
+      "periode": "2024",
+      "valeur": 23.5
+     },
+     {
+      "periode": "2025",
+      "valeur": 24.1
+     },
+     {
+      "periode": "30/06/2026",
+      "valeur": 24.4
+     }
+    ],
+    "nature": "fait",
+    "note_methodo": "Puissance du parc éolien terrestre au 31 décembre de chaque année (au 30 juin pour 2026), telle que publiée dans le tableau de bord trimestriel du SDES de la période (première publication, non révisée ensuite ici). Les chiffres de RTE (France métropolitaine, 23,9 GW fin 2025) diffèrent légèrement par le périmètre et la date d'arrêté. Objectif : le ministre chargé de l'énergie a indiqué au Sénat le 23/02/2026 viser 40 GW en 2035 (« Sur les 40 gigawatts visés en 2035, 24 sont déjà installés »). Le décret PPE du 12/02/2026 (art. 2 et 3) plafonne jusqu'à fin 2028 le rythme de soutien public à l'éolien terrestre et privilégie le renouvellement des parcs existants."
+   },
+   {
+    "type": "indicateur",
+    "id": "energie_eolien_part_consommation",
+    "titre": "Part de la consommation d'électricité couverte par la production éolienne (terrestre et en mer)",
+    "unite": "% de la consommation",
+    "serie": [
+     {
+      "periode": "2022",
+      "valeur": 8.3
+     },
+     {
+      "periode": "2024",
+      "valeur": 10.5
+     },
+     {
+      "periode": "2025",
+      "valeur": 10.9
+     }
+    ],
+    "nature": "fait",
+    "note_methodo": "Production éolienne annuelle (terrestre et en mer) rapportée à la consommation électrique française, telle qu'indiquée dans les tableaux de bord éolien du SDES du 4e trimestre (2025 : 10,9 %, soit +0,3 point par rapport à 2024). Le tableau de bord du 4e trimestre 2023 ne donnait pas cette part : 2023 absent. Périmètre (métropole ou France entière) non précisé par la source."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "ene_sdes_eolien_t4_2025",
+   "organisme": "SDES (ministère de la Transition écologique)",
+   "titre": "Tableau de bord : éolien — Quatrième trimestre 2025",
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/tableau-de-bord-eolien-quatrieme-trimestre-2025",
+   "date_publication": "2026-02-27",
+   "type": "statistique_officielle",
+   "date_consultation": "2026-12-17"
+  },
+  "elements": [
+   {
+    "type": "indicateur",
+    "id": "energie_eolien_terrestre_puissance",
+    "titre": "Puissance éolienne terrestre raccordée (fin de période)",
+    "unite": "GW",
+    "serie": [
+     {
+      "periode": "2022",
+      "valeur": 20.4
+     },
+     {
+      "periode": "2023",
+      "valeur": 22.0
+     },
+     {
+      "periode": "2024",
+      "valeur": 23.5
+     },
+     {
+      "periode": "2025",
+      "valeur": 24.1
+     },
+     {
+      "periode": "30/06/2026",
+      "valeur": 24.4
+     }
+    ],
+    "nature": "fait",
+    "note_methodo": "Puissance du parc éolien terrestre au 31 décembre de chaque année (au 30 juin pour 2026), telle que publiée dans le tableau de bord trimestriel du SDES de la période (première publication, non révisée ensuite ici). Les chiffres de RTE (France métropolitaine, 23,9 GW fin 2025) diffèrent légèrement par le périmètre et la date d'arrêté. Objectif : le ministre chargé de l'énergie a indiqué au Sénat le 23/02/2026 viser 40 GW en 2035 (« Sur les 40 gigawatts visés en 2035, 24 sont déjà installés »). Le décret PPE du 12/02/2026 (art. 2 et 3) plafonne jusqu'à fin 2028 le rythme de soutien public à l'éolien terrestre et privilégie le renouvellement des parcs existants."
+   },
+   {
+    "type": "indicateur",
+    "id": "energie_eolien_part_consommation",
+    "titre": "Part de la consommation d'électricité couverte par la production éolienne (terrestre et en mer)",
+    "unite": "% de la consommation",
+    "serie": [
+     {
+      "periode": "2022",
+      "valeur": 8.3
+     },
+     {
+      "periode": "2024",
+      "valeur": 10.5
+     },
+     {
+      "periode": "2025",
+      "valeur": 10.9
+     }
+    ],
+    "nature": "fait",
+    "note_methodo": "Production éolienne annuelle (terrestre et en mer) rapportée à la consommation électrique française, telle qu'indiquée dans les tableaux de bord éolien du SDES du 4e trimestre (2025 : 10,9 %, soit +0,3 point par rapport à 2024). Le tableau de bord du 4e trimestre 2023 ne donnait pas cette part : 2023 absent. Périmètre (métropole ou France entière) non précisé par la source."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_altinc_lisnard_securite",
+   "organisme": "Nouvelle Énergie",
+   "titre": "Notre programme — Sécurité",
+   "url": "https://www.unenouvelleenergie.fr/notre-programme/securite/",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-11-17",
+   "type": "programme",
+   "note": "Page non datée ; le plan du site (https://www.unenouvelleenergie.fr/pages-sitemap.xml) donne une dernière modification au 2026-11-17, date retenue. Partie 4 « Mettre fin à l'impunité judiciaire : des peines réelles, exécutées » : « supprimer les réductions de peine automatiques, mettre fin aux aménagements dès l'audience, rétablir les peines planchers pour les récidivistes, appliquer systématiquement une sanction, même courte, dès la première infraction ». Pour les mineurs : « généraliser les travaux d'intérêt général dès le premier acte délictueux ». [Peines planchers] Page lue le 2026-12-17 (non datée) : « Il faut un basculement radical et supprimer les réductions de peine automatiques, mettre fin aux aménagements dès l’audience, rétablir les peines planchers pour les récidivistes, appliquer systématiquement une sanction, même courte, dès la première infraction […] ». La date retenue pour la position est celle de la consultation. [Vidéo algorithmique] Page lue le 2026-12-17 (pas de date). Section 1 : « moderniser les outils (vidéoprotection, radios numériques, IA de prévention » […]. La page ne dit pas que l'« IA de prévention » analyse les images des caméras, ni rien sur une autorisation permanente : piste seulement (a_verifier). [Fusion lors de la consolidation du thème justice : ids pos_pp_lisnard_securite et pos_vsa_lisnard_securite retirés, même URL ; date des positions harmonisée au 2026-11-17.]"
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "justice_peines_planchers",
+    "intitule": "Faut-il instaurer des peines minimales de prison pour certains délits, que le juge ne pourrait écarter que par une décision spécialement motivée ?",
+    "entite": "candidat_david_lisnard",
+    "nom": "David Lisnard",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-11-17",
+    "proposition_anonymisee": "Rétablir les peines minimales pour les récidivistes et appliquer une sanction, même courte, dès la première infraction.",
+    "citation_courte": "rétablir les peines planchers pour les récidivistes"
+   },
+   {
+    "type": "position",
+    "question": "justice_alternatives_incarceration",
+    "intitule": "Faut-il privilégier les peines alternatives (bracelet électronique, travail d'intérêt général) à la prison pour les courtes peines ?",
+    "entite": "candidat_david_lisnard",
+    "nom": "David Lisnard",
+    "valeur": -2,
+    "origine": "programme",
+    "date": "2026-11-17",
+    "proposition_anonymisee": "Mettre fin aux aménagements de peine décidés dès l'audience et appliquer une sanction, même courte, dès la première infraction.",
+    "citation_courte": "mettre fin aux aménagements dès l’audience"
+   },
+   {
+    "type": "position",
+    "question": "justice_mineurs",
+    "intitule": "Faut-il réduire l'atténuation de peine liée à la minorité pour les 16-18 ans auteurs des faits les plus graves ?",
+    "entite": "candidat_david_lisnard",
+    "nom": "David Lisnard",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-11-17",
+    "proposition_anonymisee": "Abaisser la majorité pénale à 16 ans et faire de la non-application de l'atténuation de peine liée à la minorité la règle dès 13 ans.",
+    "citation_courte": "inverser le principe de l'excuse de minorité dès 13 ans"
+   }
+  ]
+ }
+]

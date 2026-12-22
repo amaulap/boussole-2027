@@ -40,6 +40,13 @@ Règles :
 - **Votes** : la position est celle de la majorité du groupe. Si le groupe est divisé à plus d'un tiers, ±1 au
   lieu de ±2 ; si personne n'a voté ou si le scrutin ne porte pas exactement sur la mesure, ne pas l'utiliser.
   Le vote porte la date du scrutin.
+  *Précisions de la vérification (phase 4)* : un vote sur un texte ou un article qui porte directement sur la
+  mesure vaut ±2 dans les deux sens ; voter **pour** un amendement qui impose l'inverse de la mesure vaut -2, mais
+  voter **contre** un tel amendement (simple rejet) ne vaut que +1. Un vote d'un groupe pluripartite (GDR,
+  Écologiste et Social…) n'est attribué à un parti que si les votants en sont membres (§4), et un vote où
+  seulement 1 ou 2 membres du groupe ont voté est trop peu représentatif : `a_verifier`.
+  Le texte de l'amendement, le rapport ou le compte rendu cités avec un scrutin sont des sources complémentaires
+  (objet du vote) : seule la page du scrutin prouve le vote.
 - **Une mesure plus forte compte comme « pour »** (ex. pour une question « augmenter », un programme qui propose
   une forte augmentation = +2). Une mesure de sens contraire compte comme « contre ».
 - **Positions qui ont changé** : retenir la plus récente et dater ; mentionner l'ancienne dans la note si utile.
@@ -89,3 +96,17 @@ Règles :
 
 15 mots maximum, **recopiés mot pour mot** de la source, entre guillemets dans l'app. Facultative. Jamais
 reformulée.
+
+## 7. Décision du 2026-12-22 : mesure de sens contraire
+
+Proposer l'inverse de la mesure compte comme « contre », même si la mesure n'est pas nommée. Exemple validé par
+l'utilisateur : réclamer une baisse des taxes sur les carburants et combustibles = **-1** sur « reprendre la hausse
+de la taxe carbone » (la composante carbone fait partie de ces taxes). On code -1, pas -2, sauf opposition explicite
+à la taxe carbone elle-même.
+
+Application lors de la vérification (phase 4) : la même règle vaut pour les autres questions (ex. « peines de
+prison courtes dès la première infraction » = -1 sur « privilégier les peines alternatives » ; « supprimer
+l'impôt sur la fortune existant » = -1 sur « instaurer un impôt minimum »). Une **proposition inverse explicite et
+chiffrée** sur l'objet même de la question (ex. recrutements massifs de fonctionnaires face à « réduire les
+effectifs ») reste -2 (§2). Un engagement général (« aucun impôt n'augmente ») n'est retenu que s'il exclut
+littéralement la mesure, et la proposition anonymisée doit le dire.

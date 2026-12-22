@@ -1,0 +1,535 @@
+[
+ {
+  "source": {
+   "id": "pos_effp_lisnard_faq_fonctionnaires",
+   "organisme": "Nouvelle Énergie (mouvement de David Lisnard)",
+   "titre": "Quel candidat à la présidentielle 2027 veut réduire le nombre de fonctionnaires ?",
+   "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-reduire-le-nombre-de-fonctionnaires/",
+   "date_consultation": "2026-12-17",
+   "type": "declaration",
+   "note": "Page du mouvement « Mis à jour le 27 novembre 2026 », qui cite et date les propos de David Lisnard : meeting de Saint-Raphaël du 3 juillet 2026 (« Nous réduirons la masse salariale en ne remplaçant plus l'ensemble des cinq cent mille départs annuels, à commencer par les fonctions administratives ») et BFMTV / Le Figaro du 22 novembre 2026 (pas 720 000 suppressions mais « à peu près quatre cent mille, quatre cent cinquante mille en moins » sur le quinquennat). Position datée de la déclaration la plus récente (22 novembre 2026)."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "finances_effectifs_fp",
+    "intitule": "Faut-il réduire les effectifs de la fonction publique ?",
+    "entite": "candidat_david_lisnard",
+    "nom": "David Lisnard",
+    "valeur": 2,
+    "origine": "declaration",
+    "date": "2026-11-22",
+    "proposition_anonymisee": "Réduire d’environ 400 000 à 450 000 le nombre d’agents publics sur le quinquennat en ne remplaçant pas une partie des départs, à commencer par les fonctions administratives.",
+    "citation_courte": "à peu près quatre cent mille, quatre cent cinquante mille en moins"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_enr_lisnard_renouveau_civique",
+   "organisme": "Nouvelle Énergie (mouvement de David Lisnard)",
+   "titre": "Notre programme — Générer un renouveau civique (partie énergie)",
+   "url": "https://www.unenouvelleenergie.fr/notre-programme/generer-un-renouveau-civique/",
+   "date_consultation": "2026-12-17",
+   "type": "programme",
+   "note": "[Question nouveaux réacteurs] Page lue le 2026-12-17 ; aucune date de publication lue sur la page (date retenue : version lue). Passage lu : « Favoriser la production d'énergie décarbonée en s'appuyant sur le nucléaire. […] réinvestir les sommes ainsi économisées dans des projets d'avenir, en particulier les nouvelles technologies nucléaires : recherche et développement des technologies laser pour le traitement des déchets, prolongation de la durée de vie des réacteurs jusqu'à 60 ans, construction d'EPR de nouvelle génération, déploiement de mini-réacteurs nucléaires. » [Question taxe carbone] Page lue le 2026-12-17 (non datée ; dernière modification 2026-12-11 selon https://www.unenouvelleenergie.fr/pages-sitemap.xml). Passage : « il faut évaluer un coût à ces externalités négatives, pour facturer la pollution selon le principe pollueur-payeur » ; « Mais la fiscalité environnementale doit respecter trois règles : d’abord se faire à taxation totale constante, ensuite redistribuer les fruits de la taxation au bénéfice des « perdants » des nouvelles dispositions […], enfin préserver la compétitivité des entreprises. » Aucune mention d'une hausse de la composante carbone : piste seulement. (Source fusionnée lors de la consolidation du thème : id pos_tc_lisnard_renouveau_civique retiré, même URL.)"
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "energie_nouveaux_reacteurs",
+    "intitule": "Faut-il construire de nouveaux réacteurs nucléaires ?",
+    "entite": "candidat_david_lisnard",
+    "nom": "David Lisnard",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-12-17",
+    "proposition_anonymisee": "Construire des réacteurs de nouvelle génération et déployer des petits réacteurs, tout en prolongeant les centrales actuelles jusqu'à 60 ans.",
+    "citation_courte": "construction d’EPR de nouvelle génération, déploiement de mini-réacteurs nucléaires"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_iprod_lisnard_ambition",
+   "organisme": "Nouvelle Énergie (mouvement de David Lisnard)",
+   "titre": "Notre programme — Réussir une nouvelle ambition française",
+   "url": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
+   "date_consultation": "2026-12-17",
+   "type": "programme",
+   "note": "Aucune date n'est affichée sur la page ; le plan du site (https://www.unenouvelleenergie.fr/pages-sitemap.xml) donne une dernière modification au 2026-12-01, date retenue. Texte lu : « La baisse de la fiscalité de production doit être intensifiée » ; « L'allègement de la fiscalité des entreprises doit se poursuivre par la diminution des impôts de production à travers la suppression de plusieurs contributions (C3S, CVAE…) ». Le même paragraphe mentionne « la baisse de 10 milliards déjà prévue par le gouvernement », sans préciser de quelle baisse il s'agit : la date de rédaction du texte n'est pas connue."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "finances_impots_production",
+    "intitule": "Faut-il poursuivre la baisse des impôts de production pesant sur les entreprises ?",
+    "entite": "candidat_david_lisnard",
+    "nom": "David Lisnard",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-12-01",
+    "proposition_anonymisee": "Intensifier la baisse des impôts de production, notamment en supprimant la C3S et la CVAE.",
+    "citation_courte": "La baisse de la fiscalité de production doit être intensifiée."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_prison_lisnard_vingt_mille_places",
+   "organisme": "Nouvelle Énergie (mouvement de David Lisnard)",
+   "titre": "Quel candidat à la présidentielle 2027 propose de construire des places de prison ?",
+   "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-propose-de-construire-des-places-de-prison/",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-11-27",
+   "type": "declaration",
+   "note": "Page du mouvement, « Mis à jour le 27 novembre 2026 ». Elle rapporte la déclaration du meeting de Saint-Raphaël du 3 juillet 2026 : « Nous construirons enfin les vingt mille places de prison », « par délégation de service public et en faisant payer les détenus ». Chiffre affiché : « 20 000 places de prison que David Lisnard s’engage à construire »."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "justice_places_prison",
+    "intitule": "Faut-il augmenter fortement le nombre de places de prison ?",
+    "entite": "candidat_david_lisnard",
+    "nom": "David Lisnard",
+    "valeur": 2,
+    "origine": "declaration",
+    "date": "2026-07-03",
+    "proposition_anonymisee": "Construire 20 000 places de prison en délégation de service public, en faisant contribuer les détenus à leur coût.",
+    "citation_courte": "Nous construirons enfin les vingt mille places de prison"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "reg_prog_lisnard_2027",
+   "organisme": "Nouvelle Énergie",
+   "titre": "Le programme de Nouvelle Énergie pour 2027",
+   "url": "https://www.unenouvelleenergie.fr/notre-programme/",
+   "date_consultation": "2026-12-17",
+   "type": "programme",
+   "note": "Programme du mouvement de David Lisnard, en trois axes."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "finances_depense_publique",
+    "intitule": "Faut-il baisser le niveau global de la dépense publique (en part du PIB) ?",
+    "entite": "candidat_david_lisnard",
+    "nom": "David Lisnard",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-12-17",
+    "proposition_anonymisee": "Réduire drastiquement la dépense publique, avec une forte dérégulation et une décentralisation de l’action publique vers l’échelon local.",
+    "citation_courte": "la réduction drastique des dépenses publiques"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "ene_hcc_avis_snbc3_2026",
+   "organisme": "Haut Conseil pour le climat",
+   "titre": "Avis sur le projet de troisième stratégie nationale bas-carbone (SNBC 3) — mars 2026",
+   "url": "https://www.vie-publique.fr/files/rapport/pdf/302525.pdf",
+   "type": "rapport_institutionnel",
+   "note": "p. 13 du PDF : seuls 12 % (1er décile), 23 % (2e) et 36 % (3e) du surcroît d'investissement nécessaire sont rentables et finançables pour les ménages ; p. 31 : SEQE-UE 2, « préciser le rôle de la fiscalité des énergies et du signal-prix », calendrier de sortie des fossiles, 30 % du parc automobile a plus de 15 ans en 2025 (données SDES).",
+   "date_consultation": "2026-12-17"
+  },
+  "elements": [
+   {
+    "type": "argument",
+    "question": "energie_thermique_2035",
+    "camp": "arguments_pour",
+    "n": 2,
+    "nature": "fait",
+    "texte": "Une voiture vendue roule longtemps : en 2025, 30 % du parc avait plus de 15 ans selon le Haut Conseil pour le climat. Des voitures thermiques encore vendues après 2035 circuleraient donc jusque vers 2050, horizon de l'objectif de neutralité carbone."
+   },
+   {
+    "type": "argument",
+    "question": "energie_thermique_2035",
+    "camp": "arguments_contre",
+    "n": 2,
+    "nature": "fait",
+    "texte": "Le passage à l'électrique coûte cher aux ménages modestes : selon le Haut Conseil pour le climat, seuls 12 % du surcroît d'investissement nécessaire (dont la voiture électrique) sont rentables et finançables pour le premier décile de revenus, 23 % pour le deuxième et 36 % pour le troisième."
+   },
+   {
+    "type": "consensus",
+    "question": "energie_thermique_2035",
+    "niveau": "partiel",
+    "note": "Le Haut Conseil pour le climat, instance d'experts indépendants, estime qu'un calendrier clair de sortie des énergies fossiles est nécessaire, tout en soulignant le réalisme incertain de la trajectoire des transports et les difficultés de financement des ménages modestes. Aucune autre synthèse d'experts n'a été lue pour cette fiche : ce niveau de consensus est à confirmer lors de la vérification."
+   },
+   {
+    "type": "argument",
+    "question": "energie_taxe_carbone",
+    "camp": "arguments_contre",
+    "n": 1,
+    "nature": "fait",
+    "texte": "Le Haut Conseil pour le climat relève que les ménages modestes n'ont pas les moyens de changer d'équipement : seuls 12 % du surcroît d'investissement nécessaire (voiture électrique, pompe à chaleur, isolation) sont rentables et finançables pour le premier décile de revenus. Renchérir les énergies fossiles les pénaliserait sans alternative."
+   },
+   {
+    "type": "consensus",
+    "question": "energie_taxe_carbone",
+    "niveau": "partiel",
+    "note": "Les économistes du Conseil d'analyse économique considèrent la tarification du carbone comme l'instrument le plus efficace, à condition de redistribuer les recettes pour la rendre juste. Le Haut Conseil pour le climat demande de « préciser le rôle de la fiscalité des énergies et du signal-prix » et souligne les difficultés d'investissement des ménages modestes. L'accord porte sur l'outil, pas sur son calendrier ni sur son acceptabilité sociale."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "ene_rte_fe2050",
+   "organisme": "RTE (Réseau de transport d'électricité), document hébergé par vie-publique.fr",
+   "titre": "Futurs énergétiques 2050 — Principaux résultats (octobre 2021)",
+   "url": "https://www.vie-publique.fr/files/rapports/fichiers_joints/282232-resume-executif.pdf",
+   "type": "rapport_institutionnel",
+   "note": "Enseignement n° 6, p. 30-31 du PDF : coûts complets annualisés en 2060 (M0 ~77, M1 ~80, M23 ~71, N1 ~66, N2 ~61, N03 ~59 Md€/an) ; écart M23/N2 « de l'ordre de 10 milliards d'euros par an » ; sensibilité au coût du capital (+3 points). Étude de 2021 : RTE en prépare une actualisation (non lue ici).",
+   "date_consultation": "2026-12-17"
+  },
+  "elements": [
+   {
+    "type": "indicateur",
+    "id": "energie_cout_systeme_electrique_2060",
+    "titre": "Coût complet annualisé du système électrique en 2060 selon les scénarios de RTE (étude de 2021)",
+    "unite": "Md€/an",
+    "serie": [
+     {
+      "periode": "M0 (100 % renouvelable en 2050)",
+      "valeur": 77
+     },
+     {
+      "periode": "M1 (renouvelable, sans nouveau nucléaire)",
+      "valeur": 80
+     },
+     {
+      "periode": "M23 (renouvelable, grands parcs, sans nouveau nucléaire)",
+      "valeur": 71
+     },
+     {
+      "periode": "N1 (nouveau nucléaire)",
+      "valeur": 66
+     },
+     {
+      "periode": "N2 (nouveau nucléaire)",
+      "valeur": 61
+     },
+     {
+      "periode": "N03 (nouveau nucléaire, le plus élevé)",
+      "valeur": 59
+     }
+    ],
+    "nature": "projection",
+    "note_methodo": "Valeurs lues sur le graphique « Coûts complets annualisés des scénarios à l'horizon 2060 » (enseignement n° 6, p. 31 du PDF), où RTE les donne arrondies avec le signe « ~ ». Coût complet = production, réseaux de transport et de distribution, flexibilités (stockage, hydrogène, pilotage de la demande), nucléaire y compris aval du cycle et démantèlement, net des recettes d'exportation. Les scénarios M n'ont aucun nouveau réacteur ; les scénarios N en construisent."
+   },
+   {
+    "type": "argument",
+    "question": "energie_nouveaux_reacteurs",
+    "camp": "arguments_pour",
+    "n": 1,
+    "nature": "projection",
+    "texte": "RTE conclut « avec un bon niveau de confiance » que garder au moins 40 GW de nucléaire grâce à de nouveaux réacteurs peut coûter moins cher à long terme qu'un système 100 % renouvelable, qui exige beaucoup de stockage et de réseaux : environ 59 à 66 Md€ par an en 2060 pour ses scénarios avec nouveaux réacteurs, contre 71 à 80 Md€ sans."
+   },
+   {
+    "type": "argument",
+    "question": "energie_nouveaux_reacteurs",
+    "camp": "arguments_contre",
+    "n": 2,
+    "nature": "projection",
+    "texte": "L'intérêt économique dépend du coût de financement : selon RTE, avec un coût du capital supérieur de trois points, un scénario avec nouveaux réacteurs coûterait autant que le meilleur scénario 100 % renouvelable. Le programme repose d'ailleurs sur un prêt public couvrant 60 % du devis et un prix garanti d'environ 100 €/MWh (euros 2024) pendant 40 ans."
+   },
+   {
+    "type": "consensus",
+    "question": "energie_nouveaux_reacteurs",
+    "niveau": "partiel",
+    "note": "RTE, gestionnaire du réseau, juge la construction de nouveaux réacteurs pertinente économiquement à long terme, sous condition d'un financement comparable aux autres technologies bas carbone, et estime que nucléaire et renouvelables sont tous deux nécessaires à une décarbonation rapide. La Cour des comptes souligne des risques persistants de coûts et de délais et une rentabilité non établie à la date de son rapport (janvier 2025). Ces organismes s'accordent sur le besoin de production bas carbone, pas sur le coût du nouveau nucléaire."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "fin_ccomptes_spfp_2026",
+   "organisme": "Cour des comptes",
+   "titre": "La situation et les perspectives des finances publiques — juin 2026",
+   "url": "https://www.vie-publique.fr/files/rapport/pdf/303867.pdf",
+   "date_consultation": "2026-12-17",
+   "type": "rapport_institutionnel",
+   "note": "Copie du rapport de la Cour des comptes hébergée par vie-publique.fr (PDF lu en entier pour la synthèse). Passages utilisés : synthèse (déficit 2025 : 152,5 Md€, 5,1 points de PIB ; dette 3 460,5 Md€, 115,7 points ; charge de la dette 65,7 Md€ ; taux de prélèvements obligatoires 43,6 % du PIB, « le ratio le plus élevé de la zone euro » ; dépense publique 56,6 points de PIB hors crédits d'impôt ; retour sous 3 % jugé « indispensable » ; retour sous 3 % en 2029 exigeant une baisse de la dépense primaire de 0,5 % par an en volume contre + 1,0 % par an avant la crise sanitaire ; France seule parmi les pays endettés de la zone euro à ne pas avoir fait refluer son ratio de dette depuis la crise sanitaire) ; chapitre I (CDHR : 0,4 Md€ contre 2,0 Md€ prévus) ; chapitre III (Portugal : dépense publique d'éducation de 6,5 % du PIB en 2009 à 4,3 % en 2023 sans dégradation des résultats PISA ; compression de la masse salariale publique ayant « érodé les ressources humaines dans des fonctions critiques » ; effets distributifs de la consolidation)."
+  },
+  "elements": [
+   {
+    "type": "indicateur",
+    "id": "finances_prelevements_obligatoires_pib",
+    "titre": "Taux de prélèvements obligatoires",
+    "unite": "% du PIB",
+    "serie": [
+     {
+      "periode": "2019",
+      "valeur": 43.9
+     },
+     {
+      "periode": "2022",
+      "valeur": 45.0
+     },
+     {
+      "periode": "2023",
+      "valeur": 43.2
+     },
+     {
+      "periode": "2024",
+      "valeur": 42.7
+     },
+     {
+      "periode": "2025",
+      "valeur": 43.6
+     }
+    ],
+    "nature": "fait",
+    "note_methodo": "Impôts et cotisations sociales effectives perçus par les administrations publiques et les institutions européennes, rapportés au PIB. Série : Insee Première n° 2106, figure 1 (années 2019 et 2022 à 2025 seulement). Selon la Cour des comptes (rapport de juin 2026, synthèse), le taux de 43,6 % atteint en 2025 est « le ratio le plus élevé de la zone euro »."
+   },
+   {
+    "type": "argument",
+    "question": "finances_deficit_3pct",
+    "camp": "arguments_pour",
+    "n": 3,
+    "nature": "fait",
+    "texte": "Selon la Cour des comptes, la France est le seul pays endetté de la zone euro à ne pas avoir fait refluer son ratio de dette depuis la crise sanitaire, et un retour sous 3 % est « indispensable » pour pouvoir ensuite stabiliser la dette."
+   },
+   {
+    "type": "argument",
+    "question": "finances_deficit_3pct",
+    "camp": "arguments_contre",
+    "n": 2,
+    "nature": "fait",
+    "texte": "L'effort serait inhabituel : selon la Cour des comptes, revenir sous 3 % dès 2029 exigerait de baisser la dépense primaire de 0,5 % par an en volume, après 37 Md€ de hausses d'impôts, alors qu'elle progressait de 1,0 % par an avant la crise sanitaire."
+   },
+   {
+    "type": "consensus",
+    "question": "finances_deficit_3pct",
+    "niveau": "partiel",
+    "note": "La Cour des comptes (rapport de juin 2026) juge le retour sous 3 % indispensable et urgent ; la commission des finances de l'Assemblée souligne la hausse de la charge de la dette. L'OFCE ne conteste pas l'objectif mais chiffre le coût de la consolidation pour la croissance. Le désaccord porte surtout sur le rythme et la composition de l'effort (dépenses ou impôts), moins sur l'objectif lui-même."
+   },
+   {
+    "type": "argument",
+    "question": "finances_depense_publique",
+    "camp": "arguments_pour",
+    "n": 1,
+    "nature": "fait",
+    "texte": "Avec 57,3 % du PIB en 2025, la France a la deuxième dépense publique la plus élevée de l'UE, après la Finlande, contre 49,4 % en moyenne. Ses prélèvements obligatoires sont déjà les plus élevés de la zone euro : réduire le déficit sans hausse d'impôts passe par la dépense."
+   },
+   {
+    "type": "argument",
+    "question": "finances_depense_publique",
+    "camp": "arguments_pour",
+    "n": 2,
+    "nature": "fait",
+    "texte": "Selon la Cour des comptes, le ratio de dépense publique reste 2,0 points au-dessus de son niveau d'avant la crise sanitaire alors que la plupart des mesures exceptionnelles ont pris fin : un « effet de cliquet » qu'elle signale depuis plusieurs années."
+   },
+   {
+    "type": "argument",
+    "question": "finances_depense_publique",
+    "camp": "arguments_pour",
+    "n": 3,
+    "nature": "fait",
+    "texte": "Des baisses ciblées sont possibles sans dégrader le service : la Cour cite le Portugal, où la dépense publique d'éducation est passée de 6,5 % du PIB en 2009 à 4,3 % en 2023 sans dégradation des résultats, les scores PISA ayant progressé de 2006 à 2018."
+   },
+   {
+    "type": "argument",
+    "question": "finances_depense_publique",
+    "camp": "arguments_contre",
+    "n": 3,
+    "nature": "fait",
+    "texte": "La Cour des comptes rappelle qu'une consolidation n'est pas socialement neutre : au Portugal, la compression de la masse salariale publique a érodé les effectifs de fonctions critiques, et le service national de santé souffre d'un déficit chronique de personnels."
+   },
+   {
+    "type": "consensus",
+    "question": "finances_depense_publique",
+    "niveau": "non_applicable",
+    "note": "Le niveau souhaitable de dépense publique dépend de choix collectifs (ce qui est financé par l'impôt ou laissé au privé, niveau des retraites et de l'assurance maladie) : il n'existe pas de niveau optimal établi par les économistes. Les institutions divergent surtout sur la méthode de redressement : la Cour des comptes plaide pour un effort porté par la dépense, l'OFCE chiffre l'effet récessif de court terme des économies de dépense."
+   },
+   {
+    "type": "argument",
+    "question": "finances_effectifs_fp",
+    "camp": "arguments_contre",
+    "n": 2,
+    "nature": "fait",
+    "texte": "La Cour des comptes relève qu'au Portugal, la compression de la masse salariale publique pendant la consolidation a érodé les ressources humaines de fonctions critiques, au point d'un déficit chronique de personnels de santé."
+   },
+   {
+    "type": "argument",
+    "question": "finances_impot_hauts_patrimoines",
+    "camp": "arguments_contre",
+    "n": 2,
+    "nature": "fait",
+    "texte": "Le précédent récent invite à la prudence : la contribution différentielle sur les hauts revenus, censée rapporter 2,0 Md€, n'aurait produit que 0,4 Md€ en 2025 selon une première estimation de la Cour des comptes, qui y voit des comportements d'adaptation."
+   },
+   {
+    "type": "consensus",
+    "question": "finances_impot_hauts_patrimoines",
+    "niveau": "divise",
+    "note": "Les économistes divergent. Les travaux de l'IPP et du CAE établissent une baisse du taux effectif d'imposition au sommet et un exil fiscal limité, mais le même Focus du CAE souligne l'ampleur des réactions d'optimisation. Les estimations de rendement vont de 2 à 3 Md€ à 15 à 25 Md€ selon les hypothèses (rapport du Sénat, qui a recommandé le rejet)."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "jus_comite_eval_vsa_2025",
+   "organisme": "Comité d'évaluation de l'expérimentation de traitements algorithmiques d'images (loi du 19 mai 2023)",
+   "titre": "Rapport du comité d'évaluation de l'expérimentation de traitements algorithmiques d'images légalement collectées au moyen de systèmes de vidéoprotection",
+   "url": "https://www.vie-publique.fr/files/rapport/pdf/297322.pdf",
+   "date_consultation": "2026-12-17",
+   "type": "rapport_institutionnel",
+   "note": "Rapport de janvier 2025 (122 p.). Lu (numéros de page imprimés) : faux positifs SNCF gare du Nord (p. 55), interventions (p. 63-64), bilan présenté par la RATP (p. 76), synthèse des observations du comité (p. 104-106)."
+  },
+  "elements": [
+   {
+    "type": "indicateur",
+    "id": "justice_vsa_fausses_alertes_gare_du_nord",
+    "titre": "Part de fausses alertes de la détection automatique d'objets abandonnés en gare de Paris-Nord pendant les Jeux olympiques 2024",
+    "unite": "%",
+    "serie": [
+     {
+      "periode": "2024 (JO)",
+      "valeur": 62
+     }
+    ],
+    "nature": "fait",
+    "note_methodo": "Rapport du comité d'évaluation (janvier 2025), p. 55 : « La SNCF recense ainsi, pour ce cas d'usage, 62 % de faux positifs (168 / 270) ». Sur les 102 « vrais positifs », 81 étaient des objets d'entretien ; seules 21 alertes ont été jugées pertinentes par la SNCF. Un seul cas d'usage dans un seul lieu : ne mesure pas la performance de l'ensemble des cas d'usage (le comité juge les performances « inégales, très variables » selon les cas d'usage et les caméras)."
+   },
+   {
+    "type": "argument",
+    "question": "justice_videosurveillance_algo",
+    "camp": "arguments_pour",
+    "n": 1,
+    "nature": "fait",
+    "texte": "Les utilisateurs y trouvent un intérêt : selon le comité d'évaluation, les alertes ont permis dans certains cas de repérer des faits suspects qui ne l'auraient pas été sans l'IA, surtout quand la présence policière ne couvre pas toute la zone ; la RATP fait état de 62 interventions fondées directement sur une alerte."
+   },
+   {
+    "type": "argument",
+    "question": "justice_videosurveillance_algo",
+    "camp": "arguments_pour",
+    "n": 2,
+    "nature": "fait",
+    "texte": "Le cadre a été jugé protecteur des libertés : le comité n'a relevé aucune atteinte aux exigences de la Constitution, du droit de l'Union ou de la loi, et le Conseil constitutionnel a validé la prolongation en 2026, le dispositif excluant toute reconnaissance faciale et toute donnée biométrique."
+   },
+   {
+    "type": "argument",
+    "question": "justice_videosurveillance_algo",
+    "camp": "arguments_contre",
+    "n": 1,
+    "nature": "fait",
+    "texte": "Les résultats opérationnels ont été faibles : le comité juge « extrêmement résiduel » le nombre d'interventions dues au seul algorithme (une pour la préfecture de police, quatre pour la SNCF pendant les Jeux olympiques et paralympiques) et relève 62 % de fausses alertes pour les objets abandonnés en gare du Nord."
+   },
+   {
+    "type": "argument",
+    "question": "justice_videosurveillance_algo",
+    "camp": "arguments_contre",
+    "n": 2,
+    "nature": "fait",
+    "texte": "Les preuves manquent pour une généralisation : selon le comité, l'expérimentation, limitée à des événements exceptionnels et à peu de logiciels, « ne permet en aucun cas de se prononcer de façon générale » ; il souligne aussi le risque d'« accoutumance au recours à une telle technologie à des fins de surveillance »."
+   },
+   {
+    "type": "consensus",
+    "question": "justice_videosurveillance_algo",
+    "niveau": "partiel",
+    "note": "Le comité d'évaluation indépendant prévu par la loi (rapport de janvier 2025) conclut à des performances techniques « inégales », à un intérêt opérationnel variable selon les cas d'usage, et n'a relevé aucune atteinte au cadre juridique ; il estime que l'expérimentation ne permet pas de se prononcer de façon générale et que le choix entre abandon, prolongation ou pérennisation est politique. Le Conseil constitutionnel (décision n° 2026-915 DC) a validé la prolongation avec une réserve sur la durée des autorisations."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "reg_an_effectifs_groupes",
+   "organisme": "Assemblée nationale",
+   "titre": "Effectif des groupes politiques — XVIIe législature",
+   "url": "https://www2.assemblee-nationale.fr/instances/liste/groupes_politiques/effectif",
+   "date_consultation": "2026-12-17",
+   "type": "statistique_officielle",
+   "note": "Tableau lu le 2026-12-17 (la page n'affiche pas de date). 11 groupes, 562 députés membres ou apparentés d'un groupe, 12 non-inscrits, 574 sièges pourvus, 3 vacants, 577 sièges."
+  },
+  "elements": [
+   {
+    "type": "statut_candidature",
+    "entite": "parti_rn",
+    "nom": "Rassemblement national",
+    "statut": "sans_objet"
+   },
+   {
+    "type": "statut_candidature",
+    "entite": "parti_renaissance",
+    "nom": "Renaissance",
+    "statut": "sans_objet"
+   },
+   {
+    "type": "statut_candidature",
+    "entite": "parti_lfi",
+    "nom": "La France insoumise",
+    "statut": "sans_objet"
+   },
+   {
+    "type": "statut_candidature",
+    "entite": "parti_ps",
+    "nom": "Parti socialiste",
+    "statut": "sans_objet"
+   },
+   {
+    "type": "statut_candidature",
+    "entite": "parti_lr",
+    "nom": "Les Républicains",
+    "statut": "sans_objet"
+   },
+   {
+    "type": "statut_candidature",
+    "entite": "parti_ecologistes",
+    "nom": "Les Écologistes",
+    "statut": "sans_objet"
+   },
+   {
+    "type": "statut_candidature",
+    "entite": "parti_modem",
+    "nom": "Mouvement démocrate (MoDem)",
+    "statut": "sans_objet"
+   },
+   {
+    "type": "statut_candidature",
+    "entite": "parti_horizons",
+    "nom": "Horizons",
+    "statut": "sans_objet"
+   },
+   {
+    "type": "statut_candidature",
+    "entite": "parti_pcf",
+    "nom": "Parti communiste français",
+    "statut": "sans_objet"
+   },
+   {
+    "type": "statut_candidature",
+    "entite": "parti_udr",
+    "nom": "Union des droites pour la République",
+    "statut": "sans_objet"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "l1marchea_zemmour_x_20220928",
+   "organisme": "Éric Zemmour (compte X officiel @ZemmourEric)",
+   "titre": "Message du 28 septembre 2022 (#ZemmourLCI) sur la crise énergétique et le système européen du prix de l'énergie",
+   "url": "https://x.com/ZemmourEric/status/1575197562193457152",
+   "date_consultation": "2026-12-22",
+   "date_publication": "2022-09-28",
+   "type": "declaration",
+   "note": "Texte lu le 2026-12-22 par l'interface oEmbed officielle de X (https://publish.twitter.com/oembed?url=https://twitter.com/ZemmourEric/status/1575197562193457152, auteur « Eric Zemmour », date « September 28, 2022 ») et sur la reprise du flux de son site par Goodreads (https://www.goodreads.com/author_blog_posts/22963623-pour-sortir-de-la-crise-nerg-tique-nous-devons-r-tablir-notre-parc-nuc). Texte intégral : « Pour sortir de la crise énergétique, nous devons rétablir notre parc nucléaire et surtout sortir du système européen du prix de l’énergie. Le prix de l’électricité ne doit plus être indexé sur le prix du gaz. #ZemmourLCI ». La page x.com elle-même n'a pas été ouverte (connexion requise)."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "energie_marche_europeen",
+    "intitule": "Faut-il que la France fixe ses prix de l'électricité en dehors du marché européen ?",
+    "entite": "candidat_eric_zemmour",
+    "nom": "Éric Zemmour",
+    "valeur": 2,
+    "origine": "declaration",
+    "date": "2022-09-28",
+    "proposition_anonymisee": "Sortir du système européen de fixation du prix de l'énergie pour que le prix de l'électricité ne dépende plus de celui du gaz.",
+    "citation_courte": "surtout sortir du système européen du prix de l’énergie"
+   }
+  ]
+ }
+]

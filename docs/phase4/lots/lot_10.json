@@ -1,0 +1,1383 @@
+[
+ {
+  "source": {
+   "id": "reg_prog_philippe_2027",
+   "organisme": "Campagne Édouard Philippe 2027 (Horizons)",
+   "titre": "Le programme — Avec Édouard 2027",
+   "url": "https://www.edouardphilippe.fr/programme",
+   "date_consultation": "2026-12-17",
+   "type": "programme",
+   "note": "Livret « volume 1 » et pages thématiques ; la page indique « Mise à jour le 30 novembre 2026 ». Programme publié par volumes, pas encore complet."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "finances_impot_hauts_patrimoines",
+    "intitule": "Faut-il instaurer un impôt minimum sur les plus grands patrimoines ?",
+    "entite": "parti_horizons",
+    "nom": "Horizons",
+    "valeur": -1,
+    "origine": "programme",
+    "date": "2026-11-30",
+    "proposition_anonymisee": "S'engager à ne créer aucun nouvel impôt pendant le quinquennat.",
+    "citation_courte": "Ne créer aucun nouvel impôt pendant cinq ans."
+   },
+   {
+    "type": "position",
+    "question": "finances_impot_hauts_patrimoines",
+    "intitule": "Faut-il instaurer un impôt minimum sur les plus grands patrimoines ?",
+    "entite": "candidat_edouard_philippe",
+    "nom": "Édouard Philippe",
+    "valeur": -1,
+    "origine": "programme",
+    "date": "2026-11-18",
+    "proposition_anonymisee": "S'engager à ne créer aucun nouvel impôt pendant le quinquennat.",
+    "citation_courte": "Ne créer aucun nouvel impôt pendant cinq ans."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "reg_prog_zemmour_2027",
+   "organisme": "Campagne Éric Zemmour (Reconquête)",
+   "titre": "Nos priorités pour les Français",
+   "url": "https://www.ericzemmour.fr/priorites",
+   "date_consultation": "2026-12-17",
+   "type": "programme",
+   "note": "Cinq priorités et leurs mesures (premières propositions, pas un programme complet)."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "justice_peines_planchers",
+    "intitule": "Faut-il instaurer des peines minimales de prison pour certains délits, que le juge ne pourrait écarter que par une décision spécialement motivée ?",
+    "entite": "candidat_eric_zemmour",
+    "nom": "Éric Zemmour",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-12-17",
+    "proposition_anonymisee": "Instaurer des peines minimales et mettre fin aux aménagements de peine.",
+    "citation_courte": "Peines plancher et loi anti-casseurs"
+   },
+   {
+    "type": "position",
+    "question": "energie_marche_europeen",
+    "intitule": "Faut-il que la France fixe ses prix de l'électricité en dehors du marché européen ?",
+    "entite": "candidat_eric_zemmour",
+    "nom": "Éric Zemmour",
+    "valeur": 2,
+    "origine": "declaration",
+    "date": "2022-09-28",
+    "proposition_anonymisee": "Sortir du système européen de fixation du prix de l'énergie pour que le prix de l'électricité ne dépende plus de celui du gaz.",
+    "citation_courte": "surtout sortir du système européen du prix de l’énergie"
+   },
+   {
+    "type": "position",
+    "question": "justice_alternatives_incarceration",
+    "intitule": "Faut-il privilégier les peines alternatives (bracelet électronique, travail d'intérêt général) à la prison pour les courtes peines ?",
+    "entite": "candidat_eric_zemmour",
+    "nom": "Éric Zemmour",
+    "valeur": -2,
+    "origine": "programme",
+    "date": "2026-12-17",
+    "proposition_anonymisee": "Mettre fin aux aménagements de peine.",
+    "citation_courte": "Fin des aménagements de peine"
+   },
+   {
+    "type": "position",
+    "question": "justice_places_prison",
+    "intitule": "Faut-il augmenter fortement le nombre de places de prison ?",
+    "entite": "candidat_eric_zemmour",
+    "nom": "Éric Zemmour",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-12-17",
+    "proposition_anonymisee": "Construire 100 000 places de prison en 24 mois.",
+    "citation_courte": "construction de 100 000 places de prison en 24 mois"
+   },
+   {
+    "type": "position",
+    "question": "justice_mineurs",
+    "intitule": "Faut-il réduire l'atténuation de peine liée à la minorité pour les 16-18 ans auteurs des faits les plus graves ?",
+    "entite": "candidat_eric_zemmour",
+    "nom": "Éric Zemmour",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-12-17",
+    "proposition_anonymisee": "Mettre fin à l'atténuation de peine liée à la minorité, ainsi qu'aux aménagements de peine.",
+    "citation_courte": "Fin des aménagements de peine et de l'excuse de minorité"
+   },
+   {
+    "type": "position",
+    "question": "finances_depense_publique",
+    "intitule": "Faut-il baisser le niveau global de la dépense publique (en part du PIB) ?",
+    "entite": "candidat_eric_zemmour",
+    "nom": "Éric Zemmour",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-12-17",
+    "proposition_anonymisee": "Réduire la dépense publique afin de financer d’importantes baisses d’impôts et de taxes.",
+    "citation_courte": "Dépenser moins pour taxer moins"
+   },
+   {
+    "type": "position",
+    "question": "energie_taxe_carbone",
+    "intitule": "Faut-il reprendre la hausse progressive de la taxe carbone (composante carbone des taxes sur les carburants et combustibles fossiles) ?",
+    "entite": "candidat_eric_zemmour",
+    "nom": "Éric Zemmour",
+    "valeur": -1,
+    "origine": "programme",
+    "date": "2026-12-17",
+    "proposition_anonymisee": "Baisser de 40 centimes les taxes sur les carburants.",
+    "citation_courte": "40 centimes de baisse de taxes sur les carburants"
+   },
+   {
+    "type": "position",
+    "question": "finances_impot_hauts_patrimoines",
+    "intitule": "Faut-il instaurer un impôt minimum sur les plus grands patrimoines ?",
+    "entite": "candidat_eric_zemmour",
+    "nom": "Éric Zemmour",
+    "valeur": -2,
+    "origine": "programme",
+    "date": "2026-12-17",
+    "proposition_anonymisee": "Supprimer l'impôt sur la fortune existant ainsi que les droits de succession.",
+    "citation_courte": "la fin des droits de succession et de l’impôt sur la fortune"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "ene_pe_position_co2_voitures_2026",
+   "organisme": "Parlement européen",
+   "titre": "Revised CO2 emission targets and more incentives for cleaner cars (communiqué de presse, vote en plénière du 15 décembre 2026)",
+   "url": "https://www.europarl.europa.eu/news/fr/press-room/20261210IPR49328/revised-co2-emission-targets-and-more-incentives-for-cleaner-cars",
+   "date_publication": "2026-12-15",
+   "type": "organisation_internationale",
+   "note": "Position du Parlement : objectif 2035 ramené de 100 % à 95 % pour les voitures neuves, dont jusqu'à 7,5 % compensables par des crédits « acier bas carbone » produit dans l'UE ; ouverture des négociations avec les États membres.",
+   "date_consultation": "2026-12-17"
+  },
+  "elements": [
+   {
+    "type": "argument",
+    "question": "energie_thermique_2035",
+    "camp": "arguments_contre",
+    "n": 3,
+    "nature": "valeur",
+    "texte": "Fixer l'objectif (réduire les émissions) plutôt que la technologie laisserait aux consommateurs et aux industriels le choix des moyens ; le Parlement européen propose d'ailleurs de compter comme « zéro émission » les véhicules roulant exclusivement aux carburants renouvelables éligibles."
+   },
+   {
+    "type": "position",
+    "question": "energie_thermique_2035",
+    "intitule": "Faut-il maintenir l'objectif européen de fin de vente des voitures neuves émettant du CO₂ en 2035 ?",
+    "entite": "parti_rn",
+    "nom": "Rassemblement national",
+    "valeur": -2,
+    "origine": "vote",
+    "date": "2026-12-15",
+    "proposition_anonymisee": "A voté contre le rejet de la révision du règlement, donc contre le maintien de l'objectif de 100 % en 2035, et contre le texte intermédiaire à 95 % (décembre 2026).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "energie_thermique_2035",
+    "intitule": "Faut-il maintenir l'objectif européen de fin de vente des voitures neuves émettant du CO₂ en 2035 ?",
+    "entite": "parti_renaissance",
+    "nom": "Renaissance",
+    "valeur": -1,
+    "origine": "vote",
+    "date": "2026-12-15",
+    "proposition_anonymisee": "A voté contre le rejet de la révision du règlement, puis pour le texte qui ramène l'objectif 2035 de 100 % à 95 % de baisse des émissions des voitures neuves (décembre 2026).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "energie_thermique_2035",
+    "intitule": "Faut-il maintenir l'objectif européen de fin de vente des voitures neuves émettant du CO₂ en 2035 ?",
+    "entite": "parti_lfi",
+    "nom": "La France insoumise",
+    "valeur": 2,
+    "origine": "vote",
+    "date": "2026-12-15",
+    "proposition_anonymisee": "A voté pour le rejet de la révision du règlement, donc pour garder l'objectif de 100 % en 2035, puis contre le texte qui le ramène à 95 % (décembre 2026).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "energie_thermique_2035",
+    "intitule": "Faut-il maintenir l'objectif européen de fin de vente des voitures neuves émettant du CO₂ en 2035 ?",
+    "entite": "parti_ps",
+    "nom": "Parti socialiste",
+    "valeur": -1,
+    "origine": "vote",
+    "date": "2026-12-15",
+    "proposition_anonymisee": "A voté contre le rejet de la révision du règlement, puis pour le texte qui ramène l'objectif 2035 de 100 % à 95 % de baisse des émissions des voitures neuves (décembre 2026).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "energie_thermique_2035",
+    "intitule": "Faut-il maintenir l'objectif européen de fin de vente des voitures neuves émettant du CO₂ en 2035 ?",
+    "entite": "parti_lr",
+    "nom": "Les Républicains",
+    "valeur": -1,
+    "origine": "vote",
+    "date": "2026-12-15",
+    "proposition_anonymisee": "A voté contre le rejet de la révision du règlement, puis pour le texte qui ramène l'objectif 2035 de 100 % à 95 % de baisse des émissions des voitures neuves (décembre 2026).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "energie_thermique_2035",
+    "intitule": "Faut-il maintenir l'objectif européen de fin de vente des voitures neuves émettant du CO₂ en 2035 ?",
+    "entite": "parti_ecologistes",
+    "nom": "Les Écologistes",
+    "valeur": 2,
+    "origine": "vote",
+    "date": "2026-12-15",
+    "proposition_anonymisee": "A voté pour le rejet de la révision du règlement, donc pour garder l'objectif de 100 % en 2035, puis contre le texte qui le ramène à 95 % (décembre 2026).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "energie_thermique_2035",
+    "intitule": "Faut-il maintenir l'objectif européen de fin de vente des voitures neuves émettant du CO₂ en 2035 ?",
+    "entite": "parti_modem",
+    "nom": "Mouvement démocrate (MoDem)",
+    "valeur": -1,
+    "origine": "vote",
+    "date": "2026-12-15",
+    "proposition_anonymisee": "A voté contre le rejet de la révision du règlement, puis pour le texte qui ramène l'objectif 2035 de 100 % à 95 % de baisse des émissions des voitures neuves (décembre 2026).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "energie_thermique_2035",
+    "intitule": "Faut-il maintenir l'objectif européen de fin de vente des voitures neuves émettant du CO₂ en 2035 ?",
+    "entite": "parti_horizons",
+    "nom": "Horizons",
+    "valeur": -1,
+    "origine": "vote",
+    "date": "2026-12-15",
+    "proposition_anonymisee": "A voté contre le rejet de la révision du règlement, puis pour le texte qui ramène l'objectif 2035 de 100 % à 95 % de baisse des émissions des voitures neuves (décembre 2026).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "energie_thermique_2035",
+    "intitule": "Faut-il maintenir l'objectif européen de fin de vente des voitures neuves émettant du CO₂ en 2035 ?",
+    "entite": "parti_place_publique",
+    "nom": "Place publique",
+    "valeur": -1,
+    "origine": "vote",
+    "date": "2026-12-15",
+    "proposition_anonymisee": "A voté contre le rejet de la révision du règlement, puis pour le texte qui ramène l'objectif 2035 de 100 % à 95 % de baisse des émissions des voitures neuves (décembre 2026).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "energie_thermique_2035",
+    "intitule": "Faut-il maintenir l'objectif européen de fin de vente des voitures neuves émettant du CO₂ en 2035 ?",
+    "entite": "candidat_raphael_glucksmann",
+    "nom": "Raphaël Glucksmann",
+    "valeur": -1,
+    "origine": "vote",
+    "date": "2026-12-15",
+    "proposition_anonymisee": "A voté contre le rejet de la révision du règlement, puis pour le texte qui ramène l'objectif 2035 de 100 % à 95 % de baisse des émissions des voitures neuves (décembre 2026).",
+    "citation_courte": null
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_eme_roussel_prix_energie",
+   "organisme": "Campagne de Fabien Roussel",
+   "titre": "Proposition « Diminution de 30 % des prix du gaz et de l'électricité »",
+   "url": "https://www.fabienroussel2027.fr/pages/6xDKxBBXCBTEznQxPJm2CE/diminution-de-30-des-prix-du-gaz-et-de-l-electricite",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-11-20",
+   "type": "programme",
+   "note": "Page lue le 2026-12-17 : « Pour baisser les prix de 30%, il propose de sortir de ce marché, qu'il juge spéculatif, afin que la France fixe ses prix selon ses propres coûts de production, et de baisser la TVA sur l'énergie. » (« ce marché » : « le marché européen de l'électricité, où les prix suivent ceux du gaz »). La page n'affiche pas de date : date de dernière modification lue dans ses métadonnées (dateModified 2026-11-20). Même texte sur la page de liste reg_prog_roussel_2027."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "energie_marche_europeen",
+    "intitule": "Faut-il que la France fixe ses prix de l'électricité en dehors du marché européen ?",
+    "entite": "candidat_fabien_roussel",
+    "nom": "Fabien Roussel",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-11-20",
+    "proposition_anonymisee": "Sortir du marché européen de l'électricité pour que les prix soient fixés selon les coûts de production nationaux.",
+    "citation_courte": "afin que la France fixe ses prix selon ses propres coûts de production"
+   },
+   {
+    "type": "position",
+    "question": "energie_taxe_carbone",
+    "intitule": "Faut-il reprendre la hausse progressive de la taxe carbone (composante carbone des taxes sur les carburants et combustibles fossiles) ?",
+    "entite": "candidat_fabien_roussel",
+    "nom": "Fabien Roussel",
+    "valeur": -1,
+    "origine": "programme",
+    "date": "2026-11-20",
+    "proposition_anonymisee": "Baisser la TVA sur l'énergie et les taxes prélevées sur les carburants.",
+    "citation_courte": "et de baisser la TVA sur l'énergie"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "reg_prog_roussel_2027",
+   "organisme": "Campagne Fabien Roussel 2027 (PCF)",
+   "titre": "Nos propositions — site de campagne de Fabien Roussel",
+   "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+   "date_consultation": "2026-12-17",
+   "type": "programme",
+   "note": "Liste de propositions sur le site de campagne (premières propositions, pas un programme complet)."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "energie_marche_europeen",
+    "intitule": "Faut-il que la France fixe ses prix de l'électricité en dehors du marché européen ?",
+    "entite": "candidat_fabien_roussel",
+    "nom": "Fabien Roussel",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-11-20",
+    "proposition_anonymisee": "Sortir du marché européen de l'électricité pour que les prix soient fixés selon les coûts de production nationaux.",
+    "citation_courte": "afin que la France fixe ses prix selon ses propres coûts de production"
+   },
+   {
+    "type": "position",
+    "question": "energie_nouveaux_reacteurs",
+    "intitule": "Faut-il construire de nouveaux réacteurs nucléaires ?",
+    "entite": "candidat_fabien_roussel",
+    "nom": "Fabien Roussel",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-11-30",
+    "proposition_anonymisee": "Construire vingt grands réacteurs et douze petits réacteurs d'ici 2050, pour doubler la production décarbonée.",
+    "citation_courte": "avec la construction de 20 EPR2 et de 12 petits réacteurs d'ici 2050"
+   },
+   {
+    "type": "position",
+    "question": "finances_effectifs_fp",
+    "intitule": "Faut-il réduire les effectifs de la fonction publique ?",
+    "entite": "candidat_fabien_roussel",
+    "nom": "Fabien Roussel",
+    "valeur": -2,
+    "origine": "programme",
+    "date": "2026-12-17",
+    "proposition_anonymisee": "Recruter 90 000 enseignants, ouvrir 100 000 emplois à l’hôpital public et recruter des policiers, gendarmes et douaniers de proximité.",
+    "citation_courte": null
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "jus_franceinfo_excuse_minorite_2026",
+   "organisme": "franceinfo",
+   "titre": "Qu'est-ce que l'excuse de minorité, que Laurent Nuñez et Gérald Darmanin remettent en cause ?",
+   "url": "https://www.franceinfo.fr/societe/justice/qu-est-ce-que-l-excuse-de-minorite-que-laurent-nunez-et-gerald-darmanin-remettent-en-cause_7796279.html",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-02-11",
+   "type": "presse",
+   "note": "Sert uniquement à dater la déclaration du ministre de la Justice (franceinfo, 10 février 2026) selon laquelle « il faut changer la Constitution » pour supprimer l'excuse de minorité."
+  },
+  "elements": [
+   {
+    "type": "consensus",
+    "question": "justice_mineurs",
+    "niveau": "non_applicable",
+    "note": "Question principalement de valeur et de droit constitutionnel : jusqu'où la minorité doit-elle atténuer la peine ? Le Conseil constitutionnel (décision n° 2025-886 DC) en a fixé la limite actuelle ; aller au-delà supposerait, selon le ministre de la Justice (février 2026), une révision de la Constitution."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_prison_presse_fi_bardella_martinique",
+   "organisme": "franceinfo",
+   "titre": "En déplacement en Martinique, Jordan Bardella rappelle le programme du RN concernant les prisons",
+   "url": "https://www.franceinfo.fr/politique/jordan-bardella/jordan-bardella-en-deplacement-aux-antilles-a-visite-la-prison-de-la-martinique_8310657.html",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-12-02",
+   "type": "presse",
+   "note": "Article publié le 02/12/2026 (visite du 1er décembre 2026 au centre pénitentiaire de Ducos). Citation directe du président du RN : « Il nous manque aujourd'hui 30 000 à 40 000 places de prison ». Complément de contexte : la phrase constate un manque mais ne formule pas d'engagement chiffré de construction ; elle n'a pas servi à porter la valeur à +2."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "justice_places_prison",
+    "intitule": "Faut-il augmenter fortement le nombre de places de prison ?",
+    "entite": "parti_rn",
+    "nom": "Rassemblement national",
+    "valeur": 1,
+    "origine": "declaration",
+    "date": "2026-10-25",
+    "proposition_anonymisee": "Créer des places de prison supplémentaires, ainsi que des centres de détention réservés aux mineurs.",
+    "citation_courte": "des places de prison seront créées"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "reg_presse_franceinfo_candidats_2027",
+   "organisme": "franceinfo",
+   "titre": "Portraits : qui sont les candidats déclarés à l'élection présidentielle de 2027 ?",
+   "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+   "date_consultation": "2026-12-17",
+   "type": "presse",
+   "note": "Liste « 37 candidats au 03/12/2026 » (et 8 retirés). Sert à dater le statut « déclaré ». Marine Tondelier y figure encore : elle n'est plus candidate depuis l'accord des Écologistes avec LFI (voir reg_presse_lcp_ecologistes_lfi)."
+  },
+  "elements": [
+   {
+    "type": "statut_candidature",
+    "entite": "candidat_marine_le_pen",
+    "nom": "Marine Le Pen",
+    "statut": "declare"
+   },
+   {
+    "type": "statut_candidature",
+    "entite": "candidat_jean_luc_melenchon",
+    "nom": "Jean-Luc Mélenchon",
+    "statut": "declare"
+   },
+   {
+    "type": "statut_candidature",
+    "entite": "candidat_raphael_glucksmann",
+    "nom": "Raphaël Glucksmann",
+    "statut": "declare"
+   },
+   {
+    "type": "statut_candidature",
+    "entite": "candidat_gabriel_attal",
+    "nom": "Gabriel Attal",
+    "statut": "declare"
+   },
+   {
+    "type": "statut_candidature",
+    "entite": "candidat_edouard_philippe",
+    "nom": "Édouard Philippe",
+    "statut": "declare"
+   },
+   {
+    "type": "statut_candidature",
+    "entite": "candidat_bruno_retailleau",
+    "nom": "Bruno Retailleau",
+    "statut": "declare"
+   },
+   {
+    "type": "statut_candidature",
+    "entite": "candidat_fabien_roussel",
+    "nom": "Fabien Roussel",
+    "statut": "declare"
+   },
+   {
+    "type": "statut_candidature",
+    "entite": "candidat_nathalie_arthaud",
+    "nom": "Nathalie Arthaud",
+    "statut": "declare"
+   },
+   {
+    "type": "statut_candidature",
+    "entite": "candidat_anasse_kazib",
+    "nom": "Anasse Kazib",
+    "statut": "declare"
+   },
+   {
+    "type": "statut_candidature",
+    "entite": "candidat_delphine_batho",
+    "nom": "Delphine Batho",
+    "statut": "declare"
+   },
+   {
+    "type": "statut_candidature",
+    "entite": "candidat_antoine_mikolajczak",
+    "nom": "Antoine Mikolajczak",
+    "statut": "declare"
+   },
+   {
+    "type": "statut_candidature",
+    "entite": "candidat_clara_egger",
+    "nom": "Clara Egger",
+    "statut": "declare"
+   },
+   {
+    "type": "statut_candidature",
+    "entite": "candidat_juan_branco",
+    "nom": "Juan Branco",
+    "statut": "declare"
+   },
+   {
+    "type": "statut_candidature",
+    "entite": "candidat_natacha_polony",
+    "nom": "Natacha Polony",
+    "statut": "declare"
+   },
+   {
+    "type": "statut_candidature",
+    "entite": "candidat_dominique_de_villepin",
+    "nom": "Dominique de Villepin",
+    "statut": "declare"
+   },
+   {
+    "type": "statut_candidature",
+    "entite": "candidat_david_lisnard",
+    "nom": "David Lisnard",
+    "statut": "declare"
+   },
+   {
+    "type": "statut_candidature",
+    "entite": "candidat_nicolas_dupont_aignan",
+    "nom": "Nicolas Dupont-Aignan",
+    "statut": "declare"
+   },
+   {
+    "type": "statut_candidature",
+    "entite": "candidat_florian_philippot",
+    "nom": "Florian Philippot",
+    "statut": "declare"
+   },
+   {
+    "type": "statut_candidature",
+    "entite": "candidat_eric_zemmour",
+    "nom": "Éric Zemmour",
+    "statut": "declare"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "fin_insee_effectifs_fp",
+   "organisme": "Insee",
+   "titre": "Effectifs dans la fonction publique par versant et ministère — données annuelles de 2011 à 2024 (chiffres-clés)",
+   "url": "https://www.insee.fr/fr/statistiques/2493501",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-02-10",
+   "type": "statistique_officielle",
+   "note": "Source Insee, Siasp. Tableaux de la page et fichier https://www.insee.fr/fr/statistiques/fichier/2493501/marc-empl-eff-fonc-pub.xlsx (feuilles « Figure 1 » et « Figure 3 ») lus le 2026-12-17. Champ : France hors Mayotte, postes principaux non annexes au 31 décembre, contrats aidés compris dans « Ensemble »."
+  },
+  "elements": [
+   {
+    "type": "indicateur",
+    "id": "finances_effectifs_fonction_publique",
+    "titre": "Effectifs de la fonction publique (trois versants, au 31 décembre)",
+    "unite": "milliers de personnes",
+    "serie": [
+     {
+      "periode": "2011",
+      "valeur": 5493.2
+     },
+     {
+      "periode": "2012",
+      "valeur": 5516.8
+     },
+     {
+      "periode": "2013",
+      "valeur": 5600.4
+     },
+     {
+      "periode": "2014",
+      "valeur": 5640.7
+     },
+     {
+      "periode": "2015",
+      "valeur": 5648.3
+     },
+     {
+      "periode": "2016",
+      "valeur": 5672.1
+     },
+     {
+      "periode": "2017",
+      "valeur": 5664.7
+     },
+     {
+      "periode": "2018",
+      "valeur": 5645.9
+     },
+     {
+      "periode": "2019",
+      "valeur": 5661.8
+     },
+     {
+      "periode": "2020",
+      "valeur": 5695.7
+     },
+     {
+      "periode": "2021",
+      "valeur": 5716.9
+     },
+     {
+      "periode": "2022",
+      "valeur": 5726.7
+     },
+     {
+      "periode": "2023",
+      "valeur": 5832.6
+     },
+     {
+      "periode": "2024",
+      "valeur": 5878.2
+     }
+    ],
+    "nature": "fait",
+    "note_methodo": "Personnes en poste principal au 31 décembre dans la fonction publique de l'État, territoriale et hospitalière (fonctionnaires et militaires, contractuels, bénéficiaires de contrats aidés, autres statuts), France hors Mayotte. Ce sont des personnes, pas des équivalents temps plein. Source : Insee, Siasp, fichier « Effectifs dans la fonction publique par versant et ministère », feuille « Figure 1 », ligne « Ensemble », colonne « Ensemble » de chaque millésime (valeurs non révisées). Rupture de série : selon l'Insee, les niveaux depuis 2020 ne sont pas totalement comparables d'un millésime à l'autre ; les valeurs révisées pour être comparables à l'année suivante sont 5 846,0 pour 2023 (à comparer à 5 878,2 en 2024), 5 770,7 pour 2022, 5 710,1 pour 2021 et 5 695,7 pour 2020. Fin 2024 : FPE 2 589,0 ; FPT 2 039,4 ; FPH 1 249,9 (milliers) ; dont 25,8 milliers de contrats aidés."
+   },
+   {
+    "type": "argument",
+    "question": "finances_effectifs_fp",
+    "camp": "arguments_contre",
+    "n": 1,
+    "nature": "fait",
+    "texte": "Près de la moitié des agents travaillent dans l'éducation et la recherche, les hôpitaux, ou l'intérieur et la défense (2,81 millions sur 5,88 fin 2024, calcul à partir de l'Insee) : réduire fortement les effectifs touche ces missions."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "fin_insee_ip2106_apu_2025",
+   "organisme": "Insee",
+   "titre": "Le compte des administrations publiques en 2025 — Insee Première n° 2106",
+   "url": "https://www.insee.fr/fr/statistiques/8997691",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-05-29",
+   "type": "statistique_officielle",
+   "note": "Comptes nationaux base 2020. Figure 1 (ratios en % du PIB : 2019, 2022-2025 — déficit, dette brute et nette, dépenses, recettes, prélèvements obligatoires) ; Figure 2 (solde, dépenses et recettes publiques en % du PIB, 1995-2025) ; Figure 4 (dépenses par sous-secteur en 2025, dont rémunérations 370,0 Md€ et charges d'intérêts 64,7 Md€). Figure 1 donne 55,2 % pour la dépense 2019 et Figure 2 donne 55,3 % : les deux valeurs sont publiées telles quelles par l'Insee."
+  },
+  "elements": [
+   {
+    "type": "indicateur",
+    "id": "finances_solde_public_pib",
+    "titre": "Solde public (négatif = déficit) des administrations publiques",
+    "unite": "% du PIB",
+    "serie": [
+     {
+      "periode": "1995",
+      "valeur": -5.1
+     },
+     {
+      "periode": "1996",
+      "valeur": -3.9
+     },
+     {
+      "periode": "1997",
+      "valeur": -3.7
+     },
+     {
+      "periode": "1998",
+      "valeur": -2.4
+     },
+     {
+      "periode": "1999",
+      "valeur": -1.5
+     },
+     {
+      "periode": "2000",
+      "valeur": -1.3
+     },
+     {
+      "periode": "2001",
+      "valeur": -1.4
+     },
+     {
+      "periode": "2002",
+      "valeur": -3.2
+     },
+     {
+      "periode": "2003",
+      "valeur": -4.1
+     },
+     {
+      "periode": "2004",
+      "valeur": -3.6
+     },
+     {
+      "periode": "2005",
+      "valeur": -3.5
+     },
+     {
+      "periode": "2006",
+      "valeur": -2.7
+     },
+     {
+      "periode": "2007",
+      "valeur": -3.0
+     },
+     {
+      "periode": "2008",
+      "valeur": -3.5
+     },
+     {
+      "periode": "2009",
+      "valeur": -7.4
+     },
+     {
+      "periode": "2010",
+      "valeur": -7.2
+     },
+     {
+      "periode": "2011",
+      "valeur": -5.3
+     },
+     {
+      "periode": "2012",
+      "valeur": -5.2
+     },
+     {
+      "periode": "2013",
+      "valeur": -4.9
+     },
+     {
+      "periode": "2014",
+      "valeur": -4.6
+     },
+     {
+      "periode": "2015",
+      "valeur": -3.9
+     },
+     {
+      "periode": "2016",
+      "valeur": -3.8
+     },
+     {
+      "periode": "2017",
+      "valeur": -3.4
+     },
+     {
+      "periode": "2018",
+      "valeur": -2.3
+     },
+     {
+      "periode": "2019",
+      "valeur": -2.4
+     },
+     {
+      "periode": "2020",
+      "valeur": -8.9
+     },
+     {
+      "periode": "2021",
+      "valeur": -6.6
+     },
+     {
+      "periode": "2022",
+      "valeur": -4.7
+     },
+     {
+      "periode": "2023",
+      "valeur": -5.4
+     },
+     {
+      "periode": "2024",
+      "valeur": -5.8
+     },
+     {
+      "periode": "2025",
+      "valeur": -5.1
+     }
+    ],
+    "nature": "fait",
+    "note_methodo": "Capacité (+) ou besoin (-) de financement de l'ensemble des administrations publiques (État, organismes divers d'administration centrale, collectivités locales, sécurité sociale), au sens de Maastricht, en comptabilité nationale base 2020. Série France : Insee Première n° 2106, figure 2 (1995-2025). Comparaisons européennes 2025 : Eurostat, gov_10dd_edpt1, indicateur B9, mise à jour du 21 octobre 2026 (Eurostat donne aussi -5,1 pour la France en 2025). Le seuil de 3 % du PIB est le critère de déficit de la procédure européenne pour déficit excessif (rapport général AN sur le PLF 2027, note 84)."
+   },
+   {
+    "type": "indicateur",
+    "id": "finances_depense_publique_pib",
+    "titre": "Dépense publique totale",
+    "unite": "% du PIB",
+    "serie": [
+     {
+      "periode": "1995",
+      "valeur": 56.1
+     },
+     {
+      "periode": "1996",
+      "valeur": 56.0
+     },
+     {
+      "periode": "1997",
+      "valeur": 55.6
+     },
+     {
+      "periode": "1998",
+      "valeur": 54.0
+     },
+     {
+      "periode": "1999",
+      "valeur": 53.7
+     },
+     {
+      "periode": "2000",
+      "valeur": 52.6
+     },
+     {
+      "periode": "2001",
+      "valeur": 52.8
+     },
+     {
+      "periode": "2002",
+      "valeur": 53.9
+     },
+     {
+      "periode": "2003",
+      "valeur": 54.4
+     },
+     {
+      "periode": "2004",
+      "valeur": 54.0
+     },
+     {
+      "periode": "2005",
+      "valeur": 54.3
+     },
+     {
+      "periode": "2006",
+      "valeur": 53.8
+     },
+     {
+      "periode": "2007",
+      "valeur": 53.6
+     },
+     {
+      "periode": "2008",
+      "valeur": 54.3
+     },
+     {
+      "periode": "2009",
+      "valeur": 58.0
+     },
+     {
+      "periode": "2010",
+      "valeur": 57.7
+     },
+     {
+      "periode": "2011",
+      "valeur": 57.0
+     },
+     {
+      "periode": "2012",
+      "valeur": 57.9
+     },
+     {
+      "periode": "2013",
+      "valeur": 58.6
+     },
+     {
+      "periode": "2014",
+      "valeur": 58.4
+     },
+     {
+      "periode": "2015",
+      "valeur": 57.6
+     },
+     {
+      "periode": "2016",
+      "valeur": 57.4
+     },
+     {
+      "periode": "2017",
+      "valeur": 57.7
+     },
+     {
+      "periode": "2018",
+      "valeur": 56.4
+     },
+     {
+      "periode": "2019",
+      "valeur": 55.3
+     },
+     {
+      "periode": "2020",
+      "valeur": 61.7
+     },
+     {
+      "periode": "2021",
+      "valeur": 59.5
+     },
+     {
+      "periode": "2022",
+      "valeur": 58.4
+     },
+     {
+      "periode": "2023",
+      "valeur": 56.8
+     },
+     {
+      "periode": "2024",
+      "valeur": 57.0
+     },
+     {
+      "periode": "2025",
+      "valeur": 57.3
+     }
+    ],
+    "nature": "fait",
+    "note_methodo": "Dépenses de l'ensemble des administrations publiques (État, organismes divers d'administration centrale, collectivités locales, sécurité sociale), y compris prestations sociales, charges d'intérêts et crédits d'impôt, en comptabilité nationale base 2020. Série France : Insee Première n° 2106, figure 2 (1995-2025) ; la figure 1 du même document donne 55,2 % pour 2019, la figure 2 donne 55,3 % (valeur reprise ici). La Cour des comptes, qui exclut les crédits d'impôt, retient 56,6 points de PIB pour 2025. Comparaisons 2025 : Eurostat, gov_10a_main, indicateur TE ; en 2025 la Finlande (57,5 %) est le seul État membre au-dessus de la France."
+   },
+   {
+    "type": "indicateur",
+    "id": "finances_prelevements_obligatoires_pib",
+    "titre": "Taux de prélèvements obligatoires",
+    "unite": "% du PIB",
+    "serie": [
+     {
+      "periode": "2019",
+      "valeur": 43.9
+     },
+     {
+      "periode": "2022",
+      "valeur": 45.0
+     },
+     {
+      "periode": "2023",
+      "valeur": 43.2
+     },
+     {
+      "periode": "2024",
+      "valeur": 42.7
+     },
+     {
+      "periode": "2025",
+      "valeur": 43.6
+     }
+    ],
+    "nature": "fait",
+    "note_methodo": "Impôts et cotisations sociales effectives perçus par les administrations publiques et les institutions européennes, rapportés au PIB. Série : Insee Première n° 2106, figure 1 (années 2019 et 2022 à 2025 seulement). Selon la Cour des comptes (rapport de juin 2026, synthèse), le taux de 43,6 % atteint en 2025 est « le ratio le plus élevé de la zone euro »."
+   },
+   {
+    "type": "indicateur",
+    "id": "finances_dette_publique_pib",
+    "titre": "Dette publique brute au sens de Maastricht",
+    "unite": "% du PIB",
+    "serie": [
+     {
+      "periode": "2019",
+      "valeur": 97.9
+     },
+     {
+      "periode": "2022",
+      "valeur": 111.4
+     },
+     {
+      "periode": "2023",
+      "valeur": 109.5
+     },
+     {
+      "periode": "2024",
+      "valeur": 112.6
+     },
+     {
+      "periode": "2025",
+      "valeur": 115.7
+     }
+    ],
+    "nature": "fait",
+    "note_methodo": "Dette brute consolidée de l'ensemble des administrations publiques au 31 décembre, au sens de Maastricht (valeur nominale). Série France : Insee Première n° 2106, figure 1 (seules les années 2019 et 2022 à 2025 y figurent) ; en montant, 3 460,5 Md€ fin 2025 (figure 5). Comparaisons 2025 : Eurostat, gov_10dd_edpt1, indicateur GD, mise à jour du 21 octobre 2026. La dette nette (108,5 % du PIB fin 2025 selon l'Insee) déduit certains actifs financiers et n'est pas représentée ici."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "fin_insee_repartition_patrimoine",
+   "organisme": "Insee",
+   "titre": "Répartition de la masse totale de patrimoine brut entre les ménages — données triennales de 2015 à 2024 (chiffres-clés)",
+   "url": "https://www.insee.fr/fr/statistiques/2502915",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-04-07",
+   "type": "statistique_officielle",
+   "note": "Enquêtes Histoire de vie et Patrimoine (triennales). Champ : France hors Mayotte, ménages vivant dans un logement ordinaire."
+  },
+  "elements": [
+   {
+    "type": "indicateur",
+    "id": "finances_part_patrimoine_top10",
+    "titre": "Part du patrimoine brut total détenue par les 10 % des ménages les mieux dotés",
+    "unite": "%",
+    "serie": [
+     {
+      "periode": "2015",
+      "valeur": 47.8
+     },
+     {
+      "periode": "2018",
+      "valeur": 46.4
+     },
+     {
+      "periode": "2021",
+      "valeur": 47.1
+     },
+     {
+      "periode": "2024",
+      "valeur": 47.9
+     }
+    ],
+    "nature": "fait",
+    "note_methodo": "Patrimoine brut (immobilier, financier, professionnel, sans déduction des dettes) déclaré dans l'enquête Histoire de vie et Patrimoine de l'Insee, réalisée tous les trois ans (mesure en début d'année). Champ : ménages vivant dans un logement ordinaire, France hors Mayotte. Ce tableau ne renseigne pas spécifiquement sur les patrimoines supérieurs à 100 M€ visés par les projets d'impôt plancher. Même tableau : part des 1 % les mieux dotés = 15,9 % (2015), 15,2 % (2018), 15,4 % (2021), 15,4 % (2024)."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "fin_ipp_rapport_60_impots_production",
+   "organisme": "Institut des politiques publiques (IPP)",
+   "titre": "La baisse des impôts de production : ciblage et évaluation — Rapport IPP n° 60",
+   "url": "https://www.ipp.eu/wp-content/uploads/2025/10/FS_ImpotsProductions-9.pdf",
+   "date_consultation": "2026-12-17",
+   "type": "etude",
+   "note": "Octobre 2025. Réalisé en partenariat avec le Haut-commissariat à la stratégie et au plan dans le cadre de l'évaluation de France relance ; n'engage que ses auteurs. Synthèse lue : réductions de CVAE, CFE et TFPB décidées dans les PLF 2021 et 2022 ; « peu de résultats empiriques clairs concernant les effets de la réforme sur l'activité et l'investissement des entreprises les plus ciblées » ; impact limité sur chiffre d'affaires, valeur ajoutée, masse salariale et investissement ; difficulté d'évaluation liée au contexte de la crise sanitaire."
+  },
+  "elements": [
+   {
+    "type": "indicateur",
+    "id": "finances_impots_production_pib",
+    "titre": "Autres impôts sur la production (impôts payés par les entreprises indépendamment de leurs ventes et bénéfices)",
+    "unite": "% du PIB",
+    "serie": [
+     {
+      "periode": "2015",
+      "valeur": 4.6
+     },
+     {
+      "periode": "2016",
+      "valeur": 4.6
+     },
+     {
+      "periode": "2017",
+      "valeur": 4.6
+     },
+     {
+      "periode": "2018",
+      "valeur": 4.6
+     },
+     {
+      "periode": "2019",
+      "valeur": 4.9
+     },
+     {
+      "periode": "2020",
+      "valeur": 5.2
+     },
+     {
+      "periode": "2021",
+      "valeur": 4.5
+     },
+     {
+      "periode": "2022",
+      "valeur": 4.8
+     },
+     {
+      "periode": "2023",
+      "valeur": 4.7
+     },
+     {
+      "periode": "2024",
+      "valeur": 4.4
+     },
+     {
+      "periode": "2025",
+      "valeur": 4.4
+     }
+    ],
+    "nature": "fait",
+    "note_methodo": "Catégorie D29 des comptes nationaux (« autres impôts sur la production ») perçue par les administrations publiques et les institutions de l'UE : impôts fonciers des entreprises, cotisation sur la valeur ajoutée (CVAE), contribution sociale de solidarité des sociétés (C3S), impôts sur la masse salariale (versement mobilité, taxe sur les salaires…), etc. Exclut la TVA et les autres impôts sur les produits. Les comparaisons entre pays dépendent du classement des impôts sur la masse salariale : la Suède, où ils sont élevés, atteint 10,1 % du PIB en 2024 selon la même source. Des réductions de CVAE, de CFE et de taxe foncière des locaux industriels ont été décidées dans les lois de finances pour 2021 et 2022 (rapport IPP n° 60). Source : Eurostat, gov_10a_taxag, mise à jour du 5 novembre 2026."
+   },
+   {
+    "type": "argument",
+    "question": "finances_impots_production",
+    "camp": "arguments_contre",
+    "n": 1,
+    "nature": "fait",
+    "texte": "Les effets des baisses déjà faites ne sont pas démontrés : l'évaluation de l'IPP publiée en 2025 trouve peu de résultats clairs de la baisse de 2021 sur le chiffre d'affaires, la masse salariale ou l'investissement des entreprises les plus concernées."
+   },
+   {
+    "type": "consensus",
+    "question": "finances_impots_production",
+    "niveau": "partiel",
+    "note": "Une note du Conseil d'analyse économique (2019) juge ces impôts particulièrement nuisibles et recommandait de supprimer la C3S puis la CVAE, en jugeant la cotisation foncière peu distorsive. L'évaluation empirique de l'IPP (2025) ne trouve pas d'effet mesurable et robuste des baisses de 2021, en partie à cause du contexte de crise sanitaire : le diagnostic théorique est partagé, l'effet concret reste incertain."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "jus_ipp_note105_peines_planchers",
+   "organisme": "Institut des politiques publiques (IPP)",
+   "titre": "Les peines planchers sont-elles un outil efficace pour éviter la récidive ? (Notes IPP n° 105), A. Ouss et A. Philippe",
+   "url": "https://www.ipp.eu/wp-content/uploads/2024/03/Note_IPP_105_peines_planchers.pdf",
+   "date_consultation": "2026-12-17",
+   "type": "etude",
+   "note": "Mars 2024. Évaluation de la loi du 10 août 2007 à partir du casier judiciaire national (SSER). Sections lues : « Une forte augmentation des sanctions du fait de la réforme », « Une absence d'effets dissuasifs », « Une adaptation à la réforme chez ceux qui l'ont subie », « Un effet important sur le nombre de personnes détenues » et « Conclusion »."
+  },
+  "elements": [
+   {
+    "type": "indicateur",
+    "id": "justice_peine_moyenne_recidivistes_2007",
+    "titre": "Peine moyenne prononcée contre les récidivistes légaux, juste avant et juste après la loi sur les peines planchers (prison ferme + sursis avec mise à l'épreuve)",
+    "unite": "jours",
+    "serie": [
+     {
+      "periode": "juillet 2007",
+      "valeur": 230
+     },
+     {
+      "periode": "août 2007",
+      "valeur": 430
+     }
+    ],
+    "nature": "fait",
+    "note_methodo": "IPP, note n° 105 (mars 2024), section « Une forte augmentation des sanctions du fait de la réforme » : « entre juillet et août 2007, d'environ 180 jours de prison ferme à 280 jours et de 50 jours de sursis avec mise à l'épreuve à 150 jours, soit un doublement de la peine totale (de 230 jours à 430 jours) ». Ordres de grandeur arrondis par les auteurs. Champ : délits commis par des majeurs, hors délits routiers et hors affaires jugées en plus de 5 ans ; données du casier judiciaire national (SSER). Les peines des primo-délinquants et des réitérants n'ont pas évolué."
+   },
+   {
+    "type": "argument",
+    "question": "justice_peines_planchers",
+    "camp": "arguments_pour",
+    "n": 1,
+    "nature": "fait",
+    "texte": "Un effet sur la récidive a été mesuré : selon l'IPP, les personnes condamnées à une peine plancher après 2007 ont commis, dans les quatre ans suivant leur sortie, 11 % de délits visés par la loi en moins (estimation par régression) ; cet apprentissage s'observe aussi chez leurs co-condamnés."
+   },
+   {
+    "type": "argument",
+    "question": "justice_peines_planchers",
+    "camp": "arguments_contre",
+    "n": 1,
+    "nature": "fait",
+    "texte": "L'effet dissuasif global a été faible : l'IPP n'observe aucune baisse de la récidive à court terme après la loi de 2007, et la baisse mesurée ensuite se limite aux délits visés par la loi, les autres délits des mêmes personnes restant inchangés : pas de baisse globale de leur délinquance."
+   },
+   {
+    "type": "argument",
+    "question": "justice_peines_planchers",
+    "camp": "arguments_contre",
+    "n": 2,
+    "nature": "fait",
+    "texte": "Le coût en prison est important : la peine moyenne des récidivistes est passée d'environ 230 à 430 jours en un mois ; d'après une évaluation ministérielle citée par l'IPP, la loi a ajouté environ 4 000 détenus, soit un coût de l'ordre de 146 M€ par an (estimation basse), alors que la densité carcérale atteint 144,3 % (2026)."
+   },
+   {
+    "type": "consensus",
+    "question": "justice_peines_planchers",
+    "niveau": "partiel",
+    "note": "Les évaluations quantitatives disponibles (IPP, note n° 105, mars 2024 ; évaluation du ministère de la Justice de 2012 citée par l'IPP) concordent sur une forte hausse des peines et de l'incarcération après 2007 et sur un effet dissuasif global faible. L'interprétation de l'effet ciblé (baisse de 11 % des délits visés chez les condamnés) reste débattue : le rapport n° 3476 de l'Assemblée (novembre 2026) montre que partisans et opposants des peines minimales citent la même étude."
+   },
+   {
+    "type": "argument",
+    "question": "justice_mineurs",
+    "camp": "arguments_contre",
+    "n": 2,
+    "nature": "fait",
+    "texte": "La sévérité dissuade peu les jeunes : les travaux recensés par l'IPP ne trouvent pas de changement de comportement juste avant et juste après la majorité, malgré une forte hausse des sanctions ; et le nombre de mineurs dont les juges des enfants sont saisis au pénal a peu varié (45 290 en 2021, 47 404 en 2025)."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "jus_ipp_note120_amenagements",
+   "organisme": "Institut des politiques publiques (IPP)",
+   "titre": "Aménagement et application des peines (Notes IPP n° 120), A. Ouss et A. Philippe",
+   "url": "https://www.ipp.eu/wp-content/uploads/2025/12/120_Note_IPP_120_amenagements_peines-2.pdf",
+   "date_consultation": "2026-12-17",
+   "type": "etude",
+   "note": "Décembre 2025. Synthèse de travaux académiques (Ouss 2013 ; Henneguelle, Monnery et Kensey 2016 ; Philippe 2022). Écarts de récidive avant / après contrôles : section « Aménagements de peine et récidive »."
+  },
+  "elements": [
+   {
+    "type": "argument",
+    "question": "justice_alternatives_incarceration",
+    "camp": "arguments_pour",
+    "n": 1,
+    "nature": "fait",
+    "texte": "Les aménagements réduisent la récidive : la Cour des comptes mesure, trois ans après, une récidive inférieure de 9 à 19 points pour la surveillance électronique par rapport aux sorties « sèches », avantage confirmé après correction des profils ; l'IPP recense des études françaises concordantes."
+   },
+   {
+    "type": "argument",
+    "question": "justice_alternatives_incarceration",
+    "camp": "arguments_contre",
+    "n": 2,
+    "nature": "fait",
+    "texte": "L'avantage mesuré tient en partie au profil des bénéficiaires : selon l'IPP, à caractéristiques égales, l'écart de récidive pour la libération conditionnelle passe de 23,6 à 9,5 points ; pour le travail d'intérêt général, la Cour mesure une récidive proche de la prison, près de 60 % à cinq ans."
+   },
+   {
+    "type": "consensus",
+    "question": "justice_alternatives_incarceration",
+    "niveau": "partiel",
+    "note": "Les travaux disponibles (IPP, note n° 120, décembre 2025 ; Cour des comptes, décembre 2026) s'accordent sur un point : la surveillance électronique et la libération conditionnelle réduisent la récidive par rapport à la détention ferme, même après correction des différences de profil ; le travail d'intérêt général fait à peu près jeu égal avec la prison. Les mêmes travaux et le rapport du Sénat n° 780 relèvent un risque d'allongement des peines prononcées lorsque l'aménagement est systématisé. Le débat porte sur les règles d'aménagement plus que sur l'intérêt des alternatives."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "jus_dap_mesure_incarceration_202611",
+   "organisme": "Ministère de la Justice (DGAP / SSER)",
+   "titre": "Mesure de l'incarcération — Indicateurs clés au 1er novembre 2026",
+   "url": "https://www.justice.gouv.fr/sites/default/files/2026-11/mesure_mensuelle_01112026.pdf",
+   "date_consultation": "2026-12-17",
+   "type": "statistique_officielle",
+   "note": "PDF de 6 pages lu en entier. Page 1 : indicateurs clés (densité, matelas au sol, encellulement, DDSE sous écrou, mineurs détenus) au 1er novembre 2026 et 2025. Page 4 : tableau « Evolution des effectifs » au 1er novembre 2016-2026 (écroués, détenus, places opérationnelles…). Champ : métropole et outre-mer."
+  },
+  "elements": [
+   {
+    "type": "indicateur",
+    "id": "justice_prison_densite",
+    "titre": "Densité carcérale (personnes détenues / places opérationnelles), au 1er novembre",
+    "unite": "%",
+    "serie": [
+     {
+      "periode": "2016",
+      "valeur": 117.2
+     },
+     {
+      "periode": "2017",
+      "valeur": 117.2
+     },
+     {
+      "periode": "2018",
+      "valeur": 117.6
+     },
+     {
+      "periode": "2019",
+      "valeur": 116.5
+     },
+     {
+      "periode": "2020",
+      "valeur": 102.7
+     },
+     {
+      "periode": "2021",
+      "valeur": 115.4
+     },
+     {
+      "periode": "2022",
+      "valeur": 120.0
+     },
+     {
+      "periode": "2023",
+      "valeur": 123.2
+     },
+     {
+      "periode": "2024",
+      "valeur": 128.5
+     },
+     {
+      "periode": "2025",
+      "valeur": 136.2
+     },
+     {
+      "periode": "2026",
+      "valeur": 144.3
+     }
+    ],
+    "nature": "fait",
+    "note_methodo": "Densité carcérale = personnes détenues / places opérationnelles (définition du ministère, dernière page du document). 2025 et 2026 : valeurs lues dans le tableau « Occupation des places » (136,2 % et 144,3 %). 2016-2024 : calcul fait par nous, arrondi à 0,1 point, à partir du tableau « Evolution des effectifs » au 1er novembre (colonnes « Détenus » et « Places opérationnelles ») ; ce calcul redonne exactement les valeurs publiées pour 2025 et 2026. Valeurs de base : détenus 68 560 (2016), 69 307, 70 708, 71 149, 62 276, 69 812, 72 809, 75 130, 80 130, 85 373, 91 511 (2026) ; places opérationnelles 58 484 (2016), 59 151, 60 108, 61 056, 60 626, 60 517, 60 698, 60 975, 62 357, 62 668, 63 434 (2026). Inclut métropole et outre-mer ; exclut les personnes écrouées non détenues (surveillance électronique, placement extérieur sans hébergement). Moyenne nationale : 179,5 % en maisons d'arrêt au 1er novembre 2026. La baisse de 2020 correspond à la crise sanitaire."
+   },
+   {
+    "type": "indicateur",
+    "id": "justice_mineurs_detenus",
+    "titre": "Mineurs détenus, au 1er novembre",
+    "unite": "personnes",
+    "serie": [
+     {
+      "periode": "2025",
+      "valeur": 799
+     },
+     {
+      "periode": "2026",
+      "valeur": 811
+     }
+    ],
+    "nature": "fait",
+    "note_methodo": "Ligne « Mineurs détenus » du tableau « Démographie » (indicateurs clés au 1er novembre 2026 et 2025) ; soit 0,9 % des personnes détenues les deux années. Prévenus et condamnés confondus."
+   },
+   {
+    "type": "indicateur",
+    "id": "justice_ddse_sous_ecrou",
+    "titre": "Personnes écrouées en détention à domicile sous surveillance électronique (DDSE), au 1er novembre",
+    "unite": "personnes",
+    "serie": [
+     {
+      "periode": "2025",
+      "valeur": 16789
+     },
+     {
+      "periode": "2026",
+      "valeur": 16778
+     }
+    ],
+    "nature": "fait",
+    "note_methodo": "Ligne « DDSE sous écrou » du tableau « Répartition des écroués » (indicateurs clés au 1er novembre 2026 et au 1er novembre 2025). Personnes écrouées mais non détenues ; n'inclut pas les autres mesures alternatives (travail d'intérêt général, sursis probatoire…)."
+   },
+   {
+    "type": "argument",
+    "question": "justice_peines_planchers",
+    "camp": "arguments_contre",
+    "n": 2,
+    "nature": "fait",
+    "texte": "Le coût en prison est important : la peine moyenne des récidivistes est passée d'environ 230 à 430 jours en un mois ; d'après une évaluation ministérielle citée par l'IPP, la loi a ajouté environ 4 000 détenus, soit un coût de l'ordre de 146 M€ par an (estimation basse), alors que la densité carcérale atteint 144,3 % (2026)."
+   },
+   {
+    "type": "argument",
+    "question": "justice_places_prison",
+    "camp": "arguments_pour",
+    "n": 1,
+    "nature": "fait",
+    "texte": "La surpopulation dégrade les conditions de détention et de travail : au 1er novembre 2026, 58 010 détenus vivaient dans une structure occupée à plus de 150 %, 9 297 dormaient sur un matelas au sol et 31,0 % seulement avaient une cellule individuelle (6 515 et 34,3 % un an plus tôt)."
+   },
+   {
+    "type": "argument",
+    "question": "justice_places_prison",
+    "camp": "arguments_contre",
+    "n": 1,
+    "nature": "fait",
+    "texte": "Construire n'a pas résorbé la surpopulation : de novembre 2016 à novembre 2026, les places sont passées de 58 484 à 63 434 (+4 950) et les détenus de 68 560 à 91 511 (+22 951). Selon la Cour des comptes, la réorientation du plan 15 000 ne permettra pas de résorber la surpopulation à court terme."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "jus_rsj2026_juridictions_mineurs",
+   "organisme": "Ministère de la Justice (SSER)",
+   "titre": "Références statistiques Justice, édition 2026 — fiche 15.2 « Les juridictions pour mineurs »",
+   "url": "https://www.justice.gouv.fr/sites/default/files/2026-11/RSJ2026%2015_2.pdf",
+   "date_consultation": "2026-12-17",
+   "type": "statistique_officielle",
+   "note": "Tableau 1b « Selon le mode de saisine », ligne « Mineurs mis en cause dans des affaires pénales », 2021-2025 (2024 révisé, 2025 provisoire). Unité : mineur-affaire."
+  },
+  "elements": [
+   {
+    "type": "indicateur",
+    "id": "justice_mineurs_mis_en_cause_juridictions",
+    "titre": "Mineurs mis en cause dans des affaires pénales dont les juridictions pour mineurs ont été saisies",
+    "unite": "mineurs-affaires",
+    "serie": [
+     {
+      "periode": "2021",
+      "valeur": 45290
+     },
+     {
+      "periode": "2022",
+      "valeur": 44429
+     },
+     {
+      "periode": "2023",
+      "valeur": 48120
+     },
+     {
+      "periode": "2024",
+      "valeur": 47634
+     },
+     {
+      "periode": "2025",
+      "valeur": 47404
+     }
+    ],
+    "nature": "fait",
+    "note_methodo": "Références statistiques Justice 2026, fiche 15.2, tableau 1b, ligne « Mineurs mis en cause dans des affaires pénales ». Unité « mineur-affaire » : un mineur poursuivi dans deux affaires compte deux fois. 2024 révisé, 2025 provisoire. Ne mesure que les saisines des juges et tribunaux pour enfants, pas l'ensemble de la délinquance des mineurs (affaires classées ou traitées par alternatives aux poursuites exclues). Selon la même fiche, les 16-17 ans représentent 58 % des mineurs mis en cause. Réforme du code de la justice pénale des mineurs entrée en vigueur le 30 septembre 2021."
+   },
+   {
+    "type": "argument",
+    "question": "justice_mineurs",
+    "camp": "arguments_contre",
+    "n": 2,
+    "nature": "fait",
+    "texte": "La sévérité dissuade peu les jeunes : les travaux recensés par l'IPP ne trouvent pas de changement de comportement juste avant et juste après la majorité, malgré une forte hausse des sanctions ; et le nombre de mineurs dont les juges des enfants sont saisis au pénal a peu varié (45 290 en 2021, 47 404 en 2025)."
+   }
+  ]
+ }
+]

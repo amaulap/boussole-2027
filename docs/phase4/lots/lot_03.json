@@ -1,0 +1,1152 @@
+[
+ {
+  "source": {
+   "id": "pos_enr_glucksmann_souverainete",
+   "organisme": "Campagne de Raphaël Glucksmann",
+   "titre": "Révolution écologique — Souveraineté (livret programme, partie énergie)",
+   "url": "https://glucks2027.fr/revolution-ecologique/souverainete/",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-11-09",
+   "type": "programme",
+   "note": "[Question nouveaux réacteurs] Page lue le 2026-12-17 (même texte dans le PDF https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf, lu le même jour). Passages lus : « Le mix s'appuiera sur un déploiement massif des énergies renouvelables et la pérennisation de l'énergie nucléaire. » ; « Nous prolongerons et sécuriserons les réacteurs nucléaires existants. » Le livret ne dit pas s'il faut construire de nouveaux réacteurs : position laissée « à vérifier ». [Question éolien terrestre] Page lue le 2026-12-17 (livret « Révolution écologique », publié le 9 novembre 2026 selon reg_prog_glucksmann_2027). Passage lu : « Le mix s'appuiera sur un déploiement massif des énergies renouvelables et la pérennisation de l'énergie nucléaire. […] Nous proposerons donc aux régions un contrat avec l'État pour produire l'énergie au plus près des territoires, en concertation avec leurs habitants, et au moins doubler, d'ici 2035, compte tenu du retard pris, les capacités installées de production d'énergie renouvelable. » Le livret PDF complet (https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf, lu le 2026-12-17) ne contient pas le mot « éolien ». Piste seulement (a_verifier) : la filière éolienne terrestre n'est pas citée. L'article LCP du 25 août 2026 (visite d'un parc éolien à Saint-Jean-de-Liversay) ne rapporte aucune citation du candidat sur l'éolien. (Source fusionnée lors de la consolidation du thème : id pos_eol_glucksmann_souverainete retiré, même URL.)"
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "energie_eolien_terrestre",
+    "intitule": "Faut-il poursuivre le développement de l'éolien terrestre ?",
+    "entite": "candidat_raphael_glucksmann",
+    "nom": "Raphaël Glucksmann",
+    "valeur": 1,
+    "origine": "declaration",
+    "date": "2025-06-23",
+    "proposition_anonymisee": "Lancer un plan d'investissement pluriannuel dans toutes les énergies renouvelables, avec des plans régionaux mobilisant notamment le vent et le soleil.",
+    "citation_courte": "richesses naturelles du territoire : soleil, vent, rivière, chaleur du sous-sol"
+   },
+   {
+    "type": "position",
+    "question": "energie_nouveaux_reacteurs",
+    "intitule": "Faut-il construire de nouveaux réacteurs nucléaires ?",
+    "entite": "candidat_raphael_glucksmann",
+    "nom": "Raphaël Glucksmann",
+    "valeur": 1,
+    "origine": "declaration",
+    "date": "2025-06-23",
+    "proposition_anonymisee": "Conforter le nucléaire en assurant la sûreté des centrales existantes et la construction à temps de nouveaux réacteurs.",
+    "citation_courte": "en assurant la sûreté des centrales existantes et la construction à temps de nouvelles unités"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_fdp_horizons_discours_5_juillet_2026",
+   "organisme": "Horizons",
+   "titre": "Discours d'Édouard Philippe lors de son grand meeting à l'Adidas Arena — 5 juillet 2026",
+   "url": "https://horizonsleparti.fr/discours-dedouard-philippe-lors-de-son-grand-meeting-a-ladidas-arena-5-juillet-2026/",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-07-05",
+   "type": "declaration",
+   "note": "Discours publié sur le site du parti Horizons, dont Édouard Philippe est le président (voir pos_fdp_horizons_organisation). On y lit : « Remettre la France sur la bonne voie, c’est aussi rétablir les comptes. […] Nous sommes tout à fait capables de le faire aussi, en baissant la dépense plutôt qu’en augmentant les impôts. » Date du discours lue dans le titre de la page."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "finances_depense_publique",
+    "intitule": "Faut-il baisser le niveau global de la dépense publique (en part du PIB) ?",
+    "entite": "parti_horizons",
+    "nom": "Horizons",
+    "valeur": 2,
+    "origine": "declaration",
+    "date": "2026-07-05",
+    "proposition_anonymisee": "Rétablir les comptes publics en baissant la dépense plutôt qu’en augmentant les impôts.",
+    "citation_courte": "en baissant la dépense plutôt qu’en augmentant les impôts"
+   },
+   {
+    "type": "position",
+    "question": "finances_depense_publique",
+    "intitule": "Faut-il baisser le niveau global de la dépense publique (en part du PIB) ?",
+    "entite": "candidat_edouard_philippe",
+    "nom": "Édouard Philippe",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-11-18",
+    "proposition_anonymisee": "Réaliser près de 150 milliards d’euros d’économies, pour moitié sur les dépenses sociales, sans nouvel impôt, en baissant la dépense plutôt que les prélèvements.",
+    "citation_courte": "en baissant la dépense plutôt qu’en augmentant les impôts"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_fdp_horizons_organisation",
+   "organisme": "Horizons",
+   "titre": "Organisation du parti Horizons",
+   "url": "https://horizonsleparti.fr/organisation/",
+   "date_consultation": "2026-12-17",
+   "type": "declaration",
+   "note": "[Question dépense publique] Page institutionnelle du parti : elle présente Édouard Philippe comme « Président » d'Horizons. Sert à rattacher au parti la déclaration pos_fdp_horizons_discours_5_juillet_2026. [Question effectifs] Page du parti qui présente Édouard Philippe comme « Président » d'Horizons. Sert uniquement de piste (position du parti à vérifier) : le parti n'a pas publié de position propre sur les effectifs ; celle de son président figure dans son programme de candidat (pos_effp_philippe_finances_publiques). (Source fusionnée lors de la consolidation du thème : mêmes URL, ids pos_effp_horizons_organisation retirés.)"
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "justice_cannabis",
+    "intitule": "Faut-il légaliser la vente de cannabis à usage récréatif aux adultes, sous contrôle de l'État ?",
+    "entite": "parti_horizons",
+    "nom": "Horizons",
+    "valeur": -2,
+    "origine": "programme",
+    "date": "2026-11-30",
+    "proposition_anonymisee": "Ne pas légaliser ni dépénaliser le cannabis, renforcer la prévention et sanctionner les consommateurs par une amende proportionnelle à leurs revenus.",
+    "citation_courte": "Non, ni dépénalisation ni légalisation."
+   },
+   {
+    "type": "position",
+    "question": "finances_impots_production",
+    "intitule": "Faut-il poursuivre la baisse des impôts de production pesant sur les entreprises ?",
+    "entite": "parti_horizons",
+    "nom": "Horizons",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-11-18",
+    "proposition_anonymisee": "Réduire les impôts de production de 50 milliards d'euros, compensés par 50 milliards d'aides publiques en moins.",
+    "citation_courte": "Un pacte fiscal massif : 50 milliards d’euros d’impôts de production en moins"
+   },
+   {
+    "type": "position",
+    "question": "finances_deficit_3pct",
+    "intitule": "Faut-il ramener le déficit public sous 3 % du PIB d'ici la fin du prochain quinquennat ?",
+    "entite": "parti_horizons",
+    "nom": "Horizons",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-11-18",
+    "proposition_anonymisee": "Ramener le déficit public sous 2,5 % du PIB à la fin du quinquennat, avec une règle d'or adoptée par référendum.",
+    "citation_courte": "ramener le déficit sous 2,5 % de la richesse nationale à la fin du quinquennat"
+   },
+   {
+    "type": "position",
+    "question": "justice_places_prison",
+    "intitule": "Faut-il augmenter fortement le nombre de places de prison ?",
+    "entite": "parti_horizons",
+    "nom": "Horizons",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-11-18",
+    "proposition_anonymisee": "Construire 30 000 places de prison destinées aux courtes peines, avec une loi d'accélération des chantiers.",
+    "citation_courte": "Construire 30 000 places de prison pour les peines courtes"
+   },
+   {
+    "type": "position",
+    "question": "justice_mineurs",
+    "intitule": "Faut-il réduire l'atténuation de peine liée à la minorité pour les 16-18 ans auteurs des faits les plus graves ?",
+    "entite": "parti_horizons",
+    "nom": "Horizons",
+    "valeur": 1,
+    "origine": "programme",
+    "date": "2026-11-18",
+    "proposition_anonymisee": "Supprimer l'atténuation de peine liée à la minorité pour les faits liés au trafic de drogue et permettre la comparution immédiate des mineurs pour ces faits.",
+    "citation_courte": "Pour les faits liés au trafic de drogue, il veut lever l'excuse de minorité"
+   },
+   {
+    "type": "position",
+    "question": "finances_depense_publique",
+    "intitule": "Faut-il baisser le niveau global de la dépense publique (en part du PIB) ?",
+    "entite": "parti_horizons",
+    "nom": "Horizons",
+    "valeur": 2,
+    "origine": "declaration",
+    "date": "2026-07-05",
+    "proposition_anonymisee": "Rétablir les comptes publics en baissant la dépense plutôt qu’en augmentant les impôts.",
+    "citation_courte": "en baissant la dépense plutôt qu’en augmentant les impôts"
+   },
+   {
+    "type": "position",
+    "question": "finances_effectifs_fp",
+    "intitule": "Faut-il réduire les effectifs de la fonction publique ?",
+    "entite": "parti_horizons",
+    "nom": "Horizons",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-11-18",
+    "proposition_anonymisee": "Réduire de 250 000 le nombre de postes de fonctionnaires sur le quinquennat, en ne remplaçant pas un départ en retraite sur trois dans les fonctions de bureau, avec l’appui de l’intelligence artificielle.",
+    "citation_courte": "Réduire de 250 000 le nombre de postes de fonctionnaires sur le quinquennat"
+   },
+   {
+    "type": "position",
+    "question": "justice_videosurveillance_algo",
+    "intitule": "Faut-il autoriser de façon permanente l'analyse automatisée par algorithme des images des caméras installées dans l'espace public ?",
+    "entite": "parti_horizons",
+    "nom": "Horizons",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-11-18",
+    "proposition_anonymisee": "Utiliser la vidéoprotection assistée par intelligence artificielle pour identifier les auteurs de violences et les criminels.",
+    "citation_courte": "la vidéoprotection avec intelligence artificielle pour identifier les casseurs et les criminels"
+   },
+   {
+    "type": "position",
+    "question": "finances_impot_hauts_patrimoines",
+    "intitule": "Faut-il instaurer un impôt minimum sur les plus grands patrimoines ?",
+    "entite": "parti_horizons",
+    "nom": "Horizons",
+    "valeur": -1,
+    "origine": "programme",
+    "date": "2026-11-30",
+    "proposition_anonymisee": "S'engager à ne créer aucun nouvel impôt pendant le quinquennat.",
+    "citation_courte": "Ne créer aucun nouvel impôt pendant cinq ans."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_altinc_villepin_chapitre3",
+   "organisme": "La France humaniste",
+   "titre": "Réussir à nouveau — chapitre 3 (propositions 027 et 028)",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-3.html",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-11-20",
+   "type": "programme",
+   "note": "Page non datée ; date de publication du programme lue dans pos_def3_presse_lcp_villepin. Proposition 027 : « Créer un Répertoire central des peines de réparation transmettant en temps réel les offres de travaux d'intérêt général disponibles et permettant leur affectation immédiate en audience. » Proposition 028 : « Assurer qu'il n'y ait plus de peine sans exécution, par une mise en œuvre effective des peines prononcées, en systématisant les incarcérations courtes, dans le cadre de centres d'accueil pénitentiaires sous condition de sécurité réduite, en ouvrant des places en centres de semi-liberté et en développant le bracelet électronique comme complément à l'incarcération de courte durée. »"
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "justice_alternatives_incarceration",
+    "intitule": "Faut-il privilégier les peines alternatives (bracelet électronique, travail d'intérêt général) à la prison pour les courtes peines ?",
+    "entite": "candidat_dominique_de_villepin",
+    "nom": "Dominique de Villepin",
+    "valeur": -1,
+    "origine": "programme",
+    "date": "2026-11-20",
+    "proposition_anonymisee": "Systématiser les incarcérations courtes en établissements à sécurité réduite, avec semi-liberté et bracelet électronique en complément, et faciliter les travaux d'intérêt général.",
+    "citation_courte": "en systématisant les incarcérations courtes"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_effp_villepin_chapitre_6",
+   "organisme": "La France humaniste (mouvement de Dominique de Villepin)",
+   "titre": "Réussir à nouveau — Chapitre 6 : La République courageuse (proposition 63 « Restructurer une fonction publique digne et efficace »)",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-11-20",
+   "type": "programme",
+   "note": "Texte lu : « Restructurer une fonction publique digne et efficace en stabilisant strictement le nombre de fonctionnaires des trois fonctions publiques et en réindexant le point d'indice sur l'inflation, grâce au déploiement de l'IA et à la simplification administrative, en basculant les volumes d'activité dégagés vers des recrutements de fonctionnaires de première ligne […] ». La page ne porte pas de date : date de publication lue dans pos_effp_presse_lcp_villepin (programme publié le jour de la déclaration de candidature, 20 novembre 2026)."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "finances_effectifs_fp",
+    "intitule": "Faut-il réduire les effectifs de la fonction publique ?",
+    "entite": "candidat_dominique_de_villepin",
+    "nom": "Dominique de Villepin",
+    "valeur": 0,
+    "origine": "programme",
+    "date": "2026-11-20",
+    "proposition_anonymisee": "Stabiliser strictement le nombre de fonctionnaires des trois fonctions publiques et redéployer les gains de productivité vers des recrutements au contact du public.",
+    "citation_courte": "en stabilisant strictement le nombre de fonctionnaires des trois fonctions publiques"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_eme_villepin_chapitre12",
+   "organisme": "La France humaniste (mouvement de Dominique de Villepin)",
+   "titre": "Réussir à nouveau — Chapitre 12 « Rendre aux Français le pouvoir de vivre », proposition 116",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-12.html",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-11-20",
+   "type": "programme",
+   "note": "Page lue le 2026-12-17 : « Proposition 116. Donner accès aux ménages et aux entreprises à un prix avantageux de l'électricité […] grâce à des “contrats pour différence” (CfD) permettant de garantir aux consommateurs pour 95 % de leur facture électrique des prix proches du coût de production du parc électrique français, nucléaire et renouvelable, au lieu de dépendre des prix du marché européen […] ». La page n'est pas datée : date de publication du programme lue dans l'article de LCP pos_def3_presse_lcp_villepin (publié le 20 novembre 2026, jour de la déclaration de candidature). Codage +1 : prix payé par les consommateurs détaché des prix du marché européen par des contrats pour différence, sans sortie du marché proposée."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "energie_marche_europeen",
+    "intitule": "Faut-il que la France fixe ses prix de l'électricité en dehors du marché européen ?",
+    "entite": "candidat_dominique_de_villepin",
+    "nom": "Dominique de Villepin",
+    "valeur": 1,
+    "origine": "programme",
+    "date": "2026-11-20",
+    "proposition_anonymisee": "Garantir aux consommateurs, par des contrats pour différence, des prix proches du coût de production national plutôt que ceux du marché européen.",
+    "citation_courte": "au lieu de dépendre des prix du marché européen"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_enr_villepin_chapitre1",
+   "organisme": "Dominique de Villepin / La France humaniste",
+   "titre": "Réussir à nouveau — chapitre 1 « Affronter les trois dettes de la France »",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
+   "date_consultation": "2026-12-17",
+   "type": "programme",
+   "note": "[Question déficit] Page lue le 2026-12-17 : « En dessinant une trajectoire réaliste pour passer sous les 3 % de déficits en 2031 (à 2,9 %) car c'est le niveau auquel nous stabiliserons le ratio de dettes […] ». La page n'est pas datée : date de publication du programme lue dans pos_def3_presse_lcp_villepin. [Question nouveaux réacteurs] Page lue le 2026-12-17 ; aucune date de publication lue sur la page (date retenue : version lue). Proposition 6 : « Ce n'est pas nucléaire ou renouvelable. C'est nucléaire et renouvelable contre les énergies fossiles. Il faudra poursuivre le programme des six EPR2 mais prendre en compte l'ensemble des coûts et options avant de lancer les tranches suivantes. » Codage +1 : soutien explicite mais limité aux six réacteurs, la suite étant conditionnée à une évaluation. [Question éolien terrestre] Page lue le 2026-12-17. Proposition 6 : « En produisant une électricité abondante, bon marché, souveraine et décarbonée. Ne nous trompons pas de combat. Ce n'est pas nucléaire ou renouvelable. C'est nucléaire et renouvelable contre les énergies fossiles. » Les 25 chapitres du programme lus le 2026-12-17 ne contiennent pas le mot « éolien ». Piste seulement (a_verifier). [Question taxe carbone — consolidation 2026-12-17] Page relue : proposition 4 : prix du carburant plafonné à « 2,50 euros par litre » par une baisse des accises au-delà, et accises relevées sous un seuil pour maintenir le prix autour de « 1,75 euros par litre ». Piste seulement : rien sur la composante carbone. Date du programme (20 novembre 2026) : pos_def3_presse_lcp_villepin, relu le 2026-12-17. Ids pos_eol_villepin_chapitre_1 et pos_def3_villepin_chapitre1 retirés (même URL), fusionnés ici à l’intégration du 2026-12-17."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "finances_deficit_3pct",
+    "intitule": "Faut-il ramener le déficit public sous 3 % du PIB d'ici la fin du prochain quinquennat ?",
+    "entite": "candidat_dominique_de_villepin",
+    "nom": "Dominique de Villepin",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-11-20",
+    "proposition_anonymisee": "Suivre une trajectoire passant sous 3 % de déficit en 2031 (2,9 % du PIB), niveau jugé stabilisant pour la dette.",
+    "citation_courte": "En dessinant une trajectoire réaliste pour passer sous les 3 % de déficits"
+   },
+   {
+    "type": "position",
+    "question": "energie_taxe_carbone",
+    "intitule": "Faut-il reprendre la hausse progressive de la taxe carbone (composante carbone des taxes sur les carburants et combustibles fossiles) ?",
+    "entite": "candidat_dominique_de_villepin",
+    "nom": "Dominique de Villepin",
+    "valeur": 1,
+    "origine": "programme",
+    "date": "2026-11-20",
+    "proposition_anonymisee": "Fixer un prix du carbone par un encadrement fiscal des énergies fossiles : relever l'accise quand le carburant passe sous 1,75 € le litre, la baisser au-delà de 2,50 €.",
+    "citation_courte": "En fixant un prix au carbone en France, et autant que possible, dans le monde"
+   },
+   {
+    "type": "position",
+    "question": "energie_nouveaux_reacteurs",
+    "intitule": "Faut-il construire de nouveaux réacteurs nucléaires ?",
+    "entite": "candidat_dominique_de_villepin",
+    "nom": "Dominique de Villepin",
+    "valeur": 1,
+    "origine": "programme",
+    "date": "2026-11-20",
+    "proposition_anonymisee": "Poursuivre la construction des six réacteurs prévus, mais évaluer l'ensemble des coûts et options avant d'en lancer d'autres.",
+    "citation_courte": "Il faudra poursuivre le programme des six EPR2"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_iprod_villepin_chapitre23",
+   "organisme": "La France humaniste (mouvement de Dominique de Villepin)",
+   "titre": "Réussir à nouveau — chapitre 23 « Rouvrons les sources de l'abondance », proposition 237",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-23.html",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-11-20",
+   "type": "programme",
+   "note": "Proposition 237 lue : « Supprimer les impôts de production dans le cadre de la simplification fiscale pour recréer les conditions fiscales d'une économie productive et les intégrer dans l'impôt sur les sociétés. » Date de publication du programme : 20 novembre 2026, lue dans pos_iprod_presse_lcp_villepin (la page du programme n'affiche pas de date)."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "finances_impots_production",
+    "intitule": "Faut-il poursuivre la baisse des impôts de production pesant sur les entreprises ?",
+    "entite": "candidat_dominique_de_villepin",
+    "nom": "Dominique de Villepin",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-11-20",
+    "proposition_anonymisee": "Supprimer les impôts de production et en intégrer le produit dans l'impôt sur les sociétés.",
+    "citation_courte": "Supprimer les impôts de production dans le cadre de la simplification fiscale"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "reg_prog_villepin_2027",
+   "organisme": "La France humaniste",
+   "titre": "Réussir à nouveau : le programme de Dominique de Villepin pour 2027",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+   "date_consultation": "2026-12-17",
+   "type": "programme",
+   "note": "Programme présenté par la page comme « 258 propositions en 25 chapitres »."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "energie_marche_europeen",
+    "intitule": "Faut-il que la France fixe ses prix de l'électricité en dehors du marché européen ?",
+    "entite": "candidat_dominique_de_villepin",
+    "nom": "Dominique de Villepin",
+    "valeur": 1,
+    "origine": "programme",
+    "date": "2026-11-20",
+    "proposition_anonymisee": "Garantir aux consommateurs, par des contrats pour différence, des prix proches du coût de production national plutôt que ceux du marché européen.",
+    "citation_courte": "au lieu de dépendre des prix du marché européen"
+   },
+   {
+    "type": "position",
+    "question": "justice_places_prison",
+    "intitule": "Faut-il augmenter fortement le nombre de places de prison ?",
+    "entite": "candidat_dominique_de_villepin",
+    "nom": "Dominique de Villepin",
+    "valeur": 1,
+    "origine": "programme",
+    "date": "2026-11-20",
+    "proposition_anonymisee": "Ouvrir des places en centres de semi-liberté et des centres pénitentiaires à sécurité réduite pour exécuter les courtes peines.",
+    "citation_courte": "en ouvrant des places en centres de semi-liberté"
+   },
+   {
+    "type": "position",
+    "question": "finances_impot_hauts_patrimoines",
+    "intitule": "Faut-il instaurer un impôt minimum sur les plus grands patrimoines ?",
+    "entite": "candidat_dominique_de_villepin",
+    "nom": "Dominique de Villepin",
+    "valeur": 1,
+    "origine": "programme",
+    "date": "2026-11-20",
+    "proposition_anonymisee": "Rétablir un impôt annuel sur la fortune, selon un barème proche de celui de 2016.",
+    "citation_courte": "En rétablissant l’Impôt sur la Fortune, suivant un barème proche de celui de 2016"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "reg_lfi_annonce_avenir_en_commun_2027",
+   "organisme": "La France insoumise",
+   "titre": "Sortie de l'Avenir en commun, le programme de la Nouvelle France, ce vendredi 6 novembre",
+   "url": "https://lafranceinsoumise.fr/2026/11/02/avenir-en-commun-nouvelle-france/",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-11-02",
+   "type": "declaration",
+   "note": "Annonce du parti : « C'est le programme de gouvernement de la France insoumise, porté par son candidat à l'élection présidentielle de 2027 : Jean-Luc Mélenchon » ; sortie en librairie le 6 novembre 2026."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "energie_marche_europeen",
+    "intitule": "Faut-il que la France fixe ses prix de l'électricité en dehors du marché européen ?",
+    "entite": "parti_lfi",
+    "nom": "La France insoumise",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-11-06",
+    "proposition_anonymisee": "Sortir de façon coordonnée du marché européen de l'énergie et rétablir des tarifs réglementés calculés sur les coûts de production.",
+    "citation_courte": "La sortie coordonnée du marché européen de l’énergie"
+   },
+   {
+    "type": "position",
+    "question": "justice_cannabis",
+    "intitule": "Faut-il légaliser la vente de cannabis à usage récréatif aux adultes, sous contrôle de l'État ?",
+    "entite": "parti_lfi",
+    "nom": "La France insoumise",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-11-06",
+    "proposition_anonymisee": "Légaliser la production, la vente et la consommation de cannabis récréatif dans le cadre d'un monopole public, les taxes perçues finançant la prévention des addictions.",
+    "citation_courte": "Légaliser et encadrer par un monopole d’État la consommation, la production et la vente"
+   },
+   {
+    "type": "position",
+    "question": "finances_impots_production",
+    "intitule": "Faut-il poursuivre la baisse des impôts de production pesant sur les entreprises ?",
+    "entite": "parti_lfi",
+    "nom": "La France insoumise",
+    "valeur": -1,
+    "origine": "programme",
+    "date": "2026-11-06",
+    "proposition_anonymisee": "Remplacer la CVAE par un nouvel impôt sur les entreprises, progressif selon le chiffre d'affaires et l'empreinte écologique.",
+    "citation_courte": "remplaçant la cotisation sur la valeur ajoutée des entreprises (CVAE) par un nouvel impôt"
+   },
+   {
+    "type": "position",
+    "question": "finances_impots_production",
+    "intitule": "Faut-il poursuivre la baisse des impôts de production pesant sur les entreprises ?",
+    "entite": "candidat_jean_luc_melenchon",
+    "nom": "Jean-Luc Mélenchon",
+    "valeur": -1,
+    "origine": "programme",
+    "date": "2026-11-06",
+    "proposition_anonymisee": "Remplacer la CVAE par un nouvel impôt sur les entreprises, progressif selon le chiffre d'affaires et l'empreinte écologique.",
+    "citation_courte": "remplaçant la cotisation sur la valeur ajoutée des entreprises (CVAE) par un nouvel impôt"
+   },
+   {
+    "type": "position",
+    "question": "finances_deficit_3pct",
+    "intitule": "Faut-il ramener le déficit public sous 3 % du PIB d'ici la fin du prochain quinquennat ?",
+    "entite": "parti_lfi",
+    "nom": "La France insoumise",
+    "valeur": -1,
+    "origine": "programme",
+    "date": "2026-11-06",
+    "proposition_anonymisee": "Obtenir la suspension, pour tous les pays européens, des règles budgétaires limitant le déficit à 3 % du PIB.",
+    "citation_courte": "La suspension pour tous des règles budgétaires des 3 % de déficit"
+   },
+   {
+    "type": "position",
+    "question": "justice_places_prison",
+    "intitule": "Faut-il augmenter fortement le nombre de places de prison ?",
+    "entite": "parti_lfi",
+    "nom": "La France insoumise",
+    "valeur": -1,
+    "origine": "programme",
+    "date": "2026-11-06",
+    "proposition_anonymisee": "Réduire le recours à l'incarcération et résorber la surpopulation par un mécanisme contraignant de régulation carcérale.",
+    "citation_courte": "Sortir de la logique du tout carcéral"
+   },
+   {
+    "type": "position",
+    "question": "justice_mineurs",
+    "intitule": "Faut-il réduire l'atténuation de peine liée à la minorité pour les 16-18 ans auteurs des faits les plus graves ?",
+    "entite": "parti_lfi",
+    "nom": "La France insoumise",
+    "valeur": -1,
+    "origine": "programme",
+    "date": "2026-11-06",
+    "proposition_anonymisee": "Revenir sur toutes les mesures qui rapprochent la justice des mineurs de celle des adultes et rétablir la primauté de l'éducatif sur le répressif.",
+    "citation_courte": "Revenir sur toutes les mesures qui alignent la justice des mineurs sur celle des adultes"
+   },
+   {
+    "type": "position",
+    "question": "justice_mineurs",
+    "intitule": "Faut-il réduire l'atténuation de peine liée à la minorité pour les 16-18 ans auteurs des faits les plus graves ?",
+    "entite": "candidat_jean_luc_melenchon",
+    "nom": "Jean-Luc Mélenchon",
+    "valeur": -1,
+    "origine": "programme",
+    "date": "2026-11-06",
+    "proposition_anonymisee": "Revenir sur toutes les mesures qui rapprochent la justice des mineurs de celle des adultes et rétablir la primauté de l'éducatif sur le répressif.",
+    "citation_courte": "Revenir sur toutes les mesures qui alignent la justice des mineurs sur celle des adultes"
+   },
+   {
+    "type": "position",
+    "question": "finances_depense_publique",
+    "intitule": "Faut-il baisser le niveau global de la dépense publique (en part du PIB) ?",
+    "entite": "parti_lfi",
+    "nom": "La France insoumise",
+    "valeur": -2,
+    "origine": "programme",
+    "date": "2026-10-14",
+    "proposition_anonymisee": "Refuser les coupes budgétaires et engager 81,7 milliards d’euros de dépenses nouvelles en 2027, financées par 106,4 milliards de recettes supplémentaires.",
+    "citation_courte": "La stratégie des coupes budgétaires est une impasse"
+   },
+   {
+    "type": "position",
+    "question": "finances_effectifs_fp",
+    "intitule": "Faut-il réduire les effectifs de la fonction publique ?",
+    "entite": "parti_lfi",
+    "nom": "La France insoumise",
+    "valeur": -2,
+    "origine": "programme",
+    "date": "2026-11-06",
+    "proposition_anonymisee": "Lancer des plans pluriannuels de recrutement dans l’éducation, la santé et la justice, et titulariser les contractuels de l’Éducation nationale.",
+    "citation_courte": "Planifier des moyens pour la justice et recruter davantage de fonctionnaires"
+   },
+   {
+    "type": "position",
+    "question": "finances_effectifs_fp",
+    "intitule": "Faut-il réduire les effectifs de la fonction publique ?",
+    "entite": "candidat_jean_luc_melenchon",
+    "nom": "Jean-Luc Mélenchon",
+    "valeur": -2,
+    "origine": "programme",
+    "date": "2026-11-06",
+    "proposition_anonymisee": "Lancer des plans pluriannuels de recrutement dans l’éducation, la santé et la justice, et titulariser les contractuels de l’Éducation nationale.",
+    "citation_courte": "Planifier des moyens pour la justice et recruter davantage de fonctionnaires"
+   },
+   {
+    "type": "position",
+    "question": "finances_impot_hauts_patrimoines",
+    "intitule": "Faut-il instaurer un impôt minimum sur les plus grands patrimoines ?",
+    "entite": "parti_lfi",
+    "nom": "La France insoumise",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-11-06",
+    "proposition_anonymisee": "Instaurer un impôt plancher annuel de 2 % sur les patrimoines de plus de 100 millions d'euros, en plus d'un impôt sur la fortune rétabli et renforcé.",
+    "citation_courte": "Introduire une garantie d’impôt de 2 % sur le patrimoine des centimillionaires"
+   },
+   {
+    "type": "position",
+    "question": "finances_impot_hauts_patrimoines",
+    "intitule": "Faut-il instaurer un impôt minimum sur les plus grands patrimoines ?",
+    "entite": "candidat_jean_luc_melenchon",
+    "nom": "Jean-Luc Mélenchon",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-11-06",
+    "proposition_anonymisee": "Instaurer un impôt plancher annuel de 2 % sur les patrimoines de plus de 100 millions d'euros, en plus d'un impôt sur la fortune rétabli et renforcé.",
+    "citation_courte": "Introduire une garantie d’impôt de 2 % sur le patrimoine des centimillionaires"
+   },
+   {
+    "type": "statut_candidature",
+    "entite": "candidat_jean_luc_melenchon",
+    "nom": "Jean-Luc Mélenchon",
+    "statut": "declare"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "reg_prog_nfp_legislatives_2024",
+   "organisme": "Nouveau Front populaire (document hébergé par La France insoumise)",
+   "titre": "Contrat de législature du Nouveau Front populaire",
+   "url": "https://lafranceinsoumise.fr/wp-content/uploads/2024/06/PROGRAMME-FRONT-POPULAIRE.pdf",
+   "date_consultation": "2026-12-17",
+   "type": "declaration",
+   "note": "Programme des législatives 2024, commun aux partis du Nouveau Front populaire (dont LFI, PS, Les Écologistes, PCF). PDF de 26 pages (métadonnées relues le 2026-12-17 : fichier créé le 27 juin 2024, version mise en ligne ; le programme a été présenté le 14 juin 2024, date lue dans pos_effp_presse_ap_nfp). Typé « déclaration » et non « programme » à l’intégration du 2026-12-17, comme le prévoit GUIDE_CODAGE §1.4 pour le programme d’une élection précédente (il ne vaut pas programme 2027). [Question effectifs] Texte lu (partie 3 « Les mois suivants ») : « Lancer le rattrapage des postes manquants de fonctionnaires à l'hôpital public, dans le soin et le médico-social, à l'école publique, dans la justice, dans les services et les agences de l'État, en revalorisant les métiers et les salaires » ; aussi « Rétablir les milliers de postes supprimés dans le service public de suivi et de protection de la nature ». Date de présentation (14 juin 2024) lue dans pos_effp_presse_ap_nfp. (Id pos_effp_nfp_contrat_2024 retiré : même URL, fusionné ici.)",
+   "date_publication": "2024-06-14"
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "finances_effectifs_fp",
+    "intitule": "Faut-il réduire les effectifs de la fonction publique ?",
+    "entite": "parti_ps",
+    "nom": "Parti socialiste",
+    "valeur": -2,
+    "origine": "declaration",
+    "date": "2024-06-14",
+    "proposition_anonymisee": "Recréer les postes de fonctionnaires jugés manquants à l’hôpital, à l’école, dans la justice et dans les services et agences de l’État.",
+    "citation_courte": "Lancer le rattrapage des postes manquants de fonctionnaires"
+   },
+   {
+    "type": "position",
+    "question": "finances_effectifs_fp",
+    "intitule": "Faut-il réduire les effectifs de la fonction publique ?",
+    "entite": "parti_ecologistes",
+    "nom": "Les Écologistes",
+    "valeur": -2,
+    "origine": "declaration",
+    "date": "2024-06-14",
+    "proposition_anonymisee": "Recréer les postes de fonctionnaires jugés manquants à l’hôpital, à l’école, dans la justice et dans les services et agences de l’État.",
+    "citation_courte": "Lancer le rattrapage des postes manquants de fonctionnaires"
+   },
+   {
+    "type": "position",
+    "question": "finances_effectifs_fp",
+    "intitule": "Faut-il réduire les effectifs de la fonction publique ?",
+    "entite": "parti_pcf",
+    "nom": "Parti communiste français",
+    "valeur": -2,
+    "origine": "declaration",
+    "date": "2024-06-14",
+    "proposition_anonymisee": "Recréer les postes de fonctionnaires jugés manquants à l’hôpital, à l’école, dans la justice et dans les services et agences de l’État.",
+    "citation_courte": "Lancer le rattrapage des postes manquants de fonctionnaires"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_def3_presse_lcp_designation_lr",
+   "organisme": "LCP",
+   "titre": "Présidentielle: Bruno Retailleau choisi comme candidat officiel des Républicains",
+   "url": "https://lcp.fr/actualites/presidentielle-bruno-retailleau-choisi-comme-candidat-officiel-des-republicains-435440",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-04-19",
+   "type": "presse",
+   "note": "Article du 19 avril 2026 : les adhérents LR ont choisi « de désigner directement Bruno Retailleau, avec 73.8% des voix, comme candidat » ; il avait été élu « président du parti » un an plus tôt. Sert uniquement à rattacher le programme du candidat au parti."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "finances_impots_production",
+    "intitule": "Faut-il poursuivre la baisse des impôts de production pesant sur les entreprises ?",
+    "entite": "parti_lr",
+    "nom": "Les Républicains",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-09-11",
+    "proposition_anonymisee": "Alléger de près de 15 milliards la fiscalité de production : suppression de la C3S et de la CVAE, exonération de la part industrielle de la CFE.",
+    "citation_courte": "près de 15 milliards sur la fiscalité de production, en supprimant la C3S, la CVAE"
+   },
+   {
+    "type": "position",
+    "question": "finances_deficit_3pct",
+    "intitule": "Faut-il ramener le déficit public sous 3 % du PIB d'ici la fin du prochain quinquennat ?",
+    "entite": "parti_lr",
+    "nom": "Les Républicains",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-11-12",
+    "proposition_anonymisee": "Repasser sous 3 % du PIB de déficit en 2031 (2,8 %), puis atteindre 2,2 % en 2032.",
+    "citation_courte": "le déficit repasse sous 3 % en 2031 (2,8 %)"
+   },
+   {
+    "type": "position",
+    "question": "justice_mineurs",
+    "intitule": "Faut-il réduire l'atténuation de peine liée à la minorité pour les 16-18 ans auteurs des faits les plus graves ?",
+    "entite": "parti_lr",
+    "nom": "Les Républicains",
+    "valeur": 1,
+    "origine": "programme",
+    "date": "2026-10-15",
+    "proposition_anonymisee": "Réviser la Constitution pour rendre possible une réforme de l'atténuation de peine liée à la minorité, du type de celle censurée en 2025.",
+    "citation_courte": "la réforme de l'excuse de minorité"
+   },
+   {
+    "type": "position",
+    "question": "finances_effectifs_fp",
+    "intitule": "Faut-il réduire les effectifs de la fonction publique ?",
+    "entite": "parti_lr",
+    "nom": "Les Républicains",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-11-12",
+    "proposition_anonymisee": "Ne pas remplacer 400 000 départs en retraite d’agents publics sur le quinquennat, sans licenciement, et supprimer ou réintégrer dans les ministères les agences et opérateurs de l’État.",
+    "citation_courte": "400 000 départs en retraite non remplacés sur le quinquennat sans licenciement"
+   },
+   {
+    "type": "position",
+    "question": "justice_videosurveillance_algo",
+    "intitule": "Faut-il autoriser de façon permanente l'analyse automatisée par algorithme des images des caméras installées dans l'espace public ?",
+    "entite": "parti_lr",
+    "nom": "Les Républicains",
+    "valeur": 1,
+    "origine": "programme",
+    "date": "2026-10-15",
+    "proposition_anonymisee": "Autoriser dans un cadre légal contrôlé l'analyse d'images par ordinateur pour la sécurité, sans reconnaissance faciale en temps réel.",
+    "citation_courte": "usage de la vision par ordinateur pour la sécurité intérieure"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_def3_presse_lcp_villepin",
+   "organisme": "LCP",
+   "titre": "Présidentielle 2027: que retenir des 258 propositions du programme de Dominique de Villepin?",
+   "url": "https://lcp.fr/actualites/presidentielle-2027-que-retenir-des-258-propositions-du-programme-de-dominique-de",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-11-20",
+   "type": "presse",
+   "note": "[Question déficit] Article du vendredi 20 novembre 2026 : le programme est publié « Parallèlement à sa déclaration de candidature » ce jour-là. Sert à dater le programme. [Question effectifs] Sert uniquement à dater la publication du programme : « Dominique de Villepin a officialisé sa candidature à l'élection présidentielle ce vendredi. L'ancien Premier ministre a accompagné cette prise de parole de la publication de son programme qui comprend 258 propositions » (article du vendredi 20 novembre 2026). [Question impôts de production] Sert uniquement à dater le programme : article du 20 novembre 2026, selon lequel le candidat a publié son programme de 258 propositions le même jour, parallèlement à sa déclaration de candidature. L'article ne traite pas des impôts de production. (Source fusionnée lors de la consolidation du thème : mêmes URL, ids pos_effp_presse_lcp_villepin, pos_iprod_presse_lcp_villepin retirés.)"
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "energie_marche_europeen",
+    "intitule": "Faut-il que la France fixe ses prix de l'électricité en dehors du marché européen ?",
+    "entite": "candidat_dominique_de_villepin",
+    "nom": "Dominique de Villepin",
+    "valeur": 1,
+    "origine": "programme",
+    "date": "2026-11-20",
+    "proposition_anonymisee": "Garantir aux consommateurs, par des contrats pour différence, des prix proches du coût de production national plutôt que ceux du marché européen.",
+    "citation_courte": "au lieu de dépendre des prix du marché européen"
+   },
+   {
+    "type": "position",
+    "question": "justice_alternatives_incarceration",
+    "intitule": "Faut-il privilégier les peines alternatives (bracelet électronique, travail d'intérêt général) à la prison pour les courtes peines ?",
+    "entite": "candidat_dominique_de_villepin",
+    "nom": "Dominique de Villepin",
+    "valeur": -1,
+    "origine": "programme",
+    "date": "2026-11-20",
+    "proposition_anonymisee": "Systématiser les incarcérations courtes en établissements à sécurité réduite, avec semi-liberté et bracelet électronique en complément, et faciliter les travaux d'intérêt général.",
+    "citation_courte": "en systématisant les incarcérations courtes"
+   },
+   {
+    "type": "position",
+    "question": "finances_impots_production",
+    "intitule": "Faut-il poursuivre la baisse des impôts de production pesant sur les entreprises ?",
+    "entite": "candidat_dominique_de_villepin",
+    "nom": "Dominique de Villepin",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-11-20",
+    "proposition_anonymisee": "Supprimer les impôts de production et en intégrer le produit dans l'impôt sur les sociétés.",
+    "citation_courte": "Supprimer les impôts de production dans le cadre de la simplification fiscale"
+   },
+   {
+    "type": "position",
+    "question": "finances_deficit_3pct",
+    "intitule": "Faut-il ramener le déficit public sous 3 % du PIB d'ici la fin du prochain quinquennat ?",
+    "entite": "candidat_dominique_de_villepin",
+    "nom": "Dominique de Villepin",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-11-20",
+    "proposition_anonymisee": "Suivre une trajectoire passant sous 3 % de déficit en 2031 (2,9 % du PIB), niveau jugé stabilisant pour la dette.",
+    "citation_courte": "En dessinant une trajectoire réaliste pour passer sous les 3 % de déficits"
+   },
+   {
+    "type": "position",
+    "question": "justice_places_prison",
+    "intitule": "Faut-il augmenter fortement le nombre de places de prison ?",
+    "entite": "candidat_dominique_de_villepin",
+    "nom": "Dominique de Villepin",
+    "valeur": 1,
+    "origine": "programme",
+    "date": "2026-11-20",
+    "proposition_anonymisee": "Ouvrir des places en centres de semi-liberté et des centres pénitentiaires à sécurité réduite pour exécuter les courtes peines.",
+    "citation_courte": "en ouvrant des places en centres de semi-liberté"
+   },
+   {
+    "type": "position",
+    "question": "energie_taxe_carbone",
+    "intitule": "Faut-il reprendre la hausse progressive de la taxe carbone (composante carbone des taxes sur les carburants et combustibles fossiles) ?",
+    "entite": "candidat_dominique_de_villepin",
+    "nom": "Dominique de Villepin",
+    "valeur": 1,
+    "origine": "programme",
+    "date": "2026-11-20",
+    "proposition_anonymisee": "Fixer un prix du carbone par un encadrement fiscal des énergies fossiles : relever l'accise quand le carburant passe sous 1,75 € le litre, la baisser au-delà de 2,50 €.",
+    "citation_courte": "En fixant un prix au carbone en France, et autant que possible, dans le monde"
+   },
+   {
+    "type": "position",
+    "question": "energie_nouveaux_reacteurs",
+    "intitule": "Faut-il construire de nouveaux réacteurs nucléaires ?",
+    "entite": "candidat_dominique_de_villepin",
+    "nom": "Dominique de Villepin",
+    "valeur": 1,
+    "origine": "programme",
+    "date": "2026-11-20",
+    "proposition_anonymisee": "Poursuivre la construction des six réacteurs prévus, mais évaluer l'ensemble des coûts et options avant d'en lancer d'autres.",
+    "citation_courte": "Il faudra poursuivre le programme des six EPR2"
+   },
+   {
+    "type": "position",
+    "question": "finances_effectifs_fp",
+    "intitule": "Faut-il réduire les effectifs de la fonction publique ?",
+    "entite": "candidat_dominique_de_villepin",
+    "nom": "Dominique de Villepin",
+    "valeur": 0,
+    "origine": "programme",
+    "date": "2026-11-20",
+    "proposition_anonymisee": "Stabiliser strictement le nombre de fonctionnaires des trois fonctions publiques et redéployer les gains de productivité vers des recrutements au contact du public.",
+    "citation_courte": "en stabilisant strictement le nombre de fonctionnaires des trois fonctions publiques"
+   },
+   {
+    "type": "position",
+    "question": "finances_impot_hauts_patrimoines",
+    "intitule": "Faut-il instaurer un impôt minimum sur les plus grands patrimoines ?",
+    "entite": "candidat_dominique_de_villepin",
+    "nom": "Dominique de Villepin",
+    "valeur": 1,
+    "origine": "programme",
+    "date": "2026-11-20",
+    "proposition_anonymisee": "Rétablir un impôt annuel sur la fortune, selon un barème proche de celui de 2016.",
+    "citation_courte": "En rétablissant l’Impôt sur la Fortune, suivant un barème proche de celui de 2016"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "reg_presse_lcp_ecologistes_lfi",
+   "organisme": "LCP",
+   "titre": "Présidentielle 2027 : les Écologistes approuvent leur accord de coalition avec La France insoumise à 67 %",
+   "url": "https://lcp.fr/actualites/presidentielle-2027-les-ecologistes-approuvent-leur-accord-de-coalition-avec-la-france",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-12-13",
+   "type": "presse",
+   "note": "Les adhérents des Écologistes approuvent l'accord de coalition avec LFI ; Marine Tondelier : « On va faire campagne de toutes nos forces pour que Jean-Luc Mélenchon soit au deuxième tour »."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "justice_cannabis",
+    "intitule": "Faut-il légaliser la vente de cannabis à usage récréatif aux adultes, sous contrôle de l'État ?",
+    "entite": "parti_ecologistes",
+    "nom": "Les Écologistes",
+    "valeur": 2,
+    "origine": "declaration",
+    "date": "2026-12-13",
+    "proposition_anonymisee": "Légaliser et encadrer la production, la vente et la consommation de cannabis, dans des conditions permettant de lutter contre l'addiction.",
+    "citation_courte": "Nous légaliserons et encadrerons la consommation, la production et la vente de cannabis"
+   },
+   {
+    "type": "position",
+    "question": "finances_depense_publique",
+    "intitule": "Faut-il baisser le niveau global de la dépense publique (en part du PIB) ?",
+    "entite": "parti_ecologistes",
+    "nom": "Les Écologistes",
+    "valeur": -1,
+    "origine": "declaration",
+    "date": "2026-12-13",
+    "proposition_anonymisee": "Renforcer considérablement les services publics et mettre fin à la politique de coupes budgétaires qui les touche.",
+    "citation_courte": "la politique des coupes budgétaires dans les services publics est devenue insupportable"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "reg_presse_lcp_primaire_glucksmann",
+   "organisme": "LCP",
+   "titre": "Primaire socialiste : vainqueur dès le 1er tour, Raphaël Glucksmann sera le candidat de la gauche sociale-démocrate à la présidentielle",
+   "url": "https://lcp.fr/actualites/primaire-socialiste-vainqueur-des-le-1er-tour-raphael-glucksmann-sera-le-candidat-de-la",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-10-11",
+   "type": "presse",
+   "note": "L'article décrit Raphaël Glucksmann comme « le candidat qui sera soutenu par le Parti socialiste et Place publique »."
+  },
+  "elements": [
+   {
+    "type": "statut_candidature",
+    "entite": "candidat_raphael_glucksmann",
+    "nom": "Raphaël Glucksmann",
+    "statut": "declare"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "l1taxeb_patriotes_3_octobre_2026",
+   "organisme": "Les Patriotes (mouvement de Florian Philippot)",
+   "titre": "« Le 3 octobre 2026 : toute la France dans la rue ! » (appel à manifester, rubrique Pétitions)",
+   "url": "https://les-patriotes.fr/le-3-octobre-2026-toute-la-france-dans-la-rue/",
+   "date_consultation": "2026-12-22",
+   "date_publication": "2026-09-15",
+   "type": "declaration",
+   "note": "Page lue le 2026-12-22 (datePublished 2026-09-15 dans les métadonnées de la page). Texte : « Prix de l'essence qui explose, bientôt 3 euros le litre, et un gouvernement qui refuse de baisser les taxes ! » ; mots d'ordre : « Baisse immédiate des taxes », « Sortie de l'UE et l'OTAN pour les libertés et la paix », « Macron dehors ! ». Communiqué officiel du mouvement présidé par F. Philippot (son programme 2027 est le « Projet pour la France » du même mouvement, reg_prog_philippot_2027). Le Projet pour la France 2026 v2 (pos_fdp_philippot_projet_pdf), relu le 2026-12-22, ne contient aucune mesure sur la taxe carbone ni sur les taxes sur les carburants."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "energie_taxe_carbone",
+    "intitule": "Faut-il reprendre la hausse progressive de la taxe carbone (composante carbone des taxes sur les carburants et combustibles fossiles) ?",
+    "entite": "candidat_florian_philippot",
+    "nom": "Florian Philippot",
+    "valeur": -1,
+    "origine": "declaration",
+    "date": "2026-09-15",
+    "proposition_anonymisee": "Baisser immédiatement les taxes sur les carburants.",
+    "citation_courte": "Baisse immédiate des taxes"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_fdp_philippot_projet_pdf",
+   "organisme": "Les Patriotes (mouvement de Florian Philippot)",
+   "titre": "Grandes orientations pour un projet patriote — Projet pour la France 2026 v2 (PDF, 19 pages)",
+   "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-09-24",
+   "type": "programme",
+   "note": "[Question dépense publique] PDF lié depuis https://les-patriotes.fr/projetpourlafrance/ ; date de création du PDF : 3 septembre 2026 (le document imprime « Édition 2026-2027 »). Section « Redresser les finances publiques » : « la solution devra d’abord venir d’une réduction du train de vie de l’Etat » ; tableau « Économies réalisées : TOTAL : 60 Md€ / an », à côté de « Recettes Supplémentaires : TOTAL : 74,8 Md€ / an ». Codage +1 : réduction de dépenses explicite, sans objectif de niveau global, et associée à des recettes supplémentaires. [Question déficit] PDF lu le 2026-12-17. Il demande de « Mettre un terme aux plans d'austérité » imposés « Via les fameux critères de Maastricht » et veut « Redresser les finances publiques » par la sortie de l'UE et de l'euro, sans objectif chiffré de déficit : piste, pas de position sur la mesure. (Source fusionnée lors de la consolidation du thème : mêmes URL, ids pos_def3_philippot_projet_pdf retirés.) [Thème justice — intégration 2026-12-17] PDF retéléchargé et relu le 2026-12-17 (métadonnées relues : créé le 3 septembre 2026, modifié le 24 septembre 2026 ; date de publication retenue : 24 septembre 2026, version lue, pour toutes les positions tirées de ce PDF). Rubrique « SÉCURITÉ, JUSTICE » : « Construire les dizaines de milliers de places de prison qui manquent et expulser les prisonniers étrangers » ; « Il convient donc de réinstaurer les peines planchers et de généraliser les sanctions dès la première infraction » ; « Réformer enfin la justice des mineurs. […] l’excuse de minorité ne doit s’appliquer qu’à la condition que le juge la motive spécialement. […] qui tue comme un adulte doit être jugé comme un adulte. » [Question nouveaux réacteurs] PDF lu le 2026-12-17 (métadonnées : créé le 3 septembre 2026, modifié le 24 septembre 2026), lié depuis reg_prog_philippot_2027. Passages lus : « Investir massivement dans le nucléaire et choisir notre mix énergétique » ; « Investir dans le nucléaire et l'hydroélectricité, sources d'énergie propres et stables. […] Il faut non seulement préserver cet avantage stratégique, mais aussi le renforcer par un plan d'investissement massif dans le nucléaire de nouvelle génération et les infrastructures hydroélectriques. » Codage +1 (et non +2) : le texte ne dit pas explicitement « construire de nouveaux réacteurs » ni combien. [Question éolien terrestre] PDF de 19 pages lié depuis https://les-patriotes.fr/projetpourlafrance/ (reg_prog_philippot_2027), lu le 2026-12-17 (métadonnées : créé le 3 septembre 2026, modifié le 24 septembre 2026 ; date retenue : version lue). Rubrique ÉNERGIE : « En finir avec les éoliennes sur terre et en mer. […] il n'y a aucune raison de poursuivre le développement des éoliennes en France. Il faut donc un moratoire total et définitif sur cette méthode de production d'électricité […]. Il faut engager un plan de démantèlement des éoliennes installées et de recyclage des matériaux qui en sont issus. » Codage -2. [Questions voitures 2035 et marché européen — consolidation 2026-12-17] PDF relu (créé le 3 septembre 2026, modifié le 24 septembre 2026 ; date retenue pour toutes les positions : 24 septembre 2026, version lue) : « Préserver la voiture thermique au-delà de 2035. Actuellement, l’Europe a décidé d’interdire la vente des voitures thermiques neuves à l’horizon 2035. » ; « Quitter le marché européen de l’électricité » et « En quittant le marché européen de l’électricité, la France pourra réduire le prix de l’électricité par trois ». Ids pos_eol_philippot_projet_2026, pos_pp_philippot_projet_pdf et pos_enr_philippot_projet_pdf retirés (même URL), fusionnés ici."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "justice_peines_planchers",
+    "intitule": "Faut-il instaurer des peines minimales de prison pour certains délits, que le juge ne pourrait écarter que par une décision spécialement motivée ?",
+    "entite": "candidat_florian_philippot",
+    "nom": "Florian Philippot",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-09-24",
+    "proposition_anonymisee": "Rétablir les peines minimales et généraliser les sanctions dès la première infraction.",
+    "citation_courte": "Il convient donc de réinstaurer les peines planchers"
+   },
+   {
+    "type": "position",
+    "question": "energie_eolien_terrestre",
+    "intitule": "Faut-il poursuivre le développement de l'éolien terrestre ?",
+    "entite": "candidat_florian_philippot",
+    "nom": "Florian Philippot",
+    "valeur": -2,
+    "origine": "programme",
+    "date": "2026-09-24",
+    "proposition_anonymisee": "Arrêter définitivement toute nouvelle éolienne, sur terre comme en mer, et engager le démantèlement des éoliennes déjà installées.",
+    "citation_courte": "il n’y a aucune raison de poursuivre le développement des éoliennes en France"
+   },
+   {
+    "type": "position",
+    "question": "energie_marche_europeen",
+    "intitule": "Faut-il que la France fixe ses prix de l'électricité en dehors du marché européen ?",
+    "entite": "candidat_florian_philippot",
+    "nom": "Florian Philippot",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-09-24",
+    "proposition_anonymisee": "Quitter le marché européen de l'électricité pour revenir à des règles nationales de fixation du prix.",
+    "citation_courte": "Quitter le marché européen de l’électricité."
+   },
+   {
+    "type": "position",
+    "question": "energie_thermique_2035",
+    "intitule": "Faut-il maintenir l'objectif européen de fin de vente des voitures neuves émettant du CO₂ en 2035 ?",
+    "entite": "candidat_florian_philippot",
+    "nom": "Florian Philippot",
+    "valeur": -2,
+    "origine": "programme",
+    "date": "2026-09-24",
+    "proposition_anonymisee": "Supprimer l'interdiction européenne de vente des voitures neuves à moteur thermique à partir de 2035.",
+    "citation_courte": "Préserver la voiture thermique au-delà de 2035."
+   },
+   {
+    "type": "position",
+    "question": "justice_places_prison",
+    "intitule": "Faut-il augmenter fortement le nombre de places de prison ?",
+    "entite": "candidat_florian_philippot",
+    "nom": "Florian Philippot",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-09-24",
+    "proposition_anonymisee": "Construire les dizaines de milliers de places de prison jugées manquantes.",
+    "citation_courte": "Construire les dizaines de milliers de places de prison qui manquent"
+   },
+   {
+    "type": "position",
+    "question": "justice_mineurs",
+    "intitule": "Faut-il réduire l'atténuation de peine liée à la minorité pour les 16-18 ans auteurs des faits les plus graves ?",
+    "entite": "candidat_florian_philippot",
+    "nom": "Florian Philippot",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-09-24",
+    "proposition_anonymisee": "Ne plus appliquer automatiquement l'atténuation de peine liée à la minorité : le juge ne pourrait l'accorder que par une décision spécialement motivée.",
+    "citation_courte": "Il faut également en finir avec l'excuse automatique de minorité."
+   },
+   {
+    "type": "position",
+    "question": "finances_depense_publique",
+    "intitule": "Faut-il baisser le niveau global de la dépense publique (en part du PIB) ?",
+    "entite": "candidat_florian_philippot",
+    "nom": "Florian Philippot",
+    "valeur": 1,
+    "origine": "programme",
+    "date": "2026-09-24",
+    "proposition_anonymisee": "Redresser les comptes sans hausse d’impôts, d’abord en réduisant le train de vie de l’État et les dépenses jugées inutiles, à côté de recettes nouvelles.",
+    "citation_courte": "la solution devra d’abord venir d’une réduction du train de vie de l’Etat"
+   },
+   {
+    "type": "position",
+    "question": "energie_nouveaux_reacteurs",
+    "intitule": "Faut-il construire de nouveaux réacteurs nucléaires ?",
+    "entite": "candidat_florian_philippot",
+    "nom": "Florian Philippot",
+    "valeur": 1,
+    "origine": "programme",
+    "date": "2026-09-24",
+    "proposition_anonymisee": "Lancer un plan d'investissement massif dans le nucléaire de nouvelle génération et dans l'hydroélectricité.",
+    "citation_courte": "plan d’investissement massif dans le nucléaire de nouvelle génération"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "reg_prog_philippot_2027",
+   "organisme": "Les Patriotes",
+   "titre": "Projet pour la France (version 2026 v2)",
+   "url": "https://les-patriotes.fr/projetpourlafrance/",
+   "date_consultation": "2026-12-17",
+   "type": "programme",
+   "note": "Projet du mouvement de Florian Philippot, téléchargeable en PDF depuis la page (« Projet pour la France 2026 v2 »)."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "energie_eolien_terrestre",
+    "intitule": "Faut-il poursuivre le développement de l'éolien terrestre ?",
+    "entite": "candidat_florian_philippot",
+    "nom": "Florian Philippot",
+    "valeur": -2,
+    "origine": "programme",
+    "date": "2026-09-24",
+    "proposition_anonymisee": "Arrêter définitivement toute nouvelle éolienne, sur terre comme en mer, et engager le démantèlement des éoliennes déjà installées.",
+    "citation_courte": "il n’y a aucune raison de poursuivre le développement des éoliennes en France"
+   },
+   {
+    "type": "position",
+    "question": "energie_marche_europeen",
+    "intitule": "Faut-il que la France fixe ses prix de l'électricité en dehors du marché européen ?",
+    "entite": "candidat_florian_philippot",
+    "nom": "Florian Philippot",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-09-24",
+    "proposition_anonymisee": "Quitter le marché européen de l'électricité pour revenir à des règles nationales de fixation du prix.",
+    "citation_courte": "Quitter le marché européen de l’électricité."
+   },
+   {
+    "type": "position",
+    "question": "energie_thermique_2035",
+    "intitule": "Faut-il maintenir l'objectif européen de fin de vente des voitures neuves émettant du CO₂ en 2035 ?",
+    "entite": "candidat_florian_philippot",
+    "nom": "Florian Philippot",
+    "valeur": -2,
+    "origine": "programme",
+    "date": "2026-09-24",
+    "proposition_anonymisee": "Supprimer l'interdiction européenne de vente des voitures neuves à moteur thermique à partir de 2035.",
+    "citation_courte": "Préserver la voiture thermique au-delà de 2035."
+   },
+   {
+    "type": "position",
+    "question": "finances_depense_publique",
+    "intitule": "Faut-il baisser le niveau global de la dépense publique (en part du PIB) ?",
+    "entite": "candidat_florian_philippot",
+    "nom": "Florian Philippot",
+    "valeur": 1,
+    "origine": "programme",
+    "date": "2026-09-24",
+    "proposition_anonymisee": "Redresser les comptes sans hausse d’impôts, d’abord en réduisant le train de vie de l’État et les dépenses jugées inutiles, à côté de recettes nouvelles.",
+    "citation_courte": "la solution devra d’abord venir d’une réduction du train de vie de l’Etat"
+   },
+   {
+    "type": "position",
+    "question": "energie_taxe_carbone",
+    "intitule": "Faut-il reprendre la hausse progressive de la taxe carbone (composante carbone des taxes sur les carburants et combustibles fossiles) ?",
+    "entite": "candidat_florian_philippot",
+    "nom": "Florian Philippot",
+    "valeur": -1,
+    "origine": "declaration",
+    "date": "2026-09-15",
+    "proposition_anonymisee": "Baisser immédiatement les taxes sur les carburants.",
+    "citation_courte": "Baisse immédiate des taxes"
+   },
+   {
+    "type": "position",
+    "question": "energie_nouveaux_reacteurs",
+    "intitule": "Faut-il construire de nouveaux réacteurs nucléaires ?",
+    "entite": "candidat_florian_philippot",
+    "nom": "Florian Philippot",
+    "valeur": 1,
+    "origine": "programme",
+    "date": "2026-09-24",
+    "proposition_anonymisee": "Lancer un plan d'investissement massif dans le nucléaire de nouvelle génération et dans l'hydroélectricité.",
+    "citation_courte": "plan d’investissement massif dans le nucléaire de nouvelle génération"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_th35_ecologistes_programme_2026",
+   "organisme": "Les Écologistes",
+   "titre": "Pour une prospérité écologique — le nouveau programme des Écologistes (PDF, juillet 2026)",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-07-15",
+   "type": "programme",
+   "note": "[Question voitures 2035] PDF de 208 pages lié depuis la page « Projet 2027 » du parti (https://lesecologistes.fr/share/page/6ImK65GKUnvibm33WGkjkj/projet). Couverture : « JUILLET 2026 » ; métadonnées : créé le 15 juillet 2026, modifié le 25 août 2026. Partie « 3. Garantir la liberté de se déplacer autrement », mesure « 1. Créer un parc social de voitures électriques » (p. 22) : « Maintenir l'objectif de 100 % de véhicules zéro émission en 2035 pour les ventes de véhicules neufs. » Codage +2 : la mesure est une proposition explicite du programme. [Question taxe carbone] PDF de 208 pages (métadonnées : créé le 15 juillet 2026, modifié le 25 août 2026), lié depuis la page « Projet 2027 » du parti. Recherche dans le texte : aucune occurrence de « taxe carbone », « composante carbone » ou « prix du carbone ». On y lit seulement « Transférer une part de la Contribution Climat Énergie vers les collectivités disposant d’un Plan Climat Air-Énergie Territorial (PCAET) ambitieux » et le refus de l'extension du marché carbone européen aux particuliers. [Consolidation 2026-12-17] PDF relu : mesure 6 du chapitre « Gagner la bataille du climat » : « Structurer et amplifier les filières françaises et européennes de production d’énergies renouvelables. Soutenir fiscalement et réglementairement ces entreprises […] dans les secteurs stratégiques des parcs éoliens offshore et terrestre […] » (question éolien terrestre) ; mesure 7 : « Planifier la sortie du nucléaire. Mettre fin aux nouveaux programmes EPR-2 et SMR extrêmement dispendieux. » (question nouveaux réacteurs). Source fusionnée : id pos_tc_ecologistes_programme_pdf retiré (même URL)."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "energie_eolien_terrestre",
+    "intitule": "Faut-il poursuivre le développement de l'éolien terrestre ?",
+    "entite": "parti_ecologistes",
+    "nom": "Les Écologistes",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-07-15",
+    "proposition_anonymisee": "Amplifier les filières de production renouvelable, dont les parcs éoliens terrestres et en mer, par un soutien fiscal et réglementaire.",
+    "citation_courte": "Structurer et amplifier les filières françaises et européennes de production d’énergies renouvelables"
+   },
+   {
+    "type": "position",
+    "question": "energie_thermique_2035",
+    "intitule": "Faut-il maintenir l'objectif européen de fin de vente des voitures neuves émettant du CO₂ en 2035 ?",
+    "entite": "parti_ecologistes",
+    "nom": "Les Écologistes",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-07-15",
+    "proposition_anonymisee": "Maintenir l'objectif de 100 % de voitures neuves zéro émission en 2035, avec une location sociale d'un million de voitures électriques.",
+    "citation_courte": "Maintenir l’objectif de 100 % de véhicules zéro émission en 2035"
+   },
+   {
+    "type": "position",
+    "question": "energie_nouveaux_reacteurs",
+    "intitule": "Faut-il construire de nouveaux réacteurs nucléaires ?",
+    "entite": "parti_ecologistes",
+    "nom": "Les Écologistes",
+    "valeur": -2,
+    "origine": "programme",
+    "date": "2026-07-15",
+    "proposition_anonymisee": "Planifier la sortie du nucléaire : arrêter les nouveaux programmes de grands et de petits réacteurs, et étaler sur vingt ans l'arrêt du parc.",
+    "citation_courte": "Mettre fin aux nouveaux programmes EPR-2 et SMR extrêmement dispendieux"
+   }
+  ]
+ }
+]

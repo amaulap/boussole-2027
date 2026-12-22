@@ -1,0 +1,1179 @@
+[
+ {
+  "source": {
+   "id": "jus_cdc_plan_15000_2025",
+   "organisme": "Cour des comptes",
+   "titre": "Le plan 15 000 places de prison : une ambition forte, une concrétisation laborieuse (audit flash)",
+   "url": "https://www.ccomptes.fr/sites/default/files/2025-12/20251217-Plan-15000-places-de-prison.pdf",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2025-12-17",
+   "type": "rapport_institutionnel",
+   "note": "Synthèse p. 6-8 : 5 411 places livrées (35 % des 15 471 prévues) en septembre 2025 ; coût prévisionnel passé de 3,9 Md€ (2019) à 5,7 Md€ (juin 2025), soit +46 %."
+  },
+  "elements": [
+   {
+    "type": "argument",
+    "question": "justice_places_prison",
+    "camp": "arguments_contre",
+    "n": 1,
+    "nature": "fait",
+    "texte": "Construire n'a pas résorbé la surpopulation : de novembre 2016 à novembre 2026, les places sont passées de 58 484 à 63 434 (+4 950) et les détenus de 68 560 à 91 511 (+22 951). Selon la Cour des comptes, la réorientation du plan 15 000 ne permettra pas de résorber la surpopulation à court terme."
+   },
+   {
+    "type": "argument",
+    "question": "justice_places_prison",
+    "camp": "arguments_contre",
+    "n": 2,
+    "nature": "fait",
+    "texte": "Le coût est élevé et dérive : le coût prévu du plan 15 000 a augmenté de 46 % (de 3,9 à 5,7 Md€). Selon les estimations produites à la Cour des comptes, une place nette en centre pénitentiaire coûte 450 000 €, à quoi s'ajoutent 129,33 € par jour de détention (2024)."
+   },
+   {
+    "type": "consensus",
+    "question": "justice_places_prison",
+    "niveau": "partiel",
+    "note": "La Cour des comptes (audit flash de décembre 2025 et note de décembre 2026) partage le diagnostic d'une surpopulation sans précédent et juge nécessaire d'accélérer la construction d'un nombre « soutenable » d'établissements, mais estime que la construction seule ne résorbera pas la surpopulation à court terme : elle recommande d'y ajouter un mécanisme législatif de régulation carcérale et un recours accru aux peines alternatives. Le désaccord porte sur la place de la construction parmi ces leviers, pas sur le constat."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "jus_cc_2025_886_dc",
+   "organisme": "Conseil constitutionnel",
+   "titre": "Décision n° 2025-886 DC du 19 juin 2025 — Loi visant à renforcer l'autorité de la justice à l'égard des mineurs délinquants et de leurs parents",
+   "url": "https://www.conseil-constitutionnel.fr/decision/2025/2025886DC.htm",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2025-06-19",
+   "type": "texte_juridique",
+   "note": "Paragraphes consacrés à l'article 7 de la loi : rappel de la règle d'atténuation (articles L. 121-5 à L. 121-7 du code de la justice pénale des mineurs, dérogation « à titre exceptionnel » après 16 ans) et censure de cet article ; principe fondamental reconnu par les lois de la République en matière de justice des mineurs."
+  },
+  "elements": [
+   {
+    "type": "argument",
+    "question": "justice_mineurs",
+    "camp": "arguments_contre",
+    "n": 1,
+    "nature": "fait",
+    "texte": "Le Conseil constitutionnel a jugé en 2025 que l'atténuation de la responsabilité pénale selon l'âge découle d'un principe fondamental reconnu par les lois de la République, et a censuré sa mise à l'écart par principe ; le droit actuel permet déjà de l'écarter à titre exceptionnel après 16 ans."
+   },
+   {
+    "type": "consensus",
+    "question": "justice_mineurs",
+    "niveau": "non_applicable",
+    "note": "Question principalement de valeur et de droit constitutionnel : jusqu'où la minorité doit-elle atténuer la peine ? Le Conseil constitutionnel (décision n° 2025-886 DC) en a fixé la limite actuelle ; aller au-delà supposerait, selon le ministre de la Justice (février 2026), une révision de la Constitution."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "jus_cc_2026_915_dc",
+   "organisme": "Conseil constitutionnel",
+   "titre": "Décision n° 2026-915 DC du 14 août 2026 — Loi visant à offrir des réponses immédiates aux phénomènes troublant l'ordre public, la sécurité et la tranquillité de nos concitoyens",
+   "url": "https://www.conseil-constitutionnel.fr/decision/2026/2026915DC.htm",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-08-14",
+   "type": "texte_juridique",
+   "note": "Paragraphes 528 à 546 (article 50 de la loi) : prolongation au 31 décembre 2030 de l'expérimentation de l'article 10 de la loi du 19 mai 2023, extension à certains bâtiments et lieux ouverts au public, réserve d'interprétation (§ 544) limitant la durée de l'autorisation à trois mois renouvelables ; aucune reconnaissance faciale ni donnée biométrique (§ 541)."
+  },
+  "elements": [
+   {
+    "type": "argument",
+    "question": "justice_videosurveillance_algo",
+    "camp": "arguments_pour",
+    "n": 2,
+    "nature": "fait",
+    "texte": "Le cadre a été jugé protecteur des libertés : le comité n'a relevé aucune atteinte aux exigences de la Constitution, du droit de l'Union ou de la loi, et le Conseil constitutionnel a validé la prolongation en 2026, le dispositif excluant toute reconnaissance faciale et toute donnée biométrique."
+   },
+   {
+    "type": "consensus",
+    "question": "justice_videosurveillance_algo",
+    "niveau": "partiel",
+    "note": "Le comité d'évaluation indépendant prévu par la loi (rapport de janvier 2025) conclut à des performances techniques « inégales », à un intérêt opérationnel variable selon les cas d'usage, et n'a relevé aucune atteinte au cadre juridique ; il estime que l'expérimentation ne permet pas de se prononcer de façon générale et que le choix entre abandon, prolongation ou pérennisation est politique. Le Conseil constitutionnel (décision n° 2026-915 DC) a validé la prolongation avec une réserve sur la durée des autorisations."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "ene_cre_deliberation_vnu_2025",
+   "organisme": "Commission de régulation de l'énergie (CRE)",
+   "titre": "Délibération n° 2025-268 du 16 décembre 2025 portant avis sur le projet de décret relatif aux conditions d'application du versement nucléaire universel",
+   "url": "https://www.cre.fr/fileadmin/Documents/Deliberations/2025/251216_2025-268_Decret_VNU.pdf",
+   "date_publication": "2025-12-16",
+   "type": "rapport_institutionnel",
+   "note": "p. 1-2 : fin de l'ARENH au 31/12/2025 ; taxation de 50 % puis 90 % des revenus du parc nucléaire historique au-delà de deux seuils ; coût complet évalué à 60,3 €2026/MWh pour 2026-2028 ; projet d'arrêté fixant les seuils à 78 €/MWh et 110 €/MWh.",
+   "date_consultation": "2026-12-17"
+  },
+  "elements": [
+   {
+    "type": "argument",
+    "question": "energie_marche_europeen",
+    "camp": "arguments_pour",
+    "n": 1,
+    "nature": "projection",
+    "texte": "La CRE reconnaît que, lorsque la France exporte, l'intégration européenne peut faire monter le prix payé en France : selon sa simulation, 1 GW d'interconnexion de plus vers l'Italie augmenterait les prix de marché français d'environ 3 €/MWh, soit 1,3 Md€ de plus pour les consommateurs. Or le parc nucléaire historique coûte environ 60,3 €/MWh selon la CRE."
+   },
+   {
+    "type": "argument",
+    "question": "energie_marche_europeen",
+    "camp": "arguments_contre",
+    "n": 3,
+    "nature": "fait",
+    "texte": "Un partage national de la rente nucléaire existe déjà dans le cadre européen : 50 % puis 90 % des revenus du parc historique au-delà de 78 et 110 €/MWh sont taxés et reversés aux consommateurs. Pour 2026, la CRE estime ces revenus à 66,08 €/MWh, proches du coût complet du parc (60,3 €/MWh) : les prix actuels n'excèdent pas ces seuils."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "ene_cre_economie_systeme_2026",
+   "organisme": "Commission de régulation de l'énergie (CRE)",
+   "titre": "Économie du système électrique français hexagonal — Ce que coûte l'électricité, qui supporte ces coûts, et ce que changent les énergies renouvelables (septembre 2026)",
+   "url": "https://www.cre.fr/fileadmin/Documents/Rapports_et_etudes/2026/CRE_Economie_du_systeme_electrique_francais.pdf",
+   "type": "rapport_institutionnel",
+   "note": "Partie 4 « L'intégration au marché européen est-elle bénéfique pour la France ? », p. 38-44 (20 GW d'interconnexions ; solde 2022 : 16,5 TWh d'imports ; 8/12/2022 : imports jusqu'à 22 % de la consommation ; 2025 : 92,3 TWh exportés, ~5,4 Md€ de valorisation, ~7 Md€ de réduction de la facture énergétique, 1,7 Md€ de recettes d'interconnexion ; simulation +1 GW vers l'Italie : +3 €/MWh, 1,3 Md€). Partie 5, p. 49-55 (EnR installées 2020-2025 : -16,1 €/MWh et ~8 Md€ d'économies en 2025 ; surcoût de coûts complets 2,7 Md€, 48,0 contre 45,3 Md€ ; scénarios de crise).",
+   "date_consultation": "2026-12-17"
+  },
+  "elements": [
+   {
+    "type": "indicateur",
+    "id": "energie_solde_echanges_electricite",
+    "titre": "Solde des échanges d'électricité de la France (positif = exportations nettes)",
+    "unite": "TWh",
+    "serie": [
+     {
+      "periode": "2022",
+      "valeur": -16.5
+     },
+     {
+      "periode": "2024",
+      "valeur": 89
+     },
+     {
+      "periode": "2025",
+      "valeur": 92.3
+     }
+    ],
+    "nature": "fait",
+    "note_methodo": "Solde net annuel des échanges physiques et commerciaux d'électricité avec les pays voisins. 2022 : 16,5 TWh d'importations nettes (CRE, Économie du système électrique, p. 40), année de forte indisponibilité du parc nucléaire. 2024 : 89 TWh et 2025 : 92,3 TWh (RTE, Bilan électrique 2025, principaux résultats, p. 14 ; 2025 confirmé par la CRE, p. 38 : 103,6 TWh d'exportations et 11,3 TWh d'importations). La France dispose d'environ 20 GW de capacités d'interconnexion (CRE, p. 38). 2023 non retenu faute de valeur lue."
+   },
+   {
+    "type": "argument",
+    "question": "energie_eolien_terrestre",
+    "camp": "arguments_pour",
+    "n": 1,
+    "nature": "projection",
+    "texte": "Selon la CRE, les capacités renouvelables (éolien et solaire) installées entre 2020 et 2025 ont fait baisser le prix de marché de 16,1 €/MWh en 2025, soit environ 8 Md€ d'économies sur la facture annuelle des consommateurs ; dans une crise simultanée du gaz et du nucléaire, la baisse simulée atteint 27 €/MWh."
+   },
+   {
+    "type": "argument",
+    "question": "energie_eolien_terrestre",
+    "camp": "arguments_pour",
+    "n": 3,
+    "nature": "projection",
+    "texte": "Les renouvelables servent d'assurance en cas de panne du nucléaire, comme en 2022 où la France a importé 16,5 TWh net : dans un tel scénario, la CRE estime que les capacités ajoutées depuis 2020 éviteraient 1,7 Md€ d'importations d'électricité."
+   },
+   {
+    "type": "argument",
+    "question": "energie_eolien_terrestre",
+    "camp": "arguments_contre",
+    "n": 1,
+    "nature": "projection",
+    "texte": "À consommation égale, la CRE estime que les renouvelables ajoutées entre 2020 et 2025 ont alourdi le coût complet du système électrique de 2,7 Md€ en 2025 (48,0 Md€ contre 45,3 Md€, près de 5 %) : hors période de crise, le système actuel est « plus coûteux pour la collectivité »."
+   },
+   {
+    "type": "consensus",
+    "question": "energie_eolien_terrestre",
+    "niveau": "partiel",
+    "note": "RTE et la CRE s'accordent sur le fait que les renouvelables, éolien terrestre compris, font baisser les prix de marché et protègent en cas de crise, et RTE juge qu'arrêter complètement leur développement empêcherait une décarbonation rapide. Les deux organismes relèvent aussi un surcoût pour le système hors crise et un risque de surcapacité si la consommation n'augmente pas : le rythme de développement fait débat, pas son principe."
+   },
+   {
+    "type": "argument",
+    "question": "energie_marche_europeen",
+    "camp": "arguments_pour",
+    "n": 1,
+    "nature": "projection",
+    "texte": "La CRE reconnaît que, lorsque la France exporte, l'intégration européenne peut faire monter le prix payé en France : selon sa simulation, 1 GW d'interconnexion de plus vers l'Italie augmenterait les prix de marché français d'environ 3 €/MWh, soit 1,3 Md€ de plus pour les consommateurs. Or le parc nucléaire historique coûte environ 60,3 €/MWh selon la CRE."
+   },
+   {
+    "type": "argument",
+    "question": "energie_marche_europeen",
+    "camp": "arguments_contre",
+    "n": 1,
+    "nature": "fait",
+    "texte": "Le marché européen a sécurisé l'approvisionnement pendant la crise de 2022 : la France a importé 16,5 TWh net sur l'année et, le 8 décembre 2022, les importations ont couvert jusqu'à 22 % de la consommation nationale. Un système isolé aurait dû faire face seul à l'indisponibilité de son parc nucléaire."
+   },
+   {
+    "type": "argument",
+    "question": "energie_marche_europeen",
+    "camp": "arguments_contre",
+    "n": 2,
+    "nature": "fait",
+    "texte": "L'intégration rapporte : en 2025, la France a exporté 92,3 TWh net ; selon la CRE, ces exportations ont valorisé environ 5,4 Md€ de production et réduit la facture énergétique du pays d'environ 7 Md€, et 1,7 Md€ de recettes d'interconnexion ont allégé les coûts de réseau payés par les consommateurs."
+   },
+   {
+    "type": "consensus",
+    "question": "energie_marche_europeen",
+    "niveau": "partiel",
+    "note": "La Commission de régulation de l'énergie (CRE) conclut que les interconnexions et le marché européen profitent globalement à la France (sécurité d'approvisionnement, recettes, exportations), tout en relevant qu'en période d'exportation ils peuvent faire monter le prix payé par les consommateurs français. Aucune autre synthèse d'experts n'a été lue pour cette fiche."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "ene_cre_minoration_2026",
+   "organisme": "Commission de régulation de l'énergie (CRE)",
+   "titre": "Délibération n° 2026-52 du 26 février 2026 portant proposition de tarif unitaire de la minoration du versement nucléaire universel pour la période d'application 2026",
+   "url": "https://www.cre.fr/fileadmin/Documents/Deliberations/2026/260226_2026-52_Tarif_unitaire_minoration_du_vnu_2026.pdf",
+   "date_publication": "2026-02-26",
+   "type": "rapport_institutionnel",
+   "note": "p. 2 : arrêté du 11 février 2026 fixant le tarif de taxation à 78 €/MWh et celui d'écrêtement à 110 €/MWh ; revenus nucléaires estimés pour 2026 : 66,08 €/MWh ; recettes de la taxe estimées nulles ; tarif unitaire de minoration proposé nul pour 2026.",
+   "date_consultation": "2026-12-17"
+  },
+  "elements": [
+   {
+    "type": "argument",
+    "question": "energie_marche_europeen",
+    "camp": "arguments_contre",
+    "n": 3,
+    "nature": "fait",
+    "texte": "Un partage national de la rente nucléaire existe déjà dans le cadre européen : 50 % puis 90 % des revenus du parc historique au-delà de 78 et 110 €/MWh sont taxés et reversés aux consommateurs. Pour 2026, la CRE estime ces revenus à 66,08 €/MWh, proches du coût complet du parc (60,3 €/MWh) : les prix actuels n'excèdent pas ces seuils."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "ene_cre_minoration_2027",
+   "organisme": "Commission de régulation de l'énergie (CRE)",
+   "titre": "Délibération n° 2026-224 du 19 novembre 2026 portant proposition de tarif unitaire de la minoration du versement nucléaire universel pour la période d'application 2027",
+   "url": "https://www.cre.fr/fileadmin/Documents/Deliberations/2026/261119_2026-224_Proposition_TU_2027.pdf",
+   "date_publication": "2026-11-19",
+   "type": "rapport_institutionnel",
+   "note": "Revenus nucléaires 2027 estimés à 65,63 €/MWh (64,74 €/MWh avec prudence), sous les seuils de 78 et 110 €/MWh : tarif unitaire de minoration proposé nul pour 2027.",
+   "date_consultation": "2026-12-17"
+  },
+  "elements": [
+   {
+    "type": "argument",
+    "question": "energie_marche_europeen",
+    "camp": "arguments_contre",
+    "n": 3,
+    "nature": "fait",
+    "texte": "Un partage national de la rente nucléaire existe déjà dans le cadre européen : 50 % puis 90 % des revenus du parc historique au-delà de 78 et 110 €/MWh sont taxés et reversés aux consommateurs. Pour 2026, la CRE estime ces revenus à 66,08 €/MWh, proches du coût complet du parc (60,3 €/MWh) : les prix actuels n'excèdent pas ces seuils."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_altinc_dlf_justice",
+   "organisme": "Debout la France",
+   "titre": "Le projet de Debout la France — Justice",
+   "url": "https://www.debout-la-france.fr/projet/justice/",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-12-15",
+   "type": "programme",
+   "note": "Page lue le 2026-12-17 ; métadonnées : publiée le 15 septembre 2022, modifiée le 15 décembre 2026 (date retenue). Mesures lues : « Abroger la loi du 23 mars 2019 de laxisme judiciaire, qui exonère de passage en prison toute peine de prison ferme inférieure à 1 an. » ; « Poser comme principe, sauf cas exceptionnels, le mandat de dépôt à l'audience de jugement lorsqu'il y a condamnation à une peine de prison ferme. » [Peines planchers] On y lit : « Réinstaurer et élargir les peines plancher pour toute agression contre policiers, gendarmes, pompiers, enseignants, soignants. » et « Prévoir une peine minimale de 10 ans de réclusion criminelle incompressibles pour détention d’armes de guerre liée au terrorisme, au grand banditisme ou au trafic de stupéfiants. » [Mineurs] « Baisser la majorité pénale à 16 ans. » (relu le 2026-12-17). [Fusion lors de la consolidation du thème justice : id pos_pp_dlf_justice retiré, même URL.]"
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "justice_peines_planchers",
+    "intitule": "Faut-il instaurer des peines minimales de prison pour certains délits, que le juge ne pourrait écarter que par une décision spécialement motivée ?",
+    "entite": "candidat_nicolas_dupont_aignan",
+    "nom": "Nicolas Dupont-Aignan",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-12-15",
+    "proposition_anonymisee": "Rétablir et élargir les peines minimales pour toute agression contre policiers, gendarmes, pompiers, enseignants et soignants.",
+    "citation_courte": "Réinstaurer et élargir les peines plancher pour toute agression contre policiers, gendarmes, pompiers, enseignants, soignants."
+   },
+   {
+    "type": "position",
+    "question": "justice_alternatives_incarceration",
+    "intitule": "Faut-il privilégier les peines alternatives (bracelet électronique, travail d'intérêt général) à la prison pour les courtes peines ?",
+    "entite": "candidat_nicolas_dupont_aignan",
+    "nom": "Nicolas Dupont-Aignan",
+    "valeur": -2,
+    "origine": "programme",
+    "date": "2026-12-15",
+    "proposition_anonymisee": "Abroger les règles de 2019 sur l'aménagement des peines de prison ferme d'un an ou moins et incarcérer en principe dès l'audience.",
+    "citation_courte": "Abroger la loi du 23 mars 2019 de laxisme judiciaire"
+   },
+   {
+    "type": "position",
+    "question": "justice_mineurs",
+    "intitule": "Faut-il réduire l'atténuation de peine liée à la minorité pour les 16-18 ans auteurs des faits les plus graves ?",
+    "entite": "candidat_nicolas_dupont_aignan",
+    "nom": "Nicolas Dupont-Aignan",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-12-15",
+    "proposition_anonymisee": "Abaisser la majorité pénale à 16 ans et abroger le texte de 1945 sur la justice des mineurs.",
+    "citation_courte": "Baisser la majorité pénale à 16 ans."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_eme_dlf_affaires_europeennes",
+   "organisme": "Debout la France",
+   "titre": "Projet — Affaires européennes",
+   "url": "https://www.debout-la-france.fr/projet/affaires-europeennes/",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-11-25",
+   "type": "programme",
+   "note": "Page lue le 2026-12-17 (date de modification dans les métadonnées : 25 novembre 2026) : « Sortir du marché européen de l'électricité en rétablissant un prix national comme l'Espagne et le Portugal ont su le faire. » Même proposition sur la page Économie et finances (pos_fdp_dlf_economie_finances, modifiée le 15 décembre 2026) : « Diviser par 2 le prix de l'électricité dès la première année en : Sortant du marché européen de fixation du prix de l'électricité. Rétablissant le monopole de production et de distribution d'EDF. Fixant un tarif réglementé national (un tarif de 11 centimes d'euro/kWh, soit 110 € le MWh, sera garanti contractuellement). »"
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "energie_marche_europeen",
+    "intitule": "Faut-il que la France fixe ses prix de l'électricité en dehors du marché européen ?",
+    "entite": "candidat_nicolas_dupont_aignan",
+    "nom": "Nicolas Dupont-Aignan",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-12-15",
+    "proposition_anonymisee": "Sortir du marché européen de fixation du prix de l'électricité et instaurer un tarif réglementé national garanti.",
+    "citation_courte": "Sortant du marché européen de fixation du prix de l’électricité."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_enr_dlf_sciences",
+   "organisme": "Debout la France",
+   "titre": "Projet — Sciences et souveraineté industrielle",
+   "url": "https://www.debout-la-france.fr/projet/sciences-souverainete-industrielle/",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2024-02-05",
+   "type": "programme",
+   "note": "Page lue le 2026-12-17 (publiée le 2022-09-15, modifiée le 2024-02-05). Passage lu : « Les centrales nucléaires à thorium doivent voir le jour […] a) Construire le premier prototype de réacteur nucléaire à thorium d'ici 2035. » La page « Environnement et énergie » du même projet (https://www.debout-la-france.fr/projet/environnement-energie/, lue le 2026-12-17, modifiée le 2025-10-29) propose : « Conforter le développement des réacteurs GENERATION IV relancer le nucléaire et rester dans la course face aux concurrents étrangers » et « maintenir le nucléaire à 70% de la production d'électricité minimum ». Codage +1 : construction explicite d'un prototype et soutien à la quatrième génération, mais pas d'engagement explicite sur un programme de réacteurs de puissance."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "energie_nouveaux_reacteurs",
+    "intitule": "Faut-il construire de nouveaux réacteurs nucléaires ?",
+    "entite": "candidat_nicolas_dupont_aignan",
+    "nom": "Nicolas Dupont-Aignan",
+    "valeur": 1,
+    "origine": "programme",
+    "date": "2024-02-05",
+    "proposition_anonymisee": "Construire un premier prototype de réacteur au thorium d'ici 2035 et soutenir les réacteurs de quatrième génération pour relancer le nucléaire.",
+    "citation_courte": "Construire le premier prototype de réacteur nucléaire à thorium d’ici 2035"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_eol_dlf_environnement_energie",
+   "organisme": "Debout la France",
+   "titre": "Le projet de Debout la France — Environnement et énergie",
+   "url": "https://www.debout-la-france.fr/projet/environnement-energie/",
+   "date_publication": "2025-10-29",
+   "type": "programme",
+   "note": "Page lue le 2026-12-17 (métadonnées : publiée le 15 septembre 2022, modifiée le 29 octobre 2025 ; elle ne porte pas de mention « Projet 2027 », alors que la page d'accueil du projet indique que le programme est en cours d'actualisation pour 2027). Projet du parti du candidat, retenu comme son programme par le registre (reg_prog_dupont_aignan_2027). Mesure lue : « Mettre fin à l'augmentation de la Contribution au service public de l'électricité (CSPE) et redéployer les 4 milliards gâchés dans le solaire et l'éolien sur des filières d'avenir : 3 milliards à destination dans grand programme d'isolation des foyers […] 1 milliard à distribuer sur les projets nucléaires et déchets ». Le texte ajoute : « Une politique tournée vers l'éolien et le photovoltaïque ne pourra jamais tenir ses promesses. » Codage -1 : arrêt du financement, sans interdiction explicite des projets ; la page ne distingue pas l'éolien terrestre et en mer.",
+   "date_consultation": "2026-12-17"
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "energie_eolien_terrestre",
+    "intitule": "Faut-il poursuivre le développement de l'éolien terrestre ?",
+    "entite": "candidat_nicolas_dupont_aignan",
+    "nom": "Nicolas Dupont-Aignan",
+    "valeur": -1,
+    "origine": "programme",
+    "date": "2025-10-29",
+    "proposition_anonymisee": "Cesser de consacrer des fonds publics au solaire et à l'éolien et réorienter ces sommes vers l'isolation des logements et le nucléaire.",
+    "citation_courte": "redéployer les 4 milliards gâchés dans le solaire et l’éolien sur des filières d’avenir"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_fdp_dlf_economie_finances",
+   "organisme": "Debout la France",
+   "titre": "Projet — Économie et finances (dont « Nos 10 mesures pour assainir les finances publiques »)",
+   "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-12-15",
+   "type": "programme",
+   "note": "[Question dépense publique] Page modifiée le 15 décembre 2026 (métadonnées) ; elle contient « Le financement du programme présidentiel 2027 ». On y lit : « Ce déficit est le produit d’un excès de dépenses » ; « Sur les 1 700 milliards d’euros formant la dépense publique, il est possible d’économiser 40 milliards par an au terme de 5 ans » ; financement : « 140 Md€ Économies et recettes nouvelles », « 90 Md€ Dépenses nouvelles et baisses d’impôts ». Codage +1 : économies explicites sur la dépense, mais compensées en partie par des dépenses nouvelles ; aucun objectif de niveau global. [Question déficit] Page lue le 2026-12-17 : intertitre « Le déficit public retombe à 3 % dès 2030 » ; graphique « Ratio déficit public / PIB, en % : […] 2029 −3,7 %, 2030 −2,9 %, 2031 −2,2 %, 2032 −2,0 % ». La page n'est pas datée ; le livret PDF lié (https://www.debout-la-france.fr/wp-content/uploads/2026/12/Economie-et-finances-2026_12-15_-Livret.pdf) a pour date de création le 15 décembre 2026 (métadonnées du fichier). [Question impôts de production] Date de dernière modification lue dans les métadonnées de la page (2026-12-15). Parmi les « 10 mesures pour créer et relocaliser 2 millions d'emplois » : « Baisser les impôts de production » ; dans le tableau « Le financement du programme présidentiel 2027 », la ligne « Réduire les impôts de production » vaut 5 (Md€) pour chaque année de 2027-28 à 2031-32. (Source fusionnée lors de la consolidation du thème : mêmes URL, ids pos_def3_dupont_aignan_economie, pos_iprod_nda_economie_travail retirés.)"
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "energie_marche_europeen",
+    "intitule": "Faut-il que la France fixe ses prix de l'électricité en dehors du marché européen ?",
+    "entite": "candidat_nicolas_dupont_aignan",
+    "nom": "Nicolas Dupont-Aignan",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-12-15",
+    "proposition_anonymisee": "Sortir du marché européen de fixation du prix de l'électricité et instaurer un tarif réglementé national garanti.",
+    "citation_courte": "Sortant du marché européen de fixation du prix de l’électricité."
+   },
+   {
+    "type": "position",
+    "question": "finances_impots_production",
+    "intitule": "Faut-il poursuivre la baisse des impôts de production pesant sur les entreprises ?",
+    "entite": "candidat_nicolas_dupont_aignan",
+    "nom": "Nicolas Dupont-Aignan",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-12-15",
+    "proposition_anonymisee": "Baisser les impôts de production, pour un coût chiffré à 5 milliards d'euros par an.",
+    "citation_courte": "Baisser les impôts de production"
+   },
+   {
+    "type": "position",
+    "question": "finances_deficit_3pct",
+    "intitule": "Faut-il ramener le déficit public sous 3 % du PIB d'ici la fin du prochain quinquennat ?",
+    "entite": "candidat_nicolas_dupont_aignan",
+    "nom": "Nicolas Dupont-Aignan",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-12-15",
+    "proposition_anonymisee": "Ramener le déficit public à 2,9 % du PIB en 2030, puis à 2,0 % en 2032.",
+    "citation_courte": "Le déficit public retombe à 3 % dès 2030"
+   },
+   {
+    "type": "position",
+    "question": "finances_depense_publique",
+    "intitule": "Faut-il baisser le niveau global de la dépense publique (en part du PIB) ?",
+    "entite": "candidat_nicolas_dupont_aignan",
+    "nom": "Nicolas Dupont-Aignan",
+    "valeur": 1,
+    "origine": "programme",
+    "date": "2026-12-15",
+    "proposition_anonymisee": "Économiser environ 40 milliards d’euros par an sur la dépense publique au bout de cinq ans, tout en finançant des dépenses nouvelles et des baisses d’impôts.",
+    "citation_courte": "Ce déficit est le produit d’un excès de dépenses"
+   },
+   {
+    "type": "position",
+    "question": "energie_taxe_carbone",
+    "intitule": "Faut-il reprendre la hausse progressive de la taxe carbone (composante carbone des taxes sur les carburants et combustibles fossiles) ?",
+    "entite": "candidat_nicolas_dupont_aignan",
+    "nom": "Nicolas Dupont-Aignan",
+    "valeur": -1,
+    "origine": "programme",
+    "date": "2026-12-15",
+    "proposition_anonymisee": "Supprimer la TVA appliquée à l'accise sur les carburants, dans le cadre d'une baisse de 40 centimes du prix à la pompe.",
+    "citation_courte": "Supprimer la TVA sur la TICPE (l’accise) et baisser ainsi le prix du carburant"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_prison_dlf_securite",
+   "organisme": "Debout la France",
+   "titre": "Projet — Sécurité (dont « Reconstruire le système pénitentiaire »)",
+   "url": "https://www.debout-la-france.fr/projet/securite/",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-12-04",
+   "type": "programme",
+   "note": "Page modifiée le 4 décembre 2026 (métadonnées). On y lit : « Créer 40 000 places de prison nouvelles et favoriser la dignité et la sécurité des conditions de détention : 20 000 par réhabilitation de casernes désaffectées. 20 000 dans des structures adaptées (courtes peines, femmes, mineurs). »"
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "justice_places_prison",
+    "intitule": "Faut-il augmenter fortement le nombre de places de prison ?",
+    "entite": "candidat_nicolas_dupont_aignan",
+    "nom": "Nicolas Dupont-Aignan",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-12-04",
+    "proposition_anonymisee": "Créer 40 000 places de prison, dont la moitié par réhabilitation de casernes désaffectées.",
+    "citation_courte": "Créer 40 000 places de prison nouvelles"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_th35_dlf_automobilistes",
+   "organisme": "Debout la France",
+   "titre": "Le projet de Debout la France — Automobilistes et Motards",
+   "url": "https://www.debout-la-france.fr/projet/transport-automobilistes/",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-12-17",
+   "type": "programme",
+   "note": "Page lue le 2026-12-17 (métadonnées : publiée le 15 septembre 2022, modifiée le 17 décembre 2026 ; date retenue : version lue ; la date de rédaction de la mesure elle-même n'est pas connue). Rubrique « SAUVER L'INDUSTRIE AUTOMOBILE FRANÇAISE MENACÉE DE DISPARITION » : « Supprimer l'interdiction des véhicules thermiques à l'horizon 2035 imposée par l'UE. » Codage -2 : proposition inverse de la mesure, explicite. Projet du parti du candidat, retenu comme son programme par le registre (reg_prog_dupont_aignan_2027)."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "energie_thermique_2035",
+    "intitule": "Faut-il maintenir l'objectif européen de fin de vente des voitures neuves émettant du CO₂ en 2035 ?",
+    "entite": "candidat_nicolas_dupont_aignan",
+    "nom": "Nicolas Dupont-Aignan",
+    "valeur": -2,
+    "origine": "programme",
+    "date": "2026-12-17",
+    "proposition_anonymisee": "Supprimer l'interdiction européenne de vente des voitures neuves à moteur thermique à partir de 2035.",
+    "citation_courte": "Supprimer l’interdiction des véhicules thermiques à l’horizon 2035 imposée par l’UE."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "reg_prog_dupont_aignan_2027",
+   "organisme": "Debout la France",
+   "titre": "Le Projet de Debout La France",
+   "url": "https://www.debout-la-france.fr/notre-projet/",
+   "date_consultation": "2026-12-17",
+   "type": "programme",
+   "note": "Projet du parti par thèmes ; la page indique que le programme est en cours d'actualisation pour 2027 (articles mis à jour marqués « Projet 2027 »)."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "energie_eolien_terrestre",
+    "intitule": "Faut-il poursuivre le développement de l'éolien terrestre ?",
+    "entite": "candidat_nicolas_dupont_aignan",
+    "nom": "Nicolas Dupont-Aignan",
+    "valeur": -1,
+    "origine": "programme",
+    "date": "2025-10-29",
+    "proposition_anonymisee": "Cesser de consacrer des fonds publics au solaire et à l'éolien et réorienter ces sommes vers l'isolation des logements et le nucléaire.",
+    "citation_courte": "redéployer les 4 milliards gâchés dans le solaire et l’éolien sur des filières d’avenir"
+   },
+   {
+    "type": "position",
+    "question": "energie_marche_europeen",
+    "intitule": "Faut-il que la France fixe ses prix de l'électricité en dehors du marché européen ?",
+    "entite": "candidat_nicolas_dupont_aignan",
+    "nom": "Nicolas Dupont-Aignan",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-12-15",
+    "proposition_anonymisee": "Sortir du marché européen de fixation du prix de l'électricité et instaurer un tarif réglementé national garanti.",
+    "citation_courte": "Sortant du marché européen de fixation du prix de l’électricité."
+   },
+   {
+    "type": "position",
+    "question": "energie_thermique_2035",
+    "intitule": "Faut-il maintenir l'objectif européen de fin de vente des voitures neuves émettant du CO₂ en 2035 ?",
+    "entite": "candidat_nicolas_dupont_aignan",
+    "nom": "Nicolas Dupont-Aignan",
+    "valeur": -2,
+    "origine": "programme",
+    "date": "2026-12-17",
+    "proposition_anonymisee": "Supprimer l'interdiction européenne de vente des voitures neuves à moteur thermique à partir de 2035.",
+    "citation_courte": "Supprimer l’interdiction des véhicules thermiques à l’horizon 2035 imposée par l’UE."
+   },
+   {
+    "type": "position",
+    "question": "finances_depense_publique",
+    "intitule": "Faut-il baisser le niveau global de la dépense publique (en part du PIB) ?",
+    "entite": "candidat_nicolas_dupont_aignan",
+    "nom": "Nicolas Dupont-Aignan",
+    "valeur": 1,
+    "origine": "programme",
+    "date": "2026-12-15",
+    "proposition_anonymisee": "Économiser environ 40 milliards d’euros par an sur la dépense publique au bout de cinq ans, tout en finançant des dépenses nouvelles et des baisses d’impôts.",
+    "citation_courte": "Ce déficit est le produit d’un excès de dépenses"
+   },
+   {
+    "type": "position",
+    "question": "energie_nouveaux_reacteurs",
+    "intitule": "Faut-il construire de nouveaux réacteurs nucléaires ?",
+    "entite": "candidat_nicolas_dupont_aignan",
+    "nom": "Nicolas Dupont-Aignan",
+    "valeur": 1,
+    "origine": "programme",
+    "date": "2024-02-05",
+    "proposition_anonymisee": "Construire un premier prototype de réacteur au thorium d'ici 2035 et soutenir les réacteurs de quatrième génération pour relancer le nucléaire.",
+    "citation_courte": "Construire le premier prototype de réacteur nucléaire à thorium d’ici 2035"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "ene_cgdd_thema34_tarification",
+   "organisme": "Ministère de la Transition écologique (CGDD / SDES)",
+   "titre": "Théma Essentiel n° 34 — Une tarification des émissions de gaz à effet de serre inégale selon les secteurs",
+   "url": "https://www.ecologie.gouv.fr/sites/default/files/publications/thema_essentiel_34_tarification_emission_gaz_decembre2024_0.pdf",
+   "type": "statistique_officielle",
+   "note": "Publication datée « décembre 2024 » (jour non indiqué). p. 1 : tarification effective moyenne 91 €/tCO2eq en 2023 ; transports 180 € ; agriculture 5 €.",
+   "date_consultation": "2026-12-17"
+  },
+  "elements": [
+   {
+    "type": "argument",
+    "question": "energie_taxe_carbone",
+    "camp": "arguments_contre",
+    "n": 2,
+    "nature": "fait",
+    "texte": "Le carbone est déjà fortement taxé là où une hausse frapperait le plus : selon le ministère de la Transition écologique, la tarification effective (taxes et quotas) atteignait 180 €/tCO₂e dans les transports en 2023, contre 91 € en moyenne tous secteurs et 5 € dans l'agriculture."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "ene_ministere_guide_fiscalite_2026",
+   "organisme": "Ministère de la Transition écologique",
+   "titre": "Guide 2026 sur la fiscalité des énergies",
+   "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/Guide%202026%20sur%20fiscalit%C3%A9%20des%20%C3%A9nergies.pdf",
+   "type": "rapport_institutionnel",
+   "note": "Guide « sans valeur juridique », à jour de la loi de finances pour 2026 (19/02/2026). Partie I.3, p. 8-9 : composante carbone 7 / 14,5 / 22 / 30,5 / 44,6 €/tCO2 de 2014 à 2018 ; cible LTECV de 100 €/tCO2 en 2030 ; tarifs maintenus aux niveaux de 2018 après le mouvement social de l'automne 2018.",
+   "date_consultation": "2026-12-17"
+  },
+  "elements": [
+   {
+    "type": "indicateur",
+    "id": "energie_composante_carbone",
+    "titre": "Composante carbone des taxes sur les énergies fossiles (trajectoire votée 2014-2018)",
+    "unite": "€/tCO₂",
+    "serie": [
+     {
+      "periode": "2014",
+      "valeur": 7
+     },
+     {
+      "periode": "2015",
+      "valeur": 14.5
+     },
+     {
+      "periode": "2016",
+      "valeur": 22
+     },
+     {
+      "periode": "2017",
+      "valeur": 30.5
+     },
+     {
+      "periode": "2018",
+      "valeur": 44.6
+     }
+    ],
+    "nature": "fait",
+    "note_methodo": "Ministère de la Transition écologique, Guide 2026 sur la fiscalité des énergies, partie I.3 (p. 8-9) : niveau de la « composante carbone informelle » ayant servi à fixer les tarifs de l'accise sur les énergies, en métropole. Après le mouvement social de l'automne 2018, les tarifs ont été maintenus aux niveaux de 2018 et sont « demeurés constants depuis cette date » pour la plupart des produits (hors boucliers tarifaires) : aucune valeur postérieure à 2018 n'est donc publiée dans cette série. La loi de transition énergétique de 2015 fixait une cible de 100 €/tCO₂ en 2030."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "ene_ministere_secten_2026",
+   "organisme": "Ministère de la Transition écologique (d'après Citepa, inventaire SECTEN 2026)",
+   "titre": "Émissions de l'année 2024 et 2025 d'après l'inventaire national au format SECTEN 2026 — Principaux enseignements",
+   "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/Fiche_SECTEN_2026_V4_mini-site_SNBC_clean.pdf",
+   "type": "statistique_officielle",
+   "note": "Fiche non datée ; inventaire SECTEN mis en ligne par le Citepa le 16/06/2026. p. 1 : 367,0 MtCO2e en 2024, 359,4 MtCO2e en 2025 (estimation provisoire, -2,1 %), objectif 2030 = 273,5 MtCO2e, rythme requis -5 %/an ; p. 2 : 378,2 MtCO2e en 2023 ; p. 14 : transports 125,4 MtCO2e en 2024 (= niveau 1990), 122,9 en 2025, cible 2030 de 92 MtCO2e, transport routier 94 % du secteur en 2024, ventes électriques > 29 % en mai 2026.",
+   "date_consultation": "2026-12-17"
+  },
+  "elements": [
+   {
+    "type": "indicateur",
+    "id": "energie_emissions_transports",
+    "titre": "Émissions de gaz à effet de serre des transports en France",
+    "unite": "MtCO₂e",
+    "serie": [
+     {
+      "periode": "1990",
+      "valeur": 125.4
+     },
+     {
+      "periode": "2024",
+      "valeur": 125.4
+     },
+     {
+      "periode": "2025",
+      "valeur": 122.9
+     }
+    ],
+    "nature": "fait",
+    "note_methodo": "Citepa, SECTEN 2026 (fiche du ministère, p. 14) : secteur des transports (routier, aérien et maritime domestiques, ferroviaire). Le transport routier représente 94 % du secteur (117 MtCO₂e en 2024). 2025 = estimation provisoire. La fiche donne aussi des valeurs arrondies (124 et 123 MtCO₂e) dans un autre paragraphe ; les valeurs détaillées sont retenues ici. Cible 2030 indiquée par la même source : 92 MtCO₂e."
+   },
+   {
+    "type": "indicateur",
+    "id": "energie_emissions_ges_france",
+    "titre": "Émissions de gaz à effet de serre de la France (hors puits de carbone)",
+    "unite": "MtCO₂e",
+    "serie": [
+     {
+      "periode": "2023",
+      "valeur": 378.2
+     },
+     {
+      "periode": "2024",
+      "valeur": 367.0
+     },
+     {
+      "periode": "2025",
+      "valeur": 359.4
+     }
+    ],
+    "nature": "fait",
+    "note_methodo": "Inventaire national du Citepa au format SECTEN, édition 2026 (fiche du ministère, p. 1-2), émissions territoriales hors utilisation des terres et forêts (UTCATF). 2025 = estimation provisoire (« proxy ») ; 2023 et 2024 consolidées. Objectif 2030 (-50 % par rapport à 1990) : 273,5 MtCO₂e, ce qui suppose une baisse d'environ 5 % par an selon la même source. N'inclut pas les émissions importées."
+   },
+   {
+    "type": "argument",
+    "question": "energie_thermique_2035",
+    "camp": "arguments_pour",
+    "n": 1,
+    "nature": "fait",
+    "texte": "Les transports sont le secteur le moins décarboné : 122,9 MtCO₂e en 2025, à peine sous leur niveau de 1990 (125,4), loin de la cible de 92 MtCO₂e en 2030, et le transport routier pèse 94 % du secteur. Mettre fin aux ventes de moteurs thermiques neufs est le levier le plus direct pour inverser la tendance."
+   },
+   {
+    "type": "argument",
+    "question": "energie_thermique_2035",
+    "camp": "arguments_pour",
+    "n": 3,
+    "nature": "fait",
+    "texte": "Le marché suit déjà : la part des voitures 100 % électriques dans les ventes neuves en France est passée de 1,9 % en 2019 à 19,4 % en 2025, et dépassait 29 % en mai 2026. Un objectif stable donne aux constructeurs la visibilité nécessaire pour investir."
+   },
+   {
+    "type": "argument",
+    "question": "energie_taxe_carbone",
+    "camp": "arguments_pour",
+    "n": 1,
+    "nature": "fait",
+    "texte": "Les émissions françaises n'ont baissé que de 2,1 % en 2025, à 359,4 MtCO₂e (estimation provisoire) ; pour atteindre l'objectif de 273,5 MtCO₂e en 2030, il faudrait environ -5 % par an. Le Conseil d'analyse économique juge le signal-prix « incontournable » pour changer les investissements et les comportements."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "ene_edf_devis_epr2_2025",
+   "organisme": "EDF",
+   "titre": "EDF présente son devis prévisionnel du programme EPR2 à hauteur de 72,8 Md€",
+   "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/edf-presente-son-devis-previsionnel-du-programme-epr2-a-hauteur-de-728-mdeu",
+   "date_publication": "2025-12-18",
+   "type": "declaration",
+   "note": "Communiqué d'entreprise (EDF, détenue par l'État). Devis de 72,8 Md€2020 pour six EPR2 (Penly, Gravelines, Bugey). Le communiqué ne précise pas si les coûts de financement sont inclus.",
+   "date_consultation": "2026-12-17"
+  },
+  "elements": [
+   {
+    "type": "indicateur",
+    "id": "energie_cout_epr2_estimations",
+    "titre": "Coût de construction estimé des six premiers réacteurs EPR2, selon la date de l'estimation",
+    "unite": "Md€ (euros 2020)",
+    "serie": [
+     {
+      "periode": "Estimation 2022",
+      "valeur": 51.7
+     },
+     {
+      "periode": "Estimation fin 2023",
+      "valeur": 67.4
+     },
+     {
+      "periode": "Devis décembre 2025",
+      "valeur": 72.8
+     }
+    ],
+    "nature": "projection",
+    "note_methodo": "Cour des comptes, La filière EPR (janvier 2025), p. 31-32 du PDF : 51,7 Md€2020 (chiffrage du gouvernement de février 2022) puis 67,4 Md€2020 (chiffrage EDF fin 2023, soit +30 %). EDF, communiqués du 18/12/2025 et du 10/12/2026 : 72,8 Md€2020. Les montants ne sont pas des dépenses budgétaires annuelles de l'État : le financement prévu repose sur un prêt public couvrant 60 % du devis et un contrat pour différence (EDF, 10/12/2026)."
+   },
+   {
+    "type": "argument",
+    "question": "energie_nouveaux_reacteurs",
+    "camp": "arguments_contre",
+    "n": 1,
+    "nature": "fait",
+    "texte": "La Cour des comptes constate une « dérive systématique des calendriers et des coûts » des EPR : Flamanville 3 a coûté au total environ 23,7 Md€ (euros 2023), et le coût estimé des six EPR2 est passé de 51,7 Md€ en 2022 à 67,4 Md€ fin 2023, puis 72,8 Md€ en 2025 (euros 2020). Elle juge que l'accumulation des risques « pourrait conduire à un échec du programme »."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "ene_edf_fid_epr2_2026",
+   "organisme": "EDF",
+   "titre": "Le conseil d'administration d'EDF autorise la décision finale d'investissement pour les six premiers réacteurs du programme EPR2 et le lancement des études pour les huit réacteurs suivants",
+   "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/le-conseil-d-administration-d-edf-autorise-la-decision-finale-d-investissement-pour-les-six-premiers-reacteurs-du-programme-epr2-et-le-lancement-des-etudes-pour-les-huit-reacteurs",
+   "date_publication": "2026-12-10",
+   "type": "declaration",
+   "note": "Communiqué d'entreprise. Devis de 72,8 Md€2020 ; décision soumise à l'autorisation des aides d'État par la Commission européenne et à la loi de finances pour 2027 (garantie du prêt) ; prêt public de 60 % du devis ; contrat pour différence de 40 ans à « environ 100 €2024/MWh » ; mise en service du premier réacteur à Penly visée en 2038.",
+   "date_consultation": "2026-12-17"
+  },
+  "elements": [
+   {
+    "type": "indicateur",
+    "id": "energie_cout_epr2_estimations",
+    "titre": "Coût de construction estimé des six premiers réacteurs EPR2, selon la date de l'estimation",
+    "unite": "Md€ (euros 2020)",
+    "serie": [
+     {
+      "periode": "Estimation 2022",
+      "valeur": 51.7
+     },
+     {
+      "periode": "Estimation fin 2023",
+      "valeur": 67.4
+     },
+     {
+      "periode": "Devis décembre 2025",
+      "valeur": 72.8
+     }
+    ],
+    "nature": "projection",
+    "note_methodo": "Cour des comptes, La filière EPR (janvier 2025), p. 31-32 du PDF : 51,7 Md€2020 (chiffrage du gouvernement de février 2022) puis 67,4 Md€2020 (chiffrage EDF fin 2023, soit +30 %). EDF, communiqués du 18/12/2025 et du 10/12/2026 : 72,8 Md€2020. Les montants ne sont pas des dépenses budgétaires annuelles de l'État : le financement prévu repose sur un prêt public couvrant 60 % du devis et un contrat pour différence (EDF, 10/12/2026)."
+   },
+   {
+    "type": "argument",
+    "question": "energie_nouveaux_reacteurs",
+    "camp": "arguments_pour",
+    "n": 2,
+    "nature": "projection",
+    "texte": "Le parc actuel vieillit : RTE envisage la fermeture des réacteurs de deuxième génération à partir de la décennie 2040. Comme un EPR2 demande plus de dix ans (premier réacteur visé en 2038 pour une décision prise fin 2026), il faut décider dès maintenant pour disposer d'une production pilotable et bas carbone au moment où ces fermetures commenceront."
+   },
+   {
+    "type": "argument",
+    "question": "energie_nouveaux_reacteurs",
+    "camp": "arguments_contre",
+    "n": 2,
+    "nature": "projection",
+    "texte": "L'intérêt économique dépend du coût de financement : selon RTE, avec un coût du capital supérieur de trois points, un scénario avec nouveaux réacteurs coûterait autant que le meilleur scénario 100 % renouvelable. Le programme repose d'ailleurs sur un prêt public couvrant 60 % du devis et un prix garanti d'environ 100 €/MWh (euros 2024) pendant 40 ans."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_canna_philippe_sante",
+   "organisme": "Campagne d'Édouard Philippe",
+   "titre": "Programme — Santé (questions-réponses « Édouard Philippe veut-il dépénaliser le cannabis ? »)",
+   "url": "https://www.edouardphilippe.fr/programme/sante",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-11-30",
+   "type": "programme",
+   "note": "Page lue le 2026-12-17, « Dernière mise à jour le 30 novembre 2026 ». « Édouard Philippe veut-il dépénaliser le cannabis ? Non, ni dépénalisation ni légalisation. Édouard Philippe propose une politique de prévention inspirée du modèle islandais. Il sera très ferme avec les consommateurs, parce que chaque achat finance le narcotrafic : il propose une amende proportionnelle à leurs revenus. » Codage -2 : refus explicite de la légalisation et durcissement envers les consommateurs."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "justice_cannabis",
+    "intitule": "Faut-il légaliser la vente de cannabis à usage récréatif aux adultes, sous contrôle de l'État ?",
+    "entite": "parti_horizons",
+    "nom": "Horizons",
+    "valeur": -2,
+    "origine": "programme",
+    "date": "2026-11-30",
+    "proposition_anonymisee": "Ne pas légaliser ni dépénaliser le cannabis, renforcer la prévention et sanctionner les consommateurs par une amende proportionnelle à leurs revenus.",
+    "citation_courte": "Non, ni dépénalisation ni légalisation."
+   },
+   {
+    "type": "position",
+    "question": "justice_cannabis",
+    "intitule": "Faut-il légaliser la vente de cannabis à usage récréatif aux adultes, sous contrôle de l'État ?",
+    "entite": "candidat_edouard_philippe",
+    "nom": "Édouard Philippe",
+    "valeur": -2,
+    "origine": "programme",
+    "date": "2026-11-30",
+    "proposition_anonymisee": "Ne pas légaliser ni dépénaliser le cannabis, renforcer la prévention et sanctionner les consommateurs par une amende proportionnelle à leurs revenus.",
+    "citation_courte": "Non, ni dépénalisation ni légalisation."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_def3_philippe_comptes_publics",
+   "organisme": "Campagne d'Édouard Philippe",
+   "titre": "Programme — Comptes publics",
+   "url": "https://www.edouardphilippe.fr/programme/comptes-publics",
+   "date_consultation": "2026-12-17",
+   "type": "programme",
+   "note": "[Question déficit] Page lue le 2026-12-17 : « ramener le déficit sous 2,5 % de la richesse nationale à la fin du quinquennat » et règle d'or par référendum « dès le début du quinquennat ». « Dernière mise à jour le 18 novembre 2026 ». [Question effectifs] Page indiquant « Dernière mise à jour le 18 novembre 2026 ». Texte lu : « Réduire de 250 000 le nombre de postes de fonctionnaires sur le quinquennat, en ne remplaçant pas un fonctionnaire sur trois partant à la retraite dans les fonctions de bureau, grâce aux gains de productivité de l'IA » ; « Personne ne sera licencié ». [Question dépense publique] La page indique « Dernière mise à jour le 18 novembre 2026 ». On y lit : « Ramener le déficit sous 2,5 % de la richesse nationale à la fin du quinquennat, soit près de 150 milliards d’économies », un effort « pour moitié sur les dépenses sociales, pour un quart sur l’État et les collectivités », la réduction de 250 000 postes de fonctionnaires, « aucun nouvel impôt » et « Il veut dépenser mieux, plutôt que d’alourdir les prélèvements ». La même page précise qu'il « ne veut pas diminuer les dépenses de santé, mais mieux dépenser ». (Source fusionnée lors de la consolidation du thème : mêmes URL, ids pos_effp_philippe_finances_publiques, pos_fdp_philippe_comptes_publics retirés.)",
+   "date_publication": "2026-11-18"
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "finances_deficit_3pct",
+    "intitule": "Faut-il ramener le déficit public sous 3 % du PIB d'ici la fin du prochain quinquennat ?",
+    "entite": "parti_horizons",
+    "nom": "Horizons",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-11-18",
+    "proposition_anonymisee": "Ramener le déficit public sous 2,5 % du PIB à la fin du quinquennat, avec une règle d'or adoptée par référendum.",
+    "citation_courte": "ramener le déficit sous 2,5 % de la richesse nationale à la fin du quinquennat"
+   },
+   {
+    "type": "position",
+    "question": "finances_deficit_3pct",
+    "intitule": "Faut-il ramener le déficit public sous 3 % du PIB d'ici la fin du prochain quinquennat ?",
+    "entite": "candidat_edouard_philippe",
+    "nom": "Édouard Philippe",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-11-18",
+    "proposition_anonymisee": "Ramener le déficit public sous 2,5 % du PIB à la fin du quinquennat, avec une règle d'or adoptée par référendum.",
+    "citation_courte": "ramener le déficit sous 2,5 % de la richesse nationale à la fin du quinquennat"
+   },
+   {
+    "type": "position",
+    "question": "finances_depense_publique",
+    "intitule": "Faut-il baisser le niveau global de la dépense publique (en part du PIB) ?",
+    "entite": "candidat_edouard_philippe",
+    "nom": "Édouard Philippe",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-11-18",
+    "proposition_anonymisee": "Réaliser près de 150 milliards d’euros d’économies, pour moitié sur les dépenses sociales, sans nouvel impôt, en baissant la dépense plutôt que les prélèvements.",
+    "citation_courte": "en baissant la dépense plutôt qu’en augmentant les impôts"
+   },
+   {
+    "type": "position",
+    "question": "finances_effectifs_fp",
+    "intitule": "Faut-il réduire les effectifs de la fonction publique ?",
+    "entite": "parti_horizons",
+    "nom": "Horizons",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-11-18",
+    "proposition_anonymisee": "Réduire de 250 000 le nombre de postes de fonctionnaires sur le quinquennat, en ne remplaçant pas un départ en retraite sur trois dans les fonctions de bureau, avec l’appui de l’intelligence artificielle.",
+    "citation_courte": "Réduire de 250 000 le nombre de postes de fonctionnaires sur le quinquennat"
+   },
+   {
+    "type": "position",
+    "question": "finances_effectifs_fp",
+    "intitule": "Faut-il réduire les effectifs de la fonction publique ?",
+    "entite": "candidat_edouard_philippe",
+    "nom": "Édouard Philippe",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-11-18",
+    "proposition_anonymisee": "Réduire de 250 000 le nombre de postes de fonctionnaires sur le quinquennat, en ne remplaçant pas un départ en retraite sur trois dans les fonctions de bureau, avec l’appui de l’intelligence artificielle.",
+    "citation_courte": "Réduire de 250 000 le nombre de postes de fonctionnaires sur le quinquennat"
+   },
+   {
+    "type": "position",
+    "question": "finances_impot_hauts_patrimoines",
+    "intitule": "Faut-il instaurer un impôt minimum sur les plus grands patrimoines ?",
+    "entite": "parti_horizons",
+    "nom": "Horizons",
+    "valeur": -1,
+    "origine": "programme",
+    "date": "2026-11-30",
+    "proposition_anonymisee": "S'engager à ne créer aucun nouvel impôt pendant le quinquennat.",
+    "citation_courte": "Ne créer aucun nouvel impôt pendant cinq ans."
+   },
+   {
+    "type": "position",
+    "question": "finances_impot_hauts_patrimoines",
+    "intitule": "Faut-il instaurer un impôt minimum sur les plus grands patrimoines ?",
+    "entite": "candidat_edouard_philippe",
+    "nom": "Édouard Philippe",
+    "valeur": -1,
+    "origine": "programme",
+    "date": "2026-11-18",
+    "proposition_anonymisee": "S'engager à ne créer aucun nouvel impôt pendant le quinquennat.",
+    "citation_courte": "Ne créer aucun nouvel impôt pendant cinq ans."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_enr_philippe_energie",
+   "organisme": "Campagne d'Édouard Philippe",
+   "titre": "Programme — Énergie et écologie (questions-réponses)",
+   "url": "https://www.edouardphilippe.fr/programme/energie",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-11-18",
+   "type": "programme",
+   "note": "[Question nouveaux réacteurs] Page lue le 2026-12-17 (métadonnée dateModified 2026-11-18). Passages lus : « Édouard Philippe veut relancer le nucléaire, avec le lancement de 8 réacteurs EPR supplémentaires en plus des 6 déjà prévus » ; « Édouard Philippe propose de lancer 8 EPR supplémentaires, en plus des 6 déjà prévus, soit 14 nouveaux réacteurs. » [Question éolien terrestre] Page lue le 2026-12-17 (« Dernière mise à jour le 18 novembre 2026 »). Passages lus : « Relancer le nucléaire et développer les renouvelables là où elles sont efficaces » ; « Édouard Philippe est-il pour les énergies renouvelables ? Oui. Édouard Philippe veut développer les énergies renouvelables aux côtés du nucléaire. » Le mot « éolien » n'apparaît pas sur la page. Piste seulement (a_verifier) : soutien général aux renouvelables, conditionnel (« là où elles sont efficaces »), sans position explicite sur l'éolien terrestre. (Source fusionnée lors de la consolidation du thème : id pos_eol_philippe_energie retiré, même URL.)"
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "energie_nouveaux_reacteurs",
+    "intitule": "Faut-il construire de nouveaux réacteurs nucléaires ?",
+    "entite": "candidat_edouard_philippe",
+    "nom": "Édouard Philippe",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-11-18",
+    "proposition_anonymisee": "Lancer huit nouveaux réacteurs en plus des six déjà prévus, soit quatorze, aux côtés du développement des renouvelables.",
+    "citation_courte": "lancer 8 EPR supplémentaires, en plus des 6 déjà prévus, soit 14 nouveaux réacteurs"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_iprod_philippe_entreprises",
+   "organisme": "Édouard Philippe (site de campagne)",
+   "titre": "Le programme — Entreprises et industrie",
+   "url": "https://www.edouardphilippe.fr/programme/entreprises",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-11-18",
+   "type": "programme",
+   "note": "La page indique « Dernière mise à jour le 18 novembre 2026 ». Proposition phare lue : « Un pacte fiscal massif : 50 milliards d'euros d'impôts de production en moins contre 50 milliards d'euros d'aides en moins. »"
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "finances_impots_production",
+    "intitule": "Faut-il poursuivre la baisse des impôts de production pesant sur les entreprises ?",
+    "entite": "parti_horizons",
+    "nom": "Horizons",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-11-18",
+    "proposition_anonymisee": "Réduire les impôts de production de 50 milliards d'euros, compensés par 50 milliards d'aides publiques en moins.",
+    "citation_courte": "Un pacte fiscal massif : 50 milliards d’euros d’impôts de production en moins"
+   },
+   {
+    "type": "position",
+    "question": "finances_impots_production",
+    "intitule": "Faut-il poursuivre la baisse des impôts de production pesant sur les entreprises ?",
+    "entite": "candidat_edouard_philippe",
+    "nom": "Édouard Philippe",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-11-18",
+    "proposition_anonymisee": "Réduire les impôts de production de 50 milliards d'euros, compensés par 50 milliards d'aides publiques en moins.",
+    "citation_courte": "Un pacte fiscal massif : 50 milliards d’euros d’impôts de production en moins"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_jmin_philippe_securite",
+   "organisme": "Campagne d'Édouard Philippe",
+   "titre": "Programme — Sécurité",
+   "url": "https://www.edouardphilippe.fr/programme/securite",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-11-18",
+   "type": "programme",
+   "note": "Page lue le 2026-12-17, « Dernière mise à jour le 18 novembre 2026 » : « Pour les faits liés au trafic de drogue, il veut lever l'excuse de minorité et permettre la comparution immédiate des mineurs. » La page Justice (pos_prison_philippe_justice) dit de même : « Pour le trafic de drogue, oui. Édouard Philippe veut lever l'excuse de minorité pour les faits liés au narcotrafic ». Mesure limitée au narcotrafic : codage +1 (partiel). [Vidéo algorithmique] Page lue le 2026-12-17 (« Mise à jour le 18 novembre 2026 »). Parmi les propositions clés : « L’utilisation de la vidéoprotection avec intelligence artificielle pour identifier les casseurs et les criminels. » ; dans la foire aux questions : « Il veut aussi utiliser la vidéoprotection avec intelligence artificielle pour identifier les casseurs et les criminels. » et, sur la reconnaissance faciale, « Ces pouvoirs pourront aller jusqu’à l’usage ciblé de la reconnaissance faciale. » (pouvoirs liés à l'état d'urgence contre le narcotrafic). Codé +2 : proposition mise en avant, sans caractère expérimental, et plus large que la mesure (identification). Rattachement au parti Horizons : pos_fdp_horizons_organisation. [Fusion lors de la consolidation du thème justice : id pos_vsa_philippe_securite retiré, même URL.]"
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "justice_mineurs",
+    "intitule": "Faut-il réduire l'atténuation de peine liée à la minorité pour les 16-18 ans auteurs des faits les plus graves ?",
+    "entite": "parti_horizons",
+    "nom": "Horizons",
+    "valeur": 1,
+    "origine": "programme",
+    "date": "2026-11-18",
+    "proposition_anonymisee": "Supprimer l'atténuation de peine liée à la minorité pour les faits liés au trafic de drogue et permettre la comparution immédiate des mineurs pour ces faits.",
+    "citation_courte": "Pour les faits liés au trafic de drogue, il veut lever l'excuse de minorité"
+   },
+   {
+    "type": "position",
+    "question": "justice_mineurs",
+    "intitule": "Faut-il réduire l'atténuation de peine liée à la minorité pour les 16-18 ans auteurs des faits les plus graves ?",
+    "entite": "candidat_edouard_philippe",
+    "nom": "Édouard Philippe",
+    "valeur": 1,
+    "origine": "programme",
+    "date": "2026-11-18",
+    "proposition_anonymisee": "Supprimer l'atténuation de peine liée à la minorité pour les faits liés au trafic de drogue et permettre la comparution immédiate des mineurs pour ces faits.",
+    "citation_courte": "Pour les faits liés au trafic de drogue, il veut lever l'excuse de minorité"
+   },
+   {
+    "type": "position",
+    "question": "justice_videosurveillance_algo",
+    "intitule": "Faut-il autoriser de façon permanente l'analyse automatisée par algorithme des images des caméras installées dans l'espace public ?",
+    "entite": "parti_horizons",
+    "nom": "Horizons",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-11-18",
+    "proposition_anonymisee": "Utiliser la vidéoprotection assistée par intelligence artificielle pour identifier les auteurs de violences et les criminels.",
+    "citation_courte": "la vidéoprotection avec intelligence artificielle pour identifier les casseurs et les criminels"
+   },
+   {
+    "type": "position",
+    "question": "justice_videosurveillance_algo",
+    "intitule": "Faut-il autoriser de façon permanente l'analyse automatisée par algorithme des images des caméras installées dans l'espace public ?",
+    "entite": "candidat_edouard_philippe",
+    "nom": "Édouard Philippe",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-11-18",
+    "proposition_anonymisee": "Utiliser la vidéoprotection assistée par intelligence artificielle pour identifier les auteurs de violences et les criminels.",
+    "citation_courte": "la vidéoprotection avec intelligence artificielle pour identifier les casseurs et les criminels"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_prison_philippe_justice",
+   "organisme": "Campagne d'Édouard Philippe",
+   "titre": "Programme — Justice",
+   "url": "https://www.edouardphilippe.fr/programme/justice",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-11-18",
+   "type": "programme",
+   "note": "Page lue le 2026-12-17 : « Construire 30 000 places de prison pour les peines courtes, avec une loi d’accélération des prisons. » « Dernière mise à jour le 18 novembre 2026 ». Éditeur du site : l'association de financement de la campagne (mentions légales), pas le parti Horizons. [Peines planchers] Page lue le 2026-12-17, « Dernière mise à jour le 18 novembre 2026 ». Propositions phares : « Le rétablissement des peines planchers. Des peines de prison courtes, dès la première infraction. » Questions-réponses : « Édouard Philippe est-il pour les peines planchers ? Oui. Édouard Philippe veut des peines minimales et certaines pour les infractions les plus graves, en particulier les atteintes aux personnes dépositaires de l’autorité publique, comme les pompiers, les policiers et les gendarmes, et les professeurs. » La page Sécurité (https://www.edouardphilippe.fr/programme/securite) ajoute : « rétablir les peines planchers, des peines minimales en dessous desquelles le juge ne peut pas descendre ». [Fusion lors de la consolidation du thème justice : id pos_pp_philippe_justice retiré, même URL.]"
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "justice_peines_planchers",
+    "intitule": "Faut-il instaurer des peines minimales de prison pour certains délits, que le juge ne pourrait écarter que par une décision spécialement motivée ?",
+    "entite": "candidat_edouard_philippe",
+    "nom": "Édouard Philippe",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-11-18",
+    "proposition_anonymisee": "Rétablir les peines minimales, en particulier pour les violences graves et les atteintes aux forces de l'ordre, aux pompiers et aux professeurs.",
+    "citation_courte": "Le rétablissement des peines planchers."
+   },
+   {
+    "type": "position",
+    "question": "justice_alternatives_incarceration",
+    "intitule": "Faut-il privilégier les peines alternatives (bracelet électronique, travail d'intérêt général) à la prison pour les courtes peines ?",
+    "entite": "candidat_edouard_philippe",
+    "nom": "Édouard Philippe",
+    "valeur": -2,
+    "origine": "programme",
+    "date": "2026-11-18",
+    "proposition_anonymisee": "Prononcer des peines de prison courtes dès la première infraction et créer des places de prison dédiées aux courtes peines.",
+    "citation_courte": "Des peines de prison courtes, dès la première infraction."
+   },
+   {
+    "type": "position",
+    "question": "justice_places_prison",
+    "intitule": "Faut-il augmenter fortement le nombre de places de prison ?",
+    "entite": "parti_horizons",
+    "nom": "Horizons",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-11-18",
+    "proposition_anonymisee": "Construire 30 000 places de prison destinées aux courtes peines, avec une loi d'accélération des chantiers.",
+    "citation_courte": "Construire 30 000 places de prison pour les peines courtes"
+   },
+   {
+    "type": "position",
+    "question": "justice_places_prison",
+    "intitule": "Faut-il augmenter fortement le nombre de places de prison ?",
+    "entite": "candidat_edouard_philippe",
+    "nom": "Édouard Philippe",
+    "valeur": 2,
+    "origine": "programme",
+    "date": "2026-11-18",
+    "proposition_anonymisee": "Construire 30 000 places de prison destinées aux courtes peines, avec une loi d'accélération des chantiers.",
+    "citation_courte": "Construire 30 000 places de prison pour les peines courtes"
+   },
+   {
+    "type": "position",
+    "question": "justice_mineurs",
+    "intitule": "Faut-il réduire l'atténuation de peine liée à la minorité pour les 16-18 ans auteurs des faits les plus graves ?",
+    "entite": "parti_horizons",
+    "nom": "Horizons",
+    "valeur": 1,
+    "origine": "programme",
+    "date": "2026-11-18",
+    "proposition_anonymisee": "Supprimer l'atténuation de peine liée à la minorité pour les faits liés au trafic de drogue et permettre la comparution immédiate des mineurs pour ces faits.",
+    "citation_courte": "Pour les faits liés au trafic de drogue, il veut lever l'excuse de minorité"
+   },
+   {
+    "type": "position",
+    "question": "justice_mineurs",
+    "intitule": "Faut-il réduire l'atténuation de peine liée à la minorité pour les 16-18 ans auteurs des faits les plus graves ?",
+    "entite": "candidat_edouard_philippe",
+    "nom": "Édouard Philippe",
+    "valeur": 1,
+    "origine": "programme",
+    "date": "2026-11-18",
+    "proposition_anonymisee": "Supprimer l'atténuation de peine liée à la minorité pour les faits liés au trafic de drogue et permettre la comparution immédiate des mineurs pour ces faits.",
+    "citation_courte": "Pour les faits liés au trafic de drogue, il veut lever l'excuse de minorité"
+   }
+  ]
+ }
+]

@@ -2,7 +2,7 @@
   "id": "justice_mineurs",
   "theme_id": "justice",
   "intitule": "Faut-il réduire l'atténuation de peine liée à la minorité pour les 16-18 ans auteurs des faits les plus graves ?",
-  "contexte": "Un mineur ne peut pas être condamné à plus de la moitié de la peine encourue par un majeur ; pour un mineur de plus de 16 ans, le tribunal peut écarter cette règle « à titre exceptionnel » par une décision spécialement motivée. En juin 2025, le Conseil constitutionnel a censuré l'article d'une loi qui supprimait ce caractère exceptionnel et écartait l'atténuation en cas de récidive, au nom du principe constitutionnel d'atténuation de la responsabilité pénale des mineurs selon l'âge. En février 2026, le ministre de la Justice a estimé qu'il faudrait réviser la Constitution pour aller plus loin.",
+  "contexte": "Un mineur encourt au plus la moitié de la peine d'un majeur ; pour un mineur de plus de 16 ans, le tribunal peut écarter cette règle « à titre exceptionnel » par une décision spécialement motivée. En juin 2025, le Conseil constitutionnel a censuré l'article d'une loi qui supprimait ce caractère exceptionnel et écartait l'atténuation en cas de récidive, au nom du principe constitutionnel d'atténuation de la responsabilité pénale des mineurs selon l'âge. En février 2026, le ministre de la Justice a estimé qu'il faudrait réviser la Constitution pour aller plus loin.",
   "indicateurs": [
     "justice_mineurs_mis_en_cause_juridictions",
     "justice_mineurs_detenus"
@@ -32,10 +32,9 @@
       ]
     },
     {
-      "texte": "La sévérité dissuade peu les jeunes : les travaux recensés par l'IPP ne trouvent pas de changement de comportement juste avant et juste après la majorité, malgré une forte hausse des sanctions ; et le nombre de mineurs dont les juges des enfants sont saisis au pénal a peu varié (45 290 en 2021, 47 404 en 2025).",
+      "texte": "Rien n'indique une aggravation qui imposerait de durcir la règle : le nombre de mineurs dont les juges des enfants sont saisis au pénal a peu varié (45 290 en 2021, 47 404 en 2025), et la loi permet déjà d'écarter l'atténuation pour les cas les plus graves.",
       "nature": "fait",
       "source_ids": [
-        "jus_ipp_note105_peines_planchers",
         "jus_rsj2026_juridictions_mineurs"
       ]
     }
@@ -84,8 +83,7 @@
       "proposition_anonymisee": "Mettre fin au caractère automatique de l'atténuation de peine liée à la minorité.",
       "citation_courte": "Mettre fin au caractère automatique de l'excuse de minorité",
       "source_ids": [
-        "pos_jmin_attal_excuse_minorite",
-        "reg_renaissance_le_parti"
+        "pos_jmin_attal_excuse_minorite"
       ],
       "date": "2026-06-10",
       "statut": "verifie"
@@ -166,8 +164,7 @@
       "citation_courte": "la réforme de l'excuse de minorité",
       "source_ids": [
         "pos_jmin_retailleau_institutions",
-        "pos_jmin_retailleau_dernier_mot",
-        "pos_def3_presse_lcp_designation_lr"
+        "pos_jmin_retailleau_dernier_mot"
       ],
       "date": "2026-10-15",
       "statut": "verifie"
@@ -213,8 +210,7 @@
       "proposition_anonymisee": "Refuser d'inverser le principe d'atténuation de peine pour les mineurs de 16 ans récidivistes, le juge pouvant déjà l'écarter au cas par cas.",
       "citation_courte": "Renverser le principe actuel affaiblirait l’individualisation de la justice",
       "source_ids": [
-        "pos_jmin_cion_dem_brocard",
-        "reg_modem_accueil"
+        "pos_jmin_cion_dem_brocard"
       ],
       "date": "2026-11-18",
       "statut": "verifie"
@@ -241,8 +237,7 @@
       "citation_courte": "Pour les faits liés au trafic de drogue, il veut lever l'excuse de minorité",
       "source_ids": [
         "pos_jmin_philippe_securite",
-        "pos_prison_philippe_justice",
-        "pos_fdp_horizons_organisation"
+        "pos_prison_philippe_justice"
       ],
       "date": "2026-11-18",
       "statut": "verifie"

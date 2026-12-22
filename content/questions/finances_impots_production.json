@@ -16,7 +16,7 @@
       ]
     },
     {
-      "texte": "L'écart avec nos voisins reste large : en 2025, les autres impôts sur la production représentent 4,4 % du PIB en France, contre 2,3 % en moyenne dans l'UE et 0,9 % en Allemagne : l'écart avec les principaux voisins n'a été que partiellement réduit depuis 2015.",
+      "texte": "Les baisses passées n'ont pas comblé le retard : de 2015 à 2025, l'écart avec l'Allemagne n'est passé que de 3,9 à 3,5 points de PIB, et celui avec la moyenne de l'UE est resté stable (2,0 puis 2,1 points), malgré les réductions de 2021 et 2022.",
       "nature": "fait",
       "source_ids": [
         "fin_eurostat_impots_production_d29"
@@ -33,7 +33,7 @@
     },
     {
       "texte": "La baisse de la CVAE est compensée aux collectivités par une part de TVA : la recette ne disparaît pas, elle est reportée sur un impôt payé par les consommateurs, et les entreprises contribuent moins aux budgets des territoires où elles sont implantées.",
-      "nature": "valeur",
+      "nature": "fait",
       "source_ids": [
         "fin_an_rapport_general_plf2027_t1"
       ]
@@ -67,7 +67,7 @@
       "candidat_id": "parti_rn",
       "valeur": 2,
       "origine": "vote",
-      "proposition_anonymisee": "A voté pour l'article poursuivant la suppression progressive de la CVAE (budget 2026, janvier 2026).",
+      "proposition_anonymisee": "A voté pour l'article poursuivant la suppression progressive de la CVAE (budget 2026, janvier 2026) (article finalement non retenu dans la loi de finances pour 2026).",
       "source_ids": [
         "pos_iprod_an_scrutin_5065",
         "pos_iprod_an_cr_15012026"
@@ -80,11 +80,10 @@
       "valeur": 2,
       "origine": "programme",
       "via_parti": false,
-      "proposition_anonymisee": "Mener à son terme la suppression de la CVAE et poursuivre la baisse des impôts de production.",
+      "proposition_anonymisee": "Mener à son terme la suppression de la CVAE.",
       "citation_courte": "Il veut mener enfin à terme la suppression de la CVAE",
       "source_ids": [
-        "pos_iprod_attal_loi_stabilite",
-        "reg_renaissance_le_parti"
+        "pos_iprod_attal_loi_stabilite"
       ],
       "date": "2026-08-27",
       "statut": "verifie"
@@ -93,7 +92,7 @@
       "candidat_id": "parti_renaissance",
       "valeur": 2,
       "origine": "vote",
-      "proposition_anonymisee": "A voté pour l'article poursuivant la suppression progressive de la CVAE (budget 2026, janvier 2026).",
+      "proposition_anonymisee": "A voté pour l'article poursuivant la suppression progressive de la CVAE (budget 2026, janvier 2026) (article finalement non retenu dans la loi de finances pour 2026).",
       "source_ids": [
         "pos_iprod_an_scrutin_5065",
         "pos_iprod_an_cr_15012026"
@@ -118,7 +117,7 @@
       "candidat_id": "parti_lfi",
       "valeur": -2,
       "origine": "vote",
-      "proposition_anonymisee": "A voté contre l'article poursuivant la suppression progressive de la CVAE (budget 2026, janvier 2026).",
+      "proposition_anonymisee": "A voté contre l'article poursuivant la suppression progressive de la CVAE (budget 2026, janvier 2026) (article finalement non retenu dans la loi de finances pour 2026).",
       "source_ids": [
         "pos_iprod_an_scrutin_5065",
         "pos_iprod_an_cr_15012026"
@@ -130,7 +129,7 @@
       "candidat_id": "parti_ps",
       "valeur": -2,
       "origine": "vote",
-      "proposition_anonymisee": "A voté contre l'article poursuivant la suppression progressive de la CVAE (budget 2026, janvier 2026).",
+      "proposition_anonymisee": "A voté contre l'article poursuivant la suppression progressive de la CVAE (budget 2026, janvier 2026) (article finalement non retenu dans la loi de finances pour 2026).",
       "source_ids": [
         "pos_iprod_an_scrutin_5065",
         "pos_iprod_an_cr_15012026"
@@ -146,9 +145,7 @@
       "proposition_anonymisee": "Alléger de près de 15 milliards la fiscalité de production : suppression de la C3S et de la CVAE, exonération de la part industrielle de la CFE.",
       "citation_courte": "près de 15 milliards sur la fiscalité de production, en supprimant la C3S, la CVAE",
       "source_ids": [
-        "pos_iprod_retailleau_industrie",
-        "pos_fdp_lr_retailleau_interview_aout_2026",
-        "pos_def3_presse_lcp_designation_lr"
+        "pos_iprod_retailleau_industrie"
       ],
       "date": "2026-09-11",
       "statut": "verifie"
@@ -157,7 +154,7 @@
       "candidat_id": "parti_lr",
       "valeur": 2,
       "origine": "vote",
-      "proposition_anonymisee": "A voté pour l'article poursuivant la suppression progressive de la CVAE (budget 2026, janvier 2026).",
+      "proposition_anonymisee": "A voté pour l'article poursuivant la suppression progressive de la CVAE (budget 2026, janvier 2026) (article finalement non retenu dans la loi de finances pour 2026).",
       "source_ids": [
         "pos_iprod_an_scrutin_5065",
         "pos_iprod_an_cr_15012026"
@@ -169,7 +166,7 @@
       "candidat_id": "parti_ecologistes",
       "valeur": -2,
       "origine": "vote",
-      "proposition_anonymisee": "A voté contre l'article poursuivant la suppression progressive de la CVAE (budget 2026, janvier 2026).",
+      "proposition_anonymisee": "A voté contre l'article poursuivant la suppression progressive de la CVAE (budget 2026, janvier 2026) (article finalement non retenu dans la loi de finances pour 2026).",
       "source_ids": [
         "pos_iprod_an_scrutin_5065",
         "pos_iprod_an_cr_15012026"
@@ -181,7 +178,7 @@
       "candidat_id": "parti_modem",
       "valeur": 2,
       "origine": "vote",
-      "proposition_anonymisee": "A voté pour l'article poursuivant la suppression progressive de la CVAE (budget 2026, janvier 2026).",
+      "proposition_anonymisee": "A voté pour l'article poursuivant la suppression progressive de la CVAE (budget 2026, janvier 2026) (article finalement non retenu dans la loi de finances pour 2026).",
       "source_ids": [
         "pos_iprod_an_scrutin_5065",
         "pos_iprod_an_cr_15012026"
@@ -197,8 +194,7 @@
       "proposition_anonymisee": "Réduire les impôts de production de 50 milliards d'euros, compensés par 50 milliards d'aides publiques en moins.",
       "citation_courte": "Un pacte fiscal massif : 50 milliards d’euros d’impôts de production en moins",
       "source_ids": [
-        "pos_iprod_philippe_entreprises",
-        "pos_fdp_horizons_organisation"
+        "pos_iprod_philippe_entreprises"
       ],
       "date": "2026-11-18",
       "statut": "verifie"
@@ -207,7 +203,7 @@
       "candidat_id": "parti_horizons",
       "valeur": 2,
       "origine": "vote",
-      "proposition_anonymisee": "A voté pour l'article poursuivant la suppression progressive de la CVAE (budget 2026, janvier 2026).",
+      "proposition_anonymisee": "A voté pour l'article poursuivant la suppression progressive de la CVAE (budget 2026, janvier 2026) (article finalement non retenu dans la loi de finances pour 2026).",
       "source_ids": [
         "pos_iprod_an_scrutin_5065",
         "pos_iprod_an_cr_15012026"
@@ -224,7 +220,7 @@
         "pos_iprod_an_scrutin_9473"
       ],
       "date": "2026-11-02",
-      "statut": "verifie"
+      "statut": "a_verifier"
     },
     {
       "candidat_id": "parti_udr",
@@ -267,7 +263,6 @@
       "citation_courte": "remplaçant la cotisation sur la valeur ajoutée des entreprises (CVAE) par un nouvel impôt",
       "source_ids": [
         "pos_iprod_lfi_programme_economie_ch2",
-        "reg_prog_melenchon_2027",
         "reg_lfi_annonce_avenir_en_commun_2027"
       ],
       "date": "2026-11-06",
@@ -285,7 +280,7 @@
       "candidat_id": "candidat_gabriel_attal",
       "valeur": 2,
       "origine": "programme",
-      "proposition_anonymisee": "Mener à son terme la suppression de la CVAE et poursuivre la baisse des impôts de production.",
+      "proposition_anonymisee": "Mener à son terme la suppression de la CVAE.",
       "citation_courte": "Il veut mener enfin à terme la suppression de la CVAE",
       "source_ids": [
         "pos_iprod_attal_loi_stabilite"

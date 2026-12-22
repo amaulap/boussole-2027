@@ -14,18 +14,17 @@
   },
   "arguments_pour": [
     {
-      "texte": "Les transports sont le secteur le moins décarboné : 122,9 MtCO₂e en 2025, à peine sous leur niveau de 1990 (125,4), loin de la cible de 92 MtCO₂e en 2030, et le transport routier pèse 94 % du secteur. Mettre fin aux ventes de moteurs thermiques neufs est le levier le plus direct pour inverser la tendance.",
+      "texte": "Les transports sont le secteur le moins décarboné : 122,9 MtCO₂e en 2025, à peine 2 % sous leur niveau de 1990 selon le Citepa, loin de la cible de 92 MtCO₂e en 2030, et le transport routier pèse 94 % du secteur. Mettre fin aux ventes de moteurs thermiques neufs est le levier le plus direct pour inverser la tendance.",
       "nature": "fait",
       "source_ids": [
         "ene_ministere_secten_2026"
       ]
     },
     {
-      "texte": "Une voiture vendue roule longtemps : en 2025, 30 % du parc avait plus de 15 ans selon le Haut Conseil pour le climat. Des voitures thermiques encore vendues après 2035 circuleraient donc jusque vers 2050, horizon de l'objectif de neutralité carbone.",
+      "texte": "Une voiture vendue roule longtemps : en 2025, 30 % du parc avait plus de 15 ans selon le Haut Conseil pour le climat. Selon lui, des voitures à essence vendues jusqu'à la fin de vente prévue circuleront encore jusqu'en 2050 : tout report allonge d'autant cette présence.",
       "nature": "fait",
       "source_ids": [
-        "ene_hcc_avis_snbc3_2026",
-        "ene_rte_bp2025"
+        "ene_hcc_avis_snbc3_2026"
       ]
     },
     {
@@ -61,7 +60,7 @@
     }
   ],
   "consensus_experts": "partiel",
-  "consensus_note": "Le Haut Conseil pour le climat, instance d'experts indépendants, estime qu'un calendrier clair de sortie des énergies fossiles est nécessaire, tout en soulignant le réalisme incertain de la trajectoire des transports et les difficultés de financement des ménages modestes. Aucune autre synthèse d'experts n'a été lue pour cette fiche : ce niveau de consensus est à confirmer lors de la vérification.",
+  "consensus_note": "Le Haut Conseil pour le climat, instance d'experts indépendants, estime qu'un calendrier clair de sortie des énergies fossiles est nécessaire, tout en soulignant le réalisme incertain de la trajectoire des transports et les difficultés de financement des ménages modestes. Aucune autre synthèse d'experts n'a été lue pour cette fiche : le niveau « partiel » reste indicatif (non confirmé par une seconde instance lors de la vérification de décembre 2026).",
   "consensus_source_ids": [
     "ene_hcc_avis_snbc3_2026"
   ],
@@ -110,14 +109,13 @@
     },
     {
       "candidat_id": "parti_lfi",
-      "valeur": 1,
+      "valeur": 2,
       "origine": "programme",
       "via_parti": false,
       "proposition_anonymisee": "Convertir à l'électrique, d'ici 2032, la production nationale de voitures thermiques et hybrides, afin de devancer la fin de vente des voitures thermiques neuves prévue en 2035.",
       "citation_courte": "permettra d’anticiper l’interdiction à la vente des véhicules thermiques neufs prévue pour 2035",
       "source_ids": [
-        "pos_th35_lfi_plan_automobile",
-        "reg_prog_melenchon_2027"
+        "pos_th35_lfi_plan_automobile"
       ],
       "date": "2026-12-11",
       "statut": "verifie"
@@ -150,7 +148,7 @@
     },
     {
       "candidat_id": "parti_lr",
-      "valeur": -2,
+      "valeur": -1,
       "origine": "declaration",
       "via_parti": false,
       "proposition_anonymisee": "Remettre entièrement à plat la règle européenne de 2035, au nom de la neutralité technologique, plutôt qu'imposer une seule motorisation pour les voitures neuves.",
@@ -246,7 +244,7 @@
         "pos_th35_an_amdt_12"
       ],
       "date": "2025-02-17",
-      "statut": "verifie"
+      "statut": "a_verifier"
     },
     {
       "candidat_id": "parti_place_publique",
@@ -285,14 +283,13 @@
     },
     {
       "candidat_id": "candidat_jean_luc_melenchon",
-      "valeur": 1,
+      "valeur": 2,
       "origine": "programme",
       "via_parti": false,
       "proposition_anonymisee": "Convertir à l'électrique, d'ici 2032, la production nationale de voitures thermiques et hybrides, afin de devancer la fin de vente des voitures thermiques neuves prévue en 2035.",
       "citation_courte": "permettra d’anticiper l’interdiction à la vente des véhicules thermiques neufs prévue pour 2035",
       "source_ids": [
-        "pos_th35_lfi_plan_automobile",
-        "reg_prog_melenchon_2027"
+        "pos_th35_lfi_plan_automobile"
       ],
       "date": "2026-12-11",
       "statut": "verifie"
@@ -326,7 +323,7 @@
     },
     {
       "candidat_id": "candidat_bruno_retailleau",
-      "valeur": -2,
+      "valeur": -1,
       "origine": "declaration",
       "via_parti": false,
       "proposition_anonymisee": "Remettre entièrement à plat la règle européenne de 2035, au nom de la neutralité technologique, plutôt qu'imposer une seule motorisation pour les voitures neuves.",
@@ -429,8 +426,7 @@
       "proposition_anonymisee": "Supprimer l'interdiction européenne de vente des voitures neuves à moteur thermique à partir de 2035.",
       "citation_courte": "Préserver la voiture thermique au-delà de 2035.",
       "source_ids": [
-        "pos_fdp_philippot_projet_pdf",
-        "reg_prog_philippot_2027"
+        "pos_fdp_philippot_projet_pdf"
       ],
       "date": "2026-09-24",
       "statut": "verifie"

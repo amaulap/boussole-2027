@@ -1,0 +1,1181 @@
+[
+ {
+  "source": {
+   "id": "pos_eol_an_scrutin_2579",
+   "organisme": "Assemblée nationale",
+   "titre": "Scrutin public n° 2579 sur l'amendement n° 447 de M. Nury après l'article 5 de la proposition de loi portant programmation nationale énergie et climat pour les années 2025 à 2035 (première lecture)",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2579",
+   "date_publication": "2025-06-19",
+   "type": "vote_parlementaire",
+   "note": "Première séance du jeudi 19 juin 2025. Lu le 2026-12-17 (page officielle et fichier open data des scrutins de la XVIIe législature, https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip) : 128 votants, 126 exprimés, 57 pour, 69 contre, 2 abstentions ; amendement rejeté. Par groupe (pour / contre / abstention) : Rassemblement National 52 / 0 / 0 ; Ensemble pour la République 0 / 19 / 0 ; La France insoumise - NFP 0 / 20 / 0 ; Socialistes et apparentés 0 / 8 / 0 ; Droite Républicaine 3 / 0 / 0 ; Écologiste et Social 0 / 10 / 0 ; Les Démocrates 0 / 7 / 0 (dont M. Marc Fesneau, président du groupe) ; Horizons & Indépendants 0 / 4 / 0 ; LIOT 0 / 0 / 1 ; Gauche Démocrate et Républicaine : aucun votant ; UDR 2 / 0 / 0 ; non-inscrits 0 / 1 / 1. Aucun groupe divisé ; participation faible (Droite Républicaine : 3 votants ; UDR : 2 ; Horizons : 4) : la position codée est celle des votants du groupe. Mme Le Pen, M. Attal et M. Ciotti ne figurent pas parmi les votants. Codage : vote pour (fin définitive de tout nouveau projet éolien) = -2 (mesure de sens contraire, groupe unanime) ; vote contre = +1 et non +2, car rejeter un arrêt définitif ne vaut pas soutien actif au développement (on peut par exemple préférer un moratoire temporaire). Contenu de l'amendement : voir pos_eol_an_amdt_447. Le scrutin voisin n° 2580 (amendement n° 486, moratoire temporaire sur l'éolien ET le photovoltaïque, adopté 65-62) n'a pas été retenu car il ne porte pas sur l'éolien seul.",
+   "date_consultation": "2026-12-17"
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "energie_eolien_terrestre",
+    "intitule": "Faut-il poursuivre le développement de l'éolien terrestre ?",
+    "entite": "parti_rn",
+    "nom": "Rassemblement national",
+    "valeur": -2,
+    "origine": "vote",
+    "date": "2025-06-19",
+    "proposition_anonymisee": "A voté pour un amendement qui mettait fin définitivement à l'autorisation de tout nouveau projet éolien, terrestre ou en mer (juin 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "energie_eolien_terrestre",
+    "intitule": "Faut-il poursuivre le développement de l'éolien terrestre ?",
+    "entite": "parti_renaissance",
+    "nom": "Renaissance",
+    "valeur": 1,
+    "origine": "vote",
+    "date": "2025-06-19",
+    "proposition_anonymisee": "A voté contre un amendement qui mettait fin définitivement à l'autorisation de tout nouveau projet éolien, terrestre ou en mer (juin 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "energie_eolien_terrestre",
+    "intitule": "Faut-il poursuivre le développement de l'éolien terrestre ?",
+    "entite": "parti_lfi",
+    "nom": "La France insoumise",
+    "valeur": 1,
+    "origine": "vote",
+    "date": "2025-06-19",
+    "proposition_anonymisee": "A voté contre un amendement qui mettait fin définitivement à l'autorisation de tout nouveau projet éolien, terrestre ou en mer (juin 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "energie_eolien_terrestre",
+    "intitule": "Faut-il poursuivre le développement de l'éolien terrestre ?",
+    "entite": "parti_ps",
+    "nom": "Parti socialiste",
+    "valeur": 1,
+    "origine": "vote",
+    "date": "2025-06-19",
+    "proposition_anonymisee": "A voté contre un amendement qui mettait fin définitivement à l'autorisation de tout nouveau projet éolien, terrestre ou en mer (juin 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "energie_eolien_terrestre",
+    "intitule": "Faut-il poursuivre le développement de l'éolien terrestre ?",
+    "entite": "parti_lr",
+    "nom": "Les Républicains",
+    "valeur": -2,
+    "origine": "vote",
+    "date": "2025-06-19",
+    "proposition_anonymisee": "A voté pour un amendement qui mettait fin définitivement à l'autorisation de tout nouveau projet éolien, terrestre ou en mer (juin 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "energie_eolien_terrestre",
+    "intitule": "Faut-il poursuivre le développement de l'éolien terrestre ?",
+    "entite": "parti_ecologistes",
+    "nom": "Les Écologistes",
+    "valeur": 1,
+    "origine": "vote",
+    "date": "2025-06-19",
+    "proposition_anonymisee": "A voté contre un amendement qui mettait fin définitivement à l'autorisation de tout nouveau projet éolien, terrestre ou en mer (juin 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "energie_eolien_terrestre",
+    "intitule": "Faut-il poursuivre le développement de l'éolien terrestre ?",
+    "entite": "parti_modem",
+    "nom": "Mouvement démocrate (MoDem)",
+    "valeur": 1,
+    "origine": "vote",
+    "date": "2025-06-19",
+    "proposition_anonymisee": "A voté contre un amendement qui mettait fin définitivement à l'autorisation de tout nouveau projet éolien, terrestre ou en mer (juin 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "energie_eolien_terrestre",
+    "intitule": "Faut-il poursuivre le développement de l'éolien terrestre ?",
+    "entite": "parti_horizons",
+    "nom": "Horizons",
+    "valeur": 1,
+    "origine": "vote",
+    "date": "2025-06-19",
+    "proposition_anonymisee": "A voté contre un amendement qui mettait fin définitivement à l'autorisation de tout nouveau projet éolien, terrestre ou en mer (juin 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "energie_eolien_terrestre",
+    "intitule": "Faut-il poursuivre le développement de l'éolien terrestre ?",
+    "entite": "parti_udr",
+    "nom": "Union des droites pour la République",
+    "valeur": -2,
+    "origine": "vote",
+    "date": "2025-06-19",
+    "proposition_anonymisee": "A voté pour un amendement qui mettait fin définitivement à l'autorisation de tout nouveau projet éolien, terrestre ou en mer (juin 2025).",
+    "citation_courte": null
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_ihp_an_ppl_768",
+   "organisme": "Assemblée nationale",
+   "titre": "Proposition de loi n° 768 instaurant un impôt plancher de 2 % sur le patrimoine des ultra riches (XVIIe législature)",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b0768_proposition-loi.pdf",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2025-01-07",
+   "type": "declaration",
+   "note": "Proposition de loi déposée (déclaration au sens du guide de codage), « enregistré à la Présidence de l'Assemblée nationale le 7 janvier 2025 », « présentée par Mme Eva SAS, Mme Clémentine AUTAIN, les membres du groupe Écologiste et Social », dont la liste (note 1 du texte) comprend Mme Delphine BATHO et Mme Cyrielle CHATELAIN. Exposé des motifs : impôt plancher pour les contribuables « possédant plus de 100 millions d'euros, afin de s'assurer qu'ils paient au moins 2 % de leur fortune en impôts ». Suite de la navette : voir fin_senat_dossier_ppl_impot_plancher."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "finances_impot_hauts_patrimoines",
+    "intitule": "Faut-il instaurer un impôt minimum sur les plus grands patrimoines ?",
+    "entite": "parti_ecologistes",
+    "nom": "Les Écologistes",
+    "valeur": 2,
+    "origine": "declaration",
+    "date": "2025-01-07",
+    "proposition_anonymisee": "Instaurer un impôt plancher garantissant que les patrimoines de plus de 100 millions d'euros paient chaque année au moins 2 % de leur valeur en impôts.",
+    "citation_courte": "afin de s’assurer qu’ils paient au moins 2 % de leur fortune en impôts"
+   },
+   {
+    "type": "position",
+    "question": "finances_impot_hauts_patrimoines",
+    "intitule": "Faut-il instaurer un impôt minimum sur les plus grands patrimoines ?",
+    "entite": "candidat_delphine_batho",
+    "nom": "Delphine Batho",
+    "valeur": 2,
+    "origine": "declaration",
+    "date": "2025-01-07",
+    "proposition_anonymisee": "Instaurer un impôt plancher garantissant que les patrimoines de plus de 100 millions d'euros paient chaque année au moins 2 % de leur valeur en impôts.",
+    "citation_courte": "afin de s’assurer qu’ils paient au moins 2 % de leur fortune en impôts"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_iprod_an_amdt_3317_plf2024",
+   "organisme": "Assemblée nationale",
+   "titre": "Amendement n° 3317 de M. Jean-Marc Tellier et des députés du groupe GDR, dont M. Fabien Roussel, après l'article 27 du projet de loi de finances pour 2024",
+   "url": "https://www.assemblee-nationale.fr/dyn/16/amendements/1680A/AN/3317",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2023-10-13",
+   "type": "declaration",
+   "note": "XVIe législature. Page lue le 2026-12-17 : « Déposé le vendredi 13 octobre 2023 » ; Fabien Roussel figure parmi les cosignataires. Exposé sommaire : « Cet amendement vise à supprimer la suppression de la seconde moitié de la CVAE ainsi qu'à revenir sur la baisse opérée en 2020 » ; « Cet amendement propose donc de maintenir dans son intégralité la CVAE »."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "finances_impots_production",
+    "intitule": "Faut-il poursuivre la baisse des impôts de production pesant sur les entreprises ?",
+    "entite": "candidat_fabien_roussel",
+    "nom": "Fabien Roussel",
+    "valeur": -2,
+    "origine": "declaration",
+    "date": "2023-10-13",
+    "proposition_anonymisee": "Revenir sur les baisses de CVAE décidées depuis 2020 et maintenir cet impôt dans son intégralité.",
+    "citation_courte": "Cet amendement propose donc de maintenir dans son intégralité la CVAE."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_iprod_an_amdt_672_plf2027",
+   "organisme": "Assemblée nationale",
+   "titre": "Amendement n° 672 de M. Jean-Philippe Tanguy (groupe Rassemblement National) après l'article 15 du projet de loi de finances pour 2027",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/3210A/AN/672",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-11-02",
+   "type": "declaration",
+   "note": "Amendement déposé par un député du groupe, défendu en séance et rejeté le lundi 2 novembre 2026 (date retenue ; la date de dépôt n'a pas été lue). Dispositif : « la cotisation sur la valeur ajoutée des entreprises est supprimée à compter du 1er janvier 2027 ». Exposé sommaire : « La suppression de la cotisation sur la valeur ajoutée des entreprises (CVAE) constitue un choix stratégique du Rassemblement National »."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "finances_impots_production",
+    "intitule": "Faut-il poursuivre la baisse des impôts de production pesant sur les entreprises ?",
+    "entite": "parti_rn",
+    "nom": "Rassemblement national",
+    "valeur": 2,
+    "origine": "declaration",
+    "date": "2026-11-02",
+    "proposition_anonymisee": "Supprimer entièrement la CVAE dès 2027 pour renforcer la compétitivité des entreprises.",
+    "citation_courte": "En supprimant la CVAE, nous restituons des milliards d’euros de marges aux entreprises productives"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_iprod_an_cf1438_plf2027",
+   "organisme": "Assemblée nationale",
+   "titre": "Amendement n° CF1438 de M. Éric Ciotti et des députés du groupe UDR (commission des finances), projet de loi de finances pour 2027",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/3210A/CION_FIN/CF1438",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-10-09",
+   "type": "declaration",
+   "note": "Amendement « proposé par le groupe UDR », rejeté en commission le vendredi 9 octobre 2026 (date retenue ; la date de dépôt n'a pas été lue). Il divise par deux le taux de la taxe sur les salaires ; l'exposé sommaire présente cette taxe comme un impôt de production et conclut : « Leur réduction progressive est donc une nécessité économique et stratégique »."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "finances_impots_production",
+    "intitule": "Faut-il poursuivre la baisse des impôts de production pesant sur les entreprises ?",
+    "entite": "parti_udr",
+    "nom": "Union des droites pour la République",
+    "valeur": 2,
+    "origine": "declaration",
+    "date": "2026-10-09",
+    "proposition_anonymisee": "Réduire progressivement les impôts de production, en commençant par diviser par deux la taxe sur les salaires.",
+    "citation_courte": "Leur réduction progressive est donc une nécessité économique et stratégique"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_iprod_an_cr_15012026",
+   "organisme": "Assemblée nationale",
+   "titre": "Compte rendu intégral — deuxième séance du jeudi 15 janvier 2026 (projet de loi de finances pour 2026, nouvelle lecture)",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2026O1N116",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-01-15",
+   "type": "vote_parlementaire",
+   "note": "Débat sur l'article 11 avant le scrutin n° 5065. Une oratrice : « L'article 11 a trait à la cotisation sur la valeur ajoutée des entreprises (CVAE) » ; elle indique que le gouvernement ramène l'échéance de suppression « à 2028 ». Les amendements de suppression de l'article (n° 923, 1202, 3082) sont rejetés ; le rapporteur général décrit l'adoption de l'article comme le choix « d'appliquer la trajectoire » de suppression de la CVAE."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "finances_impots_production",
+    "intitule": "Faut-il poursuivre la baisse des impôts de production pesant sur les entreprises ?",
+    "entite": "parti_rn",
+    "nom": "Rassemblement national",
+    "valeur": 2,
+    "origine": "vote",
+    "date": "2026-01-15",
+    "proposition_anonymisee": "A voté pour l'article poursuivant la suppression progressive de la CVAE (budget 2026, janvier 2026).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "finances_impots_production",
+    "intitule": "Faut-il poursuivre la baisse des impôts de production pesant sur les entreprises ?",
+    "entite": "parti_renaissance",
+    "nom": "Renaissance",
+    "valeur": 2,
+    "origine": "vote",
+    "date": "2026-01-15",
+    "proposition_anonymisee": "A voté pour l'article poursuivant la suppression progressive de la CVAE (budget 2026, janvier 2026).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "finances_impots_production",
+    "intitule": "Faut-il poursuivre la baisse des impôts de production pesant sur les entreprises ?",
+    "entite": "parti_lfi",
+    "nom": "La France insoumise",
+    "valeur": -2,
+    "origine": "vote",
+    "date": "2026-01-15",
+    "proposition_anonymisee": "A voté contre l'article poursuivant la suppression progressive de la CVAE (budget 2026, janvier 2026).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "finances_impots_production",
+    "intitule": "Faut-il poursuivre la baisse des impôts de production pesant sur les entreprises ?",
+    "entite": "parti_ps",
+    "nom": "Parti socialiste",
+    "valeur": -2,
+    "origine": "vote",
+    "date": "2026-01-15",
+    "proposition_anonymisee": "A voté contre l'article poursuivant la suppression progressive de la CVAE (budget 2026, janvier 2026).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "finances_impots_production",
+    "intitule": "Faut-il poursuivre la baisse des impôts de production pesant sur les entreprises ?",
+    "entite": "parti_lr",
+    "nom": "Les Républicains",
+    "valeur": 2,
+    "origine": "vote",
+    "date": "2026-01-15",
+    "proposition_anonymisee": "A voté pour l'article poursuivant la suppression progressive de la CVAE (budget 2026, janvier 2026).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "finances_impots_production",
+    "intitule": "Faut-il poursuivre la baisse des impôts de production pesant sur les entreprises ?",
+    "entite": "parti_ecologistes",
+    "nom": "Les Écologistes",
+    "valeur": -2,
+    "origine": "vote",
+    "date": "2026-01-15",
+    "proposition_anonymisee": "A voté contre l'article poursuivant la suppression progressive de la CVAE (budget 2026, janvier 2026).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "finances_impots_production",
+    "intitule": "Faut-il poursuivre la baisse des impôts de production pesant sur les entreprises ?",
+    "entite": "parti_modem",
+    "nom": "Mouvement démocrate (MoDem)",
+    "valeur": 2,
+    "origine": "vote",
+    "date": "2026-01-15",
+    "proposition_anonymisee": "A voté pour l'article poursuivant la suppression progressive de la CVAE (budget 2026, janvier 2026).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "finances_impots_production",
+    "intitule": "Faut-il poursuivre la baisse des impôts de production pesant sur les entreprises ?",
+    "entite": "parti_horizons",
+    "nom": "Horizons",
+    "valeur": 2,
+    "origine": "vote",
+    "date": "2026-01-15",
+    "proposition_anonymisee": "A voté pour l'article poursuivant la suppression progressive de la CVAE (budget 2026, janvier 2026).",
+    "citation_courte": null
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_iprod_an_scrutin_5065",
+   "organisme": "Assemblée nationale",
+   "titre": "Analyse du scrutin n° 5065 — article 11 du projet de loi de finances pour 2026 (nouvelle lecture), deuxième séance du jeudi 15 janvier 2026",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/5065",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-01-15",
+   "type": "vote_parlementaire",
+   "note": "Lu le 2026-12-17. 105 votants, 79 pour, 26 contre : article adopté. Votes des groupes : RN pour 44 ; EPR pour 20 ; LFI-NFP contre 11 ; SOC pour 1, contre 9 ; DR pour 7 ; ECOS contre 4 ; DEM pour 4, contre 1 ; HOR pour 2 ; GDR contre 1 ; UDR pour 1 ; LIOT aucun votant. Le contenu de l'article (CVAE) est donné par le compte rendu de la séance (pos_iprod_an_cr_15012026)."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "finances_impots_production",
+    "intitule": "Faut-il poursuivre la baisse des impôts de production pesant sur les entreprises ?",
+    "entite": "parti_rn",
+    "nom": "Rassemblement national",
+    "valeur": 2,
+    "origine": "vote",
+    "date": "2026-01-15",
+    "proposition_anonymisee": "A voté pour l'article poursuivant la suppression progressive de la CVAE (budget 2026, janvier 2026).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "finances_impots_production",
+    "intitule": "Faut-il poursuivre la baisse des impôts de production pesant sur les entreprises ?",
+    "entite": "parti_renaissance",
+    "nom": "Renaissance",
+    "valeur": 2,
+    "origine": "vote",
+    "date": "2026-01-15",
+    "proposition_anonymisee": "A voté pour l'article poursuivant la suppression progressive de la CVAE (budget 2026, janvier 2026).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "finances_impots_production",
+    "intitule": "Faut-il poursuivre la baisse des impôts de production pesant sur les entreprises ?",
+    "entite": "parti_lfi",
+    "nom": "La France insoumise",
+    "valeur": -2,
+    "origine": "vote",
+    "date": "2026-01-15",
+    "proposition_anonymisee": "A voté contre l'article poursuivant la suppression progressive de la CVAE (budget 2026, janvier 2026).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "finances_impots_production",
+    "intitule": "Faut-il poursuivre la baisse des impôts de production pesant sur les entreprises ?",
+    "entite": "parti_ps",
+    "nom": "Parti socialiste",
+    "valeur": -2,
+    "origine": "vote",
+    "date": "2026-01-15",
+    "proposition_anonymisee": "A voté contre l'article poursuivant la suppression progressive de la CVAE (budget 2026, janvier 2026).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "finances_impots_production",
+    "intitule": "Faut-il poursuivre la baisse des impôts de production pesant sur les entreprises ?",
+    "entite": "parti_lr",
+    "nom": "Les Républicains",
+    "valeur": 2,
+    "origine": "vote",
+    "date": "2026-01-15",
+    "proposition_anonymisee": "A voté pour l'article poursuivant la suppression progressive de la CVAE (budget 2026, janvier 2026).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "finances_impots_production",
+    "intitule": "Faut-il poursuivre la baisse des impôts de production pesant sur les entreprises ?",
+    "entite": "parti_ecologistes",
+    "nom": "Les Écologistes",
+    "valeur": -2,
+    "origine": "vote",
+    "date": "2026-01-15",
+    "proposition_anonymisee": "A voté contre l'article poursuivant la suppression progressive de la CVAE (budget 2026, janvier 2026).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "finances_impots_production",
+    "intitule": "Faut-il poursuivre la baisse des impôts de production pesant sur les entreprises ?",
+    "entite": "parti_modem",
+    "nom": "Mouvement démocrate (MoDem)",
+    "valeur": 2,
+    "origine": "vote",
+    "date": "2026-01-15",
+    "proposition_anonymisee": "A voté pour l'article poursuivant la suppression progressive de la CVAE (budget 2026, janvier 2026).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "finances_impots_production",
+    "intitule": "Faut-il poursuivre la baisse des impôts de production pesant sur les entreprises ?",
+    "entite": "parti_horizons",
+    "nom": "Horizons",
+    "valeur": 2,
+    "origine": "vote",
+    "date": "2026-01-15",
+    "proposition_anonymisee": "A voté pour l'article poursuivant la suppression progressive de la CVAE (budget 2026, janvier 2026).",
+    "citation_courte": null
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_iprod_an_scrutin_9473",
+   "organisme": "Assemblée nationale",
+   "titre": "Analyse du scrutin n° 9473 — amendement n° 3416 de M. Juvin après l'article 15 du projet de loi de finances pour 2027 (première lecture), première séance du lundi 2 novembre 2026",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/9473",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-11-02",
+   "type": "vote_parlementaire",
+   "note": "Lu le 2026-12-17. 55 votants, 23 pour, 32 contre : amendement rejeté. Votes des groupes : RN pour 16 ; EPR pour 1, contre 5 ; LFI-NFP contre 12 ; SOC contre 5 ; DR pour 4 ; ECOS contre 5 ; DEM contre 1 ; HOR pour 2 ; GDR contre 4 ; UDR et LIOT aucun votant. L'amendement (https://www.assemblee-nationale.fr/dyn/17/amendements/3210A/AN/3416, lu le 2026-12-17) abaisse les taux de la CVAE ; son exposé sommaire parle d'« une baisse modeste des taux de la cotisation sur la valeur ajoutée des entreprises (CVAE), pour 150 millions d'euros »."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "finances_impots_production",
+    "intitule": "Faut-il poursuivre la baisse des impôts de production pesant sur les entreprises ?",
+    "entite": "parti_pcf",
+    "nom": "Parti communiste français",
+    "valeur": -2,
+    "origine": "vote",
+    "date": "2026-11-02",
+    "proposition_anonymisee": "A voté contre une baisse des taux de la CVAE (budget 2027, novembre 2026).",
+    "citation_courte": null
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_jmin_an_amdt_40",
+   "organisme": "Assemblée nationale",
+   "titre": "Amendement n° 40 (M. Terlier) à l'article 5 — Restaurer l'autorité de la justice à l'égard des mineurs délinquants et de leurs parents (n° 628)",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/0628/AN/40.pdf",
+   "date_consultation": "2026-12-17",
+   "type": "texte_juridique",
+   "note": "Texte de l'amendement mis aux voix au scrutin n° 797 (sort : « Adopté »). Il modifie l'article L. 121-7 du code de la justice pénale des mineurs : suppression des mots « à titre exceptionnel et » ; dispense de motivation spéciale pour certains crimes et délits violents commis en état de récidive légale ; et « Les règles d'atténuation des peines mentionnées aux articles L. 121-5 et L. 121-6 ne s'appliquent pas aux mineurs âgés de plus de seize ans » en cas de nouvelle récidive de ces infractions, sauf décision contraire spécialement motivée. L'amendement identique n° 48 (https://www.assemblee-nationale.fr/dyn/17/amendements/0628/AN/48.pdf) est présenté par « M. Attal » et des députés de son groupe. La disposition, devenue article 7 de la loi, a été censurée par le Conseil constitutionnel (jus_cc_2025_886_dc)."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "justice_mineurs",
+    "intitule": "Faut-il réduire l'atténuation de peine liée à la minorité pour les 16-18 ans auteurs des faits les plus graves ?",
+    "entite": "parti_rn",
+    "nom": "Rassemblement national",
+    "valeur": 2,
+    "origine": "vote",
+    "date": "2025-02-13",
+    "proposition_anonymisee": "A voté pour un amendement qui facilitait la mise à l'écart de l'atténuation de peine des mineurs de plus de 16 ans et l'écartait par défaut en cas de nouvelle récidive de violences graves (février 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "justice_mineurs",
+    "intitule": "Faut-il réduire l'atténuation de peine liée à la minorité pour les 16-18 ans auteurs des faits les plus graves ?",
+    "entite": "parti_renaissance",
+    "nom": "Renaissance",
+    "valeur": 2,
+    "origine": "vote",
+    "date": "2025-02-13",
+    "proposition_anonymisee": "A voté pour un amendement qui facilitait la mise à l'écart de l'atténuation de peine des mineurs de plus de 16 ans et l'écartait par défaut en cas de nouvelle récidive de violences graves (février 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "justice_mineurs",
+    "intitule": "Faut-il réduire l'atténuation de peine liée à la minorité pour les 16-18 ans auteurs des faits les plus graves ?",
+    "entite": "parti_lfi",
+    "nom": "La France insoumise",
+    "valeur": -2,
+    "origine": "vote",
+    "date": "2025-02-13",
+    "proposition_anonymisee": "A voté contre un amendement qui facilitait la mise à l'écart de l'atténuation de peine des mineurs de plus de 16 ans et l'écartait par défaut en cas de nouvelle récidive de violences graves (février 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "justice_mineurs",
+    "intitule": "Faut-il réduire l'atténuation de peine liée à la minorité pour les 16-18 ans auteurs des faits les plus graves ?",
+    "entite": "parti_ps",
+    "nom": "Parti socialiste",
+    "valeur": -2,
+    "origine": "vote",
+    "date": "2025-02-13",
+    "proposition_anonymisee": "A voté contre un amendement qui facilitait la mise à l'écart de l'atténuation de peine des mineurs de plus de 16 ans et l'écartait par défaut en cas de nouvelle récidive de violences graves (février 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "justice_mineurs",
+    "intitule": "Faut-il réduire l'atténuation de peine liée à la minorité pour les 16-18 ans auteurs des faits les plus graves ?",
+    "entite": "parti_lr",
+    "nom": "Les Républicains",
+    "valeur": 2,
+    "origine": "vote",
+    "date": "2025-02-13",
+    "proposition_anonymisee": "A voté pour un amendement qui facilitait la mise à l'écart de l'atténuation de peine des mineurs de plus de 16 ans et l'écartait par défaut en cas de nouvelle récidive de violences graves (février 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "justice_mineurs",
+    "intitule": "Faut-il réduire l'atténuation de peine liée à la minorité pour les 16-18 ans auteurs des faits les plus graves ?",
+    "entite": "parti_ecologistes",
+    "nom": "Les Écologistes",
+    "valeur": -2,
+    "origine": "vote",
+    "date": "2025-02-13",
+    "proposition_anonymisee": "A voté contre un amendement qui facilitait la mise à l'écart de l'atténuation de peine des mineurs de plus de 16 ans et l'écartait par défaut en cas de nouvelle récidive de violences graves (février 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "justice_mineurs",
+    "intitule": "Faut-il réduire l'atténuation de peine liée à la minorité pour les 16-18 ans auteurs des faits les plus graves ?",
+    "entite": "parti_modem",
+    "nom": "Mouvement démocrate (MoDem)",
+    "valeur": 2,
+    "origine": "vote",
+    "date": "2025-02-13",
+    "proposition_anonymisee": "A voté pour un amendement qui facilitait la mise à l'écart de l'atténuation de peine des mineurs de plus de 16 ans et l'écartait par défaut en cas de nouvelle récidive de violences graves (février 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "justice_mineurs",
+    "intitule": "Faut-il réduire l'atténuation de peine liée à la minorité pour les 16-18 ans auteurs des faits les plus graves ?",
+    "entite": "parti_horizons",
+    "nom": "Horizons",
+    "valeur": 2,
+    "origine": "vote",
+    "date": "2025-02-13",
+    "proposition_anonymisee": "A voté pour un amendement qui facilitait la mise à l'écart de l'atténuation de peine des mineurs de plus de 16 ans et l'écartait par défaut en cas de nouvelle récidive de violences graves (février 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "justice_mineurs",
+    "intitule": "Faut-il réduire l'atténuation de peine liée à la minorité pour les 16-18 ans auteurs des faits les plus graves ?",
+    "entite": "parti_udr",
+    "nom": "Union des droites pour la République",
+    "valeur": 2,
+    "origine": "vote",
+    "date": "2025-02-13",
+    "proposition_anonymisee": "A voté pour un amendement qui facilitait la mise à l'écart de l'atténuation de peine des mineurs de plus de 16 ans et l'écartait par défaut en cas de nouvelle récidive de violences graves (février 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "justice_mineurs",
+    "intitule": "Faut-il réduire l'atténuation de peine liée à la minorité pour les 16-18 ans auteurs des faits les plus graves ?",
+    "entite": "candidat_gabriel_attal",
+    "nom": "Gabriel Attal",
+    "valeur": 2,
+    "origine": "vote",
+    "date": "2025-02-13",
+    "proposition_anonymisee": "A voté pour un amendement qui facilitait la mise à l'écart de l'atténuation de peine des mineurs de plus de 16 ans et l'écartait par défaut en cas de nouvelle récidive de violences graves (février 2025).",
+    "citation_courte": null
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_jmin_an_scrutin_797",
+   "organisme": "Assemblée nationale",
+   "titre": "Scrutin public n° 797 sur l'amendement n° 40 de M. Terlier et l'amendement identique suivant à l'article 5 (supprimé) de la proposition de loi visant à restaurer l'autorité de la justice à l'égard des mineurs délinquants et de leurs parents (première lecture)",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/797",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2025-02-13",
+   "type": "vote_parlementaire",
+   "note": "Séance du jeudi 13 février 2025. Lu le 2026-12-17 : 116 votants, 82 pour, 34 contre, 0 abstention ; amendement adopté. Par groupe (pour / contre) : Rassemblement National 24 / 0 ; Ensemble pour la République 42 / 0 (dont M. Gabriel Attal, pour) ; La France insoumise - NFP 0 / 16 ; Socialistes et apparentés 0 / 5 ; Droite Républicaine 2 / 0 ; Écologiste et Social 0 / 12 ; Les Démocrates 4 / 0 ; Horizons & Indépendants 8 / 0 ; LIOT 1 / 0 ; Gauche Démocrate et Républicaine : aucun votant ; UDR 1 / 0 ; non-inscrits 0 / 1. Aucun groupe divisé. Faible participation de certains groupes (Droite Républicaine : 2 votants ; UDR : 1 votant) : la position codée est celle des votants du groupe. Contenu de l'amendement : voir pos_jmin_an_amdt_40."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "justice_mineurs",
+    "intitule": "Faut-il réduire l'atténuation de peine liée à la minorité pour les 16-18 ans auteurs des faits les plus graves ?",
+    "entite": "parti_rn",
+    "nom": "Rassemblement national",
+    "valeur": 2,
+    "origine": "vote",
+    "date": "2025-02-13",
+    "proposition_anonymisee": "A voté pour un amendement qui facilitait la mise à l'écart de l'atténuation de peine des mineurs de plus de 16 ans et l'écartait par défaut en cas de nouvelle récidive de violences graves (février 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "justice_mineurs",
+    "intitule": "Faut-il réduire l'atténuation de peine liée à la minorité pour les 16-18 ans auteurs des faits les plus graves ?",
+    "entite": "parti_renaissance",
+    "nom": "Renaissance",
+    "valeur": 2,
+    "origine": "vote",
+    "date": "2025-02-13",
+    "proposition_anonymisee": "A voté pour un amendement qui facilitait la mise à l'écart de l'atténuation de peine des mineurs de plus de 16 ans et l'écartait par défaut en cas de nouvelle récidive de violences graves (février 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "justice_mineurs",
+    "intitule": "Faut-il réduire l'atténuation de peine liée à la minorité pour les 16-18 ans auteurs des faits les plus graves ?",
+    "entite": "parti_lfi",
+    "nom": "La France insoumise",
+    "valeur": -2,
+    "origine": "vote",
+    "date": "2025-02-13",
+    "proposition_anonymisee": "A voté contre un amendement qui facilitait la mise à l'écart de l'atténuation de peine des mineurs de plus de 16 ans et l'écartait par défaut en cas de nouvelle récidive de violences graves (février 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "justice_mineurs",
+    "intitule": "Faut-il réduire l'atténuation de peine liée à la minorité pour les 16-18 ans auteurs des faits les plus graves ?",
+    "entite": "parti_ps",
+    "nom": "Parti socialiste",
+    "valeur": -2,
+    "origine": "vote",
+    "date": "2025-02-13",
+    "proposition_anonymisee": "A voté contre un amendement qui facilitait la mise à l'écart de l'atténuation de peine des mineurs de plus de 16 ans et l'écartait par défaut en cas de nouvelle récidive de violences graves (février 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "justice_mineurs",
+    "intitule": "Faut-il réduire l'atténuation de peine liée à la minorité pour les 16-18 ans auteurs des faits les plus graves ?",
+    "entite": "parti_lr",
+    "nom": "Les Républicains",
+    "valeur": 2,
+    "origine": "vote",
+    "date": "2025-02-13",
+    "proposition_anonymisee": "A voté pour un amendement qui facilitait la mise à l'écart de l'atténuation de peine des mineurs de plus de 16 ans et l'écartait par défaut en cas de nouvelle récidive de violences graves (février 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "justice_mineurs",
+    "intitule": "Faut-il réduire l'atténuation de peine liée à la minorité pour les 16-18 ans auteurs des faits les plus graves ?",
+    "entite": "parti_ecologistes",
+    "nom": "Les Écologistes",
+    "valeur": -2,
+    "origine": "vote",
+    "date": "2025-02-13",
+    "proposition_anonymisee": "A voté contre un amendement qui facilitait la mise à l'écart de l'atténuation de peine des mineurs de plus de 16 ans et l'écartait par défaut en cas de nouvelle récidive de violences graves (février 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "justice_mineurs",
+    "intitule": "Faut-il réduire l'atténuation de peine liée à la minorité pour les 16-18 ans auteurs des faits les plus graves ?",
+    "entite": "parti_modem",
+    "nom": "Mouvement démocrate (MoDem)",
+    "valeur": 2,
+    "origine": "vote",
+    "date": "2025-02-13",
+    "proposition_anonymisee": "A voté pour un amendement qui facilitait la mise à l'écart de l'atténuation de peine des mineurs de plus de 16 ans et l'écartait par défaut en cas de nouvelle récidive de violences graves (février 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "justice_mineurs",
+    "intitule": "Faut-il réduire l'atténuation de peine liée à la minorité pour les 16-18 ans auteurs des faits les plus graves ?",
+    "entite": "parti_horizons",
+    "nom": "Horizons",
+    "valeur": 2,
+    "origine": "vote",
+    "date": "2025-02-13",
+    "proposition_anonymisee": "A voté pour un amendement qui facilitait la mise à l'écart de l'atténuation de peine des mineurs de plus de 16 ans et l'écartait par défaut en cas de nouvelle récidive de violences graves (février 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "justice_mineurs",
+    "intitule": "Faut-il réduire l'atténuation de peine liée à la minorité pour les 16-18 ans auteurs des faits les plus graves ?",
+    "entite": "parti_udr",
+    "nom": "Union des droites pour la République",
+    "valeur": 2,
+    "origine": "vote",
+    "date": "2025-02-13",
+    "proposition_anonymisee": "A voté pour un amendement qui facilitait la mise à l'écart de l'atténuation de peine des mineurs de plus de 16 ans et l'écartait par défaut en cas de nouvelle récidive de violences graves (février 2025).",
+    "citation_courte": null
+   },
+   {
+    "type": "position",
+    "question": "justice_mineurs",
+    "intitule": "Faut-il réduire l'atténuation de peine liée à la minorité pour les 16-18 ans auteurs des faits les plus graves ?",
+    "entite": "candidat_gabriel_attal",
+    "nom": "Gabriel Attal",
+    "valeur": 2,
+    "origine": "vote",
+    "date": "2025-02-13",
+    "proposition_anonymisee": "A voté pour un amendement qui facilitait la mise à l'écart de l'atténuation de peine des mineurs de plus de 16 ans et l'écartait par défaut en cas de nouvelle récidive de violences graves (février 2025).",
+    "citation_courte": null
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_jmin_cion_dem_brocard",
+   "organisme": "Assemblée nationale — commission des lois",
+   "titre": "Commission des lois de l'Assemblée nationale, 18 novembre 2026 — intervention de Mme Blandine Brocard, oratrice du groupe Les Démocrates, sur la proposition de loi n° 2561 (compte rendu publié dans le rapport n° 3482)",
+   "url": "https://www.assemblee-nationale.fr/dyn/opendata/RAPPANR5L17B3482.html",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-11-18",
+   "type": "declaration",
+   "note": "Contexte : commission des lois de l'Assemblée nationale, réunions du mercredi 18 novembre 2026 (9 h et 14 h 45), examen de la proposition de loi n° 2561 (M. Éric Pauget, rapporteur) ; compte rendu publié dans le rapport n° 3482, partie « Compte rendu des débats » (lien ci-dessus). Intervention prononcée après l'annonce du président Vincent Caure « Nous en venons aux interventions des orateurs des groupes » : orateur désigné du groupe, qui parle au nom de celui-ci. Relu le 2026-12-22 : citations ci-dessous vérifiées mot pour mot. « La proposition de loi entend supprimer l’atténuation de la peine pour les mineurs de 16 ans récidivistes. Or le juge peut déjà le faire s’il estime que les faits et la personnalité du mineur l’imposent. Renverser le principe actuel affaiblirait l’individualisation de la justice ». Position la plus récente retenue ; elle remplace la phrase du programme Ensemble 2024 « Nous reverrons l'excuse de minorité » (reg_prog_ensemble_legislatives_2024). Codage -1 : opposition explicite mais nuancée. Lien groupe / parti : reg_modem_accueil."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "justice_mineurs",
+    "intitule": "Faut-il réduire l'atténuation de peine liée à la minorité pour les 16-18 ans auteurs des faits les plus graves ?",
+    "entite": "parti_modem",
+    "nom": "Mouvement démocrate (MoDem)",
+    "valeur": -1,
+    "origine": "declaration",
+    "date": "2026-11-18",
+    "proposition_anonymisee": "Refuser d'inverser le principe d'atténuation de peine pour les mineurs de 16 ans récidivistes, le juge pouvant déjà l'écarter au cas par cas.",
+    "citation_courte": "Renverser le principe actuel affaiblirait l’individualisation de la justice"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_jmin_cion_soc_saulignac",
+   "organisme": "Assemblée nationale — commission des lois",
+   "titre": "Commission des lois de l'Assemblée nationale, 18 novembre 2026 — intervention de M. Hervé Saulignac, orateur du groupe Socialistes et apparentés, sur la proposition de loi n° 2561 (compte rendu publié dans le rapport n° 3482)",
+   "url": "https://www.assemblee-nationale.fr/dyn/opendata/RAPPANR5L17B3482.html",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-11-18",
+   "type": "declaration",
+   "note": "Contexte : commission des lois de l'Assemblée nationale, réunions du mercredi 18 novembre 2026 (9 h et 14 h 45), examen de la proposition de loi n° 2561 (M. Éric Pauget, rapporteur) ; compte rendu publié dans le rapport n° 3482, partie « Compte rendu des débats » (lien ci-dessus). Intervention prononcée après l'annonce du président Vincent Caure « Nous en venons aux interventions des orateurs des groupes » : orateur désigné du groupe, qui parle au nom de celui-ci. Relu le 2026-12-22 : citations ci-dessous vérifiées mot pour mot. Discussion générale, sur l'article 2, « qui vise à supprimer par principe l’atténuation des peines pour les mineurs récidivistes de 16 ans et plus » : « Le principe d’atténuation en est la traduction ; nous la défendrons. » Il défend ensuite (réunion de 14 h 45) l'amendement de suppression de l'article 2, CL2 de M. Saulignac. Codage -1 et non -2 : le texte combattu va au-delà de la mesure (tous les crimes et délits en récidive), valeur la plus modérée retenue. Lien groupe / parti : docs/REGISTRE_CANDIDATS.md."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "justice_mineurs",
+    "intitule": "Faut-il réduire l'atténuation de peine liée à la minorité pour les 16-18 ans auteurs des faits les plus graves ?",
+    "entite": "parti_ps",
+    "nom": "Parti socialiste",
+    "valeur": -1,
+    "origine": "declaration",
+    "date": "2026-11-18",
+    "proposition_anonymisee": "Défendre le principe d'atténuation de peine des mineurs et refuser qu'il soit écarté par principe pour les 16-18 ans récidivistes.",
+    "citation_courte": "Le principe d’atténuation en est la traduction ; nous la défendrons."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_jmin_cion_udr_ricourt_vaginay",
+   "organisme": "Assemblée nationale — commission des lois",
+   "titre": "Commission des lois de l'Assemblée nationale, 18 novembre 2026 — intervention de Mme Sophie Ricourt Vaginay, oratrice du groupe Union des droites pour la République, sur la proposition de loi n° 2561 (compte rendu publié dans le rapport n° 3482)",
+   "url": "https://www.assemblee-nationale.fr/dyn/opendata/RAPPANR5L17B3482.html",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-11-18",
+   "type": "declaration",
+   "note": "Contexte : commission des lois de l'Assemblée nationale, réunions du mercredi 18 novembre 2026 (9 h et 14 h 45), examen de la proposition de loi n° 2561 (M. Éric Pauget, rapporteur) ; compte rendu publié dans le rapport n° 3482, partie « Compte rendu des débats » (lien ci-dessus). Intervention prononcée après l'annonce du président Vincent Caure « Nous en venons aux interventions des orateurs des groupes » : orateur désigné du groupe, qui parle au nom de celui-ci. Relu le 2026-12-22 : citations ci-dessous vérifiées mot pour mot. « Le texte prévoit d’y mettre fin pour les récidivistes de 16 ans et plus, sauf décision exceptionnelle du juge. C’est un pas, mais il reste insuffisant. Nous voulons aller plus loin. Nous voterons les amendements qui tendent à supprimer l’excuse de minorité pour les jeunes de 16 ans et plus, et nous sommes favorables à l’abaissement de la majorité pénale à 16 ans. » ; « le groupe UDR votera pour la proposition de loi ». Mesure plus forte : +2. Lien groupe / parti : docs/REGISTRE_CANDIDATS.md."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "justice_mineurs",
+    "intitule": "Faut-il réduire l'atténuation de peine liée à la minorité pour les 16-18 ans auteurs des faits les plus graves ?",
+    "entite": "parti_udr",
+    "nom": "Union des droites pour la République",
+    "valeur": 2,
+    "origine": "declaration",
+    "date": "2026-11-18",
+    "proposition_anonymisee": "Supprimer l'atténuation de peine liée à la minorité pour les 16-18 ans et abaisser la majorité pénale à 16 ans.",
+    "citation_courte": "nous sommes favorables à l’abaissement de la majorité pénale à 16 ans"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_pp_an_amdt_cl1_lfi",
+   "organisme": "Assemblée nationale",
+   "titre": "Amendement CL1 (suppression de l’article unique) à la proposition de loi n° 3335, présenté par Mme Élisa Martin et les députés du groupe LFI",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/3335/CION_LOIS/CL1.pdf",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-11-12",
+   "type": "declaration",
+   "note": "Lu le 2026-12-17. Daté du 12 novembre 2026, rejeté. « Supprimer cet article. » Exposé sommaire : « Par cet amendement, les député.es du groupe LFI souhaitent supprimer cet article. » Cosigné notamment par Mme Panot, M. Coquerel, M. Bompard."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "justice_peines_planchers",
+    "intitule": "Faut-il instaurer des peines minimales de prison pour certains délits, que le juge ne pourrait écarter que par une décision spécialement motivée ?",
+    "entite": "parti_lfi",
+    "nom": "La France insoumise",
+    "valeur": -2,
+    "origine": "declaration",
+    "date": "2026-11-12",
+    "proposition_anonymisee": "Supprimer le dispositif de peines minimales proposé, au nom de l'individualisation des peines et de la réinsertion des condamnés.",
+    "citation_courte": "Vous faites de l’incarcération la règle et de l’individualisation des peines l’exception"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_pp_an_amdt_cl2_soc",
+   "organisme": "Assemblée nationale",
+   "titre": "Amendement CL2 (suppression de l’article unique) à la proposition de loi n° 3335, présenté par M. William et les membres du groupe Socialistes et apparentés",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/3335/CION_LOIS/CL2.pdf",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-11-13",
+   "type": "declaration",
+   "note": "Lu le 2026-12-17. Daté du 13 novembre 2026, rejeté. « Cet amendement du groupe Socialistes et apparentés vise à supprimer l’article unique […], qui rétablit des peines minimales d’emprisonnement pour certaines violences volontaires dès la première condamnation » ; « Le groupe Socialistes et apparentés considère que la lutte contre les violences nécessite une réponse pénale individualisée et accompagnée de moyens en matière de prévention, de protection des victimes et de réinsertion. L'aggravation systématique des sanctions n'est pas une réponse […] ». En commission (rapport n° 3476, p. 52), M. William (SOC) : « le rétablissement de peines minimales est anticonstitutionnel »."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "justice_peines_planchers",
+    "intitule": "Faut-il instaurer des peines minimales de prison pour certains délits, que le juge ne pourrait écarter que par une décision spécialement motivée ?",
+    "entite": "parti_ps",
+    "nom": "Parti socialiste",
+    "valeur": -2,
+    "origine": "declaration",
+    "date": "2026-11-13",
+    "proposition_anonymisee": "Refuser les peines minimales et privilégier une réponse pénale individualisée, avec prévention, protection des victimes et réinsertion.",
+    "citation_courte": "L'aggravation systématique des sanctions n'est pas une réponse"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_pp_an_amdt_cl5_ecos",
+   "organisme": "Assemblée nationale",
+   "titre": "Amendement CL5 (suppression de l’article unique) à la proposition de loi n° 3335, présenté par M. Duplessy et les députés du groupe Écologiste et Social",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/3335/CION_LOIS/CL5.pdf",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-11-13",
+   "type": "declaration",
+   "note": "Lu le 2026-12-17. Daté du 13 novembre 2026, rejeté. « Cet amendement du groupe Écologiste et Social vise à supprimer l’article unique de cette proposition de loi, qui prévoit de rétablir les peines planchers […] » ; « les peines planchers ont déjà fait la démonstration de leur inefficacité » ; « Le groupe Écologiste et Social demeure profondément attaché au principe constitutionnel d’individualisation des peines. » En commission (rapport n° 3476, p. 42), l’orateur du groupe, M. Duplessy, parle d’une « mesure dont l’efficacité n’a jamais été démontrée ». Lien groupe / parti : docs/REGISTRE_CANDIDATS.md (30 des 39 membres du groupe rattachés aux Écologistes)."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "justice_peines_planchers",
+    "intitule": "Faut-il instaurer des peines minimales de prison pour certains délits, que le juge ne pourrait écarter que par une décision spécialement motivée ?",
+    "entite": "parti_ecologistes",
+    "nom": "Les Écologistes",
+    "valeur": -2,
+    "origine": "declaration",
+    "date": "2026-11-13",
+    "proposition_anonymisee": "Refuser le rétablissement des peines minimales, jugées inefficaces, au nom du principe d'individualisation des peines.",
+    "citation_courte": "les peines planchers ont déjà fait la démonstration de leur inefficacité"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_pp_an_ppl262_peines_planchers",
+   "organisme": "Assemblée nationale",
+   "titre": "Proposition de loi n° 262 tendant à l’instauration de peines planchers pour certains crimes et délits",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b0262_proposition-loi.pdf",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2024-09-17",
+   "type": "declaration",
+   "note": "Texte lu le 2026-12-17. Enregistrée le 17 septembre 2024, « présentée par Mme Pascale BORDES, Mme Marine LE PEN, les membres du groupe Rassemblement National ». Seuils minimaux pour les crimes et délits commis en état de récidive légale, relevant du trafic de drogue ou commis contre une personne dépositaire de l’autorité publique (art. 1er et 2). Dérogation : « La juridiction ne peut prononcer une peine inférieure à ces seuils que par une décision spécialement motivée, en considération de circonstances exceptionnelles tenant aux faits constitutifs de l’infraction et à la personnalité de son auteur. »"
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "justice_peines_planchers",
+    "intitule": "Faut-il instaurer des peines minimales de prison pour certains délits, que le juge ne pourrait écarter que par une décision spécialement motivée ?",
+    "entite": "parti_rn",
+    "nom": "Rassemblement national",
+    "valeur": 2,
+    "origine": "declaration",
+    "date": "2024-09-17",
+    "proposition_anonymisee": "Rétablir des peines minimales de prison pour les récidivistes, le trafic de drogue et les violences contre les forces de l'ordre, sauf décision spécialement motivée.",
+    "citation_courte": "tendant à l’instauration de peines planchers pour certains crimes et délits"
+   },
+   {
+    "type": "position",
+    "question": "justice_peines_planchers",
+    "intitule": "Faut-il instaurer des peines minimales de prison pour certains délits, que le juge ne pourrait écarter que par une décision spécialement motivée ?",
+    "entite": "candidat_marine_le_pen",
+    "nom": "Marine Le Pen",
+    "valeur": 2,
+    "origine": "declaration",
+    "date": "2024-09-17",
+    "proposition_anonymisee": "Rétablir des peines minimales de prison pour les récidivistes, le trafic de drogue et les violences contre les forces de l'ordre, sauf décision spécialement motivée.",
+    "citation_courte": "tendant à l’instauration de peines planchers pour certains crimes et délits"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_pp_an_ppl3335_peine_minimale",
+   "organisme": "Assemblée nationale",
+   "titre": "Proposition de loi n° 3335 visant à garantir l’exécution effective d’une peine minimale dès la première condamnation pour violences volontaires",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b3335_proposition-loi.pdf",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-10-13",
+   "type": "declaration",
+   "note": "Texte lu le 2026-12-17. Enregistrée le 13 octobre 2026, « présentée par M. Patrick HETZEL, les membres du groupe Droite Républicaine » (dont M. Laurent WAUQUIEZ). Seuils minimaux de prison pour des crimes et délits de violences volontaires dès la première condamnation ; « la juridiction peut, par une décision spécialement motivée », déroger aux seuils. Le PDF porte la mention « Ce texte a été retiré par son auteur le 26 novembre 2026, au cours de la discussion en séance publique »."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "justice_peines_planchers",
+    "intitule": "Faut-il instaurer des peines minimales de prison pour certains délits, que le juge ne pourrait écarter que par une décision spécialement motivée ?",
+    "entite": "parti_lr",
+    "nom": "Les Républicains",
+    "valeur": 2,
+    "origine": "declaration",
+    "date": "2026-10-13",
+    "proposition_anonymisee": "Instaurer des peines minimales de prison ferme dès la première condamnation pour violences volontaires, sauf décision spécialement motivée du juge.",
+    "citation_courte": "garantir l’exécution effective d’une peine minimale dès la première condamnation pour violences volontaires"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_pp_an_seance_20261126",
+   "organisme": "Assemblée nationale",
+   "titre": "Assemblée nationale, séance publique du jeudi 26 novembre 2026 (3e séance) — intervention de M. Patrick Hetzel (groupe Droite républicaine), rapporteur de la commission des lois, sur la proposition de loi n° 3335 (compte rendu intégral)",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/troisieme-seance-du-jeudi-26-novembre-2026.pdf",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-11-26",
+   "type": "declaration",
+   "note": "Contexte : séance publique de l'Assemblée nationale, 3e séance du jeudi 26 novembre 2026 (journée réservée au groupe Droite républicaine), point « Exécution effective d’une peine minimale dès la première condamnation pour violences volontaires », présentation (p. 10968-10969 du compte rendu intégral, lien ci-dessus). Orateur : M. Patrick Hetzel, rapporteur de la commission des lois et premier signataire du texte déposé par le groupe Droite républicaine ; il parle comme responsable du texte du groupe (pas comme orateur désigné en discussion générale). Relu le 2026-12-22 : « cette proposition de loi a été déposée par le groupe Droite républicaine » ; « Notre ambition est claire : instaurer des seuils minimaux d’emprisonnement ferme pour certaines infractions criminelles et délictuelles de violences volontaires, dès la première condamnation » ; « Le magistrat conserve la possibilité de déroger aux seuils. » Puis : « Pour cette raison, et en accord avec le Gouvernement, nous avons décidé de retirer ce texte » (la présidence prend acte du retrait par son auteur, article 84, alinéa 2, du règlement). Aucun scrutin public n’a eu lieu sur ce texte (vérifié le 2026-12-17 dans le fichier open data des scrutins de la XVIIe législature, à jour au 16 décembre 2026)."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "justice_peines_planchers",
+    "intitule": "Faut-il instaurer des peines minimales de prison pour certains délits, que le juge ne pourrait écarter que par une décision spécialement motivée ?",
+    "entite": "parti_lr",
+    "nom": "Les Républicains",
+    "valeur": 2,
+    "origine": "declaration",
+    "date": "2026-10-13",
+    "proposition_anonymisee": "Instaurer des peines minimales de prison ferme dès la première condamnation pour violences volontaires, sauf décision spécialement motivée du juge.",
+    "citation_courte": "garantir l’exécution effective d’une peine minimale dès la première condamnation pour violences volontaires"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_pp_cion_dem_brocard",
+   "organisme": "Assemblée nationale — commission des lois",
+   "titre": "Commission des lois de l'Assemblée nationale, 18 novembre 2026 — intervention de Mme Blandine Brocard, oratrice du groupe Les Démocrates, sur la proposition de loi n° 3335 (compte rendu publié dans le rapport n° 3476)",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/rapports/cion_lois/l17b3476_rapport-fond.pdf",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-11-18",
+   "type": "declaration",
+   "note": "Contexte : commission des lois de l'Assemblée nationale, première réunion du mercredi 18 novembre 2026 (9 h), examen de la proposition de loi n° 3335 du groupe Droite républicaine (rapporteur : M. Patrick Hetzel) ; compte rendu publié dans le rapport n° 3476, « Compte rendu des débats », p. 37-56 (lien ci-dessus). Intervention prononcée après l'annonce du président Vincent Caure « Nous en venons aux interventions des orateurs des groupes » (p. 39) : orateur désigné du groupe, qui parle au nom de celui-ci. Relu le 2026-12-22 : citations ci-dessous vérifiées mot pour mot. p. 44 : « Ce texte ouvre à juste titre la voie à un rétablissement de ces peines planchers, selon une méthode que je tiens à saluer : il fixe des seuils et laisse au juge la faculté d’y déroger par une décision motivée. » Quatre points « méritent d’être retravaillés » : application aux mineurs dès 16 ans, latitude laissée aux juges, moyens, cohérence. p. 45 : « Notre groupe n’est globalement pas favorable à cette proposition de loi – mais chacun votera en fonction des échanges qui suivront ». Soutien au principe, réserve sur le texte : codage +1 à la limite (voir rapport de l'agent orateurs du 2026-12-22). Lien groupe / parti : reg_modem_accueil."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "justice_peines_planchers",
+    "intitule": "Faut-il instaurer des peines minimales de prison pour certains délits, que le juge ne pourrait écarter que par une décision spécialement motivée ?",
+    "entite": "parti_modem",
+    "nom": "Mouvement démocrate (MoDem)",
+    "valeur": 1,
+    "origine": "declaration",
+    "date": "2026-11-18",
+    "proposition_anonymisee": "Approuver des seuils de peine auxquels le juge peut déroger par décision motivée, mais revoir le texte proposé (mineurs, marge du juge, moyens).",
+    "citation_courte": "laisse au juge la faculté d’y déroger par une décision motivée"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_pp_cion_epr_marion",
+   "organisme": "Assemblée nationale — commission des lois",
+   "titre": "Commission des lois de l'Assemblée nationale, 18 novembre 2026 — intervention de M. Christophe Marion, orateur du groupe Ensemble pour la République, sur la proposition de loi n° 3335 (compte rendu publié dans le rapport n° 3476)",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/rapports/cion_lois/l17b3476_rapport-fond.pdf",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-11-18",
+   "type": "declaration",
+   "note": "Contexte : commission des lois de l'Assemblée nationale, première réunion du mercredi 18 novembre 2026 (9 h), examen de la proposition de loi n° 3335 du groupe Droite républicaine (rapporteur : M. Patrick Hetzel) ; compte rendu publié dans le rapport n° 3476, « Compte rendu des débats », p. 37-56 (lien ci-dessus). Intervention prononcée après l'annonce du président Vincent Caure « Nous en venons aux interventions des orateurs des groupes » (p. 39) : orateur désigné du groupe, qui parle au nom de celui-ci. Relu le 2026-12-22 : citations ci-dessous vérifiées mot pour mot. p. 40-41 : « Cette expérience a révélé leur inutilité » (peines planchers 2007-2014) ; recommandation de « promouvoir une individualisation des peines plus effective et de réintroduire les très courtes peines, position que nous défendons également depuis plusieurs années au sein du groupe Ensemble pour la République » ; « Considérant que la rigidité ne fait pas l’autorité, nous ne la soutiendrons pas. » (« la » = la proposition de loi, phrase précédente). Lien groupe EPR / Renaissance : voir reg_renaissance_le_parti."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "justice_peines_planchers",
+    "intitule": "Faut-il instaurer des peines minimales de prison pour certains délits, que le juge ne pourrait écarter que par une décision spécialement motivée ?",
+    "entite": "parti_renaissance",
+    "nom": "Renaissance",
+    "valeur": -1,
+    "origine": "declaration",
+    "date": "2026-11-18",
+    "proposition_anonymisee": "S'opposer au rétablissement des peines minimales, jugées inefficaces, et privilégier des peines courtes réellement exécutées et individualisées.",
+    "citation_courte": "Considérant que la rigidité ne fait pas l’autorité, nous ne la soutiendrons pas."
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_pp_cion_gdr_faucillon",
+   "organisme": "Assemblée nationale — commission des lois",
+   "titre": "Commission des lois de l'Assemblée nationale, 18 novembre 2026 — intervention de Mme Elsa Faucillon, oratrice du groupe Gauche démocrate et républicaine, sur la proposition de loi n° 3335 (compte rendu publié dans le rapport n° 3476)",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/rapports/cion_lois/l17b3476_rapport-fond.pdf",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-11-18",
+   "type": "declaration",
+   "note": "Contexte : commission des lois de l'Assemblée nationale, première réunion du mercredi 18 novembre 2026 (9 h), examen de la proposition de loi n° 3335 du groupe Droite républicaine (rapporteur : M. Patrick Hetzel) ; compte rendu publié dans le rapport n° 3476, « Compte rendu des débats », p. 37-56 (lien ci-dessus). Intervention prononcée après l'annonce du président Vincent Caure « Nous en venons aux interventions des orateurs des groupes » (p. 39) : orateur désigné du groupe, qui parle au nom de celui-ci. Relu le 2026-12-22 : citations ci-dessous vérifiées mot pour mot. p. 45-46 : les peines planchers « heurtent le principe à valeur constitutionnelle d’individualisation des peines » ; « Nous nous opposons frontalement à cette proposition de loi » ; « Les peines planchers n’ont pas fait la preuve de leur efficacité ». Amendement de suppression CL9 de Mme Faucillon (p. 49 du rapport ; cosignature de Mme K/Bidi lue le 2026-12-17 sur https://www.assemblee-nationale.fr/dyn/17/amendements/3335/CION_LOIS/CL9.pdf). Rattachement de l'oratrice : sa fiche officielle (https://www.assemblee-nationale.fr/dyn/deputes/PA721896, lue le 2026-12-22) indique « Rattachement au titre du financement de la vie politique : Parti communiste français ». Lien groupe GDR / PCF : docs/REGISTRE_CANDIDATS.md (groupe pluripartite, 10 des 17 membres rattachés au PCF)."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "justice_peines_planchers",
+    "intitule": "Faut-il instaurer des peines minimales de prison pour certains délits, que le juge ne pourrait écarter que par une décision spécialement motivée ?",
+    "entite": "parti_pcf",
+    "nom": "Parti communiste français",
+    "valeur": -2,
+    "origine": "declaration",
+    "date": "2026-11-18",
+    "proposition_anonymisee": "S'opposer aux peines minimales, jugées contraires à l'individualisation des peines et sans effet prouvé sur la récidive.",
+    "citation_courte": "Nous nous opposons frontalement à cette proposition de loi"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_pp_cion_hor_albertini",
+   "organisme": "Assemblée nationale — commission des lois",
+   "titre": "Commission des lois de l'Assemblée nationale, 18 novembre 2026 — intervention de M. Xavier Albertini, orateur du groupe Horizons & indépendants, sur la proposition de loi n° 3335 (compte rendu publié dans le rapport n° 3476)",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/rapports/cion_lois/l17b3476_rapport-fond.pdf",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-11-18",
+   "type": "declaration",
+   "note": "Contexte : commission des lois de l'Assemblée nationale, première réunion du mercredi 18 novembre 2026 (9 h), examen de la proposition de loi n° 3335 du groupe Droite républicaine (rapporteur : M. Patrick Hetzel) ; compte rendu publié dans le rapport n° 3476, « Compte rendu des débats », p. 37-56 (lien ci-dessus). Intervention prononcée après l'annonce du président Vincent Caure « Nous en venons aux interventions des orateurs des groupes » (p. 39) : orateur désigné du groupe, qui parle au nom de celui-ci. Relu le 2026-12-22 : citations ci-dessous vérifiées mot pour mot. p. 45 : « Au sein de la commission des lois, nous avons défendu le rétablissement des peines minimales pour les violences commises en récidive, notamment à l’encontre des dépositaires de l’autorité publique. Nous partageons pleinement l’objectif du présent texte […]. Il importe toutefois de veiller à sa solidité juridique » ; « C’est dans un état d’esprit constructif que le groupe Horizons & indépendants abordera l’examen de cette proposition de loi. » Il cite « la philosophie défendue de longue date par Édouard Philippe et par nos groupes au Sénat et à l’Assemblée »."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "justice_peines_planchers",
+    "intitule": "Faut-il instaurer des peines minimales de prison pour certains délits, que le juge ne pourrait écarter que par une décision spécialement motivée ?",
+    "entite": "parti_horizons",
+    "nom": "Horizons",
+    "valeur": 1,
+    "origine": "declaration",
+    "date": "2026-11-18",
+    "proposition_anonymisee": "Rétablir des peines minimales pour certaines violences, en récidive ou contre les dépositaires de l'autorité publique, sur une base juridique solide.",
+    "citation_courte": "nous avons défendu le rétablissement des peines minimales pour les violences commises en récidive"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_pp_cion_lfi_martin",
+   "organisme": "Assemblée nationale — commission des lois",
+   "titre": "Commission des lois de l'Assemblée nationale, 18 novembre 2026 — interventions de Mme Élisa Martin, oratrice du groupe La France insoumise - NFP, sur la proposition de loi n° 3335 (compte rendu publié dans le rapport n° 3476)",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/rapports/cion_lois/l17b3476_rapport-fond.pdf",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-11-18",
+   "type": "declaration",
+   "note": "Contexte : commission des lois de l'Assemblée nationale, première réunion du mercredi 18 novembre 2026 (9 h), examen de la proposition de loi n° 3335 du groupe Droite républicaine (rapporteur : M. Patrick Hetzel) ; compte rendu publié dans le rapport n° 3476, « Compte rendu des débats », p. 37-56 (lien ci-dessus). Intervention prononcée après l'annonce du président Vincent Caure « Nous en venons aux interventions des orateurs des groupes » (p. 39) : orateur désigné du groupe, qui parle au nom de celui-ci. Relu le 2026-12-22 : citations ci-dessous vérifiées mot pour mot. p. 41 (discussion générale, comme oratrice du groupe) : « Vous faites de l’incarcération la règle et de l’individualisation des peines l’exception, alors qu’il s’agit d’un principe fondamental de notre droit. » p. 49 (comme autrice de l'amendement de suppression CL1, pos_pp_an_amdt_cl1_lfi) : « La surenchère pénale, on le sait, n’a pas d’effets. »"
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "justice_peines_planchers",
+    "intitule": "Faut-il instaurer des peines minimales de prison pour certains délits, que le juge ne pourrait écarter que par une décision spécialement motivée ?",
+    "entite": "parti_lfi",
+    "nom": "La France insoumise",
+    "valeur": -2,
+    "origine": "declaration",
+    "date": "2026-11-12",
+    "proposition_anonymisee": "Supprimer le dispositif de peines minimales proposé, au nom de l'individualisation des peines et de la réinsertion des condamnés.",
+    "citation_courte": "Vous faites de l’incarcération la règle et de l’individualisation des peines l’exception"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_pp_cion_rn_tomatis",
+   "organisme": "Assemblée nationale — commission des lois",
+   "titre": "Commission des lois de l'Assemblée nationale, 18 novembre 2026 — intervention de M. Gabriel Tomatis, orateur du groupe Rassemblement national, sur la proposition de loi n° 3335 (compte rendu publié dans le rapport n° 3476)",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/rapports/cion_lois/l17b3476_rapport-fond.pdf",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-11-18",
+   "type": "declaration",
+   "note": "Contexte : commission des lois de l'Assemblée nationale, première réunion du mercredi 18 novembre 2026 (9 h), examen de la proposition de loi n° 3335 du groupe Droite républicaine (rapporteur : M. Patrick Hetzel) ; compte rendu publié dans le rapport n° 3476, « Compte rendu des débats », p. 37-56 (lien ci-dessus). Intervention prononcée après l'annonce du président Vincent Caure « Nous en venons aux interventions des orateurs des groupes » (p. 39) : orateur désigné du groupe, qui parle au nom de celui-ci. Relu le 2026-12-22 : citations ci-dessous vérifiées mot pour mot. p. 39 : « nous soutenons cette proposition de loi qui vise à garantir qu’une première condamnation pour violences volontaires se traduise toujours par une peine minimale exécutée pour partie en détention ». Il rappelle la proposition de peines planchers de septembre 2024 (pos_pp_an_ppl262_peines_planchers)."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "justice_peines_planchers",
+    "intitule": "Faut-il instaurer des peines minimales de prison pour certains délits, que le juge ne pourrait écarter que par une décision spécialement motivée ?",
+    "entite": "parti_rn",
+    "nom": "Rassemblement national",
+    "valeur": 2,
+    "origine": "declaration",
+    "date": "2024-09-17",
+    "proposition_anonymisee": "Rétablir des peines minimales de prison pour les récidivistes, le trafic de drogue et les violences contre les forces de l'ordre, sauf décision spécialement motivée.",
+    "citation_courte": "tendant à l’instauration de peines planchers pour certains crimes et délits"
+   }
+  ]
+ },
+ {
+  "source": {
+   "id": "pos_pp_cion_udr_ricourt_vaginay",
+   "organisme": "Assemblée nationale — commission des lois",
+   "titre": "Commission des lois de l'Assemblée nationale, 18 novembre 2026 — intervention de Mme Sophie Ricourt Vaginay, oratrice du groupe Union des droites pour la République, sur la proposition de loi n° 3335 (compte rendu publié dans le rapport n° 3476)",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/rapports/cion_lois/l17b3476_rapport-fond.pdf",
+   "date_consultation": "2026-12-17",
+   "date_publication": "2026-11-18",
+   "type": "declaration",
+   "note": "Contexte : commission des lois de l'Assemblée nationale, première réunion du mercredi 18 novembre 2026 (9 h), examen de la proposition de loi n° 3335 du groupe Droite républicaine (rapporteur : M. Patrick Hetzel) ; compte rendu publié dans le rapport n° 3476, « Compte rendu des débats », p. 37-56 (lien ci-dessus). Intervention prononcée après l'annonce du président Vincent Caure « Nous en venons aux interventions des orateurs des groupes » (p. 39) : orateur désigné du groupe, qui parle au nom de celui-ci. Relu le 2026-12-22 : citations ci-dessous vérifiées mot pour mot. p. 47 : « Aussi la proposition de loi énonce-t-elle un principe simple : qui frappe sera puni et la peine sera exécutée. Le groupe UDR votera pour » ; rappel de la proposition de loi d’Éric Ciotti « qui tendait à instaurer une peine plancher dès la première infraction pour les auteurs de violences contre les porteurs d’uniforme », adoptée en commission en juin 2025 ; elle juge les seuils du texte trop bas."
+  },
+  "elements": [
+   {
+    "type": "position",
+    "question": "justice_peines_planchers",
+    "intitule": "Faut-il instaurer des peines minimales de prison pour certains délits, que le juge ne pourrait écarter que par une décision spécialement motivée ?",
+    "entite": "parti_udr",
+    "nom": "Union des droites pour la République",
+    "valeur": 2,
+    "origine": "declaration",
+    "date": "2026-11-18",
+    "proposition_anonymisee": "Instaurer des peines minimales de prison exécutées dès la première condamnation pour violences, avec des seuils plus élevés que ceux proposés.",
+    "citation_courte": "qui frappe sera puni et la peine sera exécutée"
+   }
+  ]
+ }
+]
