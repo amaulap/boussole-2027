@@ -120,11 +120,13 @@
       "statut": "verifie"
     },
     {
+      "via_parti": false,
       "candidat_id": "parti_lr",
       "valeur": null,
-      "via_parti": false,
-      "source_ids": [],
-      "statut": "non_positionne"
+      "source_ids": [
+        "l2droite_ps_20260915_retailleau_cee"
+      ],
+      "statut": "a_verifier"
     },
     {
       "candidat_id": "parti_ecologistes",
@@ -147,10 +149,16 @@
     },
     {
       "candidat_id": "parti_horizons",
-      "valeur": null,
+      "valeur": -1,
+      "origine": "programme",
       "via_parti": false,
-      "source_ids": [],
-      "statut": "non_positionne"
+      "proposition_anonymisee": "S'engager à ne pas augmenter les impôts pendant le quinquennat (moratoire sur tout nouvel impôt), ce qui exclut de relever la composante carbone.",
+      "citation_courte": "Ne créer aucun nouvel impôt pendant cinq ans.",
+      "source_ids": [
+        "pos_def3_philippe_comptes_publics"
+      ],
+      "date": "2026-11-18",
+      "statut": "verifie"
     },
     {
       "candidat_id": "parti_pcf",
@@ -188,6 +196,68 @@
         "l1pp_glucks_200_milliards"
       ],
       "statut": "non_positionne"
+    },
+    {
+      "valeur": 1,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "S'opposer à tout moratoire sur la taxe carbone et en restituer l'intégralité des recettes aux ménages, via des aides aux économies d'énergie et une sécurité sociale écologique.",
+      "source_ids": [
+        "l2pp_ge_suicide_20181204",
+        "l2pp_ge_matignon_20181203"
+      ],
+      "date": "2018-12-04",
+      "statut": "verifie",
+      "citation_courte": "Le refus de tout arrêt des efforts pour le climat",
+      "candidat_id": "parti_generation_ecologie"
+    },
+    {
+      "candidat_id": "parti_lutte_ouvriere",
+      "valeur": -1,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "Supprimer les taxes sur les carburants, jugées injustes, en faisant compenser la perte de recettes par les plus fortunés.",
+      "citation_courte": "Il faudrait les supprimer et forcer la grande bourgeoisie à compenser le manque à gagner",
+      "source_ids": [
+        "l1taxeb_arthaud_lo3010_editorial"
+      ],
+      "date": "2026-04-06",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_equinoxe",
+      "valeur": 2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Relever progressivement le prix du carbone sur les énergies fossiles jusqu'à au moins 100 € par tonne de CO₂ en 2030, en reversant 80 % des recettes aux ménages.",
+      "citation_courte": "en visant a minima 100€/tCO2e à horizon 2030",
+      "source_ids": [
+        "reg_prog_mikolajczak_2027"
+      ],
+      "date": "2026-12-18",
+      "statut": "verifie"
+    },
+    {
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "pos_enr_lisnard_renouveau_civique"
+      ],
+      "statut": "a_verifier",
+      "candidat_id": "parti_nouvelle_energie"
+    },
+    {
+      "candidat_id": "parti_reconquete",
+      "valeur": -1,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Baisser de 40 centimes les taxes sur les carburants.",
+      "citation_courte": "40 centimes de baisse de taxes sur les carburants",
+      "source_ids": [
+        "reg_prog_zemmour_2027"
+      ],
+      "date": "2026-12-22",
+      "statut": "verifie"
     },
     {
       "candidat_id": "candidat_marine_le_pen",
@@ -236,21 +306,25 @@
     },
     {
       "candidat_id": "candidat_edouard_philippe",
-      "valeur": null,
+      "valeur": -1,
+      "origine": "programme",
       "via_parti": false,
+      "proposition_anonymisee": "S'engager à ne pas augmenter les impôts pendant le quinquennat (moratoire sur tout nouvel impôt), ce qui exclut de relever la composante carbone.",
+      "citation_courte": "Ne créer aucun nouvel impôt pendant cinq ans.",
       "source_ids": [
-        "reg_prog_philippe_2027"
+        "pos_def3_philippe_comptes_publics"
       ],
-      "statut": "non_positionne"
+      "date": "2026-11-18",
+      "statut": "verifie"
     },
     {
+      "via_parti": false,
       "candidat_id": "candidat_bruno_retailleau",
       "valeur": null,
-      "via_parti": false,
       "source_ids": [
-        "reg_prog_retailleau_2027"
+        "l2droite_ps_20260915_retailleau_cee"
       ],
-      "statut": "non_positionne"
+      "statut": "a_verifier"
     },
     {
       "candidat_id": "candidat_fabien_roussel",
@@ -280,7 +354,7 @@
     },
     {
       "candidat_id": "candidat_anasse_kazib",
-      "valeur": -2,
+      "valeur": -1,
       "origine": "declaration",
       "via_parti": false,
       "proposition_anonymisee": "Rejeter les taxes carbone, présentées comme un moyen de faire payer la transition aux travailleurs.",
@@ -293,12 +367,16 @@
     },
     {
       "candidat_id": "candidat_delphine_batho",
-      "valeur": null,
-      "via_parti": false,
+      "valeur": 1,
+      "origine": "declaration",
+      "via_parti": true,
+      "proposition_anonymisee": "S'opposer à tout moratoire sur la taxe carbone et en restituer l'intégralité des recettes aux ménages, via des aides aux économies d'énergie et une sécurité sociale écologique.",
       "source_ids": [
-        "reg_prog_batho_2027"
+        "l2pp_ge_suicide_20181204",
+        "l2pp_ge_matignon_20181203"
       ],
-      "statut": "non_positionne"
+      "date": "2018-12-04",
+      "statut": "verifie"
     },
     {
       "candidat_id": "candidat_antoine_mikolajczak",
@@ -355,13 +433,17 @@
       "statut": "a_verifier"
     },
     {
-      "candidat_id": "candidat_david_lisnard",
-      "valeur": null,
       "via_parti": false,
+      "candidat_id": "candidat_david_lisnard",
+      "valeur": -1,
+      "origine": "declaration",
+      "proposition_anonymisee": "Baisser les surtaxes sur les carburants, en finançant cette baisse par des économies sur la dépense publique.",
+      "citation_courte": "baisse « flash » des surtaxes sur le carburant",
       "source_ids": [
-        "pos_enr_lisnard_renouveau_civique"
+        "l2droite_lisnard_faq_carburant"
       ],
-      "statut": "a_verifier"
+      "date": "2026-04-06",
+      "statut": "verifie"
     },
     {
       "candidat_id": "candidat_nicolas_dupont_aignan",

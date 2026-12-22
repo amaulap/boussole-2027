@@ -138,8 +138,10 @@
       "candidat_id": "parti_modem",
       "valeur": null,
       "via_parti": false,
-      "source_ids": [],
-      "statut": "non_positionne"
+      "source_ids": [
+        "l2centre_cion_lois_20251210_vsa"
+      ],
+      "statut": "a_verifier"
     },
     {
       "candidat_id": "parti_horizons",
@@ -156,10 +158,17 @@
     },
     {
       "candidat_id": "parti_pcf",
-      "valeur": null,
+      "valeur": -1,
+      "origine": "declaration",
       "via_parti": false,
-      "source_ids": [],
-      "statut": "non_positionne"
+      "proposition_anonymisee": "S'opposer à la reconduction et à la pérennisation de l'expérimentation d'analyse algorithmique des images de vidéoprotection, dispositif jugé sans preuve de proportionnalité ni d'efficacité.",
+      "citation_courte": "conteste également l’idée de pérenniser un dispositif",
+      "source_ids": [
+        "l2gauche_radicale_an_cion_lois_20251210_jop2030",
+        "l2gauche_radicale_an_amdt_cl513_faucillon"
+      ],
+      "date": "2025-12-10",
+      "statut": "verifie"
     },
     {
       "candidat_id": "parti_udr",
@@ -178,6 +187,43 @@
         "pos_canna_placepublique_acte1"
       ],
       "statut": "non_positionne"
+    },
+    {
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne",
+      "candidat_id": "parti_generation_ecologie"
+    },
+    {
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne",
+      "candidat_id": "parti_lutte_ouvriere"
+    },
+    {
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne",
+      "candidat_id": "parti_equinoxe"
+    },
+    {
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "pos_altinc_lisnard_securite"
+      ],
+      "statut": "a_verifier",
+      "candidat_id": "parti_nouvelle_energie"
+    },
+    {
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne",
+      "candidat_id": "parti_reconquete"
     },
     {
       "candidat_id": "candidat_marine_le_pen",
@@ -255,10 +301,16 @@
     },
     {
       "candidat_id": "candidat_fabien_roussel",
-      "valeur": null,
-      "via_parti": false,
-      "source_ids": [],
-      "statut": "non_positionne"
+      "valeur": -1,
+      "origine": "declaration",
+      "via_parti": true,
+      "proposition_anonymisee": "S'opposer à la reconduction et à la pérennisation de l'expérimentation d'analyse algorithmique des images de vidéoprotection, dispositif jugé sans preuve de proportionnalité ni d'efficacité.",
+      "source_ids": [
+        "l2gauche_radicale_an_cion_lois_20251210_jop2030",
+        "l2gauche_radicale_an_amdt_cl513_faucillon"
+      ],
+      "date": "2025-12-10",
+      "statut": "verifie"
     },
     {
       "candidat_id": "candidat_nathalie_arthaud",
@@ -327,10 +379,16 @@
     },
     {
       "candidat_id": "candidat_nicolas_dupont_aignan",
-      "valeur": null,
+      "valeur": -2,
+      "origine": "declaration",
       "via_parti": false,
-      "source_ids": [],
-      "statut": "non_positionne"
+      "proposition_anonymisee": "Supprimer l'autorisation expérimentale d'analyse algorithmique des images de vidéosurveillance, jugée porteuse d'une surveillance généralisée de la population.",
+      "source_ids": [
+        "l2droite_nationale_an_amdt692_dupont_aignan_2023"
+      ],
+      "date": "2023-03-16",
+      "statut": "verifie",
+      "citation_courte": "ne peut aboutir qu’à l’autoritarisme"
     },
     {
       "candidat_id": "candidat_florian_philippot",

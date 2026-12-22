@@ -195,7 +195,7 @@
     },
     {
       "candidat_id": "parti_ecologistes",
-      "valeur": 2,
+      "valeur": 1,
       "origine": "programme",
       "via_parti": false,
       "proposition_anonymisee": "Amplifier les filières de production renouvelable, dont les parcs éoliens terrestres et en mer, par un soutien fiscal et réglementaire.",
@@ -304,6 +304,51 @@
       "date": "2025-06-23",
       "statut": "verifie",
       "citation_courte": "richesses naturelles du territoire : soleil, vent, rivière, chaleur du sous-sol"
+    },
+    {
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne",
+      "candidat_id": "parti_generation_ecologie"
+    },
+    {
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne",
+      "candidat_id": "parti_lutte_ouvriere"
+    },
+    {
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "pos_fdp_equinoxe_contre_budget_2027"
+      ],
+      "statut": "a_verifier",
+      "candidat_id": "parti_equinoxe"
+    },
+    {
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "pos_enr_lisnard_renouveau_civique"
+      ],
+      "statut": "a_verifier",
+      "candidat_id": "parti_nouvelle_energie"
+    },
+    {
+      "valeur": -2,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "Supprimer tous les financements publics, français et européens, de l'éolien terrestre et en mer.",
+      "source_ids": [
+        "l2pp_reconquete_europeennes_2024_energie"
+      ],
+      "date": "2024-05-14",
+      "statut": "verifie",
+      "citation_courte": "Supprimer tous les financements français et européens de l’éolien",
+      "candidat_id": "parti_reconquete"
     },
     {
       "candidat_id": "candidat_marine_le_pen",
@@ -418,12 +463,16 @@
     },
     {
       "candidat_id": "candidat_antoine_mikolajczak",
-      "valeur": null,
+      "valeur": 1,
+      "origine": "programme",
       "via_parti": false,
+      "proposition_anonymisee": "Soutenir la filière éolienne et le raccordement de nouveaux parcs par un complément de rémunération et des crédits publics.",
+      "citation_courte": "nous soutenons le solaire et l’éolien",
       "source_ids": [
-        "reg_prog_mikolajczak_2027"
+        "l2autres_candidats_equinoxe_contre_budget_pdf"
       ],
-      "statut": "non_positionne"
+      "date": "2026-11-22",
+      "statut": "verifie"
     },
     {
       "candidat_id": "candidat_clara_egger",
@@ -462,13 +511,14 @@
       "statut": "a_verifier"
     },
     {
+      "via_parti": false,
       "candidat_id": "candidat_david_lisnard",
       "valeur": null,
-      "via_parti": false,
       "source_ids": [
-        "reg_prog_lisnard_2027"
+        "pos_enr_lisnard_renouveau_civique",
+        "l2droite_lisnard_faq_ecologie"
       ],
-      "statut": "non_positionne"
+      "statut": "a_verifier"
     },
     {
       "candidat_id": "candidat_nicolas_dupont_aignan",
@@ -499,12 +549,16 @@
     },
     {
       "candidat_id": "candidat_eric_zemmour",
-      "valeur": null,
+      "valeur": -1,
+      "origine": "declaration",
       "via_parti": false,
+      "proposition_anonymisee": "Supprimer tous les financements publics, français et européens, de l'éolien terrestre et en mer.",
       "source_ids": [
-        "reg_prog_zemmour_2027"
+        "pos_th35_reconquete_europeennes_2024"
       ],
-      "statut": "non_positionne"
+      "date": "2024-05-14",
+      "statut": "verifie",
+      "citation_courte": "Supprimer tous les financements français et européens de l’éolien (offshore et terrestre)."
     }
   ],
   "date_maj": "2026-12-22"

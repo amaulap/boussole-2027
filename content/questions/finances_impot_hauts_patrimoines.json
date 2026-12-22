@@ -71,13 +71,16 @@
   "positions": [
     {
       "candidat_id": "parti_rn",
-      "valeur": null,
+      "valeur": -2,
+      "origine": "declaration",
       "via_parti": false,
+      "proposition_anonymisee": "Refuser l'instauration d'un impôt plancher sur les très grands patrimoines, quelle qu'en soit la version (initiale ou allégée).",
       "source_ids": [
-        "pos_ihp_presse_franceinfo_rn_zucman_2025"
+        "l2droite_nationale_brut_lepen_zucman_20251028"
       ],
-      "statut": "a_verifier",
-      "origine": "declaration"
+      "date": "2025-10-28",
+      "statut": "verifie",
+      "citation_courte": "la taxe Zucman, c'est non. Ni \"light\", ni \"hard\", ni rien du tout."
     },
     {
       "candidat_id": "parti_rn",
@@ -172,11 +175,18 @@
       "statut": "verifie"
     },
     {
-      "candidat_id": "parti_lr",
-      "valeur": null,
       "via_parti": false,
-      "source_ids": [],
-      "statut": "non_positionne"
+      "candidat_id": "parti_lr",
+      "valeur": -1,
+      "origine": "declaration",
+      "proposition_anonymisee": "S'engager à redresser les comptes sans augmenter les impôts, ce qui exclut un nouvel impôt sur les grands patrimoines.",
+      "citation_courte": "l’impôt n’est pas la solution, c’est le problème",
+      "source_ids": [
+        "pos_fdp_lr_retailleau_interview_aout_2026",
+        "pos_effp_lr_retailleau_2025"
+      ],
+      "date": "2026-08-26",
+      "statut": "verifie"
     },
     {
       "candidat_id": "parti_lr",
@@ -269,34 +279,31 @@
     },
     {
       "candidat_id": "parti_pcf",
-      "valeur": null,
-      "via_parti": false,
-      "source_ids": [
-        "pos_ihp_pcf_communistes_patronat_2025",
-        "pos_ihp_pcf_cn_resolution_communes_2025"
-      ],
-      "statut": "a_verifier",
-      "origine": "declaration"
-    },
-    {
-      "candidat_id": "parti_pcf",
       "valeur": 2,
-      "origine": "vote",
+      "origine": "declaration",
       "via_parti": false,
-      "proposition_anonymisee": "A voté pour un impôt plancher de 2 % sur les patrimoines de plus de 100 millions d'euros (budget 2027).",
+      "proposition_anonymisee": "Instaurer un impôt plancher garantissant que les patrimoines de plus de 100 millions d'euros paient chaque année au moins 2 % de leur valeur en impôts.",
+      "citation_courte": "Cette taxe c'est une bonne proposition que nous soutenons",
       "source_ids": [
-        "fin_an_scrutin_8859_plf2027",
-        "fin_an_amendement_i2566_plf2027"
+        "l2gauche_radicale_franceinfo_roussel_zucman",
+        "pos_ihp_pcf_communistes_patronat_2025"
       ],
-      "date": "2026-10-16",
-      "statut": "a_verifier"
+      "date": "2025-09-21",
+      "statut": "verifie"
     },
     {
-      "candidat_id": "parti_udr",
-      "valeur": null,
       "via_parti": false,
-      "source_ids": [],
-      "statut": "non_positionne"
+      "candidat_id": "parti_udr",
+      "valeur": -1,
+      "origine": "declaration",
+      "proposition_anonymisee": "Supprimer l'impôt sur la fortune immobilière existant.",
+      "citation_courte": "Supprimer totalement l’Impôt sur la Fortune Immobilière (IFI).",
+      "source_ids": [
+        "l2droite_udr_livret_revolution_fiscale",
+        "l2droite_udr_page_gattaz"
+      ],
+      "date": "2025-04-08",
+      "statut": "verifie"
     },
     {
       "candidat_id": "parti_udr",
@@ -313,25 +320,86 @@
     },
     {
       "candidat_id": "parti_place_publique",
+      "valeur": 1,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Prélever une contribution exceptionnelle, sur une seule année, sur les patrimoines de plus de 100 millions d'euros (50 milliards d'euros attendus).",
+      "citation_courte": "contribution exceptionnelle pour l’investissement climatique sur les plus hauts patrimoines",
+      "source_ids": [
+        "pos_ihp_glucksmann_livret_revolution_ecologique",
+        "l1pp_glucks_200_milliards",
+        "l1pp_pp_trombinoscope"
+      ],
+      "date": "2026-11-09",
+      "statut": "verifie"
+    },
+    {
+      "valeur": 1,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "Taxer les très grandes fortunes pour dégager des ressources publiques, plutôt que d'agir uniquement sur les dépenses.",
+      "source_ids": [
+        "l2pp_ge_budget_cecite_20250716"
+      ],
+      "date": "2025-07-16",
+      "statut": "verifie",
+      "citation_courte": "Refus de taxer les grandes fortunes",
+      "candidat_id": "parti_generation_ecologie"
+    },
+    {
       "valeur": null,
       "via_parti": false,
       "source_ids": [
-        "pos_canna_placepublique_acte1",
-        "l1pp_glucks_200_milliards",
-        "l1pp_glucks_cahier_noel"
+        "l2pp_lo_zucman_20251103"
       ],
-      "statut": "a_verifier"
+      "statut": "a_verifier",
+      "candidat_id": "parti_lutte_ouvriere"
+    },
+    {
+      "candidat_id": "parti_equinoxe",
+      "valeur": 1,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Rétablir un impôt sur la fortune hors biens professionnels et ajouter une contribution de 0,3 % sur le patrimoine professionnel des très grandes fortunes.",
+      "citation_courte": "Une contribution de 0,3% s’applique en plus au patrimoine professionnel des très grandes fortunes",
+      "source_ids": [
+        "pos_fdp_equinoxe_contre_budget_2027"
+      ],
+      "date": "2026-11-22",
+      "statut": "verifie"
+    },
+    {
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne",
+      "candidat_id": "parti_nouvelle_energie"
+    },
+    {
+      "candidat_id": "parti_reconquete",
+      "valeur": -1,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Supprimer l'impôt sur la fortune existant ainsi que les droits de succession.",
+      "citation_courte": "la fin des droits de succession et de l’impôt sur la fortune",
+      "source_ids": [
+        "reg_prog_zemmour_2027"
+      ],
+      "date": "2026-12-22",
+      "statut": "verifie"
     },
     {
       "candidat_id": "candidat_marine_le_pen",
-      "valeur": null,
+      "valeur": -2,
+      "origine": "declaration",
       "via_parti": false,
+      "proposition_anonymisee": "Refuser l'instauration d'un impôt plancher sur les très grands patrimoines, quelle qu'en soit la version (initiale ou allégée).",
       "source_ids": [
-        "reg_prog_lepen_2027_budget",
-        "pos_ihp_presse_franceinfo_rn_zucman_2025"
+        "l2droite_nationale_brut_lepen_zucman_20251028"
       ],
-      "statut": "a_verifier",
-      "origine": "programme"
+      "date": "2025-10-28",
+      "statut": "verifie",
+      "citation_courte": "la taxe Zucman, c'est non. Ni \"light\", ni \"hard\", ni rien du tout."
     },
     {
       "candidat_id": "candidat_jean_luc_melenchon",
@@ -349,16 +417,18 @@
     },
     {
       "candidat_id": "candidat_raphael_glucksmann",
-      "valeur": null,
-      "via_parti": false,
+      "valeur": 1,
       "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Prélever une contribution exceptionnelle, sur une seule année, sur les patrimoines de plus de 100 millions d'euros (50 milliards d'euros attendus).",
+      "citation_courte": "contribution exceptionnelle pour l’investissement climatique sur les plus hauts patrimoines",
       "source_ids": [
         "pos_ihp_glucksmann_livret_revolution_ecologique",
         "l1pp_glucks_200_milliards",
-        "l1pp_glucks_cahier_noel",
-        "pos_canna_placepublique_acte1"
+        "l1pp_glucks_cahier_noel"
       ],
-      "statut": "a_verifier"
+      "date": "2026-11-09",
+      "statut": "verifie"
     },
     {
       "candidat_id": "candidat_gabriel_attal",
@@ -387,18 +457,31 @@
       "statut": "verifie"
     },
     {
-      "candidat_id": "candidat_bruno_retailleau",
-      "valeur": null,
       "via_parti": false,
-      "source_ids": [],
-      "statut": "non_positionne"
+      "candidat_id": "candidat_bruno_retailleau",
+      "valeur": -1,
+      "origine": "declaration",
+      "proposition_anonymisee": "S'engager à redresser les comptes sans augmenter les impôts, ce qui exclut un nouvel impôt sur les grands patrimoines.",
+      "citation_courte": "l’impôt n’est pas la solution, c’est le problème",
+      "source_ids": [
+        "pos_fdp_lr_retailleau_interview_aout_2026",
+        "pos_effp_lr_retailleau_2025"
+      ],
+      "date": "2026-08-26",
+      "statut": "verifie"
     },
     {
       "candidat_id": "candidat_fabien_roussel",
-      "valeur": null,
+      "valeur": 2,
+      "origine": "declaration",
       "via_parti": false,
-      "source_ids": [],
-      "statut": "non_positionne"
+      "proposition_anonymisee": "Instaurer un impôt plancher garantissant que les patrimoines de plus de 100 millions d'euros paient chaque année au moins 2 % de leur valeur en impôts.",
+      "citation_courte": "Cette taxe c'est une bonne proposition que nous soutenons",
+      "source_ids": [
+        "l2gauche_radicale_franceinfo_roussel_zucman"
+      ],
+      "date": "2025-09-21",
+      "statut": "verifie"
     },
     {
       "candidat_id": "candidat_nathalie_arthaud",
@@ -409,10 +492,16 @@
     },
     {
       "candidat_id": "candidat_anasse_kazib",
-      "valeur": null,
+      "valeur": 1,
+      "origine": "declaration",
       "via_parti": false,
-      "source_ids": [],
-      "statut": "non_positionne"
+      "proposition_anonymisee": "Rétablir l'impôt sur les grandes fortunes.",
+      "citation_courte": "Rétablissement de l’impôt sur les grandes fortunes.",
+      "source_ids": [
+        "l1taxeb_kazib_programme_2022"
+      ],
+      "date": "2021-11-18",
+      "statut": "verifie"
     },
     {
       "candidat_id": "candidat_delphine_batho",
@@ -463,13 +552,17 @@
     },
     {
       "candidat_id": "candidat_natacha_polony",
-      "valeur": null,
+      "valeur": 1,
+      "origine": "declaration",
       "via_parti": false,
+      "proposition_anonymisee": "Réformer la fiscalité des très hauts patrimoines et des grands héritages pour dégager environ 5 milliards d'euros de recettes, en préservant les actifs productifs.",
+      "citation_courte": "réformer la fiscalité des très hauts patrimoines et des héritages de plusieurs millions d’euros",
       "source_ids": [
+        "l2autres_candidats_polony_meeting_depense_fiscale",
         "pos_pp_polony_mesures"
       ],
-      "statut": "a_verifier",
-      "origine": "programme"
+      "date": "2026-12-12",
+      "statut": "verifie"
     },
     {
       "candidat_id": "candidat_dominique_de_villepin",
@@ -486,11 +579,17 @@
       "statut": "verifie"
     },
     {
-      "candidat_id": "candidat_david_lisnard",
-      "valeur": null,
       "via_parti": false,
-      "source_ids": [],
-      "statut": "non_positionne"
+      "candidat_id": "candidat_david_lisnard",
+      "valeur": -1,
+      "origine": "declaration",
+      "proposition_anonymisee": "Écarter toute hausse d'impôt, ce qui exclut un nouvel impôt sur les grands patrimoines.",
+      "citation_courte": "augmenter l’impôt n’est pas possible en France",
+      "source_ids": [
+        "l2droite_lisnard_faq_baisser_impots"
+      ],
+      "date": "2026-08-29",
+      "statut": "verifie"
     },
     {
       "candidat_id": "candidat_nicolas_dupont_aignan",
@@ -503,8 +602,10 @@
       "candidat_id": "candidat_florian_philippot",
       "valeur": null,
       "via_parti": false,
-      "source_ids": [],
-      "statut": "non_positionne"
+      "source_ids": [
+        "pos_fdp_philippot_projet_pdf"
+      ],
+      "statut": "a_verifier"
     },
     {
       "candidat_id": "candidat_eric_zemmour",

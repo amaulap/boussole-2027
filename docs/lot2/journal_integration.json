@@ -1,0 +1,1410 @@
+{
+  "registre": [
+    {
+      "ajout_parti": "parti_generation_ecologie",
+      "nom": "Génération Écologie"
+    },
+    {
+      "ajout_parti": "parti_lutte_ouvriere",
+      "nom": "Lutte ouvrière"
+    },
+    {
+      "ajout_parti": "parti_equinoxe",
+      "nom": "Équinoxe"
+    },
+    {
+      "ajout_parti": "parti_nouvelle_energie",
+      "nom": "Nouvelle Énergie"
+    },
+    {
+      "ajout_parti": "parti_reconquete",
+      "nom": "Reconquête"
+    },
+    {
+      "parti_id": "candidat_delphine_batho",
+      "parti": "parti_generation_ecologie",
+      "lien": "dirigeante du parti et candidate investie",
+      "sources": [
+        "l2pp_ge_equipe",
+        "l2pp_ge_investiture_batho"
+      ]
+    },
+    {
+      "parti_id": "candidat_nathalie_arthaud",
+      "parti": "parti_lutte_ouvriere",
+      "lien": "porte-parole nationale du parti et candidate",
+      "sources": [
+        "l2pp_lo_fonctionnement",
+        "l2pp_lo_candidature_3030",
+        "l2pp_lo_interview_porteparole"
+      ]
+    },
+    {
+      "parti_id": "candidat_antoine_mikolajczak",
+      "parti": "parti_equinoxe",
+      "lien": "candidat investi par les adhérents (n’est pas le dirigeant)",
+      "sources": [
+        "l2pp_equinoxe_candidat"
+      ]
+    },
+    {
+      "parti_id": "candidat_david_lisnard",
+      "parti": "parti_nouvelle_energie",
+      "lien": "président du parti",
+      "sources": [
+        "l2pp_ne_lisnard_president"
+      ]
+    },
+    {
+      "parti_id": "candidat_eric_zemmour",
+      "parti": "parti_reconquete",
+      "lien": "président et fondateur du parti (mention de 2024)",
+      "sources": [
+        "l2pp_reconquete_dossier_presse_2024",
+        "l2pp_reconquete_site_zemmour"
+      ]
+    }
+  ],
+  "positions": [
+    {
+      "groupe": "gauche_radicale",
+      "question": "energie_nouveaux_reacteurs",
+      "entite": "parti_pcf",
+      "verdict": "confirme",
+      "avant": "non_positionne None",
+      "apres": "verifie 2",
+      "correction": null
+    },
+    {
+      "groupe": "gauche_radicale",
+      "question": "finances_impot_hauts_patrimoines",
+      "entite": "parti_pcf",
+      "verdict": "confirme",
+      "avant": "a_verifier None",
+      "apres": "verifie 2",
+      "correction": null
+    },
+    {
+      "groupe": "gauche_radicale",
+      "question": "finances_impot_hauts_patrimoines",
+      "entite": "candidat_fabien_roussel",
+      "verdict": "confirme",
+      "avant": "non_positionne None",
+      "apres": "verifie 2",
+      "correction": null
+    },
+    {
+      "groupe": "gauche_radicale",
+      "question": "justice_videosurveillance_algo",
+      "entite": "parti_pcf",
+      "verdict": "a_corriger",
+      "avant": "non_positionne None",
+      "apres": "verifie -1",
+      "correction": "-2 → -1, proposition reformulée (verdict)"
+    },
+    {
+      "groupe": "gauche_socialiste_eco",
+      "question": "finances_deficit_3pct",
+      "entite": "parti_ps",
+      "verdict": "confirme",
+      "avant": "a_verifier None",
+      "apres": "verifie 1",
+      "correction": null
+    },
+    {
+      "groupe": "gauche_socialiste_eco",
+      "question": "finances_depense_publique",
+      "entite": "parti_ps",
+      "verdict": "a_corriger",
+      "avant": "a_verifier None",
+      "apres": "a_verifier None",
+      "correction": "verifie -1 → a_verifier (déduction arithmétique, verdict)"
+    },
+    {
+      "groupe": "gauche_socialiste_eco",
+      "question": "energie_nouveaux_reacteurs",
+      "entite": "parti_ps",
+      "verdict": "confirme",
+      "avant": "a_verifier None",
+      "apres": "verifie 1",
+      "correction": null
+    },
+    {
+      "groupe": "gauche_socialiste_eco",
+      "question": "justice_places_prison",
+      "entite": "parti_ps",
+      "verdict": "confirme",
+      "avant": "a_verifier None",
+      "apres": "verifie 1",
+      "correction": null
+    },
+    {
+      "groupe": "gauche_socialiste_eco",
+      "question": "justice_places_prison",
+      "entite": "parti_ecologistes",
+      "verdict": "confirme",
+      "avant": "a_verifier None",
+      "apres": "verifie -2",
+      "correction": null
+    },
+    {
+      "groupe": "gauche_socialiste_eco",
+      "question": "justice_mineurs",
+      "entite": "parti_ecologistes",
+      "verdict": "confirme",
+      "avant": "non_positionne None",
+      "apres": "verifie -1",
+      "correction": null
+    },
+    {
+      "groupe": "gauche_socialiste_eco",
+      "question": "finances_deficit_3pct",
+      "entite": "parti_ecologistes",
+      "verdict": "a_corriger",
+      "avant": "a_verifier None",
+      "apres": "a_verifier None",
+      "correction": "verifie -1 → a_verifier (inférence, verdict)"
+    },
+    {
+      "groupe": "gauche_socialiste_eco",
+      "question": "finances_impot_hauts_patrimoines",
+      "entite": "candidat_raphael_glucksmann",
+      "verdict": "confirme",
+      "avant": "a_verifier None",
+      "apres": "verifie 1",
+      "correction": null
+    },
+    {
+      "groupe": "gauche_socialiste_eco",
+      "question": "finances_impot_hauts_patrimoines",
+      "entite": "parti_place_publique",
+      "verdict": "confirme",
+      "avant": "a_verifier None",
+      "apres": "verifie 1",
+      "correction": null
+    },
+    {
+      "groupe": "centre",
+      "question": "energie_taxe_carbone",
+      "entite": "candidat_edouard_philippe",
+      "verdict": "confirme",
+      "avant": "non_positionne None",
+      "apres": "verifie -1",
+      "correction": null
+    },
+    {
+      "groupe": "centre",
+      "question": "energie_taxe_carbone",
+      "entite": "parti_horizons",
+      "verdict": "confirme",
+      "avant": "non_positionne None",
+      "apres": "verifie -1",
+      "correction": null
+    },
+    {
+      "groupe": "centre",
+      "question": "justice_videosurveillance_algo",
+      "entite": "parti_modem",
+      "verdict": "confirme",
+      "avant": "non_positionne None",
+      "apres": "a_verifier None",
+      "correction": null
+    },
+    {
+      "groupe": "droite",
+      "question": "energie_taxe_carbone",
+      "entite": "candidat_david_lisnard",
+      "verdict": "confirme",
+      "avant": "a_verifier None",
+      "apres": "verifie -1",
+      "correction": null
+    },
+    {
+      "groupe": "droite",
+      "question": "finances_impot_hauts_patrimoines",
+      "entite": "candidat_david_lisnard",
+      "verdict": "confirme",
+      "avant": "non_positionne None",
+      "apres": "verifie -1",
+      "correction": null
+    },
+    {
+      "groupe": "droite",
+      "question": "finances_deficit_3pct",
+      "entite": "candidat_david_lisnard",
+      "verdict": "confirme",
+      "avant": "non_positionne None",
+      "apres": "verifie 1",
+      "correction": null
+    },
+    {
+      "groupe": "droite",
+      "question": "energie_eolien_terrestre",
+      "entite": "candidat_david_lisnard",
+      "verdict": "confirme",
+      "avant": "non_positionne None",
+      "apres": "a_verifier None",
+      "correction": null
+    },
+    {
+      "groupe": "droite",
+      "question": "finances_impot_hauts_patrimoines",
+      "entite": "candidat_bruno_retailleau",
+      "verdict": "confirme",
+      "avant": "non_positionne None",
+      "apres": "verifie -1",
+      "correction": null
+    },
+    {
+      "groupe": "droite",
+      "question": "energie_taxe_carbone",
+      "entite": "candidat_bruno_retailleau",
+      "verdict": "confirme",
+      "avant": "non_positionne None",
+      "apres": "a_verifier None",
+      "correction": null
+    },
+    {
+      "groupe": "droite",
+      "question": "finances_impot_hauts_patrimoines",
+      "entite": "parti_lr",
+      "verdict": "confirme",
+      "avant": "non_positionne None",
+      "apres": "verifie -1",
+      "correction": null
+    },
+    {
+      "groupe": "droite",
+      "question": "energie_taxe_carbone",
+      "entite": "parti_lr",
+      "verdict": "confirme",
+      "avant": "non_positionne None",
+      "apres": "a_verifier None",
+      "correction": null
+    },
+    {
+      "groupe": "droite",
+      "question": "finances_depense_publique",
+      "entite": "parti_udr",
+      "verdict": "confirme",
+      "avant": "a_verifier None",
+      "apres": "verifie 2",
+      "correction": null
+    },
+    {
+      "groupe": "droite",
+      "question": "finances_deficit_3pct",
+      "entite": "parti_udr",
+      "verdict": "confirme",
+      "avant": "non_positionne None",
+      "apres": "verifie 1",
+      "correction": "proposition reformulée selon le vérificateur"
+    },
+    {
+      "groupe": "droite",
+      "question": "finances_impot_hauts_patrimoines",
+      "entite": "parti_udr",
+      "verdict": "confirme",
+      "avant": "non_positionne None",
+      "apres": "verifie -1",
+      "correction": null
+    },
+    {
+      "groupe": "droite",
+      "question": "justice_videosurveillance_algo",
+      "entite": "parti_udr",
+      "verdict": "a_corriger",
+      "avant": "a_verifier None",
+      "apres": "a_verifier None",
+      "correction": "verifie +1 → a_verifier (prolongation d'expérimentation, verdict)"
+    },
+    {
+      "groupe": "droite_nationale",
+      "question": "finances_deficit_3pct",
+      "entite": "candidat_marine_le_pen",
+      "verdict": "confirme",
+      "avant": "a_verifier None",
+      "apres": "verifie 2",
+      "correction": "proposition limitée à la partie citée (2,5 %/2032 = texte du journaliste)"
+    },
+    {
+      "groupe": "droite_nationale",
+      "question": "finances_deficit_3pct",
+      "entite": "parti_rn",
+      "verdict": "a_corriger",
+      "avant": "a_verifier None",
+      "apres": "a_verifier None",
+      "correction": "verifie +2 → a_verifier (engagement personnel de la candidate, verdict)"
+    },
+    {
+      "groupe": "droite_nationale",
+      "question": "finances_impot_hauts_patrimoines",
+      "entite": "candidat_marine_le_pen",
+      "verdict": "confirme",
+      "avant": "a_verifier None",
+      "apres": "verifie -2",
+      "correction": null
+    },
+    {
+      "groupe": "droite_nationale",
+      "question": "finances_impot_hauts_patrimoines",
+      "entite": "parti_rn",
+      "verdict": "a_corriger",
+      "avant": "a_verifier None",
+      "apres": "verifie -2",
+      "correction": "-2 maintenu, contexte (présidente du groupe RN, presse, 28/10/2025) ajouté à la note de la source (verdict)"
+    },
+    {
+      "groupe": "droite_nationale",
+      "question": "justice_alternatives_incarceration",
+      "entite": "parti_rn",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "verifie -1",
+      "correction": null
+    },
+    {
+      "groupe": "droite_nationale",
+      "question": "justice_alternatives_incarceration",
+      "entite": "candidat_marine_le_pen",
+      "verdict": "confirme",
+      "avant": "a_verifier None",
+      "apres": "non_positionne None",
+      "correction": null
+    },
+    {
+      "groupe": "droite_nationale",
+      "question": "justice_cannabis",
+      "entite": "parti_rn",
+      "verdict": "confirme",
+      "avant": "a_verifier None",
+      "apres": "verifie -1",
+      "correction": null
+    },
+    {
+      "groupe": "droite_nationale",
+      "question": "justice_cannabis",
+      "entite": "candidat_marine_le_pen",
+      "verdict": "confirme",
+      "avant": "a_verifier None",
+      "apres": "verifie -1",
+      "correction": null
+    },
+    {
+      "groupe": "droite_nationale",
+      "question": "justice_videosurveillance_algo",
+      "entite": "candidat_nicolas_dupont_aignan",
+      "verdict": "confirme",
+      "avant": "non_positionne None",
+      "apres": "verifie -2",
+      "correction": null
+    },
+    {
+      "groupe": "droite_nationale",
+      "question": "finances_effectifs_fp",
+      "entite": "candidat_nicolas_dupont_aignan",
+      "verdict": "confirme",
+      "avant": "non_positionne None",
+      "apres": "a_verifier None",
+      "correction": null
+    },
+    {
+      "groupe": "droite_nationale",
+      "question": "finances_effectifs_fp",
+      "entite": "candidat_florian_philippot",
+      "verdict": "a_corriger",
+      "avant": "non_positionne None",
+      "apres": "a_verifier None",
+      "correction": "verifie → a_verifier (formulation non explicite, verdict)"
+    },
+    {
+      "groupe": "droite_nationale",
+      "question": "finances_impot_hauts_patrimoines",
+      "entite": "candidat_florian_philippot",
+      "verdict": "a_corriger",
+      "avant": "non_positionne None",
+      "apres": "a_verifier None",
+      "correction": "verifie → a_verifier (formulation non explicite, verdict)"
+    },
+    {
+      "groupe": "droite_nationale",
+      "question": "finances_deficit_3pct",
+      "entite": "candidat_florian_philippot",
+      "verdict": "confirme",
+      "avant": "a_verifier None",
+      "apres": "non_positionne None",
+      "correction": null
+    },
+    {
+      "groupe": "droite_nationale",
+      "question": "justice_alternatives_incarceration",
+      "entite": "candidat_florian_philippot",
+      "verdict": "confirme",
+      "avant": "non_positionne None",
+      "apres": "a_verifier None",
+      "correction": null
+    },
+    {
+      "groupe": "droite_nationale",
+      "question": "energie_eolien_terrestre",
+      "entite": "candidat_eric_zemmour",
+      "verdict": "confirme",
+      "avant": "non_positionne None",
+      "apres": "verifie -1",
+      "correction": null
+    },
+    {
+      "groupe": "droite_nationale",
+      "question": "energie_nouveaux_reacteurs",
+      "entite": "candidat_eric_zemmour",
+      "verdict": "confirme",
+      "avant": "non_positionne None",
+      "apres": "verifie 1",
+      "correction": null
+    },
+    {
+      "groupe": "droite_nationale",
+      "question": "finances_effectifs_fp",
+      "entite": "candidat_eric_zemmour",
+      "verdict": "confirme",
+      "avant": "a_verifier None",
+      "apres": "a_verifier None",
+      "correction": null
+    },
+    {
+      "groupe": "autres_candidats",
+      "question": "finances_deficit_3pct",
+      "entite": "candidat_natacha_polony",
+      "verdict": "confirme",
+      "avant": "non_positionne None",
+      "apres": "verifie 2",
+      "correction": null
+    },
+    {
+      "groupe": "autres_candidats",
+      "question": "finances_depense_publique",
+      "entite": "candidat_natacha_polony",
+      "verdict": "confirme",
+      "avant": "non_positionne None",
+      "apres": "verifie -1",
+      "correction": null
+    },
+    {
+      "groupe": "autres_candidats",
+      "question": "energie_nouveaux_reacteurs",
+      "entite": "candidat_natacha_polony",
+      "verdict": "confirme",
+      "avant": "non_positionne None",
+      "apres": "verifie 1",
+      "correction": null
+    },
+    {
+      "groupe": "autres_candidats",
+      "question": "finances_impot_hauts_patrimoines",
+      "entite": "candidat_natacha_polony",
+      "verdict": "confirme",
+      "avant": "a_verifier None",
+      "apres": "verifie 1",
+      "correction": null
+    },
+    {
+      "groupe": "autres_candidats",
+      "question": "finances_deficit_3pct",
+      "entite": "candidat_antoine_mikolajczak",
+      "verdict": "confirme",
+      "avant": "non_positionne None",
+      "apres": "verifie 1",
+      "correction": null
+    },
+    {
+      "groupe": "autres_candidats",
+      "question": "energie_nouveaux_reacteurs",
+      "entite": "candidat_antoine_mikolajczak",
+      "verdict": "confirme",
+      "avant": "non_positionne None",
+      "apres": "verifie 1",
+      "correction": null
+    },
+    {
+      "groupe": "autres_candidats",
+      "question": "energie_eolien_terrestre",
+      "entite": "candidat_antoine_mikolajczak",
+      "verdict": "confirme",
+      "avant": "non_positionne None",
+      "apres": "verifie 1",
+      "correction": null
+    },
+    {
+      "groupe": "autres_candidats",
+      "question": "justice_cannabis",
+      "entite": "candidat_anasse_kazib",
+      "verdict": "confirme",
+      "avant": "non_positionne None",
+      "apres": "verifie 2",
+      "correction": null
+    },
+    {
+      "groupe": "autres_candidats",
+      "question": "finances_impot_hauts_patrimoines",
+      "entite": "candidat_anasse_kazib",
+      "verdict": "confirme",
+      "avant": "non_positionne None",
+      "apres": "verifie 1",
+      "correction": null
+    },
+    {
+      "groupe": "autres_candidats",
+      "question": "energie_nouveaux_reacteurs",
+      "entite": "candidat_anasse_kazib",
+      "verdict": "confirme",
+      "avant": "non_positionne None",
+      "apres": "verifie -1",
+      "correction": null
+    },
+    {
+      "groupe": "autres_candidats",
+      "question": "finances_depense_publique",
+      "entite": "candidat_nathalie_arthaud",
+      "verdict": "a_corriger",
+      "avant": "a_verifier None",
+      "apres": "verifie -1",
+      "correction": "-2 → -1 et date 2026-06-26 → 2026-07-06 (verdict)"
+    },
+    {
+      "groupe": "autres_candidats",
+      "question": "finances_deficit_3pct",
+      "entite": "candidat_nathalie_arthaud",
+      "verdict": "a_corriger",
+      "avant": "a_verifier None",
+      "apres": "a_verifier None",
+      "correction": "verifie -1 → a_verifier (aucune mention du déficit, verdict)"
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "energie_taxe_carbone",
+      "entite": "parti_generation_ecologie",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "verifie 1",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "finances_deficit_3pct",
+      "entite": "parti_generation_ecologie",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "verifie -1",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "finances_impot_hauts_patrimoines",
+      "entite": "parti_generation_ecologie",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "verifie 1",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "energie_marche_europeen",
+      "entite": "parti_generation_ecologie",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "a_verifier None",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "energie_nouveaux_reacteurs",
+      "entite": "parti_generation_ecologie",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "a_verifier None",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "energie_eolien_terrestre",
+      "entite": "parti_generation_ecologie",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "non_positionne None",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "energie_thermique_2035",
+      "entite": "parti_generation_ecologie",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "non_positionne None",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "finances_depense_publique",
+      "entite": "parti_generation_ecologie",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "non_positionne None",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "finances_effectifs_fp",
+      "entite": "parti_generation_ecologie",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "non_positionne None",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "finances_impots_production",
+      "entite": "parti_generation_ecologie",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "non_positionne None",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "justice_alternatives_incarceration",
+      "entite": "parti_generation_ecologie",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "non_positionne None",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "justice_cannabis",
+      "entite": "parti_generation_ecologie",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "non_positionne None",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "justice_mineurs",
+      "entite": "parti_generation_ecologie",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "non_positionne None",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "justice_peines_planchers",
+      "entite": "parti_generation_ecologie",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "non_positionne None",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "justice_places_prison",
+      "entite": "parti_generation_ecologie",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "non_positionne None",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "justice_videosurveillance_algo",
+      "entite": "parti_generation_ecologie",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "non_positionne None",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "finances_effectifs_fp",
+      "entite": "parti_lutte_ouvriere",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "verifie -2",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "energie_taxe_carbone",
+      "entite": "parti_lutte_ouvriere",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "verifie -1",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "finances_deficit_3pct",
+      "entite": "parti_lutte_ouvriere",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "a_verifier None",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "finances_depense_publique",
+      "entite": "parti_lutte_ouvriere",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "a_verifier None",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "finances_impot_hauts_patrimoines",
+      "entite": "parti_lutte_ouvriere",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "a_verifier None",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "finances_impots_production",
+      "entite": "parti_lutte_ouvriere",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "a_verifier None",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "justice_mineurs",
+      "entite": "parti_lutte_ouvriere",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "a_verifier None",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "energie_eolien_terrestre",
+      "entite": "parti_lutte_ouvriere",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "non_positionne None",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "energie_marche_europeen",
+      "entite": "parti_lutte_ouvriere",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "non_positionne None",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "energie_nouveaux_reacteurs",
+      "entite": "parti_lutte_ouvriere",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "non_positionne None",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "energie_thermique_2035",
+      "entite": "parti_lutte_ouvriere",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "non_positionne None",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "justice_alternatives_incarceration",
+      "entite": "parti_lutte_ouvriere",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "non_positionne None",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "justice_cannabis",
+      "entite": "parti_lutte_ouvriere",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "non_positionne None",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "justice_peines_planchers",
+      "entite": "parti_lutte_ouvriere",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "non_positionne None",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "justice_places_prison",
+      "entite": "parti_lutte_ouvriere",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "non_positionne None",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "justice_videosurveillance_algo",
+      "entite": "parti_lutte_ouvriere",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "non_positionne None",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "energie_taxe_carbone",
+      "entite": "parti_equinoxe",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "verifie 2",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "finances_depense_publique",
+      "entite": "parti_equinoxe",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "verifie 1",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "finances_impot_hauts_patrimoines",
+      "entite": "parti_equinoxe",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "verifie 1",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "finances_impots_production",
+      "entite": "parti_equinoxe",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "verifie 1",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "energie_nouveaux_reacteurs",
+      "entite": "parti_equinoxe",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "verifie 1",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "energie_eolien_terrestre",
+      "entite": "parti_equinoxe",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "a_verifier None",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "finances_deficit_3pct",
+      "entite": "parti_equinoxe",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "a_verifier None",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "energie_marche_europeen",
+      "entite": "parti_equinoxe",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "non_positionne None",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "energie_thermique_2035",
+      "entite": "parti_equinoxe",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "non_positionne None",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "finances_effectifs_fp",
+      "entite": "parti_equinoxe",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "non_positionne None",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "justice_alternatives_incarceration",
+      "entite": "parti_equinoxe",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "non_positionne None",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "justice_cannabis",
+      "entite": "parti_equinoxe",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "non_positionne None",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "justice_mineurs",
+      "entite": "parti_equinoxe",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "non_positionne None",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "justice_peines_planchers",
+      "entite": "parti_equinoxe",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "non_positionne None",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "justice_places_prison",
+      "entite": "parti_equinoxe",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "non_positionne None",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "justice_videosurveillance_algo",
+      "entite": "parti_equinoxe",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "non_positionne None",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "energie_nouveaux_reacteurs",
+      "entite": "parti_nouvelle_energie",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "verifie 2",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "energie_taxe_carbone",
+      "entite": "parti_nouvelle_energie",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "a_verifier None",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "energie_eolien_terrestre",
+      "entite": "parti_nouvelle_energie",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "a_verifier None",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "finances_deficit_3pct",
+      "entite": "parti_nouvelle_energie",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "verifie 1",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "finances_depense_publique",
+      "entite": "parti_nouvelle_energie",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "verifie 2",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "finances_effectifs_fp",
+      "entite": "parti_nouvelle_energie",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "verifie 2",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "finances_impots_production",
+      "entite": "parti_nouvelle_energie",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "verifie 2",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "justice_alternatives_incarceration",
+      "entite": "parti_nouvelle_energie",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "verifie -1",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "justice_mineurs",
+      "entite": "parti_nouvelle_energie",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "verifie 2",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "justice_peines_planchers",
+      "entite": "parti_nouvelle_energie",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "verifie 1",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "justice_places_prison",
+      "entite": "parti_nouvelle_energie",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "verifie 2",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "justice_videosurveillance_algo",
+      "entite": "parti_nouvelle_energie",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "a_verifier None",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "energie_marche_europeen",
+      "entite": "parti_nouvelle_energie",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "non_positionne None",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "energie_thermique_2035",
+      "entite": "parti_nouvelle_energie",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "non_positionne None",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "finances_impot_hauts_patrimoines",
+      "entite": "parti_nouvelle_energie",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "non_positionne None",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "justice_cannabis",
+      "entite": "parti_nouvelle_energie",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "non_positionne None",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "energie_taxe_carbone",
+      "entite": "parti_reconquete",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "verifie -1",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "finances_depense_publique",
+      "entite": "parti_reconquete",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "verifie 2",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "finances_impot_hauts_patrimoines",
+      "entite": "parti_reconquete",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "verifie -1",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "justice_alternatives_incarceration",
+      "entite": "parti_reconquete",
+      "verdict": "a_corriger",
+      "avant": "absent",
+      "apres": "verifie -1",
+      "correction": "-2 → -1 (mesure de sens contraire, §7, verdict)"
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "justice_mineurs",
+      "entite": "parti_reconquete",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "verifie 2",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "justice_peines_planchers",
+      "entite": "parti_reconquete",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "verifie 2",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "justice_places_prison",
+      "entite": "parti_reconquete",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "verifie 2",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "energie_thermique_2035",
+      "entite": "parti_reconquete",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "verifie -2",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "energie_eolien_terrestre",
+      "entite": "parti_reconquete",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "verifie -2",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "energie_nouveaux_reacteurs",
+      "entite": "parti_reconquete",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "verifie 1",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "energie_marche_europeen",
+      "entite": "parti_reconquete",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "verifie 1",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "finances_effectifs_fp",
+      "entite": "parti_reconquete",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "a_verifier None",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "finances_deficit_3pct",
+      "entite": "parti_reconquete",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "a_verifier None",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "finances_impots_production",
+      "entite": "parti_reconquete",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "non_positionne None",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "justice_cannabis",
+      "entite": "parti_reconquete",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "non_positionne None",
+      "correction": null
+    },
+    {
+      "groupe": "petits_partis",
+      "question": "justice_videosurveillance_algo",
+      "entite": "parti_reconquete",
+      "verdict": "confirme",
+      "avant": "absent",
+      "apres": "non_positionne None",
+      "correction": null
+    },
+    {
+      "groupe": "relecture_valeurs",
+      "question": "energie_marche_europeen",
+      "entite": "candidat_marine_le_pen",
+      "verdict": "confirme",
+      "avant": "verifie 2",
+      "apres": "verifie 1",
+      "correction": null
+    },
+    {
+      "groupe": "relecture_valeurs",
+      "question": "energie_marche_europeen",
+      "entite": "parti_ps",
+      "verdict": "a_corriger",
+      "avant": "verifie 2",
+      "apres": "verifie 1",
+      "correction": "date alignée sur la source (2026-08-11, verdict)"
+    },
+    {
+      "groupe": "relecture_valeurs",
+      "question": "energie_eolien_terrestre",
+      "entite": "parti_ecologistes",
+      "verdict": "confirme",
+      "avant": "verifie 2",
+      "apres": "verifie 1",
+      "correction": null
+    },
+    {
+      "groupe": "relecture_valeurs",
+      "question": "energie_thermique_2035",
+      "entite": "parti_lfi",
+      "verdict": "confirme",
+      "avant": "verifie 2",
+      "apres": "verifie 1",
+      "correction": null
+    },
+    {
+      "groupe": "relecture_valeurs",
+      "question": "energie_thermique_2035",
+      "entite": "candidat_jean_luc_melenchon",
+      "verdict": "confirme",
+      "avant": "verifie 2",
+      "apres": "verifie 1",
+      "correction": null
+    },
+    {
+      "groupe": "relecture_valeurs",
+      "question": "energie_nouveaux_reacteurs",
+      "entite": "candidat_florian_philippot",
+      "verdict": "confirme",
+      "avant": "verifie 2",
+      "apres": "verifie 1",
+      "correction": null
+    },
+    {
+      "groupe": "relecture_valeurs",
+      "question": "energie_taxe_carbone",
+      "entite": "candidat_anasse_kazib",
+      "verdict": "confirme",
+      "avant": "verifie -2",
+      "apres": "verifie -1",
+      "correction": null
+    },
+    {
+      "groupe": "relecture_valeurs",
+      "question": "finances_depense_publique",
+      "entite": "parti_ecologistes",
+      "verdict": "confirme",
+      "avant": "verifie -2",
+      "apres": "verifie -1",
+      "correction": null
+    },
+    {
+      "groupe": "alignement",
+      "question": "finances_effectifs_fp",
+      "entite": "parti_lutte_ouvriere",
+      "verdict": null,
+      "avant": "date 2026-06-26",
+      "apres": "date 2026-07-06",
+      "correction": "date de la brochure LO alignée (verdict autres_candidats)"
+    },
+    {
+      "groupe": "alignement",
+      "question": "finances_effectifs_fp",
+      "entite": "candidat_nathalie_arthaud",
+      "verdict": null,
+      "avant": "date 2026-06-26",
+      "apres": "date 2026-07-06",
+      "correction": "date de la brochure LO alignée (verdict autres_candidats)"
+    }
+  ],
+  "sources_notes": [
+    "l2gauche_radicale_an_cion_lois_20251210_jop2030",
+    "reg_prog_roussel_2027",
+    "reg_prog_arthaud_2027",
+    "pos_canna_an_amdt306_ripost",
+    "l2droite_nationale_brut_lepen_zucman_20251028",
+    "l2droite_nationale_an_amdt692_dupont_aignan_2023"
+  ],
+  "suppressions": [
+    {
+      "question": "finances_impot_hauts_patrimoines",
+      "entite": "parti_pcf",
+      "vote": "scrutin 8859 (a_verifier +2)",
+      "raison": "seuls 2 députés GDR non rattachés au PCF ont voté pour (GUIDE §2/§4), retrait confirmé par le vérificateur"
+    }
+  ],
+  "ignores": []
+}

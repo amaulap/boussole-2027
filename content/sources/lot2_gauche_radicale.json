@@ -1,0 +1,32 @@
+[
+  {
+    "id": "l2gauche_radicale_franceinfo_roussel_zucman",
+    "organisme": "franceinfo",
+    "titre": "Taxe Zucman : « Bernard Arnault est un extrême financier, c'est le champion de l'optimisation fiscale », dénonce Fabien Roussel",
+    "url": "https://www.franceinfo.fr/economie/budget/taxe-zucman-bernard-arnault-est-un-extreme-financier-c-est-le-champion-de-l-optimisation-fiscale-denonce-fabien-roussel_7505566.html",
+    "date_consultation": "2026-12-22",
+    "date_publication": "2025-09-21",
+    "type": "declaration",
+    "note": "Page lue le 2026-12-22 (publiée le 21/09/2025 à 19:22). L'article présente Fabien Roussel comme « secrétaire national du Parti communiste français » et cite ses propos sur la taxe Zucman : « Cette taxe c'est une bonne proposition que nous soutenons » ; « Cette taxe Zucman permet de la justice fiscale. » ; « Ce sont les plus riches qui doivent contribuer à réduire le déficit ». L'article de presse sert à dater et localiser la déclaration, qui cite explicitement la personne (GUIDE_CODAGE §1.3) ; la définition du dispositif (impôt plancher de 2 % au-delà de 100 millions d'euros) vient du contexte de la question et de pos_ihp_pcf_communistes_patronat_2025 (« 2 % du patrimoine des 0,1 % des plus riches »), pas de cette page, dont l'extrait lu ne détaille pas le taux. Déclaration de septembre 2025, antérieure au programme 2027 (la liste de propositions de reg_prog_roussel_2027 ne mentionne pas cette mesure). Type passé de « presse » à « declaration » à l'intégration du lot 2 (2026-12-22) : article citant mot pour mot une déclaration datée du secrétaire national du PCF (GUIDE §1.3), même traitement que les sources Brut et Brussels Signal du lot 2."
+  },
+  {
+    "id": "l2gauche_radicale_an_cion_lois_20251210_jop2030",
+    "organisme": "Assemblée nationale — commission des lois",
+    "titre": "Commission des lois, 10 décembre 2025 (compte rendu n° 21) — examen des articles 31 à 35 du projet de loi relatif à l'organisation des Jeux olympiques et paralympiques de 2030 (n° 1641) : article 35, reconduction de l'expérimentation de la vidéoprotection algorithmique, intervention de Mme Elsa Faucillon (GDR)",
+    "url": "https://questions.assemblee-nationale.fr/dyn/17/comptes-rendus/cion_lois/l17cion_lois2526021_compte-rendu.pdf",
+    "date_consultation": "2026-12-22",
+    "date_publication": "2025-12-10",
+    "type": "declaration",
+    "note": "PDF lu le 2026-12-22 (pdftotext). Contexte : commission des lois de l'Assemblée nationale, mercredi 10 décembre 2025 à 9 h, examen de l'article 35 (art. 10 de la loi n° 2023-380 du 19 mai 2023 : « Reconduction de l'expérimentation de la vidéoprotection algorithmique ») ; discussion commune des amendements de suppression CL7, CL18, CL22, CL42 (Mme K/Bidi) et CL50. Après les interventions de Mme Capdevielle (SOC) et Mme Regol (EcoS), Mme Elsa Faucillon (GDR) dit (p. 23) : « Le groupe GDR conteste également l’idée de pérenniser un dispositif qui n’a démontré ni sa proportionnalité, ni son efficience. Nous refusons d’entrer dans ce récit et dans ce jeu. » Elle parle au nom du groupe (« Le groupe GDR conteste ») ; la phrase n'est pas introduite par « au nom du groupe » mais par la mention (GDR) du compte rendu, dans une discussion où chaque intervenant parle pour son groupe. Rattachement de l'oratrice : fiche officielle https://www.assemblee-nationale.fr/dyn/deputes/PA721896 relue le 2026-12-22 : « Rattachement au titre du financement de la vie politique : Parti communiste français » (groupe GDR pluripartite, 10 des 17 membres rattachés au PCF, docs/REGISTRE_CANDIDATS.md). Position confirmée par l'amendement de suppression de l'article 19 du projet de loi n° 2850 (voir l2gauche_radicale_an_amdt_cl513_faucillon). La phrase vise la pérennisation d'une expérimentation (reconduction de 2 ans), pas directement une autorisation permanente : même rapprochement que pour les positions LFI de la question. Précision (lot 2) : Mme Faucillon parle pour le groupe GDR, groupe pluripartite ; sa déclaration n'est attribuée au PCF que parce qu'elle y est rattachée. Valeur retenue -1 (opposition à la reconduction d'une expérimentation, pas explicitement à une autorisation permanente)."
+  },
+  {
+    "id": "l2gauche_radicale_an_amdt_cl513_faucillon",
+    "organisme": "Assemblée nationale — commission des lois",
+    "titre": "Amendement n° CL513 de Mmes K/Bidi et Faucillon (supprimer l'article 19) au projet de loi visant à offrir des réponses immédiates aux phénomènes troublant l'ordre public, la sécurité et la tranquillité de nos concitoyens (n° 2850)",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/2850/CION_LOIS/CL513.pdf",
+    "date_consultation": "2026-12-22",
+    "date_publication": "2026-06-18",
+    "type": "texte_juridique",
+    "note": "PDF lu le 2026-12-22 : amendement du 18 juin 2026, sort « Adopté », présenté par Mme K/Bidi et Mme Faucillon : « Supprimer cet article. » Exposé : « ils s'opposent à la prolongation, jusqu’au 31 décembre 2030, de l’expérimentation de la vidéoprotection algorithmique » ; « le déploiement dans l’espace public de caméras dites « intelligentes » présente des risques nouveaux pour libertés et droits fondamentaux ». Mme Faucillon est rattachée au PCF (fiche officielle relue le 2026-12-22) ; Mme K/Bidi ne l'est pas (rattachement « Progrès-974 », cf. pos_jmin_an_rapport_3482) : source complémentaire seulement, la déclaration de référence est l2gauche_radicale_an_cion_lois_20251210_jop2030."
+  }
+]

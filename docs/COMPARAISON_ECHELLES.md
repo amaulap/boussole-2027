@@ -15,75 +15,69 @@
 
 - Profils avec un premier calculé : 200
 - Premier différent d’une échelle à l’autre : **43** / 200
-- Premier différent sans ex æquo en tête (ni en linéaire ni en camp) : **32** / 200
-- Profils avec des ex æquo en tête (l’une ou l’autre échelle ; premier désigné par départage technique) : 29
-- Corrélation des rangs (Spearman) : moyenne 0,968, minimum 0,830 (sur 200 profils)
-  - uniforme : premier différent pour 11 / 50
-  - tranche : premier différent pour 4 / 50
-  - modere : premier différent pour 17 / 50
-  - nuance : premier différent pour 11 / 50
+- Premier différent sans ex æquo en tête (ni en linéaire ni en camp) : **36** / 200
+- Profils avec des ex æquo en tête (l’une ou l’autre échelle ; premier désigné par départage technique) : 9
+- Corrélation des rangs (Spearman) : moyenne 0,965, minimum 0,886 (sur 200 profils)
+  - uniforme : premier différent pour 9 / 50
+  - tranche : premier différent pour 8 / 50
+  - modere : premier différent pour 13 / 50
+  - nuance : premier différent pour 13 / 50
 
 Exemples (5 premier(s) cas) :
 
 | Profil | Premier (linéaire) | Premier (camp) | Spearman |
 |---|---|---|---|
-| uniforme_009 | candidat_nathalie_arthaud (80,0 %) | candidat_anasse_kazib (83,3 %) | 0,958 |
-| uniforme_010 | candidat_natacha_polony (87,5 %, ex æquo) | candidat_nathalie_arthaud (91,7 %) | 0,975 |
-| uniforme_011 | candidat_anasse_kazib (87,5 %) | candidat_delphine_batho (88,9 %) | 0,996 |
-| uniforme_014 | candidat_antoine_mikolajczak (84,4 %) | candidat_natacha_polony (83,3 %) | 0,967 |
-| uniforme_021 | candidat_nathalie_arthaud (75,0 %) | candidat_delphine_batho (70,0 %) | 0,974 |
+| uniforme_012 | candidat_raphael_glucksmann (78,6 %) | candidat_delphine_batho (77,8 %) | 0,979 |
+| uniforme_015 | candidat_antoine_mikolajczak (84,6 %) | candidat_juan_branco (86,4 %) | 0,965 |
+| uniforme_016 | candidat_florian_philippot (81,3 %) | candidat_anasse_kazib (80,0 %) | 0,972 |
+| uniforme_020 | candidat_nathalie_arthaud (81,3 %) | candidat_david_lisnard (75,4 %) | 0,989 |
+| uniforme_024 | candidat_david_lisnard (76,1 %) | candidat_antoine_mikolajczak (77,1 %) | 0,989 |
 
-### Profils miroirs (30)
+### Profils miroirs (35)
 
-- Profils avec un premier calculé : 29
-- Premier différent d’une échelle à l’autre : **2** / 29
-- Premier différent sans ex æquo en tête (ni en linéaire ni en camp) : **0** / 29
-- Profils avec des ex æquo en tête (l’une ou l’autre échelle ; premier désigné par départage technique) : 22
-- Corrélation des rangs (Spearman) : moyenne 0,991, minimum 0,970 (sur 30 profils)
-- Miroirs des candidats de cette liste (19) : l’entité copiée est première 16 fois en linéaire, 16 fois en camp (départage technique en cas d’ex æquo).
+- Profils avec un premier calculé : 34
+- Premier différent d’une échelle à l’autre : **2** / 34
+- Premier différent sans ex æquo en tête (ni en linéaire ni en camp) : **0** / 34
+- Profils avec des ex æquo en tête (l’une ou l’autre échelle ; premier désigné par départage technique) : 17
+- Corrélation des rangs (Spearman) : moyenne 0,985, minimum 0,961 (sur 35 profils)
+- Miroirs des candidats de cette liste (19) : l’entité copiée est première 18 fois en linéaire, 18 fois en camp (départage technique en cas d’ex æquo).
 
 Exemples (2 premier(s) cas) :
 
 | Profil | Premier (linéaire) | Premier (camp) | Spearman |
 |---|---|---|---|
-| miroir_parti_ps | candidat_fabien_roussel (83,3 %) | candidat_raphael_glucksmann (83,3 %, ex æquo) | 0,975 |
-| miroir_parti_modem | candidat_edouard_philippe (82,1 %) | candidat_gabriel_attal (83,3 %, ex æquo) | 0,986 |
+| miroir_parti_ps | candidat_fabien_roussel (87,5 %, ex æquo) | candidat_raphael_glucksmann (89,6 %) | 0,988 |
+| miroir_parti_modem | candidat_edouard_philippe (82,1 %) | candidat_gabriel_attal (83,3 %, ex æquo) | 0,991 |
 
-## Partis (11)
+## Partis (16)
 
 ### Profils joueurs types (200)
 
 - Profils avec un premier calculé : 200
-- Premier différent d’une échelle à l’autre : **54** / 200
-- Premier différent sans ex æquo en tête (ni en linéaire ni en camp) : **49** / 200
-- Profils avec des ex æquo en tête (l’une ou l’autre échelle ; premier désigné par départage technique) : 7
-- Corrélation des rangs (Spearman) : moyenne 0,940, minimum 0,600 (sur 200 profils)
-  - uniforme : premier différent pour 7 / 50
+- Premier différent d’une échelle à l’autre : **37** / 200
+- Premier différent sans ex æquo en tête (ni en linéaire ni en camp) : **30** / 200
+- Profils avec des ex æquo en tête (l’une ou l’autre échelle ; premier désigné par départage technique) : 13
+- Corrélation des rangs (Spearman) : moyenne 0,954, minimum 0,785 (sur 200 profils)
+  - uniforme : premier différent pour 6 / 50
   - tranche : premier différent pour 10 / 50
-  - modere : premier différent pour 22 / 50
-  - nuance : premier différent pour 15 / 50
+  - modere : premier différent pour 12 / 50
+  - nuance : premier différent pour 9 / 50
 
 Exemples (5 premier(s) cas) :
 
 | Profil | Premier (linéaire) | Premier (camp) | Spearman |
 |---|---|---|---|
-| uniforme_001 | parti_place_publique (75,0 %) | parti_renaissance (68,4 %) | 0,982 |
-| uniforme_002 | parti_place_publique (69,4 %) | parti_modem (67,9 %) | 0,991 |
-| uniforme_003 | parti_place_publique (68,2 %) | parti_lr (68,7 %) | 0,909 |
-| uniforme_021 | parti_pcf (66,7 %) | parti_ps (59,4 %) | 0,955 |
-| uniforme_022 | parti_place_publique (65,0 %) | parti_lr (63,8 %) | 0,891 |
+| uniforme_001 | parti_equinoxe (72,2 %) | parti_renaissance (68,4 %) | 0,941 |
+| uniforme_023 | parti_generation_ecologie (84,4 %) | parti_place_publique (79,8 %) | 0,856 |
+| uniforme_025 | parti_modem (75,0 %, ex æquo) | parti_lutte_ouvriere (83,3 %) | 0,971 |
+| uniforme_026 | parti_ps (65,0 %) | parti_ecologistes (59,3 %) | 0,935 |
+| uniforme_030 | parti_equinoxe (83,3 %) | parti_generation_ecologie (83,3 %) | 0,976 |
 
-### Profils miroirs (30)
+### Profils miroirs (35)
 
-- Profils avec un premier calculé : 29
-- Premier différent d’une échelle à l’autre : **1** / 29
-- Premier différent sans ex æquo en tête (ni en linéaire ni en camp) : **1** / 29
-- Profils avec des ex æquo en tête (l’une ou l’autre échelle ; premier désigné par départage technique) : 6
-- Corrélation des rangs (Spearman) : moyenne 0,973, minimum 0,718 (sur 30 profils)
-- Miroirs des partis de cette liste (11) : l’entité copiée est première 10 fois en linéaire, 10 fois en camp (départage technique en cas d’ex æquo).
-
-Exemples (1 premier(s) cas) :
-
-| Profil | Premier (linéaire) | Premier (camp) | Spearman |
-|---|---|---|---|
-| miroir_candidat_dominique_de_villepin | parti_place_publique (81,3 %) | parti_pcf (77,8 %) | 0,718 |
+- Profils avec un premier calculé : 34
+- Premier différent d’une échelle à l’autre : **0** / 34
+- Premier différent sans ex æquo en tête (ni en linéaire ni en camp) : **0** / 34
+- Profils avec des ex æquo en tête (l’une ou l’autre échelle ; premier désigné par départage technique) : 16
+- Corrélation des rangs (Spearman) : moyenne 0,984, minimum 0,929 (sur 35 profils)
+- Miroirs des partis de cette liste (16) : l’entité copiée est première 16 fois en linéaire, 16 fois en camp (départage technique en cas d’ex æquo).

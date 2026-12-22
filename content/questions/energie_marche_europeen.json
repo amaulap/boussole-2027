@@ -115,7 +115,7 @@
     },
     {
       "candidat_id": "parti_ps",
-      "valeur": 2,
+      "valeur": 1,
       "origine": "programme",
       "via_parti": false,
       "proposition_anonymisee": "Sortir l'électricité de la logique de marché en étendant les tarifs réglementés à tous les consommateurs, le marché étant réservé aux échanges transfrontaliers.",
@@ -123,7 +123,7 @@
       "source_ids": [
         "l1marchea_ps_projet_vivre_libres"
       ],
-      "date": "2026-06-11",
+      "date": "2026-08-11",
       "statut": "verifie"
     },
     {
@@ -210,8 +210,51 @@
       "citation_courte": "et non plus sur un prix de marché très volatile et soumis aux aléas géopolitiques"
     },
     {
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "l1marcheb_an_ce_souverainete_batho_2023"
+      ],
+      "statut": "a_verifier",
+      "candidat_id": "parti_generation_ecologie"
+    },
+    {
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne",
+      "candidat_id": "parti_lutte_ouvriere"
+    },
+    {
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne",
+      "candidat_id": "parti_equinoxe"
+    },
+    {
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne",
+      "candidat_id": "parti_nouvelle_energie"
+    },
+    {
+      "valeur": 1,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "Baisser les factures d'électricité en réduisant les taxes sur l'énergie et en supprimant les règles de concurrence du marché européen de l'électricité qui obligent l'opérateur historique à céder une partie de sa production.",
+      "source_ids": [
+        "l2pp_reconquete_europeennes_2024_energie"
+      ],
+      "date": "2024-05-14",
+      "statut": "verifie",
+      "citation_courte": "supprimant les règles de concurrence du marché européen de l’électricité",
+      "candidat_id": "parti_reconquete"
+    },
+    {
       "candidat_id": "candidat_marine_le_pen",
-      "valeur": 2,
+      "valeur": 1,
       "origine": "declaration",
       "via_parti": false,
       "proposition_anonymisee": "Renégocier les règles européennes pour que la France fixe elle-même son prix intérieur de l'électricité et négocie ses ventes.",

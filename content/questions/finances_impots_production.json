@@ -244,6 +244,55 @@
       "statut": "non_positionne"
     },
     {
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne",
+      "candidat_id": "parti_generation_ecologie"
+    },
+    {
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_arthaud_2027"
+      ],
+      "statut": "a_verifier",
+      "candidat_id": "parti_lutte_ouvriere"
+    },
+    {
+      "valeur": 1,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Alléger les impôts de production en abaissant le taux de la contribution sociale de solidarité des sociétés (C3S) de 0,16 % à 0,13 % du chiffre d'affaires.",
+      "source_ids": [
+        "pos_fdp_equinoxe_contre_budget_2027"
+      ],
+      "date": "2026-11-22",
+      "statut": "verifie",
+      "citation_courte": "Nous passons son taux de 0,16% à 0,13% du chiffre d’affaires",
+      "candidat_id": "parti_equinoxe"
+    },
+    {
+      "candidat_id": "parti_nouvelle_energie",
+      "valeur": 2,
+      "origine": "programme",
+      "proposition_anonymisee": "Intensifier la baisse des impôts de production, notamment en supprimant la C3S et la CVAE.",
+      "citation_courte": "La baisse de la fiscalité de production doit être intensifiée.",
+      "source_ids": [
+        "pos_iprod_lisnard_ambition"
+      ],
+      "date": "2026-12-17",
+      "statut": "verifie",
+      "via_parti": false
+    },
+    {
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne",
+      "candidat_id": "parti_reconquete"
+    },
+    {
       "candidat_id": "candidat_marine_le_pen",
       "valeur": 2,
       "origine": "programme",
@@ -350,11 +399,15 @@
     },
     {
       "candidat_id": "candidat_antoine_mikolajczak",
-      "valeur": null,
+      "valeur": 1,
+      "origine": "programme",
+      "via_parti": true,
+      "proposition_anonymisee": "Alléger les impôts de production en abaissant le taux de la contribution sociale de solidarité des sociétés (C3S) de 0,16 % à 0,13 % du chiffre d'affaires.",
       "source_ids": [
-        "reg_prog_mikolajczak_2027"
+        "pos_fdp_equinoxe_contre_budget_2027"
       ],
-      "statut": "non_positionne"
+      "date": "2026-11-22",
+      "statut": "verifie"
     },
     {
       "candidat_id": "candidat_clara_egger",

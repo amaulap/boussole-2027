@@ -150,10 +150,16 @@
     },
     {
       "candidat_id": "parti_ps",
-      "valeur": null,
+      "valeur": 1,
+      "origine": "programme",
       "via_parti": false,
-      "source_ids": [],
-      "statut": "a_verifier"
+      "proposition_anonymisee": "Appuyer le mix électrique sur le parc nucléaire historique, partiellement renouvelé, aux côtés du développement des énergies renouvelables.",
+      "citation_courte": "Ce mix devra s’appuyer sur le parc nucléaire historique, qui sera partiellement renouvelé",
+      "source_ids": [
+        "l1marchea_ps_projet_vivre_libres"
+      ],
+      "date": "2026-08-11",
+      "statut": "verifie"
     },
     {
       "candidat_id": "parti_ps",
@@ -270,10 +276,16 @@
     },
     {
       "candidat_id": "parti_pcf",
-      "valeur": null,
+      "valeur": 2,
+      "origine": "programme",
       "via_parti": false,
-      "source_ids": [],
-      "statut": "non_positionne"
+      "proposition_anonymisee": "Construire vingt grands réacteurs et douze petits réacteurs d'ici 2050, pour doubler la production décarbonée.",
+      "citation_courte": "avec la construction de 20 EPR2 et de 12 petits réacteurs d'ici 2050",
+      "source_ids": [
+        "reg_prog_roussel_2027"
+      ],
+      "date": "2026-11-30",
+      "statut": "verifie"
     },
     {
       "candidat_id": "parti_pcf",
@@ -319,6 +331,61 @@
       "date": "2025-06-23",
       "statut": "verifie",
       "citation_courte": "en assurant la sûreté des centrales existantes et la construction à temps de nouvelles unités"
+    },
+    {
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "l2pp_ge_10pourcent_20240201"
+      ],
+      "statut": "a_verifier",
+      "candidat_id": "parti_generation_ecologie"
+    },
+    {
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne",
+      "candidat_id": "parti_lutte_ouvriere"
+    },
+    {
+      "valeur": 1,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Prêter 2 milliards d'euros à EDF pour les nouveaux réacteurs EPR2 et soutenir les petits réacteurs modulaires.",
+      "source_ids": [
+        "pos_fdp_equinoxe_contre_budget_2027"
+      ],
+      "date": "2026-11-22",
+      "statut": "verifie",
+      "citation_courte": "nous prêtons deux milliards d’euros à EDF pour les EPR2",
+      "candidat_id": "parti_equinoxe"
+    },
+    {
+      "candidat_id": "parti_nouvelle_energie",
+      "valeur": 2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Construire des réacteurs de nouvelle génération et déployer des petits réacteurs, tout en prolongeant les centrales actuelles jusqu'à 60 ans.",
+      "citation_courte": "construction d’EPR de nouvelle génération, déploiement de mini-réacteurs nucléaires",
+      "source_ids": [
+        "pos_enr_lisnard_renouveau_civique"
+      ],
+      "date": "2026-12-11",
+      "statut": "verifie"
+    },
+    {
+      "valeur": 1,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "Lancer un plan de relance de la filière nucléaire, chiffré à 500 milliards d'euros, financé par des fonds européens et nationaux et par l'épargne des Français.",
+      "source_ids": [
+        "l2pp_reconquete_europeennes_2024_energie"
+      ],
+      "date": "2024-05-14",
+      "statut": "verifie",
+      "citation_courte": "Bâtir un plan européen de relance de la filière électronucléaire",
+      "candidat_id": "parti_reconquete"
     },
     {
       "candidat_id": "candidat_marine_le_pen",
@@ -457,10 +524,16 @@
     },
     {
       "candidat_id": "candidat_anasse_kazib",
-      "valeur": null,
+      "valeur": -1,
+      "origine": "declaration",
       "via_parti": false,
-      "source_ids": [],
-      "statut": "non_positionne"
+      "proposition_anonymisee": "Organiser une transition pour sortir du nucléaire, sous le contrôle des travailleurs de l'énergie.",
+      "citation_courte": "Une transition pour sortir du nucléaire",
+      "source_ids": [
+        "l1taxeb_kazib_programme_2022"
+      ],
+      "date": "2021-11-18",
+      "statut": "verifie"
     },
     {
       "candidat_id": "candidat_delphine_batho",
@@ -483,10 +556,16 @@
     },
     {
       "candidat_id": "candidat_antoine_mikolajczak",
-      "valeur": null,
+      "valeur": 1,
+      "origine": "programme",
       "via_parti": false,
-      "source_ids": [],
-      "statut": "non_positionne"
+      "proposition_anonymisee": "Financer la construction de nouveaux réacteurs : prêts publics à EDF pour les EPR2 et crédits pour les petits réacteurs modulaires.",
+      "citation_courte": "nous prêtons deux milliards d’euros à EDF pour les EPR2",
+      "source_ids": [
+        "l2autres_candidats_equinoxe_contre_budget_pdf"
+      ],
+      "date": "2026-11-22",
+      "statut": "verifie"
     },
     {
       "candidat_id": "candidat_clara_egger",
@@ -512,10 +591,17 @@
     },
     {
       "candidat_id": "candidat_natacha_polony",
-      "valeur": null,
+      "valeur": 1,
+      "origine": "declaration",
       "via_parti": false,
-      "source_ids": [],
-      "statut": "non_positionne"
+      "proposition_anonymisee": "Relancer le programme nucléaire en finançant les six nouveaux réacteurs prévus et en soutenant la recherche sur les réacteurs de quatrième génération.",
+      "citation_courte": "je relancerai notre programme nucléaire",
+      "source_ids": [
+        "l1marcheb_polony_cp_20261027",
+        "l1marcheb_polony_meeting_20261212"
+      ],
+      "date": "2026-12-12",
+      "statut": "verifie"
     },
     {
       "candidat_id": "candidat_dominique_de_villepin",
@@ -572,7 +658,7 @@
     },
     {
       "candidat_id": "candidat_florian_philippot",
-      "valeur": 2,
+      "valeur": 1,
       "origine": "programme",
       "via_parti": false,
       "proposition_anonymisee": "Lancer un plan d'investissement massif dans le nucléaire de nouvelle génération et dans l'hydroélectricité.",
@@ -585,10 +671,16 @@
     },
     {
       "candidat_id": "candidat_eric_zemmour",
-      "valeur": null,
+      "valeur": 1,
+      "origine": "declaration",
       "via_parti": false,
-      "source_ids": [],
-      "statut": "non_positionne"
+      "proposition_anonymisee": "Bâtir un plan européen de relance de la filière électronucléaire, chiffré à 500 milliards d'euros et financé par des fonds publics et l'épargne des Européens.",
+      "source_ids": [
+        "pos_th35_reconquete_europeennes_2024"
+      ],
+      "date": "2024-05-14",
+      "statut": "verifie",
+      "citation_courte": "Bâtir un plan européen de relance de la filière électronucléaire"
     }
   ],
   "date_maj": "2026-12-22"

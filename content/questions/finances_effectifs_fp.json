@@ -185,6 +185,55 @@
       "citation_courte": "Revaloriser les salaires des agents, recruter là où les besoins sont criants"
     },
     {
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne",
+      "candidat_id": "parti_generation_ecologie"
+    },
+    {
+      "candidat_id": "parti_lutte_ouvriere",
+      "valeur": -2,
+      "origine": "programme",
+      "proposition_anonymisee": "Créer tout de suite des centaines de milliers d’emplois publics dans les hôpitaux, les Ehpad, l’éducation et les transports publics.",
+      "citation_courte": "on arriverait à des centaines de milliers d’emplois à créer tout de suite",
+      "source_ids": [
+        "reg_prog_arthaud_2027"
+      ],
+      "date": "2026-07-06",
+      "statut": "verifie",
+      "via_parti": false
+    },
+    {
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne",
+      "candidat_id": "parti_equinoxe"
+    },
+    {
+      "candidat_id": "parti_nouvelle_energie",
+      "valeur": 2,
+      "origine": "declaration",
+      "proposition_anonymisee": "Réduire d’environ 400 000 à 450 000 le nombre d’agents publics sur le quinquennat en ne remplaçant pas une partie des départs, à commencer par les fonctions administratives.",
+      "citation_courte": "à peu près quatre cent mille, quatre cent cinquante mille en moins",
+      "source_ids": [
+        "pos_effp_lisnard_faq_fonctionnaires"
+      ],
+      "date": "2026-11-22",
+      "statut": "verifie",
+      "via_parti": false
+    },
+    {
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "l2pp_reconquete_budget2027"
+      ],
+      "statut": "a_verifier",
+      "candidat_id": "parti_reconquete"
+    },
+    {
       "candidat_id": "candidat_marine_le_pen",
       "valeur": 1,
       "origine": "declaration",
@@ -281,7 +330,7 @@
       "source_ids": [
         "reg_prog_arthaud_2027"
       ],
-      "date": "2026-06-26",
+      "date": "2026-07-06",
       "statut": "verifie"
     },
     {
@@ -348,20 +397,29 @@
     {
       "candidat_id": "candidat_nicolas_dupont_aignan",
       "valeur": null,
-      "source_ids": [],
-      "statut": "non_positionne"
+      "via_parti": false,
+      "source_ids": [
+        "pos_fdp_dlf_economie_finances"
+      ],
+      "statut": "a_verifier"
     },
     {
       "candidat_id": "candidat_florian_philippot",
       "valeur": null,
-      "source_ids": [],
-      "statut": "non_positionne"
+      "via_parti": false,
+      "source_ids": [
+        "pos_fdp_philippot_projet_pdf"
+      ],
+      "statut": "a_verifier"
     },
     {
       "candidat_id": "candidat_eric_zemmour",
       "valeur": null,
+      "via_parti": false,
       "source_ids": [
-        "pos_effp_presse_gazette_candidats"
+        "pos_effp_presse_gazette_candidats",
+        "l2droite_nationale_econostrum_knafo_800000",
+        "l2droite_nationale_parlons_politique_knafo_20261207"
       ],
       "statut": "a_verifier"
     }

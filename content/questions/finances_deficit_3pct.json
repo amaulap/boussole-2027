@@ -85,9 +85,7 @@
       "valeur": null,
       "via_parti": false,
       "source_ids": [
-        "reg_prog_lepen_2027_budget",
-        "pos_def3_presse_brusselssignal_lepen",
-        "pos_def3_presse_lcp_regle_or_lepen"
+        "l2droite_nationale_brussels_signal_20261006"
       ],
       "statut": "a_verifier"
     },
@@ -120,14 +118,18 @@
     },
     {
       "candidat_id": "parti_ps",
-      "valeur": null,
+      "valeur": 1,
+      "origine": "declaration",
       "via_parti": false,
+      "proposition_anonymisee": "Ramener le déficit sous 3 % du PIB en 2032, en étalant l'effort plutôt qu'en 2029.",
+      "citation_courte": "d’étaler l’effort jusqu’en 2032",
       "source_ids": [
-        "reg_prog_nfp_legislatives_2024",
+        "l2gs_ps_blatrix_contat_blois_20250830",
         "pos_def3_presse_publicsenat_ps_blois_2025",
-        "pos_def3_presse_lcp_ps_budget_2025"
+        "l2gs_ps_7_priorites_synthese_pdf"
       ],
-      "statut": "a_verifier"
+      "date": "2025-08-30",
+      "statut": "verifie"
     },
     {
       "candidat_id": "parti_lr",
@@ -147,7 +149,7 @@
       "valeur": null,
       "via_parti": false,
       "source_ids": [
-        "reg_prog_nfp_legislatives_2024"
+        "pos_th35_ecologistes_programme_2026"
       ],
       "statut": "a_verifier"
     },
@@ -183,11 +185,17 @@
       "statut": "a_verifier"
     },
     {
-      "candidat_id": "parti_udr",
-      "valeur": null,
       "via_parti": false,
-      "source_ids": [],
-      "statut": "non_positionne"
+      "candidat_id": "parti_udr",
+      "valeur": 1,
+      "origine": "declaration",
+      "proposition_anonymisee": "Affecter 100 milliards d'euros à ramener le déficit public sous 3 % du PIB, sans échéance précisée.",
+      "citation_courte": "réduire le déficit et le ramener sous la barre des 3%",
+      "source_ids": [
+        "l2droite_udr_livret_revolution_fiscale"
+      ],
+      "date": "2025-04-08",
+      "statut": "verifie"
     },
     {
       "candidat_id": "parti_place_publique",
@@ -201,15 +209,69 @@
       "statut": "a_verifier"
     },
     {
-      "candidat_id": "candidat_marine_le_pen",
+      "valeur": -1,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "S'opposer à la règle européenne qui plafonne le déficit public à 3 % du PIB, jugée absurde, et au retour de l'austérité budgétaire qui en découle.",
+      "source_ids": [
+        "l2pp_ge_austerite_20240219"
+      ],
+      "date": "2024-02-19",
+      "statut": "verifie",
+      "citation_courte": "retour aux règles absurdes du Pacte européen de stabilité et de croissance",
+      "candidat_id": "parti_generation_ecologie"
+    },
+    {
       "valeur": null,
       "via_parti": false,
       "source_ids": [
-        "reg_prog_lepen_2027_budget",
-        "pos_def3_presse_brusselssignal_lepen",
-        "pos_def3_presse_lcp_regle_or_lepen"
+        "reg_prog_arthaud_2027"
       ],
-      "statut": "a_verifier"
+      "statut": "a_verifier",
+      "candidat_id": "parti_lutte_ouvriere"
+    },
+    {
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "pos_fdp_equinoxe_contre_budget_2027"
+      ],
+      "statut": "a_verifier",
+      "candidat_id": "parti_equinoxe"
+    },
+    {
+      "valeur": 1,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "S'astreindre à une règle d'or limitant le déficit public de fonctionnement et viser l'équilibre structurel des dépenses et des recettes de l'État.",
+      "source_ids": [
+        "l2pp_ne_etre_maitre"
+      ],
+      "date": "2026-12-10",
+      "statut": "verifie",
+      "citation_courte": "l’équilibrage structurel des dépenses et des recettes",
+      "candidat_id": "parti_nouvelle_energie"
+    },
+    {
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "l2pp_reconquete_budget2027"
+      ],
+      "statut": "a_verifier",
+      "candidat_id": "parti_reconquete"
+    },
+    {
+      "candidat_id": "candidat_marine_le_pen",
+      "valeur": 2,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "Rétablir l'équilibre primaire en dix-huit mois, puis ramener le déficit public sous 3 % du PIB en 2030.",
+      "source_ids": [
+        "l2droite_nationale_brussels_signal_20261006"
+      ],
+      "date": "2026-10-06",
+      "statut": "verifie"
     },
     {
       "candidat_id": "candidat_jean_luc_melenchon",
@@ -301,17 +363,29 @@
     },
     {
       "candidat_id": "candidat_delphine_batho",
-      "valeur": null,
-      "via_parti": false,
-      "source_ids": [],
-      "statut": "non_positionne"
+      "valeur": -1,
+      "origine": "declaration",
+      "via_parti": true,
+      "proposition_anonymisee": "S'opposer à la règle européenne qui plafonne le déficit public à 3 % du PIB, jugée absurde, et au retour de l'austérité budgétaire qui en découle.",
+      "source_ids": [
+        "l2pp_ge_austerite_20240219"
+      ],
+      "date": "2024-02-19",
+      "statut": "verifie"
     },
     {
       "candidat_id": "candidat_antoine_mikolajczak",
-      "valeur": null,
+      "valeur": 1,
+      "origine": "programme",
       "via_parti": false,
-      "source_ids": [],
-      "statut": "non_positionne"
+      "proposition_anonymisee": "Ramener le déficit public à 3,9 % du PIB dès 2027, contre 5,0 % prévus par le Gouvernement, en combinant économies et recettes.",
+      "citation_courte": "nous ramenons le déficit à 3,9% du PIB, dès l’année prochaine",
+      "source_ids": [
+        "l2autres_candidats_equinoxe_contre_budget_pdf",
+        "pos_fdp_equinoxe_contre_budget_2027"
+      ],
+      "date": "2026-11-22",
+      "statut": "verifie"
     },
     {
       "candidat_id": "candidat_clara_egger",
@@ -335,10 +409,17 @@
     },
     {
       "candidat_id": "candidat_natacha_polony",
-      "valeur": null,
+      "valeur": 2,
+      "origine": "declaration",
       "via_parti": false,
-      "source_ids": [],
-      "statut": "non_positionne"
+      "proposition_anonymisee": "Ramener le déficit public sous 3 % du PIB d'ici 2032, tout en préservant les investissements stratégiques.",
+      "citation_courte": "ramener le déficit public sous les 3 % du PIB d’ici 2032",
+      "source_ids": [
+        "l2autres_candidats_polony_meeting_trajectoire",
+        "pos_pp_polony_mesures"
+      ],
+      "date": "2026-12-12",
+      "statut": "verifie"
     },
     {
       "candidat_id": "candidat_dominique_de_villepin",
@@ -355,11 +436,17 @@
       "statut": "verifie"
     },
     {
-      "candidat_id": "candidat_david_lisnard",
-      "valeur": null,
       "via_parti": false,
-      "source_ids": [],
-      "statut": "non_positionne"
+      "candidat_id": "candidat_david_lisnard",
+      "valeur": 1,
+      "origine": "programme",
+      "proposition_anonymisee": "Engager un plan de réduction des déficits publics visant l'équilibre structurel des comptes, sans objectif de 3 % ni échéance précisés.",
+      "citation_courte": "un plan de réduction des déficits et de la dette publics",
+      "source_ids": [
+        "l2droite_lisnard_programme_etre_maitre"
+      ],
+      "date": "2026-12-10",
+      "statut": "verifie"
     },
     {
       "candidat_id": "candidat_nicolas_dupont_aignan",
@@ -381,7 +468,7 @@
       "source_ids": [
         "pos_fdp_philippot_projet_pdf"
       ],
-      "statut": "a_verifier"
+      "statut": "non_positionne"
     },
     {
       "candidat_id": "candidat_eric_zemmour",

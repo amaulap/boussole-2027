@@ -1,0 +1,117 @@
+[
+  {
+    "parti": {
+      "id": "parti_generation_ecologie",
+      "type": "parti",
+      "nom": "Génération Écologie",
+      "statut_declaration": "sans_objet",
+      "statut_source_ids": [
+        "l2pp_ge_equipe"
+      ],
+      "date_maj": "2026-12-22"
+    },
+    "candidat_rattache": {
+      "candidat_id": "candidat_delphine_batho",
+      "parti_id": "parti_generation_ecologie",
+      "lien": "dirigeante du parti et candidate investie",
+      "preuve": "Page officielle « L’équipe » : Delphine Batho est « coordinatrice nationale de Génération Écologie depuis 2018 » (publicsenat : présidente). Résolution de la 15e convention nationale (06/06/2026) : « décide d’investir officiellement Delphine Batho comme candidate de l’écologie à l’élection présidentielle de 2027 ».",
+      "source_ids": [
+        "l2pp_ge_equipe",
+        "l2pp_ge_investiture_batho"
+      ],
+      "lien_etabli": true
+    },
+    "notes": "Domaine à utiliser : generationecologie.fr (www). generation-ecologie.fr (sans www) redirige vers un blog sans rapport. groupe_an non renseigné : appartenance de Batho à un groupe de l’Assemblée non vérifiée dans cette tâche."
+  },
+  {
+    "parti": {
+      "id": "parti_lutte_ouvriere",
+      "type": "parti",
+      "nom": "Lutte ouvrière",
+      "statut_declaration": "sans_objet",
+      "statut_source_ids": [
+        "l2pp_lo_fonctionnement"
+      ],
+      "date_maj": "2026-12-22"
+    },
+    "candidat_rattache": {
+      "candidat_id": "candidat_nathalie_arthaud",
+      "parti_id": "parti_lutte_ouvriere",
+      "lien": "porte-parole nationale du parti et candidate",
+      "preuve": "LO n’a ni président ni secrétaire général : « Les seuls postes […] sont ceux des porte-parole nationaux ou régionaux » (page « Comment fonctionne Lutte Ouvrière ? »). Journal de LO n° 3030 (26/08/2026) : « Nathalie Arthaud, candidate Lutte ouvrière à l’élection présidentielle 2027 » ; entretien republié par le portail de LO (03/06/2026) : « Nathalie Arthaud, porte-parole de Lutte ouvrière » et « que je sois encore porte-parole et candidate ».",
+      "source_ids": [
+        "l2pp_lo_fonctionnement",
+        "l2pp_lo_candidature_3030",
+        "l2pp_lo_interview_porteparole"
+      ],
+      "lien_etabli": true
+    }
+  },
+  {
+    "parti": {
+      "id": "parti_equinoxe",
+      "type": "parti",
+      "nom": "Équinoxe",
+      "statut_declaration": "sans_objet",
+      "statut_source_ids": [
+        "l2pp_equinoxe_candidat"
+      ],
+      "date_maj": "2026-12-22"
+    },
+    "candidat_rattache": {
+      "candidat_id": "candidat_antoine_mikolajczak",
+      "parti_id": "parti_equinoxe",
+      "lien": "candidat investi par les adhérents (n’est pas le dirigeant)",
+      "preuve": "Page officielle : « Antoine Mikolajczak est le candidat à l’élection présidentielle de 2027 pour Équinoxe, suite à l’élection au jugement majoritaire des adhérents du parti. » La présidente du parti est Alexia de Montgolfier (même page, rubrique équipe).",
+      "source_ids": [
+        "l2pp_equinoxe_candidat"
+      ],
+      "lien_etabli": true
+    }
+  },
+  {
+    "parti": {
+      "id": "parti_nouvelle_energie",
+      "type": "parti",
+      "nom": "Nouvelle Énergie",
+      "statut_declaration": "sans_objet",
+      "statut_source_ids": [
+        "l2pp_ne_lisnard_president"
+      ],
+      "date_maj": "2026-12-22"
+    },
+    "candidat_rattache": {
+      "candidat_id": "candidat_david_lisnard",
+      "parti_id": "parti_nouvelle_energie",
+      "lien": "président du parti",
+      "preuve": "Page officielle : « David Lisnard est président de Nouvelle Énergie ». La page « L’équipe » (décembre 2026) porte « Président de Nouvelle Énergie ».",
+      "source_ids": [
+        "l2pp_ne_lisnard_president"
+      ],
+      "lien_etabli": true
+    }
+  },
+  {
+    "parti": {
+      "id": "parti_reconquete",
+      "type": "parti",
+      "nom": "Reconquête",
+      "statut_declaration": "sans_objet",
+      "statut_source_ids": [
+        "l2pp_reconquete_dossier_presse_2024"
+      ],
+      "date_maj": "2026-12-22"
+    },
+    "candidat_rattache": {
+      "candidat_id": "candidat_eric_zemmour",
+      "parti_id": "parti_reconquete",
+      "lien": "président et fondateur du parti (mention de 2024)",
+      "preuve": "Dossier de presse officiel de la liste Reconquête aux européennes (07/05/2024) : « Éric ZEMMOUR […] Président et fondateur de Reconquête! ». Site de campagne ericzemmour.fr : « Parrainer le candidat » et « adhérez à Reconquête! ». Réserve : le site parti-reconquete.fr ne nomme pas de président (mentions légales : « Le président de l’association RECONQUÊTE ») et ne confirme pas la fonction en 2026 ; Sarah Knafo y est « secrétaire générale ». Lien jugé établi (source officielle du parti, non contredite), à confirmer si le relecteur exige un document de 2026.",
+      "source_ids": [
+        "l2pp_reconquete_dossier_presse_2024",
+        "l2pp_reconquete_site_zemmour"
+      ],
+      "lien_etabli": true
+    }
+  }
+]

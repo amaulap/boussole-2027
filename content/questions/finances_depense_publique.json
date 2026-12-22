@@ -117,10 +117,11 @@
     {
       "candidat_id": "parti_ps",
       "valeur": null,
-      "statut": "a_verifier",
+      "via_parti": false,
       "source_ids": [
-        "pos_fdp_presse_moneyvox_contre_budget_ps"
-      ]
+        "l2gs_ps_7_priorites_synthese_pdf"
+      ],
+      "statut": "a_verifier"
     },
     {
       "candidat_id": "parti_lr",
@@ -137,7 +138,7 @@
     },
     {
       "candidat_id": "parti_ecologistes",
-      "valeur": -2,
+      "valeur": -1,
       "statut": "verifie",
       "origine": "declaration",
       "proposition_anonymisee": "Renforcer considérablement les services publics et mettre fin à la politique de coupes budgétaires qui les touche.",
@@ -179,12 +180,18 @@
       "source_ids": []
     },
     {
+      "via_parti": false,
       "candidat_id": "parti_udr",
-      "valeur": null,
-      "statut": "a_verifier",
+      "valeur": 2,
+      "origine": "declaration",
+      "proposition_anonymisee": "Réaliser 200 milliards d'euros d'économies par an sur la dépense publique, pour réduire le déficit et baisser les impôts.",
+      "citation_courte": "Le plan d’économie de l’acte II ajoute 80 milliards d’euros d’économies nouvelles",
       "source_ids": [
-        "pos_fdp_an_qag_1023_ciotti"
-      ]
+        "l2droite_udr_livret_revolution_fiscale",
+        "l2droite_udr_page_gattaz"
+      ],
+      "date": "2025-04-08",
+      "statut": "verifie"
     },
     {
       "candidat_id": "parti_place_publique",
@@ -194,6 +201,62 @@
         "pos_canna_placepublique_acte1"
       ],
       "statut": "a_verifier"
+    },
+    {
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne",
+      "candidat_id": "parti_generation_ecologie"
+    },
+    {
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [
+        "reg_prog_arthaud_2027"
+      ],
+      "statut": "a_verifier",
+      "candidat_id": "parti_lutte_ouvriere"
+    },
+    {
+      "candidat_id": "parti_equinoxe",
+      "valeur": 1,
+      "statut": "verifie",
+      "origine": "programme",
+      "proposition_anonymisee": "Réduire la dépense de 46 milliards d’euros en 2027 sans coupes aveugles, tout en réinvestissant 32 milliards.",
+      "citation_courte": "Nous réduisons la dépense sans coups de rabot aveugles",
+      "source_ids": [
+        "pos_fdp_equinoxe_contre_budget_2027"
+      ],
+      "date": "2026-11-22",
+      "via_parti": false
+    },
+    {
+      "candidat_id": "parti_nouvelle_energie",
+      "valeur": 2,
+      "statut": "verifie",
+      "origine": "programme",
+      "proposition_anonymisee": "Réduire drastiquement la dépense publique, avec une forte dérégulation et une décentralisation de l’action publique vers l’échelon local.",
+      "citation_courte": "la réduction drastique des dépenses publiques",
+      "source_ids": [
+        "reg_prog_lisnard_2027",
+        "l2pp_ne_etre_maitre"
+      ],
+      "date": "2026-12-10",
+      "via_parti": false
+    },
+    {
+      "candidat_id": "parti_reconquete",
+      "valeur": 2,
+      "statut": "verifie",
+      "origine": "programme",
+      "proposition_anonymisee": "Réduire la dépense publique afin de financer d’importantes baisses d’impôts et de taxes.",
+      "citation_courte": "Dépenser moins pour taxer moins",
+      "source_ids": [
+        "reg_prog_zemmour_2027"
+      ],
+      "date": "2026-12-22",
+      "via_parti": false
     },
     {
       "candidat_id": "candidat_marine_le_pen",
@@ -277,11 +340,16 @@
     },
     {
       "candidat_id": "candidat_nathalie_arthaud",
-      "valeur": null,
-      "statut": "a_verifier",
+      "valeur": -1,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Refuser l'austérité et les coupes dans les budgets utiles à la population, et créer des centaines de milliers d'emplois dans les services publics.",
+      "citation_courte": "tailler à la hache dans tous les budgets utiles à la population",
       "source_ids": [
         "reg_prog_arthaud_2027"
-      ]
+      ],
+      "date": "2026-07-06",
+      "statut": "verifie"
     },
     {
       "candidat_id": "candidat_anasse_kazib",
@@ -334,9 +402,17 @@
     },
     {
       "candidat_id": "candidat_natacha_polony",
-      "valeur": null,
-      "statut": "non_positionne",
-      "source_ids": []
+      "valeur": -1,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "Ne pas faire de la baisse de la dépense publique l'instrument principal du redressement : se limiter à supprimer les gaspillages.",
+      "citation_courte": "Supprimer les gaspillages ? Évidemment !",
+      "source_ids": [
+        "l2autres_candidats_polony_meeting_role_etat",
+        "l2autres_candidats_polony_meeting_depense_fiscale"
+      ],
+      "date": "2026-12-12",
+      "statut": "verifie"
     },
     {
       "candidat_id": "candidat_dominique_de_villepin",

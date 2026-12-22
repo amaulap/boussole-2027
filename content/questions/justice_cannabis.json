@@ -56,12 +56,17 @@
   "positions": [
     {
       "candidat_id": "parti_rn",
-      "valeur": null,
+      "valeur": -1,
+      "origine": "declaration",
       "via_parti": false,
+      "proposition_anonymisee": "Durcir la lutte contre la consommation de stupéfiants : porter de 200 à 1 000 euros l'amende forfaitaire pour usage et alourdir les sanctions contre les consommateurs.",
       "source_ids": [
-        "pos_canna_an_amdt306_ripost"
+        "pos_canna_an_amdt306_ripost",
+        "pos_th35_rn_programme_legislatives_2024"
       ],
-      "statut": "a_verifier"
+      "date": "2026-07-01",
+      "statut": "verifie",
+      "citation_courte": "cette dernière passe également par l'assèchement de la consommation"
     },
     {
       "candidat_id": "parti_renaissance",
@@ -171,13 +176,53 @@
       "citation_courte": "Organiser une convention citoyenne sur la politique vis-à-vis des drogues"
     },
     {
-      "candidat_id": "candidat_marine_le_pen",
       "valeur": null,
       "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne",
+      "candidat_id": "parti_generation_ecologie"
+    },
+    {
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne",
+      "candidat_id": "parti_lutte_ouvriere"
+    },
+    {
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne",
+      "candidat_id": "parti_equinoxe"
+    },
+    {
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne",
+      "candidat_id": "parti_nouvelle_energie"
+    },
+    {
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne",
+      "candidat_id": "parti_reconquete"
+    },
+    {
+      "candidat_id": "candidat_marine_le_pen",
+      "valeur": -1,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "Durcir la lutte contre la consommation de stupéfiants : porter de 200 à 1 000 euros l'amende forfaitaire pour usage et alourdir les sanctions contre les consommateurs.",
       "source_ids": [
-        "pos_canna_an_amdt306_ripost"
+        "pos_canna_an_amdt306_ripost",
+        "pos_th35_rn_programme_legislatives_2024"
       ],
-      "statut": "a_verifier"
+      "date": "2026-07-01",
+      "statut": "verifie",
+      "citation_courte": "cette dernière passe également par l'assèchement de la consommation"
     },
     {
       "candidat_id": "candidat_jean_luc_melenchon",
@@ -257,10 +302,16 @@
     },
     {
       "candidat_id": "candidat_anasse_kazib",
-      "valeur": null,
+      "valeur": 2,
+      "origine": "declaration",
       "via_parti": false,
-      "source_ids": [],
-      "statut": "non_positionne"
+      "proposition_anonymisee": "Légaliser, sous contrôle de l'État et avec un suivi médical, le cannabis et l'ensemble des substances stupéfiantes et addictives.",
+      "citation_courte": "il faut légaliser, sous contrôle de l’État et avec un suivi médical",
+      "source_ids": [
+        "l1taxeb_kazib_programme_2022"
+      ],
+      "date": "2021-11-18",
+      "statut": "verifie"
     },
     {
       "candidat_id": "candidat_delphine_batho",

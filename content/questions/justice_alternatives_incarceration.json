@@ -73,21 +73,18 @@
   "positions": [
     {
       "candidat_id": "parti_rn",
-      "valeur": -2,
-      "origine": "vote",
+      "valeur": -1,
+      "origine": "declaration",
       "via_parti": false,
-      "proposition_anonymisee": "A voté pour l'article supprimant le principe d'aménagement des peines de prison ferme d'un an ou moins (avril 2025).",
+      "proposition_anonymisee": "Limiter les aménagements et réductions de peine, en particulier pour les atteintes aux personnes, et reconvertir des lieux en établissements de détention à basse sécurité pour les peines courtes.",
       "source_ids": [
-        "pos_altinc_an_scrutin_1243",
-        "pos_altinc_an_rapport_1187",
-        "pos_altinc_an_ta91",
-        "pos_altinc_an_cr_cion_lois_20260401"
+        "pos_th35_rn_programme_legislatives_2024"
       ],
-      "date": "2025-04-03",
+      "date": "2024-06-25",
       "statut": "verifie"
     },
     {
-      "candidat_id": "parti_renaissance",
+      "candidat_id": "parti_rn",
       "valeur": -2,
       "origine": "vote",
       "via_parti": false,
@@ -111,6 +108,21 @@
         "pos_altinc_attal_remises_amenagements"
       ],
       "date": "2026-12-12",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_renaissance",
+      "valeur": -2,
+      "origine": "vote",
+      "via_parti": false,
+      "proposition_anonymisee": "A voté pour l'article supprimant le principe d'aménagement des peines de prison ferme d'un an ou moins (avril 2025).",
+      "source_ids": [
+        "pos_altinc_an_scrutin_1243",
+        "pos_altinc_an_rapport_1187",
+        "pos_altinc_an_ta91",
+        "pos_altinc_an_cr_cion_lois_20260401"
+      ],
+      "date": "2025-04-03",
       "statut": "verifie"
     },
     {
@@ -190,6 +202,18 @@
     },
     {
       "candidat_id": "parti_horizons",
+      "valeur": -1,
+      "origine": "programme",
+      "proposition_anonymisee": "Prononcer des peines de prison courtes dès la première infraction et créer des places de prison dédiées aux courtes peines.",
+      "citation_courte": "Des peines de prison courtes, dès la première infraction.",
+      "source_ids": [
+        "pos_prison_philippe_justice"
+      ],
+      "date": "2026-11-18",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_horizons",
       "valeur": -2,
       "origine": "vote",
       "via_parti": false,
@@ -201,18 +225,6 @@
         "pos_altinc_an_cr_cion_lois_20260401"
       ],
       "date": "2025-04-03",
-      "statut": "verifie"
-    },
-    {
-      "candidat_id": "parti_horizons",
-      "valeur": -1,
-      "origine": "programme",
-      "proposition_anonymisee": "Prononcer des peines de prison courtes dès la première infraction et créer des places de prison dédiées aux courtes peines.",
-      "citation_courte": "Des peines de prison courtes, dès la première infraction.",
-      "source_ids": [
-        "pos_prison_philippe_justice"
-      ],
-      "date": "2026-11-18",
       "statut": "verifie"
     },
     {
@@ -260,14 +272,63 @@
       "citation_courte": "Déployer massivement la justice restaurative et les travaux d’intérêt général (TIG)"
     },
     {
-      "candidat_id": "candidat_marine_le_pen",
       "valeur": null,
       "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne",
+      "candidat_id": "parti_generation_ecologie"
+    },
+    {
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne",
+      "candidat_id": "parti_lutte_ouvriere"
+    },
+    {
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne",
+      "candidat_id": "parti_equinoxe"
+    },
+    {
+      "candidat_id": "parti_nouvelle_energie",
+      "valeur": -1,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Mettre fin aux aménagements de peine décidés dès l'audience et appliquer une sanction, même courte, dès la première infraction.",
+      "citation_courte": "mettre fin aux aménagements dès l’audience",
       "source_ids": [
-        "pos_altinc_lepen_discours_orleans",
-        "reg_prog_lepen_2027"
+        "pos_altinc_lisnard_securite"
       ],
-      "statut": "a_verifier"
+      "date": "2026-11-17",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_reconquete",
+      "valeur": -1,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Mettre fin aux aménagements de peine.",
+      "citation_courte": "Fin des aménagements de peine",
+      "source_ids": [
+        "reg_prog_zemmour_2027"
+      ],
+      "date": "2026-12-22",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "candidat_marine_le_pen",
+      "valeur": -1,
+      "origine": "declaration",
+      "via_parti": true,
+      "proposition_anonymisee": "Limiter les aménagements et réductions de peine, en particulier pour les atteintes aux personnes, et reconvertir des lieux en établissements de détention à basse sécurité pour les peines courtes.",
+      "source_ids": [
+        "pos_th35_rn_programme_legislatives_2024"
+      ],
+      "date": "2024-06-25",
+      "statut": "verifie"
     },
     {
       "candidat_id": "candidat_jean_luc_melenchon",
@@ -453,10 +514,9 @@
       "valeur": null,
       "via_parti": false,
       "source_ids": [
-        "pos_fdp_philippot_projet_pdf",
-        "reg_prog_philippot_2027"
+        "pos_fdp_philippot_projet_pdf"
       ],
-      "statut": "non_positionne"
+      "statut": "a_verifier"
     },
     {
       "candidat_id": "candidat_eric_zemmour",

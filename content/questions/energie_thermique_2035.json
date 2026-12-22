@@ -109,7 +109,7 @@
     },
     {
       "candidat_id": "parti_lfi",
-      "valeur": 2,
+      "valeur": 1,
       "origine": "programme",
       "via_parti": false,
       "proposition_anonymisee": "Convertir à l'électrique, d'ici 2032, la production nationale de voitures thermiques et hybrides, afin de devancer la fin de vente des voitures thermiques neuves prévue en 2035.",
@@ -269,6 +269,47 @@
       "statut": "verifie"
     },
     {
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne",
+      "candidat_id": "parti_generation_ecologie"
+    },
+    {
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne",
+      "candidat_id": "parti_lutte_ouvriere"
+    },
+    {
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne",
+      "candidat_id": "parti_equinoxe"
+    },
+    {
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne",
+      "candidat_id": "parti_nouvelle_energie"
+    },
+    {
+      "candidat_id": "parti_reconquete",
+      "valeur": -2,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "Supprimer l'interdiction européenne de vente des voitures neuves à moteur thermique à partir de 2035.",
+      "citation_courte": "Supprimer l’interdiction de la vente de véhicules thermiques à l’horizon 2035",
+      "source_ids": [
+        "pos_th35_reconquete_europeennes_2024"
+      ],
+      "date": "2024-05-14",
+      "statut": "verifie"
+    },
+    {
       "candidat_id": "candidat_marine_le_pen",
       "valeur": -2,
       "origine": "declaration",
@@ -283,7 +324,7 @@
     },
     {
       "candidat_id": "candidat_jean_luc_melenchon",
-      "valeur": 2,
+      "valeur": 1,
       "origine": "programme",
       "via_parti": false,
       "proposition_anonymisee": "Convertir à l'électrique, d'ici 2032, la production nationale de voitures thermiques et hybrides, afin de devancer la fin de vente des voitures thermiques neuves prévue en 2035.",

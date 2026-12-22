@@ -115,12 +115,16 @@
     },
     {
       "candidat_id": "parti_ps",
-      "valeur": null,
+      "valeur": 1,
+      "origine": "programme",
       "via_parti": false,
+      "proposition_anonymisee": "Rénover l'ensemble du parc pénitentiaire et y ajouter un effort de construction de nouvelles places pour garantir la dignité de la détention.",
+      "citation_courte": "un effort de construction de nouvelles places pour garantir la dignité de la détention",
       "source_ids": [
-        "reg_prog_nfp_legislatives_2024"
+        "pos_canna_ps_projet_securites"
       ],
-      "statut": "a_verifier"
+      "date": "2026-06-11",
+      "statut": "verifie"
     },
     {
       "candidat_id": "parti_lr",
@@ -133,12 +137,16 @@
     },
     {
       "candidat_id": "parti_ecologistes",
-      "valeur": null,
+      "valeur": -2,
+      "origine": "programme",
       "via_parti": false,
+      "proposition_anonymisee": "Adopter un moratoire sur la construction de nouvelles places de prison, hors remplacement des établissements insalubres, et limiter la surpopulation à 100 % des capacités.",
+      "citation_courte": "Adopter un moratoire sur la construction de nouvelles places de prison",
       "source_ids": [
-        "reg_prog_nfp_legislatives_2024"
+        "pos_th35_ecologistes_programme_2026"
       ],
-      "statut": "a_verifier"
+      "date": "2026-07-15",
+      "statut": "verifie"
     },
     {
       "candidat_id": "parti_modem",
@@ -182,6 +190,53 @@
         "pos_canna_placepublique_acte1"
       ],
       "statut": "a_verifier"
+    },
+    {
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne",
+      "candidat_id": "parti_generation_ecologie"
+    },
+    {
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne",
+      "candidat_id": "parti_lutte_ouvriere"
+    },
+    {
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne",
+      "candidat_id": "parti_equinoxe"
+    },
+    {
+      "candidat_id": "parti_nouvelle_energie",
+      "valeur": 2,
+      "origine": "declaration",
+      "via_parti": false,
+      "proposition_anonymisee": "Construire 20 000 places de prison en délégation de service public, en faisant contribuer les détenus à leur coût.",
+      "citation_courte": "Nous construirons enfin les vingt mille places de prison",
+      "source_ids": [
+        "pos_prison_lisnard_vingt_mille_places"
+      ],
+      "date": "2026-07-03",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_reconquete",
+      "valeur": 2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Construire 100 000 places de prison en deux ans.",
+      "citation_courte": "construction de 100 000 places de prison en 24 mois",
+      "source_ids": [
+        "reg_prog_zemmour_2027"
+      ],
+      "date": "2026-12-22",
+      "statut": "verifie"
     },
     {
       "candidat_id": "candidat_marine_le_pen",

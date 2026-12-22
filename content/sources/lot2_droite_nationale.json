@@ -1,0 +1,52 @@
+[
+  {
+    "id": "l2droite_nationale_brussels_signal_20261006",
+    "organisme": "Brussels Signal",
+    "titre": "RN sets out budget plans with a deficit below 3 per cent and €140 billion in savings",
+    "url": "https://brusselssignal.eu/2026/10/rn-sets-out-budget-plans-with-a-deficit-below-3-per-cent-and-e140-billion-in-savings/",
+    "date_consultation": "2026-12-22",
+    "date_publication": "2026-10-06",
+    "type": "declaration",
+    "note": "Article de presse lu le 2026-12-22 (HTML complet), daté du 6 octobre 2026, qui cite entre guillemets (en anglais) Mme Le Pen lors de sa présentation au siège du RN, M. Bardella à ses côtés : « The policy I will pursue will restore a primary balance in 18 months, then reach a public deficit below 3 per cent in 2030 ». Typé « declaration » parce que la déclaration est citée mot pour mot et datée (GUIDE_CODAGE §1.3, même traitement que pos_effp_lepen_contre_budget_2026). Le texte français original de la conférence n'a pas été trouvé en ligne : les articles AFP, Euronews et Moneyvox confirment l'objectif sans le citer entre guillemets."
+  },
+  {
+    "id": "l2droite_nationale_brut_lepen_zucman_20251028",
+    "organisme": "Brut",
+    "titre": "Budget : le Rassemblement national s'opposera à la version allégée de la taxe Zucman proposée par le Parti socialiste",
+    "url": "https://www.brut.media/fr/articles/budget-le-rassemblement-national-sopposera-a-la-version-allegee-de-la-taxe-zucman-proposee-par-le-parti-socialiste",
+    "date_consultation": "2026-12-22",
+    "date_publication": "2025-10-28",
+    "type": "declaration",
+    "note": "Article lu le 2026-12-22 (HTML complet). Il cite Marine Le Pen « depuis l'Assemblée nationale » et intègre son tweet du 28 octobre 2025 (@MLP_officiel) : « Pour nous, la taxe Zucman, c'est non. Ni \"light\", ni \"hard\", ni rien du tout. ». La date de publication de la page affiche « 17/11/2025 » alors que le tweet et les propos datent du 28 octobre 2025 : date retenue = celle de la déclaration (28/10/2025). Typé « declaration » : déclaration citée mot pour mot et datée (GUIDE_CODAGE §1.3). Contexte (GUIDE §4, ajouté à l'intégration du lot 2) : Mme Le Pen s'exprime comme présidente du groupe Rassemblement National à l'Assemblée nationale, devant la presse, le 28/10/2025, pendant l'examen du budget 2026 (refus de la version allégée de l'impôt plancher proposée par le PS) ; « Pour nous » désigne le groupe et le parti."
+  },
+  {
+    "id": "l2droite_nationale_an_amdt692_dupont_aignan_2023",
+    "organisme": "Assemblée nationale",
+    "titre": "Amendement n° 692 (art. 7) au projet de loi relatif aux jeux Olympiques et Paralympiques de 2024 (n° 939), présenté par M. Dupont-Aignan",
+    "url": "https://www.assemblee-nationale.fr/dyn/16/amendements/0939/AN/692.pdf",
+    "date_consultation": "2026-12-22",
+    "date_publication": "2023-03-16",
+    "type": "declaration",
+    "note": "PDF lu le 2026-12-22 : amendement du 16 mars 2023, présenté par le seul M. Dupont-Aignan, sort « Rejeté ». Dispositif : « Supprimer cet article. » (article 7 : analyse algorithmique expérimentale des images de vidéosurveillance). Exposé : surveillance « à la chinoise », « ne peut aboutir qu'à l'autoritarisme ». Déclaration ancienne (mars 2023, loi JO 2024) : aucune déclaration plus récente trouvée au 2026-12-22 ; elle visait l'expérimentation, la question porte sur sa pérennisation."
+  },
+  {
+    "id": "l2droite_nationale_econostrum_knafo_800000",
+    "organisme": "Econostrum",
+    "titre": "« Supprimer 800 000 postes » : Sarah Knafo défend une réduction de 14 % de la fonction publique",
+    "url": "https://econostrum.info/fonction-publique-sarah-knafo-cible-800-000-postes/",
+    "date_consultation": "2026-12-22",
+    "date_publication": "2026-11-09",
+    "type": "presse",
+    "note": "Piste seulement (Zemmour, effectifs de la fonction publique). Article lu le 2026-12-22 : la proposition de supprimer 800 000 postes est attribuée à Sarah Knafo (secrétaire générale de Reconquête, députée européenne), aux Rencontres de l'Avenir à Saint-Raphaël, et non à M. Zemmour ; l'article précise qu'aucune suppression n'est décidée et que les modalités restent à préciser pour 2027."
+  },
+  {
+    "id": "l2droite_nationale_parlons_politique_knafo_20261207",
+    "organisme": "Parlons Politique",
+    "titre": "Moins d'agents publics et moins de droits de succession : qui bénéficierait des choix proposés par Reconquête ?",
+    "url": "https://www.parlons-politique.fr/elections/moins-dagents-publics-et-moins-de-droits-de-succession-qui-beneficierait-des-choix-proposes-par-reconquete_32648/",
+    "date_consultation": "2026-12-22",
+    "date_publication": "2026-12-08",
+    "type": "presse",
+    "note": "Piste seulement (Zemmour, effectifs de la fonction publique). Article du 8 décembre 2026 lu le 2026-12-22 : il rapporte l'intervention télévisée de Sarah Knafo du 7 décembre 2026 (800 000 postes sur le quinquennat, sans remplacer une partie des départs, « ministère par ministère »). Aucune citation textuelle de M. Zemmour sur ce point."
+  }
+]

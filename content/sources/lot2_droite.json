@@ -1,0 +1,72 @@
+[
+  {
+    "id": "l2droite_lisnard_faq_carburant",
+    "organisme": "Nouvelle Énergie (mouvement de David Lisnard)",
+    "titre": "Quel candidat à la présidentielle 2027 veut faire baisser le prix du carburant ?",
+    "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-faire-baisser-le-prix-du-carburant/",
+    "date_consultation": "2026-12-22",
+    "date_publication": "2026-10-16",
+    "type": "declaration",
+    "note": "Page du mouvement « Mis à jour le 16 octobre 2026 », qui date et cite les propos de David Lisnard : publication du 6 avril 2026 (« Une baisse « flash » des surtaxes sur le carburant, y compris ciblée sur des secteurs économiques exposés, était évidemment trop simple en Bureaucratistan »), publication du 10 avril 2026 (« baisser les dépenses publiques qui rendent ces taxes nécessaires »), proposition de suspendre six mois l'obligation CEE sur les carburants (22 septembre 2026). Page lue le 2026-12-22."
+  },
+  {
+    "id": "l2droite_lisnard_faq_baisser_impots",
+    "organisme": "Nouvelle Énergie (mouvement de David Lisnard)",
+    "titre": "Quel candidat à la présidentielle 2027 veut baisser les impôts ?",
+    "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-baisser-les-impots/",
+    "date_consultation": "2026-12-22",
+    "date_publication": "2026-11-27",
+    "type": "declaration",
+    "note": "Page du mouvement « Mis à jour le 27 novembre 2026 ». Elle rapporte le Campus de La Gagne (Cannes) du 29 août 2026 : « Il écarte une hausse d’impôt : augmenter l’impôt n’est pas possible en France, parce qu’il y a trop d’impôts, trop de fiscalité, trop de charges ». Formulation de la page (discours indirect), pas verbatim de l'orateur. Page lue le 2026-12-22."
+  },
+  {
+    "id": "l2droite_lisnard_programme_etre_maitre",
+    "organisme": "Nouvelle Énergie (mouvement de David Lisnard)",
+    "titre": "Notre programme — Être maître de notre destin",
+    "url": "https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/",
+    "date_consultation": "2026-12-22",
+    "date_publication": "2026-12-10",
+    "type": "programme",
+    "note": "Page non datée ; le plan du site (pages-sitemap.xml) donne une dernière modification au 2026-12-10, date retenue. Page lue le 2026-12-22. Passage : « Pour un plan de réduction des déficits et de la dette publics. [...] D’abord par un plan de lutte contre les gaspillages et doublons pendant 5 ans, puis par l’équilibrage structurel des dépenses et des recettes ». Aucun objectif chiffré de déficit (3 %) ni échéance."
+  },
+  {
+    "id": "l2droite_lisnard_faq_ecologie",
+    "organisme": "Nouvelle Énergie (mouvement de David Lisnard)",
+    "titre": "Quel candidat à la présidentielle 2027 défend une écologie pragmatique et non punitive ?",
+    "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-defend-une-ecologie-pragmatique-et-non-punitive/",
+    "date_consultation": "2026-12-22",
+    "date_publication": "2026-11-27",
+    "type": "declaration",
+    "note": "Page « Mis à jour le 27 novembre 2026 ». Rapporte le meeting de la Maison de la Mutualité (Paris) du 20 janvier 2026 : David Lisnard « dit n’avoir rien contre les éoliennes et le solaire, à choisir localement, en subsidiarité, pour de l’autoconsommation » mais refuse « deux colonnes vertébrales » (intermittent / nucléaire). Discours indirect. Piste a_verifier seulement : position ambiguë, le programme (« énergies renouvelables dérogatoires ») ne nomme pas l'éolien terrestre."
+  },
+  {
+    "id": "l2droite_udr_livret_revolution_fiscale",
+    "organisme": "Union des droites pour la République (groupe UDR) — Grand Forum des Libertés",
+    "titre": "Livret du colloque « Pour une révolution fiscale » (Acte II du Grand Forum des Libertés, 8 avril 2025), mot du président Éric Ciotti",
+    "url": "https://assets.nationbuilder.com/amisdericciotti/mailings/3492/attachments/original/Livret_Colloque_-_Pour_une_re%CC%81volution_Fiscale_-_8_avril__2025_compressed_%281%29.pdf?1744211352",
+    "date_consultation": "2026-12-22",
+    "date_publication": "2025-04-08",
+    "type": "declaration",
+    "note": "Livret PDF (texte extrait par pdftotext le 2026-12-22) publié par l'UDR (lien depuis https://www.udr.fr/pierregattazudr), ouvert par le mot d'Éric Ciotti, président de l'UDR. Plan présenté comme celui du « Groupe UDR ». Plan de 2025 (antérieur à la campagne 2027), utilisé comme déclaration datée. Passages : « Supprimer totalement l’Impôt sur la Fortune Immobilière (IFI). » ; « Le plan d’économie de l’acte II ajoute 80 milliards d’euros d’économies nouvelles » (120 + 80 = 200 Md€ de baisse de la dépense publique) ; « 100 milliards d’euros pour réduire le déficit et le ramener sous la barre des 3%. » (sans échéance)."
+  },
+  {
+    "id": "l2droite_udr_page_gattaz",
+    "organisme": "Union des droites pour la République (site du parti)",
+    "titre": "L'UDR a reçu Pierre Gattaz pour présenter sa révolution fiscale",
+    "url": "https://www.udr.fr/pierregattazudr",
+    "date_consultation": "2026-12-22",
+    "date_publication": "2025-04-08",
+    "type": "declaration",
+    "note": "Page du parti, non datée ; compte rendu de l'Acte II du Grand Forum des Libertés (colloque du 8 avril 2025, d'après le nom du livret qu'elle lie). Reprend : « Suppression de l’IFI, impôt injuste qui pénalise l’investissement national » et « 200 milliards d’euros pour baisser les impôts, réduire le déficit et relancer notre économie ». Page lue le 2026-12-22."
+  },
+  {
+    "id": "l2droite_ps_20260915_retailleau_cee",
+    "organisme": "Public Sénat",
+    "titre": "Logement : Bruno Retailleau propose de déduire de l'impôt les intérêts d'emprunt pour un prêt immobilier, en fonction du nombre d'enfants (conférence de presse du 15 septembre 2026)",
+    "url": "https://www.publicsenat.fr/actualites/politique/essence-energie-logement-travail-bruno-retailleau-promet-daugmenter-le-pouvoir-dachat-des-francais-sans-un-euro-de-dette-en-plus",
+    "date_consultation": "2026-12-22",
+    "date_publication": "2026-09-15",
+    "type": "presse",
+    "note": "Article lu le 2026-12-22 (publié le 15/09/2026). Rapporte que Bruno Retailleau, patron de LR, veut baisser le prix des carburants « sans un euro de dette » par la suppression des certificats d'économies d'énergie (CEE), « une taxe qui représente environ 15 centimes par litre » (formulation du journaliste). Les CEE ne sont pas la composante carbone : piste a_verifier, à confirmer par une page de son projet ou une déclaration directe."
+  }
+]

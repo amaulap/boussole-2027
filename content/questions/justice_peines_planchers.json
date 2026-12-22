@@ -197,6 +197,53 @@
       "statut": "a_verifier"
     },
     {
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne",
+      "candidat_id": "parti_generation_ecologie"
+    },
+    {
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne",
+      "candidat_id": "parti_lutte_ouvriere"
+    },
+    {
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "non_positionne",
+      "candidat_id": "parti_equinoxe"
+    },
+    {
+      "candidat_id": "parti_nouvelle_energie",
+      "valeur": 1,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Rétablir les peines minimales pour les récidivistes et appliquer une sanction, même courte, dès la première infraction.",
+      "citation_courte": "rétablir les peines planchers pour les récidivistes",
+      "source_ids": [
+        "pos_altinc_lisnard_securite"
+      ],
+      "date": "2026-11-17",
+      "statut": "verifie"
+    },
+    {
+      "candidat_id": "parti_reconquete",
+      "valeur": 2,
+      "origine": "programme",
+      "via_parti": false,
+      "proposition_anonymisee": "Instaurer des peines minimales et mettre fin aux aménagements de peine.",
+      "citation_courte": "Peines plancher et loi anti-casseurs",
+      "source_ids": [
+        "reg_prog_zemmour_2027"
+      ],
+      "date": "2026-12-22",
+      "statut": "verifie"
+    },
+    {
       "candidat_id": "candidat_marine_le_pen",
       "valeur": 2,
       "origine": "declaration",
