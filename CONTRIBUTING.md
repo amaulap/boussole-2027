@@ -5,7 +5,7 @@ doit donc être vérifiable.
 
 ## Signaler une erreur
 
-Ouvre un signalement dans le dépôt du projet (<URL_DU_DEPOT>, à renseigner une fois le dépôt publié) en indiquant :
+Ouvre un signalement dans le dépôt du projet (https://github.com/amaulap/boussole-2027, à renseigner une fois le dépôt publié) en indiquant :
 
 - **Où** : la question (identifiant du fichier dans `content/questions/`) et l'élément concerné (chiffre, position
   d'un candidat ou d'un parti, argument, formulation de la question).
