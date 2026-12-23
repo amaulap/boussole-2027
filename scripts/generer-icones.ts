@@ -82,4 +82,6 @@ function png(taille: number, maskable: boolean): Buffer {
 writeFileSync('public/icon-192.png', png(192, false))
 writeFileSync('public/icon-512.png', png(512, false))
 writeFileSync('public/icon-maskable-512.png', png(512, true))
+// iOS : icône opaque pleine (iOS arrondit lui-même les coins)
+writeFileSync('public/apple-touch-icon.png', png(180, true))
 console.log('Icônes générées dans public/.')
