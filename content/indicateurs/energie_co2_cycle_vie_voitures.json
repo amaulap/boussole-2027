@@ -1,0 +1,33 @@
+{
+  "id": "energie_co2_cycle_vie_voitures",
+  "titre": "Gaz à effet de serre d'une voiture moyenne sur toute sa vie, vendue en 2025 dans l'UE",
+  "unite": "g CO₂e par km",
+  "serie": [
+    {
+      "periode": "Essence",
+      "valeur": 235
+    },
+    {
+      "periode": "Diesel",
+      "valeur": 234
+    },
+    {
+      "periode": "Hybride",
+      "valeur": 188
+    },
+    {
+      "periode": "Hybride rechargeable",
+      "valeur": 163
+    },
+    {
+      "periode": "Électrique",
+      "valeur": 63
+    }
+  ],
+  "source_ids": [
+    "v35_icct_2025"
+  ],
+  "nature": "projection",
+  "hypotheses": "Voiture de taille moyenne utilisée 20 ans ; électricité moyenne de l'UE attendue entre 2025 et 2044 ; consommations en conditions réelles.",
+  "note_methodo": "ICCT, analyse du cycle de vie publiée en juillet 2025 : fabrication du véhicule et de la batterie, recyclage, carburant ou électricité, entretien."
+}

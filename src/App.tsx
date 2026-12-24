@@ -10,6 +10,7 @@ import Methode from './screens/Methode'
 import Limites from './screens/Limites'
 import Journal from './screens/Journal'
 import Parametres from './screens/Parametres'
+import Lexique from './screens/Lexique'
 
 const NOM_APP = 'Boussole 2027'
 
@@ -26,12 +27,14 @@ function titreDeRoute(route: Route): string {
     case 'methode': return `Méthode — ${NOM_APP}`
     case 'limites': return `Limites — ${NOM_APP}`
     case 'journal': return `Journal de bord — ${NOM_APP}`
+    case 'lexique': return `Lexique — ${NOM_APP}`
     case 'parametres': return `Mes données — ${NOM_APP}`
   }
 }
 
 const LIENS: Array<{ route: Route; libelle: string; actif: Array<Route['nom']> }> = [
   { route: { nom: 'carte' }, libelle: 'Quêtes', actif: ['carte', 'question'] },
+  { route: { nom: 'lexique' }, libelle: 'Lexique', actif: ['lexique'] },
   { route: { nom: 'resultats' }, libelle: 'Résultats', actif: ['resultats'] },
   { route: { nom: 'journal' }, libelle: 'Journal', actif: ['journal'] },
   { route: { nom: 'methode' }, libelle: 'Méthode', actif: ['methode'] },
@@ -94,6 +97,7 @@ export default function App() {
           {route.nom === 'methode' && <Methode />}
           {route.nom === 'limites' && <Limites />}
           {route.nom === 'journal' && <Journal />}
+          {route.nom === 'lexique' && <Lexique id={route.id} />}
           {route.nom === 'parametres' && <Parametres />}
         </BarriereErreur>
       </main>

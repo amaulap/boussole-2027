@@ -10,6 +10,7 @@ export type Route =
   | { nom: 'limites' }
   | { nom: 'journal' }
   | { nom: 'parametres' }
+  | { nom: 'lexique'; id?: string }
 
 /** Décode un segment d'URL ; un segment mal encodé (ex. « %E0 ») est gardé tel quel au lieu de faire planter l'app. */
 function decoder(segment: string): string {
@@ -30,11 +31,13 @@ export function parseHash(hash: string): Route {
     case 'limites': return { nom: 'limites' }
     case 'journal': return { nom: 'journal' }
     case 'parametres': return { nom: 'parametres' }
+    case 'lexique': return parts[1] ? { nom: 'lexique', id: parts[1] } : { nom: 'lexique' }
     default: return { nom: 'accueil' }
   }
 }
 
 export function href(r: Route): string {
+  if (r.nom === 'lexique' && r.id) return `#/lexique/${encodeURIComponent(r.id)}`
   return r.nom === 'question' ? `#/question/${encodeURIComponent(r.id)}` : r.nom === 'accueil' ? '#/' : `#/${r.nom}`
 }
 

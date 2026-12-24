@@ -1,0 +1,86 @@
+[
+  {
+    "id": "tc_dgec_prix_1218",
+    "organisme": "Ministère de la Transition écologique (DGEC)",
+    "titre": "Cours, prix et marges des produits pétroliers, semaine du 18 décembre 2026",
+    "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/NPG-2026.12.18.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "statistique_officielle",
+    "note": "Extrait : « gazole 189,19 TTC, 96,91 hors toutes taxes (c€/l, 18 décembre 2026) »"
+  },
+  {
+    "id": "tc_cpo_2019",
+    "organisme": "Conseil des prélèvements obligatoires",
+    "titre": "La fiscalité environnementale au défi de l'urgence climatique (septembre 2019)",
+    "url": "https://www.connaissancedesenergies.org/sites/connaissancedesenergies.org/files/pdf-actualites/20190918-CPO-fiscalite-environnementale_0.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extrait : « le manque de transparence dans l'utilisation des recettes supplémentaires a réduit encore les chances d'acceptation »"
+  },
+  {
+    "id": "tc_cpo_2026",
+    "organisme": "Conseil des prélèvements obligatoires",
+    "titre": "Quel avenir pour la fiscalité de l'énergie ? (juin 2026)",
+    "url": "https://www.ccomptes.fr/sites/default/files/2026-06/20260603-Quel-avenir-pour-la-fiscalite-de-l-energie.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extrait : « la composante carbone a été gelée à son niveau de 2018, soit 44,6 € par tonne »",
+    "date_publication": "2026-06-03"
+  },
+  {
+    "id": "tc_insee_ia117",
+    "organisme": "Insee",
+    "titre": "Taxer les émissions des entreprises ou taxer celles des ménages : effets selon les revenus et les territoires (Insee Analyses n° 117)",
+    "url": "https://www.insee.fr/fr/statistiques/8887123",
+    "date_consultation": "2026-12-24",
+    "type": "etude",
+    "note": "Extrait : « Les ménages du rural non périurbain dépensent 2,7 fois plus en énergies fossiles que ceux du grand centre urbain de Paris »",
+    "date_publication": "2026-03-26"
+  },
+  {
+    "id": "tc_cae_note50_texte",
+    "organisme": "Conseil d'analyse économique",
+    "titre": "Pour le climat : une taxe juste, pas juste une taxe (note n° 50, mars 2019)",
+    "url": "https://cae-eco.fr/static/pdf/cae-note050v2.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "etude",
+    "note": "Extrait : « plus de 90 % des ménages des 5 ou 6 premiers déciles gagnent à la mise en place de la réforme »"
+  },
+  {
+    "id": "tc_bafu_particuliers",
+    "organisme": "Office fédéral de l'environnement (Suisse)",
+    "titre": "Taxe sur le CO₂ pour les particuliers",
+    "url": "https://www.bafu.admin.ch/fr/taxe-co2-particuliers",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extrait : « La Confédération prélève une taxe de 120 francs pour chaque tonne de CO2 »"
+  },
+  {
+    "id": "tc_bafu_2027",
+    "organisme": "Office fédéral de l'environnement (Suisse)",
+    "titre": "En 2027, un montant de 527 millions de francs sera reversé à la population",
+    "url": "https://www.bafu.admin.ch/fr/taxeco22027",
+    "date_consultation": "2026-12-24",
+    "type": "declaration",
+    "note": "Extrait : « Cette somme provenant de la taxe sur le CO₂ et de la taxe sur les COV s'élève à 57 fr. par personne »",
+    "date_publication": "2026-10-19"
+  },
+  {
+    "id": "tc_canada_2025",
+    "organisme": "Ministère des Finances du Canada",
+    "titre": "Removing the consumer carbon price, effective April 1, 2025",
+    "url": "https://www.canada.ca/en/department-finance/news/2025/03/removing-the-consumer-carbon-price-effective-april-1-2025.html",
+    "date_consultation": "2026-12-24",
+    "type": "declaration",
+    "note": "Extrait : « The Government of Canada has made regulations that cease the application of the federal fuel charge, effective April 1, 2025. »"
+  },
+  {
+    "id": "tc_ce_ets2",
+    "organisme": "Commission européenne",
+    "titre": "ETS2: buildings, road transport and additional sectors",
+    "url": "https://climate.ec.europa.eu/eu-action/carbon-markets/ets2-buildings-road-transport-and-additional-sectors_en",
+    "date_consultation": "2026-12-24",
+    "type": "organisation_internationale",
+    "note": "Extrait : « The ETS2 will become fully operational in 2028. »"
+  }
+]

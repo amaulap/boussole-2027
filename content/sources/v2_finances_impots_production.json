@@ -1,0 +1,41 @@
+[
+  {
+    "id": "ipr_sp_is",
+    "organisme": "Service Public Entreprendre",
+    "titre": "Impôt sur les sociétés",
+    "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F23575",
+    "date_consultation": "2026-12-24",
+    "type": "statistique_officielle",
+    "note": "Extrait : « imposée au taux normal de 25 %, sur les bénéfices réalisés en France »"
+  },
+  {
+    "id": "ipr_senat_942",
+    "organisme": "Sénat, mission d'information",
+    "titre": "Rapport n° 942 (2025-2026) : poids des prélèvements obligatoires et compétitivité des entreprises",
+    "url": "https://www.senat.fr/rap/r25-942/r25-9421.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extrait : « Les grandes entreprises acquittaient 50 % de la CVAE en 2020 et les entreprises de taille intermédiaire 31,8 % »",
+    "date_publication": "2026-09-02"
+  },
+  {
+    "id": "ipr_plan_ipp",
+    "organisme": "Haut-commissariat à la stratégie et au plan",
+    "titre": "Baisse des impôts de production : publication du rapport d'évaluation commandé à l'Institut des politiques publiques",
+    "url": "https://www.strategie-plan.gouv.fr/files/files/Publications/2025/2025-10-17%20-%20Baisse%20des%20impots%20de%20production/CP%20Impo%CC%82ts%20de%20production_VDEF_0.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extrait : « une baisse d’environ 10 milliards d’euros de ces impôts »",
+    "date_publication": "2025-10-17"
+  },
+  {
+    "id": "ipr_ccomptes_fpl_2026",
+    "organisme": "Cour des comptes",
+    "titre": "Les finances publiques locales 2026 (synthèse)",
+    "url": "https://www.ccomptes.fr/sites/default/files/2026-07/20260709-synthese-Finances-publiques-locales-2026.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extrait : « répartir entre les collectivités la plupart des fractions de TVA en fonction de critères péréquateurs de ressources et de charges »",
+    "date_publication": "2026-07-09"
+  }
+]

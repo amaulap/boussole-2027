@@ -58,7 +58,7 @@ describe('App', () => {
   it('passe l’identifiant de la route à QuestionFlow', () => {
     window.location.hash = `#/question/${q.id}`
     render(<App />)
-    expect(screen.getByRole('heading', { level: 1, name: q.intitule })).toBeTruthy()
+    expect(screen.getByRole('heading', { level: 1, name: (n) => n.replace(/\u00a0/g, ' ') === q.intitule })).toBeTruthy()
   })
 
   it('les noms n’apparaissent qu’après la révélation', () => {

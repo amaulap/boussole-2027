@@ -2,10 +2,11 @@
   "id": "finances_effectifs_fp",
   "theme_id": "finances",
   "intitule": "Faut-il réduire les effectifs de la fonction publique ?",
-  "contexte": "Fin 2024, la fonction publique compte 5,88 millions de personnes selon l'Insee : 2,59 millions dans la fonction publique de l'État, 2,04 millions dans la territoriale et 1,25 million dans l'hospitalière. L'éducation, l'enseignement et la recherche en regroupent 1,14 million, les hôpitaux 1,09 million. Le budget 2027, pas encore définitivement adopté le 17 décembre 2026, prévoit 6 816 emplois en équivalent temps plein de plus pour l'État et ses opérateurs.",
+  "contexte": "Fin 2024, la fonction publique compte 5,88 millions de personnes selon l'Insee : 2,59 millions dans la fonction publique de l'État, 2,04 millions dans la territoriale et 1,25 million dans l'hospitalière. L'éducation, l'enseignement et la recherche en regroupent 1,14 million, les hôpitaux 1,09 million. Le projet de budget 2027 prévoyait 6 816 emplois en équivalent temps plein de plus pour l'État et ses opérateurs ; le gouvernement a ensuite annoncé 2 800 emplois de plus à l'Éducation nationale. Le budget a été adopté le 18 décembre 2026 ; le solde définitif n'a pas été trouvé.",
   "indicateurs": [
     "finances_effectifs_fonction_publique",
-    "finances_remuneration_publique_pib"
+    "finances_remuneration_publique_pib",
+    "finances_emploi_public_part"
   ],
   "question_estimation": {
     "indicateur_id": "finances_effectifs_fonction_publique",
@@ -424,5 +425,226 @@
       "statut": "a_verifier"
     }
   ],
-  "date_maj": "2026-12-22"
+  "date_maj": "2026-12-24",
+  "parcours": {
+    "enjeu": "Profs, infirmiers, policiers, agents de mairie : les agents publics rendent des services et leurs salaires pèsent lourd dans les comptes. Faut-il en réduire le nombre, et si oui, où ?",
+    "paris": [
+      {
+        "type": "curseur",
+        "id": "part",
+        "indicateur_id": "finances_emploi_public_part",
+        "periode": "2023",
+        "enonce": "Sur 100 personnes qui travaillent en France, combien sont employées par les administrations publiques ?",
+        "min": 0,
+        "max": 70,
+        "pas": 1,
+        "lecon": "Environ une sur cinq. C’est plus que la moyenne des pays riches, et moins que dans les pays nordiques.",
+        "cartes": [
+          "eff_ailleurs",
+          "eff_qui_sont"
+        ]
+      },
+      {
+        "type": "classement",
+        "id": "cout",
+        "indicateur_id": "finances_remuneration_publique_pib",
+        "periode": "2025",
+        "enonce": "Parmi ces pays, où se place la France pour ce que coûtent ses agents publics, rapporté à sa richesse ?",
+        "lecon": "Tout en haut, de peu devant la Suède. L’organisation de la santé explique une partie des écarts.",
+        "cartes": [
+          "eff_cout",
+          "eff_ailleurs"
+        ]
+      },
+      {
+        "type": "courbe",
+        "id": "evolution",
+        "indicateur_id": "finances_effectifs_fonction_publique",
+        "cache_apres": "2017",
+        "min": 5000,
+        "max": 6200,
+        "libelle": "Agents publics",
+        "enonce": "Voici le nombre d’agents publics jusqu’en 2017. Dessine la suite.",
+        "lecon": "Après un palier, la hausse a repris. Les séries récentes ne sont pas parfaitement comparables d’une année à l’autre.",
+        "cartes": [
+          "eff_evolution"
+        ]
+      }
+    ],
+    "reperes": [
+      {
+        "texte": "Fin 2024, 5,9 millions de personnes travaillent dans la fonction publique.",
+        "source_ids": [
+          "des_insee_ip2094"
+        ],
+        "cartes": [
+          "eff_qui_sont",
+          "fonctionnaires_combien"
+        ]
+      },
+      {
+        "texte": "Un agent sur quatre environ est contractuel, sans le statut de fonctionnaire.",
+        "source_ids": [
+          "des_insee_ip2094"
+        ],
+        "cartes": [
+          "eff_qui_sont",
+          "eff_licenciement"
+        ]
+      },
+      {
+        "texte": "Selon la Cour des comptes, ne pas remplacer un départ sur deux économiserait 18,2 milliards par an, mais seulement en 2032.",
+        "source_ids": [
+          "mes_ccomptes_masse_salariale"
+        ],
+        "cartes": [
+          "eff_calcul",
+          "fonctionnaires_chomage",
+          "fonctionnaires_deja_essaye"
+        ]
+      },
+      {
+        "texte": "Le budget 2027, adopté le 18 décembre 2026, plafonne les emplois de l’État à 2 034 154.",
+        "source_ids": [
+          "eff_lf2027"
+        ],
+        "cartes": [
+          "eff_decision"
+        ]
+      }
+    ],
+    "voies": {
+      "titre": "À toi de choisir : sur quoi porte l’effort ?",
+      "intro": "Supprimer des postes n’est pas le seul moyen. La Cour des comptes a chiffré trois mélanges entre effectifs et salaires, qui laissent tous le salaire moyen des agents en place augmenter.",
+      "criteres": [
+        {
+          "libelle": "Départs non remplacés",
+          "unite": "%",
+          "precision": "part des départs"
+        },
+        {
+          "libelle": "Hausse du point d’indice supprimée",
+          "unite": "%",
+          "precision": "part de la hausse au rythme des prix"
+        },
+        {
+          "libelle": "Primes et revalorisations par métier réduites",
+          "unite": "%",
+          "precision": "par rapport au rythme passé"
+        },
+        {
+          "libelle": "Économie en 2032",
+          "unite": "milliards d’euros",
+          "precision": "par an"
+        },
+        {
+          "libelle": "Hausse du salaire moyen des agents en place",
+          "unite": "% par an",
+          "precision": "prix prévus : 1,75 %"
+        }
+      ],
+      "options": [
+        {
+          "id": "doux",
+          "titre": "Un effort réparti et modéré",
+          "cadre": "Un départ sur quatre non remplacé, un quart de hausse du point d’indice en moins, un quart de primes en moins.",
+          "valeurs": [
+            25,
+            25,
+            25,
+            20.7,
+            3.3
+          ],
+          "revers": "il économise le moins des trois, et un départ sur quatre reste quand même non remplacé.",
+          "interet": "il supprime moins de postes et laisse le salaire moyen monter nettement plus vite que les prix.",
+          "cartes": [
+            "eff_reorganiser",
+            "eff_salaires"
+          ]
+        },
+        {
+          "id": "postes",
+          "titre": "Surtout sur les postes",
+          "cadre": "Un départ sur deux non remplacé, avec le même freinage des salaires que dans le premier mélange.",
+          "valeurs": [
+            50,
+            25,
+            25,
+            29.8,
+            3.3
+          ],
+          "revers": "deux fois plus de départs non remplacés : il faut réorganiser les services.",
+          "interet": "environ 9 milliards de plus que le premier mélange, sans freiner davantage les salaires.",
+          "cartes": [
+            "eff_reorganiser",
+            "fonctionnaires_chomage"
+          ]
+        },
+        {
+          "id": "salaires",
+          "titre": "Surtout sur les salaires",
+          "cadre": "Un départ sur quatre non remplacé, mais un fort freinage du point d’indice et des primes.",
+          "valeurs": [
+            25,
+            75,
+            50,
+            38.9,
+            2.2
+          ],
+          "revers": "le salaire moyen monte bien moins vite, à peine plus que les prix prévus.",
+          "interet": "la plus grosse économie des trois, sans remplacer moins de départs que dans le premier mélange.",
+          "cartes": [
+            "eff_salaires",
+            "eff_leviers"
+          ]
+        }
+      ],
+      "limites": "Ce sont des ordres de grandeur d’une même note, à effet plein en 2032, sur tous les agents publics. La Cour ne chiffre pas les effets sur les services, l’emploi et la croissance. La hausse du salaire moyen inclut les avancements : un agent peut perdre du pouvoir d’achat même si la moyenne monte. Ne rien changer n’est pas simulé ici, et reste un choix possible.",
+      "source_ids": [
+        "mes_ccomptes_masse_salariale"
+      ]
+    },
+    "cartes": [
+      "eff_qui_sont",
+      "eff_evolution",
+      "eff_cout",
+      "eff_ailleurs",
+      "eff_salaires",
+      "eff_absences",
+      "eff_metiers",
+      "eff_licenciement",
+      "eff_calcul",
+      "eff_leviers",
+      "eff_reorganiser",
+      "eff_decision",
+      "eff_desaccords",
+      "fonctionnaires_combien",
+      "fonctionnaires_chomage",
+      "fonctionnaires_deja_essaye"
+    ],
+    "debat": [
+      {
+        "sujet": "Le coût et les missions",
+        "pour": 0,
+        "accroche_pour": "La paie publique pèse plus que la moyenne européenne.",
+        "contre": 0,
+        "accroche_contre": "Près de la moitié des agents travaillent à l’école, à l’hôpital, à la sécurité ou à la défense.",
+        "cartes": [
+          "eff_cout",
+          "eff_qui_sont"
+        ]
+      },
+      {
+        "sujet": "Faire autant avec moins",
+        "pour": 1,
+        "accroche_pour": "Le numérique et moins de doublons peuvent aider à y arriver.",
+        "contre": 1,
+        "accroche_contre": "Au Portugal, des services essentiels ont manqué de bras.",
+        "cartes": [
+          "eff_reorganiser",
+          "fonctionnaires_deja_essaye"
+        ]
+      }
+    ]
+  }
 }

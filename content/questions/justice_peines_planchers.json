@@ -5,7 +5,8 @@
   "contexte": "De 2007 à 2014, des peines minimales (« peines planchers ») s'appliquaient principalement aux récidivistes : le juge ne pouvait descendre en dessous que par une décision spécialement motivée. La loi du 15 août 2014 les a supprimées. Leur rétablissement fait l'objet de propositions de loi : en novembre 2026, un texte prévoyant une peine minimale de prison ferme dès la première condamnation pour violences volontaires a été discuté à l'Assemblée, puis retiré par son auteur le 27 novembre 2026.",
   "indicateurs": [
     "justice_peine_moyenne_recidivistes_2007",
-    "justice_prison_densite"
+    "justice_prison_densite",
+    "justice_part_recidivistes_legaux"
   ],
   "question_estimation": {
     "indicateur_id": "justice_peine_moyenne_recidivistes_2007",
@@ -443,5 +444,121 @@
       "statut": "verifie"
     }
   ],
-  "date_maj": "2026-12-22"
+  "date_maj": "2026-12-24",
+  "parcours": {
+    "enjeu": "Une peine plancher est un minimum fixé par la loi, que le juge ne peut écarter qu'en se justifiant. La France en a eu pour les récidivistes, puis les a supprimées. Faut-il les rétablir ?",
+    "paris": [
+      {
+        "type": "curseur",
+        "id": "peine",
+        "indicateur_id": "justice_peine_moyenne_recidivistes_2007",
+        "periode": "août 2007",
+        "enonce": "Avant les peines planchers, en juillet 2007, un récidiviste recevait en moyenne environ 230 jours de prison, sursis compris. Et un mois plus tard, avec la loi ?",
+        "min": 0,
+        "max": 1200,
+        "pas": 10,
+        "lecon": "La peine moyenne a presque doublé d'un mois sur l'autre.",
+        "cartes": [
+          "pla_cout",
+          "pla_quoi"
+        ]
+      },
+      {
+        "type": "curseur",
+        "id": "recidivistes",
+        "indicateur_id": "justice_part_recidivistes_legaux",
+        "periode": "2006",
+        "enonce": "En 2006, sur 100 personnes condamnées, combien étaient récidivistes au sens de la loi ?",
+        "min": 0,
+        "max": 100,
+        "pas": 0.5,
+        "lecon": "Peu. Beaucoup plus avaient déjà été condamnées, mais pour un autre type de faits, ou il y a plus longtemps que le délai prévu par la loi.",
+        "cartes": [
+          "pla_quoi"
+        ]
+      }
+    ],
+    "reperes": [
+      {
+        "texte": "Les peines planchers ont existé en France de 2007 à 2014.",
+        "source_ids": [
+          "jus_ipp_note105_peines_planchers",
+          "jus_an_rapport3476_peine_minimale"
+        ],
+        "cartes": [
+          "pla_histoire"
+        ]
+      },
+      {
+        "texte": "Le juge pouvait descendre sous le minimum par une décision spécialement motivée.",
+        "source_ids": [
+          "jus_ipp_note105_peines_planchers"
+        ],
+        "cartes": [
+          "pla_quoi",
+          "pla_conseil"
+        ]
+      },
+      {
+        "texte": "La loi a ajouté environ 4 000 détenus, selon une évaluation du ministère de la Justice de 2012.",
+        "source_ids": [
+          "jus_ipp_note105_peines_planchers"
+        ],
+        "cartes": [
+          "pla_cout"
+        ]
+      },
+      {
+        "texte": "Un nouveau texte sur les violences a été retiré par son auteur le 27 novembre 2026.",
+        "source_ids": [
+          "jus_an_dossier_ppl3335_peine_minimale"
+        ],
+        "cartes": [
+          "pla_decision"
+        ]
+      }
+    ],
+    "debat": [
+      {
+        "sujet": "La récidive",
+        "pour": 0,
+        "accroche_pour": "Ceux qui en ont subi une ont moins refait le même type de délit.",
+        "contre": 0,
+        "accroche_contre": "Leur délinquance dans son ensemble n'a pas baissé.",
+        "cartes": [
+          "pla_effet",
+          "pri_comparaison"
+        ]
+      },
+      {
+        "sujet": "La règle et le prix",
+        "pour": 1,
+        "accroche_pour": "Une peine connue d'avance, égale d'un tribunal à l'autre.",
+        "contre": 1,
+        "accroche_contre": "Des peines bien plus longues dans des prisons déjà pleines.",
+        "cartes": [
+          "pla_cout",
+          "pri_surpeuplement",
+          "pla_conseil"
+        ]
+      }
+    ],
+    "cartes": [
+      "pla_quoi",
+      "pla_conseil",
+      "pla_histoire",
+      "pla_effet",
+      "pla_cout",
+      "pla_juges",
+      "pri_surpeuplement",
+      "pri_causes",
+      "pri_cout",
+      "pri_jugement",
+      "pri_comparaison",
+      "pri_victimes",
+      "pla_decision",
+      "pla_etranger",
+      "pla_desaccords"
+    ]
+  }
 }

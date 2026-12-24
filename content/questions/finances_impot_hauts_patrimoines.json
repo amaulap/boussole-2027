@@ -4,7 +4,9 @@
   "intitule": "Faut-il instaurer un impôt minimum sur les plus grands patrimoines ?",
   "contexte": "Un impôt plancher de 2 % sur les patrimoines de plus de 100 millions d'euros (dit « taxe Zucman ») a été adopté par l'Assemblée le 20 février 2025, puis rejeté par le Sénat le 12 juin 2025. Un amendement reprenant ce dispositif dans le budget 2027 a été rejeté par l'Assemblée le 16 octobre 2026 (35 voix pour, 70 contre). Depuis 2025 existe une contribution différentielle visant une imposition minimale de 20 % des plus hauts revenus, et non du patrimoine.",
   "indicateurs": [
-    "finances_part_patrimoine_top10"
+    "finances_part_patrimoine_top10",
+    "finances_cdhr_rendement_2025",
+    "finances_taux_impot_hauts_revenus_ipp"
   ],
   "question_estimation": {
     "indicateur_id": "finances_part_patrimoine_top10",
@@ -50,15 +52,16 @@
       ]
     },
     {
-      "texte": "Le dispositif est juridiquement fragile : le Conseil constitutionnel n'a validé un taux de 1,8 % sur le patrimoine qu'avec un plafonnement en fonction des revenus, absent ici ; et en tenant compte de l'impôt sur les sociétés, le rendement tomberait à 2 ou 3 Md€ selon un économiste entendu par le Sénat.",
+      "texte": "Le dispositif est juridiquement fragile : le Conseil constitutionnel n'a validé un taux de 1,8 % sur le patrimoine qu'avec un plafonnement en fonction des revenus, absent ici, et le Conseil d'État a jugé une version à 3 % contraire à la Constitution (avis de 2025). La recette serait aussi bien plus faible qu'annoncé : 3,5 à 5,5 Md€ selon la direction générale du Trésor, 2 ou 3 Md€ selon un économiste entendu par le Sénat.",
       "nature": "fait",
       "source_ids": [
-        "fin_senat_rapport_689_impot_plancher"
+        "fin_senat_rapport_689_impot_plancher",
+        "pat_senat_760"
       ]
     }
   ],
   "consensus_experts": "divise",
-  "consensus_note": "Les économistes divergent. Les travaux de l'IPP cités par le Sénat montrent une baisse du taux effectif d'imposition au sommet, et le Focus du CAE un exil fiscal limité, mais le même Focus du CAE souligne l'ampleur des réactions d'optimisation. Les estimations de rendement vont de 2 à 3 Md€ à 15 à 25 Md€ selon les hypothèses (rapport du Sénat, qui a recommandé le rejet).",
+  "consensus_note": "Les économistes divergent. Les travaux de l'IPP cités par le Sénat montrent une baisse du taux effectif d'imposition au sommet, et le Focus du CAE un exil fiscal limité, mais le même Focus du CAE souligne l'ampleur des réactions d'optimisation. Les estimations de rendement vont de 2 à 3 Md€ (un économiste) à 15 à 25 Md€ (le concepteur), en passant par 3,5 à 5,5 Md€ (direction générale du Trésor), selon les hypothèses (rapport du Sénat, qui a recommandé le rejet).",
   "consensus_source_ids": [
     "fin_senat_rapport_689_impot_plancher",
     "fin_cae_focus_118_exil_fiscal",
@@ -621,5 +624,205 @@
       "statut": "verifie"
     }
   ],
-  "date_maj": "2026-12-22"
+  "date_maj": "2026-12-24",
+  "parcours": {
+    "enjeu": "Les très grandes fortunes sont surtout faites de parts d'entreprises, et leurs propriétaires déclarent parfois peu de revenus. Certains proposent un impôt minimum calculé sur la fortune. D'autres jugent qu'il rapporterait peu, ferait partir des gens ou serait contraire à la Constitution. Qu'est-ce qu'on fait ?",
+    "paris": [
+      {
+        "type": "curseur",
+        "id": "top10",
+        "indicateur_id": "finances_part_patrimoine_top10",
+        "periode": "2024",
+        "enonce": "Début 2024, sur 100 € de patrimoine détenu par les ménages (avant dettes), combien appartenaient aux 10 % les mieux dotés ?",
+        "min": 0,
+        "max": 80,
+        "pas": 1,
+        "lecon": "Près de 48 € sur 100. Cette enquête décrit mal les très grandes fortunes, celles que viserait un impôt plancher.",
+        "cartes": [
+          "pat_combien",
+          "pat_pro"
+        ]
+      },
+      {
+        "type": "curseur",
+        "id": "taux",
+        "indicateur_id": "finances_taux_impot_hauts_revenus_ipp",
+        "periode": "0,0002 % les plus riches",
+        "enonce": "En 2016, les 0,1 % de foyers les plus riches payaient 46 % d'impôts sur leur revenu économique (bénéfices gardés dans leurs sociétés compris). Et les 0,0002 % les plus riches ?",
+        "min": 0,
+        "max": 80,
+        "pas": 1,
+        "lecon": "26 % : tout en haut, le taux baisse. Ce résultat dépend d'une façon de compter le revenu qui est discutée.",
+        "cartes": [
+          "pat_taux",
+          "pat_cest_quoi"
+        ]
+      },
+      {
+        "type": "curseur",
+        "id": "cdhr",
+        "indicateur_id": "finances_cdhr_rendement_2025",
+        "periode": "Constaté",
+        "enonce": "En 2025, un impôt minimum sur les hauts revenus devait rapporter 2 milliards d'euros. Combien a-t-il rapporté, en milliards ?",
+        "min": 0,
+        "max": 3,
+        "pas": 0.1,
+        "lecon": "Environ 0,4 milliard. Les contribuables très aisés peuvent adapter leurs revenus.",
+        "cartes": [
+          "pat_cdhr",
+          "pat_alternatives"
+        ]
+      }
+    ],
+    "reperes": [
+      {
+        "texte": "L'impôt plancher de 2 % sur les fortunes de plus de 100 millions d'euros n'est pas en vigueur : adopté par l'Assemblée en 2025, rejeté par le Sénat, puis rejeté par l'Assemblée en octobre 2026.",
+        "source_ids": [
+          "fin_senat_dossier_ppl_impot_plancher",
+          "fin_an_scrutin_8859_plf2027"
+        ],
+        "cartes": [
+          "pat_decision",
+          "pat_cest_quoi"
+        ]
+      },
+      {
+        "texte": "Depuis 2018, seul l'immobilier est soumis à un impôt sur la fortune (IFI). Il a rapporté 2,3 milliards en 2023.",
+        "source_ids": [
+          "pat_cpo_patrimoine"
+        ],
+        "cartes": [
+          "pat_isf"
+        ]
+      },
+      {
+        "texte": "Ce que rapporterait l'impôt plancher est très discuté : de 2 à 25 milliards d'euros par an selon les estimations.",
+        "source_ids": [
+          "fin_senat_rapport_689_impot_plancher",
+          "pat_senat_760"
+        ],
+        "cartes": [
+          "pat_rendement",
+          "pat_exil"
+        ]
+      }
+    ],
+    "voies": {
+      "titre": "À toi de régler : un minimum de 0,5 % hors entreprise",
+      "intro": "Le Gouvernement a étudié puis abandonné un autre impôt minimum : 0,5 % de la fortune, sans les biens professionnels, moins les impôts déjà payés. Ce n'est pas l'impôt à 2 %. Choisis à partir de quelle fortune il s'applique.",
+      "criteres": [
+        {
+          "libelle": "Foyers concernés",
+          "unite": "foyers",
+          "precision": "données 2023"
+        },
+        {
+          "libelle": "Recettes par an",
+          "unite": "milliards d'euros"
+        }
+      ],
+      "options": [
+        {
+          "id": "seuil2",
+          "titre": "À partir de 2 millions",
+          "cadre": "Le seuil le plus bas étudié.",
+          "valeurs": [
+            133000,
+            2.1
+          ],
+          "revers": "il touche le plus de monde, dont des retraités avec un bien immobilier cher.",
+          "interet": "c'est la version qui rapporte le plus.",
+          "cartes": [
+            "pat_alternatives",
+            "pat_pro"
+          ]
+        },
+        {
+          "id": "seuil3",
+          "titre": "À partir de 3 millions",
+          "cadre": "Un seuil intermédiaire.",
+          "valeurs": [
+            80000,
+            1.8
+          ],
+          "revers": "il rapporte moins qu'à 2 millions et touche encore des dizaines de milliers de foyers.",
+          "interet": "il épargne une partie des patrimoines les moins élevés.",
+          "cartes": [
+            "pat_alternatives"
+          ]
+        },
+        {
+          "id": "seuil5",
+          "titre": "À partir de 5 millions",
+          "cadre": "Le seuil le plus haut du tableau, proche de ce que propose le Conseil des prélèvements obligatoires, avec des règles un peu différentes.",
+          "valeurs": [
+            41000,
+            1.5
+          ],
+          "revers": "c'est la version qui rapporte le moins.",
+          "interet": "il touche trois fois moins de foyers qu'à 2 millions.",
+          "cartes": [
+            "pat_alternatives",
+            "pat_constit"
+          ]
+        }
+      ],
+      "limites": "Simulations de l'administration fiscale citées par le Sénat (2026), sur des données anciennes actualisées. Le document ne dit pas si les réactions des contribuables sont comptées. Sans les biens professionnels, les plus grandes fortunes resteraient en partie épargnées.",
+      "source_ids": [
+        "pat_senat_760",
+        "pat_cpo_patrimoine"
+      ]
+    },
+    "debat": [
+      {
+        "sujet": "La justice",
+        "pour": 0,
+        "accroche_pour": "Tout en haut, le taux d'impôt baisse.",
+        "contre": 0,
+        "accroche_contre": "Les plus riches adaptent leurs revenus et leurs placements.",
+        "cartes": [
+          "pat_taux",
+          "pat_alternatives"
+        ]
+      },
+      {
+        "sujet": "Les réactions",
+        "pour": 1,
+        "accroche_pour": "Les départs mesurés restent peu nombreux.",
+        "contre": 1,
+        "accroche_contre": "Le précédent impôt minimum a rapporté cinq fois moins que prévu.",
+        "cartes": [
+          "pat_exil",
+          "pat_cdhr"
+        ]
+      },
+      {
+        "sujet": "La recette",
+        "pour": 2,
+        "accroche_pour": "Il pourrait rapporter des milliards chaque année.",
+        "contre": 2,
+        "accroche_contre": "Risque de censure, et recette peut-être bien plus faible.",
+        "cartes": [
+          "pat_rendement",
+          "pat_constit"
+        ]
+      }
+    ],
+    "cartes": [
+      "pat_cest_quoi",
+      "pat_pro",
+      "pat_taux",
+      "pat_combien",
+      "pat_rendement",
+      "pat_liquidite",
+      "pat_isf",
+      "pat_exil",
+      "pat_constit",
+      "pat_cdhr",
+      "pat_alternatives",
+      "pat_decision",
+      "pat_ailleurs",
+      "pat_desaccords"
+    ]
+  }
 }

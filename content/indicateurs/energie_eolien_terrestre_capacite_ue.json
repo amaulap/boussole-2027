@@ -1,0 +1,42 @@
+{
+  "id": "energie_eolien_terrestre_capacite_ue",
+  "titre": "Puissance éolienne installée à terre",
+  "unite": "GW",
+  "serie": [
+    {
+      "periode": "2024",
+      "valeur": 22.7
+    }
+  ],
+  "source_ids": [
+    "eol_eurostat_cap"
+  ],
+  "nature": "fait",
+  "note_methodo": "Eurostat, nrg_inf_epcrw, éolien à terre (RA310), capacité électrique nette en fin d'année 2024, arrondie au dixième de gigawatt. Puissance totale : ne tient pas compte de la taille des pays.",
+  "comparaisons_ue": [
+    {
+      "pays": "DE",
+      "valeur": 63.5,
+      "periode": "2024",
+      "source_id": "eol_eurostat_cap"
+    },
+    {
+      "pays": "ES",
+      "valeur": 32.2,
+      "periode": "2024",
+      "source_id": "eol_eurostat_cap"
+    },
+    {
+      "pays": "SE",
+      "valeur": 16.6,
+      "periode": "2024",
+      "source_id": "eol_eurostat_cap"
+    },
+    {
+      "pays": "IT",
+      "valeur": 12.9,
+      "periode": "2024",
+      "source_id": "eol_eurostat_cap"
+    }
+  ]
+}

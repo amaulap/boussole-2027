@@ -2,10 +2,12 @@
   "id": "justice_cannabis",
   "theme_id": "justice",
   "intitule": "Faut-il légaliser la vente de cannabis à usage récréatif aux adultes, sous contrôle de l'État ?",
-  "contexte": "En France, l'usage de cannabis est un délit depuis la loi du 31 décembre 1970. Depuis 2019 (généralisation en septembre 2020), il peut être sanctionné par une amende forfaitaire délictuelle, dont la loi du 18 août 2026 a porté le montant de 200 à 500 €. En 2023, 10,8 % des 18-64 ans déclaraient en avoir consommé dans l'année. L'Uruguay (2013), le Canada et plusieurs États des États-Unis ont légalisé une vente encadrée.",
+  "contexte": "En France, l'usage de cannabis est un délit depuis la loi du 31 décembre 1970. Depuis 2019 (généralisation en septembre 2020), il peut être sanctionné par une amende forfaitaire délictuelle, dont la loi du 18 août 2026 a porté le montant de 200 à 500 €. En 2023, 10,8 % des 18-64 ans déclaraient en avoir consommé dans l'année. L'Uruguay (2013), le Canada et plusieurs États des États-Unis ont légalisé une vente encadrée ; l'Allemagne autorise depuis 2024 la possession et la culture limitées, sans boutiques.",
   "indicateurs": [
     "justice_cannabis_usage_annee_18_64",
-    "justice_cannabis_usage_15_34_ue"
+    "justice_cannabis_usage_15_34_ue",
+    "justice_cannabis_canada_achat_legal",
+    "justice_cannabis_thc_resine"
   ],
   "question_estimation": {
     "indicateur_id": "justice_cannabis_usage_annee_18_64",
@@ -386,5 +388,130 @@
       "statut": "non_positionne"
     }
   ],
-  "date_maj": "2026-12-22"
+  "date_maj": "2026-12-24",
+  "parcours": {
+    "enjeu": "En France, fumer du cannabis est interdit, et pourtant des millions de personnes le font. Certains pays ont choisi d’autoriser une vente encadrée. Faut-il faire pareil, ou garder l’interdiction ?",
+    "paris": [
+      {
+        "type": "curseur",
+        "id": "usage",
+        "indicateur_id": "justice_cannabis_usage_annee_18_64",
+        "periode": "2023",
+        "enonce": "En 2023, quelle part des 18-64 ans avait pris du cannabis au moins une fois dans l’année ?",
+        "min": 0,
+        "max": 50,
+        "pas": 1,
+        "lecon": "Environ un adulte sur dix, malgré l’interdiction. En 1992, c’était 4,4 %.",
+        "cartes": [
+          "can_combien",
+          "can_histoire"
+        ]
+      },
+      {
+        "type": "curseur",
+        "id": "thc",
+        "indicateur_id": "justice_cannabis_thc_resine",
+        "periode": "2024",
+        "enonce": "Le THC est la molécule qui fait planer. En 2021, la résine analysée en France en contenait 11,9 %. Et en 2024 ?",
+        "min": 0,
+        "max": 80,
+        "pas": 1,
+        "lecon": "La résine analysée est devenue bien plus forte, ce qui augmente les risques.",
+        "cartes": [
+          "can_sante"
+        ]
+      },
+      {
+        "type": "curseur",
+        "id": "legal",
+        "indicateur_id": "justice_cannabis_canada_achat_legal",
+        "periode": "2024",
+        "enonce": "Six ans après la légalisation au Canada, quelle part des consommateurs disait acheter surtout dans le circuit légal ?",
+        "min": 0,
+        "max": 100,
+        "pas": 1,
+        "lecon": "Une large majorité. En 2018, année de la légalisation, c’était 4 %.",
+        "cartes": [
+          "can_canada",
+          "can_trafic"
+        ]
+      }
+    ],
+    "reperes": [
+      {
+        "texte": "Depuis la loi du 18 août 2026, l’amende pour usage de stupéfiants est de 500 €, contre 200 € avant.",
+        "source_ids": [
+          "can_fa_ripost"
+        ],
+        "cartes": [
+          "can_risque"
+        ]
+      },
+      {
+        "texte": "5 millions de personnes prennent du cannabis dans l’année en France, dont 900 000 tous les jours.",
+        "source_ids": [
+          "can_mildeca"
+        ],
+        "cartes": [
+          "can_combien"
+        ]
+      },
+      {
+        "texte": "L’Uruguay depuis 2013, puis le Canada en 2018 et l’Allemagne en 2024 ont autorisé le cannabis pour les adultes, avec des règles différentes.",
+        "source_ids": [
+          "can_uruguay_2026",
+          "can_canada_cles",
+          "can_ekocan_2026"
+        ],
+        "cartes": [
+          "can_uruguay",
+          "can_canada",
+          "can_allemagne"
+        ]
+      }
+    ],
+    "debat": [
+      {
+        "sujet": "L’interdiction",
+        "pour": 0,
+        "accroche_pour": "Interdire n’a pas empêché la consommation de monter.",
+        "contre": 1,
+        "accroche_contre": "Là où on a légalisé, l’usage a pu monter et le trafic rester.",
+        "cartes": [
+          "can_jeunes",
+          "can_trafic"
+        ]
+      },
+      {
+        "sujet": "La protection",
+        "pour": 1,
+        "accroche_pour": "Une vente contrôlée peut viser le trafic et protéger les mineurs.",
+        "contre": 0,
+        "accroche_contre": "Des effets sur la santé inquiètent dans les pays qui ont légalisé.",
+        "cartes": [
+          "can_sante",
+          "can_argent"
+        ]
+      }
+    ],
+    "cartes": [
+      "can_mots",
+      "can_risque",
+      "can_histoire",
+      "can_combien",
+      "can_sante",
+      "can_alcool",
+      "can_jeunes",
+      "can_trafic",
+      "can_amendes",
+      "can_argent",
+      "can_allemagne",
+      "can_canada",
+      "can_uruguay",
+      "can_portugal",
+      "can_cbd",
+      "can_decision",
+      "can_desaccords"
+    ]
+  }
 }

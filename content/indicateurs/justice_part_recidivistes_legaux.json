@@ -1,0 +1,16 @@
+{
+  "id": "justice_part_recidivistes_legaux",
+  "titre": "Part des récidivistes au sens légal parmi les personnes condamnées",
+  "unite": "%",
+  "serie": [
+    {
+      "periode": "2006",
+      "valeur": 7.5
+    }
+  ],
+  "source_ids": [
+    "jus_ipp_note105_peines_planchers"
+  ],
+  "nature": "fait",
+  "note_methodo": "IPP, note n° 105 (mars 2024) : en 2006, 39 % des personnes condamnées l'avaient déjà été, mais 7,5 % étaient en récidive légale."
+}

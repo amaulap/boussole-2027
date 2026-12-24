@@ -25,10 +25,11 @@
   ],
   "arguments_contre": [
     {
-      "texte": "Les effets des baisses déjà faites ne sont pas démontrés : l'évaluation de l'IPP publiée en 2025 trouve peu de résultats clairs de la baisse de 2021 sur le chiffre d'affaires, la masse salariale ou l'investissement des entreprises les plus concernées.",
+      "texte": "Les effets des baisses déjà faites ne sont pas démontrés : l'évaluation de l'IPP publiée en 2025 ne trouve pas d'effet de la baisse de 2021 sur l'emploi, le chiffre d'affaires ou les exportations à court terme, et seulement un effet limité sur l'investissement, dans une période troublée par la crise sanitaire et l'énergie.",
       "nature": "fait",
       "source_ids": [
-        "fin_ipp_rapport_60_impots_production"
+        "fin_ipp_rapport_60_impots_production",
+        "ipr_plan_ipp"
       ]
     },
     {
@@ -488,5 +489,109 @@
       "statut": "a_verifier"
     }
   ],
-  "date_maj": "2026-12-22"
+  "date_maj": "2026-12-24",
+  "parcours": {
+    "enjeu": "Une entreprise paie un impôt sur ses bénéfices. Elle paie aussi des impôts qui ne dépendent pas de ses bénéfices : sur ses locaux, ses ventes, ses salaires ou la richesse qu'elle crée. Plusieurs ont été réduits. Faut-il continuer, et qui paierait à la place ?",
+    "paris": [
+      {
+        "type": "curseur",
+        "id": "poids",
+        "indicateur_id": "finances_impots_production_pib",
+        "periode": "2025",
+        "enonce": "En 2025, combien pesaient ces impôts en France, pour 100 € de richesse créée dans l'année (le PIB) ?",
+        "min": 0,
+        "max": 12,
+        "pas": 0.1,
+        "lecon": "Un peu plus de 4 € sur 100. Le total inclut des impôts sur les salaires, ce qui complique les comparaisons entre pays.",
+        "cartes": [
+          "ipr_cest_quoi",
+          "ipr_vs_is"
+        ]
+      },
+      {
+        "type": "classement",
+        "id": "rang",
+        "indicateur_id": "finances_impots_production_pib",
+        "periode": "2025",
+        "enonce": "Où se place la France, parmi ces pays européens, pour le poids de ces impôts ?",
+        "lecon": "La France est tout en haut de cette comparaison. La Suède, qui n'y figure pas, est encore plus haut à cause de ses impôts sur les salaires.",
+        "cartes": [
+          "ipr_enjeu",
+          "ipr_ailleurs"
+        ]
+      }
+    ],
+    "reperes": [
+      {
+        "texte": "Depuis 2021, ces impôts ont été réduits d'environ 10 milliards d'euros par an.",
+        "source_ids": [
+          "ipr_plan_ipp"
+        ],
+        "cartes": [
+          "ipr_histoire",
+          "ipr_gagnants"
+        ]
+      },
+      {
+        "texte": "La CVAE, l'un de ces impôts, doit disparaître en 2030. Le budget 2027 en attend encore 4,11 milliards d'euros.",
+        "source_ids": [
+          "fin_service_public_cvae_2030",
+          "bud_lf_2027"
+        ],
+        "cartes": [
+          "ipr_decision",
+          "ipr_cout"
+        ]
+      },
+      {
+        "texte": "Pour la baisse de 2021, l'évaluation n'a pas trouvé d'effet sur l'emploi à court terme, dans une période très troublée.",
+        "source_ids": [
+          "ipr_plan_ipp"
+        ],
+        "cartes": [
+          "ipr_emploi"
+        ]
+      }
+    ],
+    "debat": [
+      {
+        "sujet": "Ce que ces impôts changent",
+        "pour": 0,
+        "accroche_pour": "Ils frappent avant tout bénéfice et freinent la production.",
+        "contre": 0,
+        "accroche_contre": "Les baisses déjà faites ont eu peu d'effet mesuré, et aucun sur l'emploi à court terme.",
+        "cartes": [
+          "ipr_critique",
+          "ipr_emploi"
+        ]
+      },
+      {
+        "sujet": "La suite",
+        "pour": 1,
+        "accroche_pour": "L'écart avec les voisins reste large.",
+        "contre": 1,
+        "accroche_contre": "La facture se reporte sur la TVA et les territoires.",
+        "cartes": [
+          "ipr_collectivites",
+          "ipr_financement"
+        ]
+      }
+    ],
+    "cartes": [
+      "ipr_cest_quoi",
+      "ipr_vs_is",
+      "ipr_histoire",
+      "ipr_enjeu",
+      "ipr_critique",
+      "ipr_qui_paie",
+      "ipr_gagnants",
+      "ipr_emploi",
+      "ipr_collectivites",
+      "ipr_cout",
+      "ipr_financement",
+      "ipr_decision",
+      "ipr_ailleurs",
+      "ipr_desaccords"
+    ]
+  }
 }

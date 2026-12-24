@@ -1,0 +1,20 @@
+[
+  {
+    "id": "pla_stgb",
+    "organisme": "Ministère fédéral de la Justice (Allemagne)",
+    "titre": "Code pénal allemand (StGB), traduction officielle en anglais",
+    "url": "https://www.gesetze-im-internet.de/englisch_stgb/englisch_stgb.html",
+    "date_consultation": "2026-12-24",
+    "type": "texte_juridique",
+    "note": "Extrait : « Section 249 Robbery (1) Whoever, by force against a person or threats of present danger to life or limb »"
+  },
+  {
+    "id": "pla_nrc",
+    "organisme": "National Research Council (académies des sciences des États-Unis)",
+    "titre": "The Growth of Incarceration in the United States, synthèse du rapport (avril 2014)",
+    "url": "https://sites.nationalacademies.org/cs/groups/dbassesite/documents/webpage/dbasse_087837.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extrait : « Between 1975 and 1995, all 50 states and the »"
+  }
+]

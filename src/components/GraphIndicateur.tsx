@@ -11,7 +11,7 @@ import {
 } from 'recharts'
 import type { Indicateur } from '../content/schemas'
 import { indicateurParId } from '../content/load'
-import { formatNombre, formatValeur } from '../util/format'
+import { enUnite, formatNombre, formatValeur } from '../util/format'
 import { nomPays } from '../util/pays'
 import EtiquetteNature from './EtiquetteNature'
 import SourcesDepliables from './SourcesDepliables'
@@ -75,7 +75,7 @@ export default function GraphIndicateur({ indicateur: ind }: { indicateur: Indic
               </LineChart>
             </ResponsiveContainer>
           </div>
-          <figcaption className="muet">Évolution, en {ind.unite}.</figcaption>
+          <figcaption className="muet">Évolution, {enUnite(ind.unite)}.</figcaption>
         </figure>
       ) : (
         <p className="valeur-unique">{resumeSerie(ind)}</p>
@@ -99,7 +99,7 @@ export default function GraphIndicateur({ indicateur: ind }: { indicateur: Indic
             </ResponsiveContainer>
           </div>
           <figcaption className="muet">
-            Comparaison européenne, en {ind.unite}.{' '}
+            Comparaison européenne, {enUnite(ind.unite)}.{' '}
             {barres.some((b) => b.france)
               ? 'La barre la plus contrastée (la plus foncée en mode clair, la plus claire en mode sombre) est la France.'
               : 'Valeur de la France non disponible pour la même période.'}

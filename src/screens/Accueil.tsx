@@ -24,11 +24,15 @@ export default function Accueil() {
       <h2>Comment ça marche</h2>
       <ol>
         <li><strong>Choisis une quête</strong> : un grand thème (finances publiques, énergie, justice…).</li>
-        <li><strong>Devine un chiffre</strong>, puis découvre la vraie valeur et sa source officielle.</li>
-        <li><strong>Consulte les indicateurs</strong> : évolution dans le temps et comparaisons européennes, chaque fois sourcées.</li>
+        <li><strong>Fais un pari</strong> sur un chiffre, sans te renseigner avant. Puis découvre le vrai, avec sa source.</li>
         <li>
-          <strong>Lis les arguments pour et contre</strong>, présentés dans un ordre aléatoire, chacun étiqueté
-          « fait », « projection » ou « valeur ».
+          <strong>Regarde où on en est</strong> : les faits clés, un petit jeu quand le sujet s’y prête, et des{' '}
+          <strong>cartes</strong> qui répondent aux questions qu’on se pose. Tu ouvres celles qui t’intriguent.
+          Les mots <a href={href({ nom: 'lexique' })}>expliqués</a> se touchent aussi.
+        </li>
+        <li>
+          <strong>Écoute les deux camps</strong>, face à face sur les vrais points de désaccord. Chaque argument est
+          étiqueté « fait », « projection » ou « valeur ».
         </li>
         <li>
           <strong>Découvre des propositions anonymes</strong> (« Proposition A, B, C… ») : tu ne sais pas qui les défend.

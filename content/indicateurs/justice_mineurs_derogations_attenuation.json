@@ -1,0 +1,28 @@
+{
+  "id": "justice_mineurs_derogations_attenuation",
+  "titre": "Décisions écartant l’atténuation de peine liée à la minorité",
+  "unite": "décisions",
+  "serie": [
+    {
+      "periode": "2020",
+      "valeur": 16
+    },
+    {
+      "periode": "2021",
+      "valeur": 25
+    },
+    {
+      "periode": "2022",
+      "valeur": 11
+    },
+    {
+      "periode": "2023",
+      "valeur": 22
+    }
+  ],
+  "source_ids": [
+    "min_an_3482"
+  ],
+  "nature": "fait",
+  "note_methodo": "Réponses du ministère de la Justice au rapporteur, citées dans le rapport n° 3482 de l’Assemblée nationale (novembre 2026)."
+}

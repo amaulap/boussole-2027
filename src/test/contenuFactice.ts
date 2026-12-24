@@ -36,4 +36,6 @@ export const {
   themeParId,
   questionParId,
   questionsDuTheme,
+  lexique,
+  carteParId,
 } = construireContenu(brutFactice())

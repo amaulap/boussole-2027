@@ -1,0 +1,32 @@
+{
+  "id": "energie_co2_cycle_vie",
+  "titre": "Émissions de CO₂ par kilowattheure sur toute la vie de la centrale (valeurs médianes mondiales du GIEC)",
+  "unite": "g CO₂/kWh",
+  "serie": [
+    {
+      "periode": "Éolien terrestre",
+      "valeur": 11
+    },
+    {
+      "periode": "Nucléaire",
+      "valeur": 12
+    },
+    {
+      "periode": "Solaire (grandes centrales)",
+      "valeur": 48
+    },
+    {
+      "periode": "Gaz",
+      "valeur": 490
+    },
+    {
+      "periode": "Charbon",
+      "valeur": 820
+    }
+  ],
+  "source_ids": [
+    "nuc_giec_ar5"
+  ],
+  "nature": "fait",
+  "note_methodo": "Médianes de la littérature scientifique publiées par le GIEC en 2014 (5e rapport, groupe III, annexe III, tableau A.III.2), en grammes équivalent CO₂ par kWh, sur tout le cycle de vie. Les fourchettes sont larges : 3,7 à 110 pour le nucléaire, 7 à 56 pour l'éolien terrestre, 18 à 180 pour le solaire, 410 à 650 pour le gaz. Ce sont des valeurs mondiales, pas françaises."
+}

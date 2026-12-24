@@ -271,7 +271,30 @@ couverture(c) = nb de questions où c est positionné
         <li>Au moins deux arguments pour et deux contre par question, de longueur comparable.</li>
       </ul>
 
-      <h2>8. Règle « zéro invention »</h2>
+      <h2>8. Les paris, les jeux et les cartes</h2>
+      <ul>
+        <li>
+          <strong>Les paris</strong> ne sont jamais notés et n’entrent dans aucun score. Ils servent à comparer ton
+          intuition avec la mesure.
+        </li>
+        <li>
+          <strong>Les jeux « à toi de choisir »</strong> reprennent des options chiffrées par une même étude, pour que la
+          comparaison soit honnête. Quand aucune source ne compare les options, il n’y a pas de jeu. Ton choix n’est pas
+          enregistré.
+        </li>
+        <li>
+          <strong>Les cartes</strong> partent des questions qu’un lecteur peut se poser. Elles citent leurs sources et
+          disent « nous n’avons pas trouvé » quand la réponse manque. Une carte ne repose jamais sur la seule presse.
+        </li>
+        <li>
+          <strong>Les calculs faits par l’app</strong> (une moyenne, un prix au litre) sont signalés comme tels.
+        </li>
+        <li>
+          <strong>Le contour de la carte de France</strong> est simplifié. La place des lieux est approchée.
+        </li>
+      </ul>
+
+      <h2>9. Règle « zéro invention »</h2>
       <p>
         Aucun chiffre sans source (valeur, unité, période, organisme, lien, date de consultation). Aucune position sans
         source primaire. Quand une source est introuvable, on ne comble pas le trou :
@@ -286,7 +309,7 @@ couverture(c) = nb de questions où c est positionné
         construction.
       </p>
 
-      <h2>9. Signaler une erreur</h2>
+      <h2>10. Signaler une erreur</h2>
       <p>
         Une erreur, une source mal citée, une formulation qui te paraît orientée ? Le guide de contribution
         (fichier CONTRIBUTING.md du dépôt du projet) explique comment la signaler et comment proposer une correction,

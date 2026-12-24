@@ -13,8 +13,8 @@ npm run appliquer-via-parti       # copie la promesse vérifiée du parti vers s
 
 Licence du contenu : CC BY-SA (le code est sous MIT).
 
-> **État actuel (lot 2 de la phase 4, intégration du 2026-12-22) : 3 thèmes rédigés** (finances, énergie, justice ;
-> 16 questions, 33 indicateurs, 35 candidats/partis, dont Place publique ajouté au lot 1 et Génération Écologie,
+> **État actuel (version 2, 2026-12-24) : 3 thèmes rédigés** (finances, énergie, justice ;
+> 16 questions, 49 indicateurs, 250 cartes, 35 candidats/partis, dont Place publique ajouté au lot 1 et Génération Écologie,
 > Lutte ouvrière, Équinoxe, Nouvelle Énergie et Reconquête ajoutés au lot 2). Le contenu FACTICE de la phase 2 vit dans
 > `src/test/fixtures/content-factice/` et ne sert qu'aux tests de l'UI (via `src/test/contenuFactice.ts`). Le contenu
 > réel est désormais validé en **mode strict** partout : `npm run build` (prebuild), `npm test` (`content.test.ts`)
@@ -57,7 +57,9 @@ content/
   sources/<fichier>.json  registre des sources, réparti en plusieurs fichiers (ex. sources/registre.json)
   sources.json            (facultatif) fichier de sources supplémentaire, fusionné avec sources/*.json
   indicateurs/<id>.json   une série chiffrée par fichier (nom du fichier = id)
-  questions/<id>.json     une question par fichier (nom du fichier = id)
+  cartes.json             cartes « question / réponse », partagées entre les questions (points et camps sourcés)
+  lexique.json            mots expliqués au toucher
+  questions/<id>.json     une question par fichier (nom du fichier = id), avec son `parcours` (paris, repères, jeu, débat)
 ```
 
 Les identifiants sont en `snake_case` minuscule (`[a-z0-9_]+`). Les dates sont au format `AAAA-MM-JJ`.

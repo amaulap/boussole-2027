@@ -1,0 +1,20 @@
+{
+  "id": "justice_cannabis_thc_resine",
+  "titre": "Teneur moyenne en THC de la résine de cannabis analysée en France",
+  "unite": "%",
+  "serie": [
+    {
+      "periode": "2021",
+      "valeur": 11.9
+    },
+    {
+      "periode": "2024",
+      "valeur": 31.7
+    }
+  ],
+  "source_ids": [
+    "can_ansm_usage"
+  ],
+  "nature": "fait",
+  "note_methodo": "Échantillons du dispositif SINTES, collectés selon des critères spécifiques (résumé ANSM, septembre 2026). Ne représente pas l’ensemble du marché."
+}

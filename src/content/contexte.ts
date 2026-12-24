@@ -18,6 +18,8 @@ export function construireContenu(raw: RawContent) {
     sourceParId: new Map(bundle.sources.map((s) => [s.id, s])),
     indicateurParId: new Map(bundle.indicateurs.map((i) => [i.id, i])),
     candidatParId: new Map(bundle.candidats.map((c) => [c.id, c])),
+    lexique: bundle.lexique ?? [],
+    carteParId: new Map((bundle.cartes ?? []).map((c) => [c.id, c])),
     themeParId: new Map(bundle.themes.map((t) => [t.id, t])),
     questionParId: new Map(bundle.questions.map((q) => [q.id, q])),
     questionsDuTheme: (theme_id: string) => bundle.questions.filter((q) => q.theme_id === theme_id),

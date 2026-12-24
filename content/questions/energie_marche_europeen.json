@@ -2,7 +2,7 @@
   "id": "energie_marche_europeen",
   "theme_id": "energie",
   "intitule": "Faut-il que la France fixe ses prix de l'électricité en dehors du marché européen ?",
-  "contexte": "La France est reliée à ses voisins par environ 20 GW d'interconnexions et ses prix de gros se forment dans le marché européen de l'électricité, dont la réforme a été adoptée par le Parlement européen en avril 2024. L'ARENH (accès régulé au nucléaire historique d'EDF) a pris fin le 31 décembre 2025. Depuis 2026, les revenus du parc nucléaire historique d'EDF au-delà de 78 €/MWh, puis de 110 €/MWh, sont taxés pour être reversés aux consommateurs ; la CRE estime toutefois ces revenus sous ces seuils pour 2026 et 2027, si bien qu'aucun reversement n'est prévu.",
+  "contexte": "La France est reliée à ses voisins par environ 20 GW d'interconnexions et ses prix de gros se forment dans le marché européen de l'électricité, dont la réforme a été adoptée par le Parlement européen en avril 2024. L'ARENH (accès régulé au nucléaire historique d'EDF) a pris fin le 31 décembre 2025. Depuis 2026, les revenus du parc nucléaire historique d'EDF au-delà de 78 €/MWh, puis de 110 €/MWh, sont taxés pour être reversés aux consommateurs ; la CRE estime toutefois ces revenus sous ces seuils pour 2026 et 2027, si bien qu'aucun reversement n'est prévu. Fin 2026, le prix du gaz a presque quadruplé depuis janvier et tire les prix de gros de l'électricité vers le haut, loin toutefois du pic de 2022 (RTE).",
   "indicateurs": [
     "energie_prix_electricite_menages",
     "energie_solde_echanges_electricite"
@@ -52,7 +52,7 @@
       ]
     },
     {
-      "texte": "Un partage national de la rente nucléaire existe déjà dans le cadre européen : 50 % puis 90 % des revenus du parc historique au-delà de 78 et 110 €/MWh sont taxés et reversés aux consommateurs. Pour 2026, la CRE estime ces revenus à 66,08 €/MWh, proches du coût complet du parc (60,3 €/MWh) : les prix actuels n'excèdent pas ces seuils.",
+      "texte": "Un partage national de la rente nucléaire existe déjà dans le cadre européen : 50 % puis 90 % des revenus du parc historique au-delà de 78 et 110 €/MWh sont taxés et reversés aux consommateurs. Pour 2026, la CRE estime ces revenus à 66,08 €/MWh, proches du coût complet du parc (60,3 €/MWh) : les prix actuels n'excèdent pas ces seuils. Rien n'est donc reversé pour l'instant.",
       "nature": "fait",
       "source_ids": [
         "ene_cre_deliberation_vnu_2025",
@@ -482,5 +482,143 @@
       "statut": "verifie"
     }
   ],
-  "date_maj": "2026-12-22"
+  "date_maj": "2026-12-24",
+  "parcours": {
+    "enjeu": "La France est reliée à ses voisins, et le prix de l'électricité se forme en partie à l'échelle européenne. Depuis la crise de 2022, certains veulent fixer nos prix nous-mêmes, d'autres préfèrent corriger les règles communes. Qu'y gagnerait-on, et que risquerait-on ?",
+    "paris": [
+      {
+        "type": "curseur",
+        "id": "solde",
+        "indicateur_id": "energie_solde_echanges_electricite",
+        "periode": "2025",
+        "enonce": "En 2025, combien de térawattheures d'électricité la France a-t-elle exportés en plus de ce qu'elle a importé ? (Elle en consomme environ 450 par an.)",
+        "min": -50,
+        "max": 200,
+        "pas": 1,
+        "lecon": "Beaucoup : environ un cinquième de ce qu'elle consomme. En 2022, c'était l'inverse : elle avait dû importer.",
+        "cartes": [
+          "mar_export",
+          "mar_2022"
+        ]
+      },
+      {
+        "type": "courbe",
+        "id": "prix",
+        "indicateur_id": "energie_prix_electricite_menages",
+        "enonce": "Voici le prix du kilowattheure payé par les ménages en 2021 et 2022. Dessine la suite jusqu'à début 2026.",
+        "cache_apres": "2022-S2",
+        "min": 0,
+        "max": 0.4,
+        "libelle": "Prix du kilowattheure",
+        "lecon": "Il a surtout monté après la crise, en 2023 et 2024, puis il est redescendu sans revenir au niveau de 2021.",
+        "cartes": [
+          "mar_trve",
+          "mar_facture_compo"
+        ]
+      },
+      {
+        "type": "classement",
+        "id": "voisins",
+        "indicateur_id": "energie_prix_electricite_menages",
+        "periode": "2026-S1",
+        "enonce": "Début 2026, où placer la France pour le prix de l'électricité des ménages, face à ses voisins ?",
+        "lecon": "La moins chère de ces pays, devant l'Espagne de très peu. Le marché commun n'impose pas le même prix au client.",
+        "cartes": [
+          "mar_voisins"
+        ]
+      }
+    ],
+    "reperes": [
+      {
+        "texte": "En 2025, un kilowattheure payé par un ménage, c'est environ 4 dixièmes d'électricité, 3 de réseau et 3 de taxes.",
+        "source_ids": [
+          "mar_eurostat_composantes"
+        ],
+        "cartes": [
+          "mar_facture_compo"
+        ]
+      },
+      {
+        "texte": "Fin 2026, les prix de gros ont fortement monté avec le gaz, mais restent loin des sommets de 2022.",
+        "source_ids": [
+          "mar_rte_hiver"
+        ],
+        "cartes": [
+          "mar_hiver",
+          "mar_gaz"
+        ]
+      },
+      {
+        "texte": "L'ARENH, qui vendait une partie du nucléaire à prix fixé, a pris fin le 31 décembre 2025.",
+        "source_ids": [
+          "ene_cre_economie_systeme_2026"
+        ],
+        "cartes": [
+          "mar_arenh",
+          "mar_vnu"
+        ]
+      },
+      {
+        "texte": "La France dispose d'environ 20 gigawatts de liaisons avec ses voisins.",
+        "source_ids": [
+          "ene_cre_economie_systeme_2026"
+        ],
+        "cartes": [
+          "mar_export"
+        ]
+      }
+    ],
+    "debat": [
+      {
+        "sujet": "Le prix payé",
+        "pour": 1,
+        "accroche_pour": "Nos prix ne suivent pas ce que coûte notre production.",
+        "contre": 2,
+        "accroche_contre": "Un partage des gains du nucléaire existe déjà ici.",
+        "cartes": [
+          "mar_vnu",
+          "mar_facture_compo"
+        ]
+      },
+      {
+        "sujet": "Les échanges",
+        "pour": 0,
+        "accroche_pour": "Exporter peut faire monter le prix en France.",
+        "contre": 1,
+        "accroche_contre": "Exporter rapporte des milliards au pays.",
+        "cartes": [
+          "mar_export",
+          "mar_prix"
+        ]
+      },
+      {
+        "sujet": "La sécurité et le choix",
+        "pour": 2,
+        "accroche_pour": "Le prix devrait se décider devant les électeurs.",
+        "contre": 0,
+        "accroche_contre": "En 2022, les voisins ont couvert une partie de nos besoins.",
+        "cartes": [
+          "mar_2022",
+          "mar_sortir"
+        ]
+      }
+    ],
+    "cartes": [
+      "mar_prix",
+      "mar_facture_compo",
+      "mar_arenh",
+      "mar_gaz",
+      "mar_hiver",
+      "mar_trve",
+      "mar_export",
+      "mar_sortir",
+      "mar_crise",
+      "mar_vnu",
+      "mar_decision",
+      "mar_voisins",
+      "mar_iberie",
+      "mar_2022",
+      "mar_desaccords"
+    ]
+  }
 }

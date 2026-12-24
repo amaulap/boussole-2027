@@ -2,9 +2,10 @@
   "id": "justice_videosurveillance_algo",
   "theme_id": "justice",
   "intitule": "Faut-il autoriser de façon permanente l'analyse automatisée par algorithme des images des caméras installées dans l'espace public ?",
-  "contexte": "La loi du 19 mai 2023 (Jeux olympiques) a autorisé à titre expérimental l'analyse par algorithme des images de vidéosurveillance pour détecter des événements prédéterminés (intrusion, objet abandonné, mouvement de foule…), sans reconnaissance faciale. La loi du 18 août 2026 a prolongé l'expérimentation jusqu'au 31 décembre 2030 et l'a étendue à certains bâtiments et lieux exposés à des risques graves ; le Conseil constitutionnel l'a validée en limitant à trois mois renouvelables la durée de ces autorisations. La question porte sur son autorisation définitive.",
+  "contexte": "La loi du 19 mai 2023 (Jeux olympiques) a autorisé à titre expérimental l'analyse par algorithme des images de vidéosurveillance pour détecter des événements prédéterminés (intrusion, objet abandonné, mouvement de foule…), sans reconnaissance faciale. Une première prolongation a été censurée en avril 2025 pour une raison de procédure, puis la loi sur les Jeux d'hiver 2030 a relancé l'essai. La loi du 18 août 2026 l'a prolongé jusqu'au 31 décembre 2030 et l'a étendue à certains bâtiments et lieux exposés à des risques graves ; le Conseil constitutionnel l'a validée en limitant à trois mois renouvelables la durée de ces autorisations. La question porte sur son autorisation définitive.",
   "indicateurs": [
-    "justice_vsa_fausses_alertes_gare_du_nord"
+    "justice_vsa_fausses_alertes_gare_du_nord",
+    "justice_vsa_cout_experimentation"
   ],
   "question_estimation": {
     "indicateur_id": "justice_vsa_fausses_alertes_gare_du_nord",
@@ -12,7 +13,7 @@
   },
   "arguments_pour": [
     {
-      "texte": "Les utilisateurs y trouvent un intérêt : selon le comité d'évaluation, les alertes ont permis dans certains cas de repérer des faits suspects qui ne l'auraient pas été sans l'IA, surtout quand la présence policière ne couvre pas toute la zone ; la RATP fait état de 62 interventions fondées directement sur une alerte.",
+      "texte": "Les utilisateurs y trouvent un intérêt : selon le comité d'évaluation, les alertes ont permis dans certains cas de repérer des faits suspects qui ne l'auraient pas été sans l'IA, surtout quand la présence policière ne couvre pas toute la zone ; à la RATP, 62 alertes ont été remontées pour vérification, et quelques-unes ont mené à une intervention.",
       "nature": "fait",
       "source_ids": [
         "jus_comite_eval_vsa_2025"
@@ -405,5 +406,109 @@
       "statut": "non_positionne"
     }
   ],
-  "date_maj": "2026-12-22"
+  "date_maj": "2026-12-24",
+  "parcours": {
+    "enjeu": "Des logiciels peuvent analyser en direct les images des caméras de rue et de gare, et alerter un agent. La France les teste depuis les Jeux de 2024. Aident-ils à protéger, ou installent-ils une surveillance de trop ?",
+    "paris": [
+      {
+        "type": "curseur",
+        "id": "fausses",
+        "indicateur_id": "justice_vsa_fausses_alertes_gare_du_nord",
+        "periode": "2024 (JO)",
+        "enonce": "Pendant les Jeux de 2024, le logiciel a signalé 270 « objets abandonnés » à la gare du Nord. Quelle part étaient des fausses alertes ?",
+        "min": 0,
+        "max": 100,
+        "pas": 1,
+        "lecon": "Plus d’une sur deux pour cette tâche. D’autres tâches, comme repérer une intrusion, ont mieux marché.",
+        "cartes": [
+          "vsa_marche",
+          "vsa_utile"
+        ]
+      },
+      {
+        "type": "curseur",
+        "id": "cout",
+        "indicateur_id": "justice_vsa_cout_experimentation",
+        "periode": "Essai lié aux Jeux 2024",
+        "enonce": "Combien a coûté au total cet essai, en millions d’euros ?",
+        "min": 0,
+        "max": 50,
+        "pas": 0.1,
+        "lecon": "Moins d’un million d’euros. Ce chiffre ne dit pas ce que coûterait un usage permanent.",
+        "cartes": [
+          "vsa_cout"
+        ]
+      }
+    ],
+    "reperes": [
+      {
+        "texte": "La loi du 18 août 2026 prolonge l’essai jusqu’au 31 décembre 2030 et l’étend à certains lieux à risque.",
+        "source_ids": [
+          "jus_cc_2026_915_dc"
+        ],
+        "cartes": [
+          "vsa_decision"
+        ]
+      },
+      {
+        "texte": "Le dispositif ne fait pas de reconnaissance faciale et n’utilise aucune donnée biométrique.",
+        "source_ids": [
+          "jus_comite_eval_vsa_2025"
+        ],
+        "cartes": [
+          "vsa_faciale"
+        ]
+      },
+      {
+        "texte": "Une alerte ne peut entraîner à elle seule aucune décision : un humain reste aux commandes.",
+        "source_ids": [
+          "jus_comite_eval_vsa_2025"
+        ],
+        "cartes": [
+          "vsa_humain"
+        ]
+      }
+    ],
+    "debat": [
+      {
+        "sujet": "L’utilité",
+        "pour": 0,
+        "accroche_pour": "Elle a parfois repéré ce que personne n’aurait vu.",
+        "contre": 0,
+        "accroche_contre": "Peu d’interventions, et beaucoup de fausses alertes sur certaines tâches.",
+        "cartes": [
+          "vsa_utile",
+          "vsa_marche"
+        ]
+      },
+      {
+        "sujet": "La prudence",
+        "pour": 1,
+        "accroche_pour": "Le cadre a été jugé respectueux de la loi et des libertés.",
+        "contre": 1,
+        "accroche_contre": "L’essai est trop limité pour généraliser.",
+        "cartes": [
+          "vsa_libertes",
+          "vsa_solutions"
+        ]
+      }
+    ],
+    "cartes": [
+      "vsa_quoi",
+      "vsa_faciale",
+      "vsa_humain",
+      "vsa_histoire",
+      "vsa_marche",
+      "vsa_utile",
+      "vsa_cout",
+      "vsa_libertes",
+      "vsa_droits",
+      "vsa_solutions",
+      "vsa_decision",
+      "vsa_ville",
+      "vsa_europe",
+      "vsa_allemagne",
+      "vsa_desaccords"
+    ]
+  }
 }

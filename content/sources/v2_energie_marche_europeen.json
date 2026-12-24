@@ -1,0 +1,110 @@
+[
+  {
+    "id": "mar_rte_hiver",
+    "organisme": "RTE (Réseau de transport d'électricité)",
+    "titre": "Perspectives pour le système électrique pour l'hiver 2026-2027",
+    "url": "https://assets.rte-france.com/prod/public/2026-11/2026-11-18-synthese-passage-hiver-2026-2027.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extrait : « les prix de l'électricité restent en général largement déterminés par le prix du gaz »",
+    "date_publication": "2026-11-18"
+  },
+  {
+    "id": "mar_trve_fev",
+    "organisme": "Commission de régulation de l'énergie (CRE)",
+    "titre": "Délibération n° 2026-06 du 14 janvier 2026 sur les tarifs réglementés de vente d'électricité",
+    "url": "https://www.cre.fr/fileadmin/Documents/Deliberations/2026/260114_2026-06_TRVE_2026.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extrait : « un approvisionnement de l'intégralité des volumes sur les marchés de gros de l'électricité lissé de manière régulière sur deux ans »",
+    "date_publication": "2026-01-14"
+  },
+  {
+    "id": "mar_trve_aout",
+    "organisme": "Commission de régulation de l'énergie (CRE)",
+    "titre": "Communiqué du 16 juillet 2026 sur les tarifs réglementés au 1er août",
+    "url": "https://www.cre.fr/fileadmin/Documents/Communiques_de_presse/2026/260716_CP_TRVE_Aout_2026.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extrait : « 19,37 millions de clients résidentiels ont souscrit un contrat aux TRVE »",
+    "date_publication": "2026-07-16"
+  },
+  {
+    "id": "mar_trve_delib",
+    "organisme": "Commission de régulation de l'énergie (CRE)",
+    "titre": "Délibération n° 2026-147 du 15 juillet 2026 sur les tarifs réglementés de vente d'électricité",
+    "url": "https://www.cre.fr/fileadmin/Documents/Deliberations/2026/260715_2026-147_TRVE.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extrait : « ceux qui emploient moins de dix personnes »",
+    "date_publication": "2026-07-15"
+  },
+  {
+    "id": "mar_eurostat_composantes",
+    "organisme": "Eurostat",
+    "titre": "Composantes du prix de l'électricité pour les ménages (nrg_pc_204_c), France, 2 500 à 4 999 kWh, 2025",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_pc_204_c?format=JSON&lang=en&geo=FR&nrg_cons=KWH2500-4999&currency=EUR&time=2025",
+    "date_consultation": "2026-12-24",
+    "type": "organisation_internationale",
+    "note": "Extrait : « 2025 : énergie et fourniture 0,1088 €/kWh, réseau 0,0759, taxes et prélèvements (TVA comprise) 0,0773 »"
+  },
+  {
+    "id": "mar_reglement_2024",
+    "organisme": "Union européenne (EUR-Lex)",
+    "titre": "Règlement (UE) 2024/1747 du 13 juin 2024 sur l'organisation du marché de l'électricité",
+    "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=OJ:L_202401747",
+    "date_consultation": "2026-12-24",
+    "type": "texte_juridique",
+    "note": "Extrait : « obligatoire dans tous ses éléments et directement applicable dans tout État membre »",
+    "date_publication": "2024-06-26"
+  },
+  {
+    "id": "mar_directive_2024",
+    "organisme": "Union européenne (EUR-Lex)",
+    "titre": "Directive (UE) 2024/1711, article 66 bis sur les crises de prix de l'électricité",
+    "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=OJ:L_202401711",
+    "date_consultation": "2026-12-24",
+    "type": "texte_juridique",
+    "note": "Extrait : « atteignant au moins deux fois et demie le prix moyen au cours des cinq dernières années, et au moins 180 EUR/MWh »",
+    "date_publication": "2024-06-26"
+  },
+  {
+    "id": "mar_tfue194",
+    "organisme": "Union européenne (EUR-Lex)",
+    "titre": "Traité sur le fonctionnement de l'Union européenne, article 194",
+    "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:12016E194",
+    "date_consultation": "2026-12-24",
+    "type": "texte_juridique",
+    "note": "Extrait : « Elles n'affectent pas le droit d'un État membre de déterminer les conditions d'exploitation de ses ressources énergétiques »"
+  },
+  {
+    "id": "mar_ce_iberie",
+    "organisme": "Commission européenne",
+    "titre": "Communiqué IP/22/3550 : autorisation de la mesure espagnole et portugaise (8 juin 2022)",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/fr/ip_22_3550",
+    "date_consultation": "2026-12-24",
+    "type": "organisation_internationale",
+    "note": "Extrait : « la capacité d'interconnexion limitée de la péninsule ibérique »",
+    "date_publication": "2022-06-08"
+  },
+  {
+    "id": "mar_columbia",
+    "organisme": "Center on Global Energy Policy, université Columbia",
+    "titre": "The Iberian Exception and Its Impact (2023)",
+    "url": "https://www.energypolicy.columbia.edu/wp-content/uploads/2023/05/Iberian-Exception_Commentary_CGEP_051723-2.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "etude",
+    "note": "Extrait : « Spanish consumers have been subsidizing power for French consumers, transferring an estimated income of around €0.6 billion »",
+    "date_publication": "2023-05-01"
+  },
+  {
+    "id": "mar_conseil_2026",
+    "organisme": "Conseil de l'Union européenne",
+    "titre": "Orientation générale sur la proposition de règlement relative aux factures d'électricité (document 17037/26)",
+    "url": "https://data.consilium.europa.eu/doc/document/ST-17037-2026-INIT/en/pdf",
+    "date_consultation": "2026-12-24",
+    "type": "organisation_internationale",
+    "note": "Extrait : « agreed by the Council (Transport, Telecommunications and Energy) at its meeting held on 10 December 2026 »",
+    "date_publication": "2026-12-10"
+  }
+]

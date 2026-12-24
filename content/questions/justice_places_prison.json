@@ -433,5 +433,146 @@
       "statut": "verifie"
     }
   ],
-  "date_maj": "2026-12-22"
+  "date_maj": "2026-12-24",
+  "parcours": {
+    "enjeu": "Les prisons françaises accueillent plus de personnes qu'elles n'ont de places. On peut construire, faire sortir plus tôt, ou envoyer moins de monde en détention. Faut-il d'abord construire beaucoup plus ?",
+    "paris": [
+      {
+        "type": "curseur",
+        "id": "densite",
+        "indicateur_id": "justice_prison_densite",
+        "periode": "2026",
+        "enonce": "Au 1er novembre 2026, combien de personnes étaient détenues pour 100 places de prison ?",
+        "min": 50,
+        "max": 200,
+        "pas": 1,
+        "lecon": "Environ 144 détenus pour 100 places, et près de 180 dans les maisons d'arrêt. Des milliers de personnes dorment sur un matelas au sol.",
+        "cartes": [
+          "pri_surpeuplement",
+          "pri_causes"
+        ]
+      },
+      {
+        "type": "curseur",
+        "id": "cout",
+        "indicateur_id": "justice_prison_cout_journalier",
+        "periode": "2024",
+        "enonce": "Combien coûte en moyenne une journée de détention pour une personne, en euros ?",
+        "min": 30,
+        "max": 330,
+        "pas": 1,
+        "lecon": "Environ 129 euros par jour en 2024, sans compter la construction.",
+        "cartes": [
+          "pri_cout",
+          "pri_construire"
+        ]
+      },
+      {
+        "type": "classement",
+        "id": "europe",
+        "indicateur_id": "justice_detenus_pour_100000_hab",
+        "periode": "2024",
+        "enonce": "Parmi ces pays européens, où se situe la France pour le nombre de détenus par habitant ?",
+        "lecon": "La France enferme plus que l'Allemagne, mais les façons de compter varient un peu d'un pays à l'autre.",
+        "cartes": [
+          "pri_ailleurs",
+          "pri_paysbas"
+        ]
+      }
+    ],
+    "reperes": [
+      {
+        "texte": "Au 1er novembre 2026, 9 297 détenus dormaient sur un matelas au sol.",
+        "source_ids": [
+          "jus_dap_mesure_incarceration_202611"
+        ],
+        "cartes": [
+          "pri_surpeuplement"
+        ]
+      },
+      {
+        "texte": "Sur les places promises par le plan de construction lancé en 2018, 35 % étaient livrées en septembre 2025.",
+        "source_ids": [
+          "jus_cdc_execution_sanctions_2026"
+        ],
+        "cartes": [
+          "pri_plan",
+          "pri_construire"
+        ]
+      },
+      {
+        "texte": "Au 1er octobre 2026, environ une personne détenue sur quatre attendait encore un jugement définitif.",
+        "source_ids": [
+          "pri_irj45"
+        ],
+        "cartes": [
+          "pri_qui"
+        ]
+      },
+      {
+        "texte": "Les prisons se remplissent surtout parce qu'on y reste plus longtemps, selon la Cour des comptes.",
+        "source_ids": [
+          "jus_cdc_execution_sanctions_2026"
+        ],
+        "cartes": [
+          "pri_causes"
+        ]
+      }
+    ],
+    "debat": [
+      {
+        "sujet": "Les conditions",
+        "pour": 0,
+        "accroche_pour": "Dans des prisons pleines, on vit et on travaille mal.",
+        "contre": 0,
+        "accroche_contre": "On a déjà ajouté des places sans rattraper le nombre de détenus.",
+        "cartes": [
+          "pri_surpeuplement",
+          "pri_causes",
+          "pri_plan"
+        ]
+      },
+      {
+        "sujet": "L'urgence et le coût",
+        "pour": 1,
+        "accroche_pour": "Les places augmentent bien moins vite que les détenus.",
+        "contre": 1,
+        "accroche_contre": "Chaque place coûte cher à construire puis à faire tourner.",
+        "cartes": [
+          "pri_construire",
+          "pri_cout"
+        ]
+      },
+      {
+        "sujet": "La peine",
+        "pour": 2,
+        "accroche_pour": "Une peine prononcée doit pouvoir être exécutée.",
+        "contre": 2,
+        "accroche_contre": "D'autres réponses coûtent moins cher.",
+        "cartes": [
+          "pri_jugement",
+          "pri_comparaison",
+          "pri_regulation"
+        ]
+      }
+    ],
+    "cartes": [
+      "pri_qui",
+      "pri_jugement",
+      "pri_causes",
+      "pri_surpeuplement",
+      "pri_victimes",
+      "pri_cout",
+      "pri_construire",
+      "pri_regulation",
+      "pri_plan",
+      "pri_decision",
+      "pri_ailleurs",
+      "pri_paysbas",
+      "pri_angleterre",
+      "pri_etrangers",
+      "pri_comparaison",
+      "pri_desaccords"
+    ]
+  }
 }

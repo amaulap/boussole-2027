@@ -8,6 +8,8 @@
  */
 import themes from '../../content/themes.json'
 import candidats from '../../content/candidats.json'
+import termes from '../../content/lexique.json'
+import cartes from '../../content/cartes.json'
 import { construireContenu, relatifs } from './contexte'
 
 const RACINE = '../../content/'
@@ -25,9 +27,13 @@ export const {
   themeParId,
   questionParId,
   questionsDuTheme,
+  lexique,
+  carteParId,
 } = construireContenu({
   themes,
   candidats,
+  lexique: termes,
+  cartes,
   sources: relatifs(sources, RACINE),
   indicateurs: relatifs(indicateurs, RACINE),
   questions: relatifs(questions, RACINE),

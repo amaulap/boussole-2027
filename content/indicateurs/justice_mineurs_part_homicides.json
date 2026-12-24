@@ -1,0 +1,16 @@
+{
+  "id": "justice_mineurs_part_homicides",
+  "titre": "Part des mineurs parmi les personnes mises en cause pour homicide",
+  "unite": "%",
+  "serie": [
+    {
+      "periode": "2025",
+      "valeur": 9
+    }
+  ],
+  "source_ids": [
+    "min_insee_mec"
+  ],
+  "nature": "fait",
+  "note_methodo": "Police et gendarmerie, France. Mis en cause, pas condamnés. Tableau Insee d’après le SSMSI."
+}

@@ -1,0 +1,56 @@
+{
+  "id": "finances_depense_1000",
+  "titre": "Où vont 1 000 euros de dépense publique (France, 2024)",
+  "unite": "€ sur 1 000 €",
+  "serie": [
+    {
+      "periode": "Retraites",
+      "valeur": 258
+    },
+    {
+      "periode": "Santé",
+      "valeur": 156
+    },
+    {
+      "periode": "Autres aides sociales",
+      "valeur": 156
+    },
+    {
+      "periode": "Services généraux et intérêts",
+      "valeur": 108
+    },
+    {
+      "periode": "Économie",
+      "valeur": 99
+    },
+    {
+      "periode": "Enseignement",
+      "valeur": 89
+    },
+    {
+      "periode": "Défense",
+      "valeur": 32
+    },
+    {
+      "periode": "Police, justice, secours",
+      "valeur": 31
+    },
+    {
+      "periode": "Culture, sport, cultes",
+      "valeur": 26
+    },
+    {
+      "periode": "Logement et équipements",
+      "valeur": 25
+    },
+    {
+      "periode": "Environnement",
+      "valeur": 18
+    }
+  ],
+  "source_ids": [
+    "dep_cofog"
+  ],
+  "nature": "fait",
+  "note_methodo": "Calcul à partir d'Eurostat (gov_10a_exp, classement par fonction, 2024) : part de chaque fonction dans la dépense totale, multipliée par 1 000. Retraites = vieillesse (23,4 %) et survie (2,4 %). Santé = fonction santé (15,6 %), sans les indemnités maladie, rangées dans les autres aides sociales. La somme fait 998 à cause des arrondis."
+}

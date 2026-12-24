@@ -1,0 +1,129 @@
+[
+  {
+    "id": "lex_insee_deficit",
+    "organisme": "Insee",
+    "titre": "Définition : déficit public (comptabilité nationale)",
+    "url": "https://www.insee.fr/fr/metadonnees/definition/c1750",
+    "date_consultation": "2026-12-23",
+    "type": "statistique_officielle",
+    "note": "Extrait : « Le déficit public au sens de Maastricht correspond au besoin de financement (B9NF) des administrations publiques. C'est le solde du compte de capital des administrations publiques. » La page rappelle aussi le plafond de 3 % du PIB et définit les « points de PIB »."
+  },
+  {
+    "id": "lex_insee_dette",
+    "organisme": "Insee",
+    "titre": "Définition : dette au sens de Maastricht",
+    "url": "https://www.insee.fr/fr/metadonnees/definition/c1091",
+    "date_consultation": "2026-12-23",
+    "type": "statistique_officielle",
+    "note": "Extrait : « La dette au sens de Maastricht est définie comme la dette brute consolidée de l'ensemble du secteur des administrations publiques en cours (à la valeur faciale). »"
+  },
+  {
+    "id": "lex_insee_pib",
+    "organisme": "Insee",
+    "titre": "Définition : produit intérieur brut",
+    "url": "https://www.insee.fr/fr/metadonnees/definition/c1365",
+    "date_consultation": "2026-12-23",
+    "type": "statistique_officielle",
+    "note": "Extrait : « Le produit intérieur brut (B.1*g) aux prix du marché vise à mesurer la richesse créée par tous les agents, privés et publics, sur un territoire national pendant une période donnée. »"
+  },
+  {
+    "id": "lex_insee_apu",
+    "organisme": "Insee",
+    "titre": "Définition : administrations publiques",
+    "url": "https://www.insee.fr/fr/metadonnees/definition/c1244",
+    "date_consultation": "2026-12-23",
+    "type": "statistique_officielle",
+    "note": "Extrait : « Le secteur des administrations publiques (S.13) est l’ensemble des unités institutionnelles dont la fonction principale est de produire des biens et services non marchands ou d'effectuer des opérations de redistribution du revenu et des richesses nationales et dont les ressources proviennent majoritairement de contributions obligatoires versées par des unités appartenant à d’autres secteurs institutionnels. »"
+  },
+  {
+    "id": "lex_cahiers_charge_dette",
+    "organisme": "Cahiers français (vie-publique.fr)",
+    "titre": "Cahiers français n° 442 : La dette, jusqu'où ?",
+    "url": "https://www.vie-publique.fr/files/2024-11/9782111579644_Extrait.pdf",
+    "date_consultation": "2026-12-23",
+    "type": "etude",
+    "note": "Extrait : « Par « charge de la dette » il faut entendre les dépenses consacrées au paiement des intérêts de la dette sur une année. On la distingue du « service de la dette », qui est égal au montant total payé durant l’année pour acquitter les intérêts de la dette et rembourser le principal de celle-ci. » (note de bas de page n° 11)"
+  },
+  {
+    "id": "lex_insee_po",
+    "organisme": "Insee",
+    "titre": "Définition : prélèvements obligatoires",
+    "url": "https://www.insee.fr/fr/metadonnees/definition/c1571",
+    "date_consultation": "2026-12-23",
+    "type": "statistique_officielle",
+    "note": "Extrait : « Les prélèvements obligatoires sont les impôts et cotisations sociales effectives reçues par les administrations publiques et les institutions européennes sans aucune contrepartie directe et immédiate. »"
+  },
+  {
+    "id": "lex_bdf_taux",
+    "organisme": "Banque de France",
+    "titre": "Les dépenses et la dette publiques (2/2) : comment un État s'endette-t-il ? (transcription)",
+    "url": "https://www.banque-france.fr/system/files/2025-06/Dialogue&co_Saison1_Ep7.pdf",
+    "date_consultation": "2026-12-23",
+    "type": "etude",
+    "note": "Extrait : « Le taux de référence utilisé, c'est souvent le taux des titres à 10 ans, parce que cela reflète à la fois les anticipations de politique monétaire et la confiance des investisseurs. » Extrait : « le taux d'intérêt allemand, qui est en quelque sorte le taux d'intérêt référence en Europe, car l'Allemagne est perçue comme l'émetteur le plus sûr, en quelque sorte, de la zone euro. L'écart entre ces taux s'appelle le spread. » Transcription orale : les chiffres cités ne sont pas repris.",
+    "date_publication": "2025-04-29"
+  },
+  {
+    "id": "lex_ce_pde",
+    "organisme": "Commission européenne",
+    "titre": "The corrective arm / Excessive Deficit Procedure (en anglais)",
+    "url": "https://economy-finance.ec.europa.eu/economic-governance-framework/stability-and-growth-pact/corrective-arm-excessive-deficit-procedure_en",
+    "date_consultation": "2026-12-23",
+    "type": "organisation_internationale",
+    "note": "Extrait : « The corrective arm of the Stability and Growth Pact ensures that Member States adopt appropriate policy responses to correct excessive deficits (and/or debts) by implementing the Excessive Deficit Procedure (EDP). » Traduit en français pour le lexique."
+  },
+  {
+    "id": "lex_an_loi_finances",
+    "organisme": "Assemblée nationale",
+    "titre": "Fiche n° 53 : L'examen parlementaire des lois de finances",
+    "url": "https://www.assemblee-nationale.fr/dyn/synthese/fonctionnement-assemblee-nationale/travail-legislatif/l-examen-parlementaire-des-lois-de-finances",
+    "date_consultation": "2026-12-23",
+    "type": "rapport_institutionnel",
+    "note": "Extrait : « La loi de finances est l’acte juridique qui prévoit et autorise le budget de l’État. Elle détermine, pour un exercice correspondant à l’année civile, la nature, le montant et l’affectation des ressources et des charges de l’État, ainsi que l’équilibre budgétaire et financier qui en résulte (LOLF, article 1er). »"
+  },
+  {
+    "id": "lex_an_49_3",
+    "organisme": "Assemblée nationale",
+    "titre": "Fiche n° 64 : La mise en cause de la responsabilité du Gouvernement",
+    "url": "https://www.assemblee-nationale.fr/dyn/contenu/telechargement/629167/file/Fiche%2064%20-%20Responsabilit%C3%A9%20du%20Gouvernement_actualis%C3%A9e061224.pdf",
+    "date_consultation": "2026-12-23",
+    "type": "rapport_institutionnel",
+    "note": "Extrait : « si aucune motion de censure n’est déposée, le projet ou la proposition est considéré comme adopté ; – si une motion de censure est déposée, elle est discutée et votée dans les mêmes conditions que celles présentées « spontanément » par les députés. En cas de rejet de la motion, le projet ou la proposition est considéré comme adopté. Dans l’hypothèse inverse, le texte est rejeté et le Gouvernement est renversé. »"
+  },
+  {
+    "id": "lex_ccomptes_role",
+    "organisme": "Cour des comptes",
+    "titre": "Rôle et activités",
+    "url": "https://www.ccomptes.fr/fr/cour-des-comptes/nous-decouvrir/role-et-activites",
+    "date_consultation": "2026-12-23",
+    "type": "rapport_institutionnel",
+    "note": "Extrait : « La Cour des comptes a pour mission principale de s'assurer du bon emploi de l'argent public et d'en informer les citoyens. Juridiction indépendante, elle se situe à équidistance du Parlement et du Gouvernement, qu’elle assiste l’un et l’autre, conformément à l'article 47-2 de la Constitution. »"
+  },
+  {
+    "id": "lex_ofce_role",
+    "organisme": "OFCE",
+    "titre": "À propos de l’OFCE",
+    "url": "https://ife.eco/ofce/ofce/ofce.html",
+    "date_consultation": "2026-12-23",
+    "type": "etude",
+    "note": "Extrait : « L’OFCE est un organisme indépendant de prévision, de recherche et d’évaluation des politiques publiques, accueilli en son sein par la Fondation nationale des sciences politiques (FNSP), en application de la convention passée en 1981 entre l’État et la FNSP. »"
+  },
+  {
+    "id": "lex_insee_role",
+    "organisme": "Insee",
+    "titre": "Les activités de l'Insee",
+    "url": "https://www.insee.fr/fr/information/1302194",
+    "date_consultation": "2026-12-23",
+    "type": "statistique_officielle",
+    "note": "Extrait : « L'Insee collecte, produit, analyse et diffuse des informations statistiques sur l'économie, la société et les territoires français. »"
+  },
+  {
+    "id": "lex_eurostat_role",
+    "organisme": "Eurostat",
+    "titre": "Glossary: Eurostat (en anglais)",
+    "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:Eurostat",
+    "date_consultation": "2026-12-23",
+    "type": "organisation_internationale",
+    "note": "Extrait : « Eurostat is the statistical office of the European Union, based in Luxembourg (LU). It publishes official, harmonised statistics on the European Union and the euro area, offering a comparable, reliable and objective portrayal of Europe's society and economy. » Traduit en français pour le lexique."
+  }
+]

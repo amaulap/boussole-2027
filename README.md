@@ -1,8 +1,8 @@
 # Boussole 2027
 
 Application web (mobile d'abord, utilisable hors ligne) qui aide un électeur français à se faire un avis **éclairé,
-sourcé et personnel** avant 2027. Pour chaque question de société, le joueur consulte des données officielles, lit les
-meilleurs arguments de chaque camp, se positionne **à l'aveugle** (sans savoir qui défend quoi), puis découvre avec qui
+sourcé et personnel** avant 2027. Pour chaque question de société, le joueur parie sur un chiffre, découvre les faits,
+ouvre les cartes qui répondent à ses questions, lit les meilleurs arguments de chaque camp, se positionne **à l'aveugle** (sans savoir qui défend quoi), puis découvre avec qui
 il est d'accord et pourquoi. L'app ne dit jamais pour qui voter.
 
 ## Principes
@@ -18,10 +18,11 @@ il est d'accord et pourquoi. L'app ne dit jamais pour qui voter.
 
 ## État actuel (prototype)
 
-3 thèmes : finances publiques, énergie, justice. Chiffres obtenus le 2026-12-22 avec `npm run validate-content` et
+3 thèmes : finances publiques, énergie, justice. Version 2 : les 16 questions suivent le même parcours
+(pari, faits et cartes, débat, propositions anonymes, avis). Chiffres obtenus le 2026-12-24 avec `npm run validate-content` et
 `npm run check-sources` (à relancer pour les valeurs à jour) :
 
-- 3 thèmes, 16 questions, 33 indicateurs, 332 sources, 35 candidats et partis (19 candidats, 16 partis) ;
+- 3 thèmes, 16 questions, 49 indicateurs, 607 sources, 250 cartes, 41 mots expliqués, 35 candidats et partis (19 candidats, 16 partis) ;
   0 erreur de validation ;
 - 616 entrées de position : 382 vérifiées, 76 « à vérifier », 158 « non positionné » (la couverture est donc inégale
   selon les candidats : seules les positions vérifiées comptent dans le score) ;
@@ -56,7 +57,7 @@ npm run dev     # serveur de développement
 ## Structure du dépôt
 
 ```
-content/     contenu (JSON) : themes, candidats, sources/, indicateurs/, questions/ — voir content/README.md
+content/     contenu (JSON) : themes, candidats, cartes, lexique, sources/, indicateurs/, questions/ — voir content/README.md
 src/         application React : screens/, components/, engine/ (score), content/ (schémas zod), state/
 scripts/     validation du contenu, rapports, génération des icônes (generer-icones.ts)
 public/      icônes de la PWA (générées localement)

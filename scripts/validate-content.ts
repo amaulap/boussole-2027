@@ -26,7 +26,7 @@ for (const i of avert) console.warn(`⚠ ${i.fichier} : ${i.message}`)
 for (const i of erreurs) console.error(`✗ ${i.fichier} : ${i.message}`)
 console.log(
   `Contenu : ${bundle.themes.length} thèmes, ${bundle.questions.length} questions, ${bundle.indicateurs.length} indicateurs, ` +
-    `${bundle.sources.length} sources (${Object.keys(brut.sources).length} fichier(s)), ${bundle.candidats.length} candidats/partis — ` +
+    `${bundle.sources.length} sources (${Object.keys(brut.sources).length} fichier(s)), ${bundle.candidats.length} candidats/partis, ${bundle.lexique?.length ?? 0} termes, ${bundle.cartes?.length ?? 0} cartes — ` +
     `${erreurs.length} erreur(s), ${avert.length} avertissement(s)` +
     (strict ? ' [strict]' : ''),
 )

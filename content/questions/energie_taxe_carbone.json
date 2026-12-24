@@ -5,7 +5,9 @@
   "contexte": "Depuis 2014, les taxes sur les énergies fossiles intègrent une « composante carbone », qui a atteint 44,6 € par tonne de CO₂ en 2018. Après le mouvement social de l'automne 2018, les tarifs ont été maintenus à leur niveau de 2018, alors que la loi de 2015 visait 100 €/t en 2030. Par ailleurs, un marché carbone européen couvrant les carburants routiers et le chauffage des bâtiments (ETS 2) doit s'appliquer à partir du 1er janvier 2028, après un report d'un an décidé en 2026.",
   "indicateurs": [
     "energie_composante_carbone",
-    "energie_emissions_ges_france"
+    "energie_emissions_ges_france",
+    "energie_composante_carbone_litre",
+    "energie_depense_fossile_territoire"
   ],
   "question_estimation": {
     "indicateur_id": "energie_emissions_ges_france",
@@ -29,7 +31,7 @@
       ]
     },
     {
-      "texte": "Le marché carbone européen ETS 2 s'appliquera aux carburants et au chauffage dès 2028 ; des études citées par l'Assemblée nationale y prévoient 111,7 à 259 €/t ou 149 €/t en 2030. Une hausse nationale progressive, annoncée à l'avance, étalerait ce choc au lieu de le subir d'un coup.",
+      "texte": "Le marché carbone européen ETS 2 s'appliquera aux carburants et au chauffage dès 2028. Son prix est incertain : des études citées par l'Assemblée nationale prévoient 111,7 à 259 €/t en 2030, bien au-dessus du niveau d'environ 60 €/t à partir duquel des droits supplémentaires doivent être mis en vente. Une hausse nationale progressive, annoncée à l'avance, étalerait ce choc au lieu de le subir d'un coup.",
       "nature": "projection",
       "source_ids": [
         "ene_an_rapport_3179_ets"
@@ -485,5 +487,246 @@
       "statut": "verifie"
     }
   ],
-  "date_maj": "2026-12-22"
+  "date_maj": "2026-12-24",
+  "parcours": {
+    "enjeu": "Quand tu fais le plein ou que tu te chauffes au gaz ou au fioul, une partie des taxes dépend du CO₂ émis. Sa hausse est arrêtée depuis le mouvement des « gilets jaunes ». Faut-il la relancer pour émettre moins, au risque de faire payer ceux qui n'ont pas d'autre choix ?",
+    "paris": [
+      {
+        "type": "curseur",
+        "id": "litre",
+        "indicateur_id": "energie_composante_carbone_litre",
+        "periode": "Gazole",
+        "enonce": "Sur un litre de gazole, combien de centimes viennent de la « taxe carbone », TVA comprise ?",
+        "min": 0,
+        "max": 100,
+        "pas": 1,
+        "lecon": "Environ quatorze centimes. Les taxes sur un litre sont bien plus lourdes, mais le reste ne dépend pas du calcul carbone.",
+        "cartes": [
+          "tc_plein",
+          "tc_argent"
+        ]
+      },
+      {
+        "type": "curseur",
+        "id": "rural",
+        "indicateur_id": "energie_depense_fossile_territoire",
+        "periode": "Centre de Paris",
+        "enonce": "Dans les communes rurales éloignées des villes, les énergies fossiles prennent 8,7 % des dépenses des ménages (2017). Et au centre de l'agglomération parisienne ?",
+        "min": 0,
+        "max": 15,
+        "pas": 0.1,
+        "lecon": "Bien moins : environ 3 %, à niveau de vie, âge et taille de ménage comparables. Une hausse ne pèse donc pas pareil selon l'endroit où l'on vit.",
+        "cartes": [
+          "tc_qui"
+        ]
+      }
+    ],
+    "reperes": [
+      {
+        "texte": "La composante carbone est restée à 44,6 euros par tonne de CO₂, son niveau de 2018.",
+        "source_ids": [
+          "tc_cpo_2026"
+        ],
+        "cartes": [
+          "tc_origine"
+        ]
+      },
+      {
+        "texte": "Le 18 décembre 2026, les taxes représentaient environ la moitié du prix d'un litre de gazole.",
+        "source_ids": [
+          "tc_dgec_prix_1218"
+        ],
+        "cartes": [
+          "tc_plein"
+        ]
+      },
+      {
+        "texte": "Les émissions françaises ont baissé de 2,1 % en 2025 (estimation). Il faudrait environ 5 % par an pour l'objectif de 2030.",
+        "source_ids": [
+          "ene_ministere_secten_2026"
+        ],
+        "cartes": [
+          "tc_enjeu"
+        ]
+      },
+      {
+        "texte": "Un nouveau marché carbone européen doit ajouter un prix du CO₂ sur les carburants et le chauffage à partir de 2028.",
+        "source_ids": [
+          "tc_ce_ets2",
+          "ene_an_rapport_3179_ets"
+        ],
+        "cartes": [
+          "tc_ets2"
+        ]
+      }
+    ],
+    "voies": {
+      "titre": "À toi de choisir : comment baisser les émissions de 10 % ?",
+      "intro": "Deux chercheurs ont simulé cinq façons d'obtenir la même baisse avec un prix du carbone sur la France. Regarde ce que gagne ou perd chaque groupe en moyenne, par rapport à une situation sans cette taxe.",
+      "criteres": [
+        {
+          "libelle": "Prix du carbone nécessaire",
+          "unite": "€ par tonne"
+        },
+        {
+          "libelle": "20 % les plus modestes",
+          "unite": "%",
+          "precision": "équivalent en revenu, en moyenne"
+        },
+        {
+          "libelle": "20 % les plus aisés",
+          "unite": "%",
+          "precision": "équivalent en revenu, en moyenne"
+        },
+        {
+          "libelle": "Rural éloigné des villes",
+          "unite": "%",
+          "precision": "équivalent en revenu, en moyenne"
+        }
+      ],
+      "options": [
+        {
+          "id": "tout",
+          "titre": "Taxer tout, sans rien rendre",
+          "cadre": "Toutes les émissions sont taxées. L'argent finance d'autres dépenses publiques.",
+          "valeurs": [
+            54,
+            -1.1,
+            -0.7,
+            -1
+          ],
+          "revers": "les ménages y perdent en moyenne, surtout les plus modestes.",
+          "interet": "c'est le prix le plus bas pour atteindre la baisse, et l'argent reste disponible.",
+          "cartes": [
+            "tc_qui",
+            "tc_argent"
+          ]
+        },
+        {
+          "id": "entreprises",
+          "titre": "Taxer seulement les entreprises",
+          "cadre": "Seules leurs émissions directes sont taxées. L'argent n'est pas rendu aux ménages.",
+          "valeurs": [
+            115,
+            -0.7,
+            -0.5,
+            -0.6
+          ],
+          "revers": "il faut un prix deux fois plus haut, et le coût retombe quand même sur les salaires.",
+          "interet": "les pertes sont plus faibles et moins inégales qu'en taxant les seuls ménages.",
+          "cartes": [
+            "tc_exonerations"
+          ]
+        },
+        {
+          "id": "menages",
+          "titre": "Taxer seulement les ménages",
+          "cadre": "Seules les émissions directes des ménages (carburants, chauffage) sont taxées, sans rien rendre.",
+          "valeurs": [
+            132,
+            -1.9,
+            -1,
+            -1.6
+          ],
+          "revers": "c'est le prix le plus haut et la perte la plus forte pour les modestes et les ruraux.",
+          "interet": "les entreprises ne paient pas cette taxe.",
+          "cartes": [
+            "tc_alternatives"
+          ]
+        },
+        {
+          "id": "egal",
+          "titre": "Tout taxer et rendre la même somme à chacun",
+          "cadre": "Toutes les émissions sont taxées, chaque ménage reçoit le même montant.",
+          "valeurs": [
+            56,
+            0.7,
+            -0.1,
+            0.2
+          ],
+          "revers": "les plus aisés y perdent un peu, et des ménages perdent même dans les groupes qui gagnent en moyenne.",
+          "interet": "les modestes y gagnent en moyenne, et la règle est simple.",
+          "cartes": [
+            "tc_rendre",
+            "tc_suisse"
+          ]
+        },
+        {
+          "id": "cible",
+          "titre": "Tout taxer et cibler l'argent",
+          "cadre": "Le versement dépend du revenu et du type de commune.",
+          "valeurs": [
+            58,
+            4.2,
+            -0.9,
+            1.2
+          ],
+          "revers": "c'est plus complexe, et les ménages aisés y perdent.",
+          "interet": "c'est le gain moyen le plus élevé, surtout pour les modestes.",
+          "cartes": [
+            "tc_rendre"
+          ]
+        }
+      ],
+      "limites": "c'est un modèle, pas une prévision. Il compare à une situation sans cette nouvelle taxe et ne porte pas sur la composante carbone telle qu'elle existe. Il mesure seulement la consommation des ménages, pas les services publics que l'argent pourrait financer. Les moyennes cachent de gros écarts entre ménages.",
+      "source_ids": [
+        "tc_insee_ia117"
+      ]
+    },
+    "debat": [
+      {
+        "sujet": "Le prix comme levier",
+        "pour": 0,
+        "accroche_pour": "Les émissions baissent trop lentement : le prix pousse à changer.",
+        "contre": 1,
+        "accroche_contre": "Les transports paient déjà un prix du carbone élevé.",
+        "cartes": [
+          "tc_efficacite",
+          "tc_plein"
+        ]
+      },
+      {
+        "sujet": "La justice",
+        "pour": 1,
+        "accroche_pour": "En rendant l'argent, on peut protéger les modestes.",
+        "contre": 0,
+        "accroche_contre": "Sans moyen de changer d'équipement, le prix frappe d'abord.",
+        "cartes": [
+          "tc_rendre",
+          "tc_alternatives"
+        ]
+      },
+      {
+        "sujet": "L'Europe",
+        "pour": 2,
+        "accroche_pour": "Mieux vaut monter par étapes que subir un choc en 2028.",
+        "contre": 2,
+        "accroche_contre": "L'Europe ajoutera déjà son prix : pas besoin d'en remettre.",
+        "cartes": [
+          "tc_ets2",
+          "tc_deux_fois"
+        ]
+      }
+    ],
+    "cartes": [
+      "tc_fonctionnement",
+      "tc_plein",
+      "tc_origine",
+      "tc_enjeu",
+      "tc_efficacite",
+      "tc_argent",
+      "tc_qui",
+      "tc_exonerations",
+      "tc_hausse",
+      "tc_rendre",
+      "tc_alternatives",
+      "tc_ets2",
+      "tc_deux_fois",
+      "tc_decision",
+      "tc_suisse",
+      "tc_suede",
+      "tc_canada",
+      "tc_desaccords"
+    ]
+  }
 }

@@ -5,7 +5,8 @@
   "contexte": "Le règlement européen en vigueur impose une baisse de 100 % des émissions de CO₂ des voitures neuves à partir de 2035, ce qui revient à ne plus vendre de voitures neuves essence ou diesel. En décembre 2025, la Commission européenne a proposé de réviser ce règlement. Le 15 décembre 2026, le Parlement européen a adopté sa position : un objectif de 95 % en 2035, dont jusqu'à 7,5 % pourraient être compensés par des crédits liés à l'acier bas carbone produit dans l'UE. Le texte doit encore être négocié avec les États membres.",
   "indicateurs": [
     "energie_part_voitures_electriques_neuves",
-    "energie_emissions_transports"
+    "energie_emissions_transports",
+    "energie_co2_cycle_vie_voitures"
   ],
   "question_estimation": {
     "indicateur_id": "energie_part_voitures_electriques_neuves",
@@ -52,10 +53,11 @@
       ]
     },
     {
-      "texte": "Fixer l'objectif (réduire les émissions) plutôt que la technologie laisserait aux consommateurs et aux industriels le choix des moyens ; le Parlement européen propose d'ailleurs de compter comme « zéro émission » les véhicules roulant exclusivement aux carburants renouvelables éligibles.",
+      "texte": "Fixer l'objectif (réduire les émissions) plutôt que la technologie laisserait aux consommateurs et aux industriels le choix des moyens : la Commission européenne a proposé que les 10 % d'émissions restantes en 2035 soient compensées par de l'acier bas carbone, des carburants de synthèse ou des biocarburants, ce qui laisserait une place aux hybrides rechargeables.",
       "nature": "valeur",
       "source_ids": [
-        "ene_pe_position_co2_voitures_2026"
+        "ene_pe_position_co2_voitures_2026",
+        "v35_ce_voitures"
       ]
     }
   ],
@@ -486,5 +488,130 @@
       "statut": "verifie"
     }
   ],
-  "date_maj": "2026-12-22"
+  "date_maj": "2026-12-24",
+  "parcours": {
+    "enjeu": "L'Europe a décidé qu'à partir de 2035, les voitures neuves ne devraient plus rejeter de CO₂ : de fait, plus d'essence ni de diesel neufs. Des assouplissements sont en discussion. Faut-il garder cet objectif, quitte à demander un gros effort aux ménages et aux usines ?",
+    "paris": [
+      {
+        "type": "curseur",
+        "id": "co2",
+        "indicateur_id": "energie_co2_cycle_vie_voitures",
+        "periode": "Électrique",
+        "enonce": "Sur toute sa vie, fabrication comprise, une voiture à essence émet environ 235 grammes de CO₂ par kilomètre. Et une électrique en Europe ?",
+        "min": 0,
+        "max": 300,
+        "pas": 1,
+        "lecon": "Environ quatre fois moins, selon une étude de 2025. La fabrication émet plus, mais l'écart est vite rattrapé.",
+        "cartes": [
+          "v35_co2",
+          "v35_batterie"
+        ]
+      },
+      {
+        "type": "classement",
+        "id": "ventes",
+        "indicateur_id": "energie_part_voitures_electriques_neuves",
+        "periode": "2025",
+        "enonce": "En 2025, où se situait la France pour la part des voitures 100 % électriques dans les ventes neuves ?",
+        "lecon": "Un peu au-dessus de la moyenne européenne, loin des Pays-Bas, et bien devant l'Italie ou l'Espagne.",
+        "cartes": [
+          "v35_ailleurs"
+        ]
+      }
+    ],
+    "reperes": [
+      {
+        "texte": "La règle vise les voitures neuves. Une voiture essence ou diesel d'occasion pourra encore s'acheter après 2035.",
+        "source_ids": [
+          "v35_regl_2023_851",
+          "v35_insee_blog"
+        ],
+        "cartes": [
+          "v35_occasion"
+        ]
+      },
+      {
+        "texte": "Fin décembre 2026, l'objectif de 100 % est toujours en vigueur. Le Parlement européen a voté pour 95 %, la négociation continue.",
+        "source_ids": [
+          "v35_regl_2023_851",
+          "ene_pe_position_co2_voitures_2026"
+        ],
+        "cartes": [
+          "v35_decision"
+        ]
+      },
+      {
+        "texte": "En 2025, 19,4 % des voitures neuves vendues en France étaient 100 % électriques.",
+        "source_ids": [
+          "ene_eurostat_voitures_neuves"
+        ],
+        "cartes": [
+          "v35_ailleurs"
+        ]
+      },
+      {
+        "texte": "Fin septembre 2026, la France comptait environ 203 000 points de recharge ouverts au public.",
+        "source_ids": [
+          "v35_bornes"
+        ],
+        "cartes": [
+          "v35_bornes"
+        ]
+      }
+    ],
+    "debat": [
+      {
+        "sujet": "Le moyen ou le but",
+        "pour": 0,
+        "accroche_pour": "Les transports baissent trop peu : il faut agir sur les moteurs.",
+        "contre": 2,
+        "accroche_contre": "Fixer le résultat et laisser choisir la technique.",
+        "cartes": [
+          "v35_enjeu",
+          "v35_flex"
+        ]
+      },
+      {
+        "sujet": "Le temps et l'argent",
+        "pour": 1,
+        "accroche_pour": "Chaque voiture vendue aujourd'hui roulera encore longtemps.",
+        "contre": 1,
+        "accroche_contre": "Les ménages modestes ne peuvent pas suivre.",
+        "cartes": [
+          "v35_prix",
+          "v35_aides"
+        ]
+      },
+      {
+        "sujet": "Le marché",
+        "pour": 2,
+        "accroche_pour": "Les ventes montent : un cap stable aide à investir.",
+        "contre": 0,
+        "accroche_contre": "L'Europe avance à des vitesses très différentes.",
+        "cartes": [
+          "v35_ailleurs",
+          "v35_emplois"
+        ]
+      }
+    ],
+    "cartes": [
+      "v35_regle",
+      "v35_occasion",
+      "v35_origine",
+      "v35_enjeu",
+      "v35_co2",
+      "v35_decision",
+      "v35_flex",
+      "v35_prix",
+      "v35_aides",
+      "v35_occasion_ve",
+      "v35_bornes",
+      "v35_reseau",
+      "v35_batterie",
+      "v35_chine",
+      "v35_emplois",
+      "v35_ailleurs",
+      "v35_desaccords"
+    ]
+  }
 }

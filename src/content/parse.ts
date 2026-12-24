@@ -3,7 +3,7 @@
  */
 import { z } from 'zod'
 import {
-  CandidatsFile, Indicateur, Question, SourcesFile, ThemesFile, validateBundle,
+  CandidatsFile, CartesFile, Indicateur, LexiqueFile, Question, SourcesFile, ThemesFile, validateBundle,
   type ContentBundle, type ValidationIssue,
 } from './schemas'
 
@@ -19,6 +19,10 @@ export interface RawContent {
   /** nom de fichier -> contenu */
   indicateurs: Record<string, unknown>
   questions: Record<string, unknown>
+  /** Lexique (content/lexique.json), facultatif. */
+  lexique?: unknown
+  /** Cartes « Creuser » (content/cartes.json), facultatives. */
+  cartes?: unknown
 }
 
 export function parseContent(raw: RawContent, opts: { strict?: boolean } = {}): { bundle: ContentBundle; issues: ValidationIssue[] } {
@@ -51,6 +55,9 @@ export function parseContent(raw: RawContent, opts: { strict?: boolean } = {}): 
     .map(([f, d]) => one(Question, d, f))
     .filter((x): x is z.infer<typeof Question> => x !== null)
 
+  const lexique = raw.lexique === undefined ? [] : one(LexiqueFile, raw.lexique, 'lexique.json') ?? []
+  const cartes = raw.cartes === undefined ? [] : one(CartesFile, raw.cartes, 'cartes.json') ?? []
+
   // un fichier = un id : le nom du fichier doit correspondre à l'id
   for (const [f, d] of [...Object.entries(raw.indicateurs), ...Object.entries(raw.questions)]) {
     const base = f.split('/').pop()!.replace(/\.json$/, '')
@@ -58,7 +65,7 @@ export function parseContent(raw: RawContent, opts: { strict?: boolean } = {}): 
     if (typeof idv === 'string' && idv !== base) issues.push({ niveau: 'erreur', fichier: f, message: `le nom du fichier doit être l'id (« ${idv}.json »)` })
   }
 
-  const bundle: ContentBundle = { themes, candidats, sources, indicateurs, questions }
+  const bundle: ContentBundle = { themes, candidats, sources, indicateurs, questions, lexique, cartes }
   // Doublon d'id dans le registre : on précise les fichiers concernés.
   for (const i of validateBundle(bundle, opts)) {
     const m = i.fichier === 'sources/*' && /^id en double : (.+)$/.exec(i.message)

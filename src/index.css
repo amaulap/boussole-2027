@@ -619,3 +619,163 @@ td:last-child, th:last-child { text-align: right; font-variant-numeric: tabular-
 @media print {
   .entete nav, .nav-questions, .bouton { display: none; }
 }
+
+/* ---------- Lexique ---------- */
+
+.mot-lexique {
+  display: inline;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: inherit;
+  text-decoration: underline dotted 2px;
+  text-decoration-color: var(--accent);
+  text-underline-offset: 0.2em;
+  cursor: help;
+}
+.mot-lexique:hover { background: var(--accent-doux); }
+.fenetre-lexique {
+  width: min(32rem, calc(100vw - 2rem));
+  max-height: 85svh;
+  padding: 0;
+  border: 1px solid var(--bordure);
+  border-radius: var(--rayon);
+  background: var(--surface);
+  color: var(--texte);
+}
+.fenetre-lexique::backdrop { background: rgb(0 0 0 / 0.5); }
+.fenetre-lexique-contenu { padding: 1.25rem; }
+.lexique-filtres { display: grid; gap: 0.75rem; }
+.lexique-filtres label { font-weight: 600; }
+.lexique-filtres input, .lexique-filtres select {
+  display: block;
+  width: 100%;
+  min-height: var(--cible);
+  margin-top: 0.25rem;
+  padding: 0.4rem 0.6rem;
+  font: inherit;
+  border: 2px solid var(--bordure);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--texte);
+}
+@media (min-width: 40rem) { .lexique-filtres { grid-template-columns: 2fr 1fr; } }
+.terme { scroll-margin-top: 1rem; }
+
+/* ---------- Paris, simulateur, débat ---------- */
+
+.pari-valeur { display: block; font-size: 1.6rem; font-weight: 700; text-align: center; }
+.pari-bornes { display: flex; justify-content: space-between; margin-bottom: 0.5rem; }
+.pari-verdict { font-size: 1.15rem; font-weight: 700; }
+.pari-verdict .muet { font-size: 0.9375rem; font-weight: 400; }
+.pari-barres { margin: 0.5rem 0; }
+.pari-barres > div { margin-bottom: 0.5rem; }
+.pari-barres dt { font-size: 0.9375rem; }
+.pari-barres dd { margin: 0; display: flex; align-items: center; gap: 0.5rem; padding-right: 8.5rem; position: relative; }
+.pari-barres dd strong { white-space: nowrap; margin-right: -8.5rem; }
+.pari-barre { display: block; flex: none; height: 1.1rem; min-width: 2px; border-radius: 0 4px 4px 0; background: var(--graphe-serie-clair); animation: pousser 0.7s ease-out; transform-origin: left; }
+.pari-barre.reel { background: var(--graphe-france); }
+@keyframes pousser { from { transform: scaleX(0); } }
+.pari-lecon { margin-top: 0.75rem; padding: 0.75rem 1rem; border-left: 4px solid var(--accent); background: var(--surface-2); border-radius: 6px; }
+
+.playlist { list-style: none; margin: 0 0 0.75rem; padding: 0; display: grid; gap: 6px; }
+.playlist-ligne { display: flex; align-items: center; gap: 0.75rem; min-height: 50px; padding: 0 0.75rem; background: var(--surface-2); border: 2px solid transparent; border-radius: 8px; user-select: none; -webkit-user-select: none; }
+.playlist-rang { width: 1.2rem; text-align: right; color: var(--texte-muet); font-variant-numeric: tabular-nums; }
+.playlist-nom { flex: 1; font-weight: 600; }
+.playlist-france { position: relative; z-index: 1; background: var(--accent); color: var(--accent-texte); cursor: grab; touch-action: none; }
+.playlist-france .playlist-rang { color: inherit; }
+.playlist-france.prise { cursor: grabbing; box-shadow: 0 6px 18px rgb(0 0 0 / 0.3); }
+.playlist-poignee { font-size: 1.5rem; line-height: 1; }
+
+.courbe { display: block; width: 100%; height: auto; }
+.courbe text { font-size: 11px; fill: var(--texte-muet); }
+.courbe-active { touch-action: none; cursor: crosshair; }
+.courbe-zone { fill: var(--accent-doux); }
+.courbe-grille { stroke: var(--graphe-grille); }
+.courbe-repere { stroke: var(--texte-muet); stroke-dasharray: 2 3; }
+.courbe-reelle { fill: none; stroke: var(--graphe-france); stroke-width: 2.5; }
+.courbe-joueur { fill: none; stroke: var(--graphe-serie-clair); stroke-width: 2.5; stroke-dasharray: 6 4; }
+.courbe-point { fill: var(--graphe-serie-clair); }
+.courbe-annee { stroke: var(--graphe-grille); stroke-dasharray: 1 3; }
+.courbe-annee.active { stroke: var(--accent); stroke-dasharray: none; stroke-width: 1.5; }
+.courbe-lecture { margin: 0.2rem 0; font-weight: 700; text-align: center; }
+.courbe-curseur { display: block; }
+
+.reperes { padding-left: 1.2rem; margin: 0; }
+.reperes li + li { margin-top: 0.5rem; }
+.eclairage-court { font-weight: 600; }
+.carte-points { padding-left: 1.2rem; margin: 0; }
+.carte-points li + li { margin-top: 0.4rem; }
+.carte-camps { display: grid; gap: 0.6rem; }
+.carte-camps > div { padding: 0.7rem; background: var(--surface-2); border-radius: 8px; }
+.carte-camps p { margin: 0.3rem 0 0; }
+.creuser h4, .creuser > .camp { margin: 0 0 0.4rem; }
+.portes { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.4rem; }
+.porte { display: flex; justify-content: space-between; align-items: center; gap: 0.75rem; width: 100%; min-height: var(--cible); padding: 0.5rem 0.75rem; border: 1px solid var(--bordure); border-radius: 8px; background: var(--surface); color: var(--accent); font: inherit; font-weight: 600; text-align: left; cursor: pointer; }
+.porte:hover { background: var(--accent-doux); }
+.porte-etat { flex: none; font-size: 0.875rem; color: var(--texte-muet); }
+.fenetre-carte-barre { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+.fenetre-carte-barre .lien { min-height: var(--cible); padding: 0; border: 0; background: none; color: var(--accent); font: inherit; text-decoration: underline; cursor: pointer; }
+.fenetre-carte h2 { margin: 0; }
+.fenetre-carte h2:focus { outline: none; }
+
+.mesures-compteur { position: sticky; top: 0; z-index: 2; padding: 0.6rem 0; background: var(--surface); border-bottom: 1px solid var(--bordure); }
+.mesures-compteur p { margin: 0.4rem 0 0; }
+.jauge { position: relative; height: 1.2rem; overflow: hidden; background: var(--surface-2); border: 1px solid var(--bordure); border-radius: 6px; }
+.jauge span { position: absolute; inset: 0 auto 0 0; transition: width 0.25s; }
+.jauge-niveau { background: var(--graphe-france); }
+.jauge-peut-etre { background: var(--graphe-serie-clair); }
+.mesures { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.6rem; }
+.mesure { border: 2px solid var(--bordure); border-radius: 8px; }
+.mesure.prise { border-color: var(--accent); }
+.mesure > button { display: flex; align-items: flex-start; gap: 0.75rem; width: 100%; padding: 0.7rem; border: 0; border-radius: 6px; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.mesure.prise > button { background: var(--accent-doux); }
+.mesure > button > span:last-child > * { display: block; }
+.mesure-coche { flex: none; width: 1.8rem; height: 1.8rem; line-height: 1.6rem; text-align: center; border: 2px solid var(--accent); border-radius: 50%; font-weight: 700; }
+.mesure.prise .mesure-coche { background: var(--accent); color: var(--accent-texte); }
+.mesure-montant { color: var(--texte-muet); font-size: 0.9375rem; }
+.mesure-cadre { padding: 0 0.7rem; }
+.mesure-effets { padding: 0 0 0.7rem; }
+.voies { display: grid; gap: 0.4rem; }
+.voies .porte[aria-pressed='true'] { border: 2px solid var(--accent); background: var(--accent-doux); }
+.creuser-discret { margin-top: 0.3rem; }
+.creuser-discret .porte { min-height: 2.75rem; padding: 0.2rem 0; border: 0; background: none; font-weight: 400; text-decoration: underline; justify-content: flex-start; }
+
+.duel { border: 1px solid var(--bordure); border-radius: var(--rayon); padding: 1rem; background: var(--surface); }
+.duel-camps { display: grid; gap: 0.6rem; }
+@media (min-width: 48rem) { .duel-camps { grid-template-columns: 1fr 1fr; align-items: start; } }
+.duel-camp { border: 1px solid var(--bordure); border-radius: 8px; padding: 0.5rem 0.75rem; }
+.duel-camp summary { color: var(--texte); }
+.duel-camp summary .camp { display: block; }
+.duel-camp .carte { border: 0; padding: 0.5rem 0 0; }
+.duel-vote { border: 0; margin: 0.75rem 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.duel-vote legend { padding: 0 0 0.3rem; font-weight: 600; }
+.duel-vote button { min-height: var(--cible); padding: 0 0.8rem; border: 2px solid var(--bordure); border-radius: 999px; background: var(--surface); color: var(--texte); cursor: pointer; }
+.duel-vote button[aria-pressed='true'] { border-color: var(--accent); background: var(--accent-doux); font-weight: 600; }
+
+.voies-legende { display: flex; align-items: center; gap: 0.4rem; margin: 0; }
+.voies-legende .pari-barre { width: 1.4rem; height: 0.7rem; }
+.voies-legende .pari-barre.reel { margin-left: 0.8rem; }
+.voies-barres dd { margin-bottom: 2px; padding-right: 11rem; }
+.voies-barres dd.muet { padding-right: 0; }
+.voies-barres dd > span:not(.pari-barre) { font-size: 0.875rem; }
+
+.lieux-carte { width: 100%; max-width: 34rem; height: auto; margin: 0 auto; display: block; }
+.lieux-contour { fill: var(--surface-2); stroke: var(--graphe-axe); stroke-width: 0.8; }
+.lieux-legende { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.4rem 1rem; }
+.lieux-legende li { display: flex; align-items: center; gap: 0.35rem; }
+.lieu { cursor: pointer; outline: none; }
+.lieu-zone { fill: transparent; }
+.lieu:focus-visible .lieu-zone, .lieu[aria-pressed='true'] .lieu-zone { fill: none; stroke: var(--focus); stroke-width: 2; }
+.lieux-carte text, .lieux-legende text { font-size: 10px; font-weight: 700; }
+.lieu-en_service circle { fill: var(--graphe-france); }
+.lieu-en_service text { fill: var(--surface); }
+.lieu-decide rect { fill: #f0a030; stroke: #1a2533; stroke-width: 0.8; }
+.lieu-decide text { fill: #1a2533; }
+.lieu-etude path { fill: var(--surface); stroke: var(--texte); stroke-width: 1.2; stroke-dasharray: 2.5 1.5; }
+.lieu-etude text { fill: var(--texte); }
+.lieux-detail { min-height: 6rem; padding: 0.7rem 0.9rem; background: var(--surface-2); border-radius: 8px; }
+.lieux-detail h4 { margin: 0 0 0.3rem; }
+.lieux-detail ul { margin: 0 0 0.5rem; }

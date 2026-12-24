@@ -2,10 +2,12 @@
   "id": "justice_mineurs",
   "theme_id": "justice",
   "intitule": "Faut-il réduire l'atténuation de peine liée à la minorité pour les 16-18 ans auteurs des faits les plus graves ?",
-  "contexte": "Un mineur encourt au plus la moitié de la peine d'un majeur ; pour un mineur de plus de 16 ans, le tribunal peut écarter cette règle « à titre exceptionnel » par une décision spécialement motivée. En juin 2025, le Conseil constitutionnel a censuré l'article d'une loi qui supprimait ce caractère exceptionnel et écartait l'atténuation en cas de récidive, au nom du principe constitutionnel d'atténuation de la responsabilité pénale des mineurs selon l'âge. En février 2026, le ministre de la Justice a estimé qu'il faudrait réviser la Constitution pour aller plus loin.",
+  "contexte": "Un mineur encourt au plus la moitié de la peine d'un majeur ; pour un mineur de plus de 16 ans, le tribunal peut écarter cette règle « à titre exceptionnel » par une décision spécialement motivée. En juin 2025, le Conseil constitutionnel a censuré l'article d'une loi qui supprimait ce caractère exceptionnel et écartait l'atténuation en cas de récidive, au nom du principe constitutionnel d'atténuation de la responsabilité pénale des mineurs selon l'âge. En février 2026, le ministre de la Justice a estimé qu'il faudrait réviser la Constitution pour aller plus loin. En novembre 2026, la commission des lois de l'Assemblée a adopté un texte élargissant les exceptions pour les récidivistes de plus de 16 ans ; aucun vote en séance n'a été trouvé.",
   "indicateurs": [
     "justice_mineurs_mis_en_cause_juridictions",
-    "justice_mineurs_detenus"
+    "justice_mineurs_detenus",
+    "justice_mineurs_part_homicides",
+    "justice_mineurs_derogations_attenuation"
   ],
   "question_estimation": {
     "indicateur_id": "justice_mineurs_detenus",
@@ -32,10 +34,11 @@
       ]
     },
     {
-      "texte": "Rien n'indique une aggravation qui imposerait de durcir la règle : le nombre de mineurs dont les juges des enfants sont saisis au pénal a peu varié (45 290 en 2021, 47 404 en 2025), et la loi permet déjà d'écarter l'atténuation pour les cas les plus graves.",
+      "texte": "La délinquance des mineurs prise dans son ensemble n'augmente pas : le nombre de mineurs dont les juges des enfants sont saisis au pénal a peu varié (45 290 en 2021, 47 404 en 2025). Les homicides ont, eux, nettement augmenté (34 mineurs mis en cause en 2016, 119 en 2024), mais la loi permet déjà d'écarter l'atténuation pour les cas les plus graves.",
       "nature": "fait",
       "source_ids": [
-        "jus_rsj2026_juridictions_mineurs"
+        "jus_rsj2026_juridictions_mineurs",
+        "min_mission_2025"
       ]
     }
   ],
@@ -580,5 +583,110 @@
       "statut": "verifie"
     }
   ],
-  "date_maj": "2026-12-22"
+  "date_maj": "2026-12-24",
+  "parcours": {
+    "enjeu": "La loi punit un mineur moins lourdement qu’un adulte. Après des faits très graves, certains jugent cette règle injuste quand l’auteur a 16 ou 17 ans. D’autres disent qu’un adolescent reste un adolescent et que le juge peut déjà faire exception. Faut-il changer la règle ?",
+    "paris": [
+      {
+        "type": "curseur",
+        "id": "derogation",
+        "indicateur_id": "justice_mineurs_derogations_attenuation",
+        "periode": "2023",
+        "enonce": "Pour les 16-18 ans, le juge peut écarter la réduction de peine. Combien de fois l’a-t-il fait en 2023 ?",
+        "min": 0,
+        "max": 1000,
+        "pas": 1,
+        "lecon": "C’est très rare. L’exception existe déjà, mais elle est peu utilisée.",
+        "cartes": [
+          "min_derogation",
+          "min_regle"
+        ]
+      },
+      {
+        "type": "curseur",
+        "id": "homicides",
+        "indicateur_id": "justice_mineurs_part_homicides",
+        "periode": "2025",
+        "enonce": "En 2025, sur 100 personnes mises en cause pour homicide, combien étaient mineures ?",
+        "min": 0,
+        "max": 100,
+        "pas": 1,
+        "lecon": "Environ une sur dix. Ce nombre a pourtant nettement augmenté depuis 2016.",
+        "cartes": [
+          "min_part",
+          "min_chiffres"
+        ]
+      }
+    ],
+    "reperes": [
+      {
+        "texte": "Un mineur risque au plus la moitié de la prison prévue pour un adulte, et 20 ans au plus si l’adulte risque la perpétuité.",
+        "source_ids": [
+          "min_sp"
+        ],
+        "cartes": [
+          "min_regle"
+        ]
+      },
+      {
+        "texte": "En 2025, le Conseil constitutionnel a censuré une loi qui écartait par principe cette réduction pour certains récidivistes de 16 ans et plus.",
+        "source_ids": [
+          "jus_cc_2025_886_dc"
+        ],
+        "cartes": [
+          "min_censure"
+        ]
+      },
+      {
+        "texte": "Au 1er novembre 2026, 811 mineurs étaient détenus en France.",
+        "source_ids": [
+          "jus_dap_mesure_incarceration_202611"
+        ],
+        "cartes": [
+          "min_prison"
+        ]
+      }
+    ],
+    "debat": [
+      {
+        "sujet": "La gravité et l’âge",
+        "pour": 0,
+        "accroche_pour": "Un crime pèse autant pour la victime, quel que soit l’âge de l’auteur.",
+        "contre": 0,
+        "accroche_contre": "La réduction selon l’âge a valeur de principe constitutionnel.",
+        "cartes": [
+          "min_censure",
+          "min_histoire"
+        ]
+      },
+      {
+        "sujet": "La nécessité",
+        "pour": 1,
+        "accroche_pour": "À 16 ou 17 ans, on comprend la portée d’un acte très grave.",
+        "contre": 1,
+        "accroche_contre": "La loi permet déjà de faire exception pour les cas les plus graves.",
+        "cartes": [
+          "min_chiffres",
+          "min_derogation"
+        ]
+      }
+    ],
+    "cartes": [
+      "min_regle",
+      "min_mesures",
+      "min_histoire",
+      "min_chiffres",
+      "min_part",
+      "min_laxisme",
+      "min_derogation",
+      "min_delais",
+      "min_recidive",
+      "min_prison",
+      "min_parents",
+      "min_censure",
+      "min_actu",
+      "min_ailleurs",
+      "min_desaccords"
+    ]
+  }
 }

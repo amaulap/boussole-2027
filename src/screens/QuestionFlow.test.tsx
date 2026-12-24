@@ -38,7 +38,7 @@ describe('QuestionFlow', () => {
 
   it('déroule les étapes dans l’ordre, sans jamais afficher de nom de candidat, et enregistre la réponse', () => {
     render(<QuestionFlow id={q.id} />)
-    expect(screen.getByRole('heading', { level: 1, name: q.intitule })).toBeTruthy()
+    expect(screen.getByRole('heading', { level: 1, name: (n) => n.replace(/\u00a0/g, ' ') === q.intitule })).toBeTruthy()
     // étape 1 seule : la valeur réelle n'est pas encore montrée
     expect(screen.getByRole('heading', { level: 2, name: /Estime avant de voir/ })).toBeTruthy()
     expect(screen.queryByRole('heading', { level: 2, name: /Les chiffres/ })).toBeNull()

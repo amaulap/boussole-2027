@@ -1,0 +1,32 @@
+{
+  "id": "energie_depense_fossile_territoire",
+  "titre": "Part des énergies fossiles dans les dépenses des ménages selon le lieu de vie (2017)",
+  "unite": "% des dépenses",
+  "serie": [
+    {
+      "periode": "Rural non périurbain",
+      "valeur": 8.7
+    },
+    {
+      "periode": "Rural périurbain",
+      "valeur": 8.4
+    },
+    {
+      "periode": "Urbain intermédiaire",
+      "valeur": 6.3
+    },
+    {
+      "periode": "Urbain dense hors Paris",
+      "valeur": 4.6
+    },
+    {
+      "periode": "Centre de Paris",
+      "valeur": 3.2
+    }
+  ],
+  "source_ids": [
+    "tc_insee_ia117"
+  ],
+  "nature": "fait",
+  "note_methodo": "Insee Analyses n° 117 (mars 2026), figure 1a, enquête Budget de famille 2017, à âge, taille du ménage et niveau de vie comparables. « Centre de Paris » désigne le grand centre urbain de Paris."
+}

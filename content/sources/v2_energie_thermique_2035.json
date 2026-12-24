@@ -1,0 +1,138 @@
+[
+  {
+    "id": "v35_regl_2023_851",
+    "organisme": "Union européenne (EUR-Lex)",
+    "titre": "Règlement (UE) 2023/851 sur les émissions de CO₂ des voitures et utilitaires légers neufs",
+    "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:32023R0851",
+    "date_consultation": "2026-12-24",
+    "type": "texte_juridique",
+    "note": "Extrait : « À partir du 1er janvier 2035 […] une réduction de 100 % de l'objectif de 2021 »"
+  },
+  {
+    "id": "v35_ce_voitures",
+    "organisme": "Commission européenne",
+    "titre": "Cars and vans : CO₂ emission performance standards",
+    "url": "https://climate.ec.europa.eu/eu-action/transport-decarbonisation/road-transport/cars-and-vans_en",
+    "date_consultation": "2026-12-24",
+    "type": "organisation_internationale",
+    "note": "Extrait : « from 2035 onwards, carmakers will need to comply with a 90% tailpipe emissions reduction target »"
+  },
+  {
+    "id": "v35_agence_europe",
+    "organisme": "Agence Europe (agence de presse)",
+    "titre": "Car CO₂ emissions: the Irish proposal for an EU Council mandate includes Italy's request on biofuels",
+    "url": "https://agenceurope.eu/en/bulletin/article/14005/8/car-co2-emissions-the-irish-proposal-for-an-eu-council-mandate-includes-italys-request-on-biofuels",
+    "date_consultation": "2026-12-24",
+    "type": "presse",
+    "note": "Extrait : « The draft negotiating mandate therefore maintains a 90% target »"
+  },
+  {
+    "id": "v35_icct_2025",
+    "organisme": "International Council on Clean Transportation (institut de recherche)",
+    "titre": "Life-cycle greenhouse gas emissions from passenger cars in the European Union (juillet 2025)",
+    "url": "https://theicct.org/publication/electric-cars-life-cycle-analysis-emissions-europe-jul25/",
+    "date_consultation": "2026-12-24",
+    "type": "etude",
+    "note": "Extrait : « Life-cycle emissions of battery electric cars are 73% lower than gasoline cars. »"
+  },
+  {
+    "id": "v35_dgec_vrai_faux",
+    "organisme": "Ministère de la Transition écologique (DGEC)",
+    "titre": "Vrai-Faux : voitures électriques (octobre 2025)",
+    "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/03102025%20Vrai-Faux%20v%C3%A9hicules%20%C3%A9lectriques%20Vdef_0.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extrait : « le coût d'usage d'une citadine électrique en France peut ainsi être plus de 10 % inférieur »"
+  },
+  {
+    "id": "v35_insee_blog",
+    "organisme": "Insee (blog)",
+    "titre": "La fin des voitures thermiques : une perte de pouvoir d'achat pour les ménages ?",
+    "url": "https://blog.insee.fr/fin-des-voitures-thermiques-perte-pouvoir-d-achat/",
+    "date_consultation": "2026-12-24",
+    "type": "etude",
+    "note": "Extrait : « il sera toujours possible d'acheter un véhicule thermique d'occasion au-delà de 2035 »"
+  },
+  {
+    "id": "v35_senat_848",
+    "organisme": "Sénat",
+    "titre": "Évaluation de la décarbonation du secteur des transports terrestres (rapport n° 848, 2025-2026)",
+    "url": "https://www.senat.fr/rap/r25-848/r25-8485.html",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extrait : « le prix moyen d'un véhicule électrique neuf s'établissait, compte tenu du bonus-malus, à 34 781 euros »"
+  },
+  {
+    "id": "v35_senat_504",
+    "organisme": "Sénat",
+    "titre": "Rapport n° 504 (2025-2026) sur le soutien à la filière automobile",
+    "url": "https://www.senat.fr/rap/r25-504/r25-504_mono.html",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extrait : « La DGE considère ainsi que 40 000 emplois pourraient être menacés en France »"
+  },
+  {
+    "id": "v35_insee_ia116",
+    "organisme": "Insee",
+    "titre": "Filière automobile : l'emploi chez les constructeurs et les fournisseurs (Insee Analyses n° 116, 2026)",
+    "url": "https://www.insee.fr/fr/statistiques/fichier/8739557/ia116.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "statistique_officielle",
+    "note": "Extrait : « passé de 425 500 à 286 800 équivalent temps plein (ETP), soit une chute de 33 % »"
+  },
+  {
+    "id": "v35_bornes",
+    "organisme": "Ministère de la Transition écologique",
+    "titre": "Développer les bornes de recharge pour les véhicules électriques (mis à jour le 3 novembre 2026)",
+    "url": "https://www.ecologie.gouv.fr/politiques-publiques/developper-bornes-recharge-vehicules-electriques",
+    "date_consultation": "2026-12-24",
+    "type": "statistique_officielle",
+    "note": "Extrait : « 202 804 Points de recharge ouverts au public en France »"
+  },
+  {
+    "id": "v35_leasing",
+    "organisme": "Ministère de la Transition écologique",
+    "titre": "Le dispositif leasing social 2026",
+    "url": "https://www.ecologie.gouv.fr/leasing-social",
+    "date_consultation": "2026-12-24",
+    "type": "declaration",
+    "note": "Extrait : « Les loyers mensuels ne peuvent pas dépasser 200 € hors options »"
+  },
+  {
+    "id": "v35_euro7",
+    "organisme": "Union européenne (EUR-Lex)",
+    "titre": "Règlement (UE) 2024/1257, dit Euro 7 (durabilité des batteries)",
+    "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:32024R1257",
+    "date_consultation": "2026-12-24",
+    "type": "texte_juridique",
+    "note": "Extrait : « Prescriptions de performance minimale Euro 7 pour la durabilité des batteries »"
+  },
+  {
+    "id": "v35_iea_ev_2026",
+    "organisme": "Agence internationale de l'énergie",
+    "titre": "Global EV Outlook 2026, synthèse",
+    "url": "https://www.iea.org/reports/global-ev-outlook-2026/executive-summary",
+    "date_consultation": "2026-12-24",
+    "type": "organisation_internationale",
+    "note": "Extrait : « China accounted for over 80% of battery cell production in 2025 »"
+  },
+  {
+    "id": "v35_iea_tendances",
+    "organisme": "Agence internationale de l'énergie",
+    "titre": "Global EV Outlook 2026, tendances des voitures électriques",
+    "url": "https://www.iea.org/reports/global-ev-outlook-2026/trends-in-electric-cars",
+    "date_consultation": "2026-12-24",
+    "type": "organisation_internationale",
+    "note": "Extrait : « Norway remains the world's leading electric car market »"
+  },
+  {
+    "id": "v35_epa_2026",
+    "organisme": "Agence de protection de l'environnement des États-Unis (EPA)",
+    "titre": "Final Rule: Rescission of the Greenhouse Gas Endangerment Finding",
+    "url": "https://www.epa.gov/regulations-emissions-vehicles-and-engines/final-rule-rescission-greenhouse-gas-endangerment",
+    "date_consultation": "2026-12-24",
+    "type": "declaration",
+    "note": "Extrait : « EPA also finalized the repeal of all subsequent GHG emission standards »",
+    "date_publication": "2026-02-18"
+  }
+]

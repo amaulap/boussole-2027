@@ -6,6 +6,7 @@
 import type { Argument } from '../content/schemas'
 import EtiquetteNature from './EtiquetteNature'
 import SourcesDepliables from './SourcesDepliables'
+import TexteLexique from './TexteLexique'
 
 interface Props {
   argument: Argument
@@ -19,7 +20,7 @@ export default function CarteArgument({ argument: a, camp }: Props) {
         {camp && <span className="camp">{camp === 'pour' ? 'Argument pour la mesure' : 'Argument contre la mesure'}</span>}
         <EtiquetteNature nature={a.nature} />
       </div>
-      <p className="argument-texte">{a.texte}</p>
+      <p className="argument-texte"><TexteLexique texte={a.texte} /></p>
       <SourcesDepliables
         ids={a.source_ids}
         vide={a.nature === 'valeur' ? 'Argument de valeur : il ne repose pas sur une donnée chiffrée.' : 'Aucune source citée.'}

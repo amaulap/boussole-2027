@@ -1,0 +1,69 @@
+[
+  {
+    "id": "pat_senat_760",
+    "organisme": "Sénat, commission des finances",
+    "titre": "Rapport d'information n° 760 (2025-2026) sur l'imposition des hauts patrimoines",
+    "url": "https://www.senat.fr/rap/r25-760/r25-7601.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extrait : « le rendement de la taxe après effets de comportement serait compris entre 3,5 et 5,5 milliards d'euros »",
+    "date_publication": "2026-06-17"
+  },
+  {
+    "id": "pat_cpo_patrimoine",
+    "organisme": "Conseil des prélèvements obligatoires",
+    "titre": "Corriger les principales distorsions de l'imposition du patrimoine",
+    "url": "https://www.ccomptes.fr/sites/default/files/2025-12/20251201-Corriger-les-principales-distorsions-de-l-imposition-du-patrimoine.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extrait : « Le coût budgétaire du remplacement de l'ISF par l'IFI est estimé à plus de 4 Md€ en 2022 »",
+    "date_publication": "2025-12-01"
+  },
+  {
+    "id": "pat_nber_ring",
+    "organisme": "National Bureau of Economic Research (étude de M. Ring)",
+    "titre": "Taxing Entrepreneurial Wealth: Evidence from Norway, 2021-2025 (document de travail n° 35854)",
+    "url": "https://www.nber.org/papers/w35854",
+    "date_consultation": "2026-12-24",
+    "type": "etude",
+    "note": "Extrait : « at most 100 individuals »"
+  },
+  {
+    "id": "pat_skatteetaten",
+    "organisme": "Administration fiscale norvégienne",
+    "titre": "Net wealth tax and valuation discounts, rates",
+    "url": "https://www.skatteetaten.no/en/rates/wealth-tax/",
+    "date_consultation": "2026-12-24",
+    "type": "statistique_officielle",
+    "note": "Extrait : « NOK 1,990,001 - 21,500,000 0.65 % ; NOK 21,500,001 and above 0.75 % »"
+  },
+  {
+    "id": "pat_boe_espagne",
+    "organisme": "Boletín Oficial del Estado (Espagne)",
+    "titre": "Loi 38/2022 créant l'impôt temporaire de solidarité sur les grandes fortunes",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-22684",
+    "date_consultation": "2026-12-24",
+    "type": "texte_juridique",
+    "note": "Extrait : « patrimonios de las personas físicas de cuantía superior a 3.000.000 de euros »"
+  },
+  {
+    "id": "pat_sp_cdhr",
+    "organisme": "Service Public",
+    "titre": "La contribution différentielle sur les hauts revenus est maintenue",
+    "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18878",
+    "date_consultation": "2026-12-24",
+    "type": "statistique_officielle",
+    "note": "Extrait : « une imposition minimale de 20 % des plus hauts revenus »",
+    "date_publication": "2026-04-15"
+  },
+  {
+    "id": "pat_cc_2026_901",
+    "organisme": "Conseil constitutionnel",
+    "titre": "Décision n° 2026-901 DC du 19 février 2026, loi de finances pour 2026",
+    "url": "https://www.conseil-constitutionnel.fr/decision/2026/2026901DC.htm",
+    "date_consultation": "2026-12-24",
+    "type": "texte_juridique",
+    "note": "Extrait : « une taxe sur les actifs non affectés à une activité opérationnelle des sociétés holdings »",
+    "date_publication": "2026-02-19"
+  }
+]

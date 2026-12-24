@@ -2,10 +2,11 @@
   "id": "energie_eolien_terrestre",
   "theme_id": "energie",
   "intitule": "Faut-il poursuivre le développement de l'éolien terrestre ?",
-  "contexte": "Fin juin 2026, la France comptait 24,4 GW d'éoliennes terrestres raccordées, et l'éolien (terrestre et en mer) a couvert 10,9 % de la consommation d'électricité en 2025. La programmation de l'énergie publiée en février 2026 privilégie le renouvellement des parcs existants et plafonne jusqu'à fin 2028 le rythme de soutien public à l'éolien terrestre ; le gouvernement indique viser 40 GW en 2035. Dans le même temps, la consommation d'électricité stagne et RTE décrit un système en surcapacité à court terme.",
+  "contexte": "Fin septembre 2026, la France comptait 24,6 GW d'éoliennes terrestres raccordées, et l'éolien (terrestre et en mer) a couvert 10,9 % de la consommation d'électricité en 2025. La programmation de l'énergie publiée en février 2026 privilégie le renouvellement des parcs existants et plafonne jusqu'à fin 2028 le rythme de soutien public à l'éolien terrestre ; le gouvernement indique viser 40 GW en 2035. Dans le même temps, la consommation d'électricité stagne et RTE décrit un système en surcapacité à court terme.",
   "indicateurs": [
     "energie_eolien_terrestre_puissance",
-    "energie_eolien_part_consommation"
+    "energie_eolien_part_consommation",
+    "energie_eolien_terrestre_capacite_ue"
   ],
   "question_estimation": {
     "indicateur_id": "energie_eolien_part_consommation",
@@ -561,5 +562,269 @@
       "citation_courte": "Supprimer tous les financements français et européens de l’éolien (offshore et terrestre)."
     }
   ],
-  "date_maj": "2026-12-22"
+  "date_maj": "2026-12-24",
+  "parcours": {
+    "enjeu": "Des éoliennes tournent dans de nombreuses campagnes, et d'autres projets attendent. Elles produisent sans brûler de gaz ni de charbon, mais changent le paysage et dépendent du vent. Faut-il en installer encore, et à quel rythme ?",
+    "paris": [
+      {
+        "type": "curseur",
+        "id": "part",
+        "indicateur_id": "energie_eolien_part_consommation",
+        "periode": "2025",
+        "enonce": "En 2025, quelle part de l'électricité consommée en France les éoliennes, à terre et en mer, ont-elles fournie ?",
+        "min": 0,
+        "max": 50,
+        "pas": 1,
+        "lecon": "Environ un dixième. C'est loin derrière le nucléaire, et ce n'est pas régulier : la production suit le vent.",
+        "cartes": [
+          "eol_vent",
+          "eol_histoire"
+        ]
+      },
+      {
+        "type": "courbe",
+        "id": "puissance",
+        "indicateur_id": "energie_eolien_terrestre_puissance",
+        "enonce": "Voici la puissance des éoliennes à terre en 2022 et 2023. Dessine la suite jusqu'à mi-2026.",
+        "cache_apres": "2023",
+        "min": 0,
+        "max": 50,
+        "libelle": "Éoliennes à terre",
+        "lecon": "La hausse continue, mais elle a ralenti. Les objectifs n'ont pas été atteints.",
+        "cartes": [
+          "eol_histoire",
+          "eol_decision"
+        ]
+      },
+      {
+        "type": "classement",
+        "id": "europe",
+        "indicateur_id": "energie_eolien_terrestre_capacite_ue",
+        "periode": "2024",
+        "enonce": "Où placer la France pour la puissance éolienne installée à terre, face à quatre pays européens ?",
+        "lecon": "Derrière l'Allemagne et l'Espagne, devant la Suède et l'Italie. Ce classement ne tient pas compte de la taille des pays.",
+        "cartes": [
+          "eol_europe"
+        ]
+      }
+    ],
+    "reperes": [
+      {
+        "texte": "Fin septembre 2026, la France comptait 24,6 gigawatts d'éolien terrestre.",
+        "source_ids": [
+          "eol_sdes_t3"
+        ],
+        "cartes": [
+          "eol_histoire"
+        ]
+      },
+      {
+        "texte": "Depuis février 2026, le rythme des nouvelles aides est plafonné jusqu'à fin 2028, et le remplacement des machines existantes est privilégié.",
+        "source_ids": [
+          "ene_ineris_decret_ppe3"
+        ],
+        "cartes": [
+          "eol_decision"
+        ]
+      },
+      {
+        "texte": "Une éolienne doit être à au moins 500 mètres des habitations.",
+        "source_ids": [
+          "eol_an_distance"
+        ],
+        "cartes": [
+          "eol_bruit",
+          "eol_maire"
+        ]
+      },
+      {
+        "texte": "Fin 2024, les contrats éoliens terrestres déjà signés engageaient encore l'État pour environ 5,5 milliards d'euros.",
+        "source_ids": [
+          "eol_ccomptes"
+        ],
+        "cartes": [
+          "eol_cout"
+        ]
+      }
+    ],
+    "voies": {
+      "titre": "À toi de choisir : combien d'éoliennes en 2050 ?",
+      "intro": "RTE, qui gère le réseau électrique, a dessiné cinq chemins pour 2050. Ils changent d'abord la place du nucléaire, et l'éolien suit. Un gigawatt mesure une puissance.",
+      "criteres": [
+        {
+          "libelle": "Éolien sur terre",
+          "unite": "gigawatts",
+          "aujourdhui": 24
+        },
+        {
+          "libelle": "Nouveaux réacteurs EPR2",
+          "unite": "réacteurs",
+          "precision": "construits d'ici 2050"
+        },
+        {
+          "libelle": "Solaire",
+          "unite": "gigawatts",
+          "aujourdhui": 30
+        },
+        {
+          "libelle": "Éolien en mer",
+          "unite": "gigawatts",
+          "aujourdhui": 2
+        },
+        {
+          "libelle": "Centrales thermiques de secours",
+          "unite": "gigawatts",
+          "aujourdhui": 17
+        }
+      ],
+      "options": [
+        {
+          "id": "m0",
+          "titre": "Environ cinq fois plus d'éolien",
+          "cadre": "Sortie du nucléaire en 2050, sans nouveau réacteur.",
+          "valeurs": [
+            120,
+            0,
+            288,
+            50,
+            43
+          ],
+          "revers": "des éoliennes dans beaucoup plus d'endroits, et beaucoup de secours.",
+          "interet": "aucun nouveau réacteur à financer, et aucun réacteur en service en 2050.",
+          "cartes": [
+            "eol_paysage",
+            "eol_vent"
+          ]
+        },
+        {
+          "id": "m2",
+          "titre": "Environ trois fois plus",
+          "cadre": "Les anciens réacteurs ferment peu à peu, sans remplacement.",
+          "valeurs": [
+            75,
+            0,
+            143,
+            31,
+            18
+          ],
+          "revers": "beaucoup de nouveaux parcs, et des réacteurs très vieux qui restent à remplacer après 2050.",
+          "interet": "pas de nouveau chantier nucléaire.",
+          "cartes": [
+            "eol_paysage",
+            "eol_commune"
+          ]
+        },
+        {
+          "id": "n1",
+          "titre": "Environ deux fois et demie plus",
+          "cadre": "Six nouveaux réacteurs en 2050, avec les renouvelables.",
+          "valeurs": [
+            61,
+            6,
+            116,
+            29,
+            14
+          ],
+          "revers": "il faut payer à la fois des réacteurs et de nombreux parcs.",
+          "interet": "les risques sont répartis entre plusieurs sources.",
+          "cartes": [
+            "eol_couts_systeme"
+          ]
+        },
+        {
+          "id": "n3",
+          "titre": "Environ deux fois plus",
+          "cadre": "Quatorze nouveaux réacteurs en 2050. Les renouvelables ralentissent.",
+          "valeurs": [
+            50,
+            14,
+            94,
+            23,
+            10
+          ],
+          "revers": "il faut enchaîner les chantiers nucléaires sans retard.",
+          "interet": "moins de nouveaux parcs et de secours à construire.",
+          "cartes": [
+            "eol_scenarios"
+          ]
+        },
+        {
+          "id": "n4",
+          "titre": "Environ une fois et demie",
+          "cadre": "Vingt-deux nouveaux réacteurs en 2050. Les renouvelables stagnent après 2040.",
+          "valeurs": [
+            35,
+            22,
+            60,
+            8,
+            3
+          ],
+          "revers": "tout repose sur un programme nucléaire très rapide, que la filière n'a pas étudié en détail.",
+          "interet": "c'est le chemin qui demande le moins de nouvelles éoliennes.",
+          "cartes": [
+            "eol_scenarios"
+          ]
+        }
+      ],
+      "limites": "ces chemins ne testent pas l'éolien seul : aucun n'arrête tout nouveau parc, et le nucléaire change en même temps. Ce sont des études, pas des promesses. Leurs coûts sont attendus début 2027. Les valeurs sont arrondies.",
+      "source_ids": [
+        "nuc_rte_etape_2026",
+        "nuc_rte_cp_2026"
+      ]
+    },
+    "debat": [
+      {
+        "sujet": "Le prix",
+        "pour": 0,
+        "accroche_pour": "Les renouvelables font baisser le prix de marché.",
+        "contre": 0,
+        "accroche_contre": "Hors crise, le système coûte plus cher avec elles.",
+        "cartes": [
+          "eol_facture",
+          "eol_cout"
+        ]
+      },
+      {
+        "sujet": "La consommation",
+        "pour": 1,
+        "accroche_pour": "Si la demande monte vite, l'éolien aide à contenir les coûts.",
+        "contre": 1,
+        "accroche_contre": "Si elle stagne, on produit en trop et on vend à perte.",
+        "cartes": [
+          "eol_couts_systeme",
+          "eol_scenarios"
+        ]
+      },
+      {
+        "sujet": "Le choix de société",
+        "pour": 2,
+        "accroche_pour": "Une assurance quand le nucléaire est à l'arrêt.",
+        "contre": 2,
+        "accroche_contre": "Ce sont les riverains qui doivent décider de leur paysage.",
+        "cartes": [
+          "eol_paysage",
+          "eol_maire",
+          "eol_vent"
+        ]
+      }
+    ],
+    "cartes": [
+      "eol_vent",
+      "eol_histoire",
+      "eol_couts_systeme",
+      "eol_cout",
+      "eol_bruit",
+      "eol_oiseaux",
+      "eol_paysage",
+      "eol_fin_de_vie",
+      "eol_facture",
+      "eol_commune",
+      "eol_scenarios",
+      "eol_decision",
+      "eol_maire",
+      "eol_europe",
+      "eol_immobilier",
+      "eol_climat"
+    ]
+  }
 }

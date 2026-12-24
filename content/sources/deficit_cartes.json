@@ -1,0 +1,284 @@
+[
+  {
+    "id": "car_justice_micro",
+    "organisme": "Ministère de la Justice",
+    "titre": "Cotisations sociales du micro-entrepreneur",
+    "url": "https://www.justice.fr/fiche/cotisations-sociales-micro-entrepreneur-faut-savoir",
+    "date_consultation": "2026-12-24",
+    "type": "statistique_officielle",
+    "note": "Extrait : « Le taux qui s’applique inclut toutes les cotisations et contributions sociales relatives à la protection sociale obligatoire »"
+  },
+  {
+    "id": "car_sp_foncier",
+    "organisme": "Service-Public",
+    "titre": "Prélèvements sociaux sur les revenus du patrimoine et de placements",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2329",
+    "date_consultation": "2026-12-24",
+    "type": "statistique_officielle",
+    "note": "Revenus fonciers : CSG 9,2 %, CRDS 0,5 %, prélèvement de solidarité 7,5 %, total 17,2 %."
+  },
+  {
+    "id": "car_sp_micro_foncier",
+    "organisme": "Service-Public",
+    "titre": "Impôt sur le revenu - Revenus locatifs (location non meublée)",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1991",
+    "date_consultation": "2026-12-24",
+    "type": "statistique_officielle",
+    "note": "Extrait : « Vous avez droit à un abattement forfaitaire de 30 %, représentatif de frais, sur vos revenus fonciers. »"
+  },
+  {
+    "id": "car_cpo_tva_2023",
+    "organisme": "Conseil des prélèvements obligatoires",
+    "titre": "La TVA, un impôt à recentrer sur son objectif de rendement pour les finances publiques",
+    "url": "https://www.ccomptes.fr/sites/default/files/2023-10/20230209-TVA_0.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "TVA rapportée au revenu : 12,5 % pour le premier décile, 4,7 % pour le dernier ; régressivité « réduite de près de moitié » sur l'ensemble du cycle de vie ; « plus que compensé par les transferts monétaires, en particulier les prestations sociales ».",
+    "date_publication": "2023-02-09"
+  },
+  {
+    "id": "car_insee_tva_vie",
+    "organisme": "Insee",
+    "titre": "Impact distributif de la TVA sur le cycle de vie (S. Georges-Kot, G2015/12)",
+    "url": "https://www.insee.fr/fr/statistiques/1381136",
+    "date_consultation": "2026-12-24",
+    "type": "statistique_officielle",
+    "note": "Extrait : « la TVA serait moitié moins régressive sur l'ensemble de la vie »"
+  },
+  {
+    "id": "car_insee_tva_blog",
+    "organisme": "Insee",
+    "titre": "Hausses et baisses de la TVA : quels effets sur la redistribution et les inégalités de niveau de vie ?",
+    "url": "https://blog.insee.fr/wp-content/uploads/2021/01/Hausses-et-baisses-de-la-TVA-quels-effets-sur-la-redistribution-et-les-inegalites-de-niveau-de-vie-blog-Insee.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "statistique_officielle",
+    "note": "Hausse de 3 points du taux normal : effet direct de -2,8 % pour les 10 % les plus modestes, ramené à -1,4 % après revalorisation des salaires et prestations ; « 64 % de la TVA est portée par la moitié la plus aisée des ménages ».",
+    "date_publication": "2021-01-27"
+  },
+  {
+    "id": "car_insee_redistribution",
+    "organisme": "Insee",
+    "titre": "Insee Analyses n° 118 : la redistribution élargie en 2023",
+    "url": "https://www.insee.fr/fr/statistiques/fichier/version-html/8974371/IA118.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "statistique_officielle",
+    "note": "Extrait : « 56 % des personnes reçoivent plus qu’elles ne versent »"
+  },
+  {
+    "id": "car_insee_pauvrete",
+    "organisme": "Insee",
+    "titre": "L’essentiel sur… la pauvreté",
+    "url": "https://www.insee.fr/fr/statistiques/5759045",
+    "date_consultation": "2026-12-24",
+    "type": "statistique_officielle",
+    "note": "Taux de pauvreté 2024 : retraités 10,4 %, salariés 6,9 %, chômeurs 36,1 %, familles monoparentales 34,0 %, ensemble 15,4 %. Ménages étudiants exclus."
+  },
+  {
+    "id": "car_insee_ip2117",
+    "organisme": "Insee",
+    "titre": "Insee Première n° 2117 : niveau de vie et pauvreté en 2024",
+    "url": "https://www.insee.fr/fr/statistiques/fichier/9019316/ip2117.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "statistique_officielle",
+    "note": "Retraités pauvres : 1 601 milliers, sur environ 9,8 millions de personnes pauvres (actifs 3 090, inactifs 3 809, enfants 2 918). La part de 16 % est notre calcul."
+  },
+  {
+    "id": "car_cor_2026",
+    "organisme": "Conseil d’orientation des retraites",
+    "titre": "Rapport annuel 2026, partie 3 chapitre 2",
+    "url": "https://www.cor-retraites.fr/sites/default/files/2026-06/RA_Part3_Chap2.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extrait : « Avec 2 473 euros mensuels, les retraités ont un niveau de vie par UC relativement équivalent à celui de l'ensemble de la population (2 468 euros mensuels) »"
+  },
+  {
+    "id": "car_sp_smic",
+    "organisme": "Service-Public",
+    "titre": "Smic (salaire minimum)",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2300",
+    "date_consultation": "2026-12-24",
+    "type": "statistique_officielle",
+    "note": "Extrait : « Il est indexé sur l'inflation mesurée pour les 20 % des ménages ayant les revenus les plus faibles. »"
+  },
+  {
+    "id": "car_sp_prestations",
+    "organisme": "Service-Public",
+    "titre": "Prestations sociales revalorisées au 1er avril 2026",
+    "url": "https://www.service-public.gouv.fr/particuliers/actualites/A16506",
+    "date_consultation": "2026-12-24",
+    "type": "statistique_officielle",
+    "note": "Extrait : « Le niveau de revalorisation annuel est déterminé en fonction de l'indice des prix à la consommation hors tabac. »"
+  },
+  {
+    "id": "car_moneyvox_abattement",
+    "organisme": "MoneyVox",
+    "titre": "Le plafond de l’abattement fiscal des retraités dans le budget 2027",
+    "url": "https://www.moneyvox.fr/impot/actualites/111654/plafond-a-1-000-euros-de-abattement-des-retraites-notre-simulateur-pour-calculer-impact-sur-votre-impot",
+    "date_consultation": "2026-12-24",
+    "type": "presse",
+    "note": "Extrait : « le niveau de vie des retraités a largement rattrapé celui des actifs »"
+  },
+  {
+    "id": "car_cfdt_retraites",
+    "organisme": "CFDT Retraités",
+    "titre": "Pourquoi la CFDT Retraités dit non à la suppression de l'abattement de 10 % sur les retraites",
+    "url": "https://www.xn--cfdt-retraits-mhb.fr/Pourquoi-la-CFDT-Retraites-dit-non-a-la-suppression-de-l-abattement-de-10-sur-les-retraites",
+    "date_consultation": "2026-12-24",
+    "type": "declaration",
+    "note": "Extrait : « impliquerait une baisse du pouvoir d’achat des retraités aux revenus modestes et intermédiaires. »"
+  },
+  {
+    "id": "bud_lf_2027",
+    "organisme": "Assemblée nationale",
+    "titre": "Loi de finances pour 2027, texte adopté n° 413 (version provisoire)",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-provisoire.pdf",
+    "date_consultation": "2026-12-24",
+    "date_publication": "2026-12-18",
+    "type": "texte_juridique",
+    "note": "Article 7 : l'abattement est limité à « 1 000 € au maximum au titre des pensions de retraite ». Article liminaire : solde effectif de -5,4 % du PIB en 2026 et -5,0 % en 2027. Texte soumis au Conseil constitutionnel."
+  },
+  {
+    "id": "car_fipeco_dette",
+    "organisme": "FIPECO",
+    "titre": "Le montant et l’évolution de la dette publique",
+    "url": "https://fipeco.fr/fiche/Le-montant-et-l%C3%A9volution-de-la-dette-publique",
+    "date_consultation": "2026-12-24",
+    "type": "etude",
+    "note": "Extrait : « La dette publique de la France au sens du traité de Maastricht représentait seulement 21 points de PIB en 1980. En pourcentage du PIB, elle a fortement augmenté de 1980 à 1997, où elle a atteint 62 % du PIB, puis a été à peu près stabilisée jusqu’à 2007. Elle a ensuite de nouveau fortement augmenté avec la crise financière pour se stabiliser vers 98 % du PIB dans les années 2016 à 2019. »"
+  },
+  {
+    "id": "car_pebereau_2005",
+    "organisme": "Commission sur la dette publique",
+    "titre": "Rompre avec la facilité de la dette publique",
+    "url": "https://www.vie-publique.fr/files/rapport/pdf/054004454.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extrait : « L’explosion de la dette financière ne s’explique pas par des circonstances exceptionnelles, par exemple une croissance trop faible ou des taux d’intérêt trop élevés. »"
+  },
+  {
+    "id": "car_champsaur_2010",
+    "organisme": "Rapport Champsaur-Cotis",
+    "titre": "Rapport sur la situation des finances publiques",
+    "url": "https://www.vie-publique.fr/files/rapport/pdf/104000234.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extrait : « en l’absence de baisses de prélèvements9, la dette publique serait environ 20 points de PIB plus faible aujourd’hui qu’elle ne l’est en réalité »"
+  },
+  {
+    "id": "car_ofce_crises",
+    "organisme": "OFCE",
+    "titre": "Les crises expliquent-elles la hausse de la dette publique en France ?",
+    "url": "https://www.ofce.sciences-po.fr/blog2024/fr/2024/20240524_RSMPXR/index.html",
+    "date_consultation": "2026-12-24",
+    "type": "etude",
+    "note": "Extrait : « Cette seconde méthode conduit à identifier 44 % de la hausse de la dette publique de la France aux crises sur la période de 2007 à 2023. »"
+  },
+  {
+    "id": "car_ca_budget95",
+    "organisme": "Ministère des Finances du Canada",
+    "titre": "Budget Plan 1995 (en anglais)",
+    "url": "https://www.budget.canada.ca/archives/budget95/binb/budget1995-eng.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extrait : « nearly seven dollars of spending reduction for every dollar of tax revenue increase »"
+  },
+  {
+    "id": "car_ca_transferts",
+    "organisme": "Bibliothèque du Parlement du Canada",
+    "titre": "The Canada Health and Social Transfer (BP-381E)",
+    "url": "https://publications.gc.ca/collections/Collection-R/LoPBdP/BP/bp381-e.htm",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extrait : « The CHST is in line with the federal government's policy of expenditure reduction and, further, systematically reduces the value of federal transfers to the provinces. »"
+  },
+  {
+    "id": "car_ca_lynch",
+    "organisme": "Policy Options",
+    "titre": "The Virtuous Cycle: The Canadian Experience in a G7 Context (en anglais)",
+    "url": "https://www.g7.utoronto.ca/scholar/lynch.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "etude",
+    "note": "Dette fédérale : de 68,4 % du PIB en 1995-96 à moins de 39 % en 2005. Auteur : ancien responsable du ministère des Finances, donc partie prenante."
+  },
+  {
+    "id": "car_ca_irpp",
+    "organisme": "IRPP (institut de recherche canadien)",
+    "titre": "Half-Way Home: Canada's Fiscal Turnaround (en anglais)",
+    "url": "https://irpp.org/research-studies/half-way-home/",
+    "date_consultation": "2026-12-24",
+    "type": "etude",
+    "note": "Extrait : « Good luck, a favourable domestic economic environment, and a “fail-safe” or deficit-proof budget process were all instrumental in taming the federal deficit. »"
+  },
+  {
+    "id": "car_ca_cbc",
+    "organisme": "CBC",
+    "titre": "The prime minister and the protester",
+    "url": "https://www.cbc.ca/archives/the-prime-minister-and-the-protester-1.5009463",
+    "date_consultation": "2026-12-24",
+    "type": "presse",
+    "note": "Extrait : « was being drowned out by protesters angered by cuts to unemployment insurance »"
+  },
+  {
+    "id": "car_ca_1997",
+    "organisme": "Wikipédia (source secondaire)",
+    "titre": "1997 Canadian federal election",
+    "url": "https://en.wikipedia.org/wiki/1997_Canadian_federal_election",
+    "date_consultation": "2026-12-24",
+    "type": "presse",
+    "note": "Extrait : « On election day, the Liberals won with a significantly reduced majority. »"
+  },
+  {
+    "id": "car_pt_gv",
+    "organisme": "Global Voices",
+    "titre": "Portugal: Massive Protest Against Troika Sparks Momentum",
+    "url": "https://globalvoices.org/2012/09/17/portugal-15spt-troika-austerity-queselixeatroika/",
+    "date_consultation": "2026-12-24",
+    "type": "presse",
+    "note": "Extrait : « Between 660,000 and 1 million people of all ages took to the streets in more than 40 cities »"
+  },
+  {
+    "id": "car_pt_lse",
+    "organisme": "London School of Economics",
+    "titre": "Portuguese elections: Portugal is now a country caught between stability and disaffection",
+    "url": "https://researchonline.lse.ac.uk/id/eprint/70930/1/blogs.lse.ac.uk-Portuguese%20elections%20Portugal%20is%20now%20a%20country%20caught%20between%20stability%20and%20disaffection.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "etude",
+    "note": "Extrait : « The governing centre-right coalition in Portugal won parliamentary elections on 4 October, but lost its »"
+  },
+  {
+    "id": "car_pt_schuman",
+    "organisme": "Fondation Robert Schuman",
+    "titre": "General Elections 2019 Portugal",
+    "url": "https://robert-schuman.eu/en/observatoire/1786",
+    "date_consultation": "2026-12-24",
+    "type": "etude",
+    "note": "Extrait : « the PS negotiated with the Left Bloc and the Unitarian Democratic Coalition with whom it adopted a government programme. »"
+  },
+  {
+    "id": "car_gr_fmi",
+    "organisme": "FMI",
+    "titre": "Greece: Ex Post Evaluation of Exceptional Access under the 2010 Stand-By Arrangement (CR 13/156), copie déposée au Parlement néerlandais",
+    "url": "https://zoek.officielebekendmakingen.nl/blg-232736.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "organisation_internationale",
+    "note": "Extrait : « the economy encountered a much- »"
+  },
+  {
+    "id": "car_alesina",
+    "organisme": "NBER",
+    "titre": "The Output Effect of Fiscal Consolidations (résumé)",
+    "url": "https://www.nber.org/papers/w18336",
+    "date_consultation": "2026-12-24",
+    "type": "etude",
+    "note": "Extrait : « Fiscal adjustments based upon spending cuts are much less costly, in terms of output losses, than tax-based ones. »"
+  },
+  {
+    "id": "car_guajardo",
+    "organisme": "Journal of the European Economic Association",
+    "titre": "Expansionary Austerity? International Evidence (résumé)",
+    "url": "https://ideas.repec.org/a/bla/jeurec/v12y2014i4p949-968.html",
+    "date_consultation": "2026-12-24",
+    "type": "etude",
+    "note": "Extrait : « our estimates suggest that fiscal consolidation has contractionary effects on private demand and GDP. »"
+  }
+]

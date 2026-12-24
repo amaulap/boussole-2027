@@ -1,0 +1,16 @@
+{
+  "id": "justice_vsa_cout_experimentation",
+  "titre": "Coût de l’expérimentation de vidéosurveillance algorithmique",
+  "unite": "millions d’euros",
+  "serie": [
+    {
+      "periode": "Essai lié aux Jeux 2024",
+      "valeur": 0.9
+    }
+  ],
+  "source_ids": [
+    "vsa_senat_r374"
+  ],
+  "nature": "fait",
+  "note_methodo": "Coût budgétaire global, tous utilisateurs confondus, d’après le rapport du Sénat n° 374 (2025). Arrondi."
+}

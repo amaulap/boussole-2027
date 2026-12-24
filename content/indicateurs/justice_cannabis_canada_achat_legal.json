@@ -1,0 +1,20 @@
+{
+  "id": "justice_cannabis_canada_achat_legal",
+  "titre": "Canada : consommateurs achetant surtout dans le circuit légal",
+  "unite": "%",
+  "serie": [
+    {
+      "periode": "2018",
+      "valeur": 4
+    },
+    {
+      "periode": "2024",
+      "valeur": 72
+    }
+  ],
+  "source_ids": [
+    "can_canada_cles"
+  ],
+  "nature": "fait",
+  "note_methodo": "Enquête canadienne sur le cannabis, 16 ans et plus ayant consommé dans les 12 mois. Déclaratif."
+}

@@ -11,11 +11,18 @@ export function formatNombre(v: number): string {
   return nf.format(v)
 }
 
+/** « en % du PIB », mais « pour 100 000 habitants » (jamais « en pour »). */
+export function enUnite(unite: string): string {
+  return unite.startsWith('pour ') ? unite : `en ${unite}`
+}
+
 export function formatValeur(v: number, unite: string): string {
   return `${nf.format(v)} ${unite}`.trim()
 }
 
+/** Deux pourcentages se soustraient en points : « +14 points », jamais « +14 % ». */
 export function formatEcart(v: number, unite: string): string {
+  if (unite.startsWith('%')) return `${nfSigne.format(v)} ${Math.abs(v) >= 2 ? 'points' : 'point'}`
   return `${nfSigne.format(v)} ${unite}`.trim()
 }
 

@@ -1,0 +1,66 @@
+[
+  {
+    "id": "vsa_senat_r374",
+    "organisme": "Sénat",
+    "titre": "Vidéoprotection algorithmique et sécurité privée : bilan après les Jeux (rapport n° 374, 2025)",
+    "url": "https://www.senat.fr/rap/r24-374/r24-374_mono.html",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extrait : « Son coût budgétaire global, tous utilisateurs confondus, s’est établi à environ 0,9 million d’euros. »"
+  },
+  {
+    "id": "vsa_cnil_2022",
+    "organisme": "Commission nationale de l’informatique et des libertés (CNIL)",
+    "titre": "Caméras « augmentées » : position sur leur déploiement dans les espaces publics (2022)",
+    "url": "https://www.cnil.fr/sites/cnil/files/atoms/files/cameras-intelligentes-augmentees_position_cnil.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extrait : « Seule une loi spécifique [...] pourrait éventuellement, à l’issue d’un débat démocratique, décider de leur légitimité »"
+  },
+  {
+    "id": "vsa_ce_2026",
+    "organisme": "Conseil d’État",
+    "titre": "Décision n° 506370 du 30 janvier 2026 (commune de Nice contre CNIL)",
+    "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-01-30/506370",
+    "date_consultation": "2026-12-24",
+    "type": "texte_juridique",
+    "note": "Extrait : « Aucune autre disposition n’autorise, par ailleurs, la mise en oeuvre de tels traitements. »",
+    "date_publication": "2026-01-30"
+  },
+  {
+    "id": "vsa_cc_2025",
+    "organisme": "Conseil constitutionnel",
+    "titre": "Décision n° 2025-878 DC (loi sur la sûreté dans les transports, avril 2025)",
+    "url": "https://www.conseil-constitutionnel.fr/decision/2025/2025878DC.htm",
+    "date_consultation": "2026-12-24",
+    "type": "texte_juridique",
+    "note": "Extrait : « proroger jusqu’au 1er mars 2027 l’expérimentation [...] ne présentent pas de lien, même indirect »"
+  },
+  {
+    "id": "vsa_weka_2030",
+    "organisme": "Éditions Weka (éditeur juridique)",
+    "titre": "La loi sur les JO 2030 jugée conforme à la Constitution",
+    "url": "https://www.weka.fr/actualite/?p=212341",
+    "date_consultation": "2026-12-24",
+    "type": "etude",
+    "note": "Extrait : « la loi acte la prolongation de l’expérimentation de vidéosurveillance algorithmique, testée pendant les JOP de Paris 2024 et qui a pris fin en mars 2025. »"
+  },
+  {
+    "id": "vsa_ia_act",
+    "organisme": "Union européenne",
+    "titre": "Règlement (UE) 2024/1689 sur l’intelligence artificielle, article 5",
+    "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:32024R1689",
+    "date_consultation": "2026-12-24",
+    "type": "texte_juridique",
+    "note": "Extrait : « l’utilisation de systèmes d’identification biométrique à distance en temps réel dans des espaces accessibles au public à des fins répressives, sauf si et dans la mesure où cette utilisation est strictement nécessaire »"
+  },
+  {
+    "id": "vsa_algorithmwatch",
+    "organisme": "AlgorithmWatch (association critique de la surveillance algorithmique)",
+    "titre": "In Mannheim, an automated system reports hugs to the police",
+    "url": "https://algorithmwatch.org/en/mannheim-system-reports-hugs-police/",
+    "date_consultation": "2026-12-24",
+    "type": "etude",
+    "note": "Extrait : « It can confuse hugging with strangling, and it is unclear whether it can actually prevent violence. »"
+  }
+]

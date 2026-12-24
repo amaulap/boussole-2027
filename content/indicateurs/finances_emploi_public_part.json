@@ -1,0 +1,58 @@
+{
+  "id": "finances_emploi_public_part",
+  "titre": "Emploi des administrations publiques",
+  "unite": "% de l’emploi total",
+  "serie": [
+    {
+      "periode": "2021",
+      "valeur": 21.4
+    },
+    {
+      "periode": "2023",
+      "valeur": 20.7
+    }
+  ],
+  "source_ids": [
+    "eff_ocde_emploi"
+  ],
+  "nature": "fait",
+  "note_methodo": "OCDE, Government at a Glance, édition 2025 : emploi des administrations publiques au sens des comptes nationaux, en part de l’emploi total. Ce périmètre n’est pas exactement celui de la fonction publique française (la Cour des comptes trouve 19,2 % en 2024 pour celle-ci). Les hôpitaux privés ou à statut privé, fréquents dans certains pays comme l’Allemagne, ne sont pas tous comptés.",
+  "comparaisons_ue": [
+    {
+      "pays": "DE",
+      "valeur": 11.5,
+      "periode": "2023",
+      "source_id": "eff_ocde_emploi"
+    },
+    {
+      "pays": "NL",
+      "valeur": 12.3,
+      "periode": "2023",
+      "source_id": "eff_ocde_emploi"
+    },
+    {
+      "pays": "IT",
+      "valeur": 13.7,
+      "periode": "2023",
+      "source_id": "eff_ocde_emploi"
+    },
+    {
+      "pays": "ES",
+      "valeur": 15.3,
+      "periode": "2023",
+      "source_id": "eff_ocde_emploi"
+    },
+    {
+      "pays": "DK",
+      "valeur": 27.3,
+      "periode": "2023",
+      "source_id": "eff_ocde_emploi"
+    },
+    {
+      "pays": "SE",
+      "valeur": 28.2,
+      "periode": "2023",
+      "source_id": "eff_ocde_emploi"
+    }
+  ]
+}

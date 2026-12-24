@@ -1,0 +1,21 @@
+{
+  "id": "finances_cdhr_rendement_2025",
+  "titre": "Contribution différentielle sur les hauts revenus : rendement attendu et constaté pour 2025",
+  "unite": "Md€",
+  "serie": [
+    {
+      "periode": "Attendu à la création",
+      "valeur": 2.0
+    },
+    {
+      "periode": "Constaté",
+      "valeur": 0.4
+    }
+  ],
+  "source_ids": [
+    "pat_senat_760",
+    "fin_ccomptes_spfp_2026"
+  ],
+  "nature": "fait",
+  "note_methodo": "Annonce du projet de loi de finances pour 2025 : 2 Md€. Constaté : 388 millions d'euros selon les données de la DGFiP citées par le rapport du Sénat n° 760 (arrondi à 0,4, comme la Cour des comptes)."
+}

@@ -1,0 +1,618 @@
+[
+  {
+    "id": "deficit_public",
+    "terme": "Déficit public",
+    "variantes": [
+      "déficit",
+      "déficits",
+      "déficits publics"
+    ],
+    "definition": "Ce qui manque quand les administrations publiques dépensent plus qu'elles n'encaissent sur une année.",
+    "pourquoi": "Pour combler ce manque, il faut emprunter, ce qui alimente la dette.",
+    "theme_ids": [
+      "finances"
+    ],
+    "source_ids": [
+      "lex_insee_deficit",
+      "fin_ccomptes_spfp_2026"
+    ]
+  },
+  {
+    "id": "dette_publique",
+    "terme": "Dette publique",
+    "variantes": [
+      "dette"
+    ],
+    "definition": "Tout ce que les administrations publiques ont emprunté et doivent encore rembourser. Au sens de Maastricht, c'est la dette « brute » : on ne retire pas ce que l'État possède.",
+    "pourquoi": "Le déficit se mesure sur une année, la dette est le total accumulé.",
+    "theme_ids": [
+      "finances"
+    ],
+    "source_ids": [
+      "lex_insee_dette"
+    ]
+  },
+  {
+    "id": "pib",
+    "terme": "PIB",
+    "variantes": [
+      "produit intérieur brut"
+    ],
+    "definition": "Produit intérieur brut : la richesse créée dans un pays pendant une période, en général un an, par les entreprises, les administrations et les particuliers.",
+    "pourquoi": "Comparer un montant au PIB permet de comparer des pays de tailles différentes.",
+    "theme_ids": [
+      "finances"
+    ],
+    "source_ids": [
+      "lex_insee_pib"
+    ]
+  },
+  {
+    "id": "point_de_pib",
+    "terme": "Point de PIB",
+    "variantes": [
+      "points de PIB",
+      "point(s) de PIB"
+    ],
+    "definition": "Une façon de mesurer un montant par rapport au PIB : un point, c'est 1 % du PIB. Un déficit de 5 points de PIB représente 5 % du PIB.",
+    "pourquoi": "C'est l'unité habituelle pour parler des grands budgets publics.",
+    "theme_ids": [
+      "finances"
+    ],
+    "source_ids": [
+      "lex_insee_deficit"
+    ]
+  },
+  {
+    "id": "administrations_publiques",
+    "terme": "Administrations publiques",
+    "variantes": [
+      "APU"
+    ],
+    "definition": "L'État, les collectivités locales, la Sécurité sociale et les organismes qui rendent des services non marchands ou redistribuent des revenus, financés surtout par des contributions obligatoires.",
+    "pourquoi": "Le déficit public concerne tout cet ensemble, pas seulement l'État.",
+    "theme_ids": [
+      "finances"
+    ],
+    "source_ids": [
+      "lex_insee_apu"
+    ]
+  },
+  {
+    "id": "charge_de_la_dette",
+    "terme": "Charge de la dette",
+    "variantes": [
+      "charge d'intérêts",
+      "charge d'intérêts de la dette publique",
+      "intérêts de la dette"
+    ],
+    "definition": "Les intérêts payés sur la dette pendant une année. Le remboursement des sommes empruntées n'est pas compris.",
+    "pourquoi": "L'argent versé en intérêts ne finance pas d'autres dépenses.",
+    "theme_ids": [
+      "finances"
+    ],
+    "source_ids": [
+      "lex_cahiers_charge_dette"
+    ]
+  },
+  {
+    "id": "prelevements_obligatoires",
+    "terme": "Prélèvements obligatoires",
+    "variantes": [],
+    "definition": "Les impôts et les cotisations sociales, versés sans contrepartie directe et immédiate.",
+    "pourquoi": "C'est l'un des deux grands leviers pour réduire un déficit, avec la dépense.",
+    "theme_ids": [
+      "finances"
+    ],
+    "source_ids": [
+      "lex_insee_po"
+    ]
+  },
+  {
+    "id": "depense_publique",
+    "terme": "Dépense publique",
+    "variantes": [
+      "dépenses publiques"
+    ],
+    "definition": "L'ensemble des dépenses des administrations publiques.",
+    "pourquoi": "Elle comprend aussi les prestations versées aux ménages, pas seulement le fonctionnement des services.",
+    "theme_ids": [
+      "finances"
+    ],
+    "source_ids": [
+      "fin_ccomptes_spfp_2026",
+      "fin_insee_ip2106_apu_2025"
+    ]
+  },
+  {
+    "id": "depense_primaire",
+    "terme": "Dépense primaire",
+    "variantes": [
+      "dépenses primaires"
+    ],
+    "definition": "La dépense publique sans les intérêts de la dette.",
+    "pourquoi": "C'est la partie sur laquelle une décision politique peut agir le plus directement.",
+    "theme_ids": [
+      "finances"
+    ],
+    "source_ids": [
+      "fin_ccomptes_spfp_2026"
+    ]
+  },
+  {
+    "id": "en_volume",
+    "terme": "En volume",
+    "variantes": [],
+    "definition": "Mesuré en retirant l'effet de la hausse des prix. Une dépense qui augmente comme les prix est stable « en volume ».",
+    "pourquoi": "Sans cette précision, une hausse peut n'être que l'effet de l'inflation.",
+    "theme_ids": [
+      "finances"
+    ],
+    "source_ids": [
+      "fin_ccomptes_spfp_2026"
+    ]
+  },
+  {
+    "id": "multiplicateur",
+    "terme": "Multiplicateur",
+    "variantes": [
+      "multiplicateur budgétaire"
+    ],
+    "definition": "L'effet d'une mesure budgétaire sur l'activité, rapporté à son montant. Avec un multiplicateur de 0,5, un euro d'économies réduit le PIB de 0,5 euro.",
+    "pourquoi": "Plus il est élevé, plus réduire le déficit freine l'économie à court terme.",
+    "theme_ids": [
+      "finances"
+    ],
+    "source_ids": [
+      "fin_ccomptes_spfp_2026"
+    ]
+  },
+  {
+    "id": "taux_10_ans",
+    "terme": "Taux à 10 ans",
+    "variantes": [
+      "taux français",
+      "taux d'intérêt",
+      "taux d'intérêts"
+    ],
+    "definition": "Le taux d'intérêt auquel un État emprunte pour dix ans. Il sert souvent de référence, car il reflète aussi la confiance des investisseurs.",
+    "pourquoi": "Plus il monte, plus les nouveaux emprunts coûtent cher.",
+    "theme_ids": [
+      "finances"
+    ],
+    "source_ids": [
+      "lex_bdf_taux"
+    ]
+  },
+  {
+    "id": "ecart_de_taux",
+    "terme": "Écart de taux",
+    "variantes": [
+      "spread"
+    ],
+    "definition": "La différence entre le taux d'intérêt payé par un pays et celui de l'Allemagne, qui sert de référence en Europe. On dit aussi « spread ».",
+    "pourquoi": "S'il augmente, c'est que prêter à ce pays est jugé plus risqué que prêter à l'Allemagne.",
+    "theme_ids": [
+      "finances"
+    ],
+    "source_ids": [
+      "lex_bdf_taux"
+    ]
+  },
+  {
+    "id": "deficit_excessif",
+    "terme": "Procédure pour déficit excessif",
+    "variantes": [
+      "déficit excessif",
+      "procédure européenne pour déficit excessif"
+    ],
+    "definition": "Procédure européenne qui demande à un État de prendre des mesures pour corriger un déficit ou une dette trop élevés. Le plafond de déficit est de 3 % du PIB.",
+    "pourquoi": "C'est de là que vient le seuil de 3 % cité dans le débat.",
+    "theme_ids": [
+      "finances"
+    ],
+    "source_ids": [
+      "lex_ce_pde",
+      "lex_insee_deficit"
+    ]
+  },
+  {
+    "id": "loi_de_finances",
+    "terme": "Loi de finances",
+    "variantes": [
+      "lois de finances",
+      "PLF",
+      "projet de loi de finances",
+      "projet de budget"
+    ],
+    "definition": "La loi qui prévoit et autorise le budget de l'État pour une année : ses ressources, ses dépenses et son équilibre. Avant le vote, on parle de projet de loi de finances (PLF).",
+    "pourquoi": "C'est là que se décident chaque année les impôts et les dépenses de l'État.",
+    "theme_ids": [
+      "finances"
+    ],
+    "source_ids": [
+      "lex_an_loi_finances"
+    ]
+  },
+  {
+    "id": "article_49_3",
+    "terme": "Article 49.3",
+    "variantes": [
+      "49.3"
+    ],
+    "definition": "Article de la Constitution qui permet au Gouvernement d'engager sa responsabilité sur un texte. Le texte est adopté sans vote, sauf si les députés votent une motion de censure, qui renverse alors le Gouvernement.",
+    "pourquoi": "Il peut permettre d'adopter un budget sans majorité pour le voter.",
+    "theme_ids": [
+      "finances"
+    ],
+    "source_ids": [
+      "lex_an_49_3"
+    ]
+  },
+  {
+    "id": "cour_des_comptes",
+    "terme": "Cour des comptes",
+    "variantes": [],
+    "definition": "Juridiction indépendante qui vérifie le bon emploi de l'argent public et en informe les citoyens.",
+    "pourquoi": "Ses rapports sont souvent cités dans les débats sur le budget.",
+    "theme_ids": [
+      "finances"
+    ],
+    "source_ids": [
+      "lex_ccomptes_role"
+    ]
+  },
+  {
+    "id": "ofce",
+    "terme": "OFCE",
+    "variantes": [],
+    "definition": "Observatoire français des conjonctures économiques : organisme indépendant de prévision, de recherche et d'évaluation des politiques publiques.",
+    "pourquoi": "Ses estimations servent à mesurer l'effet des budgets sur la croissance.",
+    "theme_ids": [
+      "finances"
+    ],
+    "source_ids": [
+      "lex_ofce_role"
+    ]
+  },
+  {
+    "id": "insee",
+    "terme": "Insee",
+    "variantes": [],
+    "definition": "L'institut public qui produit et diffuse les statistiques sur l'économie, la société et les territoires français.",
+    "pourquoi": "Beaucoup de chiffres de cette application viennent de lui.",
+    "theme_ids": [
+      "finances"
+    ],
+    "source_ids": [
+      "lex_insee_role"
+    ]
+  },
+  {
+    "id": "eurostat",
+    "terme": "Eurostat",
+    "variantes": [],
+    "definition": "L'office statistique de l'Union européenne.",
+    "pourquoi": "Il publie des chiffres harmonisés, qui permettent de comparer les pays.",
+    "theme_ids": [
+      "finances"
+    ],
+    "source_ids": [
+      "lex_eurostat_role"
+    ]
+  },
+  {
+    "id": "csg",
+    "terme": "CSG",
+    "variantes": [
+      "contribution sociale généralisée"
+    ],
+    "definition": "Contribution sociale généralisée : un prélèvement sur les salaires, les retraites, les allocations et les revenus de l'épargne. Son taux est de 9,2 % sur les salaires, et de 0 à 8,3 % sur les retraites selon les revenus.",
+    "pourquoi": "Comme elle touche presque tous les revenus, une petite hausse rapporte beaucoup.",
+    "theme_ids": [
+      "finances"
+    ],
+    "source_ids": [
+      "mes_senat_901",
+      "mes_service_public_csg"
+    ]
+  },
+  {
+    "id": "mise_en_demeure",
+    "terme": "Mise en demeure",
+    "variantes": [],
+    "definition": "Dans la procédure européenne de déficit, décision par laquelle le Conseil demande à un pays de prendre des mesures précises dans un délai fixé.",
+    "pourquoi": "C'est la dernière étape avant une possible amende.",
+    "theme_ids": [
+      "finances"
+    ],
+    "source_ids": [
+      "def_regl_1467_97"
+    ]
+  },
+  {
+    "id": "point_de_pourcentage",
+    "terme": "Point de pourcentage",
+    "variantes": [
+      "points de pourcentage"
+    ],
+    "definition": "L'écart entre deux pourcentages. Un taux qui passe de 20 % à 21 % augmente d'un point, pas de 1 %. En proportion, il augmente en fait de 5 %.",
+    "pourquoi": "Confondre les deux change tout : une hausse de 1 % d'un taux de 20 % ne donnerait que 20,2 %.",
+    "theme_ids": [
+      "finances"
+    ],
+    "source_ids": [
+      "lex_eurostat_points"
+    ]
+  },
+  {
+    "id": "gigawatt",
+    "terme": "Gigawatt",
+    "variantes": [
+      "gigawatts",
+      "mégawattheure",
+      "térawattheures",
+      "kilowattheure"
+    ],
+    "definition": "Le watt mesure une puissance : ce qu'une installation peut fournir à un instant donné. Un gigawatt, c'est un milliard de watts. Avec « heure » à la fin (kilowattheure, mégawattheure, térawattheure), on mesure la quantité d'électricité produite ou consommée.",
+    "pourquoi": "À puissance égale, une centrale nucléaire produit plus d'électricité sur l'année qu'un parc solaire, qui ne marche pas la nuit.",
+    "theme_ids": [
+      "energie"
+    ],
+    "source_ids": [
+      "nuc_rte_etape_2026"
+    ]
+  },
+  {
+    "id": "rte",
+    "terme": "RTE",
+    "variantes": [],
+    "definition": "L'entreprise qui gère les lignes à haute tension en France. La loi lui demande aussi d'étudier l'avenir du système électrique.",
+    "pourquoi": "Ses scénarios servent de base à une grande partie du débat sur l'énergie.",
+    "theme_ids": [
+      "energie"
+    ],
+    "source_ids": [
+      "ene_rte_fe2050"
+    ]
+  },
+  {
+    "id": "epr2",
+    "terme": "EPR2",
+    "variantes": [
+      "EPR"
+    ],
+    "definition": "L'EPR est un modèle de gros réacteur nucléaire, comme celui de Flamanville. L'EPR2 en est une version simplifiée, prévue pour les prochains chantiers.",
+    "pourquoi": "Les nouveaux réacteurs envisagés en France sont surtout des EPR2.",
+    "theme_ids": [
+      "energie"
+    ],
+    "source_ids": [
+      "ene_ccomptes_epr_2025",
+      "ene_edf_fid_epr2_2026"
+    ]
+  },
+  {
+    "id": "ifer",
+    "terme": "IFER",
+    "variantes": [],
+    "definition": "Imposition forfaitaire sur les entreprises de réseaux : un impôt local payé notamment par les exploitants d'éoliennes, selon la puissance installée.",
+    "pourquoi": "C'est la principale retombée fiscale d'un parc éolien sur place.",
+    "theme_ids": [
+      "energie"
+    ],
+    "source_ids": [
+      "eol_ifer"
+    ]
+  },
+  {
+    "id": "marche_de_gros",
+    "terme": "marché de gros",
+    "variantes": [
+      "prix de gros",
+      "marchés de gros"
+    ],
+    "definition": "Le marché où producteurs, fournisseurs et grands acheteurs s'achètent l'électricité, au jour le jour ou des mois à l'avance.",
+    "pourquoi": "Son prix pèse sur la part « électricité » de ta facture.",
+    "theme_ids": [
+      "energie"
+    ],
+    "source_ids": [
+      "ene_cre_economie_systeme_2026"
+    ]
+  },
+  {
+    "id": "interconnexion",
+    "terme": "interconnexion",
+    "variantes": [
+      "interconnexions"
+    ],
+    "definition": "Une ligne électrique qui relie le réseau d'un pays à celui d'un voisin.",
+    "pourquoi": "Elle permet d'exporter, d'importer en cas de manque, et relie les prix entre pays.",
+    "theme_ids": [
+      "energie"
+    ],
+    "source_ids": [
+      "ene_cre_economie_systeme_2026"
+    ]
+  },
+  {
+    "id": "accise",
+    "terme": "Accise",
+    "variantes": [
+      "accises"
+    ],
+    "definition": "Taxe calculée sur la quantité vendue (par litre ou par mégawattheure), et non sur le prix.",
+    "pourquoi": "La taxe carbone est cachée dans l'accise sur les énergies.",
+    "theme_ids": [
+      "energie"
+    ],
+    "source_ids": [
+      "tc_cpo_2026"
+    ]
+  },
+  {
+    "id": "composante_carbone",
+    "terme": "Composante carbone",
+    "variantes": [
+      "taxe carbone"
+    ],
+    "definition": "La partie de l'accise sur les énergies fossiles calculée selon le CO₂ émis quand on les brûle.",
+    "pourquoi": "C'est ce qu'on appelle couramment la taxe carbone.",
+    "theme_ids": [
+      "energie"
+    ],
+    "source_ids": [
+      "tc_cpo_2026"
+    ]
+  },
+  {
+    "id": "hybride_rechargeable",
+    "terme": "Hybride rechargeable",
+    "variantes": [
+      "hybrides rechargeables"
+    ],
+    "definition": "Voiture avec un moteur à essence ou diesel et un moteur électrique dont la batterie se branche sur une prise.",
+    "pourquoi": "Sa place après 2035 est au cœur de la négociation.",
+    "theme_ids": [
+      "energie"
+    ],
+    "source_ids": [
+      "v35_icct_2025"
+    ]
+  },
+  {
+    "id": "vehicule_utilitaire_leger",
+    "terme": "Utilitaire léger",
+    "variantes": [
+      "utilitaires légers"
+    ],
+    "definition": "Petit véhicule de travail, comme une fourgonnette.",
+    "pourquoi": "La règle de 2035 le concerne aussi.",
+    "theme_ids": [
+      "energie"
+    ],
+    "source_ids": [
+      "v35_regl_2023_851"
+    ]
+  },
+  {
+    "id": "holding",
+    "terme": "Holding",
+    "variantes": [
+      "holdings"
+    ],
+    "definition": "Une société qui détient des parts d'autres sociétés sans s'occuper directement de leurs activités.",
+    "pourquoi": "Des bénéfices peuvent y rester sans être imposés comme revenu de leur propriétaire.",
+    "theme_ids": [
+      "finances"
+    ],
+    "source_ids": [
+      "fin_senat_rapport_689_impot_plancher"
+    ]
+  },
+  {
+    "id": "biens_professionnels",
+    "terme": "Biens professionnels",
+    "variantes": [
+      "patrimoine professionnel"
+    ],
+    "definition": "Ce qui sert à exercer son métier, y compris certaines parts de l'entreprise qu'on dirige.",
+    "pourquoi": "Les inclure ou non change beaucoup ce qu'un impôt sur la fortune rapporte.",
+    "theme_ids": [
+      "finances"
+    ],
+    "source_ids": [
+      "fin_senat_rapport_689_impot_plancher"
+    ]
+  },
+  {
+    "id": "plafonnement",
+    "terme": "Plafonnement",
+    "variantes": [
+      "plafonnement de l'impôt"
+    ],
+    "definition": "Une règle qui limite le total des impôts à une part des revenus de la personne.",
+    "pourquoi": "Le Conseil constitutionnel l'a exigé pour certains impôts sur la fortune.",
+    "theme_ids": [
+      "finances"
+    ],
+    "source_ids": [
+      "fin_senat_rapport_689_impot_plancher"
+    ]
+  },
+  {
+    "id": "amenagement_peine",
+    "terme": "aménagement de peine",
+    "variantes": [
+      "aménagement",
+      "aménagements de peine",
+      "aménagée",
+      "aménagées"
+    ],
+    "definition": "Façon de faire une peine de prison ferme autrement qu'en cellule, ou en sortant plus tôt sous contrôle : bracelet, semi-liberté, placement à l'extérieur, libération conditionnelle.",
+    "pourquoi": "C'est le cœur du débat sur les courtes peines.",
+    "theme_ids": [
+      "justice"
+    ],
+    "source_ids": [
+      "jus_cdc_execution_sanctions_2026"
+    ]
+  },
+  {
+    "id": "spip",
+    "terme": "SPIP",
+    "variantes": [],
+    "definition": "Service pénitentiaire d'insertion et de probation : les conseillers qui suivent les condamnés, en prison et dehors.",
+    "pourquoi": "Les peines faites dehors ne valent que si elles sont suivies.",
+    "theme_ids": [
+      "justice"
+    ],
+    "source_ids": [
+      "jus_cdc_execution_sanctions_2026"
+    ]
+  },
+  {
+    "id": "recidive_legale",
+    "terme": "récidive légale",
+    "variantes": [],
+    "definition": "Nouvelle infraction du même type, ou assimilée, après une condamnation définitive, dans un délai fixé par la loi. C'est plus étroit que « récidive » au sens courant.",
+    "pourquoi": "Les peines planchers de 2007 ne visaient que ce cas.",
+    "theme_ids": [
+      "justice"
+    ],
+    "source_ids": [
+      "jus_cdc_execution_sanctions_2026"
+    ]
+  },
+  {
+    "id": "maison_arret",
+    "terme": "maison d'arrêt",
+    "variantes": [
+      "maisons d'arrêt"
+    ],
+    "definition": "Prison qui reçoit les personnes en attente de jugement et les condamnés dont la peine, ou ce qu'il en reste, ne dépasse pas deux ans.",
+    "pourquoi": "C'est là que la surpopulation est la plus forte.",
+    "theme_ids": [
+      "justice"
+    ],
+    "source_ids": [
+      "jus_cdc_execution_sanctions_2026"
+    ]
+  },
+  {
+    "id": "prevenu",
+    "terme": "prévenu",
+    "variantes": [
+      "prévenus"
+    ],
+    "definition": "Personne détenue qui n'a pas encore été jugée définitivement. Elle est présumée innocente.",
+    "pourquoi": "Une partie des détenus sont des prévenus.",
+    "theme_ids": [
+      "justice"
+    ],
+    "source_ids": [
+      "pri_irj45"
+    ]
+  }
+]

@@ -50,5 +50,7 @@ export function lireContenuBrut(root: string): RawContent {
     sources: lireSources(root),
     indicateurs: lireDossier(root, 'indicateurs'),
     questions: lireDossier(root, 'questions'),
+    ...(existsSync(join(root, 'lexique.json')) ? { lexique: lireJson(join(root, 'lexique.json')) } : {}),
+    ...(existsSync(join(root, 'cartes.json')) ? { cartes: lireJson(join(root, 'cartes.json')) } : {}),
   }
 }

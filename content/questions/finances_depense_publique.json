@@ -2,11 +2,12 @@
   "id": "finances_depense_publique",
   "theme_id": "finances",
   "intitule": "Faut-il baisser le niveau global de la dépense publique (en part du PIB) ?",
-  "contexte": "En 2025, la dépense de l'ensemble des administrations publiques (État, collectivités, sécurité sociale) représente 57,3 % du PIB selon l'Insee, contre 49,4 % en moyenne dans l'UE selon Eurostat. Les retraites (26 %) et la santé (20 %) en sont les premiers postes (données 2024). Le budget 2027, pas encore définitivement adopté le 17 décembre 2026, prévoit une stabilité en valeur des dépenses de l'État hors charge de la dette et hors défense.",
+  "contexte": "En 2025, la dépense de l'ensemble des administrations publiques (État, collectivités, sécurité sociale) représente 57,3 % du PIB selon l'Insee, contre 49,4 % en moyenne dans l'UE selon Eurostat. Les retraites (26 %) et la santé (20 %) en sont les premiers postes (données 2024). Le budget 2027 a été adopté le 18 décembre 2026 et soumis au Conseil constitutionnel ; son projet prévoyait une stabilité en valeur des dépenses de l'État hors charge de la dette et hors défense.",
   "indicateurs": [
     "finances_depense_publique_pib",
     "finances_prelevements_obligatoires_pib",
-    "finances_reference_budget_etat"
+    "finances_reference_budget_etat",
+    "finances_depense_1000"
   ],
   "question_estimation": {
     "indicateur_id": "finances_depense_publique_pib",
@@ -30,10 +31,11 @@
       ]
     },
     {
-      "texte": "Des baisses ciblées sont possibles sans dégrader le service : la Cour cite le Portugal, où la dépense publique d'éducation est passée de 6,5 % du PIB en 2009 à 4,3 % en 2023 ; selon la Cour, les résultats ne se sont pas dégradés (scores PISA en hausse de 2006 à 2018, dernière période qu'elle cite).",
+      "texte": "Des baisses ciblées seraient possibles sans dégrader le service : la Cour des comptes cite le Portugal, où la dépense publique d'éducation est passée de 6,5 % du PIB en 2009 à 4,3 % en 2023, avec des scores PISA en hausse jusqu'en 2018. Ils ont reculé depuis (en maths, 492 en 2018 et 460 en 2025), mais restent proches de la moyenne de l'OCDE.",
       "nature": "fait",
       "source_ids": [
-        "fin_ccomptes_spfp_2026"
+        "fin_ccomptes_spfp_2026",
+        "dep_pisa"
       ]
     }
   ],
@@ -470,5 +472,289 @@
       "date": "2026-12-17"
     }
   ],
-  "date_maj": "2026-12-22"
+  "date_maj": "2026-12-24",
+  "parcours": {
+    "enjeu": "La France dépense beaucoup d’argent public, pour les retraites, la santé, l’école, la défense et bien d’autres choses. Elle dépense aussi plus qu’elle n’encaisse. Faut-il réduire cette dépense par rapport à la richesse du pays, et si oui, sur quoi ?",
+    "paris": [
+      {
+        "type": "curseur",
+        "id": "mille",
+        "indicateur_id": "finances_depense_1000",
+        "periode": "Retraites",
+        "enonce": "Sur 1 000 euros de dépense publique en France, combien vont aux retraites ?",
+        "min": 0,
+        "max": 800,
+        "pas": 1,
+        "lecon": "Environ un quart, de loin le premier poste. La santé vient ensuite, avec environ 155 euros.",
+        "cartes": [
+          "dep_ou_va",
+          "dep_ecart"
+        ]
+      },
+      {
+        "type": "classement",
+        "id": "rang",
+        "indicateur_id": "finances_depense_publique_pib",
+        "periode": "2025",
+        "enonce": "Parmi ces pays, où se place la France pour sa dépense publique, rapportée à sa richesse ?",
+        "lecon": "Tout en haut, avec la Finlande. Mais les pays ne rangent pas les mêmes services dans le public.",
+        "cartes": [
+          "dep_ecart",
+          "dep_prive"
+        ]
+      },
+      {
+        "type": "courbe",
+        "id": "histoire",
+        "indicateur_id": "finances_depense_publique_pib",
+        "cache_apres": "2008",
+        "min": 45,
+        "max": 65,
+        "libelle": "Dépense publique",
+        "enonce": "Voici la dépense publique jusqu’en 2008. Dessine la suite.",
+        "lecon": "Elle a bondi à chaque crise sans revenir tout à fait au niveau d’avant.",
+        "cartes": [
+          "dep_histoire"
+        ]
+      }
+    ],
+    "reperes": [
+      {
+        "texte": "En 2025, la dépense publique représente 57,3 % du PIB en France, contre 49,4 % en moyenne dans l’Union européenne.",
+        "source_ids": [
+          "dep_te2025"
+        ],
+        "cartes": [
+          "dep_ecart"
+        ]
+      },
+      {
+        "texte": "Les impôts et cotisations pèsent 43,6 % du PIB, le niveau le plus élevé de la zone euro.",
+        "source_ids": [
+          "fin_ccomptes_spfp_2026"
+        ],
+        "cartes": [
+          "dep_enjeu",
+          "depenses_ou_impots"
+        ]
+      },
+      {
+        "texte": "Selon la Cour des comptes, repasser sous 3 % de déficit en 2029 demanderait de baisser chaque année de 0,5 %, hors inflation, la dépense hors intérêts.",
+        "source_ids": [
+          "fin_ccomptes_spfp_2026"
+        ],
+        "cartes": [
+          "dep_sens_baisser",
+          "effort_croissance"
+        ]
+      },
+      {
+        "texte": "Les budgets 2027 ont été adoptés le 18 décembre 2026, avant examen par le Conseil constitutionnel.",
+        "source_ids": [
+          "dep_dossier"
+        ],
+        "cartes": [
+          "dep_decision"
+        ]
+      }
+    ],
+    "voies": {
+      "titre": "À toi de choisir : quel voisin dépense comme tu voudrais ?",
+      "intro": "Aucune étude ne dit quel niveau est le bon. Mais on peut regarder ce que d’autres pays européens financent avec de l’argent public, et ce qu’ils laissent à côté.",
+      "criteres": [
+        {
+          "libelle": "Dépense publique totale",
+          "unite": "%",
+          "aujourdhui": 57.3,
+          "precision": "du PIB, 2024"
+        },
+        {
+          "libelle": "Retraites publiques",
+          "unite": "%",
+          "aujourdhui": 14.8,
+          "precision": "du PIB, 2024"
+        },
+        {
+          "libelle": "Santé publique",
+          "unite": "%",
+          "aujourdhui": 8.9,
+          "precision": "du PIB, 2024"
+        },
+        {
+          "libelle": "Enseignement",
+          "unite": "%",
+          "aujourdhui": 5.1,
+          "precision": "du PIB, 2024"
+        },
+        {
+          "libelle": "Santé payée de sa poche",
+          "unite": "%",
+          "aujourdhui": 10.2,
+          "precision": "de la dépense de santé, 2023"
+        },
+        {
+          "libelle": "Habitants de 65 ans ou plus",
+          "unite": "%",
+          "aujourdhui": 21.9,
+          "precision": "de la population, 2025"
+        }
+      ],
+      "options": [
+        {
+          "id": "de",
+          "titre": "Comme l’Allemagne",
+          "cadre": "Environ 8 points de PIB de moins que la France, avec une population un peu plus âgée.",
+          "valeurs": [
+            49.4,
+            11.8,
+            7.6,
+            4.5,
+            11.3,
+            22.7
+          ],
+          "revers": "les retraites publiques et l’enseignement pèsent moins qu’en France, et on paie un peu plus de sa poche pour se soigner.",
+          "interet": "une dépense nettement plus basse, proche de la moyenne européenne.",
+          "cartes": [
+            "dep_ecart",
+            "dep_prive"
+          ]
+        },
+        {
+          "id": "nl",
+          "titre": "Comme les Pays-Bas",
+          "cadre": "Le moins dépensier de ces pays. Une couverture privée obligatoire s’ajoute aux dépenses sociales publiques.",
+          "valeurs": [
+            44.4,
+            6.1,
+            7.3,
+            5.1,
+            12.2,
+            20.8
+          ],
+          "revers": "une partie de ce qui n’est pas public reste obligatoire à payer, sous forme de cotisations privées.",
+          "interet": "une dépense publique beaucoup plus basse, avec un enseignement au même niveau qu’en France.",
+          "cartes": [
+            "dep_prive"
+          ]
+        },
+        {
+          "id": "se",
+          "titre": "Comme la Suède",
+          "cadre": "Moins de dépense que la France, et davantage pour l’enseignement.",
+          "valeurs": [
+            50.0,
+            11.0,
+            7.4,
+            7.2,
+            12.7,
+            20.8
+          ],
+          "revers": "les retraites publiques sont plus faibles, et la population est plus jeune, ce qui aide les comptes.",
+          "interet": "plus d’argent public pour l’école, avec 7 points de PIB de moins au total.",
+          "cartes": [
+            "dep_ecart",
+            "impots_reviennent"
+          ]
+        },
+        {
+          "id": "it",
+          "titre": "Comme l’Italie",
+          "cadre": "Moins de dépense que la France, mais davantage pour les retraites.",
+          "valeurs": [
+            50.4,
+            16.3,
+            6.6,
+            4.0,
+            23.7,
+            24.7
+          ],
+          "revers": "la santé et l’enseignement sont moins financés, et les ménages paient près d’un quart de la santé eux-mêmes.",
+          "interet": "une dépense plus basse malgré une population plus âgée.",
+          "cartes": [
+            "dep_ecart"
+          ]
+        },
+        {
+          "id": "fi",
+          "titre": "Comme la Finlande",
+          "cadre": "Aussi dépensière que la France, avec plus pour l’école et les retraites.",
+          "valeurs": [
+            57.7,
+            16.2,
+            7.7,
+            6.3,
+            14.3,
+            23.6
+          ],
+          "revers": "la dépense ne baisse pas du tout.",
+          "interet": "plus de moyens pour l’enseignement et les pensions, pour un total proche de celui de la France.",
+          "cartes": [
+            "dep_ou_va"
+          ]
+        }
+      ],
+      "limites": "Ce sont des photos de pays, pas des réformes clés en main. L’âge de la population, les salaires et le partage entre public et privé changent tout. Une dépense plus haute ou plus basse ne dit pas la qualité des services. Les retraites comptées ici sont les pensions de vieillesse et de réversion. L’Insee donne 57,0 % pour la France en 2024, Eurostat 57,3 %.",
+      "source_ids": [
+        "dep_cofog",
+        "dep_sante_reste",
+        "dep_age",
+        "dep_socx"
+      ]
+    },
+    "cartes": [
+      "dep_ou_va",
+      "dep_sens_baisser",
+      "dep_histoire",
+      "dep_enjeu",
+      "dep_ecart",
+      "dep_prive",
+      "dep_salaire",
+      "dep_etat",
+      "dep_leviers",
+      "dep_qui",
+      "dep_portugal",
+      "dep_decision",
+      "dep_desaccords",
+      "depenses_ou_impots",
+      "effort_croissance",
+      "impots_reviennent",
+      "canada_1990",
+      "interets_dette"
+    ],
+    "debat": [
+      {
+        "sujet": "Le niveau",
+        "pour": 0,
+        "accroche_pour": "Les impôts sont déjà très hauts : reste la dépense.",
+        "contre": 1,
+        "accroche_contre": "Baisser beaucoup, c’est toucher aux retraites et à la santé.",
+        "cartes": [
+          "dep_ou_va",
+          "dep_qui"
+        ]
+      },
+      {
+        "sujet": "Les crises et la croissance",
+        "pour": 1,
+        "accroche_pour": "La dépense n’est pas revenue à son niveau d’avant le Covid.",
+        "contre": 0,
+        "accroche_contre": "Couper maintenant freine l’économie.",
+        "cartes": [
+          "dep_histoire",
+          "effort_croissance"
+        ]
+      },
+      {
+        "sujet": "L’exemple du Portugal",
+        "pour": 2,
+        "accroche_pour": "On peut cibler des baisses, selon la Cour.",
+        "contre": 2,
+        "accroche_contre": "Le Portugal y a aussi perdu du personnel essentiel.",
+        "cartes": [
+          "dep_portugal",
+          "portugal"
+        ]
+      }
+    ]
+  }
 }

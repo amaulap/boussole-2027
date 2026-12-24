@@ -1,0 +1,21 @@
+{
+  "id": "energie_composante_carbone_litre",
+  "titre": "Composante carbone dans un litre de carburant, TVA comprise (calcul)",
+  "unite": "centimes par litre",
+  "serie": [
+    {
+      "periode": "Gazole",
+      "valeur": 14
+    },
+    {
+      "periode": "Essence",
+      "valeur": 12
+    }
+  ],
+  "source_ids": [
+    "tc_cpo_2026",
+    "tc_cpo_2019"
+  ],
+  "nature": "fait",
+  "note_methodo": "Calcul de l'application : 44,6 €/tCO₂ (niveau gelé depuis 2018, CPO 2026) × facteur d'émission retenu par le CPO en 2019 (2,651 kg CO₂/l pour le gazole, 2,287 pour l'essence), × 1,2 de TVA : 14,2 et 12,2 centimes, arrondis. Les carburants vendus contiennent des biocarburants : ordre de grandeur."
+}

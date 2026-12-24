@@ -1,0 +1,328 @@
+[
+  {
+    "id": "def_regl_1467_97",
+    "organisme": "Conseil de l’Union européenne",
+    "titre": "Règlement (CE) n° 1467/97 sur la procédure de déficit excessif (version du 30 avril 2024)",
+    "url": "https://publications.europa.eu/resource/celex/01997R1467-20240430",
+    "date_consultation": "2026-12-23",
+    "type": "texte_juridique",
+    "note": "Extrait : « Le montant de l'amende s'élève jusqu'à 0,05 % du PIB de la dernière estimation du PIB de l'année précédente pour une période de six mois et est versé tous les six mois » (article 12, après mise en demeure).",
+    "date_publication": "2024-04-30"
+  },
+  {
+    "id": "def_regl_2026_2668",
+    "organisme": "Parlement européen et Conseil",
+    "titre": "Règlement (UE) 2026/2668 modifiant les règlements 1173/2011 et 473/2013",
+    "url": "https://publications.europa.eu/resource/celex/32026R2668",
+    "date_consultation": "2026-12-23",
+    "type": "texte_juridique",
+    "note": "Extrait : « une amende s’élevant à un maximum de 0,02 % de la dernière estimation du PIB enregistré l’année précédente par ledit État membre. L’amende est payée tous les six mois » Entrée en vigueur : vingtième jour après la publication.",
+    "date_publication": "2026-12-08"
+  },
+  {
+    "id": "def_regl_2021_1060",
+    "organisme": "Parlement européen et Conseil",
+    "titre": "Règlement (UE) 2021/1060, article 19 (suspension de fonds européens)",
+    "url": "https://publications.europa.eu/resource/celex/02021R1060-20240630",
+    "date_consultation": "2026-12-23",
+    "type": "texte_juridique",
+    "note": "Extrait : « La Commission propose au Conseil de suspendre tout ou partie des engagements ou paiements destinés à un ou plusieurs des programmes d’un État membre lorsque le Conseil estime, conformément à l’article 126, paragraphe 8 ou 11 »",
+    "date_publication": "2024-06-30"
+  },
+  {
+    "id": "def_amende_es_2016",
+    "organisme": "Conseil de l’Union européenne",
+    "titre": "Décision du 9 août 2016 annulant l’amende prévue pour l’Espagne",
+    "url": "https://publications.europa.eu/resource/celex/32017D2351",
+    "date_consultation": "2026-12-23",
+    "type": "texte_juridique",
+    "note": "Extrait : « L'amende de 0,2 % du PIB à infliger à l'Espagne pour non-engagement d'une action suivie d'effets en réponse à la recommandation du Conseil du 21 juin 2013 est annulée. »",
+    "date_publication": "2016-08-09"
+  },
+  {
+    "id": "def_amende_pt_2016",
+    "organisme": "Conseil de l’Union européenne",
+    "titre": "Décision du 9 août 2016 annulant l’amende prévue pour le Portugal",
+    "url": "https://publications.europa.eu/resource/celex/32017D2350",
+    "date_consultation": "2026-12-23",
+    "type": "texte_juridique",
+    "note": "Extrait : « L'amende de 0,2 % du PIB à infliger au Portugal pour non-engagement d'une action suivie d'effets en réponse à la recommandation du Conseil du 21 juin 2013 est annulée. »",
+    "date_publication": "2016-08-09"
+  },
+  {
+    "id": "def_touteleurope",
+    "organisme": "Toute l’Europe",
+    "titre": "Déficit excessif : pourquoi la France reste sous surveillance de l’Union européenne",
+    "url": "https://www.touteleurope.eu/fonctionnement-de-l-ue/procedure-de-deficit-excessif-que-signifie-la-decision-de-la-commission-europeenne-pour-la-france/",
+    "date_consultation": "2026-12-23",
+    "type": "presse",
+    "note": "Extrait : « aucune amende financière n'a jamais été prise dans le cadre du Pacte de stabilité et de croissance, pour l'instant »",
+    "date_publication": "2026-07-16"
+  },
+  {
+    "id": "def_ce_avis_2027",
+    "organisme": "Commission européenne",
+    "titre": "Avis sur le projet de plan budgétaire 2027 de la France, C(2026) 9506 (en anglais)",
+    "url": "https://economy-finance.ec.europa.eu/document/download/d9859437-3474-40c0-a9a9-3c4924ee7601_en?filename=C_2026_9506_1_EN_France_v2.pdf",
+    "date_consultation": "2026-12-23",
+    "type": "organisation_internationale",
+    "note": "Extrait : « excessive deficit procedure for France is held in abeyance. » Traduit : la procédure est « en suspens ».",
+    "date_publication": "2026-11-24"
+  },
+  {
+    "id": "def_senat_efe_2027",
+    "organisme": "Sénat, commission des finances",
+    "titre": "PLF 2027, note sur les engagements financiers de l’État",
+    "url": "https://www.senat.fr/fileadmin/cru-1796113076/Commissions/Finances/2026-2027/PLF_2027/NP/NP_EFE_PLF_2027.pdf",
+    "date_consultation": "2026-12-23",
+    "type": "rapport_institutionnel",
+    "note": "Extrait : « l’attention des investisseurs se porte particulièrement sur les niveaux élevés de dette et de déficit en France. » (p. 8)"
+  },
+  {
+    "id": "def_rapport_dette_2027",
+    "organisme": "Gouvernement",
+    "titre": "Rapport sur la dette des administrations publiques, annexe au PLF 2027",
+    "url": "https://www.vie-publique.fr/files/rapport/pdf/304888.pdf",
+    "date_consultation": "2026-12-23",
+    "type": "rapport_institutionnel",
+    "note": "Extrait : « entraînerait une hausse de la charge de la dette de 3,4 Md€ supplémentaires la première année, 8,1 Md€ supplémentaires la deuxième année, d’environ 19,2 Md€ la cinquième année. » (p. 46 ; titres de l’État seulement)"
+  },
+  {
+    "id": "def_insee_credits",
+    "organisme": "Insee",
+    "titre": "Transmission des taux aux crédits aux entreprises, Note de conjoncture, mars 2025 (en anglais)",
+    "url": "https://www.insee.fr/en/statistiques/fichier/8539116/ndc-mars-2025-ecl6-TauxCredit-eng.pdf",
+    "date_consultation": "2026-12-23",
+    "type": "statistique_officielle",
+    "note": "Extrait : « the risk premium on French sovereign yields […] has increased since summer 2024 in a context of political uncertainty, which has also slowed the transmission of monetary policy to French corporate lending rates. »",
+    "date_publication": "2025-03-18"
+  },
+  {
+    "id": "def_ofce_oct_2026",
+    "organisme": "OFCE",
+    "titre": "Coup de chaud sur l’économie française : perspectives 2026-2027 (octobre 2026)",
+    "url": "https://www.ofce.fr/prev/prev2609/france/ife-ofce-prev2609-france-panorama.pdf",
+    "date_consultation": "2026-12-23",
+    "type": "etude",
+    "note": "Extrait : « les tensions sur la dette publique ne reflètent pas actuellement une forte augmentation des besoins de financement de la France avec un risque à court terme de défaut de paiement. » Le même texte attribue l’essentiel de la hausse des taux à un facteur commun à plusieurs pays."
+  },
+  {
+    "id": "def_ofce_revue_194",
+    "organisme": "OFCE",
+    "titre": "Revue de l’OFCE n° 194 (2026/3), synthèse",
+    "url": "https://www.ofce.fr/pdf/revue/2026/5-194OFCE_2026.pdf",
+    "date_consultation": "2026-12-23",
+    "type": "etude",
+    "note": "Extrait : « Avec un multiplicateur moyen à 1, cela conduit, toutes choses égales par ailleurs, à doubler les efforts budgétaires (de 100 à 200 milliards) à réaliser. »"
+  },
+  {
+    "id": "def_cae_63",
+    "organisme": "Conseil d’analyse économique",
+    "titre": "Pour une refonte du cadre budgétaire européen, note n° 63 (avril 2021)",
+    "url": "https://www.cae-eco.fr/staticfiles/pdf/cae-note063.pdf",
+    "date_consultation": "2026-12-23",
+    "type": "etude",
+    "note": "Extrait : « Outre qu’il n’a aucun fondement analytique » (p. 7, à propos du seuil de 3 %)"
+  },
+  {
+    "id": "mes_ccomptes_nov_2026",
+    "organisme": "Cour des comptes",
+    "titre": "Contribution au rétablissement des finances publiques (novembre 2026)",
+    "url": "https://www.vie-publique.fr/files/rapport/pdf/305301.pdf",
+    "date_consultation": "2026-12-23",
+    "type": "rapport_institutionnel",
+    "note": "Passages utilisés : non-revalorisation des pensions de base (5,9 Md€ brut en 2027) ; suppression de l'abattement de 10 % (5,8 Md€ en régime de croisière) ; baisse des transferts aux collectivités (effet de 4,3 à 6,9 Md€) ; gel du barème des allègements généraux (2,5 Md€) ; franchises.",
+    "date_publication": "2026-11-09"
+  },
+  {
+    "id": "mes_ccomptes_masse_salariale",
+    "organisme": "Cour des comptes",
+    "titre": "La masse salariale de la fonction publique (septembre 2026)",
+    "url": "https://www.ccomptes.fr/sites/default/files/2026-09/20260921-note-structurelle-Masse-salariale_2.pdf",
+    "date_consultation": "2026-12-23",
+    "type": "rapport_institutionnel",
+    "note": "Tableau n° 3 : 50 % de non-remplacement des départs = 18,2 Md€ d'économie en 2032 (10 % : 3,6 Md€).",
+    "date_publication": "2026-09-21"
+  },
+  {
+    "id": "mes_ccomptes_secu_2026",
+    "organisme": "Cour des comptes",
+    "titre": "La sécurité sociale 2026 (franchises et participations forfaitaires)",
+    "url": "https://www.vie-publique.fr/files/rapport/pdf/303409.pdf",
+    "date_consultation": "2026-12-23",
+    "type": "rapport_institutionnel",
+    "note": "« plus de 600 M€ d'atténuations de dépenses supplémentaires » ; « risque de renoncement aux soins »."
+  },
+  {
+    "id": "mes_ipp_retraites",
+    "organisme": "Institut des politiques publiques (IPP)",
+    "titre": "Sous-indexer les retraites : impacts redistributifs et enjeux de pilotage",
+    "url": "https://www.ipp.eu/wp-content/uploads/2026/06/Chapitre_Desindexation_retraite___Rapport_Perspectives_Budgetaires_2027-3.pdf",
+    "date_consultation": "2026-12-23",
+    "type": "etude",
+    "note": "« Une sous-indexation uniforme des retraites de base touche davantage les catégories plus modestes. »"
+  },
+  {
+    "id": "mes_cae_90",
+    "organisme": "Conseil d’analyse économique",
+    "titre": "Mesurer l’efficacité de l’assurance chômage, note n° 90",
+    "url": "https://cae-eco.fr/static/pdf/CAE090_Assurance-chomage_260414.pdf",
+    "date_consultation": "2026-12-23",
+    "type": "etude",
+    "note": "Baisse du coefficient de conversion de 0,75 à 0,6 : économies totales de 3,2 à 5,8 Md€ selon le modèle.",
+    "date_publication": "2026-04-14"
+  },
+  {
+    "id": "mes_fipeco_tva",
+    "organisme": "FIPECO",
+    "titre": "La taxe sur la valeur ajoutée (fiche)",
+    "url": "https://fipeco.fr/fiche/La-taxe-sur-la-valeur-ajout%C3%A9e",
+    "date_consultation": "2026-12-23",
+    "type": "etude",
+    "note": "Cite une étude 2025 de la direction générale du Trésor : 8,9 Md€ pour un point de taux normal ; effet par niveau de vie calculé pour un point sur tous les taux."
+  },
+  {
+    "id": "mes_senat_901",
+    "organisme": "Sénat, commission des affaires sociales",
+    "titre": "Le financement et l’équilibre de la sécurité sociale, rapport n° 901",
+    "url": "https://www.senat.fr/rap/r24-901/r24-9011.pdf",
+    "date_consultation": "2026-12-23",
+    "type": "rapport_institutionnel",
+    "note": "« une augmentation d'un point de tous les taux de CSG rapporterait 18 milliards d'euros » ; effet « divisé par deux au bout de dix ans » selon un modèle.",
+    "date_publication": "2025-09-23"
+  },
+  {
+    "id": "mes_cpo_oct_2026",
+    "organisme": "Conseil des prélèvements obligatoires",
+    "titre": "Mesures nouvelles en recettes des projets de lois financières pour 2027",
+    "url": "https://www.ccomptes.fr/sites/default/files/2026-10/20261015-note-CPO-Analyse-mesures-PLF-2027.pdf",
+    "date_consultation": "2026-12-23",
+    "type": "rapport_institutionnel",
+    "note": "L'abattement bénéficie « pour sa quasi-totalité aux ménages de la moitié supérieure de la distribution des revenus ».",
+    "date_publication": "2026-10-15"
+  },
+  {
+    "id": "mes_cae_91",
+    "organisme": "Conseil d’analyse économique",
+    "titre": "Quelles stratégies pour l’emploi et les salaires ?, note n° 91",
+    "url": "https://cae-eco.fr/static/pdf/CAE091_Strategie-emploi-salaires_260623.pdf",
+    "date_consultation": "2026-12-23",
+    "type": "etude",
+    "note": "Les allègements ont « un effet de niveau, favorable à l'emploi et au revenu disponible ».",
+    "date_publication": "2026-06-23"
+  },
+  {
+    "id": "mes_service_public_csg",
+    "organisme": "Service-Public",
+    "titre": "CSG et CRDS sur les revenus d’activité et de remplacement",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2971",
+    "date_consultation": "2026-12-23",
+    "type": "statistique_officielle",
+    "note": "Revenus d'activité salariée : taux de CSG de 9,2 % sur 98,25 % du revenu brut. Retraites : 0 %, 3,8 %, 6,6 % ou 8,3 % selon les revenus."
+  },
+  {
+    "id": "mes_ameli_franchise",
+    "organisme": "Assurance maladie (ameli.fr)",
+    "titre": "La franchise médicale",
+    "url": "https://www.ameli.fr/assure/remboursements/reste-charge/franchise-medicale",
+    "date_consultation": "2026-12-23",
+    "type": "statistique_officielle",
+    "note": "« 1 € par boîte de médicaments […] ; 1 € par acte paramédical ; 4 € par trajet en transport sanitaire », plafond de 70 € par an."
+  },
+  {
+    "id": "lex_eurostat_points",
+    "organisme": "Eurostat",
+    "titre": "Concept statistique : variation en pourcentage et points de pourcentage",
+    "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php/Beginners:Statistical_concept_-_Percentage_change_and_percentage_points/fr",
+    "date_consultation": "2026-12-23",
+    "type": "statistique_officielle",
+    "note": "« La notion de points de pourcentage est utilisée pour comparer deux pourcentages différents. »"
+  },
+  {
+    "id": "mul_fipeco",
+    "organisme": "FIPECO",
+    "titre": "L'effet multiplicateur d'une variation du déficit public",
+    "url": "https://fipeco.fr/fiche/Leffet-multiplicateur-dune-variation-du-d%C3%A9ficit-public",
+    "date_consultation": "2026-12-24",
+    "type": "etude",
+    "note": "Extrait : « Hausse identique de toutes les dépenses publiques »"
+  },
+  {
+    "id": "dette_cae_2024",
+    "organisme": "CAE",
+    "titre": "Présentation de la note sur les finances publiques (diapositives)",
+    "url": "https://cae-eco.fr/static/pdf/slides-note-finances-publiques-24juillet.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "etude",
+    "note": "Extrait : « Un ajustement plus lent risque d’entamer la crédibilité »"
+  },
+  {
+    "id": "dette_bdf_detention",
+    "organisme": "Banque de France",
+    "titre": "Précisions sur le programme de détention de la dette publique",
+    "url": "https://www.banque-france.fr/system/files/2026-09/CP_BDF_Dette_120926.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "statistique_officielle",
+    "note": "Extrait : « 546 Mds€ (en coût amorti) au 31 décembre 2025 à 488 Mds€ (en coût amorti) au »",
+    "date_publication": "2026-09-12"
+  },
+  {
+    "id": "dette_bdf_comptes_2025",
+    "organisme": "Banque de France",
+    "titre": "Comprendre les comptes annuels 2025",
+    "url": "https://www.banque-france.fr/system/files/2026-03/Comprendre-les-comptes-2025.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extrait : « permettront le versement à l’État de 2,2 milliards d’euros »"
+  },
+  {
+    "id": "dette_tfue_123",
+    "organisme": "EUR-Lex",
+    "titre": "TFUE, article 123",
+    "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:12016E123",
+    "date_consultation": "2026-12-24",
+    "type": "texte_juridique",
+    "note": "Extrait : « d'accorder des découverts ou tout autre type de crédit aux institutions »",
+    "date_publication": "2016-06-07"
+  },
+  {
+    "id": "dette_tue_48",
+    "organisme": "EUR-Lex",
+    "titre": "TUE, article 48",
+    "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:12016M048",
+    "date_consultation": "2026-12-24",
+    "type": "texte_juridique",
+    "note": "Extrait : « Les modifications entrent en vigueur après avoir été ratifiées par tous les États membres »",
+    "date_publication": "2016-06-07"
+  },
+  {
+    "id": "dette_bce_annulation",
+    "organisme": "BCE",
+    "titre": "Lettre de la présidente de la BCE sur l’annulation des dettes publiques",
+    "url": "https://www.ecb.europa.eu/ecb/access_to_documents/document/correspondence/shared/data/ecb.dr.cor20210205Aubry.fr.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "declaration",
+    "note": "Extrait : « l’annulation de dettes publiques par la BCE n’est pas compatible avec les traités »",
+    "date_publication": "2021-02-05"
+  },
+  {
+    "id": "dette_bdf_moulin",
+    "organisme": "Banque de France",
+    "titre": "« L'annulation de la dette est illégale, dangereuse et inutile », entretien du gouverneur (RTL)",
+    "url": "https://www.banque-france.fr/system/files/2026-09/interview-em_2026-09-11_rtl.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "declaration",
+    "note": "Extrait : « vous faites un trou à la Banque de France de 500 milliards »",
+    "date_publication": "2026-09-11"
+  },
+  {
+    "id": "dette_tribune_2021",
+    "organisme": "Le Monde",
+    "titre": "« L’annulation des dettes publiques que la BCE détient… » (tribune collective d’économistes)",
+    "url": "https://www.economix.fr/uploads/source/media/LeMondeAnnulationtribune.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "presse",
+    "note": "Extrait : « transformer en dettes perpétuelles sans intérêt »",
+    "date_publication": "2021-02-05"
+  }
+]

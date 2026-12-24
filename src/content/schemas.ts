@@ -158,6 +158,172 @@ export const CoutEstime = z.object({
   note: z.string().optional(),
 }).refine((c) => c.min <= c.max, { message: 'min > max', path: ['min'] })
 
+/** Terme du lexique : définition simple et sourcée, affichée au clic sur le mot et sur la page Lexique. */
+export const Terme = z.object({
+  id,
+  terme: z.string().min(1),
+  /** Autres écritures reconnues dans les textes (pluriels, sigles…). Le terme lui-même est toujours reconnu. */
+  variantes: z.array(z.string().min(1)).default([]),
+  definition: z.string().min(1),
+  /** « Pourquoi ça compte » : le lien avec les questions, en une phrase. */
+  pourquoi: z.string().min(1),
+  theme_ids: z.array(id).min(1),
+  source_ids: z.array(id).min(1, 'une définition doit citer au moins une source'),
+  factice,
+})
+export type Terme = z.infer<typeof Terme>
+export const LexiqueFile = z.array(Terme)
+
+/**
+ * Le pochoir d'un sujet : les angles sous lesquels tout sujet doit être regardé, toujours dans cet ordre.
+ * Un angle sans carte donne un avertissement à la validation : c'est la liste de contrôle « vu dans tous les sens ».
+ */
+export const ANGLES = [
+  { id: 'fonctionnement', titre: 'Comment ça marche ?' },
+  { id: 'origine', titre: 'Comment en est-on arrivé là ?' },
+  { id: 'enjeu', titre: 'Pourquoi c’est grave, ou pas ?' },
+  { id: 'qui', titre: 'Qui y gagne, qui y perd ?' },
+  { id: 'solutions', titre: 'Que peut-on faire, et à quel prix ?' },
+  { id: 'decision', titre: 'Où en est la décision ?' },
+  { id: 'ailleurs', titre: 'Et ailleurs ?' },
+  { id: 'idees_recues', titre: '« J’ai entendu que… »' },
+  { id: 'desaccords', titre: 'Qui n’est pas d’accord ?' },
+] as const
+
+/** Carte « Creuser » : UNE question, une réponse courte et sourcée, puis d'autres cartes. Partagée entre les sujets. */
+export const Carte = z.object({
+  id,
+  angle: z.enum(ANGLES.map((a) => a.id)),
+  question: z.string().min(1),
+  en_bref: z.string().min(1),
+  points: z.array(z.string().min(1)).min(1).max(6, 'une carte se lit en une minute : 6 points au plus'),
+  /** Thèses opposées, quand la question divise : jamais une seule. */
+  camps: z.array(z.object({ titre: z.string().min(1), texte: z.string().min(1) })).min(2).optional(),
+  source_ids: z.array(id).min(1, 'une carte doit citer au moins une source'),
+  suite: z.array(id).default([]),
+  factice,
+})
+export type Carte = z.infer<typeof Carte>
+export const CartesFile = z.array(Carte)
+
+const pariCommun = { id, indicateur_id: id, enonce: z.string().min(1), /** Ce que la réponse veut dire. */ lecon: z.string().min(1), /** Cartes proposées une fois la réponse connue. */ cartes: z.array(id).default([]) }
+/** Un pari : le joueur devine, puis le schéma donne la réponse. */
+export const Pari = z.discriminatedUnion('type', [
+  /** Deviner une valeur avec un curseur. */
+  z.object({ type: z.literal('curseur'), ...pariCommun, periode: z.string().min(1), min: z.number(), max: z.number(), pas: z.number().positive() }),
+  /** Dessiner la fin d'une courbe : tout ce qui suit `cache_apres` est caché. */
+  z.object({
+    type: z.literal('courbe'), ...pariCommun, cache_apres: z.string().min(1), min: z.number(), max: z.number(),
+    /** Affiche l'opposé de la série (ex. un solde négatif montré comme un déficit positif). */
+    inverser: z.boolean().default(false),
+    libelle: z.string().min(1),
+    repere: z.object({ valeur: z.number(), libelle: z.string().min(1) }).optional(),
+  }),
+  /** Placer la France dans le classement européen de l'indicateur. */
+  z.object({ type: z.literal('classement'), ...pariCommun, periode: z.string().min(1) }),
+])
+export type Pari = z.infer<typeof Pari>
+
+/** Une mesure budgétaire réelle, chiffrée par une source, avec son revers ET son intérêt. */
+export const Mesure = z.object({
+  id,
+  titre: z.string().min(1),
+  /** Ce que la mesure change exactement : point de départ, point d'arrivée, périmètre. Pas de « réduire » sans chiffre. */
+  cadre: z.string().min(1),
+  type: z.enum(['depense', 'recette']),
+  /** Milliards d'euros par an (min = max si la source donne un seul montant). */
+  min: z.number().positive(),
+  max: z.number().positive(),
+  /** Quand et comment le montant est atteint (« par an, en 2032 », « brut, en 2027 »…). */
+  horizon: z.string().min(1),
+  public: z.string().min(1),
+  /** Les trois questions que tout chiffre fait naître. Absente, chacune donne un avertissement à la validation. */
+  personnes: z.string().min(1).optional(),
+  calcul: z.string().min(1).optional(),
+  non_compte: z.string().min(1).optional(),
+  revers: z.string().min(1),
+  interet: z.string().min(1),
+  /** Cartes qui répondent aux questions que cette mesure fait naître. */
+  cartes: z.array(id).default([]),
+  source_ids: z.array(id).min(1),
+}).refine((m) => m.min <= m.max, { message: 'min > max', path: ['min'] })
+
+/** Jeu « trouve de quoi ramener le déficit à l'objectif » avec des mesures réelles. */
+export const Simulateur = z.object({
+  type: z.literal('mesures'),
+  solde_id: id,
+  periode: z.string().min(1),
+  objectif: z.number(),
+  /** Montant du déficit de la même période, pour convertir les points de PIB en milliards. */
+  deficit_mds: z.number().positive(),
+  source_ids: z.array(id).min(1),
+  mesures: z.array(Mesure).min(4),
+  /** Ce que le calcul ignore (obligatoire : une addition ne doit pas passer pour une prévision). */
+  limites: z.string().min(1),
+})
+export type Simulateur = z.infer<typeof Simulateur>
+
+/** Parcours interactif d'une question (paris, repères, simulateur, débat). Absent : parcours classique. */
+/** Comparaison de chemins complets issus d'une même étude (scénarios), sur des critères communs. */
+export const Voies = z.object({
+  titre: z.string().min(1),
+  intro: z.string().min(1),
+  criteres: z.array(z.object({ libelle: z.string().min(1), unite: z.string().min(1),
+    /** Détail affiché sous le nom : année, champ, base de calcul. L'unité, elle, reste courte. */
+    precision: z.string().min(1).optional(), aujourdhui: z.number().optional() })).min(1),
+  options: z.array(z.object({
+    id, titre: z.string().min(1), cadre: z.string().min(1),
+    /** Une valeur par critère, dans le même ordre. Un critère qui a une valeur négative s'affiche avec son signe, sans barre. */
+    valeurs: z.array(z.number()).min(1),
+    revers: z.string().min(1), interet: z.string().min(1), cartes: z.array(id).default([]),
+  })).min(2),
+  limites: z.string().min(1),
+  source_ids: z.array(id).min(1),
+})
+export type Voies = z.infer<typeof Voies>
+
+/** Carte de France des lieux d'un sujet. Un lieu peut cumuler plusieurs statuts (réacteurs en service et projets). */
+export const Lieu = z.object({
+  id, nom: z.string().min(1),
+  lat: z.number().min(41).max(51.5), lon: z.number().min(-5.5).max(9.8),
+  /** Petit écart de dessin, quand deux lieux se chevauchent. */
+  decalage: z.object({ x: z.number(), y: z.number() }).optional(),
+  groupes: z.array(z.object({
+    statut: z.enum(['en_service', 'decide', 'etude']),
+    nombre: z.number().int().positive().optional(),
+    details: z.array(z.string().min(1)).min(1),
+  })).min(1),
+})
+export type Lieu = z.infer<typeof Lieu>
+export const Lieux = z.object({
+  titre: z.string().min(1), intro: z.string().min(1), limites: z.string().min(1),
+  /** Nombre montré en exemple dans la légende, par statut. */
+  legende: z.object({ en_service: z.number().optional(), decide: z.number().optional(), etude: z.number().optional() }).optional(),
+  lieux: z.array(Lieu).min(1), source_ids: z.array(id).min(1),
+})
+export type Lieux = z.infer<typeof Lieux>
+
+export const ParcoursInteractif = z.object({
+  /** L'enjeu en quelques phrases simples, sans dévoiler la réponse des paris. */
+  enjeu: z.string().min(1),
+  /** Le premier pari est obligatoire, les suivants sont facultatifs. */
+  paris: z.array(Pari).min(1),
+  reperes: z.array(z.object({ texte: z.string().min(1), source_ids: z.array(id).min(1), cartes: z.array(id).default([]) })).min(1),
+  simulateur: Simulateur.optional(),
+  voies: Voies.optional(),
+  lieux: Lieux.optional(),
+  /** Cartes « Creuser » du sujet, rangées par angle (voir ANGLES). */
+  cartes: z.array(id).default([]),
+  /** Arguments face à face : indices (à partir de 0) dans arguments_pour et arguments_contre. */
+  debat: z.array(z.object({
+    sujet: z.string().min(1),
+    pour: z.number().int().min(0), accroche_pour: z.string().min(1),
+    contre: z.number().int().min(0), accroche_contre: z.string().min(1),
+    cartes: z.array(id).default([]),
+  })).min(2),
+})
+export type ParcoursInteractif = z.infer<typeof ParcoursInteractif>
+
 export const Consensus = z.enum(['fort', 'partiel', 'divise', 'non_applicable'])
 
 export const Question = z.object({
@@ -180,6 +346,7 @@ export const Question = z.object({
   cout_estime: CoutEstime.nullable(),
   arbitrage_avec: z.array(id).default([]),
   positions: z.array(Position),
+  parcours: ParcoursInteractif.optional(),
   date_maj: dateISO,
   factice,
 })
@@ -196,6 +363,8 @@ export interface ContentBundle {
   sources: Source[]
   indicateurs: Indicateur[]
   questions: Question[]
+  lexique?: Terme[]
+  cartes?: Carte[]
 }
 
 /** Groupe d'une position : un vote réel est distinct d'une promesse (programme, déclaration, ou sans origine). */
@@ -214,6 +383,66 @@ export interface ValidationIssue {
   niveau: 'erreur' | 'avertissement'
   fichier: string
   message: string
+}
+
+/** Contrôles du parcours interactif : données présentes, réponse non dévoilée, débat complet. */
+function validerParcours(
+  q: Question,
+  p: ParcoursInteractif,
+  indicateurs: Map<string, Indicateur>,
+  err: (message: string) => void,
+  sourcer: (ids: string[], ctx: string) => void,
+) {
+  const ids = new Set<string>()
+  const valeurs: number[] = []
+  for (const pari of p.paris) {
+    const ctx = `pari « ${pari.id} »`
+    if (ids.has(pari.id)) err(`${ctx} : id en double`)
+    ids.add(pari.id)
+    const ind = indicateurs.get(pari.indicateur_id)
+    if (!ind) { err(`${ctx} : indicateur inconnu « ${pari.indicateur_id} »`); continue }
+    if (!q.indicateurs.includes(ind.id)) err(`${ctx} : l'indicateur doit figurer dans la liste des indicateurs`)
+    if (pari.type === 'courbe') {
+      const k = ind.serie.findIndex((x) => x.periode === pari.cache_apres)
+      if (k < 1 || k >= ind.serie.length - 1) err(`${ctx} : il faut au moins deux points visibles et un point caché`)
+      const signe = pari.inverser ? -1 : 1
+      if (ind.serie.some((x) => x.valeur * signe < pari.min || x.valeur * signe > pari.max)) err(`${ctx} : une valeur sort de l'échelle`)
+      continue
+    }
+    const point = ind.serie.find((x) => x.periode === pari.periode)
+    if (!point) { err(`${ctx} : période « ${pari.periode} » absente de la série`); continue }
+    if (pari.type === 'curseur') {
+      if (point.valeur < pari.min || point.valeur > pari.max) err(`${ctx} : la réponse sort de l'échelle du curseur`)
+      valeurs.push(point.valeur)
+    } else if ((ind.comparaisons_ue ?? []).filter((c) => c.periode === pari.periode && c.pays !== 'FR').length < 2)
+      err(`${ctx} : au moins deux comparaisons sont nécessaires à la période « ${pari.periode} »`)
+  }
+  if (p.paris[0].type !== 'curseur') err('le premier pari (obligatoire) doit être un curseur')
+  const visible = [q.intitule, p.enjeu, ...p.paris.map((x) => x.enonce)].join(' ').match(/\d+(?:,\d+)?/g)?.map(String) ?? []
+  for (const v of valeurs)
+    if (visible.includes(String(v).replace('.', ','))) err(`parcours : l'enjeu ou un énoncé dévoile la réponse d'un pari (${v})`)
+
+  p.reperes.forEach((r, k) => sourcer(r.source_ids, `repère #${k + 1}`))
+  if (p.simulateur) {
+    const s = p.simulateur
+    sourcer(s.source_ids, 'simulateur')
+    if (!indicateurs.get(s.solde_id)?.serie.some((x) => x.periode === s.periode)) err(`simulateur : « ${s.solde_id} » sans valeur pour « ${s.periode} »`)
+    for (const m of s.mesures) sourcer(m.source_ids, `mesure « ${m.id} »`)
+    if (new Set(s.mesures.map((m) => m.id)).size !== s.mesures.length) err('simulateur : mesure en double')
+    // Neutralité : autant de choix d'un côté que de l'autre.
+    if (s.mesures.filter((m) => m.type === 'depense').length * 2 !== s.mesures.length) err('simulateur : il faut autant de baisses de dépenses que de hausses de recettes')
+  }
+  if (p.lieux) sourcer(p.lieux.source_ids, 'lieux')
+  if (p.voies) {
+    sourcer(p.voies.source_ids, 'voies')
+    for (const o of p.voies.options)
+      if (o.valeurs.length !== p.voies.criteres.length) err(`voie « ${o.id} » : il faut une valeur par critère`)
+  }
+  // Chaque argument apparaît une fois et une seule : le face-à-face ne doit en faire disparaître aucun.
+  for (const [camp, n] of [['pour', q.arguments_pour.length], ['contre', q.arguments_contre.length]] as const) {
+    const vus = p.debat.map((d) => d[camp]).sort((a, b) => a - b)
+    if (vus.length !== n || vus.some((x, k) => x !== k)) err(`débat : chaque argument « ${camp} » doit apparaître une fois et une seule`)
+  }
 }
 
 /**
@@ -237,6 +466,8 @@ export function validateBundle(b: ContentBundle, opts: { strict?: boolean } = {}
   dup(b.sources, 'sources/*')
   dup(b.indicateurs, 'indicateurs/*')
   dup(b.questions, 'questions/*')
+  dup(b.lexique ?? [], 'lexique.json')
+  dup(b.cartes ?? [], 'cartes.json')
 
   const sources = new Set(b.sources.map((s) => s.id))
   const typeSource = new Map(b.sources.map((s) => [s.id, s.type]))
@@ -255,6 +486,35 @@ export function validateBundle(b: ContentBundle, opts: { strict?: boolean } = {}
     for (const s of ids) {
       used.add(s)
       if (!sources.has(s)) err(fichier, `${ctx} : source inconnue « ${s} »`)
+    }
+  }
+
+  const cartes = new Map((b.cartes ?? []).map((c) => [c.id, c]))
+  const citees = new Set<string>()
+  const checkCartes = (fichier: string, ids: string[], ctx: string) => {
+    for (const x of ids) {
+      citees.add(x)
+      if (!cartes.has(x)) err(fichier, `${ctx} : carte inconnue « ${x} »`)
+    }
+  }
+  for (const c of cartes.values()) {
+    const f = `cartes.json#${c.id}`
+    checkSources(f, c.source_ids, 'carte')
+    if (quePresse(c.source_ids)) err(f, 'une carte ne peut pas reposer sur la seule presse')
+    checkCartes(f, c.suite, 'suite')
+    if (c.suite.includes(c.id)) err(f, 'une carte ne peut pas mener à elle-même')
+  }
+
+  const ecritures = new Map<string, string>()
+  for (const t of b.lexique ?? []) {
+    const f = `lexique.json#${t.id}`
+    checkSources(f, t.source_ids, 'définition')
+    if (quePresse(t.source_ids)) err(f, 'une définition ne peut pas reposer sur la seule presse')
+    for (const th of t.theme_ids) if (!themes.has(th)) err(f, `thème inconnu « ${th} »`)
+    for (const e of new Set([t.terme, ...t.variantes].map((x) => x.toLowerCase()))) {
+      const autre = ecritures.get(e)
+      if (autre) err(f, `« ${e} » est déjà défini par « ${autre} »`)
+      ecritures.set(e, t.id)
     }
   }
 
@@ -309,6 +569,24 @@ export function validateBundle(b: ContentBundle, opts: { strict?: boolean } = {}
     if (q.cout_estime) {
       checkSources(f, q.cout_estime.source_ids, 'coût estimé')
       if (quePresse(q.cout_estime.source_ids)) err(f, 'coût estimé : un chiffre ne peut pas reposer sur la seule presse')
+    }
+    if (q.parcours) validerParcours(q, q.parcours, indicateurs, (m) => err(f, m), (ids, ctx) => {
+      checkSources(f, ids, ctx)
+      if (quePresse(ids)) err(f, `${ctx} : un chiffre ne peut pas reposer sur la seule presse`)
+    })
+    if (q.parcours) {
+      checkCartes(f, q.parcours.cartes, 'parcours')
+      for (const m of q.parcours.simulateur?.mesures ?? []) {
+        checkCartes(f, m.cartes, `mesure « ${m.id} »`)
+        for (const [cle, quoi] of [['personnes', 'combien de personnes'], ['calcul', 'd’où vient le chiffre'], ['non_compte', 'ce que le chiffre ne compte pas']] as const)
+          if (!m[cle]) warn(f, `mesure « ${m.id} » : ne dit pas ${quoi}`)
+      }
+      for (const p of q.parcours.paris) checkCartes(f, p.cartes, `pari « ${p.id} »`)
+      q.parcours.reperes.forEach((r, k) => checkCartes(f, r.cartes, `repère #${k + 1}`))
+      q.parcours.debat.forEach((d) => checkCartes(f, d.cartes, `débat « ${d.sujet} »`))
+      for (const o of q.parcours.voies?.options ?? []) checkCartes(f, o.cartes, `voie « ${o.id} »`)
+      const couverts = new Set(q.parcours.cartes.map((x) => cartes.get(x)?.angle))
+      for (const a of ANGLES) if (!couverts.has(a.id)) warn(f, `angle sans carte : ${a.titre}`)
     }
     for (const a of q.arbitrage_avec) {
       if (a === q.id) err(f, 'arbitrage_avec ne peut pas se référencer lui-même')
@@ -373,10 +651,11 @@ export function validateBundle(b: ContentBundle, opts: { strict?: boolean } = {}
     if (q.arguments_pour.length !== q.arguments_contre.length) warn(f, `nombre d'arguments déséquilibré (${q.arguments_pour.length} pour / ${q.arguments_contre.length} contre)`)
   }
 
+  for (const c of cartes.keys()) if (!citees.has(c)) warn('cartes.json', `carte que rien n'ouvre : ${c}`)
   for (const s of b.sources) if (!used.has(s.id)) warn('sources/*', `source non utilisée : ${s.id}`)
 
   if (opts.strict) {
-    const all: { id: string; factice?: true }[] = [...b.themes, ...b.candidats, ...b.sources, ...b.indicateurs, ...b.questions]
+    const all: { id: string; factice?: true }[] = [...b.themes, ...b.candidats, ...b.sources, ...b.indicateurs, ...b.questions, ...(b.lexique ?? []), ...(b.cartes ?? [])]
     for (const x of all) if (x.factice) err('*', `contenu FACTICE interdit en mode strict : ${x.id}`)
     for (const q of b.questions)
       for (const p of q.positions)

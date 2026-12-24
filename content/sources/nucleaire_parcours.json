@@ -1,0 +1,479 @@
+[
+  {
+    "id": "nuc_joue_aide",
+    "organisme": "Commission européenne (JOUE C/2026/2619)",
+    "titre": "Aide d’État, six réacteurs EPR2 : ouverture de la procédure formelle d’examen",
+    "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=OJ:C_202602619",
+    "date_consultation": "2026-12-24",
+    "type": "texte_juridique",
+    "note": "Extraits : « The total construction costs (26) of the Project, according to the latest estimate of November 2024, amount to EUR2020 72.8 billion » ; « These correspond to overnight costs. Overnight refers to a situation where it would be possible to buy and build these plants ready to produce their first kWh instantly, without any cost of financing. » ; « provisions for decommissioning expenditure after the operational phase: in accordance with French law, the costs of deconstruction and of the last core (i.e. the last nuclear fuel load) must be provisioned at the time of commissioning of each reactor. » ; « The costs of the Project in the operation and post-operation phases are estimated at EUR2020 [120-155] billion according to the latest estimate of November 2024. »"
+  },
+  {
+    "id": "nuc_arrete_cigeo",
+    "organisme": "Légifrance, texte reproduit par AIDA (Ineris)",
+    "titre": "Arrêté du 30 mars 2026 relatif aux coûts du projet Cigéo",
+    "url": "https://aida.ineris.fr/reglementation/arrete-300326-relatif-couts-afferents-a-mise-oeuvre-gestion-a-long-terme-dechets",
+    "date_consultation": "2026-12-24",
+    "type": "texte_juridique",
+    "note": "Extraits : « sur une période de 151 ans à partir de 2016, est évalué à 33,36 milliards d'euros aux conditions économiques de janvier 2025, hors coût de la fiscalité applicable au projet » ; « est évalué à 3,66 milliards d'euros aux conditions économiques de janvier 2025. » ; « est évalué à 33,36 milliards d'euros aux conditions économiques de janvier 2025, hors coût de la fiscalité » ; « évalué à 3,66 milliards d'euros aux conditions économiques de janvier 2025. »"
+  },
+  {
+    "id": "nuc_edf_conseil_2026",
+    "organisme": "EDF",
+    "titre": "EDF salue les orientations du sixième Conseil de politique nucléaire",
+    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/edf-salue-les-orientations-definies-dans-le-cadre-du-sixieme-conseil-de-politique-nucleaire",
+    "date_consultation": "2026-12-24",
+    "type": "declaration",
+    "note": "Extraits : « un confort de principe de la Commission européenne pour le financement de la phase 1 du programme EPR2, qui sera formalisé début 2027. » ; « L’objectif est de préparer une décision finale d’investissement en 2030 » ; « notamment sur les sites de Belleville, Golfech et Tricastin. »"
+  },
+  {
+    "id": "nuc_rte_etape_2026",
+    "organisme": "RTE",
+    "titre": "Actualisation des Futurs énergétiques 2050 — Point d’étape",
+    "url": "https://assets.rte-france.com/prod/public/2026-12/2026-12-02-dossier-fe-point-etape.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extraits : « Le second volet de l’étude sera présenté début 2027 » ; « Les risques de surcapacité et de sous-capacité ne sont pas symétriques » ; « élevés, de l’ordre de 100 TWh/an. » ; « cette trajectoire centrale atteint 50 GW en 2050 et près de 30 GW en 2060. »"
+  },
+  {
+    "id": "nuc_rte_cp_2026",
+    "organisme": "RTE",
+    "titre": "Communiqué : Actualisation des Futurs énergétiques 2050 — Point d’étape",
+    "url": "https://assets.rte-france.com/prod/public/2026-12/20261202_Communiqu%C3%A9%20de%20presse_Actualisation%20FE2026.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "declaration",
+    "note": "Extraits : « Ce travail se poursuivra au premier trimestre 2027 avec une nouvelle étape consacrée à l’analyse » ; « Ils sont revus à la hausse par rapport aux perspectives de 2021 pour atteindre 810 TWh » ; « La consommation d'électricité ne progresse pas aujourd'hui au rythme nécessaire » ; « Tous sont porteurs de défis importants »"
+  },
+  {
+    "id": "nuc_ademe_penly",
+    "organisme": "Ademe (contribution au débat public)",
+    "titre": "Étude des trajectoires du système électrique — débat Penly",
+    "url": "https://www.debatpublic.fr/sites/default/files/2023-01/PenlyEPR-20230117-ADEME.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extraits : « aboutissent à des coûts complets du système » ; « Les coûts de gestion des déchets après démantèlement ne sont pas pris en compte. »"
+  },
+  {
+    "id": "nuc_asnr_penly",
+    "organisme": "ASNR",
+    "titre": "Réacteurs EPR 2 de Penly : avis favorable à l’autorisation de création",
+    "url": "https://www.asnr.fr/actualites/reacteurs-epr-2-de-penly-lasnr-rendu-un-avis-favorable-lautorisation-de-creation",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extraits : « l’ASNR a rendu le 17 novembre 2026 un avis favorable à cette autorisation. » ; « l’enquête publique qui s’est déroulée du 22 janvier au 4 mars 2026. » ; « l’autorisation de mise en service, qui permet à l’exploitant de charger le combustible »"
+  },
+  {
+    "id": "nuc_cndp_debat",
+    "organisme": "CNDP",
+    "titre": "Nouveaux réacteurs nucléaires et projet Penly : le débat public en bref",
+    "url": "https://www.debatpublic.fr/sites/default/files/2023-04/PenlyEPR-debat-en-bref.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extraits : « près de 4 500 contributions ont été reçues » ; « interrompue pour perturbation »"
+  },
+  {
+    "id": "nuc_negawatt",
+    "organisme": "Association négaWatt",
+    "titre": "Scénario négaWatt 2027",
+    "url": "https://www.negawatt.org/IMG/pdf/2027-scenario_nw-repare_protege.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "etude",
+    "note": "Extraits : « très incertaine dans sa réalisation et ses délais, trop longs face à l’urgence climatique et aux besoins d’électrification. » ; « Se passer du nouveau nucléaire est l’option la plus » ; « sûre, compte tenu de ses délais incertains et de ses coûts élevés par rapport aux alternatives. » ; « 4 et 5 entre 2025 et 2050. »"
+  },
+  {
+    "id": "nuc_an_1028",
+    "organisme": "Assemblée nationale",
+    "titre": "Rapport n° 1028, commission d’enquête sur la souveraineté et l’indépendance énergétique",
+    "url": "https://www.assemblee-nationale.fr/dyn/16/rapports/ceindener/l16b1028_rapport-enquete.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extraits : « Le plan Messmer en 1974 fait le choix » ; « Suit une période de ralentissement des commandes depuis 1983 » ; « le suréquipement en énergie nucléaire peut être source d’un gaspillage coûteux » ; « les années 1990-2000 se »"
+  },
+  {
+    "id": "nuc_vp_relance",
+    "organisme": "Vie publique (DILA)",
+    "titre": "L’essentiel n° 9 : La relance du nucléaire",
+    "url": "https://www.vie-publique.fr/files/medias/L_essentiel_Numero_9_La_relance_du_nucleaire.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extraits : « a été raccordé au réseau électrique national le 21 décembre 2024. » ; « suppression de l'objectif de réduire la part du nucléaire à 50% »"
+  },
+  {
+    "id": "nuc_ccomptes_maintenance",
+    "organisme": "Cour des comptes",
+    "titre": "La maintenance du parc électronucléaire d’EDF en France",
+    "url": "https://www.ccomptes.fr/sites/default/files/2025-11/20251117-S2025-1528-Maintenance-parc-electronucleaire-EDF-en-France.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extraits : « estimé à 51 €2023 par MWh, apparaît » ; « programme de « Grand carénage » représenterait ainsi un total de 100,8 Md€2022 »"
+  },
+  {
+    "id": "nuc_asnr_60ans",
+    "organisme": "ASNR",
+    "titre": "Consultation : poursuite de fonctionnement des réacteurs d’EDF au-delà de 60 ans",
+    "url": "https://reglementation-controle.asnr.fr/reglementation/consultations-du-public/perspectives-de-poursuite-du-fonctionnement-des-reacteurs-d-edf-au-dela-de-60-ans",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extraits : « elle n’a pas identifié, en l’état des connaissances, d’obstacle à la poursuite de fonctionnement des réacteurs électronucléaires au-delà de leurs 60 ans pour lesquels EDF ne disposerait pas de levier d’action. »"
+  },
+  {
+    "id": "nuc_edf_metiers",
+    "organisme": "EDF",
+    "titre": "Dossier de presse, Semaine des métiers du nucléaire 2026",
+    "url": "https://www.edf.fr/sites/groupe/files/2026-02/Dossier%20Presse%2024%20f%C3%A9vrier%20Semaine%20des%20M%C3%A9tiers%20du%20Nucl%C3%A9aire%202026.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "declaration",
+    "note": "Extraits : « 100 000 nouveaux talents d’ici à 2035 dont 2/3 de techniciens du CAP au BAC+3. »"
+  },
+  {
+    "id": "nuc_edf_fonct",
+    "organisme": "EDF (partie prenante)",
+    "titre": "Le fonctionnement d’une centrale nucléaire",
+    "url": "https://www.edf.fr/groupe-edf/comprendre/production/nucleaire/fonctionnement-centrale-nucleaire",
+    "date_consultation": "2026-12-24",
+    "type": "declaration",
+    "note": "Extraits : « La chaleur dégagée fait monter à 320° la température de l'eau qui circule autour de celui -ci. » ; « La pression de cette vapeur fait tourner une turbine qui entraîne à son tour un alternateur. »"
+  },
+  {
+    "id": "nuc_cde_epr2",
+    "organisme": "Connaissance des Énergies",
+    "titre": "EPR2 : quelle technologie et quels projets en cours ?",
+    "url": "https://www.connaissancedesenergies.org/questions-et-reponses-energies/epr2-quelle-technologie-et-quels-projets-en-cours",
+    "date_consultation": "2026-12-24",
+    "type": "presse",
+    "note": "Extraits : « Le réacteur EPR2 ne présentera pas de différences techniques majeures avec l’EPR. Il sera doté d’une puissance brute similaire de 1 670 MW(1) et d’une durée de vie minimale de 60 ans. » ; « avec une simple paroi de béton doublée d’un liner métallique, contre une double paroi pour l’EPR » ; « permettra à l’EPR2 d'intégrer 3 trains de sûreté, contre 4 pour l’EPR »"
+  },
+  {
+    "id": "nuc_cre_smr",
+    "organisme": "Commission de régulation de l’énergie",
+    "titre": "Rapport de la Prospective de la CRE sur les SMR/AMR",
+    "url": "https://www.cre.fr/fileadmin/Documents/Rapports_et_etudes/2025/Rapport_SMR-AMR.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extraits : « seuls 3 réacteurs sont d’ores et déjà en fonctionnement » ; « d’ici 2030-2035, notamment en Chine, en Russie et aux États-Unis. »"
+  },
+  {
+    "id": "nuc_wna_tchernobyl",
+    "organisme": "World Nuclear Association (association de l’industrie)",
+    "titre": "Chernobyl Accident 1986",
+    "url": "https://world-nuclear.org/information-library/safety-and-security/safety-of-plants/chernobyl-accident",
+    "date_consultation": "2026-12-24",
+    "type": "etude",
+    "note": "Extraits : « in contrast to most Western designs. It was this effect which led to the uncontrolled power surge that led to the destruction of Chernobyl 4 » ; « Chernobyl of which 16,000 cases could be fatal. »"
+  },
+  {
+    "id": "nuc_wna_fukushima",
+    "organisme": "World Nuclear Association (association de l’industrie)",
+    "titre": "Fukushima Daiichi Accident",
+    "url": "https://world-nuclear.org/information-library/safety-and-security/safety-of-plants/fukushima-daiichi-accident",
+    "date_consultation": "2026-12-24",
+    "type": "etude",
+    "note": "Extraits : « The Fukushima Daiichi reactors were GE boiling water reactors (BWRs) of an early (1960s) design » ; « the reactor cores would still have been producing about 1.5% of their nominal thermal power, from fission product decay »"
+  },
+  {
+    "id": "nuc_asnr_ag",
+    "organisme": "ASNR, Direction de l’expertise en sûreté",
+    "titre": "Avis d’expertise n° 2026-00004 (accidents graves, EPR2)",
+    "url": "https://recherche-expertise.asnr.fr/sites/default/files/2026-01/ASNR-avis-expertise-2026-00004.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extraits : « doivent être « pratiquement éliminés6 » » ; « la conception du réacteur EPR2 comprend, comme pour l’EPR, un système de » ; « à ce stade de la conception du réacteur et sont globalement satisfaisants. » ; « ne permettent pas de justifier la suffisance des dispositions de résilience »"
+  },
+  {
+    "id": "nuc_oms_2005",
+    "organisme": "OMS (communiqué du Forum Tchernobyl)",
+    "titre": "Chernobyl: the true scale of the accident",
+    "url": "https://www.who.int/news/item/05-09-2005-chernobyl-the-true-scale-of-the-accident",
+    "date_consultation": "2026-12-24",
+    "type": "organisation_internationale",
+    "note": "Extraits : « A total of up to 4000 people could eventually die of radiation exposure from the Chernobyl nuclear power plant (NPP) accident nearly 20 years ago » ; « fewer than 50 deaths had been directly attributed to radiation from the disaster »"
+  },
+  {
+    "id": "nuc_oms_qr",
+    "organisme": "OMS",
+    "titre": "Radiation: The Chernobyl accident (questions-réponses)",
+    "url": "https://www.who.int/news-room/questions-and-answers/item/radiation-the-chernobyl-accident",
+    "date_consultation": "2026-12-24",
+    "type": "organisation_internationale",
+    "note": "Extraits : « Chernobyl of which 16,000 cases could be fatal. »"
+  },
+  {
+    "id": "nuc_unscear",
+    "organisme": "UNSCEAR / Service d’information des Nations unies",
+    "titre": "Communiqué sur le rapport UNSCEAR 2020 (Fukushima)",
+    "url": "https://unis.unvienna.org/unis/en/pressrels/2021/unisous419.html",
+    "date_consultation": "2026-12-24",
+    "type": "organisation_internationale",
+    "note": "Extraits : « no adverse health effects among Fukushima residents have been documented that could be directly attributed to radiation exposure from the accident »"
+  },
+  {
+    "id": "nuc_pmc_fukushima",
+    "organisme": "Article scientifique (PubMed Central)",
+    "titre": "Features of causes of indirect certified disaster-related death in areas affected by the Fukushima Daiichi nuclear power plant accident",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11580310/",
+    "date_consultation": "2026-12-24",
+    "type": "etude",
+    "note": "Extraits : « disaster-related deaths due to the indirect health effects of the Fukushima Daiichi Nuclear Power Plant (FDNPP) accident »"
+  },
+  {
+    "id": "nuc_owid",
+    "organisme": "Our World in Data",
+    "titre": "What are the safest and cleanest sources of energy?",
+    "url": "https://ourworldindata.org/safest-sources-of-energy",
+    "date_consultation": "2026-12-24",
+    "type": "etude",
+    "note": "Extraits : « Nuclear energy, for example, results in 99.9% fewer deaths than brown coal; 99.8% fewer than coal; 99.7% fewer than oil; and 97.6% fewer than gas. »"
+  },
+  {
+    "id": "nuc_opecst",
+    "organisme": "OPECST (Office parlementaire, Sénat n° 773)",
+    "titre": "Rapport d’évaluation de la demande d’autorisation de création de Cigéo",
+    "url": "https://www.senat.fr/rap/r25-773/r25-7731.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extraits : « Ces deux catégories de déchets ne » ; « représentent que 3 % du volume total, mais concentrent à elles seules 99 % de la » ; « ne se heurterait pas à des obstacles d’un genre nouveau. »"
+  },
+  {
+    "id": "nuc_asnr_expo",
+    "organisme": "ASNR",
+    "titre": "Exposition « La radioactivité » : panneau sur les déchets (données Andra 2020)",
+    "url": "https://expo-radioactivite.asnr.fr/app/uploads/2026/02/expo-v2025-10-3.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extraits : « Volume déjà produit\": environ 4\"190 m3* » ; « Volume déjà produit\": environ 42\"900 m3* »"
+  },
+  {
+    "id": "nuc_afp_cigeo",
+    "organisme": "AFP via Connaissance des Énergies",
+    "titre": "Nucléaire : Cigéo franchit l’enquête publique avec un avis favorable et deux réserves",
+    "url": "https://www.connaissancedesenergies.org/afp/dechets-nucleaires-avis-favorable-de-la-commission-denquete-pour-cigeo-260914",
+    "date_consultation": "2026-12-24",
+    "type": "presse",
+    "note": "Extraits : « à partir de 2050 si elle est autorisée, environ 83 000 m3 de déchets radioactifs issus des centrales nucléaires, dont la dangerosité doit persister sur plusieurs centaines de milliers d’années. » ; « a recueilli 3 166 contributions » ; « environ 500 mètres sous terre » ; « ont assorti l'avis favorable de deux réserves et de deux recommandations. »"
+  },
+  {
+    "id": "nuc_ae_cigeo",
+    "organisme": "Autorité environnementale (IGEDD)",
+    "titre": "Avis délibéré sur la demande d’autorisation de création de Cigéo",
+    "url": "https://www.igedd.developpement-durable.gouv.fr/IMG/pdf/4_-_demande_d_autorisation_de_creation_du_centre_de_stockage_de_dechets_radioactifs_cigeo_cle0153dd.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extraits : « préalable au décret d’autorisation de création prévu en 2028 » ; « que huit réacteurs EPR2 supplémentaires aux six EPR2 déjà » ; « installation ne paraît pas pouvoir être développée de manière illimitée. »"
+  },
+  {
+    "id": "nuc_giec_ar5",
+    "organisme": "GIEC",
+    "titre": "AR5, groupe III, annexe III, tableau A.III.2",
+    "url": "https://www.ipcc.ch/site/assets/uploads/2018/02/ipcc_wg3_ar5_annex-iii.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "organisation_internationale",
+    "note": "Extraits : « Nuclear 0 18 0 0 3.7 / 12 / 110 » ; « Wind onshore 0 15 0 0 7.0 / 11 / 56 » ; « Solar PV — utility 0 66 0 0 18 / 48 / 180 » ; « Gas — Combined Cycle 350 / 370 / 490 1.6 0 91 410 / 490 / 650 »"
+  },
+  {
+    "id": "nuc_ccomptes_climat",
+    "organisme": "Cour des comptes",
+    "titre": "L’adaptation au changement climatique du parc des réacteurs nucléaires",
+    "url": "https://www.vie-publique.fr/files/rapport/pdf/288726.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extraits : « évacuée dans » ; « l’atmosphère par évaporation et convection via les aéroréfrigérants. » ; « production restent très inférieures à 1 % de la production annuelle, hormis en 2003, année » ; « les indisponibilités seraient multipliées par trois ou quatre d’ici à 2050. »"
+  },
+  {
+    "id": "nuc_cde_uranium",
+    "organisme": "Connaissance des Énergies, citant le bilan énergétique du ministère",
+    "titre": "D’où vient l’uranium naturel importé en France ?",
+    "url": "https://www.connaissancedesenergies.org/questions-et-reponses-energies/dou-vient-luranium-naturel-importe-en-france",
+    "date_consultation": "2026-12-24",
+    "type": "presse",
+    "note": "Extraits : « Ces 4 pays comptaient pour 98% des importations françaises d'uranium naturel en valeur en 2023. » ; « le coût de l'uranium naturel constitue seulement de l'ordre de 5% du coût de production du kWh nucléaire. »"
+  },
+  {
+    "id": "nuc_cndp_uranium",
+    "organisme": "Débat public (CNDP), cellule de controverse",
+    "titre": "Synthèse : uranium et souveraineté énergétique",
+    "url": "https://debatpublic.fr/sites/default/files/2024-10/Synthese-Uranium-et-souverainete-energetique.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extraits : « aujourd’hui dépendante de la Russie en ce qui concerne la filière URE. » ; « est susceptible de réaliser l’étape d’enrichissement sur son sol » ; « stock stratégique de gaz naturel qui correspond à 90 jours de » ; « d’uranium appauvri de 330 000 tonnes correspond à environ »"
+  },
+  {
+    "id": "nuc_sdes_gaz",
+    "organisme": "SDES (ministère)",
+    "titre": "Chiffres clés de l’énergie 2026 : gaz naturel",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/edition-numerique/chiffres-cles-energie/13-gaz-naturel",
+    "date_consultation": "2026-12-24",
+    "type": "statistique_officielle",
+    "note": "Extraits : « provient principalement de Norvège (36 %), des États-Unis (31 %), de Russie (17 %) et d’Algérie (7 %). »"
+  },
+  {
+    "id": "nuc_aie_solaire",
+    "organisme": "Agence internationale de l’énergie",
+    "titre": "Solar PV Global Supply Chains, executive summary",
+    "url": "https://www.iea.org/reports/solar-pv-global-supply-chains/executive-summary",
+    "date_consultation": "2026-12-24",
+    "type": "organisation_internationale",
+    "note": "Extraits : « China’s share in all the manufacturing stages of solar panels (such as polysilicon, ingots, wafers, cells and modules) exceeds 80%. »"
+  },
+  {
+    "id": "nuc_cde_canicule",
+    "organisme": "Connaissance des Énergies, citant RTE",
+    "titre": "RTE détaille les impacts des vagues de chaleur de l’été",
+    "url": "https://www.connaissancedesenergies.org/electricite-rte-detaille-les-impacts-des-vagues-de-chaleur-exceptionnelles-cet-ete",
+    "date_consultation": "2026-12-24",
+    "type": "presse",
+    "note": "Extraits : « 10 TWh supplémentaires sans ces « indisponibilités climatiques » » ; « précédent record de 6 TWh de perte de production durant la canicule de l’été 2003. »"
+  },
+  {
+    "id": "nuc_cew",
+    "organisme": "Clean Energy Wire",
+    "titre": "Q&A – Germany’s nuclear exit: One year after",
+    "url": "https://www.cleanenergywire.org/factsheets/qa-germanys-nuclear-exit-one-year-after",
+    "date_consultation": "2026-12-24",
+    "type": "presse",
+    "note": "Extraits : « the use of coal power dropped to its lowest level in more than half a century in the same year Germany went nuclear-free » ; « Germany became a net electricity importer in 2023. » ; « as a result of renewables expansion, lower coal power use and reduced energy demand » ; « Leaving the nuclear reactors online could have made wholesale power prices 0.3 ct/kWh cheaper in 2024 »"
+  },
+  {
+    "id": "nuc_agora",
+    "organisme": "Agora Energiewende",
+    "titre": "Is Germany a net importer or net exporter of electricity?",
+    "url": "https://www.agora-energiewende.org/about-us/the-german-energiewende/is-germany-a-net-importer-or-net-exporter-of-electricity",
+    "date_consultation": "2026-12-24",
+    "type": "etude",
+    "note": "Extraits : « Second, phasing out the three remaining German nuclear reactors in one year led to a decrease in available capacity »"
+  },
+  {
+    "id": "nuc_ise_2024",
+    "organisme": "Fraunhofer ISE",
+    "titre": "Status quo of Germany’s nuclear exit (communiqué)",
+    "url": "https://www.ise.fraunhofer.de/content/dam/ise/en/documents/press-releases/2024/1124_ISE_en_PI_Status_quo_germanys_nuclear_exit.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "etude",
+    "note": "Extraits : « due to the favorable electricity generation prices of renewable power plants in the Alps »"
+  },
+  {
+    "id": "nuc_ise_2025",
+    "organisme": "Fraunhofer ISE",
+    "titre": "German public electricity generation in 2025",
+    "url": "https://www.ise.fraunhofer.de/en/press-media/press-releases/2026/german-public-electricity-generation-in-2025-wind-and-solar-power-take-the-lead.html",
+    "date_consultation": "2026-12-24",
+    "type": "etude",
+    "note": "Extraits : « carbon dioxide emissions from all sources of German electricity generation amounted to 160 million tons » ; « Emissions from coal-fired power generation rose by 4 percent » ; « around 10.9 percent higher than in 2024 »"
+  },
+  {
+    "id": "nuc_wnn_ol3",
+    "organisme": "World Nuclear News (média de l’industrie)",
+    "titre": "Finnish EPR enters regular electricity production",
+    "url": "https://world-nuclear-news.org/articles/finnish-epr-enters-regular-electricity-production",
+    "date_consultation": "2026-12-24",
+    "type": "presse",
+    "note": "Extraits : « regular electricity production has now started » ; « Construction began in 2005 but there have been various setbacks and delays. »"
+  },
+  {
+    "id": "nuc_nei_hinkley",
+    "organisme": "Nuclear Engineering International",
+    "titre": "Hinkley start-up slips to 2030",
+    "url": "https://www.neimagazine.com/news/hinkley-start-up-slips-to-2030/",
+    "date_consultation": "2026-12-24",
+    "type": "presse",
+    "note": "Extraits : « EDF now expects the cost to be £35bn in 2015 prices. The project was costed in 2016 at £18bn » ; « When the project was approved in 2016, it was due to come online in 2025. »"
+  },
+  {
+    "id": "nuc_gb_sizewell",
+    "organisme": "Gouvernement britannique",
+    "titre": "Sizewell C gets green light with final investment decision",
+    "url": "https://www.gov.uk/government/news/sizewell-c-gets-green-light-with-final-investment-decision",
+    "date_consultation": "2026-12-24",
+    "type": "declaration",
+    "note": "Extraits : « spreads the around £38 billion cost of constructing Sizewell C »"
+  },
+  {
+    "id": "nuc_wna_chine",
+    "organisme": "World Nuclear Association (association de l’industrie)",
+    "titre": "Nuclear Power in China",
+    "url": "https://world-nuclear.org/information-library/country-profiles/countries-a-f/china-nuclear-power",
+    "date_consultation": "2026-12-24",
+    "type": "etude",
+    "note": "Extraits : « The reactor was initially expected to begin operation at the end of 2015 » ; « entered commercial operation in September 2018 » ; « construction time would reduce from five years to four »"
+  },
+  {
+    "id": "nuc_wna_belgique",
+    "organisme": "World Nuclear Association (association de l’industrie)",
+    "titre": "Nuclear Power in Belgium",
+    "url": "https://world-nuclear.org/information-library/country-profiles/countries-a-f/belgium",
+    "date_consultation": "2026-12-24",
+    "type": "etude",
+    "note": "Extraits : « In May 2025 Belgium's parliament repealed the 2003 phase-out law. » ; « extend the operating licences of Doel 4 and Tihange 3 to 2045, and construct new reactors. »"
+  },
+  {
+    "id": "nuc_swissinfo",
+    "organisme": "Swissinfo",
+    "titre": "Switzerland to vote on nuclear power in February 2027",
+    "url": "https://www.swissinfo.ch/eng/swiss-politics/switzerland-to-vote-on-nuclear-power-foie-gras-and-naturalisation-in-february-2027/92289088",
+    "date_consultation": "2026-12-24",
+    "type": "presse",
+    "note": "Extraits : « Swiss citizens will vote on February 28, 2027, whether new nuclear power stations can be built in Switzerland »"
+  },
+  {
+    "id": "nuc_gifen",
+    "organisme": "GIFEN (syndicat de la filière, partie prenante)",
+    "titre": "Programme MATCH, synthèse",
+    "url": "https://www.ecologie.gouv.fr/sites/default/files/2023.04.21_Synthese_Match_20-04-23.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "declaration",
+    "note": "Extraits : « la filière nucléaire compte au total » ; « serait d’environ 100 000 recrutements équivalents temps plein. »"
+  },
+  {
+    "id": "nuc_edf_programme",
+    "organisme": "EDF (partie prenante)",
+    "titre": "Programme EPR2",
+    "url": "https://www.edf.fr/groupe-edf/produire-une-energie-respectueuse-du-climat/lenergie-nucleaire/nouveau-nucleaire/programme-epr2",
+    "date_consultation": "2026-12-24",
+    "type": "declaration",
+    "note": "Extraits : « emplois au pic de construction par paire d’EPR2 et 2 000 emplois en période d’exploitation. »"
+  },
+  {
+    "id": "nuc_dgcl_ifer",
+    "organisme": "Ministère / DGCL (collectivites-locales.gouv.fr)",
+    "titre": "IFER – Imposition forfaitaire des entreprises en réseau",
+    "url": "https://www.collectivites-locales.gouv.fr/node/1580",
+    "date_consultation": "2026-12-24",
+    "type": "statistique_officielle",
+    "note": "Extraits : « Tarif 2026 : 3 588 € par mégawatt »"
+  },
+  {
+    "id": "nuc_irsn_geocap",
+    "organisme": "IRSN et Inserm",
+    "titre": "Note sur la publication Geocap (leucémies autour des centrales)",
+    "url": "https://www.irsn.fr:443/FR/Actualites_presse/Actualites/Documents/IRSN-Note-Publication-Leucemies-120112.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extraits : « seulement 14 résidaient dans la zone des 5 km. » ; « il n’apparait plus d’excès dans aucune des zones de dose » ; « ne permettent pas aujourd’hui de remettre en cause le bilan global des connaissances »"
+  },
+  {
+    "id": "nuc_prix_braun",
+    "organisme": "Article scientifique (Journal of Urban Economics, version auteur)",
+    "titre": "Nuclear power plants and housing prices (Braun)",
+    "url": "https://research-repository.st-andrews.ac.uk/bitstream/10023/17028/1/Braun_2017_JUE_NuclearPowerPlant_AAM.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "etude",
+    "note": "Extraits : « before Fukushima by 4.9%. »"
+  },
+  {
+    "id": "nuc_prix_coulomb",
+    "organisme": "LSE Grantham Institute, document de travail 229",
+    "titre": "Coulomb et Zylberberg : perception du risque nucléaire et prix des logements",
+    "url": "https://www.lse.ac.uk/granthaminstitute/wp-content/uploads/2016/03/Working-Paper-229-Coulomb-and-Zylberberg.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "etude",
+    "note": "Extraits : « We find a persistent price malus of about 3.5% in response to the Fukushima »"
+  },
+  {
+    "id": "nuc_registre_2026",
+    "organisme": "RTE et gestionnaires de réseau (ODRÉ)",
+    "titre": "Registre national des installations de production et de stockage d'électricité (au 31/10/2026)",
+    "url": "https://odre.opendatasoft.com/explore/dataset/registre-national-installation-production-stockage-electricite-agrege/",
+    "date_consultation": "2026-12-24",
+    "type": "statistique_officielle",
+    "note": "Filière « Nucléaire » : 57 réacteurs au régime « En service », puissance maximale installée totale de 62,99 GW. Date retenue pour chaque réacteur : champ « datemiseenservice »."
+  }
+]

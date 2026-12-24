@@ -6,7 +6,8 @@
   "indicateurs": [
     "justice_recidive_sortants_1an",
     "justice_part_peines_6mois_1an",
-    "justice_ddse_sous_ecrou"
+    "justice_ddse_sous_ecrou",
+    "justice_execution_ferme_un_an"
   ],
   "question_estimation": {
     "indicateur_id": "justice_recidive_sortants_1an",
@@ -38,10 +39,11 @@
   ],
   "arguments_contre": [
     {
-      "texte": "Le système actuel a eu des effets pervers : selon le rapport du Sénat, le seuil a été « repoussé vers des peines plus longues » (peines de six mois à un an : 27 786 en 2019, 41 947 en 2024) et 18 000 condamnés à de la prison ferme n'étaient pas détenus au 1er avril 2025.",
+      "texte": "Le système actuel a eu des effets pervers : selon le rapport du Sénat, le seuil a été « repoussé vers des peines plus longues » (peines de six mois à un an : 27 786 en 2019, 41 947 en 2024) et 18 000 condamnés à de la prison ferme n'étaient pas détenus au 1er avril 2025 : ils exécutaient leur peine dehors, par exemple sous bracelet.",
       "nature": "fait",
       "source_ids": [
-        "jus_senat_rapport780_courtes_peines"
+        "jus_senat_rapport780_courtes_peines",
+        "pri_irj45"
       ]
     },
     {
@@ -532,5 +534,152 @@
       "statut": "verifie"
     }
   ],
-  "date_maj": "2026-12-22"
+  "date_maj": "2026-12-24",
+  "parcours": {
+    "enjeu": "Une personne condamnée ne va pas forcément en cellule : bracelet électronique, travail pour la collectivité, semi-liberté. Faut-il y recourir davantage à la place de la prison, au moins pour les peines courtes ?",
+    "paris": [
+      {
+        "type": "curseur",
+        "id": "recidive",
+        "indicateur_id": "justice_recidive_sortants_1an",
+        "periode": "2020",
+        "enonce": "Parmi les personnes sorties de prison en 2020, quelle part a été recondamnée pour des faits commis dans l'année (en %) ?",
+        "min": 0,
+        "max": 90,
+        "pas": 1,
+        "lecon": "Environ une sur trois. Le taux est plus bas après une sortie aménagée, mais les profils ne sont pas les mêmes.",
+        "cartes": [
+          "pri_comparaison",
+          "alt_recidive"
+        ]
+      },
+      {
+        "type": "curseur",
+        "id": "bracelet",
+        "indicateur_id": "justice_ddse_sous_ecrou",
+        "periode": "2026",
+        "enonce": "Au 1er novembre 2026, combien de personnes faisaient leur peine chez elles avec un bracelet électronique ?",
+        "min": 0,
+        "max": 60000,
+        "pas": 1000,
+        "lecon": "Près de 17 000 personnes. La France comptait à la même date plus de cinq fois plus de détenus.",
+        "cartes": [
+          "alt_bracelet",
+          "alt_suivi"
+        ]
+      },
+      {
+        "type": "curseur",
+        "id": "execution",
+        "indicateur_id": "justice_execution_ferme_un_an",
+        "periode": "2025",
+        "enonce": "En 2025, sur 100 peines de prison ferme, combien étaient mises à exécution dans l'année suivant le moment où elles pouvaient l'être ?",
+        "min": 0,
+        "max": 100,
+        "pas": 1,
+        "lecon": "La plupart, en comptant les peines faites sous bracelet ou autrement hors de prison.",
+        "cartes": [
+          "pri_jugement",
+          "alt_liste"
+        ]
+      }
+    ],
+    "reperes": [
+      {
+        "texte": "Depuis 2020, une peine ferme jusqu'à six mois doit en principe être aménagée.",
+        "source_ids": [
+          "jus_cdc_execution_sanctions_2026"
+        ],
+        "cartes": [
+          "alt_loi2019"
+        ]
+      },
+      {
+        "texte": "Un bracelet coûtait 2 788 euros en tout en 2022, autant qu'environ 21 jours de prison.",
+        "source_ids": [
+          "jus_cdc_execution_sanctions_2026"
+        ],
+        "cartes": [
+          "pri_cout",
+          "alt_bracelet"
+        ]
+      },
+      {
+        "texte": "Le contrôle et l'accompagnement des peines faites dehors sont jugés insuffisants par la Cour des comptes.",
+        "source_ids": [
+          "jus_cdc_execution_sanctions_2026",
+          "alt_cdc_tig_ddse"
+        ],
+        "cartes": [
+          "alt_suivi"
+        ]
+      },
+      {
+        "texte": "Les peines de six mois à un an sont passées de 27 % des durées fermes prononcées en 2017 à 42 % en 2024.",
+        "source_ids": [
+          "jus_cdc_execution_sanctions_2026"
+        ],
+        "cartes": [
+          "alt_allongement"
+        ]
+      }
+    ],
+    "debat": [
+      {
+        "sujet": "La récidive",
+        "pour": 0,
+        "accroche_pour": "Le bracelet utilisé pour aménager une peine fait mieux que la sortie sans accompagnement.",
+        "contre": 1,
+        "accroche_contre": "Une partie de l'écart vient du profil des bénéficiaires.",
+        "cartes": [
+          "alt_recidive",
+          "pri_comparaison",
+          "alt_tig"
+        ]
+      },
+      {
+        "sujet": "Le coût et les effets",
+        "pour": 1,
+        "accroche_pour": "Une peine dehors coûte bien moins cher.",
+        "contre": 0,
+        "accroche_contre": "Des peines ont pu s'allonger pour contourner la règle.",
+        "cartes": [
+          "pri_cout",
+          "alt_allongement",
+          "alt_loi2019"
+        ]
+      },
+      {
+        "sujet": "Le sens de la peine",
+        "pour": 2,
+        "accroche_pour": "La prison seule n'empêche pas de recommencer.",
+        "contre": 2,
+        "accroche_contre": "Une prison prononcée devrait se faire en prison.",
+        "cartes": [
+          "pri_jugement",
+          "alt_desaccords",
+          "alt_bracelet"
+        ]
+      }
+    ],
+    "cartes": [
+      "alt_liste",
+      "alt_bracelet",
+      "alt_tig",
+      "pri_jugement",
+      "alt_loi2019",
+      "alt_suivi",
+      "pri_surpeuplement",
+      "pri_victimes",
+      "pri_cout",
+      "alt_recidive",
+      "pri_regulation",
+      "pri_decision",
+      "pri_ailleurs",
+      "pri_angleterre",
+      "pri_comparaison",
+      "alt_allongement",
+      "alt_desaccords"
+    ]
+  }
 }

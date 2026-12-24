@@ -1,0 +1,137 @@
+[
+  {
+    "id": "pri_sp_prison",
+    "organisme": "Service-public.fr",
+    "titre": "Peine de prison ferme (fiche vérifiée le 11 septembre 2026)",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F14148",
+    "date_consultation": "2026-12-24",
+    "type": "texte_juridique",
+    "note": "Extrait : « Elle a prononcé une peine de prison ferme d’une durée allant de 1 à 6 mois »"
+  },
+  {
+    "id": "alt_cdc_tig_ddse",
+    "organisme": "Cour des comptes",
+    "titre": "Évaluation de deux peines alternatives à l'incarcération : travail d'intérêt général et détention à domicile sous surveillance électronique (mars 2025)",
+    "url": "https://www.vie-publique.fr/files/rapport/pdf/297567.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extrait : « la Cour a estimé le coût global d’un TIG à 1 862 € et celui d’une DDSE à 2 788 € en 2022 »"
+  },
+  {
+    "id": "alt_sp_tig",
+    "organisme": "Service-public.fr",
+    "titre": "Travail d'intérêt général (fiche vérifiée le 7 août 2026)",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1407",
+    "date_consultation": "2026-12-24",
+    "type": "texte_juridique",
+    "note": "Extrait : « vous travaillez bénévolement pour un organisme public ou une association, sous la surveillance d’une personne »"
+  },
+  {
+    "id": "pri_rsj12",
+    "organisme": "Ministère de la Justice (SSER)",
+    "titre": "Références statistiques Justice 2026, fiche 12.1 : la mise à exécution des peines d'emprisonnement ferme",
+    "url": "https://www.justice.gouv.fr/sites/default/files/2026-07/RSJ2026%2012_1.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "statistique_officielle",
+    "note": "Extrait : « le taux de mise à exécution des peines d’emprisonnement en tout ou partie ferme est de 58 % au moment du jugement et de 78 % à un an »"
+  },
+  {
+    "id": "pri_irj41",
+    "organisme": "Ministère de la Justice (SSER)",
+    "titre": "La part des peines aménagées ou converties stable en 2025 (Infos Rapides Justice n° 41)",
+    "url": "https://www.justice.gouv.fr/sites/default/files/2026-06/Infos_Rapides_Justice_n41.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "statistique_officielle",
+    "note": "Extrait : « Parmi les peines d’emprisonnement ferme mises à exécution en 2025, 41 % ont fait l’objet d’un aménagement ou d’une conversion avant toute incarcération »"
+  },
+  {
+    "id": "pri_irj45",
+    "organisme": "Ministère de la Justice (SSER)",
+    "titre": "Au 1er octobre 2026, + 7 % de personnes détenues sur un an (Infos Rapides Justice n° 45)",
+    "url": "https://www.justice.gouv.fr/sites/default/files/2026-10/Infos_Rapides_Justice_n45.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "statistique_officielle",
+    "note": "Extrait : « Parmi ces dernières, 65 000 sont condamnées et »"
+  },
+  {
+    "id": "pri_senat_victimes",
+    "organisme": "Sénat, commission des lois",
+    "titre": "Rapport n° 67 (2026-2027) sur la proposition de loi visant à garantir l'information et la protection des victimes lors de la libération de leur agresseur",
+    "url": "https://www.senat.fr/rap/l26-067/l26-0671.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extrait : « L’information de la victime n’est donc prévue qu’en cas de remise en liberté anticipée si elle est assortie d’une interdiction »"
+  },
+  {
+    "id": "pri_an_victimes",
+    "organisme": "Assemblée nationale",
+    "titre": "Dossier législatif : information et protection des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N52743",
+    "date_consultation": "2026-12-24",
+    "type": "vote_parlementaire",
+    "note": "Extrait : « lors de la libération de leur agresseur le 17 décembre 2026, T.A. n° 54 »"
+  },
+  {
+    "id": "pri_eurostat",
+    "organisme": "Eurostat",
+    "titre": "Capacité des prisons et personnes détenues (crim_pris_cap), Allemagne, France, Pays-Bas, Finlande, Suède, Norvège, 2024",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/crim_pris_cap?format=JSON&lang=EN&geo=DE&geo=SE&geo=FI&geo=NO&geo=FR&geo=NL&sinceTimePeriod=2024&unit=P_HTHAB&indic_cr=PRIS_ACT_CAP",
+    "date_consultation": "2026-12-24",
+    "type": "statistique_officielle",
+    "note": "Extrait : « \"value\":{\"0\":70.45,\"3\":56.87,\"1\":117.47,\"2\":66.59,\"5\":60.52,\"4\":106.48} »"
+  },
+  {
+    "id": "pri_senat_r002",
+    "organisme": "Sénat, commission des lois",
+    "titre": "Rapport d'information n° 2 (2025-2026) sur l'exécution des peines",
+    "url": "https://www.senat.fr/rap/r25-002/r25-0021.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extrait : « 11,3 mois en moyenne, contre 4,6 en Allemagne »"
+  },
+  {
+    "id": "pri_uk_sds40",
+    "organisme": "Gouvernement du Royaume-Uni (ministère de la Justice)",
+    "titre": "Standard Determinate Sentences 40% (SDS40) releases data, England and Wales, April to June 2026",
+    "url": "https://assets.publishing.service.gov.uk/media/6ae20600088f42d99bbe782f/Standard_Determinate_Sentences__SDS40__releases_data__England_and_Wales__April_to_June_2026.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "statistique_officielle",
+    "note": "Extrait : « to be released at the 40% point of their sentence »"
+  },
+  {
+    "id": "pri_uk_loi",
+    "organisme": "Parlement du Royaume-Uni (legislation.gov.uk)",
+    "titre": "Sentencing Act 2026, section 1",
+    "url": "https://www.legislation.gov.uk/ukpga/2026/2/section/1",
+    "date_consultation": "2026-12-24",
+    "type": "texte_juridique",
+    "note": "Extrait : « S. 1 in force at 22.3.2026 »"
+  },
+  {
+    "id": "pri_uk_factsheet",
+    "organisme": "Gouvernement du Royaume-Uni (ministère de la Justice)",
+    "titre": "Sentencing Bill: sentencing measures factsheet (septembre 2025)",
+    "url": "https://www.gov.uk/government/publications/sentencing-bill-2025/sentencing-bill-sentencing-measures-factsheet",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extrait : « demand for places will outstrip supply by 9,500 in early 2028 »"
+  },
+  {
+    "id": "pri_eurostat_nl",
+    "organisme": "Eurostat",
+    "titre": "Capacité des prisons et personnes détenues (crim_pris_cap), Pays-Bas, 2008-2024",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/crim_pris_cap?format=JSON&lang=EN&geo=NL&sinceTimePeriod=2008",
+    "date_consultation": "2026-12-24",
+    "type": "statistique_officielle",
+    "note": "Extrait : « \"35\":14364 »"
+  },
+  {
+    "id": "pri_senat_lc354",
+    "organisme": "Sénat, division de la législation comparée",
+    "titre": "Note de législation comparée n° 354 sur l'exécution des peines (Canada, Espagne, Italie, Pays-Bas), décembre 2025",
+    "url": "https://www.senat.fr/lc/lc354/lc354.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extrait : « À partir de l’automne 2023, une « pénurie structurelle de cellules disponibles » »"
+  }
+]

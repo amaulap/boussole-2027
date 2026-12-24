@@ -6,7 +6,8 @@
   "indicateurs": [
     "energie_part_nucleaire_production",
     "energie_cout_epr2_estimations",
-    "energie_cout_systeme_electrique_2060"
+    "energie_cout_systeme_electrique_2060",
+    "energie_co2_cycle_vie"
   ],
   "question_estimation": {
     "indicateur_id": "energie_part_nucleaire_production",
@@ -683,5 +684,731 @@
       "citation_courte": "Bâtir un plan européen de relance de la filière électronucléaire"
     }
   ],
-  "date_maj": "2026-12-22"
+  "date_maj": "2026-12-24",
+  "parcours": {
+    "enjeu": "Les réacteurs nucléaires français vieillissent : il faudra un jour les remplacer. Or la France veut aussi remplacer une partie du pétrole et du gaz par de l'électricité. Faut-il construire de nouveaux réacteurs, ou miser sur d'autres solutions ?",
+    "paris": [
+      {
+        "type": "curseur",
+        "id": "part",
+        "indicateur_id": "energie_part_nucleaire_production",
+        "periode": "2025",
+        "enonce": "En 2025, quelle part de l'électricité produite en France métropolitaine venait du nucléaire ?",
+        "min": 0,
+        "max": 100,
+        "pas": 1,
+        "lecon": "Environ deux tiers de l'électricité. Mais l'électricité n'est qu'une partie de l'énergie : voitures et chauffage utilisent encore beaucoup de pétrole et de gaz.",
+        "cartes": [
+          "nuc_histoire"
+        ]
+      },
+      {
+        "type": "curseur",
+        "id": "cout",
+        "indicateur_id": "energie_cout_epr2_estimations",
+        "periode": "Devis décembre 2025",
+        "enonce": "En 2022, construire six nouveaux réacteurs était estimé à 51,7 milliards d'euros. Et dans le devis de décembre 2025 ?",
+        "min": 30,
+        "max": 120,
+        "pas": 1,
+        "lecon": "Le devis a augmenté d'environ 40 % en moins de quatre ans, hors inflation. Et il ne compte pas les intérêts des emprunts.",
+        "cartes": [
+          "nuc_cout",
+          "nuc_qui_paie"
+        ]
+      },
+      {
+        "type": "curseur",
+        "id": "co2",
+        "indicateur_id": "energie_co2_cycle_vie",
+        "periode": "Nucléaire",
+        "enonce": "Une centrale à gaz émet environ 490 grammes de CO₂ par kilowattheure, de sa construction à sa fin de vie. Et une centrale nucléaire ?",
+        "min": 0,
+        "max": 500,
+        "pas": 1,
+        "lecon": "C'est très peu, au même niveau que l'éolien. Le débat sur le nucléaire porte donc surtout sur le coût, les délais, les risques et les déchets.",
+        "cartes": [
+          "nuc_climat"
+        ]
+      }
+    ],
+    "reperes": [
+      {
+        "texte": "En 2025, le nucléaire a fourni 68,1 % de l'électricité produite en France métropolitaine.",
+        "source_ids": [
+          "ene_rte_bilan_2025_complet"
+        ],
+        "cartes": [
+          "nuc_prolonger"
+        ]
+      },
+      {
+        "texte": "Le 10 décembre 2026, EDF a décidé d'investir dans six nouveaux réacteurs, sous réserve de l'accord de l'Europe. Le premier est prévu en 2038.",
+        "source_ids": [
+          "ene_edf_fid_epr2_2026"
+        ],
+        "cartes": [
+          "nuc_decision"
+        ]
+      },
+      {
+        "texte": "Leur construction est estimée à 72,8 milliards d'euros (euros de 2020), sans les intérêts.",
+        "source_ids": [
+          "nuc_joue_aide",
+          "ene_edf_fid_epr2_2026"
+        ],
+        "cartes": [
+          "nuc_cout"
+        ]
+      },
+      {
+        "texte": "RTE, qui gère le réseau électrique, prévoit une forte hausse de la consommation d'ici 2050 si la France sort du pétrole et du gaz.",
+        "source_ids": [
+          "nuc_rte_cp_2026"
+        ],
+        "cartes": [
+          "nuc_sans"
+        ]
+      }
+    ],
+    "voies": {
+      "titre": "À toi de choisir : quel chemin pour 2050 ?",
+      "intro": "RTE a dessiné cinq chemins pour avoir assez d'électricité en 2050 en émettant très peu de CO₂. Choisis-en un et compare avec aujourd'hui. Les barres montrent la puissance installée, pas l'électricité produite. Un gigawatt mesure une puissance : un réacteur EPR2 en fait environ 1,7.",
+      "criteres": [
+        {
+          "libelle": "Nouveaux réacteurs EPR2",
+          "unite": "réacteurs"
+        },
+        {
+          "libelle": "Puissance nucléaire totale",
+          "unite": "gigawatts",
+          "aujourdhui": 63
+        },
+        {
+          "libelle": "Solaire",
+          "unite": "gigawatts",
+          "aujourdhui": 30
+        },
+        {
+          "libelle": "Éolien sur terre",
+          "unite": "gigawatts",
+          "aujourdhui": 24
+        },
+        {
+          "libelle": "Éolien en mer",
+          "unite": "gigawatts",
+          "aujourdhui": 2
+        },
+        {
+          "libelle": "Centrales thermiques de secours",
+          "unite": "gigawatts",
+          "aujourdhui": 17
+        }
+      ],
+      "options": [
+        {
+          "id": "m0",
+          "titre": "Sortir du nucléaire en 2050",
+          "cadre": "Aucun nouveau réacteur, et tous les anciens sont fermés en 2050. Le solaire et l'éolien font presque tout.",
+          "valeurs": [
+            0,
+            0,
+            288,
+            120,
+            50,
+            43
+          ],
+          "revers": "il faut presque dix fois plus de solaire et cinq fois plus d'éolien sur terre qu'aujourd'hui, et beaucoup de secours.",
+          "interet": "plus aucun réacteur en service, et pas de nouveau chantier nucléaire à financer.",
+          "cartes": [
+            "nuc_alternatives",
+            "nuc_sans",
+            "nuc_dechets"
+          ]
+        },
+        {
+          "id": "m2",
+          "titre": "Garder les anciens réacteurs, sans en construire",
+          "cadre": "Les réacteurs actuels ferment peu à peu, entre 60 et 80 ans. Rien ne les remplace, sauf les renouvelables.",
+          "valeurs": [
+            0,
+            50,
+            143,
+            75,
+            31,
+            18
+          ],
+          "revers": "il compte sur des réacteurs très vieux, et la question de leur remplacement revient après 2050.",
+          "interet": "pas de nouveau chantier nucléaire, et du temps gagné grâce aux réacteurs déjà payés.",
+          "cartes": [
+            "nuc_prolonger",
+            "nuc_alternatives"
+          ]
+        },
+        {
+          "id": "n1",
+          "titre": "Construire six réacteurs",
+          "cadre": "Les réacteurs actuels ferment entre 60 et 80 ans. Six nouveaux sont en service en 2050, à côté des renouvelables.",
+          "valeurs": [
+            6,
+            60,
+            116,
+            61,
+            29,
+            14
+          ],
+          "revers": "il faut payer à la fois des réacteurs et beaucoup de renouvelables.",
+          "interet": "il répartit les paris entre plusieurs sources d'électricité.",
+          "cartes": [
+            "nuc_cout",
+            "nuc_qui_paie",
+            "nuc_delais"
+          ]
+        },
+        {
+          "id": "n3",
+          "titre": "Construire quatorze réacteurs",
+          "cadre": "Quatorze EPR2 en 2050 et quelques petits réacteurs. Le développement des renouvelables ralentit.",
+          "valeurs": [
+            14,
+            74,
+            94,
+            50,
+            23,
+            10
+          ],
+          "revers": "le premier étant prévu en 2038, il faut enchaîner les chantiers sans retard.",
+          "interet": "moins d'éoliennes, de panneaux et de centrales de secours à construire.",
+          "cartes": [
+            "nuc_savoir_faire",
+            "nuc_delais",
+            "nuc_petits"
+          ]
+        },
+        {
+          "id": "n4",
+          "titre": "Construire vingt-deux réacteurs",
+          "cadre": "Vingt-deux EPR2 en 2050 et quelques petits réacteurs. Les renouvelables n'augmentent presque plus après 2040.",
+          "valeurs": [
+            22,
+            88,
+            60,
+            35,
+            8,
+            3
+          ],
+          "revers": "vingt-deux réacteurs en une douzaine d'années : tout repose sur des chantiers rapides et à l'heure.",
+          "interet": "c'est le chemin qui demande le moins de renouvelables et de secours.",
+          "cartes": [
+            "nuc_savoir_faire",
+            "nuc_uranium",
+            "nuc_canicules"
+          ]
+        }
+      ],
+      "limites": "ce sont des études, pas des promesses. RTE prévient que chaque chemin pose de grands défis. Les coûts de ces cinq chemins ne sont pas encore publiés : ils sont attendus début 2027. Les valeurs sont arrondies, et les petits réacteurs sont comptés dans la puissance nucléaire.",
+      "source_ids": [
+        "nuc_rte_etape_2026",
+        "nuc_rte_cp_2026",
+        "ene_edf_fid_epr2_2026",
+        "nuc_cde_epr2"
+      ]
+    },
+    "debat": [
+      {
+        "sujet": "Le coût",
+        "pour": 0,
+        "accroche_pour": "À long terme, un mélange avec du nucléaire peut coûter moins cher.",
+        "contre": 1,
+        "accroche_contre": "Tout dépend du taux d'emprunt, et l'argent public est exposé.",
+        "cartes": [
+          "nuc_cout_chemins",
+          "nuc_qui_paie"
+        ]
+      },
+      {
+        "sujet": "Le calendrier",
+        "pour": 1,
+        "accroche_pour": "Le parc vieillit, il faut décider dès maintenant.",
+        "contre": 0,
+        "accroche_contre": "Les chantiers EPR ont pris du retard et coûté bien plus que prévu.",
+        "cartes": [
+          "nuc_delais",
+          "nuc_savoir_faire"
+        ]
+      },
+      {
+        "sujet": "Le choix de société",
+        "pour": 2,
+        "accroche_pour": "Produire chez nous une électricité disponible à toute heure.",
+        "contre": 2,
+        "accroche_contre": "Éviter des déchets de très longue durée et un risque d'accident.",
+        "cartes": [
+          "nuc_dechets",
+          "nuc_accident",
+          "nuc_uranium"
+        ]
+      }
+    ],
+    "cartes": [
+      "nuc_fonctionnement",
+      "nuc_petits",
+      "nuc_histoire",
+      "nuc_savoir_faire",
+      "nuc_cout",
+      "nuc_accident",
+      "nuc_morts",
+      "nuc_dechets",
+      "nuc_delais",
+      "nuc_uranium",
+      "nuc_canicules",
+      "nuc_sans",
+      "nuc_facture",
+      "nuc_qui_paie",
+      "nuc_gagnants",
+      "nuc_riverains",
+      "nuc_alternatives",
+      "nuc_cout_chemins",
+      "nuc_prolonger",
+      "nuc_decision",
+      "nuc_ailleurs",
+      "nuc_allemagne",
+      "nuc_climat",
+      "nuc_desaccords"
+    ],
+    "lieux": {
+      "titre": "Où sont les réacteurs, et où iraient les prochains ?",
+      "intro": "La France a 57 réacteurs en service, répartis dans 18 centrales. Ensemble, ils font 63 gigawatts, soit un peu plus d'un gigawatt chacun en moyenne. Touche une centrale pour voir l'âge de ses réacteurs et les projets.",
+      "legende": {
+        "en_service": 4,
+        "decide": 2
+      },
+      "lieux": [
+        {
+          "id": "blayais",
+          "nom": "Le Blayais",
+          "lat": 45.2569,
+          "lon": -0.6581,
+          "groupes": [
+            {
+              "statut": "en_service",
+              "nombre": 4,
+              "details": [
+                "Réacteur 1 : en service depuis 1981, 0,9 gigawatt. Il aura 60 ans vers 2041.",
+                "Réacteur 2 : en service depuis 1983, 0,9 gigawatt. Il aura 60 ans vers 2043.",
+                "Réacteur 3 : en service depuis 1983, 0,9 gigawatt. Il aura 60 ans vers 2043.",
+                "Réacteur 4 : en service depuis 1983, 0,9 gigawatt. Il aura 60 ans vers 2043."
+              ]
+            },
+            {
+              "statut": "etude",
+              "details": [
+                "Fait partie des quatre sites retenus pour huit EPR2 de plus. Décision d'investissement visée en 2030."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bugey",
+          "nom": "Bugey",
+          "lat": 45.8234,
+          "lon": 5.267,
+          "groupes": [
+            {
+              "statut": "en_service",
+              "nombre": 4,
+              "details": [
+                "Réacteur 2 : en service depuis 1979, 0,9 gigawatt. Il aura 60 ans vers 2039.",
+                "Réacteur 3 : en service depuis 1979, 0,9 gigawatt. Il aura 60 ans vers 2039.",
+                "Réacteur 4 : en service depuis 1979, 0,9 gigawatt. Il aura 60 ans vers 2039.",
+                "Réacteur 5 : en service depuis 1980, 0,9 gigawatt. Il aura 60 ans vers 2040."
+              ]
+            },
+            {
+              "statut": "decide",
+              "nombre": 2,
+              "details": [
+                "Deux EPR2, après ceux de Penly. EDF vise un nouveau réacteur tous les 12 à 18 mois à partir de 2038."
+              ]
+            }
+          ],
+          "decalage": {
+            "x": -7,
+            "y": -9
+          }
+        },
+        {
+          "id": "belleville",
+          "nom": "Belleville",
+          "lat": 47.4992,
+          "lon": 2.8387,
+          "groupes": [
+            {
+              "statut": "en_service",
+              "nombre": 2,
+              "details": [
+                "Réacteur 1 : en service depuis 1988, 1,3 gigawatt. Il aura 60 ans vers 2048.",
+                "Réacteur 2 : en service depuis 1989, 1,3 gigawatt. Il aura 60 ans vers 2049."
+              ]
+            },
+            {
+              "statut": "etude",
+              "details": [
+                "EDF étudie ce site pour une troisième série d'EPR2. Rien n'est décidé."
+              ]
+            }
+          ],
+          "decalage": {
+            "x": 3,
+            "y": 7
+          }
+        },
+        {
+          "id": "cattenom",
+          "nom": "Cattenom",
+          "lat": 49.4138,
+          "lon": 6.2345,
+          "groupes": [
+            {
+              "statut": "en_service",
+              "nombre": 4,
+              "details": [
+                "Réacteur 1 : en service depuis 1987, 1,3 gigawatt. Il aura 60 ans vers 2047.",
+                "Réacteur 2 : en service depuis 1988, 1,3 gigawatt. Il aura 60 ans vers 2048.",
+                "Réacteur 3 : en service depuis 1991, 1,3 gigawatt. Il aura 60 ans vers 2051.",
+                "Réacteur 4 : en service depuis 1992, 1,3 gigawatt. Il aura 60 ans vers 2052."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chinon",
+          "nom": "Chinon",
+          "lat": 47.22,
+          "lon": 0.189,
+          "groupes": [
+            {
+              "statut": "en_service",
+              "nombre": 4,
+              "details": [
+                "Réacteur 1 : en service depuis 1984, 0,9 gigawatt. Il aura 60 ans vers 2044.",
+                "Réacteur 2 : en service depuis 1984, 0,9 gigawatt. Il aura 60 ans vers 2044.",
+                "Réacteur 3 : en service depuis 1987, 0,9 gigawatt. Il aura 60 ans vers 2047.",
+                "Réacteur 4 : en service depuis 1988, 0,9 gigawatt. Il aura 60 ans vers 2048."
+              ]
+            },
+            {
+              "statut": "etude",
+              "details": [
+                "Fait partie des quatre sites retenus pour huit EPR2 de plus. Décision d'investissement visée en 2030."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chooz",
+          "nom": "Chooz",
+          "lat": 50.0924,
+          "lon": 4.7996,
+          "groupes": [
+            {
+              "statut": "en_service",
+              "nombre": 2,
+              "details": [
+                "Réacteur 1 : en service depuis 2000, 1,5 gigawatt. Il aura 60 ans vers 2060.",
+                "Réacteur 2 : en service depuis 2000, 1,5 gigawatt. Il aura 60 ans vers 2060."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "civaux",
+          "nom": "Civaux",
+          "lat": 46.4417,
+          "lon": 0.6722,
+          "groupes": [
+            {
+              "statut": "en_service",
+              "nombre": 2,
+              "details": [
+                "Réacteur 1 : en service depuis 2002, 1,5 gigawatt. Il aura 60 ans vers 2062.",
+                "Réacteur 2 : en service depuis 2002, 1,5 gigawatt. Il aura 60 ans vers 2062."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cruas",
+          "nom": "Cruas",
+          "lat": 44.6552,
+          "lon": 4.7554,
+          "groupes": [
+            {
+              "statut": "en_service",
+              "nombre": 4,
+              "details": [
+                "Réacteur 1 : en service depuis 1984, 0,9 gigawatt. Il aura 60 ans vers 2044.",
+                "Réacteur 2 : en service depuis 1985, 0,9 gigawatt. Il aura 60 ans vers 2045.",
+                "Réacteur 3 : en service depuis 1984, 0,9 gigawatt. Il aura 60 ans vers 2044.",
+                "Réacteur 4 : en service depuis 1985, 0,9 gigawatt. Il aura 60 ans vers 2045."
+              ]
+            }
+          ],
+          "decalage": {
+            "x": -10,
+            "y": -5
+          }
+        },
+        {
+          "id": "dampierre",
+          "nom": "Dampierre",
+          "lat": 47.7626,
+          "lon": 2.5429,
+          "groupes": [
+            {
+              "statut": "en_service",
+              "nombre": 4,
+              "details": [
+                "Réacteur 1 : en service depuis 1980, 0,9 gigawatt. Il aura 60 ans vers 2040.",
+                "Réacteur 2 : en service depuis 1981, 0,9 gigawatt. Il aura 60 ans vers 2041.",
+                "Réacteur 3 : en service depuis 1981, 0,9 gigawatt. Il aura 60 ans vers 2041.",
+                "Réacteur 4 : en service depuis 1981, 0,9 gigawatt. Il aura 60 ans vers 2041."
+              ]
+            }
+          ],
+          "decalage": {
+            "x": 6,
+            "y": -7
+          }
+        },
+        {
+          "id": "flamanville",
+          "nom": "Flamanville",
+          "lat": 49.5327,
+          "lon": -1.8658,
+          "groupes": [
+            {
+              "statut": "en_service",
+              "nombre": 3,
+              "details": [
+                "Réacteur 1 : en service depuis 1986, 1,3 gigawatt. Il aura 60 ans vers 2046.",
+                "Réacteur 2 : en service depuis 1987, 1,3 gigawatt. Il aura 60 ans vers 2047.",
+                "Réacteur 3 : en service depuis 2024, 1,6 gigawatt. Il aura 60 ans vers 2084."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "golfech",
+          "nom": "Golfech",
+          "lat": 44.1105,
+          "lon": 0.8572,
+          "groupes": [
+            {
+              "statut": "en_service",
+              "nombre": 2,
+              "details": [
+                "Réacteur 1 : en service depuis 1991, 1,3 gigawatt. Il aura 60 ans vers 2051.",
+                "Réacteur 2 : en service depuis 1994, 1,3 gigawatt. Il aura 60 ans vers 2054."
+              ]
+            },
+            {
+              "statut": "etude",
+              "details": [
+                "EDF étudie ce site pour une troisième série d'EPR2. Rien n'est décidé."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "gravelines",
+          "nom": "Gravelines",
+          "lat": 51.0029,
+          "lon": 2.1385,
+          "groupes": [
+            {
+              "statut": "en_service",
+              "nombre": 6,
+              "details": [
+                "Réacteur 1 : en service depuis 1980, 0,9 gigawatt. Il aura 60 ans vers 2040.",
+                "Réacteur 2 : en service depuis 1980, 0,9 gigawatt. Il aura 60 ans vers 2040.",
+                "Réacteur 3 : en service depuis 1980, 0,9 gigawatt. Il aura 60 ans vers 2040.",
+                "Réacteur 4 : en service depuis 1981, 0,9 gigawatt. Il aura 60 ans vers 2041.",
+                "Réacteur 5 : en service depuis 1985, 0,9 gigawatt. Il aura 60 ans vers 2045.",
+                "Réacteur 6 : en service depuis 1985, 0,9 gigawatt. Il aura 60 ans vers 2045."
+              ]
+            },
+            {
+              "statut": "decide",
+              "nombre": 2,
+              "details": [
+                "Deux EPR2, après ceux de Penly. EDF vise un nouveau réacteur tous les 12 à 18 mois à partir de 2038."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nogent",
+          "nom": "Nogent-sur-Seine",
+          "lat": 48.4978,
+          "lon": 3.4943,
+          "groupes": [
+            {
+              "statut": "en_service",
+              "nombre": 2,
+              "details": [
+                "Réacteur 1 : en service depuis 1988, 1,3 gigawatt. Il aura 60 ans vers 2048.",
+                "Réacteur 2 : en service depuis 1989, 1,3 gigawatt. Il aura 60 ans vers 2049."
+              ]
+            },
+            {
+              "statut": "etude",
+              "details": [
+                "Fait partie des quatre sites retenus pour huit EPR2 de plus. Décision d'investissement visée en 2030."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "paluel",
+          "nom": "Paluel",
+          "lat": 49.8426,
+          "lon": 0.6309,
+          "groupes": [
+            {
+              "statut": "en_service",
+              "nombre": 4,
+              "details": [
+                "Réacteur 1 : en service depuis 1985, 1,3 gigawatt. Il aura 60 ans vers 2045.",
+                "Réacteur 2 : en service depuis 1985, 1,3 gigawatt. Il aura 60 ans vers 2045.",
+                "Réacteur 3 : en service depuis 1986, 1,3 gigawatt. Il aura 60 ans vers 2046.",
+                "Réacteur 4 : en service depuis 1986, 1,3 gigawatt. Il aura 60 ans vers 2046."
+              ]
+            }
+          ],
+          "decalage": {
+            "x": -8,
+            "y": 2
+          }
+        },
+        {
+          "id": "penly",
+          "nom": "Penly",
+          "lat": 49.9612,
+          "lon": 1.2343,
+          "groupes": [
+            {
+              "statut": "en_service",
+              "nombre": 2,
+              "details": [
+                "Réacteur 1 : en service depuis 1990, 1,3 gigawatt. Il aura 60 ans vers 2050.",
+                "Réacteur 2 : en service depuis 1992, 1,3 gigawatt. Il aura 60 ans vers 2052."
+              ]
+            },
+            {
+              "statut": "decide",
+              "nombre": 2,
+              "details": [
+                "Deux EPR2. Premier béton attendu avant fin 2028, mise en service du premier visée en 2038."
+              ]
+            }
+          ],
+          "decalage": {
+            "x": 9,
+            "y": -9
+          }
+        },
+        {
+          "id": "saint_alban",
+          "nom": "Saint-Alban",
+          "lat": 45.3911,
+          "lon": 4.7774,
+          "groupes": [
+            {
+              "statut": "en_service",
+              "nombre": 2,
+              "details": [
+                "Réacteur 1 : en service depuis 1986, 1,3 gigawatt. Il aura 60 ans vers 2046.",
+                "Réacteur 2 : en service depuis 1987, 1,3 gigawatt. Il aura 60 ans vers 2047."
+              ]
+            }
+          ],
+          "decalage": {
+            "x": -9,
+            "y": 2
+          }
+        },
+        {
+          "id": "saint_laurent",
+          "nom": "Saint-Laurent-des-Eaux",
+          "lat": 47.7056,
+          "lon": 1.6332,
+          "groupes": [
+            {
+              "statut": "en_service",
+              "nombre": 2,
+              "details": [
+                "Réacteur 1 : en service depuis 1983, 0,9 gigawatt. Il aura 60 ans vers 2043.",
+                "Réacteur 2 : en service depuis 1983, 0,9 gigawatt. Il aura 60 ans vers 2043."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tricastin",
+          "nom": "Tricastin",
+          "lat": 44.3634,
+          "lon": 4.6887,
+          "groupes": [
+            {
+              "statut": "en_service",
+              "nombre": 4,
+              "details": [
+                "Réacteur 1 : en service depuis 1980, 0,9 gigawatt. Il aura 60 ans vers 2040.",
+                "Réacteur 2 : en service depuis 1980, 0,9 gigawatt. Il aura 60 ans vers 2040.",
+                "Réacteur 3 : en service depuis 1981, 0,9 gigawatt. Il aura 60 ans vers 2041.",
+                "Réacteur 4 : en service depuis 1981, 0,9 gigawatt. Il aura 60 ans vers 2041."
+              ]
+            },
+            {
+              "statut": "etude",
+              "details": [
+                "EDF étudie ce site pour une troisième série d'EPR2. Un premier petit réacteur y a aussi été annoncé, avec une construction début 2030."
+              ]
+            }
+          ],
+          "decalage": {
+            "x": 3,
+            "y": 7
+          }
+        },
+        {
+          "id": "creys_mepieu",
+          "nom": "Creys-Mépieu",
+          "lat": 45.7444,
+          "lon": 5.4695,
+          "groupes": [
+            {
+              "statut": "etude",
+              "details": [
+                "Fait partie des quatre sites retenus pour huit EPR2 de plus. Décision d'investissement visée en 2030."
+              ]
+            }
+          ],
+          "decalage": {
+            "x": 9,
+            "y": 8
+          }
+        }
+      ],
+      "limites": "60 ans n'est pas une date de fermeture. L'autorité de sûreté réexamine chaque réacteur tous les dix ans, et RTE étudie des fermetures entre 60 et 80 ans. « Décidé » veut dire qu'EDF a décidé d'investir : l'accord officiel de l'Europe manque encore. Aucun nouveau réacteur n'est encore en construction à proprement parler, le premier béton est attendu avant fin 2028. Les points sont placés sur la commune, et parfois un peu écartés pour rester lisibles.",
+      "source_ids": [
+        "nuc_registre_2026",
+        "ene_edf_fid_epr2_2026",
+        "nuc_edf_conseil_2026",
+        "nuc_joue_aide",
+        "nuc_rte_etape_2026"
+      ]
+    }
+  }
 }

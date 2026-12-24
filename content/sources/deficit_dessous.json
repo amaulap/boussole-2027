@@ -1,0 +1,110 @@
+[
+  {
+    "id": "des_drees_retraites_2026",
+    "organisme": "DREES",
+    "titre": "Les retraités et les retraites, édition 2026",
+    "url": "https://www.vie-publique.fr/files/rapport/pdf/305111.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "statistique_officielle",
+    "note": "Extraits : « Fin 2024, 17,3 millions de personnes vivant en France ou à l’étranger perçoivent une pension »"
+  },
+  {
+    "id": "des_insee_ip2094",
+    "organisme": "Insee",
+    "titre": "Insee Première n° 2094, L'emploi dans la fonction publique en 2024",
+    "url": "https://insee.fr/fr/statistiques/fichier/8732435/IP2094.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "statistique_officielle",
+    "note": "Extraits : « Fin 2024, 5,9 millions d’agents travaillent dans la fonction publique » ; « Fonction publique de l'État (FPE) »"
+  },
+  {
+    "id": "des_dgafp_retraites_2026",
+    "organisme": "DGAFP",
+    "titre": "Rapport annuel 2026, les départs à la retraite dans la fonction publique en 2025",
+    "url": "https://www.fonction-publique.gouv.fr/files/files/publications/vue-rapport-annuel/2026/ra_2026_retraite.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "statistique_officielle",
+    "note": "Extraits : « En 2025, 144 000 nouvelles pensions de droit direct » ; « La fonction publique hospitalière (FPH) enregistre quant à elle 22 800 nouvelles pensions de fonctionnaires. »"
+  },
+  {
+    "id": "des_unedic_t1_2026",
+    "organisme": "Unédic",
+    "titre": "Le montant d'indemnisation chômage au 1er trimestre 2026",
+    "url": "https://www.unedic.org/publications/le-montant-dindemnisation-chomage-au-1er-trimestre-2026",
+    "date_consultation": "2026-12-24",
+    "type": "statistique_officielle",
+    "note": "Extraits : « Au 1er trimestre 2026, 2,6 millions de personnes sont indemnisées (sur 3,8 millions de personnes prises en charge par l’Assurance chômage). » ; « Au 1er trimestre 2026, l’allocation nette versée est en moyenne de 1 055 € par mois. »"
+  },
+  {
+    "id": "des_dgcl_bis206",
+    "organisme": "DGCL",
+    "titre": "BIS n° 206, les structures territoriales au 1er janvier 2026",
+    "url": "https://www.collectivites-locales.gouv.fr/actualites/bis-206-les-structures-territoriales-au-1er-janvier",
+    "date_consultation": "2026-12-24",
+    "type": "statistique_officielle",
+    "note": "Extraits : « le nombre de communes reste stable à 34 875 »"
+  },
+  {
+    "id": "des_cae_focus_147",
+    "organisme": "Conseil d'analyse économique",
+    "titre": "Focus n° 147, Maîtriser les finances publiques",
+    "url": "https://cae-eco.fr/static/pdf/Focus_147_Synthese_Fipu_261008.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "etude",
+    "note": "Extraits : « Non-remplacement d’un départ à la retraite sur deux, soit 29 000 recrutements évités par an pendant quatre ans. » ; « Hors pertes de recettes d’impôt sur le revenu et économies futures sur les pensions. » ; « Le rendement net corrige le rendement brut de la TVA acquittée par les administrations publiques. »"
+  },
+  {
+    "id": "des_ccomptes_neb_2025",
+    "organisme": "Cour des comptes",
+    "titre": "Note d'exécution budgétaire 2025, les dépenses fiscales",
+    "url": "https://www.ccomptes.fr/sites/default/files/2026-04/NEB-2026-Depenses-fiscales.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extraits : « l’abattement de 10 % sur les pensions concerne 15,1 millions de foyers »"
+  },
+  {
+    "id": "des_ccomptes_allegements_2025",
+    "organisme": "Cour des comptes",
+    "titre": "Maîtriser la dynamique des allègements généraux de cotisations sociales",
+    "url": "https://www.ccomptes.fr/sites/default/files/2025-05/20250526-RALFSS-2025-Maitriser-dynamique-allegements-generaux-de-cotisations-sociales.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extraits : « elle s’applique à 12,8 millions de salariés » ; « ce dispositif concerne 20,8 millions de salariés »"
+  },
+  {
+    "id": "des_ofce_pb17",
+    "organisme": "OFCE",
+    "titre": "Policy brief n° 17, sur la dépense publique",
+    "url": "https://www.ofce.fr/pdf/pbrief/2017/pbrief17.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "etude",
+    "note": "Extraits : « diminue le PIB de 0,9 % au bout de 2-3 ans (et détruit 240 000 » ; « Ainsi une baisse de l’emploi public correspondant à 1 point de PIB de masse salariale entraînerait une baisse du PIB de 2 % la première année »"
+  },
+  {
+    "id": "des_opee_35",
+    "organisme": "OPEE (université de Strasbourg), G. Koenig",
+    "titre": "Emploi public et chômage (Bulletin n° 35)",
+    "url": "https://opee.unistra.fr/IMG/pdf/bulletinopee_35_final_gilbert-koenig.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "etude",
+    "note": "Extraits : « la création de 10 emplois publics » ; « faible substitution entre les »"
+  },
+  {
+    "id": "des_bilan_rgpp_2012",
+    "organisme": "IGA, IGF, IGAS",
+    "titre": "Bilan de la RGPP et conditions de réussite d'une nouvelle politique de réforme de l'État",
+    "url": "https://www.fonction-publique.gouv.fr/files/files/ArchivePortailFP/www.fonction-publique.gouv.fr/files/files/publications/hors_collections/20120925-rapport-bilan-RGPP_sans-annexes.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extraits : « Le rapport du CMPP 6 indique que 150 000 emplois ont été supprimés entre 2008 et 2012 » ; « les suppressions d’emplois réalisées dans les services de l’Etat sur 2009-2012 correspondent à 5,4 % des effectifs dont 3 % rattachables aux mesures RGPP. » ; « le montant des économies réalisées à cette échéance devrait finalement être de 11,9 Mds€ »"
+  },
+  {
+    "id": "des_an_audition_2010",
+    "organisme": "Assemblée nationale (audition de la Cour des comptes)",
+    "titre": "Commission des finances, compte rendu sur la masse salariale de l'État",
+    "url": "https://www.assemblee-nationale.fr/13/pdf/cr-cfiab/10-11/c1011002.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extraits : « estimée à 430 millions d’euros en LFI, elle a plutôt atteint 700 millions d’euros en exécution. » ; « Ceci réduit donc l’objectif de maîtrise de la dépense de 500 millions d’euros à 300 millions d’euros par an. »"
+  }
+]

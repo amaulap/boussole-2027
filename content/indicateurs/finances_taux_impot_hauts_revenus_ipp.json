@@ -1,0 +1,20 @@
+{
+  "id": "finances_taux_impot_hauts_revenus_ipp",
+  "titre": "Taux d'impôt global des foyers les plus riches, rapporté à leur revenu économique",
+  "unite": "%",
+  "serie": [
+    {
+      "periode": "0,1 % les plus riches",
+      "valeur": 46
+    },
+    {
+      "periode": "0,0002 % les plus riches",
+      "valeur": 26
+    }
+  ],
+  "source_ids": [
+    "fin_senat_rapport_689_impot_plancher"
+  ],
+  "nature": "fait",
+  "note_methodo": "Étude de l'Institut des politiques publiques (note n° 92, juin 2023), données 2016, citée par le rapport du Sénat n° 689. Tous impôts directs compris, impôt sur les sociétés inclus. Le revenu économique ajoute au revenu déclaré les bénéfices non distribués des sociétés contrôlées. Ce choix de méthode est contesté."
+}

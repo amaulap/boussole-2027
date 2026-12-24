@@ -1,0 +1,109 @@
+[
+  {
+    "id": "dep_cofog",
+    "organisme": "Eurostat",
+    "titre": "Dépenses des administrations publiques par fonction (gov_10a_exp), 2024",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10a_exp/default/table",
+    "date_consultation": "2026-12-24",
+    "type": "organisation_internationale",
+    "note": "Extrait : « cofog99=GF1002 ; 23.4 (France, 2024, en % de la dépense totale) »",
+    "date_publication": "2026-10-21"
+  },
+  {
+    "id": "dep_te2025",
+    "organisme": "Eurostat",
+    "titre": "Dépenses publiques totales en % du PIB (gov_10a_main), 2025",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10a_main/default/table",
+    "date_consultation": "2026-12-24",
+    "type": "organisation_internationale",
+    "note": "Extrait : « geo=FR ; 57.3 · geo=EU27_2020 ; 49.4 »",
+    "date_publication": "2026-10-21"
+  },
+  {
+    "id": "dep_sante_reste",
+    "organisme": "Eurostat",
+    "titre": "Dépenses de santé selon le financeur (hlth_sha11_hf), 2023",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_sha11_hf/default/table",
+    "date_consultation": "2026-12-24",
+    "type": "organisation_internationale",
+    "note": "Extrait : « icha11_hf=HF3;geo=FR ; 10.21 »",
+    "date_publication": "2026-11-04"
+  },
+  {
+    "id": "dep_age",
+    "organisme": "Eurostat",
+    "titre": "Structure de la population (demo_pjanind), 2025",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjanind/default/table",
+    "date_consultation": "2026-12-24",
+    "type": "organisation_internationale",
+    "note": "Extrait : « geo=FR ; 21.9 »",
+    "date_publication": "2026-12-10"
+  },
+  {
+    "id": "dep_socx",
+    "organisme": "OCDE",
+    "titre": "Base des dépenses sociales (SOCX) : dépense sociale nette totale, 2021",
+    "url": "https://www.oecd.org/en/data/datasets/social-expenditure-database-socx.html",
+    "date_consultation": "2026-12-24",
+    "type": "organisation_internationale",
+    "note": "Extrait : « France ; Net total ; 2021 ; 31.95 »"
+  },
+  {
+    "id": "dep_fipeco",
+    "organisme": "FIPECO (site d’analyse des finances publiques)",
+    "titre": "Le rapport des dépenses publiques au PIB : pertinence et comparabilité",
+    "url": "https://fipeco.fr/pdf/D%C3%A9pensesPIB2025.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "etude",
+    "note": "Extrait : « Le rapport des dépenses publiques au PIB ne mesure pas la part des APU dans la valeur ajoutée de l’économie car ce n’est pas son objet. »",
+    "date_publication": "2025-01-15"
+  },
+  {
+    "id": "dep_plfss",
+    "organisme": "Assemblée nationale",
+    "titre": "Loi de financement de la sécurité sociale pour 2027, texte adopté n° 412 (provisoire)",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0412_texte-adopte-provisoire.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "texte_juridique",
+    "note": "Extrait : « Revalorisations des pensions de retraite, en moyenne annuelle : 1,8 % en 2027 »",
+    "date_publication": "2026-12-18"
+  },
+  {
+    "id": "dep_dossier",
+    "organisme": "Assemblée nationale",
+    "titre": "Projet de loi de finances pour 2027 : dossier législatif",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLF_2027",
+    "date_consultation": "2026-12-24",
+    "type": "texte_juridique",
+    "note": "Extrait : « La motion de censure a été rejetée lors du vote intervenu le vendredi 18 décembre 2026. »"
+  },
+  {
+    "id": "dep_pisa",
+    "organisme": "EduQA (organisme public portugais d’évaluation)",
+    "titre": "PISA 2025 : principaux résultats du Portugal (en portugais)",
+    "url": "https://eduqa.pt/wp-content/uploads/2026/09/Destaques-PISA2025.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "statistique_officielle",
+    "note": "Extrait : « Portugal obteve menos 3 pontos do que a média da OCDE e desceu 12 pontos significativos face a 2022. »",
+    "date_publication": "2026-09-08"
+  },
+  {
+    "id": "dep_ifrap",
+    "organisme": "Fondation IFRAP (fondation privée favorable à la baisse des dépenses)",
+    "titre": "Comment redresser nos comptes publics ? (décembre 2026)",
+    "url": "https://www.ifrap.org/la-revue/comment-redresser-nos-comptes-publics",
+    "date_consultation": "2026-12-24",
+    "type": "etude",
+    "note": "Extrait : « La Fondation IFRAP propose une autre voie : rétablir les comptes par la dépense et non par l’impôt. »"
+  },
+  {
+    "id": "dep_cgt",
+    "organisme": "CGT (syndicat de salariés)",
+    "titre": "Communiqué du 7 juillet 2026 sur les comptes publics",
+    "url": "https://www.snjcgt.fr/wp-content/uploads/sites/11/2026/07/CGT-Comptes-publics-7-juillet-26.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "declaration",
+    "note": "Extrait : « la CGT revendique une autre répartition des richesses »",
+    "date_publication": "2026-07-07"
+  }
+]

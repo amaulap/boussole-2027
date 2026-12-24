@@ -1,0 +1,163 @@
+[
+  {
+    "id": "eol_am_icpe",
+    "organisme": "Ministère chargé de l'écologie (texte consolidé sur AIDA, Ineris)",
+    "titre": "Arrêté du 26 août 2011 relatif aux éoliennes terrestres soumises à autorisation (bruit, démantèlement, garanties financières)",
+    "url": "https://aida.ineris.fr/reglementation/arrete-260811-relatif-installations-production-delectricite-utilisant-lenergie",
+    "date_consultation": "2026-12-24",
+    "type": "texte_juridique",
+    "note": "Extrait : « l'excavation de la totalité des fondations jusqu'à la base de leur semelle »"
+  },
+  {
+    "id": "eol_an_distance",
+    "organisme": "Assemblée nationale",
+    "titre": "Question écrite n° 2778, distance entre les éoliennes et les habitations, et réponse du Gouvernement",
+    "url": "https://questions.assemblee-nationale.fr/q17/17-2778QE.htm",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extrait : « soumise à une distance d'éloignement minimale de 500 mètres des habitations »"
+  },
+  {
+    "id": "eol_an_anses",
+    "organisme": "Assemblée nationale",
+    "titre": "Question écrite n° 6067 (15e législature) et réponse du Gouvernement citant l'Anses et l'Académie de médecine",
+    "url": "https://www.assemblee-nationale.fr/dyn/15/questions/QANR5L15QE6067.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extrait : « ne justifient ni de modifier les valeurs limites existantes, ni d'étendre le spectre sonore actuellement considéré »",
+    "date_publication": "2018-12-25"
+  },
+  {
+    "id": "eol_an_immo",
+    "organisme": "Assemblée nationale",
+    "titre": "Question écrite n° 5137 sur l'immobilier et réponse du Gouvernement résumant l'étude de l'Ademe",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE5137.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extrait : « une dévaluation moyenne de l'ordre de -1,5% sur leur prix »",
+    "date_publication": "2026-01-20"
+  },
+  {
+    "id": "eol_ofb",
+    "organisme": "Office français de la biodiversité (OFB)",
+    "titre": "Écoconcevoir les projets de parcs éoliens terrestres",
+    "url": "https://ofb.gouv.fr/ecoconcevoir-les-projets-de-parcs-eoliens-terrestres",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extrait : « mortalités directes par collision ou barotraumatisme »"
+  },
+  {
+    "id": "eol_sfepm",
+    "organisme": "SFEPM (association d'étude et de protection des mammifères)",
+    "titre": "Synthèse des cas de mortalité des chauves-souris par les parcs éoliens en France, version d'avril 2026",
+    "url": "https://www.sfepm.org/sites/default/files/inline-files/GTeolien_synthese_mortalite_France_maj_avril2026.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "etude",
+    "note": "Extrait : « Les chiffres observés sur le terrain sont souvent bien inférieurs à la mortalité réelle »",
+    "date_publication": "2026-04-01"
+  },
+  {
+    "id": "eol_ccomptes",
+    "organisme": "Cour des comptes",
+    "titre": "Le soutien aux énergies renouvelables à travers les charges de service public de l'énergie (mars 2026)",
+    "url": "https://www.vie-publique.fr/files/rapport/pdf/302488.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extrait : « les contrats concernant la filière éolien terrestre représentent comptent pour 5,5 Md€ »",
+    "date_publication": "2026-03-18"
+  },
+  {
+    "id": "eol_cre_ao11",
+    "organisme": "Commission de régulation de l'énergie (CRE)",
+    "titre": "Rapport de synthèse, 11e période de l'appel d'offres éolien à terre",
+    "url": "https://www.cre.fr/fileadmin/Documents/Deliberations/2026/260624_2026-129_Eolien_11eP_rapport.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extrait : « Le prix moyen pondéré pour l'ensemble des dossiers que la CRE propose de retenir est en baisse »",
+    "date_publication": "2026-06-24"
+  },
+  {
+    "id": "eol_cre_contribution",
+    "organisme": "Commission de régulation de l'énergie (CRE)",
+    "titre": "Contribution à la mission Lévy-Tuot",
+    "url": "https://www.cre.fr/fileadmin/Documents/Rapports_et_etudes/2026/Contribution_CRE_mission_Levy-Tuot.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extrait : « l'éolien terrestre est une technologie compétitive »",
+    "date_publication": "2026-03-09"
+  },
+  {
+    "id": "eol_ifer",
+    "organisme": "Direction générale des collectivités locales",
+    "titre": "L'imposition forfaitaire sur les entreprises de réseaux (IFER)",
+    "url": "https://www.collectivites-locales.gouv.fr/ifer-imposition-forfaitaire-des-entreprises-en-reseau",
+    "date_consultation": "2026-12-24",
+    "type": "statistique_officielle",
+    "note": "Extrait : « Tarif 2026 : 8,62 € par kilowatt »"
+  },
+  {
+    "id": "eol_fr_emplois",
+    "organisme": "France renouvelables (association des professionnels des renouvelables)",
+    "titre": "Communiqué de l'observatoire des filières, octobre 2025",
+    "url": "https://www.france-renouvelables.fr/wp-content/uploads/2025/10/CP-FranceRenouv-Observatoire-SysElec25-071025.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "etude",
+    "note": "Extrait : « Éolien terrestre : 23,5 GW – 25 600 emplois »",
+    "date_publication": "2025-10-07"
+  },
+  {
+    "id": "eol_dreal_zaenr",
+    "organisme": "Préfecture et Dreal de Normandie",
+    "titre": "Note aux élus sur les zones d'accélération des énergies renouvelables",
+    "url": "https://www.normandie.developpement-durable.gouv.fr/IMG/pdf/note_dreal_prefet_pour_elus_zaenr_vf.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extrait : « les zones d'accélération ne sont pas directement opposables »"
+  },
+  {
+    "id": "eol_sdes_t3",
+    "organisme": "SDES, service statistique du ministère de la Transition écologique",
+    "titre": "Tableau de bord éolien, troisième trimestre 2026",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/tableau-de-bord-eolien-troisieme-trimestre-2026",
+    "date_consultation": "2026-12-24",
+    "type": "statistique_officielle",
+    "note": "Extrait : « dont 24,6 GW d’éolien terrestre et 2,3 GW d’éolien en mer »"
+  },
+  {
+    "id": "eol_sdes_chiffres",
+    "organisme": "SDES, service statistique du ministère de la Transition écologique",
+    "titre": "Chiffres clés des énergies renouvelables, éolien",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/edition-numerique/chiffres-cles-energies-renouvelables/fr/13-eolien",
+    "date_consultation": "2026-12-24",
+    "type": "statistique_officielle",
+    "note": "Extrait : « Le département de la Somme représente 10 % de la puissance terrestre installée en France »"
+  },
+  {
+    "id": "eol_eurostat_cap",
+    "organisme": "Eurostat",
+    "titre": "Capacités de production électrique, éolien à terre (nrg_inf_epcrw, RA310), 2024",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_inf_epcrw?format=JSON&lang=en&siec=RA310&plant_tec=CAP_NET_ELC&unit=MW&geo=DE&geo=ES&geo=IT&geo=FR&geo=SE&geo=EU27_2020&time=2024",
+    "date_consultation": "2026-12-24",
+    "type": "organisation_internationale",
+    "note": "Extrait : « Allemagne 63 530 MW, Espagne 32 179, France 22 747, Suède 16 626, Italie 12 929, UE 210 458 »"
+  },
+  {
+    "id": "eol_de_loi",
+    "organisme": "Gouvernement fédéral allemand",
+    "titre": "Expanding wind energy for Germany (loi sur l'éolien terrestre)",
+    "url": "https://www.bundesregierung.de/breg-en/news/wind-energy-act-2060954",
+    "date_consultation": "2026-12-24",
+    "type": "organisation_internationale",
+    "note": "Extrait : « two percent of Germany’s land area must be designated for onshore wind energy »"
+  },
+  {
+    "id": "eol_ademe_immo",
+    "organisme": "Connaissance des Énergies (résumé de l'étude de l'Ademe)",
+    "titre": "Éolien terrestre : quel réel impact sur les prix de l'immobilier ?",
+    "url": "https://www.connaissancedesenergies.org/eolien-terrestre-quel-reel-impact-sur-les-prix-de-limmobilier-220603",
+    "date_consultation": "2026-12-24",
+    "type": "presse",
+    "note": "Extrait : « majoritairement sur des communes rurales, où les revenus médians sont modestes »",
+    "date_publication": "2022-06-03"
+  }
+]

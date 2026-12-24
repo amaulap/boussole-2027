@@ -31,6 +31,10 @@ export interface EtatJoueur {
   reponses: Record<string, Reponse>
   poids: PoidsThemes
   estimations: Record<string, Estimation>
+  /** Paris du parcours interactif : « question_id:pari_id » -> valeurs devinées */
+  paris: Record<string, number[]>
+  /** ids des cartes « Creuser » ouvertes */
+  cartes_lues: string[]
   journal: EntreeJournal[]
   /** ids de sources dont le joueur a déplié le détail */
   sources_consultees: string[]
@@ -45,6 +49,8 @@ export const etatInitial = (): EtatJoueur => ({
   reponses: {},
   poids: {},
   estimations: {},
+  paris: {},
+  cartes_lues: [],
   journal: [],
   sources_consultees: [],
   badges: [],
@@ -105,6 +111,13 @@ export function reparerEtat(brut: unknown): EtatJoueur {
     reponses: dictionnaire(brut.reponses, ReponseStockee, (r) => r.question_id),
     poids,
     estimations: dictionnaire(brut.estimations, EstimationStockee, (e) => e.question_id),
+    paris: estObjet(brut.paris)
+      ? Object.fromEntries(Object.entries(brut.paris).flatMap(([k, v]) => {
+          const r = z.array(z.number().refine(Number.isFinite)).min(1).safeParse(v)
+          return r.success ? [[k, r.data]] : []
+        }))
+      : {},
+    cartes_lues: liste(brut.cartes_lues, z.string()),
     journal: liste(brut.journal, EntreeStockee),
     sources_consultees: liste(brut.sources_consultees, z.string()),
     badges: liste(brut.badges, z.string()),
@@ -187,6 +200,12 @@ export const store = {
   },
   estimer(est: Estimation) {
     store.update((e) => ({ ...e, estimations: { ...e.estimations, [est.question_id]: est } }))
+  },
+  parier(question_id: string, pari_id: string, valeurs: number[]) {
+    store.update((e) => ({ ...e, paris: { ...e.paris, [`${question_id}:${pari_id}`]: valeurs } }))
+  },
+  carteLue(id: string) {
+    if (!etat.cartes_lues.includes(id)) store.update((e) => ({ ...e, cartes_lues: [...e.cartes_lues, id] }))
   },
   sourceConsultee(source_id: string) {
     store.update((e) =>

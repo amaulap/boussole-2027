@@ -1,0 +1,16 @@
+{
+  "id": "justice_execution_ferme_un_an",
+  "titre": "Peines d'emprisonnement ferme mises à exécution dans l'année (tribunal correctionnel, majeurs)",
+  "unite": "%",
+  "serie": [
+    {
+      "periode": "2025",
+      "valeur": 78
+    }
+  ],
+  "source_ids": [
+    "pri_rsj12"
+  ],
+  "nature": "fait",
+  "note_methodo": "Références statistiques Justice 2026, fiche 12.1 : 58 % au moment du jugement, 78 % à un an (2025), 90 % à cinq ans (peines devenues exécutoires en 2020). « Mise à exécution » comprend l'incarcération, l'aménagement ou la conversion de la peine, et la peine couverte par la détention provisoire."
+}

@@ -2,7 +2,7 @@
   "id": "finances_deficit_3pct",
   "theme_id": "finances",
   "intitule": "Faut-il ramener le déficit public sous 3 % du PIB d'ici la fin du prochain quinquennat ?",
-  "contexte": "En 2025, le déficit public a atteint 5,1 % du PIB et la dette 115,7 % du PIB (Insee). Le Conseil de l'UE a constaté en juillet 2024 un déficit excessif de la France, le seuil européen étant de 3 % du PIB ; le Gouvernement vise un retour sous ce seuil en 2029. Pour 2026, il prévoit 5,4 %. Le budget 2027, qui affiche 5,0 %, n'était pas définitivement adopté le 17 décembre 2026 (lecture définitive engagée à l'Assemblée avec l'article 49.3).",
+  "contexte": "En 2025, le déficit public a atteint 5,1 % du PIB et la dette 115,7 % du PIB (Insee). Le Conseil de l'UE a constaté en juillet 2024 un déficit excessif de la France, le seuil européen étant de 3 % du PIB ; le Gouvernement vise un retour sous ce seuil en 2029. Pour 2026, il prévoit 5,4 %. Le budget 2027, qui affichait 5,0 % avant son adoption, a été adopté le 18 décembre 2026 avec l'article 49.3 et soumis au Conseil constitutionnel.",
   "indicateurs": [
     "finances_solde_public_pib",
     "finances_dette_publique_pib",
@@ -15,7 +15,7 @@
   },
   "arguments_pour": [
     {
-      "texte": "La charge d'intérêts de la dette publique passerait de 65,7 Md€ en 2025 à 125,8 Md€ en 2030 selon les prévisions associées au budget 2027, soit de 2,2 à 3,7 points de PIB : chaque année de déficit élevé réduit les marges pour financer les autres politiques.",
+      "texte": "La charge d'intérêts de la dette publique passerait de 65,7 milliards d'euros en 2025 à 125,8 milliards d'euros en 2030 selon les prévisions associées au budget 2027, soit de 2,2 à 3,7 points de PIB : chaque année de déficit élevé réduit les marges pour financer les autres politiques.",
       "nature": "projection",
       "source_ids": [
         "fin_an_rapport_general_plf2027_t1"
@@ -45,7 +45,7 @@
       ]
     },
     {
-      "texte": "L'effort serait important : selon la Cour des comptes, revenir sous 3 % dès 2029 exigerait de baisser la dépense primaire de 0,5 % par an en volume, après 37 Md€ de hausses d'impôts, alors qu'elle progressait de 1,0 % par an avant la crise sanitaire, même si elle juge cette ampleur « pas inédite ».",
+      "texte": "L'effort serait important : selon la Cour des comptes, revenir sous 3 % dès 2029 exigerait de baisser la dépense primaire de 0,5 % par an en volume, après 37 milliards d'euros de hausses d'impôts, alors qu'elle progressait de 1,0 % par an avant la crise sanitaire, même si elle juge cette ampleur « pas inédite ».",
       "nature": "fait",
       "source_ids": [
         "fin_ccomptes_spfp_2026"
@@ -478,5 +478,378 @@
       "statut": "non_positionne"
     }
   ],
-  "date_maj": "2026-12-22"
+  "parcours": {
+    "enjeu": "Quand l'État, les collectivités et la Sécurité sociale dépensent plus qu'ils n'encaissent, ils empruntent la différence : c'est le déficit public. Les règles européennes demandent de rester sous 3 % du PIB. Y revenir suppose de dépenser moins, de prélever plus, ou les deux. Faut-il se fixer cet objectif, et à cette échéance ?",
+    "paris": [
+      {
+        "type": "curseur",
+        "id": "dette",
+        "indicateur_id": "finances_dette_publique_pib",
+        "periode": "2025",
+        "enonce": "À combien s'élevait la dette publique de la France fin 2025, en % du PIB ?",
+        "min": 0,
+        "max": 200,
+        "pas": 1,
+        "lecon": "La dette dépasse la richesse produite en un an dans tout le pays. Elle s'accumule d'année en année : chaque déficit vient s'y ajouter."
+      },
+      {
+        "type": "courbe",
+        "id": "deficit",
+        "indicateur_id": "finances_solde_public_pib",
+        "enonce": "Comment le déficit public a-t-il évolué après 2017 ?",
+        "cache_apres": "2017",
+        "min": 0,
+        "max": 10,
+        "inverser": true,
+        "libelle": "Déficit public",
+        "repere": {
+          "valeur": 3,
+          "libelle": "seuil européen : 3 %"
+        },
+        "lecon": "Le déficit est passé sous 3 % en 2018 et 2019, a bondi en 2020, l'année de la crise sanitaire, et n'est pas repassé sous le seuil depuis."
+      },
+      {
+        "type": "classement",
+        "id": "europe",
+        "indicateur_id": "finances_dette_publique_pib",
+        "periode": "2025",
+        "enonce": "Où se place la dette de la France parmi ses voisins européens ?",
+        "lecon": "Parmi les pays affichés, seule l'Italie est plus endettée que la France par rapport à son PIB. La moyenne de l'Union européenne est nettement plus basse."
+      }
+    ],
+    "reperes": [
+      {
+        "texte": "En 2025, le déficit public a atteint 5,1 % du PIB, soit 152,5 milliards d'euros.",
+        "source_ids": [
+          "fin_insee_ip2106_apu_2025",
+          "fin_ccomptes_spfp_2026"
+        ]
+      },
+      {
+        "texte": "Depuis juillet 2024, la France fait l'objet d'une procédure européenne pour déficit excessif.",
+        "source_ids": [
+          "fin_an_rapport_general_plf2027_t1"
+        ]
+      },
+      {
+        "texte": "Le budget 2027 adopté en décembre prévoit un déficit de 5,4 % du PIB en 2026 et 5,0 % en 2027.",
+        "source_ids": [
+          "bud_lf_2027"
+        ]
+      },
+      {
+        "texte": "En 2025, les seuls intérêts de la dette ont coûté 65,7 milliards d'euros.",
+        "source_ids": [
+          "fin_ccomptes_spfp_2026"
+        ]
+      }
+    ],
+    "simulateur": {
+      "type": "mesures",
+      "solde_id": "finances_solde_public_pib",
+      "periode": "2025",
+      "objectif": 3,
+      "deficit_mds": 152.5,
+      "source_ids": [
+        "fin_insee_ip2106_apu_2025",
+        "fin_ccomptes_spfp_2026",
+        "def_ofce_revue_194",
+        "bud_lf_2027"
+      ],
+      "mesures": [
+        {
+          "id": "retraites_gel",
+          "titre": "Ne pas revaloriser les retraites de base pendant un an",
+          "cadre": "Les retraites de base suivent normalement la hausse des prix, chaque 1er janvier. Ici, elles restent au même montant toute l'année 2027. Les retraites complémentaires ne sont pas concernées.",
+          "type": "depense",
+          "min": 4.5,
+          "max": 5.9,
+          "horizon": "en 2027, net ou brut",
+          "public": "Les retraités",
+          "revers": "une baisse uniforme pèse davantage sur les retraités modestes.",
+          "interet": "selon l'IPP, une bonne partie des hausses récentes de pensions a d'abord été épargnée.",
+          "source_ids": [
+            "mes_ccomptes_nov_2026",
+            "mes_ipp_retraites",
+            "des_drees_retraites_2026"
+          ],
+          "cartes": [
+            "qui_modestes",
+            "inflation_dette"
+          ],
+          "personnes": "17,3 millions de retraités fin 2024, dont certains vivent à l'étranger.",
+          "calcul": "la Cour des comptes compare avec une année où les pensions suivent les prix. Elle trouve 5,9 milliards.",
+          "non_compte": "des pensions plus basses rapportent moins d'impôts et de CSG. Une fois cette perte déduite, il reste environ 4,5 milliards. L'effet sur la consommation n'est pas chiffré."
+        },
+        {
+          "id": "fonctionnaires",
+          "titre": "Ne pas remplacer un départ de fonctionnaire sur deux",
+          "cadre": "Quand deux agents publics partent, un seul est remplacé, dans l'État, les collectivités locales et les hôpitaux. L'économie grandit peu à peu : les 18,2 milliards par an ne sont atteints qu'en 2032.",
+          "type": "depense",
+          "min": 18.2,
+          "max": 18.2,
+          "horizon": "par an, mais seulement en 2032",
+          "public": "Les agents publics et les usagers des services publics",
+          "revers": "les besoins varient beaucoup d'un service à l'autre : une coupe uniforme n'y est pas adaptée.",
+          "interet": "la Cour des comptes y voit un levier prioritaire, si les services gagnent en efficacité sans se dégrader.",
+          "source_ids": [
+            "mes_ccomptes_masse_salariale",
+            "des_insee_ip2094",
+            "des_dgafp_retraites_2026"
+          ],
+          "cartes": [
+            "fonctionnaires_combien",
+            "fonctionnaires_chomage",
+            "fonctionnaires_deja_essaye",
+            "effort_croissance",
+            "depenses_ou_impots"
+          ],
+          "personnes": "5,9 millions d'agents publics fin 2024, et les usagers des services. Ce sont des départs non remplacés, pas des licenciements.",
+          "calcul": "c'est une estimation de la Cour des comptes pour 2032. Elle ne publie ni le coût moyen par agent, ni le nombre total de postes en moins. Le total des salaires publics continuerait de monter, mais moins vite.",
+          "non_compte": "la Cour ne dit pas si le chiffre tient compte du chômage, des impôts perdus ou des retraites à verser."
+        },
+        {
+          "id": "franchises",
+          "titre": "Étendre les franchises médicales aux dentistes, aux sages-femmes et aux dispositifs médicaux",
+          "cadre": "C'est une petite somme que la Sécu ne rembourse pas : 1 € par boîte de médicaments (franchise) ou 2 € par consultation chez le médecin (participation), par exemple. Elle s'appliquerait aussi aux dentistes, aux sages-femmes, aux dispositifs médicaux et aux actes faits par les pharmaciens. Les mineurs, les femmes enceintes et les bénéficiaires de la complémentaire santé solidaire en resteraient exemptés.",
+          "type": "depense",
+          "min": 0.6,
+          "max": 0.6,
+          "horizon": "par an, en 2029",
+          "public": "Les patients",
+          "revers": "certaines personnes modestes risquent de renoncer à des soins.",
+          "interet": "la Cour des comptes estime que les plus précaires seraient protégés, car ils restent exemptés.",
+          "source_ids": [
+            "mes_ccomptes_secu_2026",
+            "mes_ccomptes_nov_2026",
+            "mes_ameli_franchise"
+          ],
+          "cartes": [
+            "impots_reviennent"
+          ],
+          "personnes": "48 millions d'assurés paient déjà ces sommes, 18 millions en sont exemptés. Le nombre de patients touchés par l'extension n'est pas publié.",
+          "calcul": "la Cour des comptes l'estime à 0,6 milliard d'ici 2029, et à presque rien en 2027. Le calcul date d'avant octobre 2026, quand le maximum par an est passé de 50 à 70 €.",
+          "non_compte": "le renoncement aux soins n'est pas chiffré. La Cour demande de le mesurer avant tout changement."
+        },
+        {
+          "id": "chomage",
+          "titre": "Raccourcir d'un cinquième la durée des allocations chômage",
+          "cadre": "Aujourd'hui, la durée d'indemnisation correspond à 75 % de la période travaillée. Elle passerait à 60 %. Pour 20 mois travaillés, cela ferait 12 mois d'allocations au lieu de 15.",
+          "type": "depense",
+          "min": 3.2,
+          "max": 5.8,
+          "horizon": "par an, selon le modèle",
+          "public": "Les demandeurs d'emploi, surtout de longue durée",
+          "revers": "la perte est élevée pour les personnes qui arrivent en fin de droits.",
+          "interet": "une durée plus courte accélère le retour à l'emploi, avec peu d'effet sur les salaires retrouvés.",
+          "source_ids": [
+            "mes_cae_90",
+            "des_unedic_t1_2026"
+          ],
+          "cartes": [
+            "qui_modestes",
+            "effort_croissance"
+          ],
+          "personnes": "2,6 millions de personnes étaient indemnisées début 2026. On ne sait pas combien perdraient des mois d'allocation.",
+          "calcul": "le Conseil d'analyse économique a utilisé deux modèles. Ils donnent 3,2 et 5,8 milliards, en comptant les retours plus rapides à l'emploi.",
+          "non_compte": "l'effet sur la croissance n'est pas précisé. Les auteurs demandent de lire ces résultats avec prudence."
+        },
+        {
+          "id": "collectivites",
+          "titre": "Verser 5,4 à 8,6 milliards de moins par an aux communes et aux régions",
+          "cadre": "L'État les aide à payer la TVA de leurs investissements et leur verse d'autres aides : les deux baisseraient. Pour 100 € en moins, la Cour des comptes suppose qu'elles dépenseraient 80 € de moins. Le gain réel est donc de 4,3 à 6,9 milliards. Les départements seraient épargnés.",
+          "type": "depense",
+          "min": 4.3,
+          "max": 6.9,
+          "horizon": "par an",
+          "public": "Les communes, les régions et leurs habitants",
+          "revers": "les collectivités peuvent compenser en empruntant ou en augmentant leurs propres impôts.",
+          "interet": "la Cour des comptes juge que les communes ont des marges pour l'absorber.",
+          "source_ids": [
+            "mes_ccomptes_nov_2026",
+            "des_dgcl_bis206"
+          ],
+          "cartes": [
+            "effort_croissance"
+          ],
+          "personnes": "près de 35 000 communes, les régions et, indirectement, tous leurs habitants.",
+          "calcul": "la Cour des comptes part de l'effort déjà demandé en 2025 et l'augmente de 25 % à 100 %. Ce total compte aussi la hausse des cotisations de retraite que paient les collectivités.",
+          "non_compte": "les 80 € de dépenses en moins sont une hypothèse, faute d'études solides. Les hausses d'impôts locaux possibles ne sont pas chiffrées."
+        },
+        {
+          "id": "tva",
+          "titre": "Augmenter la TVA de 20 % à 21 %",
+          "cadre": "Seul le taux normal augmente. Un produit à 120 € passerait à 121 € si le magasin répercute toute la hausse. Les taux réduits (10 %, 5,5 % et 2,1 %) ne changent pas.",
+          "type": "recette",
+          "min": 7.5,
+          "max": 8.9,
+          "horizon": "par an, net ou brut",
+          "public": "Tous les consommateurs",
+          "revers": "une hausse de TVA pèse proportionnellement plus sur les ménages modestes.",
+          "interet": "elle s'applique aussi aux produits importés, et ne pénalise pas les exportations.",
+          "source_ids": [
+            "mes_fipeco_tva",
+            "des_cae_focus_147"
+          ],
+          "cartes": [
+            "tva_qui_paie",
+            "impots_reviennent",
+            "qui_modestes",
+            "tva_compensee",
+            "tva_abattement"
+          ],
+          "personnes": "tous les consommateurs, y compris les administrations, qui paient aussi la TVA.",
+          "calcul": "la direction du Trésor l'estime à 8,9 milliards. En retirant la TVA que les administrations se paient à elles-mêmes, il reste 7,5 milliards.",
+          "non_compte": "le calcul suppose que les gens achètent autant qu'avant. Une hausse des prix peut faire baisser les achats, donc le gain."
+        },
+        {
+          "id": "csg",
+          "titre": "Augmenter la CSG d'un point (de 9,2 % à 10,2 % sur les salaires)",
+          "cadre": "Tous les taux de CSG montent d'un point de pourcentage. Pour un salaire de 2 000 € brut, cela fait environ 20 € de moins par mois. Les retraites, les allocations et l'épargne sont aussi concernées.",
+          "type": "recette",
+          "min": 14.6,
+          "max": 18,
+          "horizon": "brut, par an, selon la source",
+          "public": "Les salariés, les indépendants, les retraités et les épargnants",
+          "revers": "elle réduit l'activité à long terme : le gain pourrait être divisé par deux au bout de dix ans.",
+          "interet": "elle porte sur presque tous les revenus, et la direction du Trésor la juge parmi les hausses qui freinent le moins l'économie.",
+          "source_ids": [
+            "mes_senat_901",
+            "mes_service_public_csg",
+            "des_cae_focus_147"
+          ],
+          "cartes": [
+            "csg_micro",
+            "depenses_ou_impots"
+          ],
+          "personnes": "les salariés, les indépendants, les retraités et les épargnants. Le nombre total de payeurs n'est pas donné par nos sources.",
+          "calcul": "un rapport du Sénat compte 18 milliards, dont 12 sur les revenus du travail. Le Conseil d'analyse économique en compte 14,6. L'écart n'est pas expliqué.",
+          "non_compte": "l'effet sur l'activité. Selon le Trésor, il pourrait diviser le gain par deux au bout de dix ans."
+        },
+        {
+          "id": "patrimoines",
+          "titre": "Créer un impôt minimum de 2 % sur les patrimoines de plus de 100 millions d'euros",
+          "cadre": "Si une personne paie déjà moins de 2 % de sa fortune en impôts, elle verse la différence. Avec 100 millions de fortune, elle paierait donc au moins 2 millions d'euros d'impôts par an en tout.",
+          "type": "recette",
+          "min": 2,
+          "max": 25,
+          "horizon": "par an, estimations très opposées",
+          "public": "Les très grandes fortunes",
+          "revers": "des départs à l'étranger sont possibles, et le rapporteur du Sénat juge l'impôt probablement contraire à la Constitution.",
+          "interet": "il ne vise que les plus grandes fortunes, et ses partisans estiment que les effets sur l'exil et l'activité seraient faibles.",
+          "source_ids": [
+            "fin_senat_rapport_689_impot_plancher"
+          ],
+          "cartes": [
+            "depenses_ou_impots",
+            "impots_reviennent"
+          ],
+          "personnes": "1 600 à 1 800 foyers selon l'économiste Gabriel Zucman, quelques centaines selon d'autres économistes entendus au Sénat.",
+          "calcul": "les 15 à 25 milliards viennent de Gabriel Zucman, qui défend cet impôt. D'autres calculs, qui comptent aussi l'impôt payé par les entreprises, donnent 2 à 3 milliards.",
+          "non_compte": "les départs à l'étranger. Le rapporteur du Sénat les juge impossibles à prévoir, Gabriel Zucman les estime faibles."
+        },
+        {
+          "id": "abattement",
+          "titre": "Supprimer l'abattement fiscal de 10 % des retraités",
+          "cadre": "En 2026, l'impôt sur le revenu ignorait 10 % des pensions, dans la limite de 4 439 €. Avec 20 000 € de pension par an, on était imposé sur 18 000 €. Le budget 2027 abaisse déjà cette limite à 1 000 €, si le Conseil constitutionnel le valide. Les 5,8 milliards sont calculés avec l'ancienne limite : une partie serait donc déjà prise.",
+          "type": "recette",
+          "min": 5.8,
+          "max": 5.8,
+          "horizon": "par an, par rapport aux règles de 2026",
+          "public": "Les retraités qui paient l'impôt sur le revenu",
+          "revers": "le revenu de tous les retraités imposables baisse, pas seulement celui des plus aisés.",
+          "interet": "les retraités les plus modestes, non imposables, ne sont pas concernés.",
+          "source_ids": [
+            "mes_ccomptes_nov_2026",
+            "mes_cpo_oct_2026",
+            "bud_lf_2027",
+            "des_ccomptes_neb_2025"
+          ],
+          "cartes": [
+            "tva_abattement",
+            "qui_modestes"
+          ],
+          "personnes": "15,1 millions de foyers ont droit à cet abattement. On ne sait pas combien paieraient vraiment plus d'impôt.",
+          "calcul": "c'est ce que l'abattement coûterait à l'État avec la limite de 4 439 €, selon la Cour des comptes.",
+          "non_compte": "la baisse déjà votée dans le budget 2027. Les effets sur la consommation et sur les aides liées au revenu ne sont pas chiffrés."
+        },
+        {
+          "id": "allegements",
+          "titre": "Geler en 2027 les allègements de cotisations des employeurs",
+          "cadre": "Les employeurs paient moins de cotisations sur une partie des salaires, ce qui coûte 77,5 milliards en 2026. Cette aide grossit quand le Smic augmente. Avec le gel, son barème ne bouge pas en 2027. Le gouvernement l'avait prévu dans son projet de budget de la Sécu.",
+          "type": "recette",
+          "min": 2.5,
+          "max": 2.5,
+          "horizon": "en 2027",
+          "public": "Les employeurs, surtout ceux qui versent des salaires proches du Smic",
+          "revers": "le travail coûte plus cher, alors que ces allègements soutiennent l'emploi.",
+          "interet": "leur effet sur l'emploi est jugé plus limité qu'avant, et ils peuvent freiner les hausses de salaires.",
+          "source_ids": [
+            "mes_ccomptes_nov_2026",
+            "mes_cae_91",
+            "des_ccomptes_allegements_2025"
+          ],
+          "cartes": [
+            "depenses_ou_impots"
+          ],
+          "personnes": "les employeurs du privé. En 2023, l'allègement le plus fort concernait 12,8 millions de salariés.",
+          "calcul": "la Cour des comptes compare avec un barème qui continuerait à suivre le Smic. Les impôts perdus en retour sont déjà déduits.",
+          "non_compte": "les emplois qui pourraient disparaître. La Cour juge cet effet plus limité qu'avant."
+        }
+      ],
+      "limites": "ce total est un ordre de grandeur, pas une prévision. Les montants datent d'avant le vote du budget 2027, qui reprend déjà une partie de ces mesures. Ils viennent d'études différentes, certains sont bruts, d'autres ne sont atteints qu'après plusieurs années, et l'effet sur la croissance n'est pas compté. L'effort réel pourrait être plus lourd : en comptant la hausse des intérêts et de la défense d'ici 2029, l'OFCE l'estime à environ 100 milliards. La liste ne contient que des mesures chiffrées par une source publique ou un institut de recherche : il en existe beaucoup d'autres."
+    },
+    "debat": [
+      {
+        "sujet": "Les marges pour l'avenir",
+        "pour": 0,
+        "accroche_pour": "Les intérêts de la dette grignotent le reste du budget.",
+        "contre": 2,
+        "accroche_contre": "Emprunter peut servir à préparer l'avenir."
+      },
+      {
+        "sujet": "Le risque pour l'économie",
+        "pour": 1,
+        "accroche_pour": "Les prêteurs demandent déjà des taux plus élevés à la France.",
+        "contre": 0,
+        "accroche_contre": "Réduire le déficit freine l'activité à court terme."
+      },
+      {
+        "sujet": "Un effort nécessaire ou trop lourd ?",
+        "pour": 2,
+        "accroche_pour": "La Cour des comptes juge ce retour « indispensable ».",
+        "contre": 1,
+        "accroche_contre": "Y arriver vite demande un effort important."
+      }
+    ],
+    "cartes": [
+      "deficit_sanctions_europe",
+      "deficit_taux",
+      "deficit_cour_indispensable",
+      "deficit_critiques",
+      "boule_de_neige",
+      "inflation_dette",
+      "effort_croissance",
+      "rythme_effort",
+      "interets_dette",
+      "detenteurs_dette",
+      "annuler_dette",
+      "dette_histoire",
+      "canada_1990",
+      "portugal",
+      "echecs_ailleurs",
+      "depenses_ou_impots",
+      "tva_qui_paie",
+      "impots_reviennent",
+      "qui_modestes",
+      "tva_compensee",
+      "tva_abattement",
+      "csg_micro",
+      "deficit_decision",
+      "fonctionnaires_combien",
+      "fonctionnaires_chomage",
+      "fonctionnaires_deja_essaye"
+    ]
+  },
+  "date_maj": "2026-12-24"
 }

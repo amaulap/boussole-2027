@@ -1,0 +1,114 @@
+[
+  {
+    "id": "eff_ocde_emploi",
+    "organisme": "OCDE",
+    "titre": "Panorama des administrations publiques 2025 : emploi public en % de l’emploi total",
+    "url": "https://www.oecd.org/en/publications/2025/06/government-at-a-glance-2025_70e14c6c.html",
+    "date_consultation": "2026-12-24",
+    "type": "organisation_internationale",
+    "note": "Extrait : « France ; 2023 ; 20.74 · Germany ; 2023 ; 11.53 · OECD average country ; 2023 ; 18.41 »"
+  },
+  {
+    "id": "eff_dgafp_salaires",
+    "organisme": "DGAFP (direction de la fonction publique)",
+    "titre": "Rapport annuel 2026 : les salaires dans la fonction publique en 2024",
+    "url": "https://www.fonction-publique.gouv.fr/files/files/publications/vue-rapport-annuel/2026/ra_2026_remu_niveaux.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "statistique_officielle",
+    "note": "Extrait : « le salaire net mensuel moyen en EQTP est de 2 742 euros dans la fonction publique et de 2 814 euros dans le secteur privé »"
+  },
+  {
+    "id": "eff_insee_salaires_2021",
+    "organisme": "Insee",
+    "titre": "Insee Première n° 2043 : salaires dans la fonction publique et le privé en 2021",
+    "url": "https://www.insee.fr/fr/statistiques/8386049",
+    "date_consultation": "2026-12-24",
+    "type": "statistique_officielle",
+    "note": "Extrait : « À volume de travail identique, les salariés de la fonction publique perçoivent un salaire net moyen inférieur de 3,7 % »"
+  },
+  {
+    "id": "eff_dgafp_absences",
+    "organisme": "DGAFP (direction de la fonction publique)",
+    "titre": "Rapport annuel 2026 : temps et organisation du travail en 2025",
+    "url": "https://www.fonction-publique.gouv.fr/files/files/publications/vue-rapport-annuel/2026/ra_2026_tps_organisation_tps_travail.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "statistique_officielle",
+    "note": "Extrait : « Les agents de la fonction publique se sont absentés 11,0 jours en moyenne en 2025 pour raison de santé »"
+  },
+  {
+    "id": "eff_senat_ecole",
+    "organisme": "Sénat, commission des finances",
+    "titre": "Projet de loi de finances pour 2027 : rapport sur l’enseignement scolaire",
+    "url": "https://www.senat.fr/rap/l26-156-314/l26-156-3141.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extrait : « la proportion d’admis par poste aux concours externes publics (97,3 % en 2026, contre 86,2 % en 2022) »"
+  },
+  {
+    "id": "eff_senat_culture",
+    "organisme": "Sénat, commission de la culture",
+    "titre": "Avis sur le budget 2027 de l’enseignement scolaire",
+    "url": "https://www.senat.fr/rap/a26-161-31/a26-161-311.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extrait : « Le PLF pour 2027 prévoit ainsi la suppression de 3 645 ETP »"
+  },
+  {
+    "id": "eff_an_rg",
+    "organisme": "Assemblée nationale, commission des finances",
+    "titre": "Rapport sur le projet de loi de finances pour 2027, tome I",
+    "url": "https://www.assemblee-nationale.fr/dyn/docs/RAPPANR5L17B3291-tI.raw",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extrait : « les schémas d’emplois […] s’élèveraient à + 8 025 équivalents temps plein (ETP) pour l’État et à – 1 209 ETP pour les opérateurs »",
+    "date_publication": "2026-10-10"
+  },
+  {
+    "id": "eff_lf2027",
+    "organisme": "Assemblée nationale",
+    "titre": "Loi de finances pour 2027, texte adopté n° 413 (provisoire)",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-provisoire.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "texte_juridique",
+    "note": "Extrait : « le plafond d’autorisation des emplois rémunérés par l’État […] est fixé au nombre de 2 034 154 »",
+    "date_publication": "2026-12-18"
+  },
+  {
+    "id": "eff_sp_licenciement",
+    "organisme": "Service-Public",
+    "titre": "Licenciement d’un fonctionnaire",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F13322",
+    "date_consultation": "2026-12-24",
+    "type": "statistique_officielle",
+    "note": "Extrait : « Insuffisance professionnelle : elle consiste en l’incapacité à exercer les fonctions correspondant à un grade »"
+  },
+  {
+    "id": "eff_ifrap",
+    "organisme": "Fondation IFRAP (fondation privée favorable à la baisse des dépenses)",
+    "titre": "110 milliards d’euros de baisses de dépenses (janvier 2025)",
+    "url": "https://www.ifrap.org/la-revue/110-mds-eu-de-baisses-de-depenses-publiques-pour-sauver-notre-economie",
+    "date_consultation": "2026-12-24",
+    "type": "etude",
+    "note": "Extrait : « la réduction du nombre d’agents publics et la suppression des doublons entre collectivités »",
+    "date_publication": "2025-01-01"
+  },
+  {
+    "id": "eff_cgt",
+    "organisme": "CGT (syndicat de salariés)",
+    "titre": "Communiqué du 7 juillet 2026 sur les comptes publics",
+    "url": "https://www.snjcgt.fr/wp-content/uploads/sites/11/2026/07/CGT-Comptes-publics-7-juillet-26.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "declaration",
+    "note": "Extrait : « un nouveau recul des services publics, déjà à l’os »",
+    "date_publication": "2026-07-07"
+  },
+  {
+    "id": "dep_dossier_eff",
+    "organisme": "Assemblée nationale",
+    "titre": "Projet de loi de finances pour 2027 : dossier législatif (saisines)",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLF_2027",
+    "date_consultation": "2026-12-24",
+    "type": "texte_juridique",
+    "note": "Extrait : « Saisine du Conseil constitutionnel par M. le Premier ministre »"
+  }
+]

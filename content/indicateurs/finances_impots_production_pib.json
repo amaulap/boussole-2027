@@ -1,6 +1,6 @@
 {
   "id": "finances_impots_production_pib",
-  "titre": "Autres impôts sur la production (impôts payés par les entreprises indépendamment de leurs ventes et bénéfices)",
+  "titre": "Autres impôts sur la production (impôts payés par les entreprises indépendamment de leurs bénéfices)",
   "unite": "% du PIB",
   "serie": [
     {

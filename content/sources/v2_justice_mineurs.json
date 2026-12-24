@@ -1,0 +1,86 @@
+[
+  {
+    "id": "min_sp",
+    "organisme": "Service-Public (Direction de l’information légale et administrative)",
+    "titre": "Un mineur peut-il faire l’objet d’une mesure judiciaire ou d’une peine ?",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1837",
+    "date_consultation": "2026-12-24",
+    "type": "statistique_officielle",
+    "note": "Extrait : « S'il a moins de 13 ans, il n’encourt aucune peine. »"
+  },
+  {
+    "id": "min_an_3482",
+    "organisme": "Assemblée nationale, commission des lois",
+    "titre": "Rapport n° 3482 sur la justice pénale des mineurs (novembre 2026), avec les données transmises par le ministère de la Justice",
+    "url": "https://www.assemblee-nationale.fr/dyn/opendata/RAPPANR5L17B3482.html",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extrait : « Seules 22 décisions excluant l’atténuation des peines ont ainsi été prononcées en 2023, 11 en 2022, 25 en 2021 et 16 en 2020 »",
+    "date_publication": "2026-11-18"
+  },
+  {
+    "id": "min_mission_2025",
+    "organisme": "Ministère de la Justice (mission d’appui)",
+    "titre": "Mission d’appui à la protection judiciaire de la jeunesse : mieux lutter contre la délinquance (juillet 2025)",
+    "url": "https://www.justice.gouv.fr/sites/default/files/2026-09/rapport_delinquance_mineurs_2025.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extrait : « la hausse du nombre des mineurs mis en cause dans des infractions violentes paraît fondée. »"
+  },
+  {
+    "id": "min_insee_mec",
+    "organisme": "Insee, d’après le service statistique du ministère de l’Intérieur",
+    "titre": "Personnes mises en cause pour des crimes ou délits non routiers en 2025",
+    "url": "https://www.insee.fr/fr/statistiques/5232504",
+    "date_consultation": "2026-12-24",
+    "type": "statistique_officielle",
+    "note": "Extrait : « Part des mineurs (en %) : Homicides 9, Violences sexuelles 25, Vols violents sans arme 34 »"
+  },
+  {
+    "id": "min_rsj_parquet",
+    "organisme": "Ministère de la Justice (service statistique)",
+    "titre": "Références statistiques Justice 2026, fiche 15.1 : le parquet des mineurs",
+    "url": "https://www.justice.gouv.fr/sites/default/files/2026-11/RSJ2026%2015_1.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "statistique_officielle",
+    "note": "Extrait : « Le taux de réponse pénale pour les affaires avec mineurs s’élève ainsi à 87,6 % en 2025 »"
+  },
+  {
+    "id": "min_rsj_poursuivables",
+    "organisme": "Ministère de la Justice (service statistique)",
+    "titre": "Références statistiques Justice 2026, fiche 17.2 : les mineurs poursuivables",
+    "url": "https://www.justice.gouv.fr/sites/default/files/2026-07/RSJ2026%2017_2.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "statistique_officielle",
+    "note": "Extrait : « En 2025, 110 500 mineurs ont été mis en cause dans les affaires pénales poursuivables »"
+  },
+  {
+    "id": "min_infostat208",
+    "organisme": "Ministère de la Justice (service statistique)",
+    "titre": "Infostat Justice n° 208 : jeunes suivis par la Protection judiciaire de la jeunesse",
+    "url": "https://www.justice.gouv.fr/sites/default/files/2026-07/Infostat_Justice_208.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "statistique_officielle",
+    "note": "Extrait : « 78 % ont été mis en cause dans au moins une affaire pénale après 18 ans »",
+    "date_publication": "2026-07-01"
+  },
+  {
+    "id": "min_senat_lc344",
+    "organisme": "Sénat (division de la législation comparée)",
+    "titre": "La lutte contre la délinquance juvénile (note LC 344, février 2025)",
+    "url": "https://www.senat.fr/lc/lc344/lc344.html",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extrait : « Pays-Bas : âge de la responsabilité pénale 12 ans ; détention de 1 jour à 1 an pour les mineurs de 12 à 15 ans, 2 ans max. pour les plus de 16 ans »",
+    "date_publication": "2025-02-01"
+  },
+  {
+    "id": "min_rsj_jugements",
+    "organisme": "Ministère de la Justice (service statistique)",
+    "titre": "Références statistiques Justice 2026, fiche 17.3 : les poursuites devant les juridictions pour mineurs",
+    "url": "https://www.justice.gouv.fr/sites/default/files/2026-09/RSJ2026%2017_3.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "statistique_officielle",
+    "note": "Extrait : « une mesure éducative judiciaire provisoire (MEJP) d’une durée de six à neuf mois maximum »"
+  }
+]

@@ -1,0 +1,114 @@
+[
+  {
+    "id": "can_fa_ripost",
+    "organisme": "Fédération Addiction (association d’acteurs de l’addictologie, opposée au durcissement)",
+    "titre": "Ce que contient la loi RIPOST adoptée définitivement cet été",
+    "url": "https://www.federationaddiction.fr/actualites/politique-publique/ce-que-contient-la-loi-ripost-adoptee-definitivement-cet-ete/",
+    "date_consultation": "2026-12-24",
+    "type": "etude",
+    "note": "Extrait : « La loi RIPOST porte le montant de l’AFD pour usage de stupéfiants de 200 à 500 €. »"
+  },
+  {
+    "id": "can_ccomptes_afd",
+    "organisme": "Cour des comptes",
+    "titre": "Le bilan des amendes forfaitaires délictuelles (mars 2026)",
+    "url": "https://www.vie-publique.fr/files/rapport/pdf/302836.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extrait : « Les amendes forfaitaires délictuelles pour usage illicite de stupéfiants ont un taux de paiement plus élevé : 34,6 %. »"
+  },
+  {
+    "id": "can_mildeca",
+    "organisme": "Mission interministérielle de lutte contre les drogues et les conduites addictives (MILDECA)",
+    "titre": "Référentiel drogues 2025",
+    "url": "https://www.drogues.gouv.fr/sites/default/files/2026-01/R%C3%A9f%C3%A9rentiel_drogues_MILDECA_2025.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extrait : « Le cannabis est la drogue la plus consommée en France avec 5 millions d’usagers dans l’année dont 900 000 usagers quotidiens »"
+  },
+  {
+    "id": "can_ansm_usage",
+    "organisme": "Agence nationale de sécurité du médicament (ANSM)",
+    "titre": "Cannabis non médical : résumé de l’enquête d’addictovigilance (septembre 2026)",
+    "url": "https://ansm.sante.fr/uploads/2026/09/03/20260903-resume-rapport-enquete-addictovigilance-csp-cannabis-non-medical.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extrait : « un doublement des teneurs moyennes en THC pour l’herbe, passant de 6,3 % en 2021 à 13,5 % en 2024, et un quasi-triplement pour la résine, passant de 11,9 % en 2021 à 31,7 % en 2024. »",
+    "date_publication": "2026-09-03"
+  },
+  {
+    "id": "can_ansm_medical",
+    "organisme": "Agence nationale de sécurité du médicament (ANSM)",
+    "titre": "Cannabis à usage médical",
+    "url": "https://ansm.sante.fr/dossiers-thematiques/cannabis-a-usage-medical/impression/10",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extrait : « l’inclusion des patients dans l’expérimentation a pris fin le 27 mars 2024. »"
+  },
+  {
+    "id": "can_loi_de_kcang",
+    "organisme": "Ministère fédéral allemand de la Justice",
+    "titre": "Konsumcannabisgesetz (loi allemande sur le cannabis), § 3",
+    "url": "https://www.gesetze-im-internet.de/kcang/__3.html",
+    "date_consultation": "2026-12-24",
+    "type": "texte_juridique",
+    "note": "Extrait : « Personen, die das 18. Lebensjahr vollendet haben, ist der Besitz von bis zu 25 Gramm Cannabis [...] erlaubt. »"
+  },
+  {
+    "id": "can_ekocan_2026",
+    "organisme": "Consortium de recherche EKOCAN (universités de Hambourg, Düsseldorf et Tübingen), évaluation prévue par la loi",
+    "titre": "Neue Zwischenergebnisse zur Evaluation des Konsumcannabisgesetzes (avril 2026)",
+    "url": "https://uni-tuebingen.de/universitaet/aktuelles-und-publikationen/attempto-online/newsfullview-attempto/article/neue-zwischenergebnisse-zur-evaluation-des-konsumcannabisgesetzes-kcang",
+    "date_consultation": "2026-12-24",
+    "type": "etude",
+    "note": "Extrait : « Ein Anstieg des Konsums, der auf die Reform zurückgeführt werden könnte, ist zum jetzigen Zeitpunkt nicht erkennbar. »",
+    "date_publication": "2026-04-01"
+  },
+  {
+    "id": "can_bmg_2026",
+    "organisme": "Ministère fédéral allemand de la Santé",
+    "titre": "Zweite Evaluation zur Cannabis-Teillegalisierung (communiqué du 1er avril 2026)",
+    "url": "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/zweite-evaluation-zur-cannabis-teillegalisierung-01-04-26",
+    "date_consultation": "2026-12-24",
+    "type": "statistique_officielle",
+    "note": "Extrait : « Zweite Evaluation zur Cannabis-Teillegalisierung - BMG, BMI und BMBFSFJ und Bundesdrogenbeauftragter erkennen dringenden Handlungsbedarf »",
+    "date_publication": "2026-04-01"
+  },
+  {
+    "id": "can_canada_cles",
+    "organisme": "Santé Canada",
+    "titre": "Cannabis use (non-medical) in Canada : Key findings",
+    "url": "https://health-infobase.canada.ca/cannabis/",
+    "date_consultation": "2026-12-24",
+    "type": "statistique_officielle",
+    "note": "Extrait : « 72% of those who reported consuming cannabis in the past 12 months reported usually purchasing their cannabis from a legal source (storefront or website), an increase from 4% in 2018 »"
+  },
+  {
+    "id": "can_uruguay_2026",
+    "organisme": "Junta Nacional de Drogas, Uruguay (organisme public chargé de la politique des drogues)",
+    "titre": "Regulación del mercado de cannabis en Uruguay : segunda evaluación de la ley 19.172 (avril 2026)",
+    "url": "https://www.gub.uy/junta-nacional-drogas/sites/junta-nacional-drogas/files/documentos/publicaciones/L1_Regulacion_abril2026.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Extrait : « El 46 % de los consumidores actuales de cannabis están registrados y pueden acceder legalmente a esta sustancia. »",
+    "date_publication": "2026-04-01"
+  },
+  {
+    "id": "can_columbia",
+    "organisme": "Université Columbia (Mailman School of Public Health)",
+    "titre": "Problematic Cannabis Use Rises in States Where Drug Is Legal",
+    "url": "https://www.publichealth.columbia.edu/public-health-now/news/increased-problematic-use-marijuana-states-where-recreational-cannabis-legal",
+    "date_consultation": "2026-12-24",
+    "type": "etude",
+    "note": "Extrait : « There was no change in the prevalence of past-month or frequent use among teens. »"
+  },
+  {
+    "id": "can_unsw_portugal",
+    "organisme": "Université de Nouvelle-Galles du Sud (Australie), programme de recherche sur les politiques des drogues",
+    "titre": "Was decriminalisation effective in Portugal ? (2024)",
+    "url": "https://unsw.edu.au/content/dam/pdfs/ada/sprc/research-reports/dpmp-drug-summit-2024-explainers/2024-11-was-decriminalisation-effective-in-portugal-v3.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "etude",
+    "note": "Extrait : « Portugal decriminalised the possession of drugs for personal use in 2001 »"
+  }
+]

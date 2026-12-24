@@ -21,16 +21,21 @@ import ChoixImportance, { type Importance } from '../components/ChoixImportance'
 import ChoixPosition from '../components/ChoixPosition'
 import EnveloppeBudgetaire from '../components/EnveloppeBudgetaire'
 import { IndicateurParId } from '../components/GraphIndicateur'
+import Debat, { BilanDebat, type Votes } from '../components/Debat'
+import Paris from '../components/Paris'
+import Reperes from '../components/Reperes'
+import TexteLexique from '../components/TexteLexique'
 import MiniJeuEstimation from '../components/MiniJeuEstimation'
 import SourcesDepliables from '../components/SourcesDepliables'
 import { lettre, melanger, nouvelleGraine } from '../util/aleatoire'
 import { argumentsAvocat } from '../util/avocat'
 import { questionsEnTension } from '../util/coherence'
+import { clePari } from '../util/paris'
 import { textesPropositions } from '../util/propositions'
 import { formatDate, formatNombre, formatValeur } from '../util/format'
 import { LIBELLES_CONSENSUS, LIBELLES_DECLENCHEUR, LIBELLES_IMPORTANCE, libellePosition } from '../util/libelles'
 
-type CleEtape = 'estimation' | 'tableau' | 'arguments' | 'propositions' | 'reponse'
+type CleEtape = 'paris' | 'reperes' | 'debat' | 'estimation' | 'tableau' | 'arguments' | 'propositions' | 'reponse'
 
 const ETAPES: Array<{ cle: CleEtape; titre: string }> = [
   { cle: 'estimation', titre: 'Estime avant de voir' },
@@ -38,6 +43,14 @@ const ETAPES: Array<{ cle: CleEtape; titre: string }> = [
   { cle: 'arguments', titre: 'Les arguments' },
   { cle: 'propositions', titre: 'Les propositions en présence' },
   { cle: 'reponse', titre: 'Ta position' },
+]
+
+/** Parcours interactif (questions qui ont un champ `parcours`) : on parie, on vérifie, on débat, on se positionne. */
+const ETAPES_INTERACTIF: Array<{ cle: CleEtape; titre: string }> = [
+  { cle: 'paris', titre: 'Tes paris' },
+  { cle: 'reperes', titre: 'Où on en est' },
+  { cle: 'debat', titre: 'Le débat' },
+  { cle: 'reponse', titre: 'Ton avis' },
 ]
 
 export default function QuestionFlow({ id }: { id: string }) {
@@ -58,11 +71,13 @@ export default function QuestionFlow({ id }: { id: string }) {
 function Parcours({ q }: { q: Question }) {
   const etat = useEtat()
   const [graine] = useState(nouvelleGraine)
-  const etapes = ETAPES.filter((e) => e.cle !== 'estimation' || q.question_estimation)
+  const interactif = q.parcours
+  const etapes = interactif ? ETAPES_INTERACTIF : ETAPES.filter((e) => e.cle !== 'estimation' || q.question_estimation)
+  const [votes, setVotes] = useState<Votes>({})
   const reponse = etat.reponses[q.id]
   const [nbVisibles, setNbVisibles] = useState(() => {
     if (reponse) return etapes.length
-    if (q.question_estimation && etat.estimations[q.id]) return 2
+    if (!interactif && q.question_estimation && etat.estimations[q.id]) return 2
     return 1
   })
   const titres = useRef<Array<HTMLHeadingElement | null>>([])
@@ -78,6 +93,7 @@ function Parcours({ q }: { q: Question }) {
   const suiv = rang >= 0 && rang < duTheme.length - 1 ? duTheme[rang + 1] : undefined
 
   const derniere = etapes[nbVisibles - 1]
+  const pariManquant = interactif && derniere?.cle === 'paris' && !etat.paris[clePari(q.id, interactif.paris[0].id)]
   const libelleSuite = derniere?.cle === 'estimation' && !etat.estimations[q.id] ? 'Passer sans estimer' : 'Continuer'
 
   return (
@@ -88,8 +104,8 @@ function Parcours({ q }: { q: Question }) {
           {rang >= 0 && <> · question {rang + 1} sur {duTheme.length}</>}
           {q.factice && <span className="tag-factice">FACTICE</span>}
         </p>
-        <h1>{q.intitule}</h1>
-        <p className="contexte">{q.contexte}</p>
+        <h1><TexteLexique texte={q.intitule} /></h1>
+        <p className="contexte"><TexteLexique texte={interactif?.enjeu ?? q.contexte} /></p>
         <p className="muet petit">Fiche mise à jour le {formatDate(q.date_maj)}.</p>
         <ol className="progression-etapes" aria-label="Étapes">
           {etapes.map((e, i) => (
@@ -107,6 +123,15 @@ function Parcours({ q }: { q: Question }) {
           </h2>
           {/* Une fois les chiffres affichés, le mini-jeu n'est plus jouable : la réponse est à l'écran. */}
           {e.cle === 'estimation' && <MiniJeuEstimation question={q} verrouille={nbVisibles > i + 1} />}
+          {interactif && e.cle === 'paris' && <Paris q={q} parcours={interactif} verrouille={nbVisibles > i + 1} />}
+          {interactif && e.cle === 'reperes' && <Reperes q={q} parcours={interactif} graine={graine} />}
+          {interactif && e.cle === 'debat' && (
+            <>
+              <Debat q={q} parcours={interactif} graine={graine} votes={votes} onVote={(k, v) => setVotes((x) => ({ ...x, [k]: v }))} />
+              <Experts q={q} />
+            </>
+          )}
+          {interactif && e.cle === 'reponse' && <BilanDebat parcours={interactif} votes={votes} />}
           {e.cle === 'tableau' && <TableauDeBord q={q} />}
           {e.cle === 'arguments' && <Arguments q={q} graine={graine} />}
           {e.cle === 'propositions' && <Propositions q={q} graine={graine} />}
@@ -114,7 +139,8 @@ function Parcours({ q }: { q: Question }) {
         </section>
       ))}
 
-      {nbVisibles < etapes.length && (
+      {pariManquant && <p className="muet">Fais ton premier pari pour continuer.</p>}
+      {nbVisibles < etapes.length && !pariManquant && (
         <p>
           <button
             type="button"
@@ -162,12 +188,7 @@ function Arguments({ q, graine }: { q: Question; graine: number }) {
         {melanges.map((x) => <CarteArgument key={x.cle} argument={x.a} camp={x.camp} />)}
       </div>
 
-      <div className="carte">
-        <h3>Ce que disent les experts</h3>
-        <p><strong>{LIBELLES_CONSENSUS[q.consensus_experts]}</strong></p>
-        {q.consensus_note.trim() !== '' && <p>{q.consensus_note}</p>}
-        {q.consensus_experts !== 'non_applicable' && <SourcesDepliables ids={q.consensus_source_ids} />}
-      </div>
+      <Experts q={q} />
 
       {q.cout_estime && (
         <div className="carte">
@@ -183,6 +204,17 @@ function Arguments({ q, graine }: { q: Question; graine: number }) {
           <SourcesDepliables ids={q.cout_estime.source_ids} />
         </div>
       )}
+    </div>
+  )
+}
+
+function Experts({ q }: { q: Question }) {
+  return (
+    <div className="carte">
+      <h3>Ce que disent les experts</h3>
+      <p><strong>{LIBELLES_CONSENSUS[q.consensus_experts]}</strong></p>
+      {q.consensus_note.trim() !== '' && <p><TexteLexique texte={q.consensus_note} /></p>}
+      {q.consensus_experts !== 'non_applicable' && <SourcesDepliables ids={q.consensus_source_ids} />}
     </div>
   )
 }
@@ -273,7 +305,7 @@ function EtapeReponse({ q, graine }: { q: Question; graine: number }) {
           <button type="button" className="bouton bouton-secondaire" onClick={() => ouvrir()}>Modifier ma réponse</button>
         </div>
 
-        <section className="bonus pile" aria-labelledby="avocat-titre">
+        {!q.parcours && <section className="bonus pile" aria-labelledby="avocat-titre">
           <h3 id="avocat-titre">Avocat du diable</h3>
           <p className="muet">
             {reponse.position !== null && reponse.position !== 0
@@ -284,7 +316,7 @@ function EtapeReponse({ q, graine }: { q: Question; graine: number }) {
           <button type="button" className="bouton bouton-secondaire" onClick={() => ouvrir('avocat_du_diable')}>
             Cet argument me fait revoir ma réponse
           </button>
-        </section>
+        </section>}
 
         {tensions.length > 0 && (
           <section className="bonus carte pile" aria-labelledby="coherence-titre">
