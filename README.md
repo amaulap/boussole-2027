@@ -19,7 +19,7 @@ il est d'accord et pourquoi. L'app ne dit jamais pour qui voter.
 ## État actuel (prototype)
 
 3 thèmes : finances publiques, énergie, justice. Version 2 : les 16 questions suivent le même parcours
-(pari, faits et cartes, débat, propositions anonymes, avis). Chiffres obtenus le 2026-12-24 avec `npm run validate-content` et
+(pari, faits et cartes, débat, avis). Chiffres obtenus le 2026-12-24 avec `npm run validate-content` et
 `npm run check-sources` (à relancer pour les valeurs à jour) :
 
 - 3 thèmes, 16 questions, 49 indicateurs, 607 sources, 250 cartes, 41 mots expliqués, 35 candidats et partis (19 candidats, 16 partis) ;

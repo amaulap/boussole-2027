@@ -81,7 +81,7 @@ export default function Limites() {
         <li>
           <strong>Candidats et partis</strong> : un candidat qui reprend les positions de son parti a, sur ces questions,
           exactement le même score que lui. C’est pourquoi candidats et partis sont classés dans deux listes séparées :
-          sinon, un camp représenté deux fois occuperait deux places d’une même liste, souvent « ex æquo ».
+          sinon, un camp représenté deux fois occuperait deux places d’une même liste, souvent « ex æquo ».
         </li>
         <li>
           <strong>Promesses et votes passés</strong> : quand les deux existent, le score retient la promesse ; un écart

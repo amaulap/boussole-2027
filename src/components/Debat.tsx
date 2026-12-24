@@ -5,6 +5,7 @@
  */
 import type { ParcoursInteractif, Question } from '../content/schemas'
 import { melanger } from '../util/aleatoire'
+import { insecables } from '../util/lexique'
 import CarteArgument from './CarteArgument'
 import { LiensCartes } from './Creuser'
 
@@ -35,7 +36,7 @@ export default function Debat({ q, parcours, graine, votes, onVote }: {
               {camps.map((c) => (
                 <details key={c.camp} className="duel-camp">
                   <summary>
-                    <span><span className="camp">{c.camp === 'pour' ? 'Pour la mesure' : 'Contre la mesure'}</span>{c.accroche}</span>
+                    <span><span className="camp">{c.camp === 'pour' ? 'Pour la mesure' : 'Contre la mesure'}</span>{insecables(c.accroche)}</span>
                   </summary>
                   <CarteArgument argument={c.a} />
                 </details>

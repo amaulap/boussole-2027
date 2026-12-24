@@ -11,7 +11,7 @@ import {
 } from 'recharts'
 import type { Indicateur } from '../content/schemas'
 import { indicateurParId } from '../content/load'
-import { enUnite, formatNombre, formatValeur } from '../util/format'
+import { enUnite, formatNombre, formatPeriode, formatValeur } from '../util/format'
 import { nomPays } from '../util/pays'
 import EtiquetteNature from './EtiquetteNature'
 import SourcesDepliables from './SourcesDepliables'
@@ -30,11 +30,11 @@ interface Barre {
 function barresComparaison(ind: Indicateur): Barre[] {
   const comp = ind.comparaisons_ue ?? []
   if (comp.length === 0) return []
-  const barres: Barre[] = comp.map((c) => ({ code: c.pays, nom: `${nomPays(c.pays)} (${c.periode})`, valeur: c.valeur, periode: c.periode, france: c.pays === 'FR' }))
+  const barres: Barre[] = comp.map((c) => ({ code: c.pays, nom: `${nomPays(c.pays)} (${formatPeriode(c.periode)})`, valeur: c.valeur, periode: c.periode, france: c.pays === 'FR' }))
   const periodes = new Set(comp.map((c) => c.periode))
   // France : seulement à une période présente dans les comparaisons (jamais de mélange silencieux de périodes).
   const fr = [...ind.serie].reverse().find((p) => periodes.has(p.periode))
-  if (fr && !comp.some((c) => c.pays === 'FR')) barres.push({ code: 'FR', nom: `France (${fr.periode})`, valeur: fr.valeur, periode: fr.periode, france: true })
+  if (fr && !comp.some((c) => c.pays === 'FR')) barres.push({ code: 'FR', nom: `France (${formatPeriode(fr.periode)})`, valeur: fr.valeur, periode: fr.periode, france: true })
   return barres.sort((a, b) => b.valeur - a.valeur)
 }
 
@@ -42,8 +42,8 @@ function resumeSerie(ind: Indicateur): string {
   const s = ind.serie
   const premier = s[0]
   const dernier = s[s.length - 1]
-  if (s.length === 1) return `${ind.titre} : ${formatValeur(premier.valeur, ind.unite)} en ${premier.periode}.`
-  return `${ind.titre} : de ${formatValeur(premier.valeur, ind.unite)} en ${premier.periode} à ${formatValeur(dernier.valeur, ind.unite)} en ${dernier.periode} (${s.length} points).`
+  if (s.length === 1) return `${ind.titre} : ${formatValeur(premier.valeur, ind.unite)} en ${formatPeriode(premier.periode)}.`
+  return `${ind.titre} : de ${formatValeur(premier.valeur, ind.unite)} en ${formatPeriode(premier.periode)} à ${formatValeur(dernier.valeur, ind.unite)} en ${formatPeriode(dernier.periode)} (${s.length} points).`
 }
 
 export default function GraphIndicateur({ indicateur: ind }: { indicateur: Indicateur }) {
@@ -68,7 +68,7 @@ export default function GraphIndicateur({ indicateur: ind }: { indicateur: Indic
             <ResponsiveContainer width="100%" height={220}>
               <LineChart data={ind.serie} margin={{ top: 8, right: 12, bottom: 4, left: 0 }} accessibilityLayer={false}>
                 <CartesianGrid stroke="var(--graphe-grille)" vertical={false} />
-                <XAxis dataKey="periode" tick={AXE} stroke="var(--graphe-axe)" />
+                <XAxis dataKey="periode" tickFormatter={(p: string) => formatPeriode(p, true)} tick={AXE} stroke="var(--graphe-axe)" />
                 <YAxis tick={AXE} stroke="var(--graphe-axe)" width={56} tickFormatter={(v: number) => formatNombre(v)} />
                 <Tooltip formatter={(v) => [formatValeur(Number(v), ind.unite), ind.titre]} />
                 <Line type="monotone" dataKey="valeur" stroke="var(--graphe-serie)" strokeWidth={2} dot={{ r: 4, fill: 'var(--graphe-serie)' }} isAnimationActive={false} />
@@ -116,7 +116,7 @@ export default function GraphIndicateur({ indicateur: ind }: { indicateur: Indic
           </thead>
           <tbody>
             {ind.serie.map((p) => (
-              <tr key={p.periode}><td>{p.periode}</td><td>{formatNombre(p.valeur)}</td></tr>
+              <tr key={p.periode}><td>{formatPeriode(p.periode)}</td><td>{formatNombre(p.valeur)}</td></tr>
             ))}
           </tbody>
         </table>

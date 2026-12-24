@@ -767,7 +767,7 @@
           ]
         }
       ],
-      "limites": "Simulations de l'administration fiscale citées par le Sénat (2026), sur des données anciennes actualisées. Le document ne dit pas si les réactions des contribuables sont comptées. Sans les biens professionnels, les plus grandes fortunes resteraient en partie épargnées.",
+      "limites": "Simulations de l'administration fiscale citées par le Sénat (2026), sur des données anciennes actualisées. Le document ne dit pas si les réactions des contribuables sont comptées. Sans les biens professionnels, les plus grandes fortunes resteraient en partie épargnées. Ne pas créer d'impôt minimum reste un choix possible.",
       "source_ids": [
         "pat_senat_760",
         "pat_cpo_patrimoine"

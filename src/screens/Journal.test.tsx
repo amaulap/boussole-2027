@@ -1,4 +1,5 @@
 // @vitest-environment jsdom
+import { insecables } from '../util/lexique'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { cleanup, fireEvent, render, screen } from '@testing-library/react'
 import { content } from '../content/load'
@@ -28,7 +29,7 @@ describe('Journal', () => {
     const entrees = document.querySelectorAll('.journal-entree')
     expect(entrees.length).toBe(1) // la première réponse est masquée par défaut
     const t = entrees[0].textContent ?? ''
-    expect(t).toContain(q.intitule)
+    expect(t).toContain(insecables(q.intitule))
     expect(t).toContain('Plutôt contre (importance faible)')
     expect(t).toContain('Fortement pour (importance forte)')
     expect(t).toContain('Avocat du diable')
@@ -47,7 +48,7 @@ describe('Journal', () => {
     fireEvent.change(screen.getByLabelText('Thème'), { target: { value: q1.theme_id } })
     const restantes = document.querySelectorAll('.journal-entree')
     expect(restantes.length).toBe(1)
-    expect(restantes[0].textContent).toContain(q1.intitule)
+    expect(restantes[0].textContent).toContain(insecables(q1.intitule))
     expect(restantes[0].textContent).toContain('Je ne sais pas')
   })
 

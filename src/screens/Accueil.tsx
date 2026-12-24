@@ -32,17 +32,14 @@ export default function Accueil() {
         </li>
         <li>
           <strong>Écoute les deux camps</strong>, face à face sur les vrais points de désaccord. Chaque argument est
-          étiqueté « fait », « projection » ou « valeur ».
+          étiqueté « fait », « projection » ou « valeur ».
         </li>
         <li>
-          <strong>Découvre des propositions anonymes</strong> (« Proposition A, B, C… ») : tu ne sais pas qui les défend.
+          <strong>Donne ta position</strong> (de « fortement contre » à « fortement pour ») et l’importance que tu accordes
+          à la question. Tu peux aussi répondre « je ne sais pas ».
         </li>
         <li>
-          <strong>Donne ta position</strong> (de « fortement contre » à « fortement pour ») et l’importance que tu accordes
-          à la question. Tu peux aussi répondre « je ne sais pas ».
-        </li>
-        <li>
-          <strong>À la fin, l’anonymat est levé</strong> : tu vois avec qui tu es d’accord, sur quoi, et à quel point ce
+          <strong>À la fin seulement, les noms apparaissent</strong> : tu vois avec qui tu es d’accord, sur quoi, et à quel point ce
           résultat dépend du poids que tu donnes à chaque thème.
         </li>
       </ol>
@@ -54,7 +51,7 @@ export default function Accueil() {
           <ul>
             <li>Même présentation pour tous les candidats et tous les partis.</li>
             <li>Au moins deux arguments pour et deux contre par question, dans leur version la plus solide.</li>
-            <li>Ordre des arguments et des propositions tiré au hasard.</li>
+            <li>Ordre des arguments tiré au hasard : aucun camp ne parle toujours en premier.</li>
             <li>Chaque chiffre et chaque position renvoient à une source consultable.</li>
             <li>La méthode de calcul est entièrement publiée.</li>
           </ul>

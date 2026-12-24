@@ -20,9 +20,11 @@
       "source_ids": []
     },
     {
-      "texte": "À 16 ou 17 ans, l'auteur des faits les plus graves comprend en règle générale la portée de ses actes ; le juge devrait pouvoir le sanctionner comme un majeur sans avoir à démontrer une situation exceptionnelle, tout en conservant une justice spécialisée et des mesures éducatives.",
+      "texte": "L'exception prévue par la loi ne sert presque jamais : selon le ministère de la Justice, l'atténuation a été écartée 22 fois en 2023. Or, à 16 ou 17 ans, l'auteur des faits les plus graves comprend en règle générale la portée de ses actes : le juge devrait pouvoir le sanctionner comme un majeur sans avoir à démontrer une situation exceptionnelle, tout en conservant une justice spécialisée et des mesures éducatives.",
       "nature": "valeur",
-      "source_ids": []
+      "source_ids": [
+        "min_an_3482"
+      ]
     }
   ],
   "arguments_contre": [

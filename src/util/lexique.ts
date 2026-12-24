@@ -56,4 +56,4 @@ export function questionsDuTerme(t: Terme, questions: Question[]): Question[] {
 }
 
 /** Espaces insécables avant la ponctuation double et le signe %, pour ne pas les laisser seuls en début de ligne. */
-export const insecables = (t: string) => t.replace(/ ([?!:;%»])/g, '\u00a0$1').replace(/« /g, '«\u00a0')
+export const insecables = (t: string) => t.replace(/ ([?!:;%»€])/g, '\u00a0$1').replace(/« /g, '«\u00a0')

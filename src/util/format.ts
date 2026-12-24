@@ -36,6 +36,15 @@ export function formatPourcentSigne(p: number): string {
   return `${pct.format(p)} %`
 }
 
+/** Période d'une série, en clair : « 2026-S1 » -> « 1er semestre 2026 » (ou « S1 2026 » sur un axe), « 30/06/2026 » -> « juin 2026 ». */
+export function formatPeriode(p: string, court = false): string {
+  const s = /^(\d{4})-S([12])$/.exec(p)
+  if (s) return court ? `S${s[2]} ${s[1]}` : `${s[2] === '1' ? '1er' : '2e'} semestre ${s[1]}`
+  const j = /^\d{2}\/(\d{2})\/(\d{4})$/.exec(p)
+  if (j) return new Intl.DateTimeFormat('fr-FR', { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(Date.UTC(Number(j[2]), Number(j[1]) - 1, 1)))
+  return p
+}
+
 /** AAAA-MM-JJ -> « 17 décembre 2026 » (sans décalage de fuseau). */
 export function formatDate(iso: string): string {
   const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(iso)

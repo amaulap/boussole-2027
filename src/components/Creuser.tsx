@@ -7,6 +7,7 @@ import { createPortal } from 'react-dom'
 import { carteParId } from '../content/load'
 import { ANGLES, type Carte } from '../content/schemas'
 import { store, useEtat } from '../state/store'
+import { melanger, nouvelleGraine } from '../util/aleatoire'
 import { insecables } from '../util/lexique'
 import SourcesDepliables from './SourcesDepliables'
 import TexteLexique from './TexteLexique'
@@ -71,6 +72,7 @@ export function GrilleCartes({ ids }: { ids: string[] }) {
 
 function FenetreCarte({ depart, onFermer }: { depart: string; onFermer: () => void }) {
   const [chemin, setChemin] = useState([depart])
+  const [graine] = useState(nouvelleGraine) // aucun camp ne parle toujours en premier
   const ref = useRef<HTMLDialogElement>(null)
   const titre = useRef<HTMLHeadingElement>(null)
   const id = chemin[chemin.length - 1]
@@ -110,7 +112,7 @@ function FenetreCarte({ depart, onFermer }: { depart: string; onFermer: () => vo
         <ul className="carte-points">{c.points.map((p) => <li key={p}><TexteLexique texte={p} /></li>)}</ul>
         {c.camps && (
           <div className="carte-camps">
-            {c.camps.map((x) => <div key={x.titre}><strong>{x.titre}</strong><p><TexteLexique texte={x.texte} /></p></div>)}
+            {melanger(c.camps, graine).map((x) => <div key={x.titre}><strong>{x.titre}</strong><p><TexteLexique texte={x.texte} /></p></div>)}
           </div>
         )}
         <SourcesDepliables ids={c.source_ids} />

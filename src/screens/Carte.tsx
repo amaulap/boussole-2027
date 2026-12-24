@@ -1,3 +1,4 @@
+import { insecables } from '../util/lexique'
 import { content } from '../content/load'
 import { href } from '../router'
 import { useEtat } from '../state/store'
@@ -54,7 +55,7 @@ export default function Carte() {
                       return (
                         <li key={q.id}>
                           <span className="etat-question">{statut}</span>
-                          <a href={href({ nom: 'question', id: q.id })}>{q.intitule}</a>
+                          <a href={href({ nom: 'question', id: q.id })}>{insecables(q.intitule)}</a>
                         </li>
                       )
                     })}

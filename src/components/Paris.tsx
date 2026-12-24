@@ -7,7 +7,7 @@ import { useEffect, useRef, useState } from 'react'
 import type { Indicateur, Pari, ParcoursInteractif, Question } from '../content/schemas'
 import { indicateurParId } from '../content/load'
 import { store, useEtat } from '../state/store'
-import { enUnite, formatEcart, formatNombre, formatValeur } from '../util/format'
+import { enUnite, formatEcart, formatNombre, formatPeriode, formatValeur } from '../util/format'
 import { classement, clePari, partiesCourbe } from '../util/paris'
 import { nomPays } from '../util/pays'
 import ClassementAGlisser from './ClassementAGlisser'
@@ -95,7 +95,7 @@ function ReponseCurseur({ pari, ind, devine }: { pari: PariCurseur; ind: Indicat
   const reel = ind.serie.find((x) => x.periode === pari.periode)
   if (!reel) return <p className="alerte">Donnée non disponible.</p>
   const largeur = (v: number) => `${((v - pari.min) / (pari.max - pari.min)) * 100}%`
-  const lignes = [...(devine === undefined ? [] : [{ nom: 'Ton pari', v: devine, reel: false }]), { nom: `Réalité (${reel.periode})`, v: reel.valeur, reel: true }]
+  const lignes = [...(devine === undefined ? [] : [{ nom: 'Ton pari', v: devine, reel: false }]), { nom: `Réalité (${formatPeriode(reel.periode)})`, v: reel.valeur, reel: true }]
   const ecart = devine === undefined ? null : Math.abs(devine - reel.valeur) / (pari.max - pari.min)
   return (
     <div>
@@ -149,7 +149,7 @@ function Classement({ pari, ind, devine, revele, onJouer }: {
           </div>
         ))}
       </dl>
-      <p className="muet petit">{ind.titre}, {enUnite(ind.unite)}, {pari.periode}.</p>
+      <p className="muet petit">{ind.titre}, {enUnite(ind.unite)}, {formatPeriode(pari.periode)}.</p>
     </div>
   )
 }

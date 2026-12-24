@@ -597,7 +597,7 @@
     "question": "Combien y a-t-il de fonctionnaires, et combien de départs ?",
     "en_bref": "5,9 millions d'agents publics, et environ 144 000 nouvelles retraites en 2025.",
     "points": [
-      "Fin 2024 : 2,6 millions travaillent pour l'État, 2 millions pour les collectivités locales et 1,2 million dans les hôpitaux publics. Tous n'ont pas le statut de fonctionnaire.",
+      "Fin 2024 : 2,6 millions travaillent pour l'État, 2 millions pour les collectivités locales et 1,25 million dans les hôpitaux publics. Tous n'ont pas le statut de fonctionnaire.",
       "En 2025, 144 000 nouvelles retraites ont été versées, militaires et contractuels compris. Cela ne fait pas exactement autant de postes libérés.",
       "Dans l'État seul, la Cour des comptes prévoit 408 000 départs entre 2026 et 2032.",
       "Elle met à part la justice, l'intérieur, les armées et la recherche, où des embauches sont prévues par la loi. Il reste alors 220 000 départs. En remplacer la moitié ferait 110 000 postes en moins.",
@@ -649,7 +649,7 @@
     "question": "A-t-on déjà essayé de ne pas remplacer les départs ?",
     "en_bref": "Oui, dans l'État, entre 2008 et 2012. Le bilan officiel est mitigé.",
     "points": [
-      "La réforme s'appelait la RGPP. 150 000 emplois de l'État ont été supprimés entre 2008 et 2012, grâce aux départs à la retraite. Toutes ne viennent pas de cette réforme : sur 2009-2012, les inspections lui en rattachent un peu plus de la moitié.",
+      "La réforme s'appelait la RGPP. 150 000 emplois de l'État ont été supprimés entre 2008 et 2012, grâce aux départs à la retraite. Tous ne viennent pas de cette réforme : sur 2009-2012, les inspections lui en rattachent un peu plus de la moitié.",
       "Toute la réforme devait économiser 12,3 milliards fin 2012. La direction du budget en attendait finalement 11,9. La part due aux seuls postes supprimés n'est pas isolée.",
       "Une partie du gain devait être rendue aux agents en augmentations. En 2009, cela a coûté 700 millions d'euros au lieu des 430 prévus.",
       "Selon trois inspections de l'État, des postes ont été supprimés avant que les services aient gagné en efficacité, ce qui a compliqué la réforme.",
@@ -1431,9 +1431,9 @@
   },
   {
     "id": "eol_facture",
-    "angle": "qui",
-    "question": "Ma facture baisse-t-elle grâce aux éoliennes ?",
-    "en_bref": "Le prix de marché baisse, mais le système coûte plus cher hors crise. Et l'aide est payée par le budget.",
+    "angle": "idees_recues",
+    "question": "« Les éoliennes font baisser ma facture » : vrai ?",
+    "en_bref": "Pas si simple. Le prix de marché baisse, mais le système coûte plus cher hors crise. Et l'aide est payée par le budget.",
     "points": [
       "Selon la CRE, l'éolien et le solaire ajoutés entre 2020 et 2025 ont fait baisser le prix de marché en 2025, soit environ 8 milliards d'économies pour l'ensemble des consommateurs.",
       "Mais le coût complet du système électrique a été plus élevé de 2,7 milliards cette année-là, à consommation égale.",
@@ -2463,7 +2463,7 @@
     "id": "v35_bornes",
     "angle": "solutions",
     "question": "Et sans garage, on recharge où ?",
-    "en_bref": "Sur les bornes publiques, ou en faisant équiper son immeuble. C'est un vrai frein.",
+    "en_bref": "Sur les bornes publiques, ou en faisant équiper son immeuble. La filière y voit un vrai frein à l'achat.",
     "suite": [
       "v35_reseau",
       "v35_prix"
@@ -2631,8 +2631,8 @@
   },
   {
     "id": "dep_sens_baisser",
-    "angle": "fonctionnement",
-    "question": "« Baisser la dépense », est-ce dépenser moins d’euros ?",
+    "angle": "idees_recues",
+    "question": "« Baisser la dépense, c’est forcément couper » : vrai ?",
     "en_bref": "Pas forcément : elle peut monter en euros et baisser quand même par rapport à la richesse du pays.",
     "points": [
       "« En valeur », on compte les euros. « En volume », on retire la hausse des prix. « En part du PIB », on compare à la richesse créée.",
@@ -2918,9 +2918,9 @@
   },
   {
     "id": "eff_evolution",
-    "angle": "origine",
-    "question": "Le nombre d’agents publics augmente-t-il ?",
-    "en_bref": "Oui : environ 475 000 de plus entre 2012 et 2024, un peu plus vite que la population.",
+    "angle": "idees_recues",
+    "question": "« Il y a de moins en moins d’agents publics » : vrai ?",
+    "en_bref": "Non : environ 475 000 de plus entre 2012 et 2024, un peu plus vite que la population.",
     "points": [
       "La hausse est de 8,8 % en douze ans, avec 168 000 agents de plus pour l’État, 188 000 pour les collectivités et 119 000 pour les hôpitaux.",
       "On est passé de 83 à 85 agents pour 1 000 habitants.",
@@ -3019,7 +3019,7 @@
     "id": "eff_metiers",
     "angle": "qui",
     "question": "Manque-t-on de professeurs, de soignants, de policiers ?",
-    "en_bref": "Pour les professeurs, les concours 2026 se sont remplis bien mieux, mais pas partout.",
+    "en_bref": "Pour les professeurs, les concours 2026 se sont remplis bien mieux, mais pas partout. Pour les soignants et les policiers, nous n’avons pas de chiffre solide.",
     "points": [
       "En 2026, les concours externes publics ont recruté 97,3 admis pour 100 postes dans le primaire et 95,8 dans le secondaire.",
       "Les difficultés restent concentrées : Créteil, Versailles et la Guyane n’ont pas rempli tous leurs postes du primaire.",
@@ -4340,9 +4340,9 @@
   },
   {
     "id": "min_chiffres",
-    "angle": "enjeu",
-    "question": "La délinquance des mineurs augmente-t-elle ?",
-    "en_bref": "Moins de mineurs sont mis en cause au total, mais les homicides et les violences sexuelles augmentent. Les chiffres restent fragiles.",
+    "angle": "idees_recues",
+    "question": "« La délinquance des mineurs n’augmente pas » : vrai ?",
+    "en_bref": "En partie. Moins de mineurs sont mis en cause au total, mais les homicides et les violences sexuelles augmentent. Les chiffres restent fragiles.",
     "points": [
       "Une mission du ministère de la Justice (2025) constate une baisse du nombre de mineurs mis en cause, à lire avec prudence.",
       "Pour les homicides élucidés, on est passé de 34 mineurs mis en cause en 2016 à 119 en 2024, après 129 en 2023.",

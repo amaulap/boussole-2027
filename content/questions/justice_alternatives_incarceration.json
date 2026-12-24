@@ -30,7 +30,7 @@
       ]
     },
     {
-      "texte": "La prison seule récidive beaucoup : 34,2 % des sortants de 2020 ont été de nouveau condamnés pour des faits commis dans l'année ; le taux atteint 36,9 % après une sortie sans aménagement, contre 29,9 % après une sortie aménagée (écart brut).",
+      "texte": "Beaucoup de sortants de prison récidivent : 34,2 % des sortants de 2020 ont été de nouveau condamnés pour des faits commis dans l'année ; le taux atteint 36,9 % après une sortie sans aménagement, contre 29,9 % après une sortie aménagée (écart brut).",
       "nature": "fait",
       "source_ids": [
         "jus_sser_irj27_recidive_sortants"

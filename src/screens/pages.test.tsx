@@ -1,4 +1,5 @@
 // @vitest-environment jsdom
+import { insecables } from '../util/lexique'
 import { act, cleanup, fireEvent, render, screen } from '@testing-library/react'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { content } from '../content/load'
@@ -56,7 +57,7 @@ describe('rendu des pages', () => {
     expect(quetes.length).toBe(attendus.length)
     attendus.forEach((a, i) => expect(quetes[i]).toContain(a))
     for (const q of content.questions) {
-      expect(screen.getByRole('link', { name: q.intitule }).getAttribute('href')).toBe(`#/question/${q.id}`)
+      expect(screen.getByRole('link', { name: insecables(q.intitule) }).getAttribute('href')).toBe(`#/question/${q.id}`)
     }
   })
 

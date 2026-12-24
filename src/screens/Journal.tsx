@@ -2,6 +2,7 @@
  * Journal de bord (cahier des charges §4.2) : historique des changements d'avis du joueur
  * et de ce qui les a provoqués. Les données viennent uniquement du stockage local.
  */
+import { insecables } from '../util/lexique'
 import { useId, useState } from 'react'
 import { content, questionParId, themeParId } from '../content/load'
 import { href } from '../router'
@@ -90,7 +91,7 @@ export default function Journal() {
                     </p>
                     <p className="journal-question">
                       {q ? (
-                        <a href={href({ nom: 'question', id: q.id })}>{q.intitule}</a>
+                        <a href={href({ nom: 'question', id: q.id })}>{insecables(q.intitule)}</a>
                       ) : (
                         <>Question retirée du contenu ({e.question_id})</>
                       )}

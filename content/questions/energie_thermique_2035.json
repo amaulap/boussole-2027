@@ -39,7 +39,7 @@
   ],
   "arguments_contre": [
     {
-      "texte": "Le rythme reste très inégal en Europe : en 2025, les voitures 100 % électriques ne représentaient que 17,3 % des voitures neuves dans l'UE, 8,7 % en Espagne et 6,1 % en Italie. À neuf ans de l'échéance, imposer 100 % reviendrait, à l'échelle de l'UE, à remplacer plus des quatre cinquièmes des ventes actuelles.",
+      "texte": "Le rythme reste très inégal en Europe : en 2025, les voitures 100 % électriques ne représentaient que 17,3 % des voitures neuves dans l'UE, 8,7 % en Espagne et 6,1 % en Italie. À huit ans de l'échéance, imposer 100 % reviendrait, à l'échelle de l'UE, à remplacer plus des quatre cinquièmes des ventes actuelles.",
       "nature": "fait",
       "source_ids": [
         "ene_eurostat_voitures_neuves"

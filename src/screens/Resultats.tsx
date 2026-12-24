@@ -149,8 +149,8 @@ export default function Resultats() {
         </p>
         {noteRetirees}
         <p>
-          Jusqu’ici, les propositions étaient anonymes. En continuant, tu découvres quels candidats et partis les
-          défendent, et à quel point tu es d’accord avec chacun.
+          Jusqu’ici, aucune position de candidat ni de parti ne t’a été montrée. En continuant, tu découvres qui
+          défend quoi, et à quel point tu es d’accord avec chacun.
         </p>
         <p>Tu pourras toujours répondre à d’autres questions ensuite : le classement se mettra à jour.</p>
         <div className="actions">

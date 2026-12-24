@@ -10,9 +10,9 @@ import './pages.css'
  * avec les mêmes formules que le moteur (src/engine/score.ts).
  */
 const EXEMPLE: Array<{ question: string; joueur: ValeurPosition; candidat: ValeurPosition | null; importance: number; poidsTheme: number }> = [
-  { question: 'Question 1 (thème « Alpha »)', joueur: 2, candidat: 1, importance: 2, poidsTheme: 1 },
-  { question: 'Question 2 (thème « Bêta »)', joueur: -1, candidat: 2, importance: 1, poidsTheme: 0.5 },
-  { question: 'Question 3 (thème « Bêta »)', joueur: 0, candidat: null, importance: 3, poidsTheme: 0.5 },
+  { question: 'Question 1 (thème « Alpha »)', joueur: 2, candidat: 1, importance: 2, poidsTheme: 1 },
+  { question: 'Question 2 (thème « Bêta »)', joueur: -1, candidat: 2, importance: 1, poidsTheme: 0.5 },
+  { question: 'Question 3 (thème « Bêta »)', joueur: 0, candidat: null, importance: 3, poidsTheme: 0.5 },
 ]
 
 /** Échelle des positions, de -2 à +2 (table « nuance contre désaccord », calculée par le moteur). */
@@ -62,12 +62,12 @@ export default function Methode() {
           question du score sans la retirer de la couverture.
         </li>
         <li>
-          <strong>« Je ne sais pas »</strong> : la question est exclue du score <em>et</em> de la couverture.
+          <strong>« Je ne sais pas »</strong> : la question est exclue du score <em>et</em> de la couverture.
         </li>
       </ul>
 
       <h2>2. Les formules</h2>
-      <p>Pour chaque question <code>q</code> à laquelle tu as répondu (hors « je ne sais pas ») et chaque candidat ou parti <code>c</code> :</p>
+      <p>Pour chaque question <code>q</code> à laquelle tu as répondu (hors « je ne sais pas ») et chaque candidat ou parti <code>c</code> :</p>
       <pre className="formule" role="region" aria-label="Formules du score" tabIndex={0}>{`accord(q, c)  = 1 − |ta position − position de c| / 4     (entre 0 et 1)
 poids(q)      = ton importance(q) × poids du thème de q
 score(c)      = Σ accord × poids  /  Σ poids
@@ -81,7 +81,7 @@ couverture(c) = nb de questions où c est positionné
         </li>
         <li>
           Le <strong>poids du thème</strong> se règle avec un curseur de 0 à 100 % sur l’écran des résultats. Par défaut,
-          tous les thèmes sont à 100 % (poids égaux). Un bouton « remettre les poids à égalité » rétablit ce réglage.
+          tous les thèmes sont à 100 % (poids égaux). Un bouton « remettre les poids à égalité » rétablit ce réglage.
         </li>
         <li>
           Si la somme des poids est nulle pour un candidat (aucune question positionnée, ou toutes les importances à 0),
@@ -92,7 +92,7 @@ couverture(c) = nb de questions où c est positionné
           n’est pas comparable à un candidat positionné sur tous.
         </li>
         <li>
-          Le détail par thème compte les questions « en accord » : celles où l’écart est de 0 ou 1 cran (accord ≥ 0,75).
+          Le détail par thème compte les questions « en accord » : celles où l’écart est de 0 ou 1 cran (accord ≥ 0,75).
         </li>
       </ul>
 
@@ -125,8 +125,8 @@ couverture(c) = nb de questions où c est positionné
         </table>
       </div>
       <p>
-        Conséquence : « plutôt pour » face à « plutôt contre » (+1 / -1), deux camps opposés, donne le même accord (
-        {pct(accord(1, -1))}) que « fortement pour » face à « neutre » (+2 / 0), une différence d’intensité sans
+        Conséquence : « plutôt pour » face à « plutôt contre » (+1 / -1), deux camps opposés, donne le même accord (
+        {pct(accord(1, -1))}) que « fortement pour » face à « neutre » (+2 / 0), une différence d’intensité sans
         opposition ({pct(accord(2, 0))}). L’échelle traite donc une nuance et un désaccord de camp de la même façon
         lorsqu’ils sont séparés par le même nombre de crans.
       </p>
@@ -138,11 +138,10 @@ couverture(c) = nb de questions où c est positionné
 
       <h3>Seules les positions vérifiées comptent</h3>
       <p>
-        Une position n’entre dans le calcul que si son statut est <strong>« vérifié »</strong> (source primaire citée et
-        datée : programme, déclaration publique ou vote au Parlement). Les positions « à vérifier » et « non positionné »
+        Une position n’entre dans le calcul que si son statut est <strong>« vérifié »</strong> (source primaire citée et
+        datée : programme, déclaration publique ou vote au Parlement). Les positions « à vérifier » et « non positionné »
         sont exclues du score : pour ce candidat, la question compte comme non positionnée et fait baisser sa
-        couverture. Pendant la phase à l’aveugle, elles sont seulement comptées (« N sans position vérifiée ») ; après
-        la révélation, le détail par question indique pour chacun « position à vérifier » ou « non positionné ».
+        couverture. Après la révélation, le détail par question indique pour chacun « position à vérifier » ou « non positionné ».
       </p>
 
       <h3>Promesse ou vote passé</h3>
@@ -150,14 +149,14 @@ couverture(c) = nb de questions où c est positionné
         Pour une même question, un candidat ou un parti peut avoir une <strong>promesse</strong> (programme ou
         déclaration) et un <strong>vote réel</strong> au Parlement. C’est la promesse qui entre dans le score : elle dit
         ce qui est proposé pour 2027. Le vote est affiché à part, comme position passée. S’il n’y a pas de promesse
-        vérifiée, le vote réel sert de position (étiqueté « vote au Parlement »).
+        vérifiée, le vote réel sert de position (étiqueté « vote au Parlement »).
       </p>
 
       <h2>3. Exemple de calcul</h2>
       <div className="encadre exemple" role="note" aria-label="Exemple pédagogique">
         <p>
-          <strong>Exemple pédagogique, pas une donnée.</strong> Le joueur, la « Proposition X », les thèmes « Alpha » et
-          « Bêta » et toutes les valeurs ci-dessous sont imaginaires. Ils servent seulement à montrer le calcul.
+          <strong>Exemple pédagogique, pas une donnée.</strong> Le joueur, la « Proposition X », les thèmes « Alpha » et
+          « Bêta » et toutes les valeurs ci-dessous sont imaginaires. Ils servent seulement à montrer le calcul.
         </p>
         <div className="table-defile" role="region" aria-label="Tableau de l’exemple de calcul" tabIndex={0}>
           <table>
@@ -206,10 +205,10 @@ couverture(c) = nb de questions où c est positionné
       <p>
         Pour chaque thème, l’app fait varier le poids de <em>ce seul thème</em> de 0 à 100 %, les autres restant fixes,
         et cherche le seuil à partir duquel le premier du classement change. Elle l’affiche en clair, par exemple :
-        « si tel thème compte pour plus de N %, tel candidat passe devant tel autre ». Si aucun poids de ce thème ne
+        « si tel thème compte pour plus de N %, tel candidat passe devant tel autre ». Si aucun poids de ce thème ne
         change le premier, ton classement en tête ne dépend pas du poids de ce thème. Si le nouveau premier ne reste en
         tête que sur une partie de la plage (par exemple, à 0 % son score n’est plus calculable), la phrase donne les
-        deux bornes : « plus de N % et moins de M % ». Les seuils sont arrondis vers l’intérieur de la plage, pour que la
+        deux bornes : « plus de N % et moins de M % ». Les seuils sont arrondis vers l’intérieur de la plage, pour que la
         phrase reste vraie. Candidats et partis sont classés séparément, chacun avec son propre test. En cas d’égalité
         en tête, l’un des ex æquo est pris comme référence par une règle technique (couverture la plus élevée, puis
         ordre des identifiants internes), qui ne traduit aucune préférence ; l’écran Résultats le signale. Si aucun
@@ -239,13 +238,13 @@ couverture(c) = nb de questions où c est positionné
         <li><strong>Déclaration publique datée</strong> (discours, entretien, communiqué).</li>
         <li>
           <strong>Vote réel</strong> à l’Assemblée nationale, au Sénat ou au Parlement européen. Les votes passés sont
-          distingués des promesses (voir « Promesse ou vote passé » plus haut).
+          distingués des promesses (voir « Promesse ou vote passé » plus haut).
         </li>
         <li>
           Si un candidat ne s’est pas prononcé sur une question, il reçoit la position vérifiée de{' '}
           <strong>son propre parti</strong> (celui dont il est membre ou dirigeant, jamais un parti qui le soutient
-          sans être le sien) : <strong>elle est alors étiquetée « position du parti »</strong> après la révélation.
-          Pendant la phase à l’aveugle, elle est fusionnée avec la proposition du parti, pour ne rien laisser deviner.
+          sans être le sien) : <strong>elle est alors étiquetée « position du parti »</strong> après la révélation.
+          Rien n’en est montré avant.
         </li>
         <li>
           Le programme publié par le dirigeant d’un parti qui en est le candidat vaut programme de ce parti.
@@ -260,13 +259,13 @@ couverture(c) = nb de questions où c est positionné
       <ul>
         <li>Même gabarit pour tous ; pas de couleurs de partis, de photos ni de logos.</li>
         <li>
-          L’ordre des arguments et des propositions est tiré au hasard, y compris les deux arguments de l’avocat du
-          diable quand ta réponse est neutre.
+          L’ordre des sujets du débat et le camp qui parle en premier sont tirés au hasard. Dans les cartes et les
+          jeux, l’ordre des camps et des options l’est aussi.
         </li>
         <li>Candidats et partis sont classés dans deux listes séparées.</li>
         <li>
-          <strong>Phase à l’aveugle</strong> : les propositions sont désignées par des lettres (A, B, C…). Les noms ne
-          sont révélés qu’à la fin.
+          <strong>Phase à l’aveugle</strong> : pendant les questions, aucune position de candidat ni de parti n’est
+          affichée. Les noms n’apparaissent qu’à la fin, quand tu le demandes.
         </li>
         <li>Au moins deux arguments pour et deux contre par question, de longueur comparable.</li>
       </ul>
@@ -278,13 +277,13 @@ couverture(c) = nb de questions où c est positionné
           intuition avec la mesure.
         </li>
         <li>
-          <strong>Les jeux « à toi de choisir »</strong> reprennent des options chiffrées par une même étude, pour que la
+          <strong>Les jeux « à toi de choisir »</strong> reprennent des options chiffrées par une même étude, pour que la
           comparaison soit honnête. Quand aucune source ne compare les options, il n’y a pas de jeu. Ton choix n’est pas
           enregistré.
         </li>
         <li>
           <strong>Les cartes</strong> partent des questions qu’un lecteur peut se poser. Elles citent leurs sources et
-          disent « nous n’avons pas trouvé » quand la réponse manque. Une carte ne repose jamais sur la seule presse.
+          disent « nous n’avons pas trouvé » quand la réponse manque. Une carte ne repose jamais sur la seule presse.
         </li>
         <li>
           <strong>Les calculs faits par l’app</strong> (une moyenne, un prix au litre) sont signalés comme tels.
@@ -294,15 +293,15 @@ couverture(c) = nb de questions où c est positionné
         </li>
       </ul>
 
-      <h2>9. Règle « zéro invention »</h2>
+      <h2>9. Règle « zéro invention »</h2>
       <p>
         Aucun chiffre sans source (valeur, unité, période, organisme, lien, date de consultation). Aucune position sans
         source primaire. Quand une source est introuvable, on ne comble pas le trou :
       </p>
       <ul>
-        <li><strong>« à vérifier »</strong> : une piste existe mais n’a pas encore été contrôlée ; exclue du score.</li>
-        <li><strong>« non positionné »</strong> : aucune position trouvée ; exclue du score.</li>
-        <li>Une donnée de référence absente est affichée « donnée non disponible ».</li>
+        <li><strong>« à vérifier »</strong> : une piste existe mais n’a pas encore été contrôlée ; exclue du score.</li>
+        <li><strong>« non positionné »</strong> : aucune position trouvée ; exclue du score.</li>
+        <li>Une donnée de référence absente est affichée « donnée non disponible ».</li>
       </ul>
       <p>
         Le contenu est validé automatiquement à chaque construction de l’app : une source manquante fait échouer la

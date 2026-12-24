@@ -745,6 +745,7 @@ td:last-child, th:last-child { text-align: right; font-variant-numeric: tabular-
 
 .duel { border: 1px solid var(--bordure); border-radius: var(--rayon); padding: 1rem; background: var(--surface); }
 .duel-camps { display: grid; gap: 0.6rem; }
+.duel > .creuser { margin-top: 0.9rem; }
 @media (min-width: 48rem) { .duel-camps { grid-template-columns: 1fr 1fr; align-items: start; } }
 .duel-camp { border: 1px solid var(--bordure); border-radius: 8px; padding: 0.5rem 0.75rem; }
 .duel-camp summary { color: var(--texte); }
@@ -779,3 +780,4 @@ td:last-child, th:last-child { text-align: right; font-variant-numeric: tabular-
 .lieux-detail { min-height: 6rem; padding: 0.7rem 0.9rem; background: var(--surface-2); border-radius: 8px; }
 .lieux-detail h4 { margin: 0 0 0.3rem; }
 .lieux-detail ul { margin: 0 0 0.5rem; }
+.terme h2::first-letter { text-transform: uppercase; }

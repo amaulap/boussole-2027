@@ -4,7 +4,7 @@
  */
 import { useRef, useState, type PointerEvent } from 'react'
 import type { Pari } from '../content/schemas'
-import { formatNombre } from '../util/format'
+import { formatNombre, formatPeriode } from '../util/format'
 import { pasRond, tracer, type PointCourbe, type PositionTrace } from '../util/paris'
 
 const L = 340, H = 220, D = 10, HT = 12, B = 24
@@ -58,14 +58,14 @@ export default function CourbeADessiner({ pari, unite, visible, cache, devine, r
   // Une année de plus au milieu de la zone à tracer, quand il y a la place : sans elle, on vise au hasard.
   const milieu = visible.length - 1 + Math.round(cache.length / 2)
   const reperesAxe = [0, visible.length - 1, ...(cache.length >= 6 ? [milieu] : []), n - 1]
-  const premier = cache[0].periode, fin = cache[cache.length - 1].periode
+  const premier = formatPeriode(cache[0].periode), fin = formatPeriode(cache[cache.length - 1].periode)
 
   return (
     <div>
-      {!revele && <p className="muet">Trace la suite avec ton doigt, de {premier} à {fin}, dans la zone grisée.</p>}
+      {!revele && <p className="muet">Trace la suite avec ton doigt dans la zone grisée, sur toute la largeur.</p>}
       <svg
         ref={svg} viewBox={`0 0 ${L} ${H}`} className={revele ? 'courbe' : 'courbe courbe-active'} role="img"
-        aria-label={`${pari.libelle}, en ${unite}. ${depart.periode} : ${formatNombre(depart.valeur)}.${revele ? ` ${cache.map((p) => `${p.periode} : ${formatNombre(p.valeur)}`).join(' ; ')}.` : ` La suite, de ${premier} à ${fin}, est cachée.`}`}
+        aria-label={`${pari.libelle}, en ${unite}. ${formatPeriode(depart.periode)} : ${formatNombre(depart.valeur)}.${revele ? ` ${cache.map((p) => `${formatPeriode(p.periode)} : ${formatNombre(p.valeur)}`).join(' ; ')}.` : ` La suite, de ${premier} à ${fin}, est cachée.`}`}
         onPointerDown={revele ? undefined : (e) => { e.currentTarget.setPointerCapture?.(e.pointerId); geste.current = { trace, ecarts: [], de: null }; dessiner(e) }}
         onPointerMove={revele ? undefined : (e) => { if (e.buttons > 0) dessiner(e) }}
       >
@@ -81,7 +81,7 @@ export default function CourbeADessiner({ pari, unite, visible, cache, devine, r
         )}
         {cache.map((p, i) => <line key={p.periode} x1={x(visible.length + i)} x2={x(visible.length + i)} y1={HT} y2={H - B} className={i === survol && !revele ? 'courbe-annee active' : 'courbe-annee'} />)}
         {reperesAxe.map((i) => (
-          <text key={i} x={x(i)} y={H - 6} textAnchor={i === 0 ? 'start' : i === n - 1 ? 'end' : 'middle'}>{[...visible, ...cache][i].periode}</text>
+          <text key={i} x={x(i)} y={H - 6} textAnchor={i === 0 ? 'start' : i === n - 1 ? 'end' : 'middle'}>{formatPeriode([...visible, ...cache][i].periode, true)}</text>
         ))}
         <path d={chemin(visible.map((p, i) => [x(i), y(p.valeur)]))} className="courbe-reelle" />
         {ptsJoueur.length > 0 && <path d={chemin([[x(visible.length - 1), y(depart.valeur)], ...ptsJoueur])} className="courbe-joueur" />}
@@ -90,7 +90,7 @@ export default function CourbeADessiner({ pari, unite, visible, cache, devine, r
       </svg>
       {!revele && (
         <p className="courbe-lecture" aria-hidden="true">
-          {survol === null || trace[survol] == null ? 'Une ligne verticale par date' : `${cache[survol].periode} : ${lire(trace[survol])}`}
+          {survol === null || trace[survol] == null ? 'Une ligne verticale par date' : `${formatPeriode(cache[survol].periode)} : ${lire(trace[survol])}`}
         </p>
       )}
       <p className="muet petit">
@@ -102,7 +102,7 @@ export default function CourbeADessiner({ pari, unite, visible, cache, devine, r
             <summary>Répondre avec des curseurs</summary>
             {cache.map((p, i) => (
               <label key={p.periode} className="courbe-curseur">
-                {p.periode} : {trace[i] === null ? '…' : lire(trace[i])}
+                {formatPeriode(p.periode)} : {trace[i] === null ? '…' : lire(trace[i])}
                 <input
                   type="range" min={pari.min} max={pari.max} step={finesse} value={trace[i] ?? depart.valeur}
                   onChange={(e) => { const v = Number(e.target.value); setTrace((t) => t.map((a, j) => (j === i ? v : a))) }}
@@ -112,7 +112,7 @@ export default function CourbeADessiner({ pari, unite, visible, cache, devine, r
           </details>
           <div className="rangee-boutons">
             <button type="button" className="bouton" disabled={!complet} onClick={() => onJouer(trace.map((v) => v ?? depart.valeur))}>
-              {complet ? 'Voir la vraie courbe' : `Trace jusqu’à ${fin}`}
+              {complet ? 'Voir la vraie courbe' : 'Trace jusqu’au bout'}
             </button>
           </div>
         </>

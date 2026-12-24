@@ -668,7 +668,7 @@
           ]
         }
       ],
-      "limites": "c'est un modèle, pas une prévision. Il compare à une situation sans cette nouvelle taxe et ne porte pas sur la composante carbone telle qu'elle existe. Il mesure seulement la consommation des ménages, pas les services publics que l'argent pourrait financer. Les moyennes cachent de gros écarts entre ménages.",
+      "limites": "c'est un modèle, pas une prévision. Il compare à une situation sans cette nouvelle taxe et ne porte pas sur la composante carbone telle qu'elle existe. Il mesure seulement la consommation des ménages, pas les services publics que l'argent pourrait financer. Les moyennes cachent de gros écarts entre ménages. Ne pas reprendre la hausse n'est pas simulé ici, et reste un choix possible.",
       "source_ids": [
         "tc_insee_ia117"
       ]
