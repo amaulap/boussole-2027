@@ -15,7 +15,7 @@ import { useEffect, useId, useRef, useState, type Ref } from 'react'
 import type { Question, ValeurPosition } from '../content/schemas'
 import { content, questionParId, questionsDuTheme, themeParId } from '../content/load'
 import { href } from '../router'
-import { store, useEtat } from '../state/store'
+import { ficheChangee, store, useEtat } from '../state/store'
 import CarteArgument from '../components/CarteArgument'
 import ChoixImportance, { type Importance } from '../components/ChoixImportance'
 import ChoixPosition from '../components/ChoixPosition'
@@ -76,6 +76,8 @@ function Parcours({ q }: { q: Question }) {
   const [votes, setVotes] = useState<Votes>({})
   const reponse = etat.reponses[q.id]
   const [nbVisibles, setNbVisibles] = useState(() => {
+    // Réponse donnée avant le parcours actuel : on repart des paris, sinon leurs solutions seraient déjà affichées.
+    if (reponse && interactif && !etat.fiches[q.id]) return 1
     if (reponse) return etapes.length
     if (!interactif && q.question_estimation && etat.estimations[q.id]) return 2
     return 1
@@ -107,6 +109,9 @@ function Parcours({ q }: { q: Question }) {
         <h1><TexteLexique texte={q.intitule} /></h1>
         <p className="contexte"><TexteLexique texte={interactif?.enjeu ?? q.contexte} /></p>
         <p className="muet petit">Fiche mise à jour le {formatDate(q.date_maj)}.</p>
+        {ficheChangee(etat, q) && (
+          <p className="encadre" role="note">Cette page a changé depuis ta réponse. Ta réponse est gardée : tu la retrouveras à la dernière étape.</p>
+        )}
         <ol className="progression-etapes" aria-label="Étapes">
           {etapes.map((e, i) => (
             <li key={e.cle} className={i < nbVisibles ? 'fait' : ''} aria-current={i === nbVisibles - 1 ? 'step' : undefined}>
@@ -283,7 +288,7 @@ function EtapeReponse({ q, graine }: { q: Question; graine: number }) {
         declencheurInitial={reponse ? (edition?.declencheur ?? '') : undefined}
         onAnnuler={reponse ? () => { setEdition(null); setCible('reponse'); setAnnonce('Modification annulée.') } : undefined}
         onValider={(position, importance, declencheur) => {
-          store.repondre({ question_id: q.id, position, importance }, declencheur)
+          store.repondre({ question_id: q.id, position, importance }, declencheur, q.date_maj)
           setEdition(null)
           setCible('reponse')
           setAnnonce(`Réponse enregistrée : ${libellePosition(position)}.`)
@@ -302,6 +307,21 @@ function EtapeReponse({ q, graine }: { q: Question; graine: number }) {
             {reponse.position !== null && <> · importance : {LIBELLES_IMPORTANCE[reponse.importance].toLowerCase()}</>}
           </p>
           {reponse.position === null && <p className="muet">Cette question est exclue de ton score.</p>}
+          {ficheChangee(etat, q) && (
+            <p>
+              <button
+                type="button"
+                className="bouton"
+                onClick={() => {
+                  store.confirmer(q.id, q.date_maj)
+                  setCible('reponse')
+                  setAnnonce('Réponse gardée.')
+                }}
+              >
+                Je garde ma réponse
+              </button>
+            </p>
+          )}
           <button type="button" className="bouton bouton-secondaire" onClick={() => ouvrir()}>Modifier ma réponse</button>
         </div>
 

@@ -1,7 +1,7 @@
 import { insecables } from '../util/lexique'
 import { content } from '../content/load'
 import { href } from '../router'
-import { useEtat } from '../state/store'
+import { ficheChangee, useEtat } from '../state/store'
 import { decrireBadge, useAttribuerBadges } from '../state/badges'
 import './pages.css'
 
@@ -55,7 +55,10 @@ export default function Carte() {
                       return (
                         <li key={q.id}>
                           <span className="etat-question">{statut}</span>
-                          <a href={href({ nom: 'question', id: q.id })}>{insecables(q.intitule)}</a>
+                          <div>
+                            <a href={href({ nom: 'question', id: q.id })}>{insecables(q.intitule)}</a>
+                            {ficheChangee(etat, q) && <span className="fiche-changee">Mise à jour depuis ta réponse</span>}
+                          </div>
                         </li>
                       )
                     })}

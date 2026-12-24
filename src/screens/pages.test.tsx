@@ -70,6 +70,16 @@ describe('rendu des pages', () => {
     expect(screen.getByText('Premier pas')).toBeTruthy()
   })
 
+  it('Carte : signale une fiche mise à jour depuis la réponse, pas une fiche à jour', () => {
+    const [a, b] = content.questions
+    act(() => {
+      store.repondre({ question_id: a.id, position: 1, importance: 1 }, undefined, '2000-01-01')
+      store.repondre({ question_id: b.id, position: 1, importance: 1 }, undefined, b.date_maj)
+    })
+    render(<Carte />)
+    expect(screen.getAllByText('Mise à jour depuis ta réponse').length).toBe(1)
+  })
+
   it('Méthode : l’exemple pédagogique est marqué comme tel et calcule 65 % / 67 %', () => {
     render(<Methode />)
     expect(screen.getByText(/Exemple pédagogique, pas une donnée/)).toBeTruthy()

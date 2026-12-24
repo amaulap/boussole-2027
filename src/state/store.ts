@@ -29,6 +29,8 @@ export interface Estimation {
 export interface EtatJoueur {
   version: 1
   reponses: Record<string, Reponse>
+  /** question_id -> `date_maj` de la fiche lue au moment de répondre (absent : réponse donnée avant la v2) */
+  fiches: Record<string, string>
   poids: PoidsThemes
   estimations: Record<string, Estimation>
   /** Paris du parcours interactif : « question_id:pari_id » -> valeurs devinées */
@@ -47,6 +49,7 @@ export interface EtatJoueur {
 export const etatInitial = (): EtatJoueur => ({
   version: 1,
   reponses: {},
+  fiches: {},
   poids: {},
   estimations: {},
   paris: {},
@@ -109,6 +112,9 @@ export function reparerEtat(brut: unknown): EtatJoueur {
   return {
     version: 1,
     reponses: dictionnaire(brut.reponses, ReponseStockee, (r) => r.question_id),
+    fiches: estObjet(brut.fiches)
+      ? Object.fromEntries(Object.entries(brut.fiches).filter((e): e is [string, string] => typeof e[1] === 'string'))
+      : {},
     poids,
     estimations: dictionnaire(brut.estimations, EstimationStockee, (e) => e.question_id),
     paris: estObjet(brut.paris)
@@ -172,8 +178,8 @@ export const store = {
     ecrire(fn(etat))
   },
 
-  /** Enregistre une réponse et journalise le changement d'avis s'il y en a un. */
-  repondre(r: Reponse, declencheur?: string) {
+  /** Enregistre une réponse et journalise le changement d'avis s'il y en a un. `fiche` : date de la fiche lue. */
+  repondre(r: Reponse, declencheur?: string, fiche?: string) {
     store.update((e) => {
       const avant = e.reponses[r.question_id]
       const change = !avant || avant.position !== r.position || avant.importance !== r.importance
@@ -189,8 +195,13 @@ export const store = {
             },
           ]
         : e.journal
-      return { ...e, reponses: { ...e.reponses, [r.question_id]: r }, journal }
+      const fiches = fiche ? { ...e.fiches, [r.question_id]: fiche } : e.fiches
+      return { ...e, reponses: { ...e.reponses, [r.question_id]: r }, fiches, journal }
     })
+  },
+  /** Le joueur garde sa réponse après avoir vu la nouvelle version de la fiche. */
+  confirmer(question_id: string, fiche: string) {
+    store.update((e) => ({ ...e, fiches: { ...e.fiches, [question_id]: fiche } }))
   },
   setPoids(theme_id: string, valeur: number) {
     store.update((e) => ({ ...e, poids: { ...e.poids, [theme_id]: Math.min(1, Math.max(0, valeur)) } }))
@@ -232,6 +243,11 @@ export const store = {
       /* rien */
     }
   },
+}
+
+/** Vrai si la fiche a changé depuis la réponse du joueur (la réponse, elle, est toujours gardée). */
+export function ficheChangee(e: EtatJoueur, q: { id: string; date_maj: string }): boolean {
+  return q.id in e.reponses && e.fiches[q.id] !== q.date_maj
 }
 
 export function useEtat(): EtatJoueur {

@@ -29,6 +29,7 @@ export default function Parametres() {
   const stocke: Array<[string, string]> = [
     ['Réponses', `${nbReponses} (position, importance ; dont ${nbNsp} « je ne sais pas »)`],
     ['Poids des thèmes modifiés', nbPoids === 0 ? 'aucun (poids égaux)' : String(nbPoids)],
+    ['Versions de pages lues', String(Object.keys(etat.fiches).length)],
     ['Estimations des mini-jeux', String(Object.keys(etat.estimations).length)],
     ['Entrées du journal de bord', `${etat.journal.length} (date, question, réponse avant / après, déclencheur éventuel)`],
     ['Sources consultées', String(etat.sources_consultees.length)],

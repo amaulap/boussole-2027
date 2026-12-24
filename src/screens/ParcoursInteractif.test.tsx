@@ -126,6 +126,24 @@ describe('parcours interactif', () => {
     aucunNom()
   })
 
+  it('réponse d’avant la nouvelle version : on repart des paris, la réponse est gardée et peut être confirmée', () => {
+    store.repondre({ question_id: q.id, position: 1, importance: 3 })
+    const { unmount } = render(<QuestionFlow id={q.id} />)
+    expect(screen.getByText(/Cette page a changé depuis ta réponse/)).toBeTruthy()
+    expect(screen.queryByText('Leçon A.')).toBeNull()
+    expect(screen.queryByText('Ta réponse')).toBeNull()
+    fireEvent.click(screen.getByRole('button', { name: 'Je parie' }))
+    continuer(); continuer(); continuer()
+    expect(screen.getByText('Ta réponse')).toBeTruthy()
+    fireEvent.click(screen.getByRole('button', { name: 'Je garde ma réponse' }))
+    expect(store.get().reponses[q.id]).toEqual({ question_id: q.id, position: 1, importance: 3 })
+    expect(store.get().journal.length).toBe(1)
+    expect(screen.queryByText(/Cette page a changé/)).toBeNull()
+    unmount()
+    render(<QuestionFlow id={q.id} />)
+    expect(screen.getByText('Ta réponse')).toBeTruthy()
+  })
+
   it('mesures : chaque choix montre ses effets ; l’objectif n’est atteint que si les estimations basses suffisent', () => {
     render(<QuestionFlow id={q.id} />)
     fireEvent.click(screen.getByRole('button', { name: 'Je parie' }))
