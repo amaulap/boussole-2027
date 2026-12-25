@@ -286,5 +286,41 @@
     "date_consultation": "2026-12-25",
     "type": "statistique_officielle",
     "note": "Figure 18, achat légal comme source habituelle : 37 % en 2019, puis 54, 64, 69, 73 et 72 % en 2024."
+  },
+  {
+    "id": "can_myran_schizo_2025",
+    "organisme": "JAMA Network Open (Myran et al.)",
+    "titre": "Schizophrénie et trouble de l’usage du cannabis en Ontario, avant et après la légalisation (2025)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11795325/",
+    "date_consultation": "2026-12-25",
+    "type": "etude",
+    "note": "Ontario, 2006-2022, 13,6 millions de personnes. Part des nouveaux cas associés à un trouble de l'usage : 3,7 % (2006-2015), 10,3 % (2018-2022), hausse « with no accelerations after cannabis policy changes ». Nouveaux cas de schizophrénie stables ; autres psychoses de 30,0 à 55,1 pour 100 000. Résumé lu."
+  },
+  {
+    "id": "can_myran_urgences_2022",
+    "organisme": "Addiction (Myran et al.)",
+    "titre": "Passages aux urgences liés au cannabis en Ontario après la légalisation (2022)",
+    "url": "https://doi.org/10.1111/add.15834",
+    "date_consultation": "2026-12-25",
+    "type": "etude",
+    "note": "+12 % à la légalisation, puis arrêt de la hausse ; +22 % à la levée des limites sur les boutiques, au moment du Covid. Résumé lu."
+  },
+  {
+    "id": "can_senat_1970_35",
+    "organisme": "Sénat",
+    "titre": "Avis n° 35 (1970-1971), commission des lois, projet de loi sur la toxicomanie",
+    "url": "https://www.senat.fr/rap/1970-1971/i1970_1971_0035.pdf",
+    "date_consultation": "2026-12-25",
+    "type": "rapport_institutionnel",
+    "note": "« toute une jeunesse qu'il faut protéger contre elle-même ainsi que d'un ordre social » ; « un effet presque épidémique »."
+  },
+  {
+    "id": "can_senat_1970_39",
+    "organisme": "Sénat",
+    "titre": "Rapport n° 39 (1970-1971), commission des affaires sociales, même projet de loi",
+    "url": "https://www.senat.fr/rap/1970-1971/i1970_1971_0039.pdf",
+    "date_consultation": "2026-12-25",
+    "type": "rapport_institutionnel",
+    "note": "Héroïne, extension de l'usage chez les jeunes ; la marijuana y est présentée comme « le premier degré de l'escalade »."
   }
 ]

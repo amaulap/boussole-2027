@@ -3285,7 +3285,7 @@
     "points": [
       "L'ancien impôt sur la fortune (ISF) ne le taxait pas. Cela couvrait par exemple les biens nécessaires à un métier ou des parts de société.",
       "Argument pour l'exclure : c'est l'outil de travail, et le taxer peut obliger à vendre des parts.",
-      "Argument pour l'inclure : c'est une grande part des très grandes fortunes. Sans lui, l'impôt ne les rend pas vraiment progressives.",
+      "Argument pour l'inclure : c'est une grande part des très grandes fortunes. Sans ce patrimoine, l'impôt épargnerait une bonne partie de leur fortune.",
       "Le Conseil constitutionnel a jugé en 1983 que c'est au Parlement de décider de l'inclure ou non, pour l'impôt de l'époque."
     ],
     "source_ids": [
@@ -3324,7 +3324,7 @@
     "points": [
       "Selon l'économiste qui l'a proposé, l'impôt à 2 % aurait touché 1 600 à 1 800 foyers.",
       "Pour comparer : environ 189 000 foyers payaient l'impôt sur la fortune immobilière en 2024.",
-      "Parmi ceux-là, 13 324 n'ont payé aucun impôt sur le revenu. Certains ont peu de revenus, d'autres utilisent des montages.",
+      "Parmi ces 189 000 foyers, 13 324 n'ont payé aucun impôt sur le revenu. Certains ont peu de revenus, d'autres utilisent des montages.",
       "Les très grandes fortunes sont très concentrées : le départ de quelques personnes pèserait lourd sur la recette."
     ],
     "source_ids": [
@@ -3385,7 +3385,7 @@
       "L'IFI concerne le patrimoine immobilier net de plus de 1,3 million d'euros. Il a rapporté 2,3 milliards en 2023.",
       "Le remplacement coûtait plus de 4 milliards d'euros de recettes en 2022.",
       "Un comité d'évaluation n'a pas trouvé d'effet sur l'investissement ni sur l'emploi des entreprises, et un surcroît de dividendes.",
-      "Départs à l'étranger : environ 950 foyers soumis à l'ISF par an (2011-2016), 260 soumis à l'IFI (2018-2021). Ces deux impôts ne touchent pas les mêmes foyers.",
+      "Départs et retours, par an : environ 950 départs pour 370 retours chez les foyers soumis à l'ISF (2011-2016), puis 260 départs pour 380 retours avec l'IFI (2018-2021). Prudence : ces deux impôts ne touchent pas les mêmes foyers.",
       "Ni l'ISF ni l'IFI n'ont réduit les inégalités de patrimoine, selon le Conseil des prélèvements obligatoires."
     ],
     "source_ids": [
@@ -3402,16 +3402,19 @@
     "question": "« Les riches vont tous partir »",
     "en_bref": "Des départs, oui. Les études passées en trouvent peu, mais aucune n'a mesuré un choc de cette taille.",
     "points": [
-      "Selon une étude publiée par le Conseil d'analyse économique (2025), 1 point d'impôt sur le revenu réellement payé en plus fait partir à long terme 0,02 à 0,23 % des hauts patrimoines.",
+      "Selon une étude publiée par le Conseil d'analyse économique (2025), 1 point d'impôt en plus sur les revenus (pas sur la fortune) fait partir à long terme 0,02 à 0,23 % des hauts patrimoines.",
       "Pour une hausse de 4 milliards, elle estime au plus 0,05 % de richesse produite en moins pour l'économie.",
       "Ces études portent sur des hausses bien plus petites que celle envisagée pour les plus grandes fortunes.",
+      "Partir ne suffirait pas toujours à y échapper : le texte prévoyait de taxer encore pendant cinq ans les personnes ayant vécu plus de dix ans en France. Un impôt au départ existe déjà, mais sur les gains des actions et parts de société, pas sur la fortune.",
       "En Norvège, après des hausses d'impôts en 2021-2024, au plus 100 personnes seraient parties à cause de ces réformes (étude de 2026).",
       "Une autre étude sur la Norvège conclut aussi à une hausse des départs parmi les ménages touchés."
     ],
     "source_ids": [
       "fin_cae_focus_118_exil_fiscal",
       "pat_cpo_patrimoine",
-      "pat_nber_ring"
+      "pat_nber_ring",
+      "fin_senat_rapport_689_impot_plancher",
+      "bud_lf_2027"
     ],
     "suite": [
       "pat_ailleurs",
@@ -3427,7 +3430,7 @@
       "Un impôt ne doit pas être « confiscatoire », c'est-à-dire prendre une part excessive de ce qu'une personne peut payer.",
       "Le Conseil constitutionnel a admis 0,5 % sans plafond. Pour des taux plus élevés, il a demandé un plafond selon les revenus.",
       "En 2025, le Conseil d'État, saisi d'une version à 3 % au-delà de 10 millions, l'a jugée contraire à la Constitution. C'est un avis.",
-      "Les partisans répondent qu'avec un seuil de 100 millions et des taux de rendement élevés, la question reste ouverte."
+      "Les partisans répondent que cet impôt est différent : il vise seulement les fortunes de plus de 100 millions. Et ces fortunes rapporteraient 7 à 10 % par an, selon l'économiste Gabriel Zucman : un impôt de 2 % prendrait une partie de ce gain, sans entamer la fortune. Le rapporteur du Sénat juge ces arguments plus économiques que juridiques."
     ],
     "source_ids": [
       "fin_senat_rapport_689_impot_plancher",
@@ -4064,14 +4067,16 @@
     "id": "can_histoire",
     "angle": "origine",
     "question": "Pourquoi est-ce interdit, et depuis quand ?",
-    "en_bref": "L’usage est un délit depuis 1970, et la réponse s’est faite de plus en plus systématique.",
+    "en_bref": "Depuis 1970, au nom de la protection des jeunes et de l’ordre social. Les sanctions sont devenues plus systématiques.",
     "points": [
-      "L’interdiction est ancienne : en 2019, des économistes parlaient de 50 ans de prohibition.",
-      "Selon leur étude, le nombre de personnes interpellées pour simple usage a été multiplié par 50 depuis 1970. La consommation a augmenté, mais surtout la répression.",
+      "En 1970, l’usage de drogues, surtout l’héroïne, montait chez les jeunes. Le Parlement disait vouloir protéger la jeunesse et l’ordre social. Il craignait un effet de contagion, et que le cannabis mène à d’autres drogues.",
+      "Selon une étude d’économistes de 2019, le nombre de personnes interpellées pour simple usage a été multiplié par 50 depuis 1970. Selon eux, cela reflète surtout une répression plus forte, même si la consommation a aussi augmenté.",
       "Depuis septembre 2020, une amende peut être infligée sur place, sans passer par un tribunal.",
       "En août 2026, le Parlement a porté cette amende de 200 à 500 €."
     ],
     "source_ids": [
+      "can_senat_1970_35",
+      "can_senat_1970_39",
       "jus_cae_note52_cannabis",
       "can_ccomptes_afd",
       "can_fa_ripost"
@@ -4148,7 +4153,7 @@
     "en_bref": "Les études citées ici ne trouvent pas de hausse nette de la consommation chez les ados. L’une voit un peu plus d’usages à problème, et le recul est court.",
     "points": [
       "Uruguay : après la légalisation de 2013, l’organisme public des drogues ne constate pas de hausse de la consommation des adolescents.",
-      "États-Unis : dans les États ayant légalisé, pas de changement de l’usage récent chez les 12-17 ans, mais une petite hausse des usages à problème, de 2,18 à 2,72 %.",
+      "États-Unis : dans les États ayant légalisé, pas de changement de l’usage récent chez les 12-17 ans, mais une petite hausse des usages à problème (perte de contrôle, dépendance…) : de 2,18 à 2,72 % des jeunes de cet âge.",
       "Allemagne : en avril 2026, les chercheurs ne voyaient pas de hausse de la consommation due à la réforme.",
       "Chez les adultes, en revanche, l’étude américaine voit une hausse des usages fréquents et à problème."
     ],
@@ -4232,7 +4237,7 @@
       "Un adulte peut avoir 25 g sur lui, 50 g et 3 plants chez lui. Il n’y a pas de boutiques : des clubs de culture et la pharmacie pour le médical.",
       "Les chercheurs chargés de l’évaluation voient le marché noir reculer lentement. Les clubs y jouent encore un petit rôle.",
       "Ils notent aussi que moins de jeunes consommateurs suivent des programmes de prévention, et que la police a plus de mal à poursuivre les vendeurs.",
-      "En avril 2026, trois ministères allemands ont jugé qu’il fallait agir d’urgence."
+      "En avril 2026, trois ministères allemands ont jugé qu’il fallait agir d’urgence. Ils s’inquiètent pour les jeunes et pour la vente en ligne de cannabis médical. Leur communiqué qualifie la légalisation d’erreur."
     ],
     "source_ids": [
       "can_loi_de_kcang",
@@ -4250,14 +4255,15 @@
     "question": "Et au Canada ?",
     "en_bref": "La vente est légale depuis 2018 : le circuit légal domine, la consommation déclarée a monté.",
     "points": [
-      "En 2024, 72 % des consommateurs achetaient surtout dans le circuit légal, contre 4 % en 2018.",
-      "La part des 16 ans et plus ayant consommé dans l’année est passée de 22 % en 2018 à 26 % en 2024.",
+      "En 2024, 72 % des consommateurs achetaient surtout dans le circuit légal, contre 4 % en 2018. Et 3 % surtout dans l’illégal, contre 28 %.",
+      "La part des 16 ans et plus ayant consommé dans l’année est passée de 22 % en 2018 à 26 % en 2024. L’enquête et les âges ne sont pas les mêmes qu’en France (10,8 % des 18-64 ans) : à ne pas comparer au point près.",
       "Parmi les consommateurs, 18 % disaient avoir conduit après en avoir pris, contre 27 % en 2018, mais 15 % en 2023.",
       "L’Académie de médecine relève, elle, plus de passages à l’hôpital et plus d’empoisonnements de jeunes enfants."
     ],
     "source_ids": [
       "can_canada_cles",
-      "jus_anm_cannabis_2025"
+      "jus_anm_cannabis_2025",
+      "can_canada_2024"
     ],
     "suite": [
       "can_allemagne",
@@ -4312,7 +4318,7 @@
       "Le CBD est une molécule du chanvre qui ne fait pas planer. Les fleurs au CBD sont autorisées si elles contiennent au plus 0,3 % de THC.",
       "Le cannabis médical a été testé à partir de mars 2021. Aucun nouveau patient n’entre dans l’essai depuis le 27 mars 2024.",
       "Les textes pour l’ouvrir à tous les malades concernés ont été envoyés à la Commission européenne en mars 2025.",
-      "Nous n’avons pas trouvé de décret publié fin décembre 2026."
+      "À la fin décembre 2026, nous n’avons pas trouvé de décret qui les applique."
     ],
     "source_ids": [
       "can_mildeca",

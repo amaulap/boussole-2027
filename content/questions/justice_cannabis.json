@@ -15,13 +15,13 @@
   },
   "arguments_pour": [
     {
-      "texte": "L'usage dans l'année des 18-64 ans est passé de 4,4 % en 1992 à 10,8 % en 2023, et en 2021 la France avait le taux le plus élevé de l'UE chez les 15-34 ans (21,8 %, contre 15,4 % en moyenne).",
+      "texte": "L'usage dans l'année des 18-64 ans est passé de 4,4 % en 1992 à 10,8 % en 2023, et il est à peu près stable depuis 2014. En 2021, la France avait le taux le plus élevé de l'Union européenne chez les 15-34 ans (21,8 %, contre 15,4 % en moyenne). À 17 ans, en revanche, l'usage recule : 30 % en avaient déjà pris en 2022, contre la moitié en 2002.",
       "nature": "fait",
       "source_ids": [
         "jus_ofdt_tendances164_eropp2023",
         "jus_ofdt_synthese_cannabis"
       ],
-      "conclusion": "L'interdiction n'a pas fait reculer la consommation."
+      "conclusion": "L'interdiction n'a pas fait reculer la consommation des adultes."
     },
     {
       "texte": "Un marché légal sous monopole public permettrait, selon le Conseil d'analyse économique (2019), d'assécher les trafics et de mieux protéger les mineurs ; il estimait aussi les recettes fiscales à 2 à 2,8 Md€ par an selon le volume vendu, alors que la lutte contre le cannabis coûtait 568 M€ de dépense publique, dont 70 % pour l'action policière.",
@@ -33,22 +33,24 @@
   ],
   "arguments_contre": [
     {
-      "texte": "L'Académie nationale de médecine relève en Ontario (Canada) une hausse de 12 à 22 % des hospitalisations dues au cannabis chez les adultes et, au Canada, une part de nouveaux cas de schizophrénie associés à son usage passée de 3,7 % à 10,3 % après la légalisation.",
+      "texte": "Au Canada, dans la province de l'Ontario, les passages aux urgences liés au cannabis ont bondi de 12 % à la légalisation, puis ont cessé d'augmenter. Ils ont encore bondi de 22 % quand les boutiques se sont multipliées, en plein Covid. Les nouveaux cas de schizophrénie sont restés stables, mais la part liée à un usage problématique du cannabis est passée de 3,7 % (2006-2015) à 10,3 % (2018-2022), sans accélérer à la légalisation. D'autres troubles psychotiques ont, eux, nettement augmenté.",
       "nature": "fait",
       "source_ids": [
+        "can_myran_urgences_2022",
+        "can_myran_schizo_2025",
         "jus_anm_cannabis_2025"
       ],
-      "conclusion": "Les effets sanitaires observés à l'étranger inquiètent."
+      "conclusion": "Les effets sur la santé observés à l'étranger inquiètent, selon l'Académie de médecine."
     },
     {
-      "texte": "Selon l'Académie de médecine, la consommation a augmenté au Canada et aux États-Unis. Au Canada, la part des 16 ans et plus ayant consommé dans l'année est passée de 22 % en 2018 à 26 % en 2024, et 28 % des consommateurs n'achetaient pas surtout dans le circuit légal. Juste après la légalisation, en 2019, le Conseil d'analyse économique ne voyait de forte hausse que chez les hommes de 45 à 65 ans.",
+      "texte": "Au Canada, la part des 16 ans et plus ayant consommé dans l'année est passée de 22 % en 2018, année de la légalisation, à 26 % en 2024. En 2024, 72 % des consommateurs disaient acheter surtout dans le circuit légal et 3 % surtout dans l'illégal, contre 28 % en 2018. Les autres passaient surtout par des proches ou cultivaient eux-mêmes.",
       "nature": "fait",
       "source_ids": [
-        "jus_anm_cannabis_2025",
-        "jus_cae_note52_cannabis",
-        "can_canada_cles"
+        "can_canada_cles",
+        "can_canada_2024",
+        "jus_anm_cannabis_2025"
       ],
-      "conclusion": "La légalisation n'a pas fait disparaître le marché illégal et a pu accroître l'usage."
+      "conclusion": "La légalisation fait reculer le marché illégal sans le faire disparaître, et l'usage a pu augmenter."
     }
   ],
   "consensus_experts": "divise",
@@ -393,6 +395,7 @@
     }
   ],
   "date_maj": "2026-12-25",
+  "revision": 2,
   "parcours": {
     "enjeu": "En France, fumer du cannabis est interdit, et pourtant des millions de personnes le font. Certains pays ont choisi d’autoriser une vente encadrée. Faut-il faire pareil, ou garder l’interdiction ?",
     "paris": [
@@ -478,7 +481,7 @@
       {
         "sujet": "L’interdiction",
         "pour": 0,
-        "accroche_pour": "Interdire n’a pas empêché la consommation de monter.",
+        "accroche_pour": "Interdire n’a pas empêché les adultes de consommer plus qu’en 1992.",
         "contre": 1,
         "accroche_contre": "Là où on a légalisé, l’usage a pu monter et le trafic rester.",
         "cartes": [
@@ -494,7 +497,8 @@
         "accroche_contre": "Des effets sur la santé inquiètent dans les pays qui ont légalisé.",
         "cartes": [
           "can_sante",
-          "can_argent"
+          "can_argent",
+          "can_canada"
         ]
       }
     ],

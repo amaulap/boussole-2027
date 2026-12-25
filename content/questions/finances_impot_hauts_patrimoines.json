@@ -23,7 +23,7 @@
       "conclusion": "L'impôt pèse moins lourd tout en haut que juste en dessous. Des sénateurs contestent cette façon de compter."
     },
     {
-      "texte": "Selon une étude publiée par le CAE, un point d'imposition effective en plus entraîne à long terme le départ de 0,02 à 0,23 % des hauts patrimoines, avec un effet jugé marginal sur l'économie française.",
+      "texte": "Selon une étude publiée par le CAE, un point d'impôt en plus sur les revenus (pas sur la fortune) entraîne à long terme le départ de 0,02 à 0,23 % des hauts patrimoines, avec un effet jugé marginal sur l'économie française.",
       "nature": "fait",
       "source_ids": [
         "fin_cae_focus_118_exil_fiscal"
@@ -40,14 +40,14 @@
   ],
   "arguments_contre": [
     {
-      "texte": "Les contribuables très aisés adaptent leur patrimoine et leurs revenus : dans les pays scandinaves étudiés, ces réactions réduisent de 74 % la recette mécanique attendue des impôts sur le patrimoine, selon l'étude publiée par le CAE.",
+      "texte": "Les contribuables très aisés adaptent leur patrimoine et leurs revenus : dans les pays scandinaves étudiés, ces réactions font perdre 74 % de la recette qu'on attendrait si personne ne réagissait, pour les impôts sur le patrimoine ou les revenus du capital, selon l'étude publiée par le CAE.",
       "nature": "fait",
       "source_ids": [
         "fin_cae_focus_118_exil_fiscal"
       ]
     },
     {
-      "texte": "La contribution différentielle sur les hauts revenus, censée rapporter 2,0 Md€, n'aurait produit que 0,4 Md€ en 2025 selon une première estimation de la Cour des comptes, qui y voit des comportements d'adaptation.",
+      "texte": "La contribution différentielle sur les hauts revenus, censée rapporter 2,0 Md€, n'aurait produit que 0,4 Md€ en 2025 selon une première estimation de la Cour des comptes, qui y voit une cause possible : des revenus réduits ou décalés dans le temps.",
       "nature": "fait",
       "source_ids": [
         "fin_ccomptes_spfp_2026"
@@ -61,7 +61,7 @@
         "fin_senat_rapport_689_impot_plancher",
         "pat_senat_760"
       ],
-      "conclusion": "Le dispositif est juridiquement fragile, et rapporterait bien moins qu'annoncé."
+      "conclusion": "Le dispositif est juridiquement fragile, et pourrait rapporter bien moins qu'annoncé."
     }
   ],
   "consensus_experts": "divise",
@@ -629,6 +629,7 @@
     }
   ],
   "date_maj": "2026-12-25",
+  "revision": 2,
   "parcours": {
     "enjeu": "Les très grandes fortunes sont surtout faites de parts d'entreprises, et leurs propriétaires déclarent parfois peu de revenus. Certains proposent un impôt minimum calculé sur la fortune. D'autres jugent qu'il rapporterait peu, ferait partir des gens ou serait contraire à la Constitution. Qu'est-ce qu'on fait ?",
     "paris": [
@@ -734,7 +735,7 @@
             133000,
             2.1
           ],
-          "revers": "il touche le plus de monde, dont des retraités avec un bien immobilier cher.",
+          "revers": "il touche le plus de monde.",
           "interet": "c'est la version qui rapporte le plus.",
           "cartes": [
             "pat_alternatives",
@@ -771,7 +772,7 @@
           ]
         }
       ],
-      "limites": "Simulations de l'administration fiscale citées par le Sénat (2026), sur des données anciennes actualisées. Le document ne dit pas si les réactions des contribuables sont comptées. Sans les biens professionnels, les plus grandes fortunes resteraient en partie épargnées. Ne pas créer d'impôt minimum reste un choix possible.",
+      "limites": "Simulations de l'administration fiscale citées par le Sénat (2026), sur des données de 2023 actualisées. Avec les données de 2017, elles donnaient environ deux fois moins : 1,0, 0,8 et 0,6 milliard. Le document ne dit pas si les réactions des contribuables sont comptées. Sans les biens professionnels, les plus grandes fortunes resteraient en partie épargnées. Ne pas créer d'impôt minimum reste un choix possible.",
       "source_ids": [
         "pat_senat_760",
         "pat_cpo_patrimoine"
