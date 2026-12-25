@@ -15,7 +15,7 @@ import { useEffect, useId, useRef, useState, type Ref } from 'react'
 import type { Question, ValeurPosition } from '../content/schemas'
 import { content, questionParId, questionsDuTheme, themeParId } from '../content/load'
 import { href } from '../router'
-import { ficheChangee, store, useEtat } from '../state/store'
+import { ficheChangee, store, useEtat, versionFiche } from '../state/store'
 import CarteArgument from '../components/CarteArgument'
 import ChoixImportance, { type Importance } from '../components/ChoixImportance'
 import ChoixPosition from '../components/ChoixPosition'
@@ -288,7 +288,7 @@ function EtapeReponse({ q, graine }: { q: Question; graine: number }) {
         declencheurInitial={reponse ? (edition?.declencheur ?? '') : undefined}
         onAnnuler={reponse ? () => { setEdition(null); setCible('reponse'); setAnnonce('Modification annulée.') } : undefined}
         onValider={(position, importance, declencheur) => {
-          store.repondre({ question_id: q.id, position, importance }, declencheur, q.date_maj)
+          store.repondre({ question_id: q.id, position, importance }, declencheur, versionFiche(q))
           setEdition(null)
           setCible('reponse')
           setAnnonce(`Réponse enregistrée : ${libellePosition(position)}.`)
@@ -313,7 +313,7 @@ function EtapeReponse({ q, graine }: { q: Question; graine: number }) {
                 type="button"
                 className="bouton"
                 onClick={() => {
-                  store.confirmer(q.id, q.date_maj)
+                  store.confirmer(q.id, versionFiche(q))
                   setCible('reponse')
                   setAnnonce('Réponse gardée.')
                 }}

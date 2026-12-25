@@ -36,12 +36,13 @@
       ]
     },
     {
-      "texte": "La délinquance des mineurs prise dans son ensemble n'augmente pas : le nombre de mineurs dont les juges des enfants sont saisis au pénal a peu varié (45 290 en 2021, 47 404 en 2025). Les homicides ont, eux, nettement augmenté (34 mineurs mis en cause en 2016, 119 en 2024), mais la loi permet déjà d'écarter l'atténuation pour les cas les plus graves.",
+      "texte": "Le nombre de mineurs dont les juges des enfants sont saisis au pénal est passé de 45 290 en 2021 à 47 404 en 2025 (+4,7 %). Les homicides ont, eux, nettement augmenté (34 mineurs mis en cause en 2016, 119 en 2024), mais la loi permet déjà d'écarter l'atténuation pour les cas les plus graves.",
       "nature": "fait",
       "source_ids": [
         "jus_rsj2026_juridictions_mineurs",
         "min_mission_2025"
-      ]
+      ],
+      "conclusion": "Prise dans son ensemble, la délinquance des mineurs augmente peu."
     }
   ],
   "consensus_experts": "non_applicable",
@@ -585,7 +586,7 @@
       "statut": "verifie"
     }
   ],
-  "date_maj": "2026-12-24",
+  "date_maj": "2026-12-25",
   "parcours": {
     "enjeu": "La loi punit un mineur moins lourdement qu’un adulte. Après des faits très graves, certains jugent cette règle injuste quand l’auteur a 16 ou 17 ans. D’autres disent qu’un adolescent reste un adolescent et que le juge peut déjà faire exception. Faut-il changer la règle ?",
     "paris": [

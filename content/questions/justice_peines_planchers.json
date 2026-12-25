@@ -15,11 +15,12 @@
   },
   "arguments_pour": [
     {
-      "texte": "Un effet sur la récidive a été mesuré : selon l'IPP, les personnes condamnées à une peine plancher après 2007 ont commis, dans les quatre ans suivant leur sortie, 11 % de délits visés par la loi en moins (estimation par régression) ; cet apprentissage s'observe aussi chez leurs co-condamnés.",
+      "texte": "Selon l'IPP, les personnes condamnées à une peine plancher après 2007 ont commis, dans les quatre ans suivant leur sortie, 11 % de délits visés par la loi en moins (estimation par régression) ; cet apprentissage s'observe aussi chez leurs co-condamnés.",
       "nature": "fait",
       "source_ids": [
         "jus_ipp_note105_peines_planchers"
-      ]
+      ],
+      "conclusion": "Ces peines ont un effet sur la récidive."
     },
     {
       "texte": "Une peine minimale rend la sanction prévisible et égale d'un tribunal à l'autre : l'auteur sait à l'avance ce qu'il encourt, la société affirme que certains actes appellent toujours une réponse ferme, et le juge garde la possibilité de s'en écarter en motivant sa décision.",
@@ -29,19 +30,21 @@
   ],
   "arguments_contre": [
     {
-      "texte": "L'effet dissuasif global a été faible : l'IPP n'observe aucune baisse de la récidive à court terme après la loi de 2007, et la baisse mesurée ensuite se limite aux délits visés par la loi, les autres délits des mêmes personnes restant inchangés : pas de baisse globale de leur délinquance.",
+      "texte": "L'IPP n'observe aucune baisse de la récidive à court terme après la loi de 2007, et la baisse mesurée ensuite se limite aux délits visés par la loi, les autres délits des mêmes personnes restant inchangés : pas de baisse globale de leur délinquance.",
       "nature": "fait",
       "source_ids": [
         "jus_ipp_note105_peines_planchers"
-      ]
+      ],
+      "conclusion": "L'effet dissuasif global a été faible."
     },
     {
-      "texte": "Le coût en prison est important : la peine moyenne des récidivistes est passée d'environ 230 à 430 jours en un mois ; d'après une évaluation ministérielle citée par l'IPP, la loi a ajouté environ 4 000 détenus, soit un coût de l'ordre de 146 M€ par an (estimation basse), alors que la densité carcérale atteint 144,3 % (2026).",
+      "texte": "La peine moyenne des récidivistes est passée d'environ 230 à 430 jours en un mois, sursis compris (de 180 à 280 pour la prison ferme seule) ; d'après une évaluation ministérielle citée par l'IPP, la loi a ajouté environ 4 000 détenus, soit un coût de l'ordre de 146 M€ par an (estimation basse), alors que la densité carcérale atteint 144,3 % (2026).",
       "nature": "fait",
       "source_ids": [
         "jus_ipp_note105_peines_planchers",
         "jus_dap_mesure_incarceration_202611"
-      ]
+      ],
+      "conclusion": "Le coût en prison est important."
     }
   ],
   "consensus_experts": "partiel",
@@ -444,7 +447,7 @@
       "statut": "verifie"
     }
   ],
-  "date_maj": "2026-12-24",
+  "date_maj": "2026-12-25",
   "parcours": {
     "enjeu": "Une peine plancher est un minimum fixé par la loi, que le juge ne peut écarter qu'en se justifiant. La France en a eu pour les récidivistes, puis les a supprimées. Faut-il les rétablir ?",
     "paris": [

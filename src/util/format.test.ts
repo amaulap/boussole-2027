@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { formatPeriode } from './format'
+import { formatBarre, formatPeriode } from './format'
 
 describe('formatPeriode', () => {
   it('écrit les semestres et les dates en clair, et laisse le reste tel quel', () => {
@@ -10,4 +10,9 @@ describe('formatPeriode', () => {
     expect(formatPeriode('2025')).toBe('2025')
     expect(formatPeriode('Gazole')).toBe('Gazole')
   })
+})
+
+it('formatBarre : la même précision pour toutes les barres d’un classement', () => {
+  expect([121.81, 70.45].map((v) => formatBarre(v, 121.81))).toEqual(['122', '70'])
+  expect([10.4, 4.23].map((v) => formatBarre(v, 10.4))).toEqual(['10,4', '4,23'])
 })

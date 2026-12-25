@@ -204,5 +204,87 @@
     "date_publication": "2025-04-09",
     "type": "rapport_institutionnel",
     "note": "Communiqué de 3 pages ; cite des études publiées (Myran et al., Addiction 2022 et JAMA Netw Open 2025 ; Caulkins, Addiction 2024…)."
+  },
+  {
+    "id": "jus_senat_avis_162_prisons_2026",
+    "organisme": "Sénat — commission des lois",
+    "titre": "Avis n° 162 (2026-2027), tome VI : administration pénitentiaire, projet de loi de finances pour 2027",
+    "url": "https://www.senat.fr/rap/a26-162-6/a26-162-6_mono.html",
+    "date_consultation": "2026-12-24",
+    "date_publication": "2026-11-19",
+    "type": "rapport_institutionnel",
+    "note": "Lu : 8 084 places brutes et 6 111 places nettes livrées ; 9 784 brutes attendues en 2030, soit 63 % de l'objectif ; coût total estimé à 3,6 Md€, dont 2,3 Md€ payés ; places modulaires : 1 000 en semi-liberté pour 213 M€ et 2 000 en courtes peines pour 576 M€ ; 190 000 € par place selon le ministre."
+  },
+  {
+    "id": "jus_cdc_tig_ddse_2025",
+    "organisme": "Cour des comptes",
+    "titre": "Évaluation du travail d'intérêt général et de la détention à domicile sous surveillance électronique (mars 2025)",
+    "url": "https://www.vie-publique.fr/files/rapport/pdf/297567.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Annexe 7, coût par jour en 2022 selon l'administration pénitentiaire, hors immobilier : détention 127,14 €, semi-liberté 112,46 €, surveillance électronique 12,79 €. Coût par mesure selon la Cour, 2022 : travail d'intérêt général 1 862 €, surveillance électronique 2 788 €. Avec l'immobilier, détention : 141,99 €."
+  },
+  {
+    "id": "jus_space_i_2025",
+    "organisme": "Conseil de l'Europe — SPACE I (université de Lausanne)",
+    "titre": "SPACE I 2025, rapport sur les populations pénitentiaires",
+    "url": "https://wp.unil.ch/space/files/2026/06/260626_rapport-space-i-2025.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "organisation_internationale",
+    "note": "Tableau 3, au 31 janvier 2025 : France 118,9 détenus pour 100 000 habitants. Rang parmi les 27 pays de l'UE calculé à partir du tableau (taux non ajusté) : 12e."
+  },
+  {
+    "id": "jus_ecroues_202211",
+    "organisme": "Ministère de la Justice",
+    "titre": "Statistique des établissements et des personnes écrouées, 1er novembre 2022",
+    "url": "https://www.justice.gouv.fr/sites/default/files/migrations/portail/art_pix/Statistique_etablissements_et_personnes_ecrouees_en_France_202211_.pdf",
+    "date_consultation": "2026-12-25",
+    "type": "statistique_officielle",
+    "note": "Au 1er novembre 2020, 2021 et 2022 : bracelet sous écrou 10 517, 13 085, 13 947 ; mineurs détenus 770, 708, 674."
+  },
+  {
+    "id": "jus_ecroues_202411",
+    "organisme": "Ministère de la Justice",
+    "titre": "Statistique des établissements et des personnes écrouées, 1er novembre 2024",
+    "url": "https://www.justice.gouv.fr/sites/default/files/2024-11/statistique_etablissements_personnes_ecrouees_01112024.pdf",
+    "date_consultation": "2026-12-25",
+    "type": "statistique_officielle",
+    "note": "Au 1er novembre 2023 et 2024 : bracelet sous écrou 14 928 et 15 591 ; mineurs détenus 720 et 748."
+  },
+  {
+    "id": "can_ofdt_offre_2024",
+    "organisme": "OFDT",
+    "titre": "L'offre de stupéfiants en France en 2024 (février 2026)",
+    "url": "https://www.ofdt.fr/sites/ofdt/files/2026-02/note-offre-stupefiants-2024.pdf",
+    "date_consultation": "2026-12-25",
+    "type": "rapport_institutionnel",
+    "note": "Résine saisie, teneur moyenne en THC : 15,9 % en 2012 ; 29,1 % en 2022 ; 28,3 % en 2023 ; 29,6 % en 2024 (police scientifique)."
+  },
+  {
+    "id": "can_ofdt_offre_2021",
+    "organisme": "OFDT",
+    "titre": "L'offre de stupéfiants en France en 2021",
+    "url": "https://en.ofdt.fr/sites/ofdt/files/2023-08/field_media_document-3310-doc_num--explnum_id-33545-.pdf",
+    "date_consultation": "2026-12-25",
+    "type": "rapport_institutionnel",
+    "note": "Résine saisie, teneur moyenne en THC : 26,5 % en 2020 ; 27,7 % en 2021."
+  },
+  {
+    "id": "can_ofdt_workbook_2021",
+    "organisme": "OFDT",
+    "titre": "Marchés et criminalité, rapport 2021",
+    "url": "https://www.ofdt.fr/sites/ofdt/files/2023-08/field_media_document-1066-France2021-08-MarcheCriminaliteFR.pdf",
+    "date_consultation": "2026-12-25",
+    "type": "rapport_institutionnel",
+    "note": "Résine saisie : 28,7 % de THC en moyenne en 2019."
+  },
+  {
+    "id": "can_canada_2024",
+    "organisme": "Santé Canada",
+    "titre": "Canadian Cannabis Survey 2024 : summary",
+    "url": "https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis/research-data/canadian-cannabis-survey-2024-summary.html",
+    "date_consultation": "2026-12-25",
+    "type": "statistique_officielle",
+    "note": "Figure 18, achat légal comme source habituelle : 37 % en 2019, puis 54, 64, 69, 73 et 72 % en 2024."
   }
 ]

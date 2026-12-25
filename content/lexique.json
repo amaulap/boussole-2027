@@ -614,5 +614,23 @@
     "source_ids": [
       "pri_irj45"
     ]
+  },
+  {
+    "id": "operateur_etat",
+    "terme": "Opérateur de l'État",
+    "variantes": [
+      "opérateurs de l'État",
+      "opérateurs de l’État",
+      "opérateurs",
+      "agences de l'État"
+    ],
+    "definition": "Un organisme à part, avec une mission de service public, financé en majorité et contrôlé par l'État. On dit souvent « agence ». Par exemple France Travail, Météo-France ou le CNRS.",
+    "pourquoi": "Une partie de l'argent public passe par eux, et non par les ministères.",
+    "theme_ids": [
+      "finances"
+    ],
+    "source_ids": [
+      "dep_jaune_operateurs_2027"
+    ]
   }
 ]

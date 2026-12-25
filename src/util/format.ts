@@ -11,6 +11,11 @@ export function formatNombre(v: number): string {
   return nf.format(v)
 }
 
+/** Pour des barres : si la plus grande atteint 100, toutes s'écrivent sans décimale (« 122 » et « 70 », pas « 70,45 »). */
+export function formatBarre(v: number, max: number): string {
+  return nf.format(max >= 100 ? Math.round(v) : v)
+}
+
 /** « en % du PIB », mais « pour 100 000 habitants » (jamais « en pour »). */
 export function enUnite(unite: string): string {
   return unite.startsWith('pour ') ? unite : `en ${unite}`

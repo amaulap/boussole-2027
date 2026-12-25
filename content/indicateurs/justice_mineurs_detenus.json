@@ -4,6 +4,26 @@
   "unite": "personnes",
   "serie": [
     {
+      "periode": "2020",
+      "valeur": 770
+    },
+    {
+      "periode": "2021",
+      "valeur": 708
+    },
+    {
+      "periode": "2022",
+      "valeur": 674
+    },
+    {
+      "periode": "2023",
+      "valeur": 720
+    },
+    {
+      "periode": "2024",
+      "valeur": 748
+    },
+    {
       "periode": "2025",
       "valeur": 799
     },
@@ -13,8 +33,10 @@
     }
   ],
   "source_ids": [
-    "jus_dap_mesure_incarceration_202611"
+    "jus_dap_mesure_incarceration_202611",
+    "jus_ecroues_202411",
+    "jus_ecroues_202211"
   ],
   "nature": "fait",
-  "note_methodo": "Ligne « Mineurs détenus » du tableau « Démographie » (indicateurs clés au 1er novembre 2026 et 2025) ; soit 0,9 % des personnes détenues les deux années. Prévenus et condamnés confondus."
+  "note_methodo": "Mineurs détenus au 1er novembre de chaque année, prévenus et condamnés confondus. En 2026, ils représentent 0,9 % des personnes détenues."
 }

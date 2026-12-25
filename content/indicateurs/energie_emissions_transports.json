@@ -4,6 +4,142 @@
   "unite": "MtCO₂e",
   "serie": [
     {
+      "periode": "1990",
+      "valeur": 125.4
+    },
+    {
+      "periode": "1991",
+      "valeur": 128.2
+    },
+    {
+      "periode": "1992",
+      "valeur": 132.4
+    },
+    {
+      "periode": "1993",
+      "valeur": 132.8
+    },
+    {
+      "periode": "1994",
+      "valeur": 133.5
+    },
+    {
+      "periode": "1995",
+      "valeur": 135.4
+    },
+    {
+      "periode": "1996",
+      "valeur": 137.2
+    },
+    {
+      "periode": "1997",
+      "valeur": 139.8
+    },
+    {
+      "periode": "1998",
+      "valeur": 142.2
+    },
+    {
+      "periode": "1999",
+      "valeur": 144.6
+    },
+    {
+      "periode": "2000",
+      "valeur": 144.6
+    },
+    {
+      "periode": "2001",
+      "valeur": 147.6
+    },
+    {
+      "periode": "2002",
+      "valeur": 148.6
+    },
+    {
+      "periode": "2003",
+      "valeur": 148.2
+    },
+    {
+      "periode": "2004",
+      "valeur": 148.4
+    },
+    {
+      "periode": "2005",
+      "valeur": 145.8
+    },
+    {
+      "periode": "2006",
+      "valeur": 145.6
+    },
+    {
+      "periode": "2007",
+      "valeur": 144.3
+    },
+    {
+      "periode": "2008",
+      "valeur": 138.0
+    },
+    {
+      "periode": "2009",
+      "valeur": 137.5
+    },
+    {
+      "periode": "2010",
+      "valeur": 138.5
+    },
+    {
+      "periode": "2011",
+      "valeur": 139.8
+    },
+    {
+      "periode": "2012",
+      "valeur": 138.3
+    },
+    {
+      "periode": "2013",
+      "valeur": 137.9
+    },
+    {
+      "periode": "2014",
+      "valeur": 137.5
+    },
+    {
+      "periode": "2015",
+      "valeur": 138.9
+    },
+    {
+      "periode": "2016",
+      "valeur": 139.2
+    },
+    {
+      "periode": "2017",
+      "valeur": 139.2
+    },
+    {
+      "periode": "2018",
+      "valeur": 136.3
+    },
+    {
+      "periode": "2019",
+      "valeur": 135.0
+    },
+    {
+      "periode": "2020",
+      "valeur": 114.1
+    },
+    {
+      "periode": "2021",
+      "valeur": 128.2
+    },
+    {
+      "periode": "2022",
+      "valeur": 132.4
+    },
+    {
+      "periode": "2023",
+      "valeur": 126.9
+    },
+    {
       "periode": "2024",
       "valeur": 125.4
     },
@@ -13,8 +149,9 @@
     }
   ],
   "source_ids": [
+    "v35_citepa_secten_2026",
     "ene_ministere_secten_2026"
   ],
   "nature": "fait",
-  "note_methodo": "Citepa, SECTEN 2026 (fiche du ministère, p. 14) : secteur des transports (routier, aérien et maritime domestiques, ferroviaire). Le transport routier représente 94 % du secteur (117 MtCO₂e en 2024). 2025 = estimation provisoire. La fiche donne aussi des valeurs arrondies (124 et 123 MtCO₂e) dans un autre paragraphe ; les valeurs détaillées sont retenues ici. Cible 2030 indiquée par la même source : 92 MtCO₂e. Le niveau de 1990 n'est pas repris : la fiche donne 125,4 MtCO₂e pour 1990 comme pour 2024 tout en indiquant « -2 % depuis 1990 » (contradiction signalée lors de la vérification de décembre 2026)."
+  "note_methodo": "Citepa, Secten 2026, hexagone et outre-mer inclus dans l'UE : route, avion et bateau intérieurs, train. Les liaisons internationales sont comptées à part. 2025 est une estimation provisoire. La route représente 94 % du total (117 millions de tonnes sur 125 en 2024, 115 sur 123 en 2025). Objectif 2030 : 92 millions de tonnes."
 }

@@ -759,6 +759,9 @@ td:last-child, th:last-child { text-align: right; font-variant-numeric: tabular-
 .voies-legende { display: flex; align-items: center; gap: 0.4rem; margin: 0; }
 .voies-legende .pari-barre { width: 1.4rem; height: 0.7rem; }
 .voies-legende .pari-barre.reel { margin-left: 0.8rem; }
+.argument-conclusion { border-left: 3px solid var(--bordure); padding-left: 0.75rem; }
+.deux-valeurs { display: flex; flex-wrap: wrap; gap: 0.5rem 2rem; margin: 0.5rem 0; }
+.deux-valeurs dd { margin: 0; font-size: 1.25rem; }
 .voies-barres dd { margin-bottom: 2px; padding-right: 11rem; }
 .voies-barres dd.muet { padding-right: 0; }
 .voies-barres dd > span:not(.pari-barre) { font-size: 0.875rem; }
@@ -781,3 +784,6 @@ td:last-child, th:last-child { text-align: right; font-variant-numeric: tabular-
 .lieux-detail h4 { margin: 0 0 0.3rem; }
 .lieux-detail ul { margin: 0 0 0.5rem; }
 .terme h2::first-letter { text-transform: uppercase; }
+
+/* Safari laissait la page glisser de quelques pixels sur le côté. */
+#root { overflow-x: clip; }

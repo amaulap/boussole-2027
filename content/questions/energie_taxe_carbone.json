@@ -40,18 +40,20 @@
   ],
   "arguments_contre": [
     {
-      "texte": "Le Haut Conseil pour le climat relève que les ménages modestes n'ont pas les moyens de changer d'équipement : seuls 12 % du surcroît d'investissement nécessaire (voiture électrique, pompe à chaleur, isolation) sont rentables et finançables pour le premier décile de revenus. Pour ces ménages, une hausse du prix des énergies fossiles arriverait avant toute alternative accessible.",
+      "texte": "Selon le Haut Conseil pour le climat, sur 100 € d'investissement supplémentaire que demande la transition (voiture électrique, pompe à chaleur, isolation), 12 € seulement sont à la fois rentables et possibles à financer pour les 10 % de ménages les plus modestes.",
       "nature": "fait",
       "source_ids": [
         "ene_hcc_avis_snbc3_2026"
-      ]
+      ],
+      "conclusion": "Les ménages modestes n'ont pas les moyens de changer d'équipement. Pour ces ménages, une hausse du prix des énergies fossiles arriverait avant toute alternative accessible."
     },
     {
-      "texte": "Le carbone est déjà fortement taxé là où une hausse frapperait le plus : selon le ministère de la Transition écologique, la tarification effective (taxes et quotas) atteignait 180 €/tCO₂e dans les transports en 2023, contre 91 € en moyenne tous secteurs et 5 € dans l'agriculture.",
+      "texte": "Selon le ministère de la Transition écologique, la tarification effective (taxes et quotas) atteignait 180 €/tCO₂e dans les transports en 2023, contre 91 € en moyenne tous secteurs et 5 € dans l'agriculture.",
       "nature": "fait",
       "source_ids": [
         "ene_cgdd_thema34_tarification"
-      ]
+      ],
+      "conclusion": "Le carbone est déjà fortement taxé là où une hausse frapperait le plus."
     },
     {
       "texte": "À partir de 2028, l'ETS 2 ajoutera un prix européen du carbone sur les mêmes carburants et combustibles ; selon l'étude d'impact de la Commission citée par l'Assemblée nationale, un prix d'environ 48 €/t renchérirait les carburants de 10 % à 30 % selon les pays. Une hausse nationale s'y ajouterait.",
@@ -487,7 +489,7 @@
       "statut": "verifie"
     }
   ],
-  "date_maj": "2026-12-24",
+  "date_maj": "2026-12-25",
   "parcours": {
     "enjeu": "Quand tu fais le plein ou que tu te chauffes au gaz ou au fioul, une partie des taxes dépend du CO₂ émis. Sa hausse est arrêtée depuis le mouvement des « gilets jaunes ». Faut-il la relancer pour émettre moins, au risque de faire payer ceux qui n'ont pas d'autre choix ?",
     "paris": [

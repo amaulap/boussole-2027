@@ -18,15 +18,6 @@
     "note": "Extrait : « from 2035 onwards, carmakers will need to comply with a 90% tailpipe emissions reduction target »"
   },
   {
-    "id": "v35_agence_europe",
-    "organisme": "Agence Europe (agence de presse)",
-    "titre": "Car CO₂ emissions: the Irish proposal for an EU Council mandate includes Italy's request on biofuels",
-    "url": "https://agenceurope.eu/en/bulletin/article/14005/8/car-co2-emissions-the-irish-proposal-for-an-eu-council-mandate-includes-italys-request-on-biofuels",
-    "date_consultation": "2026-12-24",
-    "type": "presse",
-    "note": "Extrait : « The draft negotiating mandate therefore maintains a 90% target »"
-  },
-  {
     "id": "v35_icct_2025",
     "organisme": "International Council on Clean Transportation (institut de recherche)",
     "titre": "Life-cycle greenhouse gas emissions from passenger cars in the European Union (juillet 2025)",
@@ -134,5 +125,41 @@
     "type": "declaration",
     "note": "Extrait : « EPA also finalized the repeal of all subsequent GHG emission standards »",
     "date_publication": "2026-02-18"
+  },
+  {
+    "id": "v35_citepa_secten_2026",
+    "organisme": "Citepa",
+    "titre": "Émissions de gaz à effet de serre par secteur, série longue 1990-2025 (Secten, édition juin 2026)",
+    "url": "https://www.citepa.org/wp-content/uploads/2026/06/serie_longue_Citepa_Secten_ed_2026-d.xlsx",
+    "date_consultation": "2026-12-24",
+    "type": "statistique_officielle",
+    "note": "Sommes par mode refaites à partir du fichier, en MtCO₂e. 2025 (pré-estimation) : voitures 67,3 ; poids lourds 26,7 ; utilitaires 16,5 ; bus et cars 2,9 ; deux-roues 1,6 ; aérien français 4,3 ; maritime domestique 2,1 ; autres navigations 1,0 ; ferroviaire 0,4 ; fluvial 0,1. Total : 122,9."
+  },
+  {
+    "id": "v35_dge_themas22",
+    "organisme": "Direction générale des entreprises",
+    "titre": "Thémas n° 22 : la filière automobile face à l'électrique (octobre 2024)",
+    "url": "https://www.entreprises.gouv.fr/files/files/etudes-et-statistiques/10-2024-themas-22-automobile.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "« au moins 40 000 emplois » menacés à terme ; créations « estimées à 35 000 d'ici 2035 » ; « les nouveaux emplois créés ne seront ni de même nature ni sur les mêmes sites »."
+  },
+  {
+    "id": "v35_fs_139",
+    "organisme": "France Stratégie",
+    "titre": "Véhicules électriques, note d’analyse n° 139 (juin 2024)",
+    "url": "https://www.strategie-plan.gouv.fr/files/files/Publications/Rapport/fs-2024-na_139-vehicules_electriques-juin.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Citadine, 14 000 km par an : surcoût d'achat 16 200 € sans aides (borne comprise), 1 190 € économisés par an ; rentabilisé en 13 à 14 ans sans aides, moins de 9 ans avec les aides 2024 pour un ménage intermédiaire."
+  },
+  {
+    "id": "v35_agence_europe_2112",
+    "organisme": "Agence Europe",
+    "titre": "Car CO₂ emissions: without agreement, file passes to incoming Lithuanian Presidency",
+    "url": "https://agenceurope.eu/en/bulletin/article/14008/10/car-co2-emissions-without-agreement-file-passes-to-incoming-lithuanian-presidency-of-eu-council",
+    "date_consultation": "2026-12-24",
+    "type": "presse",
+    "note": "« we were very close to an agreement. However, no compromise could be found »"
   }
 ]

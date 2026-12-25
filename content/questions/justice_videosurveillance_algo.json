@@ -13,35 +13,39 @@
   },
   "arguments_pour": [
     {
-      "texte": "Les utilisateurs y trouvent un intérêt : selon le comité d'évaluation, les alertes ont permis dans certains cas de repérer des faits suspects qui ne l'auraient pas été sans l'IA, surtout quand la présence policière ne couvre pas toute la zone ; à la RATP, 62 alertes ont été remontées pour vérification, et quelques-unes ont mené à une intervention.",
+      "texte": "Selon le comité d'évaluation, les alertes ont permis dans certains cas de repérer des faits suspects qui ne l'auraient pas été sans l'IA, surtout quand la présence policière ne couvre pas toute la zone ; à la RATP, 62 alertes ont été remontées pour vérification, et quelques-unes ont mené à une intervention.",
       "nature": "fait",
       "source_ids": [
         "jus_comite_eval_vsa_2025"
-      ]
+      ],
+      "conclusion": "L'outil est utile à ceux qui s'en servent."
     },
     {
-      "texte": "Le cadre a été jugé protecteur des libertés : le comité n'a relevé aucune atteinte aux exigences de la Constitution, du droit de l'Union ou de la loi, et le Conseil constitutionnel a validé la prolongation en 2026, le dispositif excluant toute reconnaissance faciale et toute donnée biométrique.",
+      "texte": "Le comité n'a relevé aucune atteinte aux exigences de la Constitution, du droit de l'Union ou de la loi, et le Conseil constitutionnel a validé la prolongation en 2026, le dispositif excluant toute reconnaissance faciale et toute donnée biométrique.",
       "nature": "fait",
       "source_ids": [
         "jus_comite_eval_vsa_2025",
         "jus_cc_2026_915_dc"
-      ]
+      ],
+      "conclusion": "Le cadre protège les libertés."
     }
   ],
   "arguments_contre": [
     {
-      "texte": "Les résultats opérationnels ont été faibles : le comité juge « extrêmement résiduel » le nombre d'interventions dues au seul algorithme (une pour la préfecture de police, quatre pour la SNCF pendant les Jeux olympiques et paralympiques) et relève 62 % de fausses alertes pour les objets abandonnés en gare du Nord.",
+      "texte": "Le comité juge « extrêmement résiduel » le nombre d'interventions dues au seul algorithme (une pour la préfecture de police, quatre pour la SNCF pendant les Jeux olympiques et paralympiques) et relève 62 % de fausses alertes pour les objets abandonnés en gare du Nord.",
       "nature": "fait",
       "source_ids": [
         "jus_comite_eval_vsa_2025"
-      ]
+      ],
+      "conclusion": "Les résultats sur le terrain ont été faibles."
     },
     {
-      "texte": "Les preuves manquent pour une généralisation : selon le comité, l'expérimentation, limitée à des événements exceptionnels et à peu de logiciels, « ne permet en aucun cas de se prononcer de façon générale » ; il souligne aussi le risque d'« accoutumance au recours à une telle technologie à des fins de surveillance ».",
+      "texte": "Selon le comité, l'expérimentation, limitée à des événements exceptionnels et à peu de logiciels, « ne permet en aucun cas de se prononcer de façon générale » ; il souligne aussi le risque d'« accoutumance au recours à une telle technologie à des fins de surveillance ».",
       "nature": "fait",
       "source_ids": [
         "jus_comite_eval_vsa_2025"
-      ]
+      ],
+      "conclusion": "Les preuves manquent pour une généralisation."
     }
   ],
   "consensus_experts": "partiel",
@@ -406,7 +410,7 @@
       "statut": "non_positionne"
     }
   ],
-  "date_maj": "2026-12-24",
+  "date_maj": "2026-12-25",
   "parcours": {
     "enjeu": "Des logiciels peuvent analyser en direct les images des caméras de rue et de gare, et alerter un agent. La France les teste depuis les Jeux de 2024. Aident-ils à protéger, ou installent-ils une surveillance de trop ?",
     "paris": [

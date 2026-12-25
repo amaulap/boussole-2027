@@ -105,5 +105,59 @@
     "type": "declaration",
     "note": "Extrait : « la CGT revendique une autre répartition des richesses »",
     "date_publication": "2026-07-07"
+  },
+  {
+    "id": "dep_insee_ip1859",
+    "organisme": "Insee",
+    "titre": "Les comptes des administrations publiques en 2020 (Insee Première n° 1859)",
+    "url": "https://www.insee.fr/fr/statistiques/5387893",
+    "date_consultation": "2026-12-24",
+    "type": "statistique_officielle",
+    "note": "Première estimation, mai 2021 : activité partielle 27,4 Md€, fonds de solidarité 15,9 Md€, exonérations de cotisations 7,9 Md€. Montants révisés depuis."
+  },
+  {
+    "id": "dep_jaune_operateurs_2027",
+    "organisme": "Direction du budget",
+    "titre": "Opérateurs de l'État, annexe au projet de loi de finances pour 2027",
+    "url": "http://www2.assemblee-nationale.fr/static/17/Annexes-DL/PLF_2027/22-Jaune-2027-Operateurs.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "rapport_institutionnel",
+    "note": "Définition d'un opérateur (activité de service public, financement assuré majoritairement par l'État, contrôle direct) ; 423 opérateurs au PLF 2027."
+  },
+  {
+    "id": "dep_insee_ip2093",
+    "organisme": "Insee",
+    "titre": "Les dépenses des administrations publiques en 2024 (Insee Première n° 2093)",
+    "url": "https://www.insee.fr/fr/statistiques/fichier/8735252/IP2093.pdf",
+    "date_consultation": "2026-12-24",
+    "type": "statistique_officielle",
+    "note": "Santé : 16 % des dépenses, 261 Md€ en 2024 ; « la forte hausse des dépenses suite à la crise sanitaire ne s'est pas résorbée depuis, contrairement aux dépenses des affaires économiques »."
+  },
+  {
+    "id": "dep_drees_cns_2026",
+    "organisme": "DREES",
+    "titre": "Les dépenses de santé en 2025, édition 2026",
+    "url": "https://www.vie-publique.fr/files/rapport/pdf/304836.pdf",
+    "date_consultation": "2026-12-25",
+    "type": "statistique_officielle",
+    "note": "Fiche 08, tableau 1, soins hospitaliers publics : 81,7 Md€ en 2021, 96,2 en 2025. Volume : -1,3 ; +1,6 ; +2,3 ; +2,4 % de 2022 à 2025. Prix : +6,1 ; +4,7 ; +0,4 ; +0,4 %. « L'activité retrouve son niveau de 2019 ». Déficit des hôpitaux publics : 2,3 Md€ en 2025, première estimation."
+  },
+  {
+    "id": "dep_ccomptes_lits_2024",
+    "organisme": "Cour des comptes",
+    "titre": "La réduction du nombre de lits à l'hôpital, entre stratégie et contraintes (mai 2024)",
+    "url": "https://www.ccomptes.fr/sites/default/files/2024-05/20240529-Ralfss-2024-Reduction-nombre-lits-hopital.pdf",
+    "date_consultation": "2026-12-25",
+    "type": "rapport_institutionnel",
+    "note": "Avant la crise sanitaire : surtout le développement de l'ambulatoire « dans un contexte financier contraint ». Depuis : « contraction subie des capacités d'accueil, du fait du manque de personnels soignants »."
+  },
+  {
+    "id": "dep_drees_lits_2025",
+    "organisme": "DREES",
+    "titre": "Établissements de santé : baisse modérée des lits en 2025 (Études et Résultats n° 1394)",
+    "url": "https://drees.solidarites-sante.gouv.fr/publications-communique-de-presse/etudes-et-resultats/261028-etablissements-de-sante-baisse-moderee-des-lits-en-2025-et-progression-des-places-hopistalisation",
+    "date_consultation": "2026-12-25",
+    "type": "statistique_officielle",
+    "note": "365 100 lits fin 2025, 47 700 de moins que fin 2013 (-11,6 %) ; 94 200 places de jour, +3 200 en un an ; +200 lits dans le public. Données provisoires, relues dans la presse qui cite l'étude."
   }
 ]

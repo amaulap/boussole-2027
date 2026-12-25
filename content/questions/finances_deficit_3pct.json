@@ -15,25 +15,28 @@
   },
   "arguments_pour": [
     {
-      "texte": "La charge d'intérêts de la dette publique passerait de 65,7 milliards d'euros en 2025 à 125,8 milliards d'euros en 2030 selon les prévisions associées au budget 2027, soit de 2,2 à 3,7 points de PIB : chaque année de déficit élevé réduit les marges pour financer les autres politiques.",
+      "texte": "La charge d'intérêts de la dette publique passerait de 65,7 milliards d'euros en 2025 à 125,8 milliards d'euros en 2030 selon les prévisions associées au budget 2027, soit de 2,2 à 3,7 points de PIB.",
       "nature": "projection",
       "source_ids": [
         "fin_an_rapport_general_plf2027_t1"
-      ]
+      ],
+      "conclusion": "Chaque année de déficit élevé réduit les marges pour financer les autres politiques."
     },
     {
-      "texte": "L'écart de taux à 10 ans avec l'Allemagne est passé d'environ 0,7 point début 2026 à plus de 1,5 point début octobre 2026, et les taux français sont devenus les plus élevés de la zone euro : la confiance des prêteurs n'est pas acquise.",
+      "texte": "L'écart de taux à 10 ans avec l'Allemagne est passé d'environ 0,7 point début 2026 à plus de 1,5 point début octobre 2026, et les taux français sont devenus les plus élevés de la zone euro.",
       "nature": "fait",
       "source_ids": [
         "fin_an_rapport_general_plf2027_t1"
-      ]
+      ],
+      "conclusion": "La confiance des prêteurs n'est pas acquise."
     },
     {
-      "texte": "Selon la Cour des comptes, la France est le seul pays endetté de la zone euro à ne pas avoir fait refluer son ratio de dette depuis la crise sanitaire, et un retour sous 3 % est « indispensable » pour pouvoir ensuite stabiliser la dette.",
+      "texte": "Selon la Cour des comptes, la France est le seul pays endetté de la zone euro à ne pas avoir fait refluer son ratio de dette depuis la crise sanitaire.",
       "nature": "fait",
       "source_ids": [
         "fin_ccomptes_spfp_2026"
-      ]
+      ],
+      "conclusion": "Un retour sous 3 % est « indispensable » pour pouvoir ensuite stabiliser la dette : c'est aussi l'avis de la Cour."
     }
   ],
   "arguments_contre": [
@@ -45,11 +48,12 @@
       ]
     },
     {
-      "texte": "L'effort serait important : selon la Cour des comptes, revenir sous 3 % dès 2029 exigerait de baisser la dépense primaire de 0,5 % par an en volume, après 37 milliards d'euros de hausses d'impôts, alors qu'elle progressait de 1,0 % par an avant la crise sanitaire, même si elle juge cette ampleur « pas inédite ».",
+      "texte": "Selon la Cour des comptes, revenir sous 3 % dès 2029 exigerait de baisser la dépense primaire de 0,5 % par an en volume, après 37 milliards d'euros de hausses d'impôts, alors qu'elle progressait de 1,0 % par an avant la crise sanitaire, même si elle juge cette ampleur « pas inédite ».",
       "nature": "fait",
       "source_ids": [
         "fin_ccomptes_spfp_2026"
-      ]
+      ],
+      "conclusion": "L'effort demandé serait important."
     },
     {
       "texte": "Un seuil chiffré unique ne dit rien de l'usage de l'argent emprunté : financer la défense, la recherche ou la transition énergétique par la dette peut être jugé préférable à les reporter pour respecter une date fixe.",
@@ -851,5 +855,5 @@
       "fonctionnaires_deja_essaye"
     ]
   },
-  "date_maj": "2026-12-24"
+  "date_maj": "2026-12-25"
 }

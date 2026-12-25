@@ -11,7 +11,8 @@ import {
 } from 'recharts'
 import type { Indicateur } from '../content/schemas'
 import { indicateurParId } from '../content/load'
-import { enUnite, formatNombre, formatPeriode, formatValeur } from '../util/format'
+import { enUnite, formatEcart, formatNombre, formatPeriode, formatValeur } from '../util/format'
+import { insecables } from '../util/lexique'
 import { nomPays } from '../util/pays'
 import EtiquetteNature from './EtiquetteNature'
 import SourcesDepliables from './SourcesDepliables'
@@ -46,6 +47,21 @@ function resumeSerie(ind: Indicateur): string {
   return `${ind.titre} : de ${formatValeur(premier.valeur, ind.unite)} en ${formatPeriode(premier.periode)} à ${formatValeur(dernier.valeur, ind.unite)} en ${formatPeriode(dernier.periode)} (${s.length} points).`
 }
 
+/** Deux dates ne font pas une tendance : on écrit les deux valeurs et l'écart, sans courbe. */
+function DeuxValeurs({ ind }: { ind: Indicateur }) {
+  const [a, b] = ind.serie
+  return (
+    <div>
+      <dl className="deux-valeurs">
+        {[a, b].map((p) => (
+          <div key={p.periode}><dt className="muet">{formatPeriode(p.periode)}</dt><dd><strong>{formatValeur(p.valeur, ind.unite)}</strong></dd></div>
+        ))}
+      </dl>
+      <p className="muet">Écart : {formatEcart(Number((b.valeur - a.valeur).toPrecision(12)), ind.unite)}</p>
+    </div>
+  )
+}
+
 export default function GraphIndicateur({ indicateur: ind }: { indicateur: Indicateur }) {
   const barres = barresComparaison(ind)
   const sourcesComp = [...new Set((ind.comparaisons_ue ?? []).map((c) => c.source_id))]
@@ -53,7 +69,7 @@ export default function GraphIndicateur({ indicateur: ind }: { indicateur: Indic
   return (
     <article className="carte indicateur" aria-labelledby={titreId}>
       <header className="indicateur-entete">
-        <h3 id={titreId}>{ind.titre}</h3>
+        <h3 id={titreId}>{insecables(ind.titre)}</h3>
         <EtiquetteNature nature={ind.nature} />
         {ind.factice && <span className="tag-factice">FACTICE</span>}
       </header>
@@ -62,7 +78,7 @@ export default function GraphIndicateur({ indicateur: ind }: { indicateur: Indic
         <p className="hypotheses"><strong>Hypothèses de la projection :</strong> {ind.hypotheses}</p>
       )}
 
-      {ind.serie.length > 1 ? (
+      {ind.serie.length === 2 ? <DeuxValeurs ind={ind} /> : ind.serie.length > 2 ? (
         <figure className="graphe">
           <div role="img" aria-label={`Graphique d’évolution. ${resumeSerie(ind)}`}>
             <ResponsiveContainer width="100%" height={220}>
@@ -135,7 +151,7 @@ export default function GraphIndicateur({ indicateur: ind }: { indicateur: Indic
         )}
       </details>
 
-      <p className="note-methodo"><strong>Note méthodologique :</strong> {ind.note_methodo}</p>
+      <p className="note-methodo"><strong>Note méthodologique :</strong> {insecables(ind.note_methodo)}</p>
       <SourcesDepliables ids={ind.source_ids} />
       {sourcesComp.length > 0 && <SourcesDepliables ids={sourcesComp} libelle="Sources des comparaisons européennes" />}
     </article>

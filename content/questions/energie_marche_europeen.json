@@ -22,12 +22,13 @@
       ]
     },
     {
-      "texte": "Au premier semestre 2026, un ménage français payait son électricité 0,2485 €/kWh toutes taxes (euros courants), contre 0,1946 €/kWh au premier semestre 2021, alors que la production nationale est décarbonée à plus de 95 % et que les exportations battent des records (RTE). Le prix payé ne suit donc pas le coût de production national.",
+      "texte": "Au premier semestre 2026, un ménage français payait son électricité 0,2485 €/kWh toutes taxes (euros courants), contre 0,1946 €/kWh au premier semestre 2021, alors que la production nationale est décarbonée à plus de 95 % et que les exportations battent des records (RTE).",
       "nature": "fait",
       "source_ids": [
         "ene_eurostat_prix_menages",
         "ene_rte_bilan_2025_principaux"
-      ]
+      ],
+      "conclusion": "Le prix payé ne suit donc pas le coût de production national."
     },
     {
       "texte": "Le prix de l'électricité est un choix de politique économique et sociale : il devrait être décidé par des autorités nationales responsables devant les électeurs, plutôt que résulter de règles de marché communes à 27 pays aux mix énergétiques très différents.",
@@ -37,19 +38,21 @@
   ],
   "arguments_contre": [
     {
-      "texte": "Le marché européen a sécurisé l'approvisionnement pendant la crise de 2022 : la France a importé 16,5 TWh net sur l'année et, le 8 décembre 2022, les importations ont couvert jusqu'à 22 % de la consommation nationale. Un système isolé aurait dû faire face seul à l'indisponibilité de son parc nucléaire.",
+      "texte": "En 2022, année de crise, la France a importé 16,5 TWh net et, le 8 décembre 2022, les importations ont couvert jusqu'à 22 % de la consommation nationale.",
       "nature": "fait",
       "source_ids": [
         "ene_cre_economie_systeme_2026"
-      ]
+      ],
+      "conclusion": "Le marché européen a sécurisé l'approvisionnement. Un système isolé aurait dû faire face seul à l'indisponibilité de son parc nucléaire."
     },
     {
-      "texte": "L'intégration rapporte : en 2025, la France a exporté 92,3 TWh net ; selon la CRE, ces exportations ont valorisé environ 5,4 Md€ de production et réduit la facture énergétique du pays d'environ 7 Md€, et 1,7 Md€ de recettes d'interconnexion ont allégé les coûts de réseau payés par les consommateurs.",
+      "texte": "En 2025, la France a exporté 92,3 TWh net ; selon la CRE, ces exportations ont valorisé environ 5,4 Md€ de production et réduit la facture énergétique du pays d'environ 7 Md€, et 1,7 Md€ de recettes d'interconnexion ont allégé les coûts de réseau payés par les consommateurs.",
       "nature": "fait",
       "source_ids": [
         "ene_cre_economie_systeme_2026",
         "ene_rte_bilan_2025_principaux"
-      ]
+      ],
+      "conclusion": "L'intégration au marché européen rapporte."
     },
     {
       "texte": "Un partage national de la rente nucléaire existe déjà dans le cadre européen : 50 % puis 90 % des revenus du parc historique au-delà de 78 et 110 €/MWh sont taxés et reversés aux consommateurs. Pour 2026, la CRE estime ces revenus à 66,08 €/MWh, proches du coût complet du parc (60,3 €/MWh) : les prix actuels n'excèdent pas ces seuils. Rien n'est donc reversé pour l'instant.",
@@ -482,7 +485,7 @@
       "statut": "verifie"
     }
   ],
-  "date_maj": "2026-12-24",
+  "date_maj": "2026-12-25",
   "parcours": {
     "enjeu": "La France est reliée à ses voisins, et le prix de l'électricité se forme en partie à l'échelle européenne. Depuis la crise de 2022, certains veulent fixer nos prix nous-mêmes, d'autres préfèrent corriger les règles communes. Qu'y gagnerait-on, et que risquerait-on ?",
     "paris": [

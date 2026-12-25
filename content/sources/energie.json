@@ -273,5 +273,14 @@
     "type": "rapport_institutionnel",
     "note": "Revenus nucléaires 2027 estimés à 65,63 €/MWh (64,74 €/MWh avec prudence), sous les seuils de 78 et 110 €/MWh : tarif unitaire de minoration proposé nul pour 2027.",
     "date_consultation": "2026-12-17"
+  },
+  {
+    "id": "ene_rte_production_annuelle",
+    "organisme": "RTE (Open Data Réseaux Énergies)",
+    "titre": "Production nationale annuelle d'électricité par filière",
+    "url": "https://odre.opendatasoft.com/explore/dataset/prod-national-annuel-filiere/",
+    "date_consultation": "2026-12-25",
+    "type": "statistique_officielle",
+    "note": "Production nucléaire et production totale, en TWh, 2012 à 2025. 2025 : 373,0 sur 547,5."
   }
 ]

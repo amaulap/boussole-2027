@@ -38,7 +38,7 @@
   ],
   "arguments_contre": [
     {
-      "texte": "À consommation égale, la CRE estime que les renouvelables ajoutées entre 2020 et 2025 ont alourdi le coût complet du système électrique de 2,7 Md€ en 2025 (48,0 Md€ contre 45,3 Md€, près de 5 %) : hors période de crise, le système actuel est « plus coûteux pour la collectivité ».",
+      "texte": "À consommation égale, la CRE estime que les renouvelables ajoutées entre 2020 et 2025 ont alourdi le coût complet du système électrique de 2,7 Md€ en 2025 (48,0 Md€ contre 45,3 Md€) : hors période de crise, le système actuel est « plus coûteux pour la collectivité ».",
       "nature": "projection",
       "source_ids": [
         "ene_cre_economie_systeme_2026"
@@ -562,7 +562,7 @@
       "citation_courte": "Supprimer tous les financements français et européens de l’éolien (offshore et terrestre)."
     }
   ],
-  "date_maj": "2026-12-24",
+  "date_maj": "2026-12-25",
   "parcours": {
     "enjeu": "Des éoliennes tournent dans de nombreuses campagnes, et d'autres projets attendent. Elles produisent sans brûler de gaz ni de charbon, mais changent le paysage et dépendent du vent. Faut-il en installer encore, et à quel rythme ?",
     "paris": [

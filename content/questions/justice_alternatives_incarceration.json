@@ -2,7 +2,7 @@
   "id": "justice_alternatives_incarceration",
   "theme_id": "justice",
   "intitule": "Faut-il privilégier les peines alternatives (bracelet électronique, travail d'intérêt général) à la prison pour les courtes peines ?",
-  "contexte": "Depuis la loi du 23 mars 2019 (« bloc-peine »), une peine de prison ferme de moins de six mois doit être aménagée sauf impossibilité, et une peine de six mois à un an doit l'être si la situation du condamné le permet. Au 1er novembre 2026, 16 778 personnes étaient placées en détention à domicile sous surveillance électronique. Une proposition de loi revenant sur ces règles, adoptée en 2025 par l'Assemblée et le Sénat, a été rejetée en deuxième lecture par la commission des lois de l'Assemblée le 1er avril 2026, et aucune adoption définitive n'a pu être vérifiée.",
+  "contexte": "Depuis la loi du 23 mars 2019 (« bloc-peine »), une peine de prison ferme jusqu'à six mois doit être aménagée sauf impossibilité, et une peine de plus de six mois à un an doit l'être si la situation du condamné le permet. Au 1er novembre 2026, 16 778 personnes étaient placées en détention à domicile sous surveillance électronique. Une proposition de loi revenant sur ces règles, adoptée en 2025 par l'Assemblée et le Sénat, a été rejetée en deuxième lecture par la commission des lois de l'Assemblée le 1er avril 2026, et aucune adoption définitive n'a pu être vérifiée.",
   "indicateurs": [
     "justice_recidive_sortants_1an",
     "justice_part_peines_6mois_1an",
@@ -15,44 +15,50 @@
   },
   "arguments_pour": [
     {
-      "texte": "Les aménagements réduisent la récidive : la Cour des comptes mesure, trois ans après, une récidive inférieure de 9 à 19 points pour la surveillance électronique par rapport aux sorties « sèches », avantage confirmé après correction des profils ; l'IPP recense des études françaises concordantes.",
+      "texte": "La Cour des comptes mesure, trois ans après, une récidive inférieure de 9 à 19 points pour la surveillance électronique par rapport aux sorties « sèches », avantage confirmé après correction des profils ; l'IPP recense des études françaises concordantes.",
       "nature": "fait",
       "source_ids": [
         "jus_cdc_execution_sanctions_2026",
         "jus_ipp_note120_amenagements"
-      ]
+      ],
+      "conclusion": "Les aménagements réduisent la récidive."
     },
     {
-      "texte": "Elles coûtent beaucoup moins cher : selon la Cour des comptes, une détention à domicile sous surveillance électronique coûtait 2 788 € au total en 2022, autant qu'un peu moins de 21 jours de prison, alors qu'elle dure en moyenne environ six mois.",
+      "texte": "Selon la Cour des comptes, une détention à domicile sous surveillance électronique coûtait 2 788 € au total en 2022, autant qu'environ 20 jours de prison (142 € par jour, bâtiments compris), alors qu'elle dure en moyenne environ six mois.",
       "nature": "fait",
       "source_ids": [
-        "jus_cdc_execution_sanctions_2026"
-      ]
+        "jus_cdc_execution_sanctions_2026",
+        "jus_cdc_tig_ddse_2025"
+      ],
+      "conclusion": "Les alternatives coûtent beaucoup moins cher."
     },
     {
-      "texte": "Beaucoup de sortants de prison récidivent : 34,2 % des sortants de 2020 ont été de nouveau condamnés pour des faits commis dans l'année ; le taux atteint 36,9 % après une sortie sans aménagement, contre 29,9 % après une sortie aménagée (écart brut).",
+      "texte": "34,2 % des sortants de 2020 ont été de nouveau condamnés pour des faits commis dans l'année ; le taux atteint 36,9 % après une sortie sans aménagement, contre 29,9 % après une sortie aménagée (écart brut).",
       "nature": "fait",
       "source_ids": [
         "jus_sser_irj27_recidive_sortants"
-      ]
+      ],
+      "conclusion": "Beaucoup de sortants de prison récidivent, surtout sans accompagnement."
     }
   ],
   "arguments_contre": [
     {
-      "texte": "Le système actuel a eu des effets pervers : selon le rapport du Sénat, le seuil a été « repoussé vers des peines plus longues » (peines de six mois à un an : 27 786 en 2019, 41 947 en 2024) et 18 000 condamnés à de la prison ferme n'étaient pas détenus au 1er avril 2025 : ils exécutaient leur peine dehors, par exemple sous bracelet.",
+      "texte": "Selon le rapport du Sénat, le seuil a été « repoussé vers des peines plus longues » (peines de six mois à un an : 27 786 en 2019, 41 947 en 2024) et 18 000 condamnés à de la prison ferme n'étaient pas détenus au 1er avril 2025 : ils exécutaient leur peine dehors, par exemple sous bracelet.",
       "nature": "fait",
       "source_ids": [
         "jus_senat_rapport780_courtes_peines",
         "pri_irj45"
-      ]
+      ],
+      "conclusion": "Le système actuel a eu des effets pervers."
     },
     {
-      "texte": "L'avantage mesuré tient en partie au profil des bénéficiaires : selon l'IPP, à caractéristiques égales, l'écart de récidive pour la libération conditionnelle passe de 23,6 à 9,5 points ; pour le travail d'intérêt général, la Cour mesure une récidive proche de la prison, près de 60 % à cinq ans.",
+      "texte": "Selon l'IPP, à caractéristiques égales, l'écart de récidive pour la libération conditionnelle passe de 23,6 à 9,5 points ; pour le travail d'intérêt général, la Cour mesure une récidive proche de la prison, près de 60 % à cinq ans.",
       "nature": "fait",
       "source_ids": [
         "jus_ipp_note120_amenagements",
         "jus_cdc_execution_sanctions_2026"
-      ]
+      ],
+      "conclusion": "L'avantage mesuré tient en partie au profil des bénéficiaires."
     },
     {
       "texte": "Une peine doit être exécutée telle qu'elle est prononcée : quand une condamnation à de la prison ferme ne conduit pas en prison, la sanction perd de sa lisibilité et de sa crédibilité, pour la victime comme pour l'auteur.",
@@ -534,7 +540,7 @@
       "statut": "verifie"
     }
   ],
-  "date_maj": "2026-12-24",
+  "date_maj": "2026-12-25",
   "parcours": {
     "enjeu": "Une personne condamnée ne va pas forcément en cellule : bracelet électronique, travail pour la collectivité, semi-liberté. Faut-il y recourir davantage à la place de la prison, au moins pour les peines courtes ?",
     "paris": [
@@ -562,7 +568,7 @@
         "min": 0,
         "max": 60000,
         "pas": 1000,
-        "lecon": "Près de 17 000 personnes. La France comptait à la même date plus de cinq fois plus de détenus.",
+        "lecon": "Près de 17 000 personnes, contre environ 10 500 en 2020. La France comptait à la même date plus de cinq fois plus de détenus.",
         "cartes": [
           "alt_bracelet",
           "alt_suivi"
@@ -595,9 +601,10 @@
         ]
       },
       {
-        "texte": "Un bracelet coûtait 2 788 euros en tout en 2022, autant qu'environ 21 jours de prison.",
+        "texte": "Un bracelet coûtait 2 788 euros en tout en 2022, autant qu'environ 20 jours de prison.",
         "source_ids": [
-          "jus_cdc_execution_sanctions_2026"
+          "jus_cdc_execution_sanctions_2026",
+          "jus_cdc_tig_ddse_2025"
         ],
         "cartes": [
           "pri_cout",

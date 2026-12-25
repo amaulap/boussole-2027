@@ -26,7 +26,7 @@ export const LIBELLES_CONSENSUS = {
   fort: 'Consensus fort',
   partiel: 'Consensus partiel',
   divise: 'Experts divisés',
-  non_applicable: 'Sans objet (question de valeurs)',
+  non_applicable: 'Une question de choix, pas de science',
 } as const
 
 export const LIBELLES_NATURE = {

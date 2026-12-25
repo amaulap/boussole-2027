@@ -38,6 +38,7 @@ export default function ComparerVoies({ v, graine }: { v: Voies; graine: number 
           )}
           <dl className="pari-barres voies-barres">
             {v.criteres.map((c, k) => {
+              if (c.a_part) return null
               const valeurs = v.options.map((x) => x.valeurs[k])
               const largeur = (n: number) => `${(n / echelle(c)) * 100}%`
               const signe = valeurs.some((n) => n < 0)
@@ -54,6 +55,20 @@ export default function ComparerVoies({ v, graine }: { v: Voies; graine: number 
               )
             })}
           </dl>
+          {v.criteres.some((c) => c.a_part) && (
+            <div>
+              <p><strong>À part, pour situer</strong> <span className="muet petit">(ces chiffres ne s’ajoutent pas aux précédents)</span></p>
+              <ul>
+                {v.criteres.map((c, k) => c.a_part && (
+                  <li key={c.libelle}>
+                    {insecables(`${c.libelle}${c.precision ? ` (${c.precision})` : ''} : `)}
+                    {c.aujourdhui !== undefined && `${formatNombre(c.aujourdhui)}\u00a0${c.unite} aujourd’hui, `}
+                    <strong>{formatNombre(o.valeurs[k])}{'\u00a0'}{c.unite}</strong> avec ce chemin
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
           <p><strong>Le revers :</strong> <TexteLexique texte={o.revers} /></p>
           <p><strong>L’intérêt :</strong> <TexteLexique texte={o.interet} /></p>
           <LiensCartes ids={o.cartes} titre="Ça te pose question ?" />

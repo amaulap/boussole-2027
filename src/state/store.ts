@@ -29,7 +29,7 @@ export interface Estimation {
 export interface EtatJoueur {
   version: 1
   reponses: Record<string, Reponse>
-  /** question_id -> `date_maj` de la fiche lue au moment de répondre (absent : réponse donnée avant la v2) */
+  /** question_id -> version (voir `versionFiche`) de la fiche lue au moment de répondre (absent : réponse donnée avant la v2) */
   fiches: Record<string, string>
   poids: PoidsThemes
   estimations: Record<string, Estimation>
@@ -245,9 +245,14 @@ export const store = {
   },
 }
 
+/** Version d'une fiche : sa date, suivie du numéro de révision s'il y en a un (« 2026-12-24/2 »). */
+export function versionFiche(q: { date_maj: string; revision?: number }): string {
+  return q.revision ? `${q.date_maj}/${q.revision}` : q.date_maj
+}
+
 /** Vrai si la fiche a changé depuis la réponse du joueur (la réponse, elle, est toujours gardée). */
-export function ficheChangee(e: EtatJoueur, q: { id: string; date_maj: string }): boolean {
-  return q.id in e.reponses && e.fiches[q.id] !== q.date_maj
+export function ficheChangee(e: EtatJoueur, q: { id: string; date_maj: string; revision?: number }): boolean {
+  return q.id in e.reponses && e.fiches[q.id] !== versionFiche(q)
 }
 
 export function useEtat(): EtatJoueur {

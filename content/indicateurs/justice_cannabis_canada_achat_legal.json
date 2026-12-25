@@ -8,13 +8,34 @@
       "valeur": 4
     },
     {
+      "periode": "2019",
+      "valeur": 37
+    },
+    {
+      "periode": "2020",
+      "valeur": 54
+    },
+    {
+      "periode": "2021",
+      "valeur": 64
+    },
+    {
+      "periode": "2022",
+      "valeur": 69
+    },
+    {
+      "periode": "2023",
+      "valeur": 73
+    },
+    {
       "periode": "2024",
       "valeur": 72
     }
   ],
   "source_ids": [
-    "can_canada_cles"
+    "can_canada_cles",
+    "can_canada_2024"
   ],
   "nature": "fait",
-  "note_methodo": "Enquête canadienne sur le cannabis, 16 ans et plus ayant consommé dans les 12 mois. Déclaratif."
+  "note_methodo": "Enquête canadienne sur le cannabis, 16 ans et plus ayant consommé dans les 12 mois, déclaratif. L'enquête de 2018 a eu lieu avant la légalisation d'octobre : le rapport de 2024 ne reprend pas ce point, qui vient de la page de synthèse du ministère. Entre 2021 et 2022, la question a changé : à comparer avec prudence."
 }

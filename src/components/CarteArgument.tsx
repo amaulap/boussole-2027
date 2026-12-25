@@ -21,6 +21,7 @@ export default function CarteArgument({ argument: a, camp }: Props) {
         <EtiquetteNature nature={a.nature} />
       </div>
       <p className="argument-texte"><TexteLexique texte={a.texte} /></p>
+      {a.conclusion && <p className="argument-conclusion"><strong>Ce que ce camp en conclut :</strong> <TexteLexique texte={a.conclusion} /></p>}
       <SourcesDepliables
         ids={a.source_ids}
         vide={a.nature === 'valeur' ? 'Argument de valeur : il ne repose pas sur une donnée chiffrée.' : 'Aucune source citée.'}

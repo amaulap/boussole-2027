@@ -15,11 +15,12 @@
   },
   "arguments_pour": [
     {
-      "texte": "La masse salariale publique pèse 12,4 % du PIB en France en 2025, contre 10,3 % en moyenne dans l'UE et 8,5 % en Allemagne (Eurostat) : réduire les effectifs est un levier direct et durable pour contenir la dépense.",
+      "texte": "La masse salariale publique pèse 12,4 % du PIB en France en 2025, contre 10,3 % en moyenne dans l'UE et 8,5 % en Allemagne (Eurostat).",
       "nature": "fait",
       "source_ids": [
         "fin_eurostat_remuneration_salaries"
-      ]
+      ],
+      "conclusion": "Réduire les effectifs est un levier direct et durable pour contenir la dépense."
     },
     {
       "texte": "Le numérique, la simplification des normes et la suppression de doublons entre État, opérateurs et collectivités doivent permettre de rendre le même service avec moins d'agents ; la sphère publique n'a pas à grandir quand les tâches s'automatisent.",
@@ -29,11 +30,12 @@
   ],
   "arguments_contre": [
     {
-      "texte": "Près de la moitié des agents travaillent dans l'éducation et la recherche, les hôpitaux, ou l'intérieur et la défense (2,81 millions sur 5,88 fin 2024, calcul à partir de l'Insee) : réduire fortement les effectifs touche ces missions.",
+      "texte": "Près de la moitié des agents travaillent dans l'éducation et la recherche, les hôpitaux, ou l'intérieur et la défense (2,81 millions sur 5,88 fin 2024, calcul à partir de l'Insee).",
       "nature": "fait",
       "source_ids": [
         "fin_insee_effectifs_fp"
-      ]
+      ],
+      "conclusion": "Réduire fortement les effectifs touche ces missions."
     },
     {
       "texte": "La Cour des comptes relève qu'au Portugal, la compression de la masse salariale publique pendant la consolidation a érodé les ressources humaines de fonctions critiques, au point d'un déficit chronique de personnels de santé.",
@@ -425,7 +427,7 @@
       "statut": "a_verifier"
     }
   ],
-  "date_maj": "2026-12-24",
+  "date_maj": "2026-12-25",
   "parcours": {
     "enjeu": "Profs, infirmiers, policiers, agents de mairie : les agents publics rendent des services et leurs salaires pèsent lourd dans les comptes. Faut-il en réduire le nombre, et si oui, où ?",
     "paris": [
@@ -504,7 +506,7 @@
         ]
       },
       {
-        "texte": "Le budget 2027, adopté le 18 décembre 2026, plafonne les emplois de l’État à 2 034 154.",
+        "texte": "Le budget 2027, adopté le 18 décembre 2026, plafonne les emplois de l’État à 2 034 154 équivalents temps plein.",
         "source_ids": [
           "eff_lf2027"
         ],

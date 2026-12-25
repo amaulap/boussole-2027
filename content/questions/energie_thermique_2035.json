@@ -2,7 +2,7 @@
   "id": "energie_thermique_2035",
   "theme_id": "energie",
   "intitule": "Faut-il maintenir l'objectif européen de fin de vente des voitures neuves émettant du CO₂ en 2035 ?",
-  "contexte": "Le règlement européen en vigueur impose une baisse de 100 % des émissions de CO₂ des voitures neuves à partir de 2035, ce qui revient à ne plus vendre de voitures neuves essence ou diesel. En décembre 2025, la Commission européenne a proposé de réviser ce règlement. Le 15 décembre 2026, le Parlement européen a adopté sa position : un objectif de 95 % en 2035, dont jusqu'à 7,5 % pourraient être compensés par des crédits liés à l'acier bas carbone produit dans l'UE. Le texte doit encore être négocié avec les États membres.",
+  "contexte": "Le règlement européen en vigueur impose une baisse de 100 % des émissions de CO₂ des voitures neuves à partir de 2035, ce qui revient à ne plus vendre de voitures neuves essence ou diesel. En décembre 2025, la Commission européenne a proposé de réviser ce règlement. Le 15 décembre 2026, le Parlement européen a adopté sa position : un objectif de 95 % en 2035, dont jusqu'à 7,5 % pourraient être compensés par des crédits liés à l'acier bas carbone produit dans l'UE. Le 21 décembre, les États membres n'ont pas trouvé d'accord entre eux : la négociation se poursuit en 2027.",
   "indicateurs": [
     "energie_part_voitures_electriques_neuves",
     "energie_emissions_transports",
@@ -15,42 +15,48 @@
   },
   "arguments_pour": [
     {
-      "texte": "Les transports sont le secteur le moins décarboné : 122,9 MtCO₂e en 2025, à peine 2 % sous leur niveau de 1990 selon le Citepa, loin de la cible de 92 MtCO₂e en 2030, et le transport routier pèse 94 % du secteur. Mettre fin aux ventes de moteurs thermiques neufs est le levier le plus direct pour inverser la tendance.",
+      "texte": "Les transports sont le secteur le moins décarboné : 122,9 millions de tonnes (équivalent CO₂) en 2025, 2 % sous leur niveau de 1990 et 17 % sous leur pic de 2002, loin de l'objectif de 92 millions en 2030. La route pèse 94 % du secteur.",
       "nature": "fait",
       "source_ids": [
-        "ene_ministere_secten_2026"
-      ]
+        "ene_ministere_secten_2026",
+        "v35_citepa_secten_2026"
+      ],
+      "conclusion": "Mettre fin aux ventes de moteurs thermiques neufs est le levier le plus direct pour inverser la tendance."
     },
     {
-      "texte": "Une voiture vendue roule longtemps : en 2025, 30 % du parc avait plus de 15 ans selon le Haut Conseil pour le climat. Selon lui, des voitures à essence vendues jusqu'à la fin de vente prévue circuleront encore jusqu'en 2050 : tout report allonge d'autant cette présence.",
+      "texte": "Une voiture vendue roule longtemps : en 2025, 30 % du parc avait plus de 15 ans selon le Haut Conseil pour le climat. Selon lui, des voitures à essence vendues jusqu'à la fin de vente prévue circuleront encore jusqu'en 2050.",
       "nature": "fait",
       "source_ids": [
         "ene_hcc_avis_snbc3_2026"
-      ]
+      ],
+      "conclusion": "Tout report allonge d'autant cette présence."
     },
     {
-      "texte": "Le marché suit déjà : la part des voitures 100 % électriques dans les ventes neuves en France est passée de 1,9 % en 2019 à 19,4 % en 2025, et dépassait 29 % en mai 2026. Un objectif stable donne aux constructeurs la visibilité nécessaire pour investir.",
+      "texte": "La part des voitures 100 % électriques dans les ventes neuves en France est passée de 1,9 % en 2019 à 19,4 % en 2025, et dépassait 29 % en mai 2026.",
       "nature": "fait",
       "source_ids": [
         "ene_eurostat_voitures_neuves",
         "ene_ministere_secten_2026"
-      ]
+      ],
+      "conclusion": "Le marché suit déjà. Un objectif stable donne aux constructeurs la visibilité nécessaire pour investir."
     }
   ],
   "arguments_contre": [
     {
-      "texte": "Le rythme reste très inégal en Europe : en 2025, les voitures 100 % électriques ne représentaient que 17,3 % des voitures neuves dans l'UE, 8,7 % en Espagne et 6,1 % en Italie. À huit ans de l'échéance, imposer 100 % reviendrait, à l'échelle de l'UE, à remplacer plus des quatre cinquièmes des ventes actuelles.",
+      "texte": "En 2025, les voitures 100 % électriques ne représentaient que 17,3 % des voitures neuves dans l'UE, 8,7 % en Espagne et 6,1 % en Italie.",
       "nature": "fait",
       "source_ids": [
         "ene_eurostat_voitures_neuves"
-      ]
+      ],
+      "conclusion": "Le rythme reste très inégal en Europe. À huit ans de l'échéance, imposer 100 % reviendrait, à l'échelle de l'UE, à remplacer plus des quatre cinquièmes des ventes actuelles."
     },
     {
-      "texte": "Le passage à l'électrique coûte cher aux ménages modestes : selon le Haut Conseil pour le climat, seuls 12 % du surcroît d'investissement nécessaire (dont la voiture électrique) sont rentables et finançables pour le premier décile de revenus, 23 % pour le deuxième et 36 % pour le troisième.",
+      "texte": "Selon le Haut Conseil pour le climat, sur 100 € d'investissement supplémentaire que demande la transition (voiture électrique, pompe à chaleur, isolation), 12 € seulement sont à la fois rentables et possibles à financer pour les 10 % de ménages les plus modestes. C'est 23 € pour les 10 % suivants et 36 € pour les 10 % d'après.",
       "nature": "fait",
       "source_ids": [
         "ene_hcc_avis_snbc3_2026"
-      ]
+      ],
+      "conclusion": "Le passage à l'électrique coûte cher aux ménages modestes."
     },
     {
       "texte": "Fixer l'objectif (réduire les émissions) plutôt que la technologie laisserait aux consommateurs et aux industriels le choix des moyens : la Commission européenne a proposé que les 10 % d'émissions restantes en 2035 soient compensées par de l'acier bas carbone, des carburants de synthèse ou des biocarburants, ce qui laisserait une place aux hybrides rechargeables.",
@@ -488,7 +494,7 @@
       "statut": "verifie"
     }
   ],
-  "date_maj": "2026-12-24",
+  "date_maj": "2026-12-25",
   "parcours": {
     "enjeu": "L'Europe a décidé qu'à partir de 2035, les voitures neuves ne devraient plus rejeter de CO₂ : de fait, plus d'essence ni de diesel neufs. Des assouplissements sont en discussion. Faut-il garder cet objectif, quitte à demander un gros effort aux ménages et aux usines ?",
     "paris": [
@@ -513,7 +519,7 @@
         "indicateur_id": "energie_part_voitures_electriques_neuves",
         "periode": "2025",
         "enonce": "En 2025, où se situait la France pour la part des voitures 100 % électriques dans les ventes neuves ?",
-        "lecon": "Un peu au-dessus de la moyenne européenne, loin des Pays-Bas, et bien devant l'Italie ou l'Espagne.",
+        "lecon": "10e sur les 27 pays de l'Union. Un peu au-dessus de la moyenne européenne, loin des Pays-Bas, et bien devant l'Italie ou l'Espagne.",
         "cartes": [
           "v35_ailleurs"
         ]
@@ -531,12 +537,14 @@
         ]
       },
       {
-        "texte": "Fin décembre 2026, l'objectif de 100 % est toujours en vigueur. Le Parlement européen a voté pour 95 %, la négociation continue.",
+        "texte": "Fin décembre 2026, l'objectif de 100 % (zéro CO₂ à l'échappement) est toujours en vigueur. Le Parlement européen a voté pour 95 %. Les États ne sont pas d'accord entre eux.",
         "source_ids": [
           "v35_regl_2023_851",
-          "ene_pe_position_co2_voitures_2026"
+          "ene_pe_position_co2_voitures_2026",
+          "v35_agence_europe_2112"
         ],
         "cartes": [
+          "v35_regle",
           "v35_decision"
         ]
       },

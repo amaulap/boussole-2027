@@ -2,7 +2,7 @@
   "id": "justice_places_prison",
   "theme_id": "justice",
   "intitule": "Faut-il augmenter fortement le nombre de places de prison ?",
-  "contexte": "Au 1er novembre 2026, 91 511 personnes étaient détenues pour 63 434 places (densité de 144,3 %, 179,5 % dans les maisons d'arrêt) et 9 297 dormaient sur un matelas au sol. Le plan « 15 000 places » lancé en 2018 avait livré 5 411 places nettes en septembre 2025 (35 % de l'objectif). Un plan d'urgence prévoit près de 3 000 places supplémentaires de construction plus simple (192 M€).",
+  "contexte": "Au 1er novembre 2026, 91 511 personnes étaient détenues pour 63 434 places (densité de 144,3 %, 179,5 % dans les maisons d'arrêt) et 9 297 dormaient sur un matelas au sol. Le plan « 15 000 places » lancé en 2018 avait ajouté 6 111 places nettes en novembre 2026, sur 15 471 prévues. Un plan d'urgence prévoit 3 000 places supplémentaires de construction plus simple, pour un coût estimé à 789 M€.",
   "indicateurs": [
     "justice_prison_densite",
     "justice_prison_cout_journalier",
@@ -14,51 +14,59 @@
   },
   "arguments_pour": [
     {
-      "texte": "La surpopulation dégrade les conditions de détention et de travail : au 1er novembre 2026, 58 010 détenus vivaient dans une structure occupée à plus de 150 %, 9 297 dormaient sur un matelas au sol et 31,0 % seulement avaient une cellule individuelle (6 515 et 34,3 % un an plus tôt).",
+      "texte": "Au 1er novembre 2026, 58 010 détenus vivaient dans une structure occupée à plus de 150 %, 9 297 dormaient sur un matelas au sol et 31,0 % seulement avaient une cellule individuelle (6 515 et 34,3 % un an plus tôt).",
       "nature": "fait",
       "source_ids": [
         "jus_dap_mesure_incarceration_202611"
-      ]
+      ],
+      "conclusion": "La surpopulation dégrade les conditions de détention et de travail."
     },
     {
-      "texte": "Les capacités ne suivent pas : entre avril 2025 et avril 2026, les places ont augmenté de 1,6 % quand la population incarcérée augmentait de 6,3 %. La Cour des comptes juge « impérative » l'accélération de la construction des établissements déjà engagée.",
+      "texte": "Entre avril 2025 et avril 2026, les places ont augmenté de 1,6 % quand la population incarcérée augmentait de 6,3 %. La Cour des comptes juge « impérative » l'accélération de la construction des établissements déjà engagée.",
       "nature": "fait",
       "source_ids": [
         "jus_cdc_execution_sanctions_2026"
-      ]
+      ],
+      "conclusion": "Les capacités ne suivent pas."
     },
     {
-      "texte": "Une peine de prison doit pouvoir être exécutée : selon la Cour des comptes, la saturation conduit à utiliser aménagements et réductions de peine comme outil de gestion des flux, ce qui réduit l'efficacité de la sanction. Des places suffisantes rendent la peine prononcée crédible.",
+      "texte": "Selon la Cour des comptes, la saturation conduit à utiliser aménagements et réductions de peine comme outil de gestion des flux, ce qui réduit l'efficacité de la sanction.",
       "nature": "fait",
       "source_ids": [
         "jus_cdc_execution_sanctions_2026"
-      ]
+      ],
+      "conclusion": "Une peine de prison doit pouvoir être exécutée : des places suffisantes rendent la peine prononcée crédible."
     }
   ],
   "arguments_contre": [
     {
-      "texte": "Construire n'a pas résorbé la surpopulation : de novembre 2016 à novembre 2026, les places sont passées de 58 484 à 63 434 (+4 950) et les détenus de 68 560 à 91 511 (+22 951). Selon la Cour des comptes, la réorientation du plan 15 000 ne permettra pas de résorber la surpopulation à court terme.",
+      "texte": "De novembre 2016 à novembre 2026, les places sont passées de 58 484 à 63 434 (+4 950) et les détenus de 68 560 à 91 511 (+22 951). Selon la Cour des comptes, la réorientation du plan 15 000 ne permettra pas de résorber la surpopulation à court terme.",
       "nature": "fait",
       "source_ids": [
         "jus_dap_mesure_incarceration_202611",
         "jus_cdc_plan_15000_2025"
-      ]
+      ],
+      "conclusion": "Construire n'a pas résorbé la surpopulation."
     },
     {
-      "texte": "Le coût est élevé et dérive : le coût prévu du plan 15 000 a augmenté de 46 % (de 3,9 à 5,7 Md€). Selon les estimations produites à la Cour des comptes, une place nette en centre pénitentiaire coûte 450 000 €, à quoi s'ajoutent 129,33 € par jour de détention (2024).",
+      "texte": "Le coût prévu du plan 15 000 est passé de 3,9 à 5,7 Md€ selon la Cour des comptes ; un rapport du Sénat l'estime à 3,6 Md€. Dans les grandes prisons déjà livrées, construire une place a coûté environ 220 000 €, et 450 000 € par place vraiment ajoutée, car on en ferme aussi. Une fois occupée, elle coûte environ 47 000 € par an (129 € par jour en 2024).",
       "nature": "fait",
       "source_ids": [
         "jus_cdc_plan_15000_2025",
         "jus_cdc_execution_sanctions_2026",
-        "jus_an_qe13927_cout_detention"
-      ]
+        "jus_an_qe13927_cout_detention",
+        "jus_senat_avis_162_prisons_2026"
+      ],
+      "conclusion": "Construire coûte cher, et la facture grimpe."
     },
     {
-      "texte": "Des réponses moins coûteuses existent : selon la Cour des comptes, une détention à domicile sous surveillance électronique coûtait 2 788 € au total en 2022, soit un peu moins de 21 jours de prison, pour une efficacité contre la récidive « au moins équivalente ».",
+      "texte": "Selon la Cour des comptes, une détention à domicile sous surveillance électronique coûtait 2 788 € au total en 2022, soit environ 20 jours de prison (142 € par jour, bâtiments compris), pour une efficacité contre la récidive « au moins équivalente ».",
       "nature": "fait",
       "source_ids": [
-        "jus_cdc_execution_sanctions_2026"
-      ]
+        "jus_cdc_execution_sanctions_2026",
+        "jus_cdc_tig_ddse_2025"
+      ],
+      "conclusion": "Des réponses moins coûteuses existent."
     }
   ],
   "consensus_experts": "partiel",
@@ -433,7 +441,7 @@
       "statut": "verifie"
     }
   ],
-  "date_maj": "2026-12-24",
+  "date_maj": "2026-12-25",
   "parcours": {
     "enjeu": "Les prisons françaises accueillent plus de personnes qu'elles n'ont de places. On peut construire, faire sortir plus tôt, ou envoyer moins de monde en détention. Faut-il d'abord construire beaucoup plus ?",
     "paris": [
@@ -473,7 +481,7 @@
         "indicateur_id": "justice_detenus_pour_100000_hab",
         "periode": "2024",
         "enonce": "Parmi ces pays européens, où se situe la France pour le nombre de détenus par habitant ?",
-        "lecon": "La France enferme plus que l'Allemagne, mais les façons de compter varient un peu d'un pays à l'autre.",
+        "lecon": "Dans l'Union européenne, la France était 12e sur 27 début 2025. Elle enferme plus que l'Allemagne, mais les façons de compter varient un peu d'un pays à l'autre.",
         "cartes": [
           "pri_ailleurs",
           "pri_paysbas"
@@ -482,7 +490,7 @@
     ],
     "reperes": [
       {
-        "texte": "Au 1er novembre 2026, 9 297 détenus dormaient sur un matelas au sol.",
+        "texte": "Au 1er novembre 2026, il y avait 91 511 détenus pour 63 434 places, soit 28 077 personnes de trop. Parmi elles, 9 297 dormaient sur un matelas au sol.",
         "source_ids": [
           "jus_dap_mesure_incarceration_202611"
         ],
@@ -491,9 +499,10 @@
         ]
       },
       {
-        "texte": "Sur les places promises par le plan de construction lancé en 2018, 35 % étaient livrées en septembre 2025.",
+        "texte": "Le plan lancé en 2018 devait ajouter 15 471 places d'ici 2027. En novembre 2026, 6 111 l'étaient.",
         "source_ids": [
-          "jus_cdc_execution_sanctions_2026"
+          "jus_cdc_plan_15000_2025",
+          "jus_senat_avis_162_prisons_2026"
         ],
         "cartes": [
           "pri_plan",

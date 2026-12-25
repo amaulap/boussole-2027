@@ -2,7 +2,7 @@
   "id": "finances_depense_publique",
   "theme_id": "finances",
   "intitule": "Faut-il baisser le niveau global de la dépense publique (en part du PIB) ?",
-  "contexte": "En 2025, la dépense de l'ensemble des administrations publiques (État, collectivités, sécurité sociale) représente 57,3 % du PIB selon l'Insee, contre 49,4 % en moyenne dans l'UE selon Eurostat. Les retraites (26 %) et la santé (20 %) en sont les premiers postes (données 2024). Le budget 2027 a été adopté le 18 décembre 2026 et soumis au Conseil constitutionnel ; son projet prévoyait une stabilité en valeur des dépenses de l'État hors charge de la dette et hors défense.",
+  "contexte": "En 2025, la dépense de l'ensemble des administrations publiques (État, collectivités, sécurité sociale) représente 57,3 % du PIB selon l'Insee, contre 49,4 % en moyenne dans l'UE selon Eurostat. Les retraites (26 %) et la santé (16 %, ou 20 % avec les arrêts maladie, l'invalidité et le handicap) en sont les premiers postes (données 2024). Le budget 2027 a été adopté le 18 décembre 2026 et soumis au Conseil constitutionnel ; son projet prévoyait une stabilité en valeur des dépenses de l'État hors charge de la dette et hors défense.",
   "indicateurs": [
     "finances_depense_publique_pib",
     "finances_prelevements_obligatoires_pib",
@@ -16,12 +16,13 @@
   },
   "arguments_pour": [
     {
-      "texte": "Avec 57,3 % du PIB en 2025, la France a la deuxième dépense publique la plus élevée de l'UE, après la Finlande, contre 49,4 % en moyenne. Ses prélèvements obligatoires sont déjà les plus élevés de la zone euro : réduire le déficit sans hausse d'impôts passe par la dépense.",
+      "texte": "Avec 57,3 % du PIB en 2025, la France a la deuxième dépense publique la plus élevée de l'UE, après la Finlande, contre 49,4 % en moyenne. Ses prélèvements obligatoires sont déjà les plus élevés de la zone euro.",
       "nature": "fait",
       "source_ids": [
         "fin_eurostat_depenses_totales",
         "fin_ccomptes_spfp_2026"
-      ]
+      ],
+      "conclusion": "Réduire le déficit sans hausse d'impôts passe par la dépense."
     },
     {
       "texte": "Selon la Cour des comptes, le ratio de dépense publique reste 2,0 points au-dessus de son niveau d'avant la crise sanitaire alors que la plupart des mesures exceptionnelles ont pris fin : un « effet de cliquet » qu'elle signale depuis plusieurs années.",
@@ -31,12 +32,13 @@
       ]
     },
     {
-      "texte": "Des baisses ciblées seraient possibles sans dégrader le service : la Cour des comptes cite le Portugal, où la dépense publique d'éducation est passée de 6,5 % du PIB en 2009 à 4,3 % en 2023, avec des scores PISA en hausse jusqu'en 2018. Ils ont reculé depuis (en maths, 492 en 2018 et 460 en 2025), mais restent proches de la moyenne de l'OCDE.",
+      "texte": "La Cour des comptes cite le Portugal, où la dépense publique d'éducation est passée de 6,5 % du PIB en 2009 à 4,3 % en 2023. En maths, ses élèves avaient 492 points aux tests PISA en 2015 comme en 2018, puis 472 en 2022 et 460 en 2025, près de la moyenne de l'OCDE (463).",
       "nature": "fait",
       "source_ids": [
         "fin_ccomptes_spfp_2026",
         "dep_pisa"
-      ]
+      ],
+      "conclusion": "On peut cibler des baisses sans dégrader le service : c'est ce que retenait la Cour, avec des résultats arrêtés à 2018."
     }
   ],
   "arguments_contre": [
@@ -48,22 +50,25 @@
       ]
     },
     {
-      "texte": "Près de la moitié de la dépense publique finance les retraites (26 %) et la santé (20 %), ses deux premiers postes : baisser le niveau global en part du PIB pèserait donc largement sur ces prestations, et pas seulement sur les frais de fonctionnement.",
+      "texte": "Plus de 40 % de la dépense publique finance les retraites (26 %) et la santé (16 %), ses deux premiers postes (Eurostat, 2024).",
       "nature": "fait",
       "source_ids": [
+        "dep_cofog",
         "fin_an_rapport_general_plf2027_t1"
-      ]
+      ],
+      "conclusion": "Baisser le niveau global pèserait donc largement sur ces prestations, et pas seulement sur les frais de fonctionnement."
     },
     {
-      "texte": "La Cour des comptes rappelle qu'une consolidation n'est pas socialement neutre : au Portugal, la compression de la masse salariale publique a érodé les effectifs de fonctions critiques, et le service national de santé souffre d'un déficit chronique de personnels.",
+      "texte": "La Cour des comptes relève qu'au Portugal, la baisse de la masse salariale publique a réduit les effectifs de services essentiels, et que le service national de santé manque de personnel de façon chronique.",
       "nature": "fait",
       "source_ids": [
         "fin_ccomptes_spfp_2026"
-      ]
+      ],
+      "conclusion": "Réduire vite la dépense a un coût social."
     }
   ],
   "consensus_experts": "non_applicable",
-  "consensus_note": "Le niveau souhaitable de dépense publique dépend de choix collectifs (ce qui est financé par l'impôt ou laissé au privé, niveau des retraites et de l'assurance maladie) : il n'existe pas de niveau optimal établi par les économistes. Les institutions divergent surtout sur la méthode de redressement : la Cour des comptes chiffre l'effort de dépense nécessaire au retour sous 3 % après les hausses d'impôts déjà votées, l'OFCE chiffre l'effet récessif de court terme des économies de dépense.",
+  "consensus_note": "Le niveau souhaitable de dépense publique dépend de choix collectifs (ce qui est financé par l'impôt ou laissé au privé, niveau des retraites et de l'assurance maladie) : il n'existe pas de niveau optimal établi par les économistes. Les institutions mesurent des choses différentes, qui ne se contredisent pas : la Cour des comptes calcule l'effort nécessaire pour repasser sous 3 % de déficit, l'OFCE calcule de combien cet effort freinerait l'économie à court terme.",
   "consensus_source_ids": [
     "fin_ccomptes_spfp_2026",
     "fin_ofce_prevision_avril_2026"
@@ -472,7 +477,7 @@
       "date": "2026-12-17"
     }
   ],
-  "date_maj": "2026-12-24",
+  "date_maj": "2026-12-25",
   "parcours": {
     "enjeu": "La France dépense beaucoup d’argent public, pour les retraites, la santé, l’école, la défense et bien d’autres choses. Elle dépense aussi plus qu’elle n’encaisse. Faut-il réduire cette dépense par rapport à la richesse du pays, et si oui, sur quoi ?",
     "paris": [
@@ -514,7 +519,8 @@
         "enonce": "Voici la dépense publique jusqu’en 2008. Dessine la suite.",
         "lecon": "Elle a bondi à chaque crise sans revenir tout à fait au niveau d’avant.",
         "cartes": [
-          "dep_histoire"
+          "dep_histoire",
+          "dep_covid"
         ]
       }
     ],
@@ -539,7 +545,7 @@
         ]
       },
       {
-        "texte": "Selon la Cour des comptes, repasser sous 3 % de déficit en 2029 demanderait de baisser chaque année de 0,5 %, hors inflation, la dépense hors intérêts.",
+        "texte": "Selon la Cour des comptes, repasser sous 3 % de déficit en 2029 demanderait de baisser chaque année de 0,5 %, hors inflation, la dépense hors intérêts, en plus de 37 milliards d'euros de hausses d'impôts.",
         "source_ids": [
           "fin_ccomptes_spfp_2026"
         ],
@@ -590,13 +596,15 @@
           "libelle": "Santé payée de sa poche",
           "unite": "%",
           "aujourdhui": 10.2,
-          "precision": "de la dépense de santé, 2023"
+          "precision": "de la dépense de santé, 2023",
+          "a_part": true
         },
         {
           "libelle": "Habitants de 65 ans ou plus",
           "unite": "%",
           "aujourdhui": 21.9,
-          "precision": "de la population, 2025"
+          "precision": "de la population, 2025",
+          "a_part": true
         }
       ],
       "options": [
@@ -693,7 +701,7 @@
           ]
         }
       ],
-      "limites": "Ce sont des photos de pays, pas des réformes clés en main. L’âge de la population, les salaires et le partage entre public et privé changent tout. Une dépense plus haute ou plus basse ne dit pas la qualité des services. Les retraites comptées ici sont les pensions de vieillesse et de réversion. L’Insee donne 57,0 % pour la France en 2024, Eurostat 57,3 %.",
+      "limites": "Ce sont des photos de pays, pas des réformes clés en main. L’âge de la population, les salaires et le partage entre public et privé changent tout. Une dépense plus haute ou plus basse ne dit pas la qualité des services. Les retraites comptées ici sont les pensions de vieillesse et de réversion. Pour la France en 2024, tu verras ici 57,3 % et ailleurs 57 % : la dépense en euros est la même, mais le PIB a été révisé entre les deux calculs.",
       "source_ids": [
         "dep_cofog",
         "dep_sante_reste",
@@ -703,8 +711,11 @@
     },
     "cartes": [
       "dep_ou_va",
+      "dep_sante_deux_chiffres",
+      "dep_hopital",
       "dep_sens_baisser",
       "dep_histoire",
+      "dep_covid",
       "dep_enjeu",
       "dep_ecart",
       "dep_prive",
@@ -730,7 +741,8 @@
         "accroche_contre": "Baisser beaucoup, c’est toucher aux retraites et à la santé.",
         "cartes": [
           "dep_ou_va",
-          "dep_qui"
+          "dep_qui",
+          "dep_hopital"
         ]
       },
       {
@@ -740,6 +752,7 @@
         "contre": 0,
         "accroche_contre": "Couper maintenant freine l’économie.",
         "cartes": [
+          "dep_covid",
           "dep_histoire",
           "effort_croissance"
         ]
@@ -747,7 +760,7 @@
       {
         "sujet": "L’exemple du Portugal",
         "pour": 2,
-        "accroche_pour": "On peut cibler des baisses, selon la Cour.",
+        "accroche_pour": "On peut cibler des baisses, selon la Cour, qui s’arrête aux résultats de 2018.",
         "contre": 2,
         "accroche_contre": "Le Portugal y a aussi perdu du personnel essentiel.",
         "cartes": [

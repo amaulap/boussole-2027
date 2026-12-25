@@ -9,35 +9,39 @@
   "question_estimation": null,
   "arguments_pour": [
     {
-      "texte": "Ces impôts frappent l'entreprise avant tout bénéfice : selon une note du Conseil d'analyse économique (2019), ils pesaient 3,6 % de la valeur ajoutée des entreprises en France contre 0,5 % en Allemagne, et figurent parmi les impôts les plus nuisibles à la productivité et aux exportations.",
+      "texte": "Selon une note du Conseil d'analyse économique (2019), ils pesaient 3,6 % de la valeur ajoutée des entreprises en France contre 0,5 % en Allemagne (une autre mesure que les 4,4 % du PIB cités plus haut), et figurent parmi les impôts les plus nuisibles à la productivité et aux exportations.",
       "nature": "fait",
       "source_ids": [
         "fin_cae_note_53_impots_production"
-      ]
+      ],
+      "conclusion": "Ces impôts sont dus avant tout bénéfice et freinent les entreprises."
     },
     {
-      "texte": "Les baisses passées n'ont pas comblé le retard : de 2015 à 2025, l'écart avec l'Allemagne n'est passé que de 3,9 à 3,5 points de PIB, et celui avec la moyenne de l'UE est resté stable (2,0 puis 2,1 points), malgré les réductions de 2021 et 2022.",
+      "texte": "De 2015 à 2025, l'écart avec l'Allemagne n'est passé que de 3,9 à 3,5 points de PIB, et celui avec la moyenne de l'UE est resté stable (2,0 puis 2,1 points), malgré les réductions de 2021 et 2022.",
       "nature": "fait",
       "source_ids": [
         "fin_eurostat_impots_production_d29"
-      ]
+      ],
+      "conclusion": "Les baisses passées n'ont pas comblé le retard."
     }
   ],
   "arguments_contre": [
     {
-      "texte": "Les effets des baisses déjà faites ne sont pas démontrés : l'évaluation de l'IPP publiée en 2025 ne trouve pas d'effet de la baisse de 2021 sur l'emploi, le chiffre d'affaires ou les exportations à court terme, et seulement un effet limité sur l'investissement, dans une période troublée par la crise sanitaire et l'énergie.",
+      "texte": "L'évaluation de l'IPP publiée en 2025 ne trouve pas d'effet de la baisse de 2021 sur l'emploi, le chiffre d'affaires ou les exportations à court terme, et seulement un effet limité sur l'investissement, dans une période troublée par la crise sanitaire et l'énergie.",
       "nature": "fait",
       "source_ids": [
         "fin_ipp_rapport_60_impots_production",
         "ipr_plan_ipp"
-      ]
+      ],
+      "conclusion": "Les effets des baisses déjà faites ne sont pas démontrés."
     },
     {
-      "texte": "La baisse de la CVAE est compensée aux collectivités par une part de TVA : la recette ne disparaît pas, elle est reportée sur un impôt payé par les consommateurs, et les entreprises contribuent moins aux budgets des territoires où elles sont implantées.",
+      "texte": "La baisse de la CVAE est compensée aux collectivités par une part de TVA, un impôt payé par les consommateurs.",
       "nature": "fait",
       "source_ids": [
         "fin_an_rapport_general_plf2027_t1"
-      ]
+      ],
+      "conclusion": "La facture passe des entreprises aux consommateurs, et les entreprises contribuent moins aux budgets des territoires où elles sont implantées."
     }
   ],
   "consensus_experts": "partiel",
@@ -489,7 +493,7 @@
       "statut": "a_verifier"
     }
   ],
-  "date_maj": "2026-12-24",
+  "date_maj": "2026-12-25",
   "parcours": {
     "enjeu": "Une entreprise paie un impôt sur ses bénéfices. Elle paie aussi des impôts qui ne dépendent pas de ses bénéfices : sur ses locaux, ses ventes, ses salaires ou la richesse qu'elle crée. Plusieurs ont été réduits. Faut-il continuer, et qui paierait à la place ?",
     "paris": [
@@ -523,9 +527,10 @@
     ],
     "reperes": [
       {
-        "texte": "Depuis 2021, ces impôts ont été réduits d'environ 10 milliards d'euros par an.",
+        "texte": "Depuis 2021, ces impôts ont été réduits d'environ 10 milliards d'euros par an. Ils pèsent encore 4,4 % du PIB en 2025.",
         "source_ids": [
-          "ipr_plan_ipp"
+          "ipr_plan_ipp",
+          "fin_eurostat_impots_production_d29"
         ],
         "cartes": [
           "ipr_histoire",

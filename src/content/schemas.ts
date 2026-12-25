@@ -105,6 +105,8 @@ export type Indicateur = z.infer<typeof Indicateur>
 
 export const Argument = z.object({
   texte: z.string().min(1),
+  /** Ce que ce camp déduit des faits : affiché à part, jamais sous l'étiquette « Fait ». */
+  conclusion: z.string().min(1).optional(),
   nature: NatureArgument,
   source_ids: z.array(id),
 }).refine((a) => a.nature === 'valeur' || a.source_ids.length > 0, {
@@ -270,7 +272,9 @@ export const Voies = z.object({
   intro: z.string().min(1),
   criteres: z.array(z.object({ libelle: z.string().min(1), unite: z.string().min(1),
     /** Détail affiché sous le nom : année, champ, base de calcul. L'unité, elle, reste courte. */
-    precision: z.string().min(1).optional(), aujourdhui: z.number().optional() })).min(1),
+    precision: z.string().min(1).optional(), aujourdhui: z.number().optional(),
+    /** Donnée d'une autre nature que les barres : écrite en texte, à part, pour ne pas inviter à comparer les longueurs. */
+    a_part: z.literal(true).optional() })).min(1),
   options: z.array(z.object({
     id, titre: z.string().min(1), cadre: z.string().min(1),
     /** Une valeur par critère, dans le même ordre. Un critère qui a une valeur négative s'affiche avec son signe, sans barre. */
@@ -348,6 +352,8 @@ export const Question = z.object({
   positions: z.array(Position),
   parcours: ParcoursInteractif.optional(),
   date_maj: dateISO,
+  /** à augmenter quand la fiche change deux fois le même jour : la date seule ne le dirait pas */
+  revision: z.number().int().positive().optional(),
   factice,
 })
 export type Question = z.infer<typeof Question>

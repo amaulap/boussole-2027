@@ -63,7 +63,7 @@ export function BilanDebat({ parcours, votes }: { parcours: ParcoursInteractif; 
     <div className="carte">
       <h3>Ce qui t’a parlé dans le débat</h3>
       <ul>
-        {parcours.debat.map((d, k) => votes[k] && <li key={k}>{d.sujet} : {LIBELLES[votes[k]].toLowerCase()}</li>)}
+        {parcours.debat.map((d, k) => votes[k] && <li key={k}>{insecables(`${d.sujet} : ${LIBELLES[votes[k]].toLowerCase()}`)}</li>)}
       </ul>
       <p className="muet petit">À toi de décider : un seul sujet peut compter plus que tous les autres.</p>
     </div>

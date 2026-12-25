@@ -7,7 +7,7 @@ import { useEffect, useRef, useState } from 'react'
 import type { Indicateur, Pari, ParcoursInteractif, Question } from '../content/schemas'
 import { indicateurParId } from '../content/load'
 import { store, useEtat } from '../state/store'
-import { enUnite, formatEcart, formatNombre, formatPeriode, formatValeur } from '../util/format'
+import { enUnite, formatBarre, formatEcart, formatNombre, formatPeriode, formatValeur } from '../util/format'
 import { classement, clePari, partiesCourbe } from '../util/paris'
 import { nomPays } from '../util/pays'
 import ClassementAGlisser from './ClassementAGlisser'
@@ -144,12 +144,12 @@ function Classement({ pari, ind, devine, revele, onJouer }: {
             <dt>{nomPays(r.pays)}</dt>
             <dd>
               <span className={r.pays === 'FR' ? 'pari-barre reel' : 'pari-barre'} style={{ width: `${(Math.abs(r.valeur) / max) * 100}%` }} />
-              <strong>{formatNombre(r.valeur)}</strong>
+              <strong>{formatBarre(r.valeur, max)}</strong>
             </dd>
           </div>
         ))}
       </dl>
-      <p className="muet petit">{ind.titre}, {enUnite(ind.unite)}, {formatPeriode(pari.periode)}.</p>
+      <p className="muet petit">{ind.titre}{ind.titre.includes(ind.unite) ? '' : `, ${enUnite(ind.unite)}`}, {formatPeriode(pari.periode)}.</p>
     </div>
   )
 }

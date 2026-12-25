@@ -4,8 +4,68 @@
   "unite": "% de l’emploi total",
   "serie": [
     {
+      "periode": "2007",
+      "valeur": 22.8
+    },
+    {
+      "periode": "2008",
+      "valeur": 22.7
+    },
+    {
+      "periode": "2009",
+      "valeur": 23.0
+    },
+    {
+      "periode": "2010",
+      "valeur": 23.0
+    },
+    {
+      "periode": "2011",
+      "valeur": 22.6
+    },
+    {
+      "periode": "2012",
+      "valeur": 22.3
+    },
+    {
+      "periode": "2013",
+      "valeur": 22.4
+    },
+    {
+      "periode": "2014",
+      "valeur": 22.5
+    },
+    {
+      "periode": "2015",
+      "valeur": 22.5
+    },
+    {
+      "periode": "2016",
+      "valeur": 22.5
+    },
+    {
+      "periode": "2017",
+      "valeur": 22.2
+    },
+    {
+      "periode": "2018",
+      "valeur": 21.9
+    },
+    {
+      "periode": "2019",
+      "valeur": 21.7
+    },
+    {
+      "periode": "2020",
+      "valeur": 21.7
+    },
+    {
       "periode": "2021",
       "valeur": 21.4
+    },
+    {
+      "periode": "2022",
+      "valeur": 20.9
     },
     {
       "periode": "2023",

@@ -1,6 +1,6 @@
 // @vitest-environment jsdom
 import { afterEach, describe, expect, it } from 'vitest'
-import { etatInitial, reparerEtat, STORAGE_KEY, store } from './store'
+import { etatInitial, ficheChangee, reparerEtat, STORAGE_KEY, store, versionFiche } from './store'
 
 afterEach(() => store.toutEffacer())
 
@@ -58,4 +58,14 @@ describe('synchronisation entre onglets', () => {
     window.dispatchEvent(new StorageEvent('storage', { key: STORAGE_KEY }))
     expect(store.get().revele).toBe(true)
   })
+})
+
+it('une révision le même jour signale la fiche aux personnes qui avaient déjà répondu', () => {
+  const v2 = { id: 'q', date_maj: '2026-12-24' }
+  const v21 = { ...v2, revision: 2 }
+  store.repondre({ question_id: 'q', position: 1, importance: 1 } as Parameters<typeof store.repondre>[0], undefined, versionFiche(v2))
+  expect(ficheChangee(store.get(), v2)).toBe(false)
+  expect(ficheChangee(store.get(), v21)).toBe(true)
+  store.confirmer('q', versionFiche(v21))
+  expect(ficheChangee(store.get(), v21)).toBe(false)
 })

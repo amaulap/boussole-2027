@@ -15,18 +15,20 @@
   },
   "arguments_pour": [
     {
-      "texte": "Selon l'Institut des politiques publiques (données 2016), le taux effectif d'imposition, tous impôts directs compris, passe de 46 % du revenu économique pour les 0,1 % de foyers les plus riches à 26 % pour les 0,0002 % les plus riches : l'impôt devient régressif tout en haut.",
+      "texte": "Selon l'Institut des politiques publiques (données 2016), le taux effectif d'imposition, tous impôts directs compris, passe de 46 % du revenu économique pour les 0,1 % de foyers les plus riches à 26 % pour les 0,0002 % les plus riches.",
       "nature": "fait",
       "source_ids": [
         "fin_senat_rapport_689_impot_plancher"
-      ]
+      ],
+      "conclusion": "L'impôt pèse moins lourd tout en haut que juste en dessous. Des sénateurs contestent cette façon de compter."
     },
     {
-      "texte": "L'exil fiscal resterait limité : selon une étude publiée par le CAE, un point d'imposition effective en plus entraîne à long terme le départ de 0,02 à 0,23 % des hauts patrimoines, avec un effet jugé marginal sur l'économie française.",
+      "texte": "Selon une étude publiée par le CAE, un point d'imposition effective en plus entraîne à long terme le départ de 0,02 à 0,23 % des hauts patrimoines, avec un effet jugé marginal sur l'économie française.",
       "nature": "fait",
       "source_ids": [
         "fin_cae_focus_118_exil_fiscal"
-      ]
+      ],
+      "conclusion": "Les départs resteraient limités. Mais aucune étude n'a mesuré un choc de cette taille."
     },
     {
       "texte": "Le rendement pourrait être important : son concepteur, Gabriel Zucman, l'évalue entre 15 et 25 Md€ par an pour 1 600 à 1 800 foyers, ce qui pèserait dans la réduction du déficit.",
@@ -45,19 +47,21 @@
       ]
     },
     {
-      "texte": "Le précédent récent invite à la prudence : la contribution différentielle sur les hauts revenus, censée rapporter 2,0 Md€, n'aurait produit que 0,4 Md€ en 2025 selon une première estimation de la Cour des comptes, qui y voit des comportements d'adaptation.",
+      "texte": "La contribution différentielle sur les hauts revenus, censée rapporter 2,0 Md€, n'aurait produit que 0,4 Md€ en 2025 selon une première estimation de la Cour des comptes, qui y voit des comportements d'adaptation.",
       "nature": "fait",
       "source_ids": [
         "fin_ccomptes_spfp_2026"
-      ]
+      ],
+      "conclusion": "Ce précédent récent invite à la prudence."
     },
     {
-      "texte": "Le dispositif est juridiquement fragile : le Conseil constitutionnel n'a validé un taux de 1,8 % sur le patrimoine qu'avec un plafonnement en fonction des revenus, absent ici, et le Conseil d'État a jugé une version à 3 % contraire à la Constitution (avis de 2025). La recette serait aussi bien plus faible qu'annoncé : 3,5 à 5,5 Md€ selon la direction générale du Trésor, 2 ou 3 Md€ selon un économiste entendu par le Sénat.",
-      "nature": "fait",
+      "texte": "Le Conseil constitutionnel n'a validé un taux de 1,8 % sur le patrimoine qu'avec un plafonnement en fonction des revenus, absent ici, et le Conseil d'État a jugé une version à 3 % contraire à la Constitution (avis de 2025). La recette est estimée à 3,5 à 5,5 Md€ par an selon la direction générale du Trésor, 2 ou 3 Md€ selon un économiste entendu par le Sénat.",
+      "nature": "projection",
       "source_ids": [
         "fin_senat_rapport_689_impot_plancher",
         "pat_senat_760"
-      ]
+      ],
+      "conclusion": "Le dispositif est juridiquement fragile, et rapporterait bien moins qu'annoncé."
     }
   ],
   "consensus_experts": "divise",
@@ -624,7 +628,7 @@
       "statut": "verifie"
     }
   ],
-  "date_maj": "2026-12-24",
+  "date_maj": "2026-12-25",
   "parcours": {
     "enjeu": "Les très grandes fortunes sont surtout faites de parts d'entreprises, et leurs propriétaires déclarent parfois peu de revenus. Certains proposent un impôt minimum calculé sur la fortune. D'autres jugent qu'il rapporterait peu, ferait partir des gens ou serait contraire à la Constitution. Qu'est-ce qu'on fait ?",
     "paris": [

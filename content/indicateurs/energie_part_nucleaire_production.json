@@ -4,6 +4,54 @@
   "unite": "% de la production",
   "serie": [
     {
+      "periode": "2012",
+      "valeur": 74.7
+    },
+    {
+      "periode": "2013",
+      "valeur": 73.5
+    },
+    {
+      "periode": "2014",
+      "valeur": 77.3
+    },
+    {
+      "periode": "2015",
+      "valeur": 76.5
+    },
+    {
+      "periode": "2016",
+      "valeur": 72.4
+    },
+    {
+      "periode": "2017",
+      "valeur": 71.8
+    },
+    {
+      "periode": "2018",
+      "valeur": 71.8
+    },
+    {
+      "periode": "2019",
+      "valeur": 70.8
+    },
+    {
+      "periode": "2020",
+      "valeur": 67.1
+    },
+    {
+      "periode": "2021",
+      "valeur": 69.0
+    },
+    {
+      "periode": "2022",
+      "valeur": 62.5
+    },
+    {
+      "periode": "2023",
+      "valeur": 64.8
+    },
+    {
       "periode": "2024",
       "valeur": 67.1
     },
@@ -13,9 +61,10 @@
     }
   ],
   "source_ids": [
+    "ene_rte_production_annuelle",
     "ene_rte_bilan_2025_complet",
     "ene_rte_bilan_2025_principaux"
   ],
   "nature": "fait",
-  "note_methodo": "Production nucléaire rapportée à la production totale d'électricité en France métropolitaine (RTE). 2025 : valeur publiée par RTE (373,0 TWh / 68,1 %, Bilan électrique 2025, rapport complet, figure 2.2). 2024 : calcul à partir des valeurs RTE — production nucléaire 2024 = 373,0 - 11,3 = 361,7 TWh (« +11,3 TWh par rapport à 2024 ») et production totale 2024 = 539,3 TWh (Principaux résultats, graphique p. 9) : 361,7 / 539,3 = 67,1 %. RTE indique que cette part a varié « entre 63 et 77 % sur les dix dernières années ». N'inclut pas les territoires d'outre-mer."
+  "note_methodo": "Production nucléaire rapportée à la production totale d'électricité en France métropolitaine (RTE), calculée pour chaque année. La baisse de 2022 vient surtout de réacteurs arrêtés pour des contrôles et des réparations. N'inclut pas les territoires d'outre-mer."
 }

@@ -35,13 +35,15 @@ export function decouper(texte: string, termes: Terme[]): Morceau[] {
 
 export const normaliser = (x: string) => x.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().trim()
 
-/** Termes dont le nom, une variante ou la définition contient la recherche ; les noms d'abord. */
+/** Termes dont le nom ou une variante a un mot qui commence par la recherche ; ceux qui commencent par elle d'abord. */
 export function chercherTermes(termes: Terme[], recherche: string): Terme[] {
   const r = normaliser(recherche)
   const tries = [...termes].sort((a, b) => a.terme.localeCompare(b.terme, 'fr'))
   if (!r) return tries
-  const parNom = tries.filter((t) => [t.terme, ...t.variantes].some((x) => normaliser(x).includes(r)))
-  return [...parNom, ...tries.filter((t) => !parNom.includes(t) && normaliser(t.definition).includes(r))]
+  const debutDeMot = new RegExp(`(^|[^\\p{L}\\d])${r.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}`, 'u')
+  const trouves = tries.filter((t) => [t.terme, ...t.variantes].some((x) => debutDeMot.test(normaliser(x))))
+  const enTete = (t: Terme) => normaliser(t.terme).startsWith(r)
+  return [...trouves.filter(enTete), ...trouves.filter((t) => !enTete(t))]
 }
 
 /** Questions dont les textes emploient le terme. */
@@ -50,10 +52,12 @@ export function questionsDuTerme(t: Terme, questions: Question[]): Question[] {
     [
       q.intitule, q.parcours?.enjeu ?? q.contexte, q.consensus_note,
       ...(q.parcours?.reperes.map((r) => r.texte) ?? []),
-      ...[...q.arguments_pour, ...q.arguments_contre].map((a) => a.texte),
+      ...[...q.arguments_pour, ...q.arguments_contre].map((a) => `${a.texte} ${a.conclusion ?? ''}`),
     ].some((x) => decouper(x, [t]).some((m) => typeof m !== 'string')),
   )
 }
 
-/** Espaces insécables avant la ponctuation double et le signe %, pour ne pas les laisser seuls en début de ligne. */
-export const insecables = (t: string) => t.replace(/ ([?!:;%»€])/g, '\u00a0$1').replace(/« /g, '«\u00a0')
+/** Espaces insécables avant la ponctuation double, le signe % et les unités, et à l'intérieur des nombres (« 2 468 »). */
+export const insecables = (t: string) => t
+  .replace(/ ([?!:;%»€])/g, '\u00a0$1').replace(/« /g, '«\u00a0')
+  .replace(/(\d) (?=\d{3}(?!\d))/g, '$1\u00a0').replace(/(\d) (?=(?:Md€|M€|km|m²|GW|MW)(?![\p{L}\d]))/gu, '$1\u00a0')

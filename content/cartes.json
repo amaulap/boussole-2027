@@ -78,7 +78,7 @@
     "en_bref": "Les critiques que nous avons trouvées portent surtout sur le seuil et sur le coût de l'effort.",
     "points": [
       "Des économistes du Conseil d'analyse économique écrivaient en 2021 que le seuil de 3 % n'a « aucun fondement analytique ». Ils préféraient un objectif de dette propre à chaque pays.",
-      "L'OFCE rappelle que réduire le déficit freine la croissance : dans un de ses calculs, l'effort à fournir passe de 100 à 200 milliards d'euros.",
+      "L'OFCE rappelle que réduire le déficit freine la croissance : dans un de ses calculs, l'effort à fournir passe de 100 à 200 milliards d'euros. Ce calcul suppose qu'un euro économisé retire un euro d'activité.",
       "Il estime aussi que les tensions de 2026 ne traduisent pas un risque de défaut de paiement à court terme. Il juge pourtant le redressement nécessaire."
     ],
     "source_ids": [
@@ -145,14 +145,15 @@
     "en_bref": "Parce que l'argent que l'État ne verse plus, ou prélève en plus, manque d'abord à quelqu'un.",
     "points": [
       "Un agent public non remplacé, une aide gelée ou un impôt plus lourd, c'est moins d'achats, donc moins d'activité et moins de recettes fiscales.",
-      "Cet effet s'appelle le « multiplicateur ». Dans un modèle de l'Insee et du Trésor, 1 milliard de dépenses publiques ajoute environ 1,1 milliard d'activité au bout de deux ans. Retirer cet argent joue en sens inverse.",
+      "Cet effet s'appelle le « multiplicateur ». Dans un modèle de l'Insee et du Trésor, 1 milliard de dépenses publiques ajoute environ 1,1 milliard d'activité au bout de deux ans. Retirer cet argent joue en sens inverse. D’autres calculs donnent moins : 0,7 à 0,8 pour l’OFCE.",
       "Tous les leviers ne pèsent pas pareil : 1,4 pour l'investissement public et 0,8 pour la CSG, dans le même modèle.",
       "Au Portugal, pendant la crise de la zone euro, l'effet a été trois à quatre fois plus fort que prévu.",
       "À l'inverse, si les prêteurs paniquent, réduire le déficit peut soutenir l'activité en évitant une flambée des taux. C'est difficile à chiffrer."
     ],
     "source_ids": [
       "fin_ccomptes_spfp_2026",
-      "mul_fipeco"
+      "mul_fipeco",
+      "fin_ofce_prevision_avril_2026"
     ],
     "suite": [
       "rythme_effort",
@@ -198,7 +199,7 @@
     "question": "Combien paie-t-on d'intérêts sur la dette ?",
     "en_bref": "65,7 milliards d'euros en 2025, et environ 126 milliards prévus en 2030.",
     "points": [
-      "Le montant de 65,7 milliards couvre l'État, la Sécu et les collectivités locales, soit 2,2 % du PIB. La Cour des comptes attend 77,4 milliards en 2026.",
+      "Le montant de 65,7 milliards couvre l'État, la Sécu et les collectivités locales, soit 2,2 % du PIB. Pour 2026, la Cour des comptes attendait 77,4 milliards en juin, et le budget 2027 en prévoit 79,2.",
       "Pour l'État seul, avec une autre méthode de calcul, on trouve 51,8 milliards en 2025 et 64,9 milliards en 2026. C'est pourquoi les chiffres varient d'un article à l'autre.",
       "La hausse est progressive : les anciens emprunts à bas taux sont peu à peu remplacés par des emprunts plus chers.",
       "Selon les prévisions du budget 2027, la facture atteindrait 125,8 milliards en 2030, soit 3,7 % du PIB."
@@ -455,14 +456,16 @@
     "question": "L'argent des impôts revient-il aux plus modestes ?",
     "en_bref": "Oui, en grande partie, quand on compte aussi les retraites, l'école et la santé.",
     "points": [
-      "En 2023, 99 % des personnes parmi les 10 % les plus modestes reçoivent plus qu'elles ne versent. C'est le cas de 18 % des 10 % les plus aisés.",
-      "Avant impôts et aides, les 10 % les plus aisés ont un revenu 26 fois plus élevé que les 10 % les plus modestes. Après, l'écart tombe à 3,5.",
-      "L'âge compte beaucoup : 96 % des personnes vivant dans un ménage de 65 ans ou plus en moyenne reçoivent plus qu'elles ne versent, contre 43 % des autres.",
-      "Attention : ce calcul porte sur tous les prélèvements. On ne peut pas suivre l'argent de la TVA seule.",
-      "Il dépend aussi de la méthode. Si on compte les retraites et le chômage comme un salaire différé, l'écart de départ passe de 26 à 14."
+      "En 2023, presque toutes les personnes parmi les 10 % les plus modestes reçoivent plus qu'elles ne versent (99 %). C'est le cas de 18 % des 10 % les plus aisés.",
+      "En moyenne, les plus modestes versent 6 400 € par an, TVA comprise, et reçoivent 27 100 €. Mais 8 000 € seulement arrivent en argent. Le reste, ce sont des services : école, soins, police…",
+      "Recevoir plus qu'on ne verse ne fait donc pas sortir de la pauvreté. En 2024, les 10 % les plus modestes vivaient avec 1 164 € par mois au plus, pour une personne seule. Le seuil de pauvreté était à 1 337 €.",
+      "Les 10 % les plus aisés versent 89 800 € par an et reçoivent 31 400 €. L'écart de revenu entre les deux groupes passe de 26 fois avant impôts et aides à 3,5 fois après, services compris.",
+      "L'âge compte beaucoup : 96 % des personnes vivant dans un ménage de 65 ans ou plus en moyenne reçoivent plus qu'elles ne versent, contre 43 % des autres. Si on compte les retraites et le chômage comme un salaire différé, l'écart de départ passe de 26 à 14.",
+      "Les montants de l'Insee sont ajustés à la taille du ménage. Ils couvrent tous les impôts : on ne peut pas suivre l'argent d'un seul, comme la TVA."
     ],
     "source_ids": [
-      "car_insee_redistribution"
+      "car_insee_redistribution",
+      "car_insee_ip2117"
     ],
     "suite": [
       "qui_modestes",
@@ -477,9 +480,9 @@
     "points": [
       "En 2024, 15,4 % des habitants vivent sous le seuil de pauvreté, soit 1 337 € par mois pour une personne seule.",
       "Ce taux est de 10,4 % chez les retraités, 6,9 % chez les salariés, 36,1 % chez les chômeurs et 34 % dans les familles monoparentales.",
-      "Les retraités représentent environ 16 % des personnes pauvres, d'après notre calcul sur les chiffres de l'Insee.",
-      "En moyenne, leur niveau de vie est proche de celui de l'ensemble de la population : 2 473 € par mois contre 2 468 € en 2023. Celui des actifs est de 2 693 €.",
-      "Une moyenne cache des écarts : 1,6 million de retraités vivent sous le seuil de pauvreté.",
+      "Sur 100 personnes pauvres, environ 16 sont retraitées, d'après notre calcul sur les chiffres de l'Insee. Dans la population, c'est environ 24 sur 100.",
+      "En 2023, leur niveau de vie moyen était proche de celui de l'ensemble de la population : 2 473 € par mois contre 2 468 €. Celui des actifs était de 2 693 €.",
+      "Une moyenne cache des écarts : 1,6 million de retraités vivaient sous le seuil de pauvreté en 2024.",
       "Ces chiffres laissent de côté les ménages étudiants."
     ],
     "source_ids": [
@@ -1260,7 +1263,7 @@
     "points": [
       "L'État garantit un prix aux producteurs, en général pendant environ 20 ans, et paie la différence avec le marché.",
       "La France comptait 24,1 gigawatts d'éolien terrestre fin 2025, et 24,6 fin septembre 2026.",
-      "L'objectif fixé pour 2023 était de 24,1 gigawatts. Il y en avait 21,9 cette année-là.",
+      "L'objectif fixé pour 2023 était de 24,1 gigawatts. Il y en avait environ 22 cette année-là.",
       "Le texte de 2026 vise 31 gigawatts en 2030.",
       "Selon le service statistique du ministère, le département de la Somme en porte à lui seul 10 %."
     ],
@@ -1515,7 +1518,7 @@
     "question": "Les autres pays en font-ils plus ?",
     "en_bref": "L'Allemagne et l'Espagne en ont plus. La France est troisième des cinq pays comparés ici.",
     "points": [
-      "Fin 2024, à terre : Allemagne 63,5 gigawatts, Espagne 32,2, France 22,7, Suède 16,6, Italie 12,9.",
+      "Fin 2024, à terre : Allemagne 63,5 gigawatts, Espagne 32,2, France 22,7, Suède 16,6, Italie 12,9 (Eurostat). Le ministère, qui compte un peu autrement, donne 23,5 pour la France.",
       "Ce sont des puissances totales, qui ne tiennent pas compte de la taille des pays ni du vent.",
       "L'Allemagne a voté une loi obligeant à réserver 2 % de son territoire à l'éolien terrestre d'ici fin 2032.",
       "La CRE estime que la France devrait lever certaines contraintes, notamment militaires, pour obtenir des coûts aussi bas que chez ses voisins."
@@ -1523,7 +1526,8 @@
     "source_ids": [
       "eol_eurostat_cap",
       "eol_de_loi",
-      "eol_cre_contribution"
+      "eol_cre_contribution",
+      "eol_sdes_chiffres"
     ],
     "suite": [
       "eol_scenarios",
@@ -2151,7 +2155,7 @@
     "points": [
       "L'ETS2 s'ajoute à l'accise, qui contient déjà la composante carbone.",
       "Avec 50 euros la tonne en plus, le carburant augmenterait de 10 à 11 % en France, selon une estimation reprise en 2026.",
-      "La cible affichée est d'environ 60 euros, mais des études prévoient de 112 à 259 euros en 2030. Personne ne le sait.",
+      "Au-delà d'environ 60 euros la tonne, l'Europe mettra des droits en plus en vente pour freiner la hausse. Des études prévoient pourtant de 112 à 259 euros en 2030. Personne ne le sait.",
       "Le Commissariat au développement durable projette que la part du revenu consacrée à l'énergie baisserait quand même en 2030, mais augmenterait pour les ménages restés au fossile."
     ],
     "source_ids": [
@@ -2275,7 +2279,8 @@
       "v35_decision"
     ],
     "points": [
-      "Le texte en vigueur fixe, à partir du 1er janvier 2035, une baisse de 100 % des émissions des voitures neuves par rapport à 2021.",
+      "Une baisse de 100 %, cela veut dire zéro CO₂ à l'échappement : à partir du 1er janvier 2035, plus de voiture essence ou diesel neuve.",
+      "Pourquoi « par rapport à 2021 » ? Parce que la loi prévoit des étapes, toutes mesurées depuis la même année : 15 % de moins dès 2025, 55 % en 2030, 100 % en 2035.",
       "La règle vise la moyenne des voitures vendues par les constructeurs, pas les conducteurs.",
       "Elle vaut aussi pour les utilitaires légers neufs, comme les fourgonnettes d'artisans.",
       "Elle ne compte que ce qui sort du pot d'échappement, pas la fabrication."
@@ -2326,18 +2331,20 @@
     "id": "v35_enjeu",
     "angle": "enjeu",
     "question": "Pourquoi les voitures sont-elles visées ?",
-    "en_bref": "Les transports sont un gros émetteur qui baisse très peu.",
+    "en_bref": "Elles font plus de la moitié des émissions des transports, qui baissent lentement.",
     "suite": [
       "v35_co2",
       "v35_origine"
     ],
     "points": [
-      "En 2025, les transports en France ont émis environ 123 millions de tonnes (équivalent CO₂). C'est une estimation provisoire.",
-      "L'objectif est de 92 millions de tonnes en 2030.",
-      "La route pèse environ 94 % de ce secteur, camions compris."
+      "En 2025, les transports ont émis environ 123 millions de tonnes (équivalent CO₂), sur 359 en France : à peu près un tiers. C'est une estimation provisoire.",
+      "Sur 100 tonnes : 55 viennent des voitures, 22 des camions, 13 des utilitaires (camionnettes), 4 des bus, cars et deux-roues. La route fait donc environ 94.",
+      "Le reste, un peu plus de 6 : l'avion en France (3,5), les bateaux (2,6) et le train (0,4). Les vols et bateaux internationaux sont comptés à part.",
+      "Ces émissions ont monté jusqu'en 2002, puis baissé de 17 %. Elles sont 2 % sous leur niveau de 1990. L'objectif est de 92 millions de tonnes en 2030."
     ],
     "source_ids": [
-      "ene_ministere_secten_2026"
+      "ene_ministere_secten_2026",
+      "v35_citepa_secten_2026"
     ]
   },
   {
@@ -2370,15 +2377,15 @@
       "v35_regle"
     ],
     "points": [
-      "La Commission européenne a proposé en décembre 2025 de passer de 100 % à 90 % en 2035.",
-      "Le 15 décembre 2026, le Parlement européen a voté pour 95 %.",
-      "Au 17 décembre, les États membres cherchaient encore un accord entre eux, d'après l'agence de presse Agence Europe.",
+      "La règle actuelle demande 100 % de baisse en 2035, donc zéro CO₂ à l'échappement. En décembre 2025, la Commission européenne a proposé de s'arrêter à 90 %, le reste étant compensé autrement.",
+      "Le 15 décembre 2026, le Parlement européen a voté pour 95 %, dont une partie pourrait être compensée par de l'acier bas carbone. Les compensations ne sont pas les mêmes : 90 et 95 % ne se comparent donc pas directement.",
+      "Le 21 décembre, les États membres n'ont pas trouvé d'accord entre eux, d'après l'agence de presse Agence Europe. La Lituanie reprend le dossier en janvier 2027.",
       "Ensuite, Parlement et États devront négocier un texte commun. En attendant, la règle des 100 % reste en vigueur."
     ],
     "source_ids": [
       "v35_ce_voitures",
       "ene_pe_position_co2_voitures_2026",
-      "v35_agence_europe"
+      "v35_agence_europe_2112"
     ]
   },
   {
@@ -2406,20 +2413,22 @@
     "id": "v35_prix",
     "angle": "qui",
     "question": "Une électrique coûte-t-elle vraiment plus cher ?",
-    "en_bref": "Plus à l'achat, souvent moins à l'usage. Le résultat dépend des aides, des kilomètres et de la recharge.",
+    "en_bref": "Plus cher à l'achat, moins cher à l'usage. Sans aides, il faut rouler longtemps pour s'y retrouver.",
     "suite": [
       "v35_aides",
       "v35_bornes"
     ],
     "points": [
-      "Un billet de l'Insee donnait un exemple en 2022 : une citadine électrique coûtait 16 000 euros de plus à l'achat, borne comprise et sans aides.",
-      "En comptant six ans d'utilisation et la revente, le surcoût tombait à 25,5 %, toujours sans aides.",
-      "En 2025, le ministère jugeait qu'une citadine électrique pouvait coûter plus de 10 % de moins sur sa durée de possession, selon le modèle.",
-      "Il donnait un exemple : environ 1 000 euros économisés par an pour 12 000 km, en rechargeant chez soi."
+      "À l'achat, une citadine électrique coûtait environ 16 000 euros de plus qu'une essence, borne comprise et sans aides, selon France Stratégie (2024).",
+      "À l'usage, elle faisait gagner environ 1 200 euros par an, pour 14 000 km et une recharge surtout à la maison. Sans aides, il fallait donc 13 à 14 ans pour rattraper l'écart. Avec les aides de 2024, moins de 9 ans pour un ménage moyen.",
+      "Sur six ans, revente comprise et sans aides, l'Insee arrivait à 37 090 euros pour l'électrique contre 29 548 pour l'essence, soit environ 7 500 euros de plus (prix de 2022).",
+      "Le ministère est plus optimiste : fin 2025, il jugeait qu'une citadine électrique pouvait coûter plus de 10 % de moins au total, selon le modèle. Il ne donne ni le montant ni les modèles comparés.",
+      "Nous n'avons pas trouvé de comparaison officielle plus récente, avec les prix et les aides de 2026."
     ],
     "source_ids": [
       "v35_insee_blog",
-      "v35_dgec_vrai_faux"
+      "v35_dgec_vrai_faux",
+      "v35_fs_139"
     ]
   },
   {
@@ -2540,20 +2549,22 @@
     "id": "v35_emplois",
     "angle": "qui",
     "question": "Qu'est-ce que ça change pour les emplois ?",
-    "en_bref": "L'automobile a déjà beaucoup perdu, et l'électrique pourrait détruire plus d'emplois qu'il n'en crée.",
+    "en_bref": "L'automobile a déjà perdu un tiers de ses emplois industriels. L'électrique en menace d'autres, et en crée presque autant.",
     "suite": [
       "v35_chine",
       "v35_desaccords"
     ],
     "points": [
-      "Entre 2010 et 2023, l'emploi de la filière automobile en France est passé de 425 500 à 286 800 postes à temps plein, pour de nombreuses raisons.",
-      "Selon la direction des entreprises du ministère de l'Économie, citée par le Sénat, 40 000 emplois pourraient être menacés par le passage à l'électrique.",
-      "Avec les emplois créés, la perte nette pourrait quand même atteindre 5 000. Ce sont des projections.",
-      "Les trois quarts des fournisseurs industriels travaillaient déjà pour l'électrique en 2023."
+      "De 2010 à 2023, l'industrie automobile en France est passée de 425 500 à 286 800 postes à temps plein. L'Insee décrit des ventes en baisse, une production partie à l'étranger, la concurrence et des fermetures. Il ne dit pas combien de postes chaque cause a coûté.",
+      "L'électrique demande moins de travail : la voiture a moins de pièces propres au moteur et s'assemble plus simplement. Les métiers du moteur, comme la fonderie, sont les plus touchés.",
+      "Le ministère de l'Économie estime que 40 000 emplois au moins sont menacés à terme, et que 35 000 pourraient être créés d'ici 2035 : batteries, recyclage, bornes. Un rapport du Sénat en tire une perte d'environ 5 000 emplois au total. Ce sont des projections.",
+      "Ces nouveaux emplois ne seront ni les mêmes métiers, ni sur les mêmes sites.",
+      "En 2023, trois fournisseurs sur quatre travaillaient déjà pour l'électrique, mais pour une partie seulement de leur activité. Ils peuvent donc perdre quand même. Nous n'avons pas trouvé combien de postes l'électrique a déjà coûté."
     ],
     "source_ids": [
       "v35_insee_ia116",
-      "v35_senat_504"
+      "v35_senat_504",
+      "v35_dge_themas22"
     ]
   },
   {
@@ -2566,7 +2577,8 @@
       "v35_enjeu"
     ],
     "points": [
-      "En Norvège, environ 97 % des voitures neuves vendues en 2025 étaient électriques, dont moins de 2 % d'hybrides rechargeables.",
+      "Dans l'Union européenne, la France était 10e sur 27 en 2025 pour la part d'électriques dans les ventes neuves. Le Danemark était premier (68 %), la Croatie dernière (2 %).",
+      "En Norvège, environ 97 % des voitures neuves vendues en 2025 étaient électriques ou hybrides rechargeables, ces dernières comptant pour moins de 2 %.",
       "Aux États-Unis, la part des voitures électriques ou hybrides rechargeables est restée juste sous 10 % en 2025.",
       "En février 2026, l'agence américaine de l'environnement a supprimé les limites de gaz à effet de serre pour les véhicules neufs.",
       "Dans le monde, une voiture neuve vendue sur quatre était électrique ou hybride rechargeable en 2025."
@@ -2574,7 +2586,8 @@
     "source_ids": [
       "v35_iea_tendances",
       "v35_epa_2026",
-      "v35_iea_ev_2026"
+      "v35_iea_ev_2026",
+      "ene_eurostat_voitures_neuves"
     ]
   },
   {
@@ -2598,7 +2611,7 @@
     ],
     "points": [
       "Le Haut Conseil pour le climat juge que le réalisme de la trajectoire des transports pose plusieurs questions.",
-      "La Commission a proposé 90 %, le Parlement a voté 95 % : l'ampleur de l'assouplissement reste discutée.",
+      "Faut-il viser zéro CO₂ à l'échappement pour les voitures neuves de 2035 ? La règle dit oui (100 % de baisse). La Commission propose 90 %, le Parlement 95 %.",
       "Un institut de recherche, l'ICCT, estime que les règles doivent viser l'échappement et écarter les moteurs qui ne peuvent pas assez baisser leurs émissions."
     ],
     "source_ids": [
@@ -2617,13 +2630,15 @@
       "En 2024, environ 260 euros vont aux retraites, pensions de réversion comprises.",
       "La santé prend environ 155 euros, et les autres aides (maladie, famille, chômage, logement, pauvreté) à peu près autant.",
       "Le reste : services généraux dont les intérêts de la dette (108), économie (99), enseignement (89), défense (32), police et justice (31), puis culture, logement et environnement.",
-      "Ces parts changent selon le classement. Le rapport de l’Assemblée sur le budget compte 20 % pour la santé, au lieu de 16 % ici."
+      "Tu verras parfois 20 % pour la santé, au lieu de 16 % ici : les deux sont justes, mais ne comptent pas la même chose."
     ],
     "source_ids": [
       "dep_cofog",
       "fin_an_rapport_general_plf2027_t1"
     ],
     "suite": [
+      "dep_sante_deux_chiffres",
+      "dep_hopital",
       "dep_ecart",
       "interets_dette",
       "dep_etat"
@@ -2637,7 +2652,7 @@
     "points": [
       "« En valeur », on compte les euros. « En volume », on retire la hausse des prix. « En part du PIB », on compare à la richesse créée.",
       "Exemple avec le projet de budget d’octobre 2026 pour 2027 : la dépense montait de 2,3 % en euros et de 0,6 % hors inflation.",
-      "La même dépense passait pourtant de 57,1 % à 56,9 % du PIB, avec ce mode de calcul (sans les crédits d’impôt).",
+      "La même dépense passait pourtant de 57,1 % à 56,9 % du PIB. Ce calcul laisse de côté les crédits d’impôt. Avec eux, comme dans nos autres chiffres, c’était 57,8 % puis 57,5 %.",
       "La question posée ici porte sur la part du PIB : une économie qui grandit vite peut la faire baisser sans aucune coupe."
     ],
     "source_ids": [
@@ -2665,8 +2680,77 @@
       "fin_an_rapport_general_plf2027_t1"
     ],
     "suite": [
+      "dep_covid",
       "dep_enjeu",
       "dep_qui"
+    ]
+  },
+  {
+    "id": "dep_covid",
+    "angle": "origine",
+    "question": "Pourquoi un pic en 2020, et pourquoi n’est-on pas redescendu ?",
+    "en_bref": "Le pic vient surtout des aides et de la chute du PIB. Ce qui reste plus haut aujourd’hui, c’est d’abord la santé.",
+    "points": [
+      "De 2019 à 2020, la dépense passe de 55,3 % à 61,7 % du PIB, soit 6,4 points de plus.",
+      "Environ 2,7 points sont mécaniques : le PIB a chuté, donc la même dépense pèse plus lourd. Environ 3,6 points viennent de 84 milliards d’euros de dépenses en plus.",
+      "Ces dépenses, c’est d’abord le chômage partiel (27 milliards), le fonds de solidarité pour les entreprises (16) et des baisses de cotisations (8). Le budget de la santé monte de 10 milliards.",
+      "Les aides se sont arrêtées, mais la dépense était encore à 57 % en 2024. Par rapport à 2019, la santé pèse 0,75 point de PIB de plus, l’économie et le logement 0,3 point chacun. Les intérêts de la dette passent de 1,5 à 2 %.",
+      "Pour la santé, l’Insee relève en 2024 la hausse des salaires à l’hôpital et celle des soins remboursés. Savoir si c’est un rattrapage utile ou une dérive, c’est justement le débat."
+    ],
+    "source_ids": [
+      "dep_cofog",
+      "dep_insee_ip1859",
+      "fin_insee_ip2106_apu_2025",
+      "dep_insee_ip2093"
+    ],
+    "suite": [
+      "dep_hopital",
+      "dep_ou_va",
+      "dep_sante_deux_chiffres",
+      "interets_dette"
+    ]
+  },
+  {
+    "id": "dep_sante_deux_chiffres",
+    "angle": "fonctionnement",
+    "question": "Santé : 16 % ou 20 % de la dépense publique ?",
+    "en_bref": "Les deux sont justes. Le second ajoute les arrêts maladie, l’invalidité et le handicap.",
+    "points": [
+      "16 %, soit 261 milliards d’euros en 2024 : les soins, l’hôpital, les médicaments. C’est le classement européen, celui qu’on utilise ici pour comparer les pays.",
+      "20 %, soit 338 milliards : le rapport de l’Assemblée sur le budget y ajoute 84 milliards pour les arrêts maladie, l’invalidité et le handicap, et retire 7 milliards de recherche.",
+      "Dans notre schéma sur 1 000 euros, ces 84 milliards sont rangés dans « autres aides sociales ».",
+      "Ce sont des parts de la dépense publique. Rapportée au PIB, la santé publique pèse 8,9 %."
+    ],
+    "source_ids": [
+      "dep_cofog",
+      "fin_an_rapport_general_plf2027_t1"
+    ],
+    "suite": [
+      "dep_ou_va",
+      "dep_ecart"
+    ]
+  },
+  {
+    "id": "dep_hopital",
+    "angle": "idees_recues",
+    "question": "Si le budget de la santé augmente, pourquoi l’hôpital va-t-il mal ?",
+    "en_bref": "L’argent a augmenté, mais surtout parce que les mêmes soins coûtent plus cher. Et des lits ferment aussi faute de soignants.",
+    "points": [
+      "De 2021 à 2025, les soins à l’hôpital public sont passés de 81,7 à 96,2 milliards d’euros, soit 18 % de plus. Les prix expliquent environ 12 % de hausse, la quantité de soins environ 5 % (notre calcul). Les prix montent avec les salaires, relevés après 2020, et les achats.",
+      "La quantité de soins vient seulement de retrouver son niveau de 2019, alors que la population a vieilli. Plus d’argent n’a donc pas voulu dire beaucoup plus de soins.",
+      "Les fermetures de lits sont un autre sujet. Fin 2025, il restait 365 100 lits, publics et privés, soit 47 700 de moins qu’en 2013 (environ 12 %).",
+      "Avant le Covid, c’était surtout un choix, selon la Cour des comptes : soigner davantage sans nuit à l’hôpital, avec un budget serré. Depuis, elle y voit surtout un manque de soignants. En 2025, l’hôpital public a regagné 200 lits.",
+      "Les hôpitaux publics restent en déficit : environ 2,3 milliards d’euros en 2025. Faut-il plus d’argent, plus de soignants ou une autre organisation ? Les chiffres ne tranchent pas."
+    ],
+    "source_ids": [
+      "dep_drees_cns_2026",
+      "dep_ccomptes_lits_2024",
+      "dep_drees_lits_2025"
+    ],
+    "suite": [
+      "dep_sante_deux_chiffres",
+      "dep_covid",
+      "dep_ou_va"
     ]
   },
   {
@@ -2698,13 +2782,14 @@
     "question": "Pourquoi la France dépense-t-elle plus que ses voisins ?",
     "en_bref": "La moitié de l’écart avec la moyenne européenne vient de la protection sociale, surtout des retraites.",
     "points": [
-      "En 2024, la France dépensait 57,3 % du PIB, l’Union européenne 48,8 % : 8,5 points de plus.",
+      "En 2024, la France dépensait 57 % du PIB, l’Union européenne 48,9 % : environ 8 points de plus.",
       "La protection sociale explique 4,2 points (23,7 % contre 19,5 %), dont 2,8 pour les pensions de vieillesse.",
       "La santé ajoute 1,6 point (8,9 % contre 7,3 %). Le reste se répartit entre économie, logement, enseignement, défense et culture.",
       "La Finlande dépense autant que la France, l’Allemagne 49,4 %, l’Irlande 22,4 % (son PIB est très particulier, la comparaison est fragile)."
     ],
     "source_ids": [
-      "dep_cofog"
+      "dep_cofog",
+      "dep_te2025"
     ],
     "suite": [
       "dep_prive",
@@ -2757,16 +2842,17 @@
     "id": "dep_etat",
     "angle": "idees_recues",
     "question": "Est-ce surtout le train de vie de l’État et de ses agences ?",
-    "en_bref": "L’État fait environ un quart de la dépense publique, à peine un tiers avec ses agences. La moitié est sociale.",
+    "en_bref": "L’État fait environ un quart de la dépense publique, environ un tiers avec ses agences. La moitié est sociale.",
     "points": [
-      "Selon les règles de calcul, l’État pèse 23 à 27 % du total, et la Sécurité sociale environ la moitié (2025).",
-      "Les collectivités locales restent sous les 20 %.",
-      "Les opérateurs (agences et établissements de l’État) sont 431 en 2026. La Cour propose d’examiner ceux de moins de 250 personnes pour les regrouper.",
-      "Elle juge que cette multiplication peut créer des surcoûts, sans chiffrer l’économie totale possible."
+      "Sur 100 euros dépensés en 2025 : 46 par la Sécurité sociale, 27 par l’État, 19 par les collectivités locales et 7 par les agences et autres organismes rattachés à l’État. Il manque 1 à cause des arrondis.",
+      "Si on range les retraites des fonctionnaires de l’État avec la Sécurité sociale, elle passe à 50 et l’État à 23.",
+      "Ce qu’on appelle « agences », ce sont surtout les opérateurs : des organismes à part, financés et contrôlés par l’État pour une mission précise. Par exemple France Travail, Météo-France ou le CNRS.",
+      "Ils étaient 431 en 2026. La Cour des comptes propose d’examiner ceux de moins de 250 personnes pour les regrouper. Elle juge que leur nombre peut créer des surcoûts, sans chiffrer l’économie possible."
     ],
     "source_ids": [
       "fin_an_rapport_general_plf2027_t1",
-      "mes_ccomptes_nov_2026"
+      "mes_ccomptes_nov_2026",
+      "dep_jaune_operateurs_2027"
     ],
     "suite": [
       "dep_leviers",
@@ -2782,7 +2868,7 @@
       "Ne pas revaloriser les aides sociales d’un an, hors minima : 4,8 milliards en 2027.",
       "Suspendre un an les avancements des agents publics : 3,9 milliards. Réduire le coût des arrêts de travail : 1,7 à 1,9 milliard.",
       "Demander plus aux patients et aux mutuelles (tickets modérateurs) : 1,2 milliard.",
-      "Ses mesures totalisent 32 à 38 milliards, dont près d’un tiers sont en fait des hausses d’impôts par la suppression d’avantages fiscaux ou sociaux.",
+      "Ses mesures totalisent 32 à 38 milliards, à comparer à un déficit de 152,5 milliards en 2025, dont près d’un tiers sont en fait des hausses d’impôts par la suppression d’avantages fiscaux ou sociaux.",
       "Ce sont des propositions, pas des mesures votées."
     ],
     "source_ids": [
@@ -2848,7 +2934,7 @@
       "Les motions de censure ont été rejetées. Le Conseil constitutionnel a été saisi : il peut encore annuler des passages.",
       "Le budget de la Sécu table sur des pensions revalorisées de 1,8 % en 2027, et sur une inflation de 2,3 %. Ce sont des moyennes sur l’année.",
       "Les prestations familiales restent au niveau de 2026.",
-      "La part du PIB que représentera la dépense après les débats : nous n’avons pas trouvé de chiffre officiel à jour. Le projet d’octobre visait 56,9 %.",
+      "La part du PIB que représentera la dépense après les débats : nous n’avons pas trouvé de chiffre officiel à jour. Le projet d’octobre visait 57,5 %, compté comme nos autres chiffres (56,9 % sans les crédits d’impôt).",
       "L’Union européenne demande aussi de limiter la hausse d’une partie des dépenses à 1,2 % en 2027."
     ],
     "source_ids": [
@@ -2922,13 +3008,16 @@
     "question": "« Il y a de moins en moins d’agents publics » : vrai ?",
     "en_bref": "Non : environ 475 000 de plus entre 2012 et 2024, un peu plus vite que la population.",
     "points": [
-      "La hausse est de 8,8 % en douze ans, avec 168 000 agents de plus pour l’État, 188 000 pour les collectivités et 119 000 pour les hôpitaux.",
+      "La hausse est de 8,8 % en douze ans selon la Cour des comptes, avec 168 000 agents de plus pour l’État, 188 000 pour les collectivités et 119 000 pour les hôpitaux.",
+      "Notre graphique, tiré des tableaux de l’Insee année par année, donne 361 000 de plus (6,6 %). Les deux finissent à 5,9 millions en 2024, mais ne partent pas du même total en 2012. La Cour n’explique pas cet écart. L’Insee prévient que ses tableaux ne sont pas tous comparables entre eux.",
       "On est passé de 83 à 85 agents pour 1 000 habitants.",
-      "L’emploi total a grandi plus vite : la part du public dans les emplois a baissé, de 19,8 % à 19,2 %.",
+      "L’emploi total a grandi plus vite : la part du public dans les emplois a baissé, de 19,8 % à 19,2 % selon la Cour. L’OCDE compte un peu autrement et trouve 20,7 % en 2023.",
       "La Cour cite notamment des embauches d’accompagnants d’élèves handicapés, d’enseignants, de policiers, de soignants et de personnel communal."
     ],
     "source_ids": [
-      "mes_ccomptes_masse_salariale"
+      "mes_ccomptes_masse_salariale",
+      "fin_insee_effectifs_fp",
+      "eff_ocde_emploi"
     ],
     "suite": [
       "eff_cout",
@@ -3123,7 +3212,7 @@
     "points": [
       "Le projet d’octobre prévoyait 8 025 emplois de plus pour l’État et 1 209 de moins pour ses opérateurs, en équivalents temps plein.",
       "Il supprimait 3 645 postes liés à la baisse du nombre d’élèves, mais l’Éducation nationale gagnait au total 3 257 emplois, surtout avec la réforme de la formation des professeurs. Le gouvernement a ensuite annoncé 2 800 emplois de plus.",
-      "Le budget adopté le 18 décembre 2026 plafonne les emplois de l’État à 2 034 154. Nous n’avons pas trouvé le solde définitif de créations et suppressions.",
+      "Le budget adopté le 18 décembre 2026 plafonne les emplois de l’État à 2 034 154 équivalents temps plein. Ce n’est pas la même mesure que les 2,6 millions d’agents de l’État, qui sont des personnes. Nous n’avons pas trouvé le solde définitif de créations et suppressions.",
       "Il ne concerne que l’État et ses opérateurs : les communes et les hôpitaux décident dans d’autres cadres. Le Conseil constitutionnel doit encore se prononcer."
     ],
     "source_ids": [
@@ -3379,7 +3468,7 @@
     "en_bref": "Plusieurs, qui visent les montages plutôt que toute la fortune, ou les héritages.",
     "points": [
       "Taxer l'argent qui dort dans les holdings. En 2026, le Parlement n'a finalement visé que les biens de luxe qu'elles détiennent (yachts, bijoux…).",
-      "Un minimum de 0,5 % sur la fortune hors biens professionnels : le Conseil des prélèvements obligatoires l'évalue à 1,4 milliard au-delà de 5 millions.",
+      "Un minimum de 0,5 % sur la fortune hors biens professionnels : le Conseil des prélèvements obligatoires l'évalue à 1,4 milliard au-delà de 5 millions. Notre comparateur affiche 1,5 : il vient d'une autre simulation, aux règles un peu différentes.",
       "Revoir le « pacte Dutreil », qui exonère 75 % de la valeur d'une entreprise transmise. Il coûtait environ 5,5 milliards en 2024.",
       "Mieux connaître les patrimoines : depuis la fin de l'ISF, l'administration voit mal le patrimoine financier."
     ],
@@ -3870,7 +3959,7 @@
     "points": [
       "Bracelet, en aménagement d'une peine de prison : selon la Cour des comptes, trois ans après, la récidive brute est plus basse de 9 à 19 points qu'après une sortie sans aménagement. Une partie de l'écart vient des profils.",
       "La correction de ces profils suggère que l'avantage reste.",
-      "Travail d'intérêt général : près de 60 % de récidive en cinq ans. À profils comparables, il ne semble pas plus efficace que la prison ferme, mais les nouvelles infractions sont moins fréquentes ou moins graves.",
+      "Travail d'intérêt général : près de 60 % de récidive en cinq ans. Ce chiffre ne se compare pas aux taux mesurés sur un an. À profils comparables, il ne semble pas plus efficace que la prison ferme, mais les nouvelles infractions sont moins fréquentes ou moins graves.",
       "Limite importante : ces mesures portent sur des condamnés de 2016 et 2017, avant la forte hausse des bracelets. Le bracelet prononcé directement comme peine n'a pas pu être évalué."
     ],
     "source_ids": [
@@ -4020,12 +4109,13 @@
     "points": [
       "Sous cannabis, le risque d’accident de la route est multiplié par 2. Avec de l’alcool, il est multiplié par 11 à 14.",
       "Un usage régulier peut peser sur la mémoire et la concentration, et aggraver ou déclencher des troubles psychiques.",
-      "Le produit est plus fort : la résine analysée contenait 11,9 % de THC (la molécule qui fait planer) en 2021, et 31,7 % en 2024.",
-      "Ces analyses portent sur des échantillons choisis selon des critères particuliers, pas sur tout ce qui se vend."
+      "Le produit est plus fort : la résine saisie contenait en moyenne 15,9 % de THC (la molécule qui fait planer) en 2012, et 29,6 % en 2024.",
+      "Ces analyses portent sur les saisies de la police et de la gendarmerie, pas sur tout ce qui se vend."
     ],
     "source_ids": [
       "can_mildeca",
-      "can_ansm_usage"
+      "can_ansm_usage",
+      "can_ofdt_offre_2024"
     ],
     "suite": [
       "can_alcool",
@@ -4344,7 +4434,7 @@
     "question": "« La délinquance des mineurs n’augmente pas » : vrai ?",
     "en_bref": "En partie. Moins de mineurs sont mis en cause au total, mais les homicides et les violences sexuelles augmentent. Les chiffres restent fragiles.",
     "points": [
-      "Une mission du ministère de la Justice (2025) constate une baisse du nombre de mineurs mis en cause, à lire avec prudence.",
+      "Une mission du ministère de la Justice (2025) constate une baisse du nombre de mineurs mis en cause, à lire avec prudence. Les juges des enfants, eux, en voient un peu plus : 45 290 en 2021, 47 404 en 2025. Ce ne sont pas les mêmes comptes : beaucoup d’affaires n’arrivent pas jusqu’au juge.",
       "Pour les homicides élucidés, on est passé de 34 mineurs mis en cause en 2016 à 119 en 2024, après 129 en 2023.",
       "Les mises en cause pour violences sexuelles ont aussi beaucoup monté (+117 % entre 2016 et 2024), comme chez les adultes. Les vols violents sans arme ont diminué de moitié.",
       "Une partie de la hausse des homicides peut venir de la façon de qualifier les faits, par exemple en tentative d’homicide."
@@ -4404,7 +4494,6 @@
     "en_bref": "Très rarement : quelques dizaines de décisions par an au plus.",
     "points": [
       "Selon le ministère de la Justice, l’atténuation a été écartée 22 fois en 2023, 11 fois en 2022, 25 fois en 2021 et 16 fois en 2020.",
-      "Cela représenterait 0,24 % des condamnations.",
       "Pour les uns, cette rareté nourrit un sentiment d’impunité. Pour les autres, elle montre que l’exception reste réservée aux cas extrêmes.",
       "Ces chiffres ne disent pas combien de peines, sans écarter la règle, restaient bien en dessous du maximum permis : nous ne l’avons pas trouvé."
     ],
@@ -4443,7 +4532,7 @@
     "en_bref": "Nous n’avons pas trouvé d’étude française récente qui prouve qu’une peine plus lourde fait moins récidiver les mineurs.",
     "points": [
       "Parmi les jeunes nés en 2002 et 2003 qui ont eu un suivi éducatif important, 78 % ont été mis en cause après leurs 18 ans.",
-      "Parmi ceux pris en charge seulement par des actions ponctuelles, dont une réparation, 49 % n’ont plus eu d’affaire après 18 ans.",
+      "Parmi ceux pris en charge seulement par des actions ponctuelles, dont une réparation, environ la moitié (51 %) ont eu une affaire après 18 ans.",
       "Ces deux groupes n’avaient pas le même profil au départ. La différence ne prouve donc pas qu’une mesure marche mieux qu’une autre."
     ],
     "source_ids": [
@@ -4818,14 +4907,15 @@
     "question": "Pourquoi les prisons se remplissent-elles ?",
     "en_bref": "Surtout parce que les détenus y restent plus longtemps, selon la Cour des comptes.",
     "points": [
-      "Depuis 2006, le temps moyen passé sous écrou avant la sortie est passé de 7,8 à 10,8 mois.",
+      "Depuis 2006, le temps moyen passé sous écrou avant la sortie est passé de 7,8 à 10,8 mois, selon la Cour des comptes. Un rapport du Sénat donne 11,3 mois : les deux chiffres sont proches, mais viennent de calculs différents.",
       "La détention avant jugement augmente : 22 548 prévenus au 1er novembre 2025, 24 853 un an plus tard.",
       "La justice donne plus souvent une suite aux affaires : 68 % en 2000, 86,4 % en 2024, parmi celles qu'on peut poursuivre.",
       "Et la délinquance ? L'enquête auprès des ménages sur les faits subis montre une relative stabilité de 2005 à 2018. Elle ne permet pas de comparer la suite."
     ],
     "source_ids": [
       "jus_cdc_execution_sanctions_2026",
-      "jus_dap_mesure_incarceration_202611"
+      "jus_dap_mesure_incarceration_202611",
+      "pri_senat_r002"
     ],
     "suite": [
       "pri_surpeuplement",
@@ -4840,13 +4930,15 @@
     "points": [
       "La densité, c'est le nombre de détenus pour 100 places. Au 1er novembre 2026, elle atteignait 179,5 dans les maisons d'arrêt, les prisons des prévenus et des courtes peines.",
       "À la même date, 9 297 personnes dormaient sur un matelas posé au sol.",
+      "Les autres détenus en trop partagent une cellule avec d'autres, dans des lits ajoutés au-delà des places prévues. Nous n'avons pas trouvé combien.",
       "Les activités en détention sont passées de 4 h 39 par jour et par détenu en 2019 à 2 h 12 en 2024.",
       "Les violences entre détenus donnant lieu à une procédure disciplinaire sont passées de 157 pour 1 000 en 2021 à 196 en 2025.",
       "En mars 2026, il manquait 3 297 postes à temps plein parmi les surveillants."
     ],
     "source_ids": [
       "jus_dap_mesure_incarceration_202611",
-      "jus_cdc_execution_sanctions_2026"
+      "jus_cdc_execution_sanctions_2026",
+      "jus_cdc_plan_15000_2025"
     ],
     "suite": [
       "pri_causes",
@@ -4880,16 +4972,17 @@
     "question": "Combien coûte chaque type de peine ?",
     "en_bref": "La prison coûte bien plus cher que le bracelet ou le travail d'intérêt général.",
     "points": [
-      "Une journée de détention coûtait en moyenne 129 euros en 2024, sans compter la construction. En semi-liberté, où l'on sort le jour et revient le soir : 94 euros.",
-      "La Cour des comptes, qui ajoute une part de l'immobilier, arrive à 142 euros par jour en 2022.",
-      "Un bracelet électronique coûtait 2 788 euros en tout en 2022, autant qu'environ 21 jours de prison. Il dure en moyenne six mois.",
-      "Un travail d'intérêt général coûtait en moyenne 1 862 euros en 2022.",
+      "Même année (2022), même méthode, sans la construction : une journée coûtait environ 127 euros en prison, 112 en semi-liberté (on sort le jour et on revient le soir) et 13 avec un bracelet électronique.",
+      "Pour six mois, cela fait environ 23 200 euros en prison, 20 500 en semi-liberté et 2 300 avec un bracelet.",
+      "La Cour des comptes fait un autre calcul, plus large : 142 euros par jour de prison avec les bâtiments, 2 788 euros pour un bracelet du début à la fin, 1 862 euros pour un travail d'intérêt général.",
+      "En 2024, la journée de prison coûtait 129 euros, sans les bâtiments. Nous n'avons pas trouvé le chiffre 2024 du bracelet.",
       "La Cour prévient que ces comptes sont imparfaits : la justice mesure mal ses coûts."
     ],
     "source_ids": [
       "jus_an_qe13927_cout_detention",
       "jus_cdc_execution_sanctions_2026",
-      "alt_cdc_tig_ddse"
+      "alt_cdc_tig_ddse",
+      "jus_cdc_tig_ddse_2025"
     ],
     "suite": [
       "pri_construire",
@@ -4902,15 +4995,16 @@
     "question": "Construire des places : à quel prix, et en combien de temps ?",
     "en_bref": "Une place coûte plusieurs centaines de milliers d'euros, et une prison met des années à sortir de terre.",
     "points": [
-      "Une place gagnée dans un grand établissement coûterait 450 000 euros, selon les estimations transmises à la Cour des comptes.",
+      "Dans les grandes prisons déjà livrées, construire une place a coûté environ 220 000 euros. Mais on ferme aussi de vieilles places : pour chaque place vraiment ajoutée, cela fait 450 000 euros.",
       "Il faut en moyenne environ sept ans pour construire une prison, sans gros imprévu. Trouver le terrain et obtenir les autorisations prend déjà 3 à 4 ans.",
-      "Un plan d'urgence, annoncé en 2025, mise sur des bâtiments préfabriqués dans des prisons existantes : près de 3 000 places, pour 192 millions d'euros.",
-      "Ses objectifs : 200 000 euros par place de semi-liberté et 350 000 par place pour courtes peines. Ce sont des objectifs, pas des coûts constatés.",
-      "Ces places sont prévues pour des détenus qui demandent moins de sécurité."
+      "Un plan d'urgence, annoncé en 2025, mise sur des bâtiments préfabriqués, pour des détenus qui demandent moins de sécurité : 3 000 places pour 789 millions d'euros, soit environ 263 000 euros la place.",
+      "Dans le détail : environ 213 000 euros par place de semi-liberté et 288 000 par place pour courtes peines. Ce sont des estimations, pas des coûts constatés.",
+      "Le ministre annonce 190 000 euros. Mais en 2024, l'agence publique qui construit les prisons jugeait le préfabriqué « probablement plus cher » à qualité au moins égale."
     ],
     "source_ids": [
       "jus_cdc_execution_sanctions_2026",
-      "jus_cdc_plan_15000_2025"
+      "jus_cdc_plan_15000_2025",
+      "jus_senat_avis_162_prisons_2026"
     ],
     "suite": [
       "pri_plan",
@@ -4950,16 +5044,19 @@
     "id": "pri_plan",
     "angle": "decision",
     "question": "Où en est le plan 15 000 places ?",
-    "en_bref": "Il a livré environ un tiers des places promises, avec du retard et un coût plus élevé que prévu.",
+    "en_bref": "Il a livré environ 40 % des places promises, avec des années de retard. Son coût total fait débat.",
     "points": [
-      "Lancé en 2018, il devait porter les prisons à 75 000 places en 2027.",
-      "En septembre 2025, 5 411 places nettes étaient livrées, soit 35 % de l'objectif.",
-      "Son coût prévu est passé de 3,9 à 5,7 milliards d'euros, soit 46 % de plus.",
-      "La Cour des comptes cite l'opposition d'habitants et d'élus, la difficulté de trouver des terrains, les recours en justice, l'inflation et un pilotage insuffisant.",
-      "Des livraisons sont désormais prévues jusqu'en 2030."
+      "Lancé en 2018, il devait ajouter 15 471 places : 7 000 d'ici 2022, le reste d'ici 2027. Ce compte retire les vieilles places fermées.",
+      "En novembre 2026, 6 111 places étaient ajoutées, soit environ 40 % de l'objectif. Mais le total des places n'a augmenté que d'environ 3 300 entre novembre 2018 et novembre 2026. Nous n'avons pas trouvé d'explication publiée à cet écart. Il y avait alors 28 077 détenus de plus que de places.",
+      "En juin 2025, 1,84 milliard d'euros était dépensé : 1,26 pour 22 chantiers livrés et 0,58 pour des chantiers en cours.",
+      "Coût total : la Cour des comptes voit la prévision passer de 3,9 à 5,7 milliards d'euros. Un rapport du Sénat l'estime à 3,6 milliards. Nous n'avons pas trouvé d'explication publiée à cet écart.",
+      "La Cour cite l'opposition d'habitants et d'élus, la difficulté de trouver des terrains, les recours en justice, l'inflation et un pilotage insuffisant. Des livraisons sont prévues jusqu'en 2030."
     ],
     "source_ids": [
-      "jus_cdc_execution_sanctions_2026"
+      "jus_cdc_execution_sanctions_2026",
+      "jus_cdc_plan_15000_2025",
+      "jus_senat_avis_162_prisons_2026",
+      "jus_dap_mesure_incarceration_202611"
     ],
     "suite": [
       "pri_construire",
@@ -4996,6 +5093,7 @@
     "en_bref": "Plus que plusieurs d'entre eux, et ses prisons sont parmi les plus pleines d'Europe.",
     "points": [
       "En 2024, pour 100 000 habitants, il y avait 117 détenus en France, 106 en Suède, 70 en Allemagne, 67 aux Pays-Bas, 61 en Norvège et 57 en Finlande.",
+      "Sur les 27 pays de l'Union européenne, la France était 12e début 2025. La Hongrie et la Pologne enferment le plus, les Pays-Bas et la Finlande le moins.",
       "En 2025, la France et la Turquie avaient les prisons les plus remplies du Conseil de l'Europe, au-delà de 130 %. L'Allemagne était à 80 % et l'Espagne à 77 %.",
       "La durée moyenne d'incarcération était de 11,3 mois en France, contre 4,6 en Allemagne, selon un rapport du Sénat de 2025.",
       "Les pays ne comptent pas tous de la même façon : la comparaison donne un ordre de grandeur."
@@ -5003,7 +5101,8 @@
     "source_ids": [
       "pri_eurostat",
       "jus_cdc_execution_sanctions_2026",
-      "pri_senat_r002"
+      "pri_senat_r002",
+      "jus_space_i_2025"
     ],
     "suite": [
       "pri_paysbas",

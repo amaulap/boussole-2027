@@ -4,6 +4,26 @@
   "unite": "personnes",
   "serie": [
     {
+      "periode": "2020",
+      "valeur": 10517
+    },
+    {
+      "periode": "2021",
+      "valeur": 13085
+    },
+    {
+      "periode": "2022",
+      "valeur": 13947
+    },
+    {
+      "periode": "2023",
+      "valeur": 14928
+    },
+    {
+      "periode": "2024",
+      "valeur": 15591
+    },
+    {
       "periode": "2025",
       "valeur": 16789
     },
@@ -13,8 +33,10 @@
     }
   ],
   "source_ids": [
-    "jus_dap_mesure_incarceration_202611"
+    "jus_dap_mesure_incarceration_202611",
+    "jus_ecroues_202411",
+    "jus_ecroues_202211"
   ],
   "nature": "fait",
-  "note_methodo": "Ligne « DDSE sous écrou » du tableau « Répartition des écroués » (indicateurs clés au 1er novembre 2026 et au 1er novembre 2025). Personnes écrouées mais non détenues ; n'inclut pas les autres mesures alternatives (travail d'intérêt général, sursis probatoire…)."
+  "note_methodo": "Ligne « DDSE sous écrou » du tableau « Répartition des écroués » pour 2025 et 2026, « Total DDSE » pour les années précédentes. Personnes écrouées mais non détenues ; n'inclut pas les autres mesures alternatives (travail d'intérêt général, sursis probatoire…)."
 }
