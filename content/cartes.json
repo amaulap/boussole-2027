@@ -6,10 +6,10 @@
     "en_bref": "Des amendes sont prévues, mais aucune n'a encore été appliquée.",
     "points": [
       "Si un pays n'agit pas après une mise en demeure, l'amende peut atteindre 0,05 % du PIB tous les six mois. Pour la France, cela ferait environ 1,5 milliard d'euros à chaque fois.",
-      "Une seconde amende existe pour les pays de la zone euro. Un règlement de décembre 2026, applicable vingt jours après sa publication, la limite à 0,02 % du PIB tous les six mois.",
+      "Une seconde amende existe pour les pays de la zone euro. Un règlement de décembre 2026 la limite à 0,02 % du PIB tous les six mois.",
       "Une partie des fonds européens peut aussi être suspendue.",
       "En pratique, les amendes prévues en 2016 contre l'Espagne et le Portugal ont été annulées.",
-      "Pour la France, la procédure ouverte en 2024 était « en suspens » fin novembre 2026 : la Commission jugeait que le pays suivait les dépenses convenues."
+      "Pour la France, la procédure ouverte en 2024 était « en suspens » fin novembre 2026 : la Commission jugeait que le pays suivait les dépenses convenues. L'Europe suit d'abord l'évolution des dépenses, pas seulement le déficit de l'année."
     ],
     "source_ids": [
       "def_regl_1467_97",
@@ -78,7 +78,7 @@
     "en_bref": "Les critiques que nous avons trouvées portent surtout sur le seuil et sur le coût de l'effort.",
     "points": [
       "Des économistes du Conseil d'analyse économique écrivaient en 2021 que le seuil de 3 % n'a « aucun fondement analytique ». Ils préféraient un objectif de dette propre à chaque pays.",
-      "L'OFCE rappelle que réduire le déficit freine la croissance : dans un de ses calculs, l'effort à fournir passe de 100 à 200 milliards d'euros. Ce calcul suppose qu'un euro économisé retire un euro d'activité.",
+      "L'OFCE rappelle que réduire le déficit freine la croissance : dans un de ses calculs, l'effort à fournir passe de 100 à 200 milliards d'euros. Ce calcul suppose qu'un euro économisé retire un euro d'activité. S'il n'en retire que la moitié, l'effort serait d'environ 134 milliards.",
       "Il estime aussi que les tensions de 2026 ne traduisent pas un risque de défaut de paiement à court terme. Il juge pourtant le redressement nécessaire."
     ],
     "source_ids": [
@@ -202,7 +202,7 @@
       "Le montant de 65,7 milliards couvre l'État, la Sécu et les collectivités locales, soit 2,2 % du PIB. Pour 2026, la Cour des comptes attendait 77,4 milliards en juin, et le budget 2027 en prévoit 79,2.",
       "Pour l'État seul, avec une autre méthode de calcul, on trouve 51,8 milliards en 2025 et 64,9 milliards en 2026. C'est pourquoi les chiffres varient d'un article à l'autre.",
       "La hausse est progressive : les anciens emprunts à bas taux sont peu à peu remplacés par des emprunts plus chers.",
-      "Selon les prévisions du budget 2027, la facture atteindrait 125,8 milliards en 2030, soit 3,7 % du PIB."
+      "Selon les prévisions du budget 2027, la facture atteindrait 125,8 milliards en 2030, soit 3,7 % du PIB, même avec la baisse du déficit prévue par le Gouvernement."
     ],
     "source_ids": [
       "fin_ccomptes_spfp_2026",
@@ -579,7 +579,7 @@
     "question": "Est-ce déjà décidé ?",
     "en_bref": "La France a annoncé un retour sous 3 % en 2029, mais le chemin reste à définir.",
     "points": [
-      "Le plan transmis à l'Union européenne en janvier 2025 prévoit un déficit sous 3 % du PIB à l'horizon 2029.",
+      "Le plan transmis à l'Union européenne en janvier 2025 prévoit un déficit sous 3 % du PIB à l'horizon 2029. Selon le rapport général de l'Assemblée, suivre la trajectoire de dépenses convenue ne le garantirait pas.",
       "Selon la Cour des comptes, en juin 2026, aucun plan d'ensemble ne détaillait les efforts nécessaires pour y arriver.",
       "Chaque année, le budget voté décide de l'étape suivante. Celui de 2027 prévoit 5,0 % du PIB, et le Conseil constitutionnel doit encore se prononcer.",
       "Le prochain président et la prochaine majorité pourront donc accélérer, ralentir ou choisir d'autres mesures, sous la surveillance de l'Union européenne."
@@ -587,7 +587,8 @@
     "source_ids": [
       "fin_ccomptes_spfp_2026",
       "bud_lf_2027",
-      "def_ce_avis_2027"
+      "def_ce_avis_2027",
+      "fin_an_rapport_general_plf2027_t1"
     ],
     "suite": [
       "deficit_sanctions_europe",
@@ -715,7 +716,7 @@
     "points": [
       "1974 : après le choc pétrolier, la France choisit le nucléaire pour dépendre moins du pétrole.",
       "À partir de 1983, les commandes ralentissent, car la consommation augmente moins vite que prévu.",
-      "Dans les années 1990 et 2000, le pays pense avoir trop d'électricité. Environ quinze ans séparent le début des chantiers de Civaux 2 et de Flamanville 3.",
+      "Dans les années 1990 et 2000, le pays pense avoir trop d'électricité. Environ quinze ans séparent les débuts des deux derniers chantiers, Civaux 2 et Flamanville 3.",
       "Un temps, la loi prévoyait de ramener le nucléaire à 50 % de l'électricité. Cet objectif a été supprimé en 2023.",
       "En décembre 2026, RTE prévoit 810 térawattheures consommés en 2050, si la France remplace pétrole et gaz par de l'électricité. En 2021, il en prévoyait 650."
     ],
@@ -761,7 +762,7 @@
       "Le devis est passé de 51,7 milliards en 2022 à 72,8 milliards fin 2025 (euros de 2020).",
       "Il compte une marge pour les imprévus et l'argent mis de côté pour démonter les réacteurs. Il ne compte pas les intérêts des emprunts.",
       "Faire fonctionner ces réacteurs, puis gérer la suite, coûterait 120 à 155 milliards de plus sur toute leur vie.",
-      "Le prix de l'électricité produite dépend beaucoup du taux d'emprunt. Selon un calcul de 2022, il passait de 40 € à 100 € le mégawattheure quand le coût de l'argent montait de 1 % à 7 %.",
+      "Le prix de l'électricité produite dépend beaucoup du taux d'emprunt. Selon un calcul de 2022, il passait de 40 € à 100 € le mégawattheure quand le coût de l'argent montait de 1 % à 7 %. Ce calcul partait de l'ancien devis, plus bas.",
       "Selon la Cour des comptes, en janvier 2025, on ne savait pas encore si le programme serait rentable."
     ],
     "source_ids": [
@@ -826,7 +827,7 @@
     "question": "Que fait-on des déchets ?",
     "en_bref": "Les plus dangereux attendent un stockage à 500 mètres sous terre, pas encore autorisé.",
     "points": [
-      "Ces déchets représentent 3 % du volume, mais 99 % de la radioactivité. Ils restent dangereux plusieurs centaines de milliers d'années.",
+      "Ces déchets représentent 3 % du volume de tous les déchets radioactifs, mais 99 % de leur radioactivité. Ils restent dangereux plusieurs centaines de milliers d'années.",
       "Ils sont aujourd'hui entreposés, le plus souvent là où ils ont été produits.",
       "Le projet Cigéo, à Bure, dans l'est de la France, les accueillerait à partir de 2050. Après l'enquête publique, les commissaires qui l'ont menée ont rendu en 2026 un avis favorable avec réserves. Des associations contestent le projet.",
       "Son coût est évalué à 33,4 milliards d'euros sur 151 ans, hors impôts.",
@@ -851,7 +852,7 @@
     "en_bref": "Le premier est prévu en 2038. C'est trop tard pour les uns, utile pour les autres.",
     "points": [
       "EDF vise 2038 à Penly, en Normandie, puis un nouveau réacteur tous les 12 à 18 mois.",
-      "Le premier béton est attendu avant fin 2028. Flamanville avait pris 12 ans de retard."
+      "Le premier béton est attendu en mars 2029, et les six réacteurs démarreraient de 2038 à 2043. À Flamanville, le chantier avait pris 12 ans de retard."
     ],
     "camps": [
       {
@@ -868,7 +869,8 @@
       "nuc_joue_aide",
       "ene_ccomptes_epr_2025",
       "nuc_rte_etape_2026",
-      "nuc_negawatt"
+      "nuc_negawatt",
+      "nuc_afp_fid_epr2"
     ],
     "suite": [
       "nuc_prolonger",
@@ -882,10 +884,10 @@
     "question": "L'uranium vient d'où ? Est-on dépendants ?",
     "en_bref": "Il est entièrement importé, mais il se stocke facilement et pèse peu dans le coût.",
     "points": [
-      "En 2023, quatre pays fournissaient presque tout l'uranium naturel : Kazakhstan, Namibie, Niger et Australie.",
+      "En 2023, quatre pays fournissaient presque tout l'uranium naturel : Kazakhstan, Namibie, Niger et Australie. Depuis, le Niger a écarté l'entreprise française Orano de ses mines.",
       "Le stock en France couvre environ deux ans de consommation. L'uranium naturel représente environ 5 % du coût de l'électricité nucléaire.",
       "La France sait enrichir l'uranium. Mais elle dépendait encore de la Russie, en 2024, pour réutiliser l'uranium déjà passé en centrale.",
-      "Les autres énergies ont aussi leurs dépendances. En 2025, le gaz venait surtout de Norvège, des États-Unis et de Russie. La Chine domine la fabrication des panneaux solaires."
+      "D'autres énergies ont aussi leurs dépendances : gaz de Norvège, des États-Unis et de Russie en 2025, panneaux solaires fabriqués surtout en Chine."
     ],
     "source_ids": [
       "nuc_cde_uranium",
@@ -907,7 +909,7 @@
       "Quand un fleuve est trop chaud ou trop bas, des réacteurs réduisent leur production pour protéger la nature.",
       "Jusqu'en 2022, cela faisait perdre nettement moins de 1 % de la production par an, sauf en 2003.",
       "À l'été 2026, RTE estime la perte à 10 térawattheures, un record. La production nucléaire de l'été est pourtant restée proche de celle des deux étés précédents.",
-      "Selon de premières analyses d'EDF, ces arrêts pourraient être trois à quatre fois plus fréquents d'ici 2050.",
+      "Selon de premières analyses d'EDF, ces pertes de disponibilité pourraient être multipliées par trois ou quatre d'ici 2050.",
       "Les six premiers EPR2 sont prévus au bord de la mer ou du Rhône."
     ],
     "source_ids": [
@@ -948,7 +950,7 @@
     "en_bref": "Personne ne le sait encore.",
     "points": [
       "Nous n'avons trouvé aucune estimation de l'effet des nouveaux réacteurs sur la facture des ménages.",
-      "En 2021, RTE prévoyait que produire et transporter l'électricité coûterait environ 15 % de plus en quarante ans, hors inflation. Certains chemins feraient moins, d'autres plus. La raison principale : les centrales actuelles sont déjà payées, il faudra les remplacer.",
+      "En 2021, RTE prévoyait que produire et transporter l'électricité coûterait environ 15 % de plus par mégawattheure en quarante ans, hors inflation. Certains chemins feraient moins, d'autres plus. La raison principale : les centrales actuelles sont déjà payées, il faudra les remplacer.",
       "Pour les EPR2, l'État garantirait à EDF environ 100 € par mégawattheure pendant 40 ans. Si le marché paie moins, l'État complète. S'il paie plus, EDF rend la différence.",
       "RTE doit publier de nouveaux calculs de coûts début 2027."
     ],
@@ -1088,7 +1090,7 @@
     "points": [
       "Selon la Cour des comptes, les faire durer jusqu'à 60 ans coûterait environ 51 € par mégawattheure, bien moins que de nouvelles centrales.",
       "Les travaux sont lourds : environ 100 milliards entre 2014 et 2035.",
-      "Au-delà de 60 ans, l'autorité de sûreté ne voit pas d'obstacle insurmontable pour l'instant. Ce n'est qu'un projet d'avis, et chaque réacteur est contrôlé tous les dix ans.",
+      "Au-delà de 60 ans, l'autorité de sûreté ne voit pas d'obstacle insurmontable pour l'instant, mais demande encore à EDF des travaux importants sur plusieurs points techniques. Ce n'est qu'un projet d'avis, et chaque réacteur est contrôlé tous les dix ans.",
       "RTE suppose qu'il en restera environ 50 gigawatts en 2050, sur 63 aujourd'hui, puis près de 30 en 2060."
     ],
     "source_ids": [
@@ -1108,7 +1110,7 @@
     "en_bref": "Six réacteurs sont lancés, mais des étapes manquent. Huit autres sont à l'étude.",
     "points": [
       "Le 10 décembre 2026, EDF a décidé d'investir dans six réacteurs : à Penly (Normandie), Gravelines (Nord) et Bugey (Ain).",
-      "Il manque l'accord officiel de l'Europe et, avant tout démarrage, une autorisation de mise en service.",
+      "Il manque l'accord officiel de l'Europe, l'entrée en vigueur du budget 2027 et le décret autorisant la création du réacteur de Penly. Avant tout démarrage, il faudra aussi une autorisation de mise en service.",
       "Huit autres sont envisagés à Chinon, Nogent-sur-Seine, Creys-Mépieu et au Blayais, avec une décision visée en 2030.",
       "Un débat public a eu lieu en 2022 et 2023, avec près de 4 500 contributions. Il a été perturbé, et une réunion a été interrompue.",
       "La décision sur les huit suivants tomberait donc pendant le prochain mandat présidentiel."
@@ -1117,7 +1119,8 @@
       "ene_edf_fid_epr2_2026",
       "nuc_edf_conseil_2026",
       "nuc_asnr_penly",
-      "nuc_cndp_debat"
+      "nuc_cndp_debat",
+      "nuc_afp_fid_epr2"
     ],
     "suite": [
       "nuc_qui_paie",
@@ -1242,9 +1245,9 @@
     "en_bref": "La production baisse, parfois jusqu'à zéro. D'autres sources prennent le relais.",
     "points": [
       "Le vent fait tourner des pales, qui entraînent un générateur d'électricité.",
-      "En 2025, la production de toutes les éoliennes françaises, à terre et en mer, a varié entre 0 et 20,1 gigawatts.",
+      "En 2025, la production de toutes les éoliennes françaises, à terre et en mer, a varié entre 0 et 20,1 gigawatts. Le zéro est rare : les trois quarts du temps, elles donnent plus de 10 % de leur maximum.",
       "Sur l'année, elles ont produit 21,7 % de ce qu'elles donneraient en tournant à fond sans arrêt.",
-      "Pour les pointes de l'hiver, on ne compte que sur une petite part : 15 % de la puissance installée à terre.",
+      "Pour les pointes de l'hiver, on ne compte que sur une petite part : l'équivalent de 15 % de la puissance installée à terre.",
       "Il faut donc d'autres moyens à côté : réacteurs, barrages, centrales à gaz, échanges avec les voisins, stockage."
     ],
     "source_ids": [
@@ -1285,13 +1288,14 @@
     "points": [
       "Un décret de février 2026 plafonne, jusqu'à fin 2028, le rythme des nouvelles aides à l'éolien terrestre.",
       "Il demande de privilégier le remplacement des machines sur les parcs existants.",
-      "Le gouvernement a dit viser 40 gigawatts en 2035. C'est un objectif annoncé, pas une construction assurée.",
+      "Le gouvernement vise 35 à 40 gigawatts en 2035. C'est un objectif annoncé, pas une construction assurée.",
       "La suite pourra être ajustée selon la consommation d'électricité. Une révision simplifiée est possible en 2027.",
       "Le décret annonçait un rapport sur la consommation avant fin 2026. Nous ne l'avons pas trouvé."
     ],
     "source_ids": [
       "ene_ineris_decret_ppe3",
-      "ene_senat_debat_ppe3_2026"
+      "ene_senat_debat_ppe3_2026",
+      "eol_dgec_ppe3"
     ],
     "suite": [
       "eol_maire",
@@ -1419,7 +1423,7 @@
     "points": [
       "En 2024, le tarif garanti moyen était de 78 € par mégawattheure pour les contrats avec complément, et 97,5 € pour les contrats d'achat.",
       "Fin 2024, les contrats éoliens terrestres déjà signés engageaient encore l'État pour environ 5,5 milliards d'euros. C'est une estimation sur plusieurs années.",
-      "En 2022 et 2023, avec des prix très hauts, les aides aux renouvelables dans leur ensemble ont rapporté de l'argent à l'État.",
+      "En 2022 et 2023, avec des prix très hauts, les aides aux renouvelables dans leur ensemble ont rapporté de l'argent à l'État. Elles lui coûtent de nouveau : 3,9 milliards en 2024 et 7,3 prévus en 2025, toutes énergies renouvelables réunies.",
       "En juin 2026, les nouveaux projets que la CRE proposait de retenir demandaient 77 € en moyenne. La CRE est le régulateur de l'énergie.",
       "Pour 2029, le marché affichait environ 55 € : à ce prix, il faudrait compléter."
     ],
@@ -1438,8 +1442,8 @@
     "question": "« Les éoliennes font baisser ma facture » : vrai ?",
     "en_bref": "Pas si simple. Le prix de marché baisse, mais le système coûte plus cher hors crise. Et l'aide est payée par le budget.",
     "points": [
-      "Selon la CRE, l'éolien et le solaire ajoutés entre 2020 et 2025 ont fait baisser le prix de marché en 2025, soit environ 8 milliards d'économies pour l'ensemble des consommateurs.",
-      "Mais le coût complet du système électrique a été plus élevé de 2,7 milliards cette année-là, à consommation égale.",
+      "Selon la CRE, le solaire et l'éolien ajoutés entre 2020 et 2025, surtout du solaire, ont fait baisser le prix de marché en 2025 : environ 8 milliards d'économies sur les achats d'électricité.",
+      "Mais produire et transporter l'électricité a coûté 2,7 milliards de plus au pays cette année-là, à consommation égale. Les deux sont vrais : le client paie moins cher au marché, et une partie du coût passe ailleurs.",
       "L'aide publique aux producteurs est compensée par le budget de l'État, donc par les contribuables.",
       "Ces chiffres mêlent éolien et solaire. Nous n'avons pas trouvé l'effet du seul éolien terrestre sur ta facture."
     ],
@@ -1459,7 +1463,7 @@
     "en_bref": "Un impôt partagé entre commune, intercommunalité et département, et des emplois.",
     "points": [
       "Les exploitants paient un impôt, l'IFER : 8,62 € par kilowatt installé en 2026, soit environ 26 000 € par an pour une machine de 3 mégawatts.",
-      "Quand l'intercommunalité perçoit seule les impôts des entreprises, la commune touche 20 % pour les éoliennes installées depuis 2019. Le reste va à l'intercommunalité et au département. Ailleurs, le partage varie.",
+      "Si c'est l'intercommunalité qui encaisse les impôts des entreprises, la commune touche 20 % de cet impôt (environ 5 000 € par an pour cette machine) pour les éoliennes installées depuis 2019. Le reste va à l'intercommunalité et au département. Ailleurs, le partage varie.",
       "Les professionnels du secteur comptent 25 600 emplois dans l'éolien terrestre fin 2024.",
       "L'Ademe observe que les éoliennes sont surtout dans des communes rurales aux revenus modestes."
     ],
@@ -1674,7 +1678,7 @@
       "Fin mars 2026, 19,37 millions de foyers en métropole continentale étaient au tarif réglementé.",
       "Les très petites entreprises (moins de dix personnes et pas plus de 2 millions d'euros) peuvent aussi en profiter.",
       "La part électricité est calculée à partir des prix de gros, achetés à l'avance sur deux ans.",
-      "Pour 2026, ce prix de base ressortait à 63,9 € le mégawattheure, contre 103 € en 2025.",
+      "Pour 2026, ce prix de base ressortait à 63,9 € le mégawattheure, contre 103 € en 2025. Comme il est calculé à l'avance, la flambée de fin 2026 n'y est pas encore.",
       "En juillet 2026, la CRE a proposé une hausse moyenne de 2,5 % au 1er août."
     ],
     "source_ids": [
@@ -1717,7 +1721,7 @@
     "points": [
       "Quand les revenus du nucléaire existant dépassent 78 € le mégawattheure, l'État prélève 50 % de ce qui dépasse ce seuil, puis 90 % de ce qui dépasse 110 €.",
       "L'argent doit être redonné aux consommateurs, en réduction sur la facture.",
-      "Ce sont les revenus moyens d'EDF qui comptent, pas le prix du jour. La CRE les estimait à 65,63 € pour 2027, début novembre 2026.",
+      "Ce sont les revenus moyens d'EDF qui comptent, pas le prix du jour, qui peut être bien plus haut. La CRE les estimait à 65,63 € pour 2027, début novembre 2026.",
       "Elle a donc proposé une réduction nulle pour 2027.",
       "Ces seuils sont fixés par le gouvernement, en euros de 2026, pour 2026 à 2028."
     ],
@@ -1758,8 +1762,8 @@
     "points": [
       "En 2025, la France a exporté 92,3 térawattheures de plus qu'elle n'a importé. Un térawattheure, c'est un milliard de kilowattheures.",
       "Selon la CRE, cela a fait vendre pour environ 5,4 milliards d'euros de production en plus.",
-      "Le gestionnaire du réseau a touché 1,7 milliard sur les échanges, qui réduit les coûts de réseau.",
-      "Quand la France exporte, le prix peut monter ici. La CRE l'a simulé pour 2025 : une liaison de plus avec l'Italie aurait coûté 1,3 milliard aux consommateurs, au profit des producteurs, mais aurait aussi rapporté des recettes au réseau."
+      "Le gestionnaire du réseau a encaissé 1,7 milliard sur ces échanges. Cette somme réduit les coûts de réseau payés sur la facture.",
+      "Quand la France exporte, le prix peut monter ici. La CRE l'a simulé pour 2025 : une liaison imaginaire de 1 gigawatt de plus avec l'Italie aurait coûté 1,3 milliard aux consommateurs, au profit des producteurs, mais aurait aussi rapporté des recettes au réseau."
     ],
     "source_ids": [
       "ene_cre_economie_systeme_2026"
@@ -1798,7 +1802,7 @@
       "L'Espagne et le Portugal ont payé une partie du gaz des centrales pour faire baisser le prix, sans quitter le marché européen.",
       "La Commission européenne a autorisé 8,4 milliards d'euros jusqu'à fin mai 2023, notamment parce que la péninsule est peu reliée au reste de l'Europe.",
       "Le gouvernement espagnol a estimé les économies à 5 milliards entre juin 2022 et janvier 2023.",
-      "L'électricité moins chère est aussi partie vers la France : des chercheurs estiment à environ 0,6 milliard ce que les Espagnols ont ainsi offert aux Français."
+      "L'électricité moins chère est aussi partie vers la France : des chercheurs estiment à environ 0,6 milliard l'avantage dont les Français ont ainsi profité, aux frais des Espagnols."
     ],
     "source_ids": [
       "mar_ce_iberie",
@@ -1976,7 +1980,7 @@
     "points": [
       "En 2025, la France a émis environ 359 millions de tonnes (équivalent CO₂), soit 2,1 % de moins qu'en 2024. C'est une estimation provisoire.",
       "Pour atteindre l'objectif de 2030, il faudrait environ 5 % de baisse par an.",
-      "Les énergies fossiles pèsent aussi sur les recettes : si la France en consomme moins, l'État encaissera moins d'accise. Le Trésor estime la perte à 15 à 30 milliards par an en 2050."
+      "Les énergies fossiles pèsent aussi sur les recettes : si la France en consomme moins, l'État encaissera moins d'accise. Le Trésor estime la perte à 15 à 30 milliards par an en 2050, par rapport à 2019."
     ],
     "source_ids": [
       "ene_ministere_secten_2026",
@@ -1993,13 +1997,13 @@
       "tc_alternatives"
     ],
     "points": [
-      "Une étude sur les pays de l'OCDE estime qu'un euro de plus par tonne réduit les émissions d'environ 0,7 %.",
-      "En Colombie-Britannique (Canada), une autre étude estime que la taxe a réduit la consommation d'énergie de 12,5 %.",
-      "En Suède, une étude attribue à la taxe environ 9 % d'émissions en moins dans les transports, en 2005.",
-      "Ces chiffres viennent d'études citées par le Conseil des prélèvements obligatoires en 2019. L'effet dépend des solutions de remplacement."
+      "Une étude sur les pays de l'OCDE estime qu'un euro de plus par tonne réduit les émissions d'environ 0,7 %. C'est une moyenne pour de petites hausses : on ne peut pas la multiplier par cent.",
+      "En Suède, une étude publiée en 2019 attribue à la taxe carbone et à la TVA sur les carburants presque 11 % d'émissions en moins dans les transports, surtout grâce à la taxe carbone.",
+      "L'effet dépend des solutions de remplacement : sans autre moyen de se déplacer ou de se chauffer, on paie plus sans beaucoup réduire."
     ],
     "source_ids": [
-      "tc_cpo_2019"
+      "tc_cpo_2019",
+      "tc_andersson_2019"
     ]
   },
   {
@@ -2032,7 +2036,7 @@
       "tc_exonerations"
     ],
     "points": [
-      "En 2017, l'énergie fossile prenait 8,7 % des dépenses dans le rural éloigné des villes, contre 3,2 % au centre de l'agglomération de Paris, à niveau de vie, âge et taille de ménage comparables.",
+      "En 2017, l'énergie fossile prenait 8,7 % des dépenses dans le rural éloigné des villes, contre 3,2 % à Paris et dans sa banlieue dense, à niveau de vie, âge et taille de ménage comparables.",
       "Selon le niveau de vie, l'écart est plus faible en part des dépenses : 6,1 % pour les 20 % les plus modestes, 5,6 % pour les 20 % les plus aisés.",
       "En part du revenu, l'écart est bien plus grand. Pour toute l'énergie, en 2019 : 17,4 % pour les 20 % les plus modestes, 5,2 % pour les 20 % les plus aisés.",
       "En euros, un ménage qui roule et chauffe plus au fossile paie plus, quel que soit son revenu."
@@ -2093,9 +2097,9 @@
     ],
     "points": [
       "Le Conseil d'analyse économique, groupe d'économistes placé auprès du Premier ministre, proposait en 2019 de tout rendre, plus aux revenus modestes et aux ruraux.",
-      "Selon son calcul, plus de 90 % des ménages de la moitié la plus modeste environ pouvaient y gagner.",
+      "Selon son calcul, dans la moitié la plus modeste des ménages, plus de 9 sur 10 pouvaient y gagner.",
       "Il prévenait que des perdants resteraient, car deux ménages de même revenu consomment très différemment.",
-      "En 2026, une étude Insee trouve qu'un versement ciblé donne un gain moyen cinq fois plus élevé qu'un montant égal pour tous. C'est un modèle."
+      "En 2026, une étude Insee trouve qu'un versement ciblé donne un gain moyen bien plus élevé pour les ménages modestes qu'un montant égal pour tous. C'est un modèle."
     ],
     "source_ids": [
       "ene_cae_note50_2019",
@@ -2113,7 +2117,7 @@
       "tc_ets2"
     ],
     "points": [
-      "Pour les 10 % de ménages les plus modestes, seuls 12 % des dépenses d'équipement supplémentaires nécessaires sont rentables et finançables.",
+      "Pour les 10 % de ménages les plus modestes, sur 100 € d'équipements à acheter en plus (voiture, chauffage, isolation), seuls 12 € sont à la fois rentables et possibles à financer.",
       "En juin 2026, le Conseil des prélèvements obligatoires conseille d'aider directement les ménages à investir, plutôt que de baisser les taxes.",
       "Les économistes du Conseil d'analyse économique jugent que le prix du carbone ne suffit pas et doit être complété par d'autres outils."
     ],
@@ -2155,8 +2159,8 @@
     "points": [
       "L'ETS2 s'ajoute à l'accise, qui contient déjà la composante carbone.",
       "Avec 50 euros la tonne en plus, le carburant augmenterait de 10 à 11 % en France, selon une estimation reprise en 2026.",
-      "Au-delà d'environ 60 euros la tonne, l'Europe mettra des droits en plus en vente pour freiner la hausse. Des études prévoient pourtant de 112 à 259 euros en 2030. Personne ne le sait.",
-      "Le Commissariat au développement durable projette que la part du revenu consacrée à l'énergie baisserait quand même en 2030, mais augmenterait pour les ménages restés au fossile."
+      "Au-delà d'environ 60 euros la tonne, l'Europe mettra des droits en plus en vente pour freiner la hausse. Pour 2030, le Conseil des prélèvements obligatoires retient 40 à 70 euros, mais une étude va de 112 à 259 euros. Personne ne le sait.",
+      "Le Commissariat au développement durable projette que la part du revenu consacrée à l'énergie baisserait quand même en 2030, mais augmenterait pour les ménages restés au fossile. Il suppose que la France tient ses objectifs, et ne compte pas l'achat des équipements."
     ],
     "source_ids": [
       "tc_cpo_2026",
@@ -2339,7 +2343,7 @@
     "points": [
       "En 2025, les transports ont émis environ 123 millions de tonnes (équivalent CO₂), sur 359 en France : à peu près un tiers. C'est une estimation provisoire.",
       "Sur 100 tonnes : 55 viennent des voitures, 22 des camions, 13 des utilitaires (camionnettes), 4 des bus, cars et deux-roues. La route fait donc environ 94.",
-      "Le reste, un peu plus de 6 : l'avion en France (3,5), les bateaux (2,6) et le train (0,4). Les vols et bateaux internationaux sont comptés à part.",
+      "Le reste, un peu plus de 6 : l'avion en France (3,5), les bateaux (2,6) et le train (0,3). Les vols et bateaux internationaux sont comptés à part.",
       "Ces émissions ont monté jusqu'en 2002, puis baissé de 17 %. Elles sont 2 % sous leur niveau de 1990. L'objectif est de 92 millions de tonnes en 2030."
     ],
     "source_ids": [
@@ -2377,15 +2381,18 @@
       "v35_regle"
     ],
     "points": [
-      "La règle actuelle demande 100 % de baisse en 2035, donc zéro CO₂ à l'échappement. En décembre 2025, la Commission européenne a proposé de s'arrêter à 90 %, le reste étant compensé autrement.",
+      "La règle actuelle demande 100 % de baisse en 2035, donc zéro CO₂ à l'échappement. En décembre 2025, la Commission européenne a proposé de s'arrêter à 90 %, le reste étant compensé autrement. Ces pourcentages mesurent la baisse du CO₂ des voitures neuves depuis 2021, pas la part de voitures électriques.",
       "Le 15 décembre 2026, le Parlement européen a voté pour 95 %, dont une partie pourrait être compensée par de l'acier bas carbone. Les compensations ne sont pas les mêmes : 90 et 95 % ne se comparent donc pas directement.",
-      "Le 21 décembre, les États membres n'ont pas trouvé d'accord entre eux, d'après l'agence de presse Agence Europe. La Lituanie reprend le dossier en janvier 2027.",
+      "La France et l'Allemagne se sont mises d'accord en octobre 2026 pour 90 %, sans obligation de compenser le reste. Des hybrides pourraient encore être vendues, ainsi que des moteurs roulant seulement aux carburants renouvelables ou neutres en CO₂.",
+      "Mi-décembre, l'Italie les a rejoints pour demander plus de souplesse, mais 24 États s'y sont opposés, selon l'agence de presse Agence Europe. Le 21 décembre, il n'y avait toujours pas d'accord. La Lituanie reprend le dossier en janvier 2027.",
       "Ensuite, Parlement et États devront négocier un texte commun. En attendant, la règle des 100 % reste en vigueur."
     ],
     "source_ids": [
       "v35_ce_voitures",
       "ene_pe_position_co2_voitures_2026",
-      "v35_agence_europe_2112"
+      "v35_agence_europe_2112",
+      "v35_agence_europe_1610",
+      "v35_agence_europe_1812"
     ]
   },
   {
@@ -2420,7 +2427,7 @@
     ],
     "points": [
       "À l'achat, une citadine électrique coûtait environ 16 000 euros de plus qu'une essence, borne comprise et sans aides, selon France Stratégie (2024).",
-      "À l'usage, elle faisait gagner environ 1 200 euros par an, pour 14 000 km et une recharge surtout à la maison. Sans aides, il fallait donc 13 à 14 ans pour rattraper l'écart. Avec les aides de 2024, moins de 9 ans pour un ménage moyen.",
+      "À l'usage, elle faisait gagner environ 1 200 euros par an, pour 14 000 km et une recharge surtout à la maison. Sans aides, il fallait donc 13 à 14 ans pour rattraper l'écart. Avec les aides de 2024, moins de 9 ans pour un ménage moyen et 3 ans pour un ménage très modeste. Ces aides ont changé depuis.",
       "Sur six ans, revente comprise et sans aides, l'Insee arrivait à 37 090 euros pour l'électrique contre 29 548 pour l'essence, soit environ 7 500 euros de plus (prix de 2022).",
       "Le ministère est plus optimiste : fin 2025, il jugeait qu'une citadine électrique pouvait coûter plus de 10 % de moins au total, selon le modèle. Il ne donne ni le montant ni les modèles comparés.",
       "Nous n'avons pas trouvé de comparaison officielle plus récente, avec les prix et les aides de 2026."
@@ -2549,7 +2556,7 @@
     "id": "v35_emplois",
     "angle": "qui",
     "question": "Qu'est-ce que ça change pour les emplois ?",
-    "en_bref": "L'automobile a déjà perdu un tiers de ses emplois industriels. L'électrique en menace d'autres, et en crée presque autant.",
+    "en_bref": "L'automobile a déjà perdu un tiers de ses emplois industriels. L'électrique en menace d'autres, et pourrait en créer presque autant.",
     "suite": [
       "v35_chine",
       "v35_desaccords"
@@ -2577,7 +2584,7 @@
       "v35_enjeu"
     ],
     "points": [
-      "Dans l'Union européenne, la France était 10e sur 27 en 2025 pour la part d'électriques dans les ventes neuves. Le Danemark était premier (68 %), la Croatie dernière (2 %).",
+      "Dans l'Union européenne, la France était 10e sur 27 en 2025 pour la part d'électriques dans les ventes neuves. Le Danemark était premier (68 %), la Croatie dernière (2 %). Ce classement compte seulement les 100 % électriques ; les chiffres suivants ajoutent les hybrides rechargeables.",
       "En Norvège, environ 97 % des voitures neuves vendues en 2025 étaient électriques ou hybrides rechargeables, ces dernières comptant pour moins de 2 %.",
       "Aux États-Unis, la part des voitures électriques ou hybrides rechargeables est restée juste sous 10 % en 2025.",
       "En février 2026, l'agence américaine de l'environnement a supprimé les limites de gaz à effet de serre pour les véhicules neufs.",
@@ -2612,13 +2619,15 @@
     "points": [
       "Le Haut Conseil pour le climat juge que le réalisme de la trajectoire des transports pose plusieurs questions.",
       "Faut-il viser zéro CO₂ à l'échappement pour les voitures neuves de 2035 ? La règle dit oui (100 % de baisse). La Commission propose 90 %, le Parlement 95 %.",
+      "La France et l'Allemagne défendent ensemble 90 % depuis octobre 2026.",
       "Un institut de recherche, l'ICCT, estime que les règles doivent viser l'échappement et écarter les moteurs qui ne peuvent pas assez baisser leurs émissions."
     ],
     "source_ids": [
       "ene_hcc_avis_snbc3_2026",
       "v35_ce_voitures",
       "ene_pe_position_co2_voitures_2026",
-      "v35_icct_2025"
+      "v35_icct_2025",
+      "v35_agence_europe_1610"
     ]
   },
   {
@@ -2694,7 +2703,7 @@
       "De 2019 à 2020, la dépense passe de 55,3 % à 61,7 % du PIB, soit 6,4 points de plus.",
       "Environ 2,7 points sont mécaniques : le PIB a chuté, donc la même dépense pèse plus lourd. Environ 3,6 points viennent de 84 milliards d’euros de dépenses en plus.",
       "Ces dépenses, c’est d’abord le chômage partiel (27 milliards), le fonds de solidarité pour les entreprises (16) et des baisses de cotisations (8). Le budget de la santé monte de 10 milliards.",
-      "Les aides se sont arrêtées, mais la dépense était encore à 57 % en 2024. Par rapport à 2019, la santé pèse 0,75 point de PIB de plus, l’économie et le logement 0,3 point chacun. Les intérêts de la dette passent de 1,5 à 2 %.",
+      "Les aides se sont arrêtées, mais la dépense était encore à 57 % en 2024. Par rapport à 2019, la santé pèse 0,75 point de PIB de plus, l’économie et le logement 0,3 point chacun. Les intérêts de la dette passent de 1,5 % en 2019 à 2 % en 2024.",
       "Pour la santé, l’Insee relève en 2024 la hausse des salaires à l’hôpital et celle des soins remboursés. Savoir si c’est un rattrapage utile ou une dérive, c’est justement le débat."
     ],
     "source_ids": [
@@ -2803,14 +2812,15 @@
     "en_bref": "Pas toujours : une partie de ce qui n’est pas public est quand même payée, par une assurance ou de sa poche.",
     "points": [
       "En comptant aussi les dépenses privées et les impôts repris sur les aides, la dépense sociale de 2021 atteignait 33,2 % du PIB aux États-Unis et 32 % en France.",
-      "Aux Pays-Bas, une couverture privée obligatoire ajoutait 6,5 % du PIB en 2021, qui ne compte pas dans la dépense publique.",
+      "Attention à l'exemple des Pays-Bas : les soins y passent par des assureurs privés, mais cette assurance est obligatoire. Les comptes européens en rangent déjà l'essentiel dans la dépense publique.",
       "En Italie, les ménages paient eux-mêmes 23,7 % des dépenses de santé, contre 10,2 % en France (2023).",
       "Différence à garder en tête : un prélèvement obligatoire ne se choisit pas, alors qu’une dépense privée le peut parfois, selon la FIPECO."
     ],
     "source_ids": [
       "dep_socx",
       "dep_sante_reste",
-      "dep_fipeco"
+      "dep_fipeco",
+      "dep_cofog"
     ],
     "suite": [
       "dep_ecart",
@@ -2865,11 +2875,11 @@
     "question": "Où pourrait-on économiser, et combien ?",
     "en_bref": "La Cour des comptes a chiffré des mesures pour 2027, chacune avec des perdants.",
     "points": [
-      "Ne pas revaloriser les aides sociales d’un an, hors minima : 4,8 milliards en 2027.",
+      "Ne pas revaloriser pendant un an les retraites de base et plusieurs prestations, hors minima sociaux : 4,8 milliards en 2027.",
       "Suspendre un an les avancements des agents publics : 3,9 milliards. Réduire le coût des arrêts de travail : 1,7 à 1,9 milliard.",
       "Demander plus aux patients et aux mutuelles (tickets modérateurs) : 1,2 milliard.",
-      "Ses mesures totalisent 32 à 38 milliards, à comparer à un déficit de 152,5 milliards en 2025, dont près d’un tiers sont en fait des hausses d’impôts par la suppression d’avantages fiscaux ou sociaux.",
-      "Ce sont des propositions, pas des mesures votées."
+      "Ses mesures totalisent 32 à 38 milliards. Près d’un tiers sont en fait des hausses d’impôts, par la suppression d’avantages fiscaux ou sociaux. À comparer à un déficit de 152,5 milliards en 2025.",
+      "Ce sont des propositions. Une partie, 11 à 14 milliards selon la Cour, figurait déjà dans les projets de budgets 2027."
     ],
     "source_ids": [
       "mes_ccomptes_nov_2026"
@@ -2932,7 +2942,7 @@
     "en_bref": "Les budgets de l’État et de la Sécu sont adoptés depuis le 18 décembre 2026, sans vote final grâce au 49.3.",
     "points": [
       "Les motions de censure ont été rejetées. Le Conseil constitutionnel a été saisi : il peut encore annuler des passages.",
-      "Le budget de la Sécu table sur des pensions revalorisées de 1,8 % en 2027, et sur une inflation de 2,3 %. Ce sont des moyennes sur l’année.",
+      "Les retraites de base suivent les prix en 2027. La hausse est de 1,8 % en moyenne sur l'année, pour une inflation prévue de 2,3 %, car elle se calcule sur les prix des mois précédents.",
       "Les prestations familiales restent au niveau de 2026.",
       "La part du PIB que représentera la dépense après les débats : nous n’avons pas trouvé de chiffre officiel à jour. Le projet d’octobre visait 57,5 %, compté comme nos autres chiffres (56,9 % sans les crédits d’impôt).",
       "L’Union européenne demande aussi de limiter la hausse d’une partie des dépenses à 1,2 % en 2027."
@@ -3009,7 +3019,7 @@
     "en_bref": "Non : environ 475 000 de plus entre 2012 et 2024, un peu plus vite que la population.",
     "points": [
       "La hausse est de 8,8 % en douze ans selon la Cour des comptes, avec 168 000 agents de plus pour l’État, 188 000 pour les collectivités et 119 000 pour les hôpitaux.",
-      "Notre graphique, tiré des tableaux de l’Insee année par année, donne 361 000 de plus (6,6 %). Les deux finissent à 5,9 millions en 2024, mais ne partent pas du même total en 2012. La Cour n’explique pas cet écart. L’Insee prévient que ses tableaux ne sont pas tous comparables entre eux.",
+      "La hausse est sûre, son ampleur dépend du compte : notre graphique, tiré des tableaux de l’Insee année par année, donne 361 000 de plus (6,6 %). Les deux finissent à 5,9 millions en 2024, mais ne partent pas du même total en 2012. La Cour n’explique pas cet écart. L’Insee prévient que ses tableaux ne sont pas tous comparables entre eux.",
       "On est passé de 83 à 85 agents pour 1 000 habitants.",
       "L’emploi total a grandi plus vite : la part du public dans les emplois a baissé, de 19,8 % à 19,2 % selon la Cour. L’OCDE compte un peu autrement et trouve 20,7 % en 2023.",
       "La Cour cite notamment des embauches d’accompagnants d’élèves handicapés, d’enseignants, de policiers, de soignants et de personnel communal."
@@ -3173,7 +3183,7 @@
     "points": [
       "Le « point d’indice » est la base qui sert à calculer le salaire des fonctionnaires.",
       "Ne pas l’augmenter du tout jusqu’en 2032, pendant que les prix montent, économiserait 26,6 milliards par rapport à une hausse au rythme des prix.",
-      "Réduire de moitié les primes et revalorisations par métier : 9,8 milliards. Retarder les avancements de 6 mois : 1,5 milliard.",
+      "Accorder deux fois moins de nouvelles revalorisations par métier : 9,8 milliards. Les primes existantes ne baissent pas. Retarder les avancements de 6 mois : 1,5 milliard.",
       "La Cour propose de combiner ces leviers, et de réserver les hausses ciblées aux métiers qui peinent à recruter."
     ],
     "source_ids": [
@@ -3208,7 +3218,7 @@
     "id": "eff_decision",
     "angle": "decision",
     "question": "Qu’a prévu le budget 2027 pour les emplois ?",
-    "en_bref": "Le projet d’octobre ajoutait des emplois à l’État, puis le gouvernement a annoncé des ajouts à l’école.",
+    "en_bref": "Dans le projet d’octobre, un peu plus d’emplois au total. Nous n’avons pas trouvé le solde définitif du budget adopté.",
     "points": [
       "Le projet d’octobre prévoyait 8 025 emplois de plus pour l’État et 1 209 de moins pour ses opérateurs, en équivalents temps plein.",
       "Il supprimait 3 645 postes liés à la baisse du nombre d’élèves, mais l’Éducation nationale gagnait au total 3 257 emplois, surtout avec la réforme de la formation des professeurs. Le gouvernement a ensuite annoncé 2 800 emplois de plus.",
@@ -3565,7 +3575,7 @@
       "CVAE : elle porte sur la richesse créée par l'entreprise (ses ventes moins ses achats). Elle est due au-delà de 500 000 € de chiffre d'affaires.",
       "CFE : elle porte sur les locaux que l'entreprise utilise, qu'elle en soit propriétaire ou locataire. Les communes en fixent le taux.",
       "Taxe foncière : elle est payée par le propriétaire des bâtiments.",
-      "C3S : elle porte sur le chiffre d'affaires, c'est-à-dire sur les ventes. Son taux est de 0,16 %.",
+      "C3S : elle porte sur le chiffre d'affaires, c'est-à-dire sur les ventes. Son taux est de 0,16 %, au-delà de 19 millions d'euros de ventes.",
       "D'autres portent sur les salaires, comme la taxe sur les salaires."
     ],
     "source_ids": [
@@ -3603,7 +3613,7 @@
     "en_bref": "Oui, d'environ 10 milliards par an à partir de 2021. La suite a été plusieurs fois repoussée.",
     "points": [
       "2021 : la CVAE est divisée par deux, et la base d'imposition des usines est réduite de moitié pour la CFE et la taxe foncière. Au total, environ 10 milliards d'euros par an.",
-      "La suppression totale de la CVAE a ensuite été décidée, puis étalée, puis reportée à 2030 par le budget 2025.",
+      "2023 : la CVAE est encore divisée par deux. Sa disparition, prévue pour 2024, a ensuite été étalée, puis reportée à 2030 par le budget 2025.",
       "Le budget 2026 a renoncé à une nouvelle baisse que le Gouvernement avait proposée.",
       "La suppression de la C3S, commencée en 2015, s'est arrêtée en chemin en 2017."
     ],
@@ -3627,8 +3637,8 @@
     "points": [
       "En 2025, ces impôts représentaient 4,4 % du PIB en France, contre 2,3 % en moyenne dans l'Union européenne et 0,9 % en Allemagne (Eurostat).",
       "Ce total inclut des impôts sur les salaires, qui financent ailleurs des prestations comparables à des cotisations sociales.",
-      "Selon une mission du Sénat, les impôts payés par les entreprises ont augmenté aussi vite que le PIB malgré les réformes : leur poids est resté constant.",
-      "Les élus minoritaires de cette mission répondent que la France finance ainsi une protection sociale plus large."
+      "Selon une mission du Sénat, le total des impôts payés par les entreprises a augmenté aussi vite que le PIB depuis 2011, malgré les réformes. Dans ce total, les impôts de production ont augmenté moins vite.",
+      "Les élus minoritaires de cette mission répondent que, si la France prélève plus, c'est parce qu'elle finance une protection sociale plus large."
     ],
     "source_ids": [
       "fin_eurostat_impots_production_d29",
@@ -3747,7 +3757,7 @@
     "question": "Combien coûterait d'aller plus loin ?",
     "en_bref": "Plusieurs milliards par an pour chaque impôt supprimé.",
     "points": [
-      "CVAE : le budget 2027 en attend encore 4,11 milliards d'euros de recettes pour l'État.",
+      "CVAE : le budget 2027 en attend encore 4,11 milliards d'euros de recettes pour l'État. Les collectivités, elles, ne la touchent plus : elles reçoivent de la TVA à la place.",
       "C3S : elle a rapporté 5,3 milliards en 2024. Cet argent finance les retraites.",
       "Cité par une mission du Sénat, le Conseil des prélèvements obligatoires chiffre le coût net d'une suppression de la C3S à environ 4,4 milliards, car l'impôt sur les bénéfices rapporterait plus.",
       "Aller plus loin oblige à choisir : plus de dette, moins de dépenses ou un autre impôt."
@@ -3770,7 +3780,7 @@
       "Le Conseil d'analyse économique (2019) proposait de revenir sur des allègements de cotisations pour les salaires les plus élevés.",
       "Une mission du Sénat (2026) propose de réduire les aides versées aux entreprises et d'autres dépenses publiques.",
       "Elle compte aussi sur un « effet retour » : plus de bénéfices, donc plus d'impôt sur les sociétés. Ce retour ne compense qu'une partie.",
-      "Les élus minoritaires de cette mission proposent plutôt de déplacer la charge vers le résultat d'exploitation, c'est-à-dire ce que l'activité dégage."
+      "Les élus minoritaires de cette mission proposent plutôt de déplacer la charge vers l'excédent brut d'exploitation : ce qui reste des ventes après les achats et les salaires. Les entreprises les plus rentables paieraient donc plus."
     ],
     "source_ids": [
       "fin_cae_note_53_impots_production",
@@ -3806,7 +3816,7 @@
     "id": "ipr_ailleurs",
     "angle": "ailleurs",
     "question": "Et ailleurs en Europe ?",
-    "en_bref": "La plupart des voisins taxent moins la production. Quelques pays ont des impôts proches des nôtres.",
+    "en_bref": "La plupart des voisins taxent moins la production. Quelques pays ont des impôts du même type.",
     "points": [
       "En 2025 : Italie 2,8 % du PIB, Espagne 1,5 %, Pays-Bas 1,1 %, Allemagne 0,9 %, France 4,4 %.",
       "La Suède taxe fortement les salaires : elle atteignait 10,1 % du PIB en 2025. La comparaison dépend donc beaucoup de ce qu'on compte.",
@@ -3878,7 +3888,7 @@
     "points": [
       "Un émetteur à la cheville communique avec un boîtier au domicile. On ne sort qu'aux heures prévues.",
       "Il faut un logement stable, ou un hébergeur d'accord, et accepter de porter le bracelet.",
-      "Un retard déclenche une alarme : environ 21 par mesure en moyenne, soit à peu près une par semaine, selon la Cour des comptes. Certaines sont très brèves.",
+      "Un retard déclenche une alarme : une personne sous bracelet en déclenche en général une douzaine, soit environ une tous les 12 jours, selon la Cour des comptes. Certaines sont très brèves.",
       "Toutes ne sont pas traitées.",
       "Au 1er novembre 2026, 16 778 personnes étaient sous ce régime."
     ],
@@ -3921,8 +3931,8 @@
     "en_bref": "D'une loi de 2019, qui voulait que la prison ne soit plus la peine de référence.",
     "points": [
       "Depuis 2020, les peines fermes d'un mois ou moins sont interdites. Jusqu'à six mois, elles doivent en principe être aménagées.",
-      "Avant, on pouvait aménager dès le départ jusqu'à deux ans, ou un an en cas de récidive. Le seuil a donc baissé à un an.",
-      "Les aménagements décidés dès l'audience sont passés de 23 % de l'ensemble des aménagements et conversions en 2020 à 59 % en 2024.",
+      "Avant, on pouvait aménager dès le départ les peines allant jusqu'à deux ans, ou un an en cas de récidive. Depuis, ce n'est plus possible au-delà d'un an : la loi a rendu l'aménagement plus systématique pour les courtes peines, mais l'a fermé pour les plus longues.",
+      "Les aménagements sont de plus en plus décidés dès l'audience, et non plus tard : 37 % en 2021, 59 % en 2025.",
       "Le ministère attendait 8 000 détenus de moins. La Cour des comptes constate que cela ne s'est pas réalisé."
     ],
     "source_ids": [
@@ -3962,11 +3972,12 @@
     "points": [
       "Bracelet, en aménagement d'une peine de prison : selon la Cour des comptes, trois ans après, la récidive brute est plus basse de 9 à 19 points qu'après une sortie sans aménagement. Une partie de l'écart vient des profils.",
       "La correction de ces profils suggère que l'avantage reste.",
-      "Travail d'intérêt général : près de 60 % de récidive en cinq ans. Ce chiffre ne se compare pas aux taux mesurés sur un an. À profils comparables, il ne semble pas plus efficace que la prison ferme, mais les nouvelles infractions sont moins fréquentes ou moins graves.",
-      "Limite importante : ces mesures portent sur des condamnés de 2016 et 2017, avant la forte hausse des bracelets. Le bracelet prononcé directement comme peine n'a pas pu être évalué."
+      "Travail d'intérêt général : près de 60 % de récidive en cinq ans. À profils comparables, on recommence à peu près autant qu'après la prison ferme, mais avec des infractions moins fréquentes ou moins graves.",
+      "Limite importante : les chiffres sur le bracelet portent sur des condamnés de 2016 et 2017 (2010 pour le travail d'intérêt général), avant la forte hausse des bracelets. Le bracelet prononcé directement comme peine n'a pas pu être évalué. Selon l'IPP, aucune étude française ne porte sur les aménagements décidés dès le jugement."
     ],
     "source_ids": [
-      "alt_cdc_tig_ddse"
+      "alt_cdc_tig_ddse",
+      "jus_ipp_note120_amenagements"
     ],
     "suite": [
       "pri_comparaison",
@@ -4003,7 +4014,7 @@
       "La Cour des comptes juge ces peines moins chères et d'une efficacité au moins équivalente, mais demande de mieux les contrôler.",
       "Selon la Cour, si des juges préfèrent la prison pour des profils en difficulté ou récidivistes, c'est aussi que les alternatives manquent de crédibilité.",
       "Des sénateurs ont proposé de rendre au juge le choix de courtes incarcérations.",
-      "D'autres préfèrent rendre aménageables toutes les peines de moins de deux ans."
+      "D'autres proposent de supprimer l'obligation d'aménager, et de laisser le juge libre de le faire ou non pour toutes les peines de moins de deux ans."
     ],
     "camps": [
       {
@@ -4421,7 +4432,7 @@
     "points": [
       "Depuis le début du vingtième siècle, les lois françaises atténuent la responsabilité des mineurs selon l’âge et cherchent d’abord à les rééduquer.",
       "Le Conseil constitutionnel en a fait un principe que la loi ordinaire doit respecter.",
-      "De 2007 à 2014, la règle pouvait être écartée plus facilement pour certains récidivistes de plus de 16 ans. Ce système avait été jugé conforme.",
+      "De 2007 à 2014, pour les plus de 16 ans qui récidivaient encore après une première récidive de faits graves, la règle s’inversait : pas de réduction, sauf si le juge en décidait autrement. Ce système avait été jugé conforme.",
       "Depuis le 30 septembre 2021, un code regroupe les règles de la justice pénale des mineurs."
     ],
     "source_ids": [
@@ -4443,7 +4454,7 @@
       "Une mission du ministère de la Justice (2025) constate une baisse du nombre de mineurs mis en cause, à lire avec prudence. Les juges des enfants, eux, en voient un peu plus : 45 290 en 2021, 47 404 en 2025. Ce ne sont pas les mêmes comptes : beaucoup d’affaires n’arrivent pas jusqu’au juge.",
       "Pour les homicides élucidés, on est passé de 34 mineurs mis en cause en 2016 à 119 en 2024, après 129 en 2023.",
       "Les mises en cause pour violences sexuelles ont aussi beaucoup monté (+117 % entre 2016 et 2024), comme chez les adultes. Les vols violents sans arme ont diminué de moitié.",
-      "Une partie de la hausse des homicides peut venir de la façon de qualifier les faits, par exemple en tentative d’homicide."
+      "Les tentatives d’homicide, comptées à part, sont passées de 205 à 441. Une partie de ces hausses peut venir de la façon de qualifier les faits au départ."
     ],
     "source_ids": [
       "min_mission_2025"
@@ -4481,7 +4492,7 @@
     "points": [
       "En 2025, 87,6 % des affaires de mineurs qui pouvaient être poursuivies ont reçu une réponse pénale.",
       "Sur les mineurs mis en cause et poursuivables, 44 % ont exécuté une mesure alternative et 44 % ont été renvoyés vers la justice des mineurs.",
-      "Un rapport parlementaire de 2026 affirme au contraire que la réponse faiblit : les peines de prison ferme prononcées par les juridictions pour enfants auraient baissé de 38 % entre 2017 et 2025."
+      "Le député qui porte le texte de 2026 affirme au contraire que la réponse faiblit : selon lui, les peines de prison ferme des juridictions pour enfants ont baissé de 38 % entre 2017 et 2025. Nous n’avons pas pu vérifier ce chiffre."
     ],
     "source_ids": [
       "min_rsj_parquet",
@@ -4535,7 +4546,7 @@
     "id": "min_recidive",
     "angle": "solutions",
     "question": "Qu’est-ce qui empêche de recommencer ?",
-    "en_bref": "Nous n’avons pas trouvé d’étude française récente qui prouve qu’une peine plus lourde fait moins récidiver les mineurs.",
+    "en_bref": "On ne sait pas bien. Nous n’avons pas trouvé d’étude française récente qui mesure l’effet des peines plus lourdes, ni celui du suivi éducatif.",
     "points": [
       "Parmi les jeunes nés en 2002 et 2003 qui ont eu un suivi éducatif important, 78 % ont été mis en cause après leurs 18 ans.",
       "Parmi ceux pris en charge seulement par des actions ponctuelles, dont une réparation, environ la moitié (51 %) ont eu une affaire après 18 ans.",
@@ -4555,7 +4566,7 @@
     "question": "Combien de mineurs sont en prison ?",
     "en_bref": "Un peu plus de 800 fin 2026.",
     "points": [
-      "Au 1er novembre 2026, 811 mineurs étaient détenus, contre 799 un an plus tôt.",
+      "Au 1er novembre 2026, 811 mineurs étaient détenus, contre 799 un an plus tôt et 674 en novembre 2022.",
       "Ils représentent 0,9 % des personnes détenues. Ce total mêle des condamnés et des mineurs en attente de jugement.",
       "Selon la mission du ministère, la part de mineurs détenus en attente de jugement a nettement diminué avec le code de 2021."
     ],
@@ -4595,7 +4606,7 @@
     "points": [
       "La loi votée en 2025 supprimait le caractère exceptionnel et écartait l’atténuation en cas de récidive après 16 ans.",
       "Le 19 juin 2025, le Conseil constitutionnel a jugé que cela écartait par principe l’atténuation pour un grand nombre d’infractions.",
-      "Il a aussi censuré la comparution immédiate étendue aux mineurs de 16 ans et plus, telle que rédigée."
+      "Il a aussi censuré la comparution immédiate (un procès juste après l’arrestation) étendue aux mineurs de 16 ans et plus, telle que rédigée."
     ],
     "source_ids": [
       "jus_cc_2025_886_dc",
@@ -4612,10 +4623,10 @@
     "question": "Et maintenant, qu’est-ce qui se prépare ?",
     "en_bref": "Un nouveau texte a passé une première étape en novembre 2026. Il n’est pas voté.",
     "points": [
-      "La commission des lois de l’Assemblée a adopté un article élargissant les cas où l’atténuation est écartée pour des récidivistes de 16 ans et plus.",
+      "La commission des lois de l’Assemblée a adopté un article sur les récidivistes de 16 ans et plus. Pour une nouvelle récidive de faits graves, il n’y aurait plus de réduction de peine, sauf décision contraire du juge.",
       "Il reprend le système appliqué de 2007 à 2014, jugé à l’époque conforme à la Constitution.",
       "Des députés opposés jugent qu’il risque d’être censuré comme en 2025. Nous n’avons pas trouvé de vote en séance.",
-      "En février 2026, le ministre de la Justice estimait qu’aller plus loin demanderait de réviser la Constitution."
+      "En février 2026, le ministre de la Justice estimait que supprimer l’atténuation demanderait de réviser la Constitution."
     ],
     "source_ids": [
       "min_an_3482",
@@ -4680,11 +4691,11 @@
       "De 2007 à 2014, elle visait surtout la récidive légale : refaire une infraction du même type, dans un délai fixé par la loi.",
       "Pour un délit, le minimum allait de 1 an (délit puni de 3 ans au maximum) à 4 ans (puni de 10 ans). Une partie pouvait être avec sursis.",
       "Le juge pouvait descendre en dessous par une décision spécialement motivée.",
-      "La récidive légale est étroite : en 2006, 7,5 % des condamnés étaient dans ce cas, alors que 39 % avaient déjà été condamnés."
+      "La récidive légale est plus étroite que « avoir déjà été condamné ». En 2024, environ 20 % des condamnés pour délit étaient dans ce cas, et 24 % de plus avaient déjà été condamnés sans remplir ces conditions."
     ],
     "source_ids": [
       "jus_ipp_note105_peines_planchers",
-      "jus_cdc_execution_sanctions_2026"
+      "jus_rsj2025_recidive"
     ],
     "suite": [
       "pla_histoire",
@@ -4739,8 +4750,8 @@
     "points": [
       "Juste après la loi, les chercheurs ne voient aucune baisse des délits commis en récidive.",
       "Les condamnés à une peine plancher ont ensuite commis moins de délits du type visé par la loi : environ 11 % de moins sur quatre ans après la sortie.",
-      "Leurs autres délits n'ont pas diminué. Selon les auteurs, ils ont appris la règle plutôt qu'ils n'ont arrêté.",
-      "La leçon n'a guère dépassé les intéressés et leurs complices.",
+      "Pour leurs autres délits, l'étude ne mesure pas d'effet. Selon les auteurs, ils ont surtout appris à éviter les délits punis plus fort, sans baisse d'ensemble.",
+      "Les complices condamnés avec eux ont aussi changé de comportement. Au-delà, l'effet est resté très faible.",
       "Partisans et opposants citent la même étude : les uns retiennent la baisse, les autres ses limites."
     ],
     "source_ids": [
@@ -4780,8 +4791,8 @@
     "en_bref": "Les peines de prison ferme se sont allongées, même sans peines planchers.",
     "points": [
       "La durée moyenne de prison ferme prononcée pour les délits est passée de 8 à 11 mois entre 2017 et 2024.",
-      "Les années de prison prononcées pour des crimes ont augmenté de 57 % sur la même période, avec aussi plus de condamnations.",
-      "L'effet de 2007 était encore visible en 2016, après l'abrogation : les juges n'ont pas baissé les peines.",
+      "Au total, toutes condamnations additionnées, les années de prison prononcées pour des crimes ont augmenté de 57 % sur la même période, avec aussi plus de condamnations.",
+      "Après la suppression des minimums en 2014, les peines des récidivistes ne sont pas redescendues : c'était encore vrai en 2016.",
       "Une moyenne ne dit pas si une peine donnée est juste : cela reste un jugement de valeur."
     ],
     "source_ids": [
@@ -4820,7 +4831,7 @@
     "en_bref": "Oui, mais avec des règles très différentes.",
     "points": [
       "En Allemagne, un vol avec violence est puni d'au moins un an de prison, et de six mois à cinq ans dans les cas moins graves.",
-      "La loi allemande limite aussi les peines de moins de six mois à des cas particuliers, et préfère alors l'amende.",
+      "La loi allemande limite aussi les peines de moins de six mois à des cas particuliers, et préfère alors l'amende. Nous n'avons pas trouvé de bilan de l'effet de ces minimums en Allemagne.",
       "Aux États-Unis, entre 1975 et 1995, tous les États et le niveau fédéral ont imposé la prison pour de nombreuses infractions.",
       "En 2014, les académies des sciences américaines ont jugé l'effet de la hausse des incarcérations sur la délinquance très incertain, et probablement pas important, et recommandé de revoir ces minimums."
     ],
@@ -4890,7 +4901,7 @@
     "question": "Après le jugement, va-t-on vraiment en prison ?",
     "en_bref": "Pas toujours en cellule : une peine ferme peut se faire dehors, sous contrôle.",
     "points": [
-      "En 2025, 58 % des peines de prison ferme du tribunal correctionnel étaient mises en route dès le jugement et 78 % à un an, en comptant celles faites hors de prison. Parmi les peines à exécuter depuis 2020, 90 % avaient été mises en route cinq ans plus tard.",
+      "En 2025, 58 % des peines de prison ferme du tribunal correctionnel étaient mises en route dès le jugement et 78 % à un an, en comptant celles faites hors de prison. Parmi les peines devenues exécutables en 2020, 90 % avaient été mises en route cinq ans plus tard.",
       "Sans départ immédiat ni aménagement, l'incarcération a lieu en principe dans les 15 jours après le jugement définitif.",
       "Parmi les peines mises en route en 2025, 41 % ont été aménagées ou remplacées avant toute prison. Le plus souvent par un bracelet électronique.",
       "Au 1er octobre 2026, 17 400 condamnés à de la prison ferme exécutaient leur peine hors de prison.",
@@ -4915,7 +4926,7 @@
     "points": [
       "Depuis 2006, le temps moyen passé sous écrou avant la sortie est passé de 7,8 à 10,8 mois, selon la Cour des comptes. Un rapport du Sénat donne 11,3 mois : les deux chiffres sont proches, mais viennent de calculs différents.",
       "La détention avant jugement augmente : 22 548 prévenus au 1er novembre 2025, 24 853 un an plus tard.",
-      "La justice donne plus souvent une suite aux affaires : 68 % en 2000, 86,4 % en 2024, parmi celles qu'on peut poursuivre.",
+      "La justice donne plus souvent une suite aux affaires : 68 % en 2000, 86,4 % en 2024, parmi celles qu'on peut poursuivre. Cette part est stable ou en légère baisse depuis 2014.",
       "Et la délinquance ? L'enquête auprès des ménages sur les faits subis montre une relative stabilité de 2005 à 2018. Elle ne permet pas de comparer la suite."
     ],
     "source_ids": [
@@ -4938,7 +4949,7 @@
       "À la même date, 9 297 personnes dormaient sur un matelas posé au sol.",
       "Les autres détenus en trop partagent une cellule avec d'autres, dans des lits ajoutés au-delà des places prévues. Nous n'avons pas trouvé combien.",
       "Les activités en détention sont passées de 4 h 39 par jour et par détenu en 2019 à 2 h 12 en 2024.",
-      "Les violences entre détenus donnant lieu à une procédure disciplinaire sont passées de 157 pour 1 000 en 2021 à 196 en 2025.",
+      "Les violences entre détenus donnant lieu à une procédure disciplinaire sont passées de 157 pour 1 000 en 2021 à 196 en 2025. Elles sont stables depuis 2023.",
       "En mars 2026, il manquait 3 297 postes à temps plein parmi les surveillants."
     ],
     "source_ids": [
@@ -4961,7 +4972,7 @@
       "Jusqu'ici, la victime est surtout prévenue quand une sortie anticipée s'accompagne d'une interdiction de l'approcher.",
       "Pour les crimes et délits sexuels, cette interdiction est la règle, et la victime qui le demande est aussi prévenue à la fin de la peine.",
       "Le 17 décembre 2026, le Parlement a définitivement voté un texte : pour les violences sexuelles ou conjugales, la justice devra prévenir la victime dans les meilleurs délais.",
-      "Nous n'avons pas vérifié qu'il soit déjà publié ni appliqué. Il ne couvre pas toutes les infractions."
+      "La loi a été promulguée le 23 décembre 2026. Nous n'avons pas trouvé à partir de quand elle s'applique. Elle ne couvre pas toutes les infractions."
     ],
     "source_ids": [
       "pri_senat_victimes",
@@ -5005,7 +5016,7 @@
       "Il faut en moyenne environ sept ans pour construire une prison, sans gros imprévu. Trouver le terrain et obtenir les autorisations prend déjà 3 à 4 ans.",
       "Un plan d'urgence, annoncé en 2025, mise sur des bâtiments préfabriqués, pour des détenus qui demandent moins de sécurité : 3 000 places pour 789 millions d'euros, soit environ 263 000 euros la place.",
       "Dans le détail : environ 213 000 euros par place de semi-liberté et 288 000 par place pour courtes peines. Ce sont des estimations, pas des coûts constatés.",
-      "Le ministre annonce 190 000 euros. Mais en 2024, l'agence publique qui construit les prisons jugeait le préfabriqué « probablement plus cher » à qualité au moins égale."
+      "Le ministre annonce 190 000 euros. Mais en 2024, l'agence publique qui construit les prisons jugeait le préfabriqué « probablement plus cher » à qualité au moins égale, mais plus rapide. Le ministre oppose 12 à 14 mois aux sept ans d'une prison classique, mais trouver le terrain et obtenir les autorisations comptent pour beaucoup dans ces sept ans."
     ],
     "source_ids": [
       "jus_cdc_execution_sanctions_2026",
@@ -5025,8 +5036,8 @@
     "points": [
       "Le principe : quand un seuil est dépassé, on oriente les nouveaux détenus ailleurs, puis on fait sortir plus tôt, sous surveillance, des personnes en fin de peine.",
       "Un avant-projet du ministère de la Justice prévoit, dans cet ordre, un autre établissement, puis le bracelet ou la semi-liberté, puis jusqu'à deux mois de réduction de peine.",
-      "En 2020, pendant le Covid, des sorties anticipées ont réduit de 17 % le nombre de détenus. Les prisons sont passées sous 100 %.",
-      "Une proposition de loi voisine a été déposée en avril 2026. Nous n'avons pas trouvé de vote."
+      "En 2020, pendant le Covid, moins d'entrées et des sorties anticipées ont réduit de 17 % le nombre de détenus. Les prisons sont passées sous 100 %.",
+      "Rien n'est voté. Une proposition de loi sur ce thème a été déposée en avril 2026. Une autre, qui reprend une partie du projet du gouvernement, doit être examinée en février 2027, selon le ministre."
     ],
     "camps": [
       {
@@ -5039,7 +5050,8 @@
       }
     ],
     "source_ids": [
-      "jus_cdc_execution_sanctions_2026"
+      "jus_cdc_execution_sanctions_2026",
+      "jus_senat_avis_162_prisons_2026"
     ],
     "suite": [
       "pri_decision",
@@ -5056,7 +5068,7 @@
       "En novembre 2026, 6 111 places étaient ajoutées, soit environ 40 % de l'objectif. Mais le total des places n'a augmenté que d'environ 3 300 entre novembre 2018 et novembre 2026. Nous n'avons pas trouvé d'explication publiée à cet écart. Il y avait alors 28 077 détenus de plus que de places.",
       "En juin 2025, 1,84 milliard d'euros était dépensé : 1,26 pour 22 chantiers livrés et 0,58 pour des chantiers en cours.",
       "Coût total : la Cour des comptes voit la prévision passer de 3,9 à 5,7 milliards d'euros. Un rapport du Sénat l'estime à 3,6 milliards. Nous n'avons pas trouvé d'explication publiée à cet écart.",
-      "La Cour cite l'opposition d'habitants et d'élus, la difficulté de trouver des terrains, les recours en justice, l'inflation et un pilotage insuffisant. Des livraisons sont prévues jusqu'en 2030."
+      "La Cour cite l'opposition d'habitants et d'élus, la difficulté de trouver des terrains, les recours en justice, l'inflation et un pilotage insuffisant. Des livraisons sont prévues jusqu'en 2030. Selon un rapport du Sénat, 9 784 places auront alors été construites, sans retirer celles qu'on ferme. À ce jour, 8 084 ont été construites, pour 6 111 vraiment ajoutées."
     ],
     "source_ids": [
       "jus_cdc_execution_sanctions_2026",
@@ -5077,7 +5089,7 @@
     "points": [
       "Appliqué : une peine de prison ferme jusqu'à six mois doit en principe être aménagée, par exemple avec un bracelet. Jusqu'à un an, elle l'est si la situation du condamné le permet.",
       "Pas adopté : un texte pour revenir sur ces règles, voté par l'Assemblée puis le Sénat en 2025, a été rejeté en commission à l'Assemblée le 1er avril 2026.",
-      "Annoncé : un projet du gouvernement sur les peines et la surpopulation. En octobre 2026, il n'avait pas été présenté en Conseil des ministres.",
+      "Annoncé : un projet du gouvernement sur les peines et la surpopulation. En octobre 2026, il n'avait pas été présenté en Conseil des ministres. Un député en a repris une partie dans une proposition de loi, annoncée pour février 2027.",
       "En cours : le plan d'urgence, avec de premiers travaux prévus à l'été 2026 pour des livraisons en 2027. Nous n'avons pas vérifié leur avancement."
     ],
     "source_ids": [
@@ -5098,9 +5110,9 @@
     "question": "La France enferme-t-elle plus que ses voisins ?",
     "en_bref": "Plus que plusieurs d'entre eux, et ses prisons sont parmi les plus pleines d'Europe.",
     "points": [
-      "En 2024, pour 100 000 habitants, il y avait 117 détenus en France, 106 en Suède, 70 en Allemagne, 67 aux Pays-Bas, 61 en Norvège et 57 en Finlande.",
+      "En 2024, pour 100 000 habitants, il y avait 117 détenus en France, 106 en Suède, 70 en Allemagne, 67 aux Pays-Bas, 61 en Norvège et 57 en Finlande. L'Espagne en avait plus que la France : 122.",
       "Sur les 27 pays de l'Union européenne, la France était 12e début 2025. La Hongrie et la Pologne enferment le plus, les Pays-Bas et la Finlande le moins.",
-      "En 2025, la France et la Turquie avaient les prisons les plus remplies du Conseil de l'Europe, au-delà de 130 %. L'Allemagne était à 80 % et l'Espagne à 77 %.",
+      "En 2025, la Slovénie, la France et la Turquie avaient les prisons les plus remplies du Conseil de l'Europe, au-delà de 130 %. L'Allemagne était à 80 % et l'Espagne à 77 %.",
       "La durée moyenne d'incarcération était de 11,3 mois en France, contre 4,6 en Allemagne, selon un rapport du Sénat de 2025.",
       "Les pays ne comptent pas tous de la même façon : la comparaison donne un ordre de grandeur."
     ],
@@ -5124,7 +5136,7 @@
       "De 2009 à 2016, le nombre de détenus est passé d'environ 14 400 à 10 600.",
       "La capacité officielle a suivi : 17 700 places en 2009, 12 100 en 2017.",
       "Depuis l'automne 2023, il manque des cellules, faute aussi de personnel. Des condamnés à de courtes peines ont dû attendre pour entrer en prison.",
-      "Les très courtes peines y sont fréquentes. En 2025, un rapport du Sénat rapportait que les autorités en revenaient, la récidive n'étant pas meilleure.",
+      "Les très courtes peines y sont fréquentes. En 2025, un rapport du Sénat y voyait des résultats contre la surpopulation et la petite délinquance. Mais les autorités néerlandaises voulaient en utiliser moins, car on ne récidive pas moins qu'après une peine sans prison, et elles souhaitent plus de fermeté.",
       "Nous n'avons pas trouvé d'évaluation officielle expliquant la baisse des années 2010."
     ],
     "source_ids": [
@@ -5180,12 +5192,12 @@
   {
     "id": "pri_comparaison",
     "angle": "idees_recues",
-    "question": "« Ceux qui évitent la prison récidivent moins » : est-ce prouvé ?",
+    "question": "« Ceux qui sortent avec un aménagement récidivent moins » : est-ce prouvé ?",
     "en_bref": "En partie, mais la comparaison brute exagère l'écart.",
     "points": [
       "Parmi les sortants de prison de 2020, 34,2 % ont été recondamnés pour des faits commis dans l'année : 36,9 % après une sortie sans accompagnement, 29,9 % après une sortie aménagée.",
       "Le piège : le juge accorde plus souvent un aménagement à des personnes qui risquaient déjà moins de recommencer, par exemple avec un emploi.",
-      "À profils comparables, une étude française voit l'écart passer de 23,6 à 9,5 points pour la libération conditionnelle, et de 18,2 à 12,3 pour le bracelet.",
+      "Une étude française a comparé des profils semblables, sur plus longtemps. L'écart passe alors de 23,6 à 9,5 points pour la libération conditionnelle (sept ans après), et de 18,2 à 12,3 pour le bracelet (quatre ans après).",
       "L'écart reste donc, mais aucune méthode ne gomme toutes les différences. Ces travaux portent aussi sur des années anciennes."
     ],
     "source_ids": [
@@ -5313,6 +5325,7 @@
     "en_bref": "Bien pour certaines tâches, mal pour d’autres.",
     "points": [
       "Le comité d’évaluation juge les résultats plutôt bons pour repérer une intrusion, un sens interdit ou une foule dense.",
+      "Pour les départs de feu et les personnes tombées au sol, il juge les performances « très nettement insatisfaisantes » : le logiciel confondait par exemple un feu avec un gyrophare ou une enseigne.",
       "Pour les objets abandonnés en gare du Nord, 168 alertes sur 270 étaient fausses, souvent à cause du mobilier, de flaques ou de reflets.",
       "Parmi les 102 alertes justes, 81 signalaient du matériel de nettoyage. Seules 21 ont été jugées utiles.",
       "La place et la hauteur de la caméra changent beaucoup le résultat."
@@ -5333,8 +5346,8 @@
     "points": [
       "Le comité juge extrêmement faible le nombre d’interventions qui n’auraient pas eu lieu sans le logiciel.",
       "Pendant les Jeux, il en compte une pour la préfecture de police. Pour la SNCF, quatre pendant les Jeux olympiques et paralympiques.",
-      "À la RATP, 62 alertes ont été remontées au poste de sûreté pour vérification. Quelques-unes ont mené à une intervention.",
-      "Le comité ajoute que certaines alertes ont permis de repérer des faits qui auraient échappé, et de lever des doutes."
+      "À la RATP, 62 alertes ont été remontées au poste de sûreté pour vérification. Selon le comité, quelques-unes ont mené à une intervention. La RATP parle, elle, de 62 interventions.",
+      "Le comité ajoute que certaines alertes ont permis de repérer des faits qui auraient échappé, et de lever des doutes. Selon lui, ce petit nombre ne suffit pas à juger : les agents étaient exceptionnellement nombreux pendant les Jeux."
     ],
     "source_ids": [
       "jus_comite_eval_vsa_2025"
@@ -5390,7 +5403,7 @@
     "points": [
       "Le public doit être informé. À la RATP, des affiches à l’entrée des stations concernées expliquaient le but et les droits sur ses données.",
       "Le comité juge que cette information aurait pu être plus claire et plus lisible.",
-      "Selon son enquête, le public s’y montre globalement favorable, avec des inquiétudes sur une extension."
+      "Selon son enquête, le public s’y montre globalement favorable, mais 62 % des personnes interrogées pensent que cela va banaliser la surveillance."
     ],
     "source_ids": [
       "jus_comite_eval_vsa_2025"
@@ -5426,7 +5439,7 @@
     "points": [
       "La loi du 18 août 2026 prolonge l’expérimentation jusqu’au 31 décembre 2030.",
       "Elle l’étend à des bâtiments et lieux ouverts au public particulièrement exposés au terrorisme ou à de graves atteintes aux personnes.",
-      "Le Conseil constitutionnel a validé, avec une réserve : dans les lieux exposés en permanence à un risque, chaque autorisation est limitée à 3 mois, renouvelables. Ailleurs, la loi prévoit un mois, renouvelable.",
+      "Le Conseil constitutionnel a validé, avec une réserve : dans les bâtiments et lieux à risque, chaque autorisation du préfet dure 3 mois au plus, renouvelables. Pour les grands événements, la loi prévoit un mois, renouvelable.",
       "Elle reste interdite pour la seule protection de biens."
     ],
     "source_ids": [
@@ -5482,7 +5495,7 @@
     "en_bref": "Oui, par exemple à Mannheim, en Allemagne, qui le teste depuis 2018.",
     "points": [
       "Depuis 2018, un institut de recherche entraîne sur les caméras de la ville un logiciel pour repérer des coups.",
-      "Selon une association critique, il a pu confondre une accolade avec un étranglement.",
+      "Selon un article de 2023 d'une association critique, il a pu confondre une accolade avec un étranglement.",
       "Elle jugeait incertain qu’il puisse vraiment empêcher des violences. Nous n’avons pas trouvé de bilan officiel chiffré."
     ],
     "source_ids": [

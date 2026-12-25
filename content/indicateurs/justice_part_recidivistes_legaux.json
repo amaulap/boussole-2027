@@ -1,16 +1,20 @@
 {
   "id": "justice_part_recidivistes_legaux",
-  "titre": "Part des récidivistes au sens légal parmi les personnes condamnées",
+  "titre": "Part des récidivistes au sens légal parmi les personnes condamnées pour un délit",
   "unite": "%",
   "serie": [
     {
-      "periode": "2006",
-      "valeur": 7.5
+      "periode": "1989",
+      "valeur": 2.0
+    },
+    {
+      "periode": "2024",
+      "valeur": 20.4
     }
   ],
   "source_ids": [
-    "jus_ipp_note105_peines_planchers"
+    "jus_rsj2025_recidive"
   ],
   "nature": "fait",
-  "note_methodo": "IPP, note n° 105 (mars 2024) : en 2006, 39 % des personnes condamnées l'avaient déjà été, mais 7,5 % étaient en récidive légale."
+  "note_methodo": "Ministère de la Justice, Références statistiques Justice, édition 2025, fiche 11.7. Champ : condamnés pour délit (pour les crimes : 0,7 % en 1989, 9,8 % en 2024). La source décrit une hausse tendancielle ; seules les deux valeurs écrites dans son texte sont reprises. Ne se compare pas directement aux 7,5 % de 2006 cités par l'IPP, dont le champ est différent."
 }

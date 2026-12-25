@@ -15,12 +15,12 @@
   },
   "arguments_pour": [
     {
-      "texte": "Selon l'IPP, les personnes condamnées à une peine plancher après 2007 ont commis, dans les quatre ans suivant leur sortie, 11 % de délits visés par la loi en moins (estimation par régression) ; cet apprentissage s'observe aussi chez leurs co-condamnés.",
+      "texte": "Selon l'Institut des politiques publiques (IPP), les récidivistes condamnés plus sévèrement après 2007 ont commis, dans les quatre ans suivant leur sortie, 11 % de moins de délits visés par la loi. Leurs complices condamnés avec eux ont aussi moins recommencé ces délits.",
       "nature": "fait",
       "source_ids": [
         "jus_ipp_note105_peines_planchers"
       ],
-      "conclusion": "Ces peines ont un effet sur la récidive."
+      "conclusion": "Ces peines ont un effet sur la récidive qu'elles visent."
     },
     {
       "texte": "Une peine minimale rend la sanction prévisible et égale d'un tribunal à l'autre : l'auteur sait à l'avance ce qu'il encourt, la société affirme que certains actes appellent toujours une réponse ferme, et le juge garde la possibilité de s'en écarter en motivant sa décision.",
@@ -30,7 +30,7 @@
   ],
   "arguments_contre": [
     {
-      "texte": "L'IPP n'observe aucune baisse de la récidive à court terme après la loi de 2007, et la baisse mesurée ensuite se limite aux délits visés par la loi, les autres délits des mêmes personnes restant inchangés : pas de baisse globale de leur délinquance.",
+      "texte": "L'IPP n'observe aucune baisse de la récidive à court terme après la loi de 2007. Ensuite, la baisse se limite aux délits visés par la loi : pour les autres délits des mêmes personnes, il ne mesure pas d'effet. Il conclut qu'il n'y a pas de baisse globale de leur délinquance.",
       "nature": "fait",
       "source_ids": [
         "jus_ipp_note105_peines_planchers"
@@ -48,7 +48,7 @@
     }
   ],
   "consensus_experts": "partiel",
-  "consensus_note": "Les évaluations quantitatives disponibles (IPP, note n° 105, mars 2024 ; évaluation du ministère de la Justice de 2012 citée par l'IPP) concordent sur une forte hausse des peines et de l'incarcération après 2007 et sur un effet dissuasif global faible. L'interprétation de l'effet ciblé (baisse de 11 % des délits visés chez les condamnés) reste débattue : le rapport n° 3476 de l'Assemblée (novembre 2026) montre que partisans et opposants des peines minimales citent la même étude.",
+  "consensus_note": "L'étude de l'IPP (note n° 105, mars 2024) et l'évaluation du ministère de la Justice de 2012, qu'elle cite, concordent sur une forte hausse de la prison après 2007. Sur la dissuasion, l'IPP est la seule source : il juge l'effet faible. L'interprétation de l'effet ciblé (11 % de délits visés en moins chez les condamnés) reste débattue : le rapport n° 3476 de l'Assemblée (novembre 2026) montre que partisans et opposants des peines minimales citent la même étude.",
   "consensus_source_ids": [
     "jus_ipp_note105_peines_planchers",
     "jus_an_rapport3476_peine_minimale"
@@ -448,15 +448,16 @@
     }
   ],
   "date_maj": "2026-12-25",
+  "revision": 2,
   "parcours": {
-    "enjeu": "Une peine plancher est un minimum fixé par la loi, que le juge ne peut écarter qu'en se justifiant. La France en a eu pour les récidivistes, puis les a supprimées. Faut-il les rétablir ?",
+    "enjeu": "Une peine plancher est un minimum fixé par la loi, que le juge ne peut écarter qu'en se justifiant. La France en a eu de 2007 à 2014, surtout pour les récidivistes, puis les a supprimées. Faut-il les rétablir ?",
     "paris": [
       {
         "type": "curseur",
         "id": "peine",
         "indicateur_id": "justice_peine_moyenne_recidivistes_2007",
         "periode": "août 2007",
-        "enonce": "Avant les peines planchers, en juillet 2007, un récidiviste recevait en moyenne environ 230 jours de prison, sursis compris. Et un mois plus tard, avec la loi ?",
+        "enonce": "Avant les peines planchers, en juillet 2007, un majeur condamné pour un délit en récidive (hors délits routiers) recevait en moyenne environ 230 jours de prison, sursis compris. Et un mois plus tard, avec la loi ?",
         "min": 0,
         "max": 1200,
         "pas": 10,
@@ -470,12 +471,12 @@
         "type": "curseur",
         "id": "recidivistes",
         "indicateur_id": "justice_part_recidivistes_legaux",
-        "periode": "2006",
-        "enonce": "En 2006, sur 100 personnes condamnées, combien étaient récidivistes au sens de la loi ?",
+        "periode": "2024",
+        "enonce": "En 2024, sur 100 personnes condamnées pour un délit, combien étaient récidivistes au sens de la loi ?",
         "min": 0,
         "max": 100,
         "pas": 0.5,
-        "lecon": "Peu. Beaucoup plus avaient déjà été condamnées, mais pour un autre type de faits, ou il y a plus longtemps que le délai prévu par la loi.",
+        "lecon": "Environ une sur cinq. Il y en avait 2 sur 100 en 1989. Beaucoup d'autres avaient déjà été condamnées, mais pour un autre type de faits, ou il y a plus longtemps que le délai prévu par la loi.",
         "cartes": [
           "pla_quoi"
         ]
@@ -527,7 +528,7 @@
         "pour": 0,
         "accroche_pour": "Ceux qui en ont subi une ont moins refait le même type de délit.",
         "contre": 0,
-        "accroche_contre": "Leur délinquance dans son ensemble n'a pas baissé.",
+        "accroche_contre": "L'étude ne trouve pas de baisse d'ensemble de leur délinquance.",
         "cartes": [
           "pla_effet",
           "pri_comparaison"

@@ -32,23 +32,23 @@
       "conclusion": "Tout report allonge d'autant cette présence."
     },
     {
-      "texte": "La part des voitures 100 % électriques dans les ventes neuves en France est passée de 1,9 % en 2019 à 19,4 % en 2025, et dépassait 29 % en mai 2026.",
+      "texte": "La part des voitures 100 % électriques dans les ventes neuves en France est passée de 1,9 % en 2019 à 19,4 % en 2025, puis à environ 34 % de janvier à novembre 2026.",
       "nature": "fait",
       "source_ids": [
         "ene_eurostat_voitures_neuves",
-        "ene_ministere_secten_2026"
+        "v35_acea_nov2026"
       ],
       "conclusion": "Le marché suit déjà. Un objectif stable donne aux constructeurs la visibilité nécessaire pour investir."
     }
   ],
   "arguments_contre": [
     {
-      "texte": "En 2025, les voitures 100 % électriques ne représentaient que 17,3 % des voitures neuves dans l'UE, 8,7 % en Espagne et 6,1 % en Italie.",
+      "texte": "De janvier à novembre 2026, les voitures 100 % électriques représentaient 24 % des voitures neuves dans l'UE, mais 12 % en Espagne et 8 % en Italie.",
       "nature": "fait",
       "source_ids": [
-        "ene_eurostat_voitures_neuves"
+        "v35_acea_nov2026"
       ],
-      "conclusion": "Le rythme reste très inégal en Europe. À huit ans de l'échéance, imposer 100 % reviendrait, à l'échelle de l'UE, à remplacer plus des quatre cinquièmes des ventes actuelles."
+      "conclusion": "Le rythme reste très inégal en Europe. À huit ans de l'échéance, imposer 100 % reviendrait, à l'échelle de l'UE, à remplacer environ les trois quarts des ventes actuelles."
     },
     {
       "texte": "Selon le Haut Conseil pour le climat, sur 100 € d'investissement supplémentaire que demande la transition (voiture électrique, pompe à chaleur, isolation), 12 € seulement sont à la fois rentables et possibles à financer pour les 10 % de ménages les plus modestes. C'est 23 € pour les 10 % suivants et 36 € pour les 10 % d'après.",
@@ -59,7 +59,7 @@
       "conclusion": "Le passage à l'électrique coûte cher aux ménages modestes."
     },
     {
-      "texte": "Fixer l'objectif (réduire les émissions) plutôt que la technologie laisserait aux consommateurs et aux industriels le choix des moyens : la Commission européenne a proposé que les 10 % d'émissions restantes en 2035 soient compensées par de l'acier bas carbone, des carburants de synthèse ou des biocarburants, ce qui laisserait une place aux hybrides rechargeables.",
+      "texte": "Fixer l'objectif (réduire les émissions) plutôt que la technologie laisserait aux consommateurs et aux industriels le choix des moyens : la Commission européenne a proposé que les 10 % d'émissions restantes en 2035 soient compensées par de l'acier bas carbone, des carburants de synthèse ou des biocarburants. Cela laisserait une place aux hybrides rechargeables.",
       "nature": "valeur",
       "source_ids": [
         "ene_pe_position_co2_voitures_2026",
@@ -495,6 +495,7 @@
     }
   ],
   "date_maj": "2026-12-25",
+  "revision": 2,
   "parcours": {
     "enjeu": "L'Europe a décidé qu'à partir de 2035, les voitures neuves ne devraient plus rejeter de CO₂ : de fait, plus d'essence ni de diesel neufs. Des assouplissements sont en discussion. Faut-il garder cet objectif, quitte à demander un gros effort aux ménages et aux usines ?",
     "paris": [
@@ -537,7 +538,7 @@
         ]
       },
       {
-        "texte": "Fin décembre 2026, l'objectif de 100 % (zéro CO₂ à l'échappement) est toujours en vigueur. Le Parlement européen a voté pour 95 %. Les États ne sont pas d'accord entre eux.",
+        "texte": "Fin décembre 2026, la règle est toujours une baisse de 100 % du CO₂ des voitures neuves par rapport à 2021. Le Parlement européen a voté pour s’arrêter à 95 %. Les États n’ont pas encore d’accord entre eux.",
         "source_ids": [
           "v35_regl_2023_851",
           "ene_pe_position_co2_voitures_2026",
@@ -549,9 +550,10 @@
         ]
       },
       {
-        "texte": "En 2025, 19,4 % des voitures neuves vendues en France étaient 100 % électriques.",
+        "texte": "En 2025, 19,4 % des voitures neuves vendues en France étaient 100 % électriques. De janvier à novembre 2026, c’est environ une sur trois.",
         "source_ids": [
-          "ene_eurostat_voitures_neuves"
+          "ene_eurostat_voitures_neuves",
+          "v35_acea_nov2026"
         ],
         "cartes": [
           "v35_ailleurs"

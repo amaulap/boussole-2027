@@ -20,7 +20,7 @@
       "valeur": 4.6
     },
     {
-      "periode": "Centre de Paris",
+      "periode": "Paris et sa banlieue dense",
       "valeur": 3.2
     }
   ],
@@ -28,5 +28,5 @@
     "tc_insee_ia117"
   ],
   "nature": "fait",
-  "note_methodo": "Insee Analyses n° 117 (mars 2026), figure 1a, enquête Budget de famille 2017, à âge, taille du ménage et niveau de vie comparables. « Centre de Paris » désigne le grand centre urbain de Paris."
+  "note_methodo": "Insee Analyses n° 117 (mars 2026), figure 1a, enquête Budget de famille 2017, à âge, taille du ménage et niveau de vie comparables. « Paris et sa banlieue dense » : les communes denses du pôle principal de l'aire d'attraction de Paris."
 }

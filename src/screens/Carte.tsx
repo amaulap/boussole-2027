@@ -1,5 +1,5 @@
 import { insecables } from '../util/lexique'
-import { content } from '../content/load'
+import { content, questionParId, questionsDuTheme } from '../content/load'
 import { href } from '../router'
 import { ficheChangee, useEtat } from '../state/store'
 import { decrireBadge, useAttribuerBadges } from '../state/badges'
@@ -24,16 +24,19 @@ export default function Carte() {
 
       <ul className="quetes">
         {themes.map((t) => {
-          const qs = content.questions.filter((q) => q.theme_id === t.id)
+          const qs = questionsDuTheme(t.id)
+          const chapitres = t.chapitres ?? [{ titre: '', questions: qs.map((q) => ({ id: q.id, court: '', icone: '' })) }]
           const vues = qs.filter((q) => q.id in etat.reponses)
           const nsp = vues.filter((q) => etat.reponses[q.id].position === null).length
           const idTitre = `quete-${t.id}`
           return (
-            <li key={t.id} className="quete">
-              <h2 id={idTitre}>
-                <span aria-hidden="true">{t.icone}</span> {t.titre}
-              </h2>
-              <p>{t.description}</p>
+            <li key={t.id} className="quete" data-theme={t.id}>
+              <div className="quete-tete">
+                <h2 id={idTitre}>
+                  <span aria-hidden="true">{t.icone}</span> {t.titre}
+                </h2>
+                <p>{t.description}</p>
+              </div>
               {qs.length === 0 ? (
                 <p className="discret">Aucune question pour l’instant.</p>
               ) : (
@@ -48,21 +51,32 @@ export default function Carte() {
                     value={vues.length}
                     aria-labelledby={`${idTitre}-progression`}
                   />
-                  <ul className="questions">
-                    {qs.map((q) => {
-                      const r = etat.reponses[q.id]
-                      const statut = !r ? 'à faire' : r.position === null ? 'je ne sais pas' : 'répondue'
-                      return (
-                        <li key={q.id}>
-                          <span className="etat-question">{statut}</span>
-                          <div>
-                            <a href={href({ nom: 'question', id: q.id })}>{insecables(q.intitule)}</a>
-                            {ficheChangee(etat, q) && <span className="fiche-changee">Mise à jour depuis ta réponse</span>}
-                          </div>
-                        </li>
-                      )
-                    })}
-                  </ul>
+                  {chapitres.map((ch) => (
+                    <section key={ch.titre} className="chapitre">
+                      {ch.titre && <h3>{ch.titre}</h3>}
+                      <ul className="questions">
+                        {ch.questions.map((v) => {
+                          const q = questionParId.get(v.id)
+                          if (!q) return null
+                          const r = etat.reponses[q.id]
+                          const statut = !r ? 'à faire' : r.position === null ? 'je ne sais pas' : 'répondue'
+                          return (
+                            <li key={q.id} className={r ? 'vue' : undefined}>
+                              {v.icone && <span className="question-icone" aria-hidden="true">{v.icone}</span>}
+                              <div>
+                                <a href={href({ nom: 'question', id: q.id })}>
+                                  {v.court && <strong>{v.court}<span className="sr-only"> : </span></strong>}
+                                  <span>{insecables(q.intitule)}</span>
+                                </a>
+                                <span className="etat-question">{r && <span aria-hidden="true">✓ </span>}{statut}</span>
+                                {ficheChangee(etat, q) && <span className="fiche-changee">Mise à jour depuis ta réponse</span>}
+                              </div>
+                            </li>
+                          )
+                        })}
+                      </ul>
+                    </section>
+                  ))}
                 </>
               )}
             </li>

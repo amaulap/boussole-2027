@@ -38,7 +38,7 @@
         "fin_ccomptes_spfp_2026",
         "dep_pisa"
       ],
-      "conclusion": "On peut cibler des baisses sans dégrader le service : c'est ce que retenait la Cour, avec des résultats arrêtés à 2018."
+      "conclusion": "Des baisses ciblées sont possibles sans dégrader le service, du moins jusqu'en 2018 selon la Cour."
     }
   ],
   "arguments_contre": [
@@ -478,6 +478,7 @@
     }
   ],
   "date_maj": "2026-12-25",
+  "revision": 2,
   "parcours": {
     "enjeu": "La France dépense beaucoup d’argent public, pour les retraites, la santé, l’école, la défense et bien d’autres choses. Elle dépense aussi plus qu’elle n’encaisse. Faut-il réduire cette dépense par rapport à la richesse du pays, et si oui, sur quoi ?",
     "paris": [
@@ -535,7 +536,7 @@
         ]
       },
       {
-        "texte": "Les impôts et cotisations pèsent 43,6 % du PIB, le niveau le plus élevé de la zone euro.",
+        "texte": "Les impôts et cotisations pesaient 43,6 % du PIB en 2025, le niveau le plus élevé de la zone euro.",
         "source_ids": [
           "fin_ccomptes_spfp_2026"
         ],
@@ -545,7 +546,7 @@
         ]
       },
       {
-        "texte": "Selon la Cour des comptes, repasser sous 3 % de déficit en 2029 demanderait de baisser chaque année de 0,5 %, hors inflation, la dépense hors intérêts, en plus de 37 milliards d'euros de hausses d'impôts.",
+        "texte": "Selon la Cour des comptes, repasser sous 3 % de déficit en 2029 demanderait de baisser chaque année de 0,5 %, hors inflation, la dépense hors intérêts, après les 37 milliards d'euros de hausses d'impôts déjà décidées pour 2025 et 2026.",
         "source_ids": [
           "fin_ccomptes_spfp_2026"
         ],
@@ -566,7 +567,7 @@
     ],
     "voies": {
       "titre": "À toi de choisir : quel voisin dépense comme tu voudrais ?",
-      "intro": "Aucune étude ne dit quel niveau est le bon. Mais on peut regarder ce que d’autres pays européens financent avec de l’argent public, et ce qu’ils laissent à côté.",
+      "intro": "Aucune étude ne dit quel niveau est le bon. Mais on peut regarder ce que d’autres pays européens financent avec de l’argent public, et ce qu’ils laissent à côté. Sauf indication, les chiffres de ce tableau sont de 2024 ; ceux du haut de la page sont de 2025.",
       "criteres": [
         {
           "libelle": "Dépense publique totale",
@@ -630,7 +631,7 @@
         {
           "id": "nl",
           "titre": "Comme les Pays-Bas",
-          "cadre": "Le moins dépensier de ces pays. Une couverture privée obligatoire s’ajoute aux dépenses sociales publiques.",
+          "cadre": "Le moins dépensier de ces pays. L'assurance santé y est obligatoire et gérée par des assureurs privés.",
           "valeurs": [
             44.4,
             6.1,
@@ -639,7 +640,7 @@
             12.2,
             20.8
           ],
-          "revers": "une partie de ce qui n’est pas public reste obligatoire à payer, sous forme de cotisations privées.",
+          "revers": "les retraites publiques pèsent bien moins : 6,1 % du PIB contre 14,8 % en France.",
           "interet": "une dépense publique beaucoup plus basse, avec un enseignement au même niveau qu’en France.",
           "cartes": [
             "dep_prive"

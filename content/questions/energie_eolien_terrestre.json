@@ -2,7 +2,7 @@
   "id": "energie_eolien_terrestre",
   "theme_id": "energie",
   "intitule": "Faut-il poursuivre le développement de l'éolien terrestre ?",
-  "contexte": "Fin septembre 2026, la France comptait 24,6 GW d'éoliennes terrestres raccordées, et l'éolien (terrestre et en mer) a couvert 10,9 % de la consommation d'électricité en 2025. La programmation de l'énergie publiée en février 2026 privilégie le renouvellement des parcs existants et plafonne jusqu'à fin 2028 le rythme de soutien public à l'éolien terrestre ; le gouvernement indique viser 40 GW en 2035. Dans le même temps, la consommation d'électricité stagne et RTE décrit un système en surcapacité à court terme.",
+  "contexte": "Fin septembre 2026, la France comptait 24,6 GW d'éoliennes terrestres raccordées, et l'éolien (terrestre et en mer) a couvert 10,9 % de la consommation d'électricité en 2025. La programmation de l'énergie publiée en février 2026 privilégie le renouvellement des parcs existants et plafonne jusqu'à fin 2028 le rythme de soutien public à l'éolien terrestre ; le gouvernement indique viser 35 à 40 GW en 2035. Dans le même temps, la consommation d'électricité stagne et RTE décrit un système en surcapacité à court terme.",
   "indicateurs": [
     "energie_eolien_terrestre_puissance",
     "energie_eolien_part_consommation",
@@ -15,7 +15,7 @@
   },
   "arguments_pour": [
     {
-      "texte": "Selon la CRE, les capacités renouvelables (éolien et solaire) installées entre 2020 et 2025 ont fait baisser le prix de marché de 16,1 €/MWh en 2025, soit environ 8 Md€ d'économies sur la facture annuelle des consommateurs ; dans une crise simultanée du gaz et du nucléaire, la baisse simulée atteint 27 €/MWh.",
+      "texte": "Selon la CRE, les renouvelables installées entre 2020 et 2025 (surtout du solaire, et de l'éolien) ont fait baisser le prix de marché de 16,1 €/MWh en 2025, soit environ 8 Md€ d'économies sur la facture annuelle des consommateurs ; dans une crise simultanée du gaz et du nucléaire, la baisse simulée atteint 27 €/MWh.",
       "nature": "projection",
       "source_ids": [
         "ene_cre_economie_systeme_2026"
@@ -29,7 +29,7 @@
       ]
     },
     {
-      "texte": "Les renouvelables servent d'assurance en cas de panne du nucléaire, comme en 2022 où la France a importé 16,5 TWh net : dans un tel scénario, la CRE estime que les capacités ajoutées depuis 2020 éviteraient 1,7 Md€ d'importations d'électricité.",
+      "texte": "Les renouvelables servent d'assurance en cas de panne du nucléaire, comme en 2022 où la France a importé 16,5 TWh net : dans un tel scénario, la CRE estime que les capacités ajoutées depuis 2020, surtout solaires, éviteraient 1,7 Md€ d'importations d'électricité.",
       "nature": "projection",
       "source_ids": [
         "ene_cre_economie_systeme_2026"
@@ -38,7 +38,7 @@
   ],
   "arguments_contre": [
     {
-      "texte": "À consommation égale, la CRE estime que les renouvelables ajoutées entre 2020 et 2025 ont alourdi le coût complet du système électrique de 2,7 Md€ en 2025 (48,0 Md€ contre 45,3 Md€) : hors période de crise, le système actuel est « plus coûteux pour la collectivité ».",
+      "texte": "À consommation égale, la CRE estime que les renouvelables ajoutées entre 2020 et 2025 (surtout du solaire, et de l'éolien) ont alourdi le coût complet du système électrique de 2,7 Md€ en 2025 (48,0 Md€ contre 45,3 Md€) : hors période de crise, le système actuel est « plus coûteux pour la collectivité ».",
       "nature": "projection",
       "source_ids": [
         "ene_cre_economie_systeme_2026"
@@ -58,7 +58,7 @@
     }
   ],
   "consensus_experts": "partiel",
-  "consensus_note": "RTE et la CRE s'accordent sur le fait que les renouvelables, éolien terrestre compris, font baisser les prix de marché et protègent en cas de crise, et RTE juge qu'arrêter complètement leur développement empêcherait une décarbonation rapide. Les deux organismes relèvent aussi un surcoût pour le système hors crise et un risque de surcapacité si la consommation n'augmente pas : le rythme de développement fait débat, pas son principe.",
+  "consensus_note": "RTE et la CRE s'accordent sur le fait que les renouvelables, éolien terrestre compris, font baisser les prix de marché et protègent en cas de crise, et RTE juge qu'arrêter complètement leur développement empêcherait une décarbonation rapide. Les deux organismes relèvent aussi un surcoût pour le système hors crise et un risque de surcapacité si la consommation n'augmente pas : pour ces deux organismes, le débat porte sur le rythme de développement, pas sur son principe.",
   "consensus_source_ids": [
     "ene_rte_bp2025",
     "ene_cre_economie_systeme_2026"
@@ -563,6 +563,7 @@
     }
   ],
   "date_maj": "2026-12-25",
+  "revision": 2,
   "parcours": {
     "enjeu": "Des éoliennes tournent dans de nombreuses campagnes, et d'autres projets attendent. Elles produisent sans brûler de gaz ni de charbon, mais changent le paysage et dépendent du vent. Faut-il en installer encore, et à quel rythme ?",
     "paris": [
@@ -649,7 +650,7 @@
     ],
     "voies": {
       "titre": "À toi de choisir : combien d'éoliennes en 2050 ?",
-      "intro": "RTE, qui gère le réseau électrique, a dessiné cinq chemins pour 2050. Ils changent d'abord la place du nucléaire, et l'éolien suit. Un gigawatt mesure une puissance.",
+      "intro": "RTE, qui gère le réseau électrique, a dessiné cinq chemins pour 2050. Ils changent d'abord la place du nucléaire, et l'éolien suit. Un gigawatt mesure une puissance. Aucun de ces chemins n'arrête tout nouveau parc dès aujourd'hui : le plus bas stoppe presque les nouveaux parcs après 2040.",
       "criteres": [
         {
           "libelle": "Éolien sur terre",
@@ -776,7 +777,7 @@
       {
         "sujet": "Le prix",
         "pour": 0,
-        "accroche_pour": "Les renouvelables font baisser le prix de marché.",
+        "accroche_pour": "Solaire et éolien font baisser le prix de marché.",
         "contre": 0,
         "accroche_contre": "Hors crise, le système coûte plus cher avec elles.",
         "cartes": [
@@ -789,7 +790,7 @@
         "pour": 1,
         "accroche_pour": "Si la demande monte vite, l'éolien aide à contenir les coûts.",
         "contre": 1,
-        "accroche_contre": "Si elle stagne, on produit en trop et on vend à perte.",
+        "accroche_contre": "Si elle stagne, on produit en trop et on vend sous le coût de production à long terme.",
         "cartes": [
           "eol_couts_systeme",
           "eol_scenarios"

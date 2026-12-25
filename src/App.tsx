@@ -1,4 +1,4 @@
-import { useEffect, useRef } from 'react'
+import { useEffect, useLayoutEffect, useRef } from 'react'
 import { useRoute, href, type Route } from './router'
 import { contientFactice, questionParId } from './content/load'
 import BarriereErreur from './components/BarriereErreur'
@@ -11,6 +11,7 @@ import Limites from './screens/Limites'
 import Journal from './screens/Journal'
 import Parametres from './screens/Parametres'
 import Lexique from './screens/Lexique'
+import './couleurs.css' // en dernier : complète les feuilles des écrans
 
 const NOM_APP = 'Boussole 2027'
 
@@ -48,6 +49,12 @@ export default function App() {
   const main = useRef<HTMLElement>(null)
   const premierRendu = useRef(true)
   const titre = titreDeRoute(route)
+  const theme = route.nom === 'question' ? questionParId.get(route.id)?.theme_id : undefined
+
+  // La couleur du thème habille toute la page de la question.
+  useLayoutEffect(() => {
+    document.documentElement.dataset.theme = theme ?? ''
+  }, [theme])
 
   // Changement d'écran : titre de l'onglet, retour en haut de page et focus sur le contenu
   // (sinon, sur mobile, on arrive au milieu de l'écran suivant et un lecteur d'écran n'annonce rien).

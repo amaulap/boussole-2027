@@ -4,20 +4,146 @@
     "titre": "Finances publiques",
     "description": "Déficit, dette, niveau de la dépense publique et répartition des impôts : comment l'État finance ses missions.",
     "icone": "💶",
-    "ordre": 1
+    "ordre": 1,
+    "chapitres": [
+      {
+        "titre": "Les comptes de l'État",
+        "questions": [
+          {
+            "id": "finances_deficit_3pct",
+            "court": "Le déficit",
+            "icone": "🧮"
+          },
+          {
+            "id": "finances_depense_publique",
+            "court": "La dépense publique",
+            "icone": "🏛️"
+          },
+          {
+            "id": "finances_effectifs_fp",
+            "court": "Les agents publics",
+            "icone": "🧑‍💼"
+          }
+        ]
+      },
+      {
+        "titre": "Les impôts",
+        "questions": [
+          {
+            "id": "finances_impot_hauts_patrimoines",
+            "court": "Les très grands patrimoines",
+            "icone": "💎"
+          },
+          {
+            "id": "finances_impots_production",
+            "court": "Les impôts de production",
+            "icone": "🏭"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "energie",
     "titre": "Énergie & climat",
     "description": "Production d'électricité, prix de l'énergie, émissions de gaz à effet de serre et transports.",
     "icone": "⚡",
-    "ordre": 2
+    "ordre": 2,
+    "chapitres": [
+      {
+        "titre": "Produire l'électricité",
+        "questions": [
+          {
+            "id": "energie_nouveaux_reacteurs",
+            "court": "Les nouveaux réacteurs",
+            "icone": "⚛️"
+          },
+          {
+            "id": "energie_eolien_terrestre",
+            "court": "Les éoliennes",
+            "icone": "🌬️"
+          }
+        ]
+      },
+      {
+        "titre": "Payer l'énergie",
+        "questions": [
+          {
+            "id": "energie_marche_europeen",
+            "court": "Le prix de l'électricité",
+            "icone": "🔌"
+          },
+          {
+            "id": "energie_taxe_carbone",
+            "court": "La taxe carbone",
+            "icone": "⛽"
+          }
+        ]
+      },
+      {
+        "titre": "Se déplacer",
+        "questions": [
+          {
+            "id": "energie_thermique_2035",
+            "court": "Les voitures thermiques",
+            "icone": "🚗"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "justice",
     "titre": "Justice & sécurité",
     "description": "Prisons, peines, justice des mineurs, surveillance de l'espace public et politique en matière de drogues.",
     "icone": "⚖️",
-    "ordre": 3
+    "ordre": 3,
+    "chapitres": [
+      {
+        "titre": "Juger",
+        "questions": [
+          {
+            "id": "justice_mineurs",
+            "court": "La justice des mineurs",
+            "icone": "🧑"
+          },
+          {
+            "id": "justice_peines_planchers",
+            "court": "Les peines minimales",
+            "icone": "📏"
+          }
+        ]
+      },
+      {
+        "titre": "La prison",
+        "questions": [
+          {
+            "id": "justice_places_prison",
+            "court": "Les places de prison",
+            "icone": "🧱"
+          },
+          {
+            "id": "justice_alternatives_incarceration",
+            "court": "Les peines hors de prison",
+            "icone": "📍"
+          }
+        ]
+      },
+      {
+        "titre": "Au quotidien",
+        "questions": [
+          {
+            "id": "justice_cannabis",
+            "court": "Le cannabis",
+            "icone": "🌿"
+          },
+          {
+            "id": "justice_videosurveillance_algo",
+            "court": "Les caméras et les algorithmes",
+            "icone": "📹"
+          }
+        ]
+      }
+    ]
   }
 ]

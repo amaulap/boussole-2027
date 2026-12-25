@@ -322,5 +322,23 @@
     "date_consultation": "2026-12-25",
     "type": "rapport_institutionnel",
     "note": "Héroïne, extension de l'usage chez les jeunes ; la marijuana y est présentée comme « le premier degré de l'escalade »."
+  },
+  {
+    "id": "min_rsj_151",
+    "organisme": "Ministère de la Justice (SSER)",
+    "titre": "Références statistiques Justice 2026, fiche 15.1 : mineurs et parquets",
+    "url": "https://www.justice.gouv.fr/sites/default/files/2026-11/RSJ2026%2015_1.pdf",
+    "date_consultation": "2026-12-25",
+    "type": "statistique_officielle",
+    "note": "Mineurs impliqués dans les affaires : -7,0 % en 2025."
+  },
+  {
+    "id": "jus_rsj2025_recidive",
+    "organisme": "Ministère de la Justice (SSER)",
+    "titre": "Références statistiques Justice, édition 2025, fiche 11.7 : récidive légale et réitération",
+    "url": "https://www.justice.gouv.fr/sites/default/files/2026-01/RSJ2025%20ouvrage%20complet.pdf",
+    "date_consultation": "2026-12-25",
+    "type": "statistique_officielle",
+    "note": "Récidivistes légaux parmi les condamnés pour délit : 2,0 % en 1989, 20,4 % en 2024 ; crimes : 0,7 % et 9,8 %."
   }
 ]

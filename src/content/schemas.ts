@@ -45,6 +45,11 @@ export const Theme = z.object({
   description: z.string().min(1),
   icone: z.string().min(1), // emoji ou nom d'icône neutre
   ordre: z.number().int(),
+  /** Regroupe les questions sur la carte, avec un titre court et un pictogramme. L'ordre fixe celui du parcours. */
+  chapitres: z.array(z.object({
+    titre: z.string().min(1),
+    questions: z.array(z.object({ id, court: z.string().min(1), icone: z.string().min(1) })).min(1),
+  })).optional(),
   factice,
 })
 export type Theme = z.infer<typeof Theme>
@@ -493,6 +498,14 @@ export function validateBundle(b: ContentBundle, opts: { strict?: boolean } = {}
       used.add(s)
       if (!sources.has(s)) err(fichier, `${ctx} : source inconnue « ${s} »`)
     }
+  }
+
+  for (const t of b.themes) {
+    if (!t.chapitres) continue
+    const rangees = t.chapitres.flatMap((c) => c.questions.map((q) => q.id))
+    const duTheme = b.questions.filter((q) => q.theme_id === t.id).map((q) => q.id)
+    for (const x of rangees) if (!duTheme.includes(x)) err(`themes.json#${t.id}`, `chapitre : question inconnue dans ce thème « ${x} »`)
+    for (const x of duTheme) if (rangees.filter((y) => y === x).length !== 1) err(`themes.json#${t.id}`, `la question « ${x} » doit être dans un chapitre, et un seul`)
   }
 
   const cartes = new Map((b.cartes ?? []).map((c) => [c.id, c]))

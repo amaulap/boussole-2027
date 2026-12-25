@@ -37,7 +37,9 @@ import { LIBELLES_CONSENSUS, LIBELLES_DECLENCHEUR, LIBELLES_IMPORTANCE, libelleP
 
 type CleEtape = 'paris' | 'reperes' | 'debat' | 'estimation' | 'tableau' | 'arguments' | 'propositions' | 'reponse'
 
-const ETAPES: Array<{ cle: CleEtape; titre: string }> = [
+type Etape = { cle: CleEtape; titre: string; icone?: string }
+
+const ETAPES: Etape[] = [
   { cle: 'estimation', titre: 'Estime avant de voir' },
   { cle: 'tableau', titre: 'Les chiffres' },
   { cle: 'arguments', titre: 'Les arguments' },
@@ -46,11 +48,11 @@ const ETAPES: Array<{ cle: CleEtape; titre: string }> = [
 ]
 
 /** Parcours interactif (questions qui ont un champ `parcours`) : on parie, on vérifie, on débat, on se positionne. */
-const ETAPES_INTERACTIF: Array<{ cle: CleEtape; titre: string }> = [
-  { cle: 'paris', titre: 'Tes paris' },
-  { cle: 'reperes', titre: 'Où on en est' },
-  { cle: 'debat', titre: 'Le débat' },
-  { cle: 'reponse', titre: 'Ton avis' },
+const ETAPES_INTERACTIF: Etape[] = [
+  { cle: 'paris', titre: 'Tes paris', icone: '🎲' },
+  { cle: 'reperes', titre: 'Où on en est', icone: '🔎' },
+  { cle: 'debat', titre: 'Le débat', icone: '💬' },
+  { cle: 'reponse', titre: 'Ton avis', icone: '🧭' },
 ]
 
 export default function QuestionFlow({ id }: { id: string }) {
@@ -72,7 +74,7 @@ function Parcours({ q }: { q: Question }) {
   const etat = useEtat()
   const [graine] = useState(nouvelleGraine)
   const interactif = q.parcours
-  const etapes = interactif ? ETAPES_INTERACTIF : ETAPES.filter((e) => e.cle !== 'estimation' || q.question_estimation)
+  const etapes: Etape[] = interactif ? ETAPES_INTERACTIF : ETAPES.filter((e) => e.cle !== 'estimation' || q.question_estimation)
   const [votes, setVotes] = useState<Votes>({})
   const reponse = etat.reponses[q.id]
   const [nbVisibles, setNbVisibles] = useState(() => {
@@ -90,6 +92,7 @@ function Parcours({ q }: { q: Question }) {
 
   const theme = themeParId.get(q.theme_id)
   const duTheme = questionsDuTheme(q.theme_id)
+  const vignette = theme?.chapitres?.flatMap((c) => c.questions).find((x) => x.id === q.id)
   const rang = duTheme.findIndex((x) => x.id === q.id)
   const prec = rang > 0 ? duTheme[rang - 1] : undefined
   const suiv = rang >= 0 && rang < duTheme.length - 1 ? duTheme[rang + 1] : undefined
@@ -101,12 +104,15 @@ function Parcours({ q }: { q: Question }) {
   return (
     <article className="parcours pile">
       <header className="parcours-entete">
-        <p className="muet">
+        <div className="titre-question">
+        <p className="titre-question-theme">
           {theme ? theme.titre : 'Thème inconnu'}
           {rang >= 0 && <> · question {rang + 1} sur {duTheme.length}</>}
           {q.factice && <span className="tag-factice">FACTICE</span>}
         </p>
+        {vignette && <p className="titre-question-court"><span aria-hidden="true">{vignette.icone}</span> {vignette.court}</p>}
         <h1><TexteLexique texte={q.intitule} /></h1>
+        </div>
         <p className="contexte"><TexteLexique texte={interactif?.enjeu ?? q.contexte} /></p>
         <p className="muet petit">Fiche mise à jour le {formatDate(q.date_maj)}.</p>
         {ficheChangee(etat, q) && (
@@ -115,7 +121,7 @@ function Parcours({ q }: { q: Question }) {
         <ol className="progression-etapes" aria-label="Étapes">
           {etapes.map((e, i) => (
             <li key={e.cle} className={i < nbVisibles ? 'fait' : ''} aria-current={i === nbVisibles - 1 ? 'step' : undefined}>
-              {e.titre}
+              {e.icone && <span className="etape-icone" aria-hidden="true">{e.icone}</span>}{e.titre}
             </li>
           ))}
         </ol>
@@ -124,7 +130,8 @@ function Parcours({ q }: { q: Question }) {
       {etapes.slice(0, nbVisibles).map((e, i) => (
         <section key={e.cle} className="etape pile" aria-labelledby={`etape-${e.cle}`}>
           <h2 id={`etape-${e.cle}`} tabIndex={-1} ref={(el) => { titres.current[i] = el }}>
-            <span className="etape-numero">Étape {i + 1} sur {etapes.length}</span> {e.titre}
+            {e.icone && <span className="etape-icone" aria-hidden="true">{e.icone}</span>}
+            <span><span className="etape-numero">Étape {i + 1} sur {etapes.length}</span> {e.titre}</span>
           </h2>
           {/* Une fois les chiffres affichés, le mini-jeu n'est plus jouable : la réponse est à l'écran. */}
           {e.cle === 'estimation' && <MiniJeuEstimation question={q} verrouille={nbVisibles > i + 1} />}

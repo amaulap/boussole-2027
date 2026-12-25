@@ -202,5 +202,14 @@
     "date_publication": "2026-02-10",
     "type": "statistique_officielle",
     "note": "Source Insee, Siasp. Tableaux de la page et fichier https://www.insee.fr/fr/statistiques/fichier/2493501/marc-empl-eff-fonc-pub.xlsx (feuilles « Figure 1 » et « Figure 3 ») lus le 2026-12-17. Champ : France hors Mayotte, postes principaux non annexes au 31 décembre, contrats aidés compris dans « Ensemble »."
+  },
+  {
+    "id": "def_weka_lfss_2027",
+    "organisme": "Weka",
+    "titre": "Le budget de la Sécurité sociale 2027 définitivement adopté",
+    "url": "https://www.weka.fr/actualite/sanitaire-et-social/article/le-plfss-2027-definitivement-adopte-232344/",
+    "date_consultation": "2026-12-25",
+    "type": "presse",
+    "note": "« prolonge le gel des allègements de cotisations sociales accordées aux entreprises, instauré en 2026 »."
   }
 ]

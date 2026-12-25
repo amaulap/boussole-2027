@@ -13,12 +13,12 @@
   },
   "arguments_pour": [
     {
-      "texte": "Selon le comité d'évaluation, les alertes ont permis dans certains cas de repérer des faits suspects qui ne l'auraient pas été sans l'IA, surtout quand la présence policière ne couvre pas toute la zone ; à la RATP, 62 alertes ont été remontées pour vérification, et quelques-unes ont mené à une intervention.",
+      "texte": "Selon le comité d'évaluation, les alertes ont permis dans certains cas de repérer des faits suspects qui ne l'auraient pas été sans l'IA, surtout quand la présence policière ne couvre pas toute la zone ; à la RATP, 62 alertes ont été remontées pour vérification. Le comité dit que quelques-unes ont mené à une intervention ; la RATP, elle, parle de 62 interventions.",
       "nature": "fait",
       "source_ids": [
         "jus_comite_eval_vsa_2025"
       ],
-      "conclusion": "L'outil est utile à ceux qui s'en servent."
+      "conclusion": "L'outil peut aider ceux qui s'en servent."
     },
     {
       "texte": "Le comité n'a relevé aucune atteinte aux exigences de la Constitution, du droit de l'Union ou de la loi, et le Conseil constitutionnel a validé la prolongation en 2026, le dispositif excluant toute reconnaissance faciale et toute donnée biométrique.",
@@ -27,17 +27,17 @@
         "jus_comite_eval_vsa_2025",
         "jus_cc_2026_915_dc"
       ],
-      "conclusion": "Le cadre protège les libertés."
+      "conclusion": "Le cadre actuel respecte le droit."
     }
   ],
   "arguments_contre": [
     {
-      "texte": "Le comité juge « extrêmement résiduel » le nombre d'interventions dues au seul algorithme (une pour la préfecture de police, quatre pour la SNCF pendant les Jeux olympiques et paralympiques) et relève 62 % de fausses alertes pour les objets abandonnés en gare du Nord.",
+      "texte": "Le comité juge « extrêmement résiduel » le nombre d'interventions dues au seul algorithme (une pour la préfecture de police, quatre pour la SNCF pendant les Jeux olympiques et paralympiques) et relève 62 % de fausses alertes pour les objets abandonnés en gare du Nord. Il précise que ce petit nombre ne suffit pas à juger de l'utilité, et que les agents étaient exceptionnellement nombreux pendant les Jeux.",
       "nature": "fait",
       "source_ids": [
         "jus_comite_eval_vsa_2025"
       ],
-      "conclusion": "Les résultats sur le terrain ont été faibles."
+      "conclusion": "Les résultats mesurés sur le terrain sont restés limités."
     },
     {
       "texte": "Selon le comité, l'expérimentation, limitée à des événements exceptionnels et à peu de logiciels, « ne permet en aucun cas de se prononcer de façon générale » ; il souligne aussi le risque d'« accoutumance au recours à une telle technologie à des fins de surveillance ».",
@@ -45,7 +45,7 @@
       "source_ids": [
         "jus_comite_eval_vsa_2025"
       ],
-      "conclusion": "Les preuves manquent pour une généralisation."
+      "conclusion": "Rien ne permet encore de généraliser, et on risque de s'habituer à être surveillé."
     }
   ],
   "consensus_experts": "partiel",
@@ -411,6 +411,7 @@
     }
   ],
   "date_maj": "2026-12-25",
+  "revision": 2,
   "parcours": {
     "enjeu": "Des logiciels peuvent analyser en direct les images des caméras de rue et de gare, et alerter un agent. La France les teste depuis les Jeux de 2024. Aident-ils à protéger, ou installent-ils une surveillance de trop ?",
     "paris": [
@@ -486,14 +487,15 @@
         ]
       },
       {
-        "sujet": "La prudence",
+        "sujet": "Les libertés et la prudence",
         "pour": 1,
-        "accroche_pour": "Le cadre a été jugé respectueux de la loi et des libertés.",
+        "accroche_pour": "Le cadre actuel a été jugé conforme au droit.",
         "contre": 1,
-        "accroche_contre": "L’essai est trop limité pour généraliser.",
+        "accroche_contre": "On risque de s'habituer à la surveillance, et l'essai était trop limité pour la généraliser.",
         "cartes": [
           "vsa_libertes",
-          "vsa_solutions"
+          "vsa_solutions",
+          "vsa_droits"
         ]
       }
     ],

@@ -2,7 +2,7 @@
   "id": "justice_mineurs",
   "theme_id": "justice",
   "intitule": "Faut-il réduire l'atténuation de peine liée à la minorité pour les 16-18 ans auteurs des faits les plus graves ?",
-  "contexte": "Un mineur encourt au plus la moitié de la peine d'un majeur ; pour un mineur de plus de 16 ans, le tribunal peut écarter cette règle « à titre exceptionnel » par une décision spécialement motivée. En juin 2025, le Conseil constitutionnel a censuré l'article d'une loi qui supprimait ce caractère exceptionnel et écartait l'atténuation en cas de récidive, au nom du principe constitutionnel d'atténuation de la responsabilité pénale des mineurs selon l'âge. En février 2026, le ministre de la Justice a estimé qu'il faudrait réviser la Constitution pour aller plus loin. En novembre 2026, la commission des lois de l'Assemblée a adopté un texte élargissant les exceptions pour les récidivistes de plus de 16 ans ; aucun vote en séance n'a été trouvé.",
+  "contexte": "Un mineur encourt au plus la moitié de la peine d'un majeur ; pour un mineur de plus de 16 ans, le tribunal peut écarter cette règle « à titre exceptionnel » par une décision spécialement motivée. En juin 2025, le Conseil constitutionnel a censuré l'article d'une loi qui supprimait ce caractère exceptionnel et écartait l'atténuation en cas de récidive, au nom du principe constitutionnel d'atténuation de la responsabilité pénale des mineurs selon l'âge. En février 2026, le ministre de la Justice a estimé qu'il faudrait réviser la Constitution pour supprimer l'atténuation. En novembre 2026, la commission des lois de l'Assemblée a adopté un texte élargissant les exceptions pour les récidivistes de plus de 16 ans ; aucun vote en séance n'a été trouvé.",
   "indicateurs": [
     "justice_mineurs_mis_en_cause_juridictions",
     "justice_mineurs_detenus",
@@ -36,17 +36,18 @@
       ]
     },
     {
-      "texte": "Le nombre de mineurs dont les juges des enfants sont saisis au pénal est passé de 45 290 en 2021 à 47 404 en 2025 (+4,7 %). Les homicides ont, eux, nettement augmenté (34 mineurs mis en cause en 2016, 119 en 2024), mais la loi permet déjà d'écarter l'atténuation pour les cas les plus graves.",
+      "texte": "Au total, moins de mineurs sont mis en cause : en 2025, les parquets en ont vu 7 % de moins qu'en 2024. Les violences les plus graves, elles, augmentent : 34 mineurs mis en cause pour homicide en 2016, 119 en 2024. Mais la loi permet déjà d'écarter l'atténuation dans ces cas à partir de 16 ans.",
       "nature": "fait",
       "source_ids": [
-        "jus_rsj2026_juridictions_mineurs",
-        "min_mission_2025"
+        "min_rsj_151",
+        "min_mission_2025",
+        "jus_cc_2025_886_dc"
       ],
-      "conclusion": "Prise dans son ensemble, la délinquance des mineurs augmente peu."
+      "conclusion": "La hausse concerne les faits les plus graves, que la règle actuelle permet déjà de punir plus lourdement à partir de 16 ans."
     }
   ],
   "consensus_experts": "non_applicable",
-  "consensus_note": "Question principalement de valeur et de droit constitutionnel : jusqu'où la minorité doit-elle atténuer la peine ? Le Conseil constitutionnel (décision n° 2025-886 DC) en a fixé la limite actuelle ; aller au-delà supposerait, selon le ministre de la Justice (février 2026), une révision de la Constitution.",
+  "consensus_note": "Question principalement de valeur et de droit constitutionnel : jusqu'où la minorité doit-elle atténuer la peine ? Le Conseil constitutionnel (décision n° 2025-886 DC) en a fixé la limite actuelle ; supprimer l'atténuation supposerait, selon le ministre de la Justice (février 2026), une révision de la Constitution.",
   "consensus_source_ids": [
     "jus_cc_2025_886_dc",
     "jus_franceinfo_excuse_minorite_2026"
@@ -587,6 +588,7 @@
     }
   ],
   "date_maj": "2026-12-25",
+  "revision": 2,
   "parcours": {
     "enjeu": "La loi punit un mineur moins lourdement qu’un adulte. Après des faits très graves, certains jugent cette règle injuste quand l’auteur a 16 ou 17 ans. D’autres disent qu’un adolescent reste un adolescent et que le juge peut déjà faire exception. Faut-il changer la règle ?",
     "paris": [
@@ -614,7 +616,7 @@
         "min": 0,
         "max": 100,
         "pas": 1,
-        "lecon": "Environ une sur dix. Ce nombre a pourtant nettement augmenté depuis 2016.",
+        "lecon": "Environ une sur dix. En nombre, les mineurs mis en cause pour homicide ont nettement augmenté depuis 2016.",
         "cartes": [
           "min_part",
           "min_chiffres"
@@ -632,7 +634,7 @@
         ]
       },
       {
-        "texte": "En 2025, le Conseil constitutionnel a censuré une loi qui écartait par principe cette réduction pour certains récidivistes de 16 ans et plus.",
+        "texte": "En 2025, le Conseil constitutionnel a censuré l’article d’une loi qui écartait par principe cette réduction pour certains récidivistes de 16 ans et plus.",
         "source_ids": [
           "jus_cc_2025_886_dc"
         ],

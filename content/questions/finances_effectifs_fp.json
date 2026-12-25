@@ -15,12 +15,13 @@
   },
   "arguments_pour": [
     {
-      "texte": "La masse salariale publique pèse 12,4 % du PIB en France en 2025, contre 10,3 % en moyenne dans l'UE et 8,5 % en Allemagne (Eurostat).",
+      "texte": "La masse salariale publique pèse 12,4 % du PIB en France en 2025, contre 10,3 % en moyenne dans l'UE et 8,5 % en Allemagne (Eurostat). Selon la Cour des comptes, l'écart avec l'Allemagne vient surtout de l'hôpital : là-bas, tous ses agents ont un contrat de droit privé.",
       "nature": "fait",
       "source_ids": [
-        "fin_eurostat_remuneration_salaries"
+        "fin_eurostat_remuneration_salaries",
+        "mes_ccomptes_masse_salariale"
       ],
-      "conclusion": "Réduire les effectifs est un levier direct et durable pour contenir la dépense."
+      "conclusion": "La paie publique pèse lourd : réduire les effectifs est un moyen durable de contenir la dépense."
     },
     {
       "texte": "Le numérique, la simplification des normes et la suppression de doublons entre État, opérateurs et collectivités doivent permettre de rendre le même service avec moins d'agents ; la sphère publique n'a pas à grandir quand les tâches s'automatisent.",
@@ -428,6 +429,7 @@
     }
   ],
   "date_maj": "2026-12-25",
+  "revision": 2,
   "parcours": {
     "enjeu": "Profs, infirmiers, policiers, agents de mairie : les agents publics rendent des services et leurs salaires pèsent lourd dans les comptes. Faut-il en réduire le nombre, et si oui, où ?",
     "paris": [
@@ -525,12 +527,12 @@
           "precision": "part des départs"
         },
         {
-          "libelle": "Hausse du point d’indice supprimée",
+          "libelle": "Hausse générale des salaires supprimée",
           "unite": "%",
-          "precision": "part de la hausse au rythme des prix"
+          "precision": "part de la hausse au rythme des prix (« point d’indice »)"
         },
         {
-          "libelle": "Primes et revalorisations par métier réduites",
+          "libelle": "Nouvelles revalorisations par métier en moins",
           "unite": "%",
           "precision": "par rapport au rythme passé"
         },
@@ -549,7 +551,7 @@
         {
           "id": "doux",
           "titre": "Un effort réparti et modéré",
-          "cadre": "Un départ sur quatre non remplacé, un quart de hausse du point d’indice en moins, un quart de primes en moins.",
+          "cadre": "Un départ sur quatre non remplacé, un quart de hausse du point d’indice en moins, un quart de nouvelles revalorisations par métier en moins.",
           "valeurs": [
             25,
             25,
@@ -585,7 +587,7 @@
         {
           "id": "salaires",
           "titre": "Surtout sur les salaires",
-          "cadre": "Un départ sur quatre non remplacé, mais un fort freinage du point d’indice et des primes.",
+          "cadre": "Un départ sur quatre non remplacé, mais un fort freinage du point d’indice et des revalorisations par métier.",
           "valeurs": [
             25,
             75,
@@ -594,7 +596,7 @@
             2.2
           ],
           "revers": "le salaire moyen monte bien moins vite, à peine plus que les prix prévus.",
-          "interet": "la plus grosse économie des trois, sans remplacer moins de départs que dans le premier mélange.",
+          "interet": "la plus grosse économie des trois, avec autant de départs remplacés que dans le premier mélange.",
           "cartes": [
             "eff_salaires",
             "eff_leviers"

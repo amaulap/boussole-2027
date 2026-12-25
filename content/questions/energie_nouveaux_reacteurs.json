@@ -2,7 +2,7 @@
   "id": "energie_nouveaux_reacteurs",
   "theme_id": "energie",
   "intitule": "Faut-il construire de nouveaux réacteurs nucléaires ?",
-  "contexte": "Le nucléaire a fourni 68,1 % de l'électricité produite en France métropolitaine en 2025. La programmation pluriannuelle de l'énergie, fixée par décret le 12 février 2026, prévoit six réacteurs EPR2 et huit en option. Le 10 décembre 2026, le conseil d'administration d'EDF a autorisé la décision d'investissement pour les six premiers (Penly, Gravelines, Bugey), sur la base d'un devis de 72,8 Md€ (euros 2020), sous réserve de l'accord européen sur les aides d'État. EDF vise une première mise en service en 2038.",
+  "contexte": "Le nucléaire a fourni 68,1 % de l'électricité produite en France métropolitaine en 2025. La programmation pluriannuelle de l'énergie, fixée par décret le 12 février 2026, prévoit six réacteurs EPR2 et huit en option. Le 10 décembre 2026, le conseil d'administration d'EDF a autorisé la décision d'investissement pour les six premiers (Penly, Gravelines, Bugey), sur la base d'un devis de 72,8 Md€ (euros 2020), sous réserve de l'accord européen sur les aides d'État et de la loi de finances 2027. EDF vise une première mise en service en 2038.",
   "indicateurs": [
     "energie_part_nucleaire_production",
     "energie_cout_epr2_estimations",
@@ -16,17 +16,17 @@
   },
   "arguments_pour": [
     {
-      "texte": "RTE conclut « avec un bon niveau de confiance » que garder au moins 40 GW de nucléaire grâce à de nouveaux réacteurs peut coûter moins cher à long terme qu'un système 100 % renouvelable, qui exige beaucoup de stockage et de réseaux : environ 59 à 66 Md€ par an en 2060 pour ses scénarios avec nouveaux réacteurs, contre 71 à 80 Md€ sans.",
+      "texte": "En 2021, RTE concluait « avec un bon niveau de confiance » que garder au moins 40 GW de nucléaire grâce à de nouveaux réacteurs peut coûter moins cher à long terme qu'un système 100 % renouvelable, qui exige beaucoup de stockage et de réseaux : environ 59 à 66 Md€ par an en 2060 pour ses scénarios avec nouveaux réacteurs, contre 71 à 80 Md€ sans. Le devis des réacteurs a beaucoup augmenté depuis, et de nouveaux calculs sont attendus début 2027.",
       "nature": "projection",
       "source_ids": [
         "ene_rte_fe2050"
       ]
     },
     {
-      "texte": "Le parc actuel vieillit : RTE envisage la fermeture des réacteurs de deuxième génération à partir de la décennie 2040. Comme un EPR2 demande plus de dix ans (premier réacteur visé en 2038 pour une décision prise fin 2026), il faut décider dès maintenant pour disposer d'une production pilotable et bas carbone au moment où ces fermetures commenceront.",
+      "texte": "Le parc actuel vieillit. RTE suppose désormais que l'essentiel des fermetures aura lieu après 2050, mais juge qu'il faut toujours s'y préparer. Un EPR2 demande plus de dix ans : le premier, décidé fin 2026, est visé pour 2038. Pour remplacer à temps des réacteurs pilotables et bas carbone, il faut donc s'y prendre tôt.",
       "nature": "projection",
       "source_ids": [
-        "ene_rte_bp2025",
+        "nuc_rte_etape_2026",
         "ene_edf_fid_epr2_2026"
       ]
     },
@@ -38,7 +38,7 @@
   ],
   "arguments_contre": [
     {
-      "texte": "La Cour des comptes constate une « dérive systématique des calendriers et des coûts » des EPR : Flamanville 3 a coûté au total environ 23,7 Md€ (euros 2023), et le coût estimé des six EPR2 est passé de 51,7 Md€ en 2022 à 67,4 Md€ fin 2023, puis 72,8 Md€ en 2025 (euros 2020). Elle juge que l'accumulation des risques « pourrait conduire à un échec du programme ».",
+      "texte": "La Cour des comptes constate une « dérive systématique des calendriers et des coûts » des EPR : Flamanville 3 a coûté au total environ 23,7 Md€ (euros 2023), et le coût estimé des six EPR2 est passé de 51,7 Md€ en 2022 à 67,4 Md€ fin 2023, puis 72,8 Md€ en 2025 (euros 2020). En janvier 2025, elle jugeait que l'accumulation des risques « pourrait conduire à un échec du programme ».",
       "nature": "fait",
       "source_ids": [
         "ene_ccomptes_epr_2025",
@@ -47,7 +47,7 @@
       ]
     },
     {
-      "texte": "L'intérêt économique dépend du coût de financement : selon RTE, avec un coût du capital supérieur de trois points, un scénario avec nouveaux réacteurs coûterait autant que le meilleur scénario 100 % renouvelable. Le programme repose d'ailleurs sur un prêt public couvrant 60 % du devis et un prix garanti d'environ 100 €/MWh (euros 2024) pendant 40 ans.",
+      "texte": "L'intérêt économique dépend du coût de financement : selon l'étude de RTE de 2021, avec un coût du capital supérieur de trois points, un scénario avec nouveaux réacteurs coûterait autant que le meilleur scénario 100 % renouvelable. Le programme repose d'ailleurs sur un prêt public couvrant 60 % du devis et un prix garanti d'environ 100 €/MWh (euros 2024) pendant 40 ans.",
       "nature": "projection",
       "source_ids": [
         "ene_rte_fe2050",
@@ -61,7 +61,7 @@
     }
   ],
   "consensus_experts": "partiel",
-  "consensus_note": "RTE, gestionnaire du réseau, juge la construction de nouveaux réacteurs pertinente économiquement à long terme, sous condition d'un financement comparable aux autres technologies bas carbone, et estime que nucléaire et renouvelables sont tous deux nécessaires à une décarbonation rapide. La Cour des comptes souligne des risques persistants de coûts et de délais et une rentabilité non établie à la date de son rapport (janvier 2025). Ces organismes s'accordent sur le besoin de production bas carbone, pas sur le coût du nouveau nucléaire.",
+  "consensus_note": "RTE, gestionnaire du réseau, jugeait en 2021 la construction de nouveaux réacteurs pertinente économiquement à long terme, sous condition d'un financement comparable aux autres technologies bas carbone, et estimait que nucléaire et renouvelables sont tous deux nécessaires à une décarbonation rapide. La Cour des comptes souligne des risques persistants de coûts et de délais et une rentabilité non établie à la date de son rapport (janvier 2025). Ces organismes s'accordent sur le besoin de production bas carbone, pas sur le coût du nouveau nucléaire.",
   "consensus_source_ids": [
     "ene_rte_fe2050",
     "ene_rte_bp2025",
@@ -685,6 +685,7 @@
     }
   ],
   "date_maj": "2026-12-25",
+  "revision": 2,
   "parcours": {
     "enjeu": "Les réacteurs nucléaires français vieillissent : il faudra un jour les remplacer. Or la France veut aussi remplacer une partie du pétrole et du gaz par de l'électricité. Faut-il construire de nouveaux réacteurs, ou miser sur d'autres solutions ?",
     "paris": [
@@ -743,7 +744,7 @@
         ]
       },
       {
-        "texte": "Le 10 décembre 2026, EDF a décidé d'investir dans six nouveaux réacteurs, sous réserve de l'accord de l'Europe. Le premier est prévu en 2038.",
+        "texte": "Le 10 décembre 2026, EDF a décidé d'investir dans six nouveaux réacteurs, sous réserve de l'accord de l'Europe et du budget 2027. Le premier est prévu en 2038.",
         "source_ids": [
           "ene_edf_fid_epr2_2026"
         ],
@@ -819,7 +820,7 @@
             43
           ],
           "revers": "il faut presque dix fois plus de solaire et cinq fois plus d'éolien sur terre qu'aujourd'hui, et beaucoup de secours.",
-          "interet": "plus aucun réacteur en service, et pas de nouveau chantier nucléaire à financer.",
+          "interet": "plus aucun réacteur en service, pas de nouveau chantier nucléaire, et moins de déchets et de risque d'accident à terme.",
           "cartes": [
             "nuc_alternatives",
             "nuc_sans",
@@ -877,7 +878,7 @@
             23,
             10
           ],
-          "revers": "le premier étant prévu en 2038, il faut enchaîner les chantiers sans retard.",
+          "revers": "c'est l'hypothèse « la plus volontariste envisageable » pour l'industrie, selon RTE : il faut enchaîner les chantiers sans retard.",
           "interet": "moins d'éoliennes, de panneaux et de centrales de secours à construire.",
           "cartes": [
             "nuc_savoir_faire",
@@ -897,7 +898,7 @@
             8,
             3
           ],
-          "revers": "vingt-deux réacteurs en une douzaine d'années : tout repose sur des chantiers rapides et à l'heure.",
+          "revers": "vingt-deux réacteurs en une douzaine d'années : il faudrait bâtir environ deux fois plus vite que le rythme annoncé (un tous les 12 à 18 mois).",
           "interet": "c'est le chemin qui demande le moins de renouvelables et de secours.",
           "cartes": [
             "nuc_savoir_faire",
@@ -918,7 +919,7 @@
       {
         "sujet": "Le coût",
         "pour": 0,
-        "accroche_pour": "À long terme, un mélange avec du nucléaire peut coûter moins cher.",
+        "accroche_pour": "Selon une étude de 2021, un mélange avec du nucléaire peut coûter moins cher.",
         "contre": 1,
         "accroche_contre": "Tout dépend du taux d'emprunt, et l'argent public est exposé.",
         "cartes": [
@@ -929,7 +930,7 @@
       {
         "sujet": "Le calendrier",
         "pour": 1,
-        "accroche_pour": "Le parc vieillit, il faut décider dès maintenant.",
+        "accroche_pour": "Le parc vieillit : remplacer prend plus de dix ans, il faut s'y prendre tôt.",
         "contre": 0,
         "accroche_contre": "Les chantiers EPR ont pris du retard et coûté bien plus que prévu.",
         "cartes": [
@@ -1309,7 +1310,7 @@
               "statut": "decide",
               "nombre": 2,
               "details": [
-                "Deux EPR2. Premier béton attendu avant fin 2028, mise en service du premier visée en 2038."
+                "Deux EPR2. Premier béton attendu en mars 2029, mise en service du premier visée en 2038."
               ]
             }
           ],
@@ -1401,7 +1402,7 @@
           }
         }
       ],
-      "limites": "60 ans n'est pas une date de fermeture. L'autorité de sûreté réexamine chaque réacteur tous les dix ans, et RTE étudie des fermetures entre 60 et 80 ans. « Décidé » veut dire qu'EDF a décidé d'investir : l'accord officiel de l'Europe manque encore. Aucun nouveau réacteur n'est encore en construction à proprement parler, le premier béton est attendu avant fin 2028. Les points sont placés sur la commune, et parfois un peu écartés pour rester lisibles.",
+      "limites": "60 ans n'est pas une date de fermeture. L'autorité de sûreté réexamine chaque réacteur tous les dix ans, et RTE étudie des fermetures entre 60 et 80 ans. « Décidé » veut dire qu'EDF a décidé d'investir : l'accord officiel de l'Europe manque encore. Aucun nouveau réacteur n'est encore en construction à proprement parler, le premier béton est attendu en mars 2029. Les points sont placés sur la commune, et parfois un peu écartés pour rester lisibles.",
       "source_ids": [
         "nuc_registre_2026",
         "ene_edf_fid_epr2_2026",

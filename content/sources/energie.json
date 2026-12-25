@@ -282,5 +282,59 @@
     "date_consultation": "2026-12-25",
     "type": "statistique_officielle",
     "note": "Production nucléaire et production totale, en TWh, 2012 à 2025. 2025 : 373,0 sur 547,5."
+  },
+  {
+    "id": "v35_acea_nov2026",
+    "organisme": "ACEA (constructeurs automobiles européens)",
+    "titre": "Immatriculations de voitures neuves, janvier à novembre 2026",
+    "url": "https://www.acea.auto/files/Press_release_car_registrations_November_2026.pdf",
+    "date_consultation": "2026-12-25",
+    "type": "statistique_officielle",
+    "note": "Électriques sur 11 mois : UE 24,2 % ; France 520 073 sur 1 534 476 (33,9 %) ; Espagne 135 573 sur 1 114 032 (12,2 %) ; Italie 118 747 sur 1 529 504 (7,8 %)."
+  },
+  {
+    "id": "v35_agence_europe_1610",
+    "organisme": "Agence Europe",
+    "titre": "Accord entre Paris et Berlin sur les émissions des voitures, 16 octobre 2026",
+    "url": "https://agenceurope.eu/en/bulletin/article/13962/5/paris-and-berlin-seal-deal-on-co2-emissions-reduction-targets-and-european-preference-in-automotive-sector",
+    "date_consultation": "2026-12-25",
+    "type": "presse",
+    "note": "Objectif de 90 % gardé, sans compensation des 10 % restants ; moteurs thermiques admis après 2035 s'ils roulent seulement aux carburants neutres en CO2 ou renouvelables."
+  },
+  {
+    "id": "nuc_afp_fid_epr2",
+    "organisme": "AFP, via Connaissance des Énergies",
+    "titre": "EDF valide l’investissement des six premiers EPR2, avec deux conditions suspensives (11 décembre 2026)",
+    "url": "https://www.connaissancedesenergies.org/afp/nucleaire-edf-donne-son-feu-vert-financier-a-la-construction-des-six-premiers-reacteurs-epr2-261210",
+    "date_consultation": "2026-12-25",
+    "type": "presse",
+    "note": "Premier béton du réacteur de Penly prévu en mars 2029 ; mises en service de 2038 à 2043 ; deux conditions : accord européen sur les aides et loi de finances."
+  },
+  {
+    "id": "eol_dgec_ppe3",
+    "organisme": "Ministère chargé de l’énergie (DGEC)",
+    "titre": "Présentation de la programmation de l’énergie : éolien (2 juin 2026)",
+    "url": "https://www.grand-est.developpement-durable.gouv.fr/IMG/pdf/1_dgec_presentation_ppe_eolien_dreal_ge.pdf",
+    "date_consultation": "2026-12-25",
+    "type": "rapport_institutionnel",
+    "note": "Éolien terrestre : 31 GW en 2030, 35 à 40 GW en 2035."
+  },
+  {
+    "id": "tc_andersson_2019",
+    "organisme": "Andersson, American Economic Journal: Economic Policy",
+    "titre": "Taxes carbone et émissions de CO₂ : la Suède (2019)",
+    "url": "https://www.aeaweb.org/doi/10.1257/pol.20170144",
+    "date_consultation": "2026-12-25",
+    "type": "etude",
+    "note": "« emissions from transport declined almost 11 percent, with the largest share due to the carbon tax alone ». Résumé lu."
+  },
+  {
+    "id": "v35_agence_europe_1812",
+    "organisme": "Agence Europe",
+    "titre": "Émissions des voitures : l’Allemagne, la France et l’Italie font bande à part (18 décembre 2026)",
+    "url": "https://agenceurope.eu/en/bulletin/article/14007/7/car-co2-emissions-germany-france-and-italy-go-it-alone-putting-agreement-in-eu-council-further-out-of-reach",
+    "date_consultation": "2026-12-25",
+    "type": "presse",
+    "note": "Accord surprise entre Paris, Rome et Berlin ; 24 États membres opposés à la proposition."
   }
 ]

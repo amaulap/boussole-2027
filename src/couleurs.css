@@ -1,0 +1,103 @@
+/*
+ * Couleurs et chapitres : une couleur par THÈME, jamais par camp ni par parti.
+ * « Pour » et « contre » gardent exactement la même présentation.
+ * Pour un nouveau thème : ajouter un bloc [data-theme='…'] en clair et en sombre (texte sur --accent : 4,5:1 au moins).
+ */
+:root {
+  --fond: #f6f5fb;
+  --surface-2: #efeef7;
+  --bordure: #cfcddf;
+  --texte: #1c1b33;
+  --texte-muet: #504f69;
+  --accent: #343a7c;
+  --accent-doux: #e2e3f5;
+  --rayon: 16px;
+}
+[data-theme='finances'] { --accent: #0a666b; --accent-doux: #d2eeec; --fond: #eff9f8; --surface-2: #e6f4f3; --bordure: #b9d6d5; }
+[data-theme='energie'] { --accent: #914500; --accent-doux: #ffe3c2; --fond: #fff8ef; --surface-2: #fdf0e0; --bordure: #e5cdb1; }
+[data-theme='justice'] { --accent: #6b3a99; --accent-doux: #eadcf8; --fond: #f9f5fd; --surface-2: #f2eafa; --bordure: #d6c6e6; }
+@media (prefers-color-scheme: dark) {
+  :root { --fond: #12121f; --surface: #1b1b2d; --surface-2: #25253b; --texte: #ebebf7; --texte-muet: #b3b3cb; --bordure: #414160; --accent: #b6bcff; --accent-texte: #14152e; --accent-doux: #2d3059; }
+  [data-theme='finances'] { --accent: #79d6d2; --accent-texte: #06282a; --accent-doux: #13403f; --fond: #0c1a1b; --surface: #132627; --surface-2: #1a3233; --bordure: #315052; }
+  [data-theme='energie'] { --accent: #ffc078; --accent-texte: #331a00; --accent-doux: #4d3010; --fond: #1b140c; --surface: #281e13; --surface-2: #35291b; --bordure: #5a4730; }
+  [data-theme='justice'] { --accent: #d5b5f8; --accent-texte: #29113f; --accent-doux: #42295c; --fond: #171020; --surface: #22182f; --surface-2: #2e213e; --bordure: #503d66; }
+}
+
+/* ---------- Bandeau : une seule ligne, qui défile sur téléphone ---------- */
+.entete { flex-wrap: nowrap; border-bottom: 3px solid var(--accent); padding-block: 0.25rem; }
+.entete .logo { flex: none; color: var(--accent); }
+.entete nav { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+.entete nav a { flex: none; }
+.entete nav a:focus-visible { outline-offset: -3px; }
+.entete nav a[aria-current='page'] { color: var(--accent); }
+
+.carte, .duel { border-width: 2px; }
+.bouton, .bouton-secondaire { border-radius: 999px; }
+.page .bouton { border-radius: 999px; border-color: var(--accent); background: var(--accent); color: var(--accent-texte); }
+.page .bouton.secondaire { background: transparent; color: var(--accent); }
+
+/* ---------- Accueil ---------- */
+.accueil-tete { padding: 1.5rem 1.25rem; border-radius: 20px; background: var(--accent); color: var(--accent-texte); }
+.page .accueil-tete h1 { margin-top: 0; }
+.page .accueil-tete .bouton { margin-top: 0.5rem; border-color: var(--accent-texte); background: var(--accent-texte); color: var(--accent); }
+.page .tuiles { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.6rem; }
+.page .tuiles li { margin: 0; }
+.page .tuiles a { display: grid; grid-template-columns: auto 1fr; gap: 0 0.9rem; align-items: center; padding: 0.8rem 1rem; border: 2px solid var(--accent); border-radius: var(--rayon); background: var(--accent-doux); color: var(--texte); text-decoration: none; }
+.page .tuiles strong { font-size: 1.1rem; color: var(--accent); }
+.tuile-icone { grid-row: span 2; font-size: 2rem; }
+@media (min-width: 640px) { .page .tuiles { grid-template-columns: repeat(3, 1fr); } }
+.page .pas { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.6rem; }
+.page .pas li { display: flex; gap: 0.9rem; margin: 0; padding: 0.8rem 1rem; border: 2px solid var(--bordure); border-radius: var(--rayon); background: var(--surface); }
+.page .pas li > span { font-size: 1.6rem; line-height: 1.3; }
+
+/* ---------- Carte des quêtes ---------- */
+.page .quetes { padding: 0; }
+.page .quete > p { margin-bottom: 0.25rem; }
+.page .quete-tete p { margin: 0; }
+.page .quete { padding: 0 1rem 1rem; border: 2px solid var(--accent); border-radius: 20px; background: var(--surface); overflow: hidden; }
+.quete-tete { margin: 0 -1rem 0.9rem; padding: 1rem; background: var(--accent); color: var(--accent-texte); }
+.page .quete-tete h2 { margin: 0 0 0.25rem; font-size: 1.4rem; }
+.quete progress { accent-color: var(--accent); }
+.page .chapitre h3 { margin: 1.1rem 0 0.5rem; color: var(--accent); }
+.page .quete .questions { display: grid; gap: 0.5rem; margin: 0; }
+.page .quete .questions li { position: relative; gap: 0.8rem; align-items: flex-start; padding: 0.7rem 0.8rem; border: 2px solid transparent; border-radius: 12px; background: var(--surface-2); }
+.page .quete .questions li:hover { border-color: var(--accent); }
+.page .quete .questions li.vue { background: var(--accent-doux); }
+.question-icone { font-size: 1.6rem; line-height: 1.2; }
+.page .questions a { color: var(--texte-muet); text-decoration: none; font-size: 0.9375rem; }
+.page .questions a strong { display: block; font-size: 1.0625rem; color: var(--texte); }
+.page .questions a::after { content: ''; position: absolute; inset: 0; border-radius: 12px; }
+.page .questions a:focus-visible { outline: none; }
+.page .questions a:focus-visible::after { outline: 3px solid var(--focus); outline-offset: 2px; }
+.quete .etat-question { display: table; margin-top: 0.35rem; color: var(--texte); }
+.quete .vue .etat-question { font-weight: 700; color: var(--accent); }
+
+/* ---------- Page d'une question ---------- */
+.titre-question { margin-bottom: 1rem; padding: 1.1rem 1.25rem 1.25rem; border-radius: 20px; background: var(--accent); color: var(--accent-texte); }
+.titre-question-theme { font-size: 0.875rem; }
+.titre-question .titre-question-court { margin: 0 0 0.3rem; font-size: 1.6rem; font-weight: 800; line-height: 1.2; }
+.titre-question h1 { margin: 0; font-size: 1.0625rem; font-weight: 500; line-height: 1.4; }
+.titre-question .mot-lexique { text-decoration-color: currentColor; }
+.titre-question .mot-lexique:hover { background: none; }
+.titre-question .mot-lexique:focus-visible { outline-color: currentColor; }
+
+.parcours .progression-etapes { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 0.4rem; }
+.parcours .progression-etapes li { display: flex; flex-direction: column; align-items: center; padding: 0.4rem 0.2rem; border: 0; border-top: 5px solid var(--bordure); border-radius: 0; text-align: center; line-height: 1.2; }
+.parcours .progression-etapes li::before { content: none; }
+.parcours .progression-etapes li.fait { border-color: var(--accent); }
+.parcours .progression-etapes li[aria-current='step'] { background: none; color: var(--accent); }
+.progression-etapes .etape-icone { font-size: 1.3rem; }
+.progression-etapes li:not(.fait) .etape-icone { filter: grayscale(1); opacity: 0.6; }
+
+.parcours .etape { border-top: 0; padding-top: 0.75rem; }
+.etape > h2 { display: flex; align-items: center; gap: 0.8rem; margin: 0; padding: 0.7rem 1rem; border-radius: var(--rayon); background: var(--accent-doux); color: var(--accent); font-size: 1.35rem; }
+.etape > h2 > .etape-icone { font-size: 1.9rem; line-height: 1; }
+.etape > h2 .etape-numero { color: var(--texte); }
+
+.parcours .reperes { list-style: none; padding: 0; display: grid; gap: 0.6rem; }
+.parcours .reperes > li { margin: 0; padding: 0.8rem 1rem; border-left: 6px solid var(--accent); border-radius: 10px; background: var(--surface); }
+.parcours .porte { border-width: 2px; border-radius: 12px; }
+.duel-camp { border-width: 2px; }
+.pari { border-color: var(--accent); }
+.pari-valeur { color: var(--accent); font-size: 2.1rem; }
+.pari-barre.reel { background: var(--accent); }

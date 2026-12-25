@@ -16,7 +16,7 @@
   },
   "arguments_pour": [
     {
-      "texte": "Les émissions françaises n'ont baissé que de 2,1 % en 2025, à 359,4 MtCO₂e (estimation provisoire) ; pour atteindre l'objectif de 273,5 MtCO₂e en 2030, il faudrait environ -5 % par an. Le Conseil d'analyse économique juge le signal-prix « incontournable » pour changer les investissements et les comportements.",
+      "texte": "Les émissions françaises n'ont baissé que de 2,1 % en 2025, à 359,4 MtCO₂e (estimation provisoire) ; pour atteindre l'objectif de 273,5 MtCO₂e en 2030, il faudrait environ -5 % par an. En 2019, le Conseil d'analyse économique jugeait le signal-prix « incontournable » pour changer les investissements et les comportements.",
       "nature": "fait",
       "source_ids": [
         "ene_ministere_secten_2026",
@@ -24,18 +24,20 @@
       ]
     },
     {
-      "texte": "Pour les économistes du Conseil d'analyse économique, la fiscalité environnementale est « le meilleur instrument » car elle atteint un objectif de réduction au moindre coût ; ils montrent qu'en reversant toute la recette aux ménages selon leurs revenus et leur lieu de vie, une hausse peut limiter le nombre de perdants parmi les ménages modestes.",
+      "texte": "Pour les économistes du Conseil d'analyse économique, en 2019, la fiscalité environnementale est « le meilleur instrument » car elle atteint un objectif de réduction au moindre coût ; ils montrent qu'en reversant toute la recette aux ménages selon leurs revenus et leur lieu de vie, une hausse peut limiter le nombre de perdants parmi les ménages modestes.",
       "nature": "projection",
       "source_ids": [
         "ene_cae_note50_2019"
       ]
     },
     {
-      "texte": "Le marché carbone européen ETS 2 s'appliquera aux carburants et au chauffage dès 2028. Son prix est incertain : des études citées par l'Assemblée nationale prévoient 111,7 à 259 €/t en 2030, bien au-dessus du niveau d'environ 60 €/t à partir duquel des droits supplémentaires doivent être mis en vente. Une hausse nationale progressive, annoncée à l'avance, étalerait ce choc au lieu de le subir d'un coup.",
+      "texte": "Le marché carbone européen ETS 2 s'appliquera aux carburants et au chauffage dès 2028. Son prix est incertain : le Conseil des prélèvements obligatoires retient 40 à 70 €/t en 2030, mais deux études citées par l'Assemblée nationale vont plus haut : 149 €/t pour l'une, de 111,7 à 259 €/t pour l'autre.",
       "nature": "projection",
       "source_ids": [
-        "ene_an_rapport_3179_ets"
-      ]
+        "ene_an_rapport_3179_ets",
+        "tc_cpo_2026"
+      ],
+      "conclusion": "Une hausse nationale progressive et annoncée préparerait les ménages à un prix du carbone plus élevé."
     }
   ],
   "arguments_contre": [
@@ -45,15 +47,15 @@
       "source_ids": [
         "ene_hcc_avis_snbc3_2026"
       ],
-      "conclusion": "Les ménages modestes n'ont pas les moyens de changer d'équipement. Pour ces ménages, une hausse du prix des énergies fossiles arriverait avant toute alternative accessible."
+      "conclusion": "Beaucoup de ménages modestes n'ont pas les moyens de changer d'équipement : une hausse les toucherait avant qu'ils puissent s'adapter."
     },
     {
-      "texte": "Selon le ministère de la Transition écologique, la tarification effective (taxes et quotas) atteignait 180 €/tCO₂e dans les transports en 2023, contre 91 € en moyenne tous secteurs et 5 € dans l'agriculture.",
+      "texte": "Selon le ministère de la Transition écologique, si on additionne toutes les taxes sur l'énergie et les quotas, le CO₂ des transports payait déjà 180 €/t en 2023, contre 91 € en moyenne tous secteurs et 5 € dans l'agriculture. La composante carbone (44,6 €) n'en est qu'une partie.",
       "nature": "fait",
       "source_ids": [
         "ene_cgdd_thema34_tarification"
       ],
-      "conclusion": "Le carbone est déjà fortement taxé là où une hausse frapperait le plus."
+      "conclusion": "Les transports paient déjà deux fois plus que la moyenne."
     },
     {
       "texte": "À partir de 2028, l'ETS 2 ajoutera un prix européen du carbone sur les mêmes carburants et combustibles ; selon l'étude d'impact de la Commission citée par l'Assemblée nationale, un prix d'environ 48 €/t renchérirait les carburants de 10 % à 30 % selon les pays. Une hausse nationale s'y ajouterait.",
@@ -64,7 +66,7 @@
     }
   ],
   "consensus_experts": "partiel",
-  "consensus_note": "Les économistes du Conseil d'analyse économique considèrent la tarification du carbone comme l'instrument le plus efficace, à condition de redistribuer les recettes pour la rendre juste. Le Haut Conseil pour le climat demande de « préciser le rôle de la fiscalité des énergies et du signal-prix » et souligne les difficultés d'investissement des ménages modestes. L'accord porte sur l'outil, pas sur son calendrier ni sur son acceptabilité sociale.",
+  "consensus_note": "Les économistes du Conseil d'analyse économique considèrent la tarification du carbone comme l'instrument le plus efficace, à condition de redistribuer les recettes pour la rendre juste. Le Haut Conseil pour le climat demande de « préciser le rôle de la fiscalité des énergies et du signal-prix » et souligne les difficultés d'investissement des ménages modestes. En 2019, le premier recommandait de poursuivre la hausse. Aucun des deux ne fixe aujourd'hui de calendrier.",
   "consensus_source_ids": [
     "ene_cae_note50_2019",
     "ene_hcc_avis_snbc3_2026"
@@ -490,6 +492,7 @@
     }
   ],
   "date_maj": "2026-12-25",
+  "revision": 2,
   "parcours": {
     "enjeu": "Quand tu fais le plein ou que tu te chauffes au gaz ou au fioul, une partie des taxes dépend du CO₂ émis. Sa hausse est arrêtée depuis le mouvement des « gilets jaunes ». Faut-il la relancer pour émettre moins, au risque de faire payer ceux qui n'ont pas d'autre choix ?",
     "paris": [
@@ -512,8 +515,8 @@
         "type": "curseur",
         "id": "rural",
         "indicateur_id": "energie_depense_fossile_territoire",
-        "periode": "Centre de Paris",
-        "enonce": "Dans les communes rurales éloignées des villes, les énergies fossiles prennent 8,7 % des dépenses des ménages (2017). Et au centre de l'agglomération parisienne ?",
+        "periode": "Paris et sa banlieue dense",
+        "enonce": "Dans les communes rurales éloignées des villes, les énergies fossiles prennent 8,7 % des dépenses des ménages (2017). Et à Paris et dans sa banlieue dense ?",
         "min": 0,
         "max": 15,
         "pas": 0.1,
@@ -564,7 +567,7 @@
     ],
     "voies": {
       "titre": "À toi de choisir : comment baisser les émissions de 10 % ?",
-      "intro": "Deux chercheurs ont simulé cinq façons d'obtenir la même baisse avec un prix du carbone sur la France. Regarde ce que gagne ou perd chaque groupe en moyenne, par rapport à une situation sans cette taxe.",
+      "intro": "Deux chercheurs ont simulé pour l'Insee cinq façons de baisser de 10 % les émissions, avec un nouveau prix du carbone. Regarde ce que gagne ou perd chaque groupe en moyenne, comme si son revenu montait ou baissait d'autant. La comparaison se fait avec une situation sans ce nouveau prix.",
       "criteres": [
         {
           "libelle": "Prix du carbone nécessaire",
@@ -614,7 +617,7 @@
             -0.5,
             -0.6
           ],
-          "revers": "il faut un prix deux fois plus haut, et le coût retombe quand même sur les salaires.",
+          "revers": "il faut un prix deux fois plus haut, et les entreprises finissent par répercuter le coût, surtout sur les salaires.",
           "interet": "les pertes sont plus faibles et moins inégales qu'en taxant les seuls ménages.",
           "cartes": [
             "tc_exonerations"
@@ -670,7 +673,7 @@
           ]
         }
       ],
-      "limites": "c'est un modèle, pas une prévision. Il compare à une situation sans cette nouvelle taxe et ne porte pas sur la composante carbone telle qu'elle existe. Il mesure seulement la consommation des ménages, pas les services publics que l'argent pourrait financer. Les moyennes cachent de gros écarts entre ménages. Ne pas reprendre la hausse n'est pas simulé ici, et reste un choix possible.",
+      "limites": "c'est un modèle, pas une prévision. Il compare à une situation sans cette nouvelle taxe et ne porte pas sur la composante carbone telle qu'elle existe. Il ne compte ni la perte de compétitivité des entreprises, ni les usines qui partiraient ailleurs. Il mesure seulement la consommation des ménages, pas les services publics que l'argent pourrait financer. Les moyennes cachent de gros écarts entre ménages. Ne pas reprendre la hausse n'est pas simulé ici, et reste un choix possible.",
       "source_ids": [
         "tc_insee_ia117"
       ]
@@ -701,7 +704,7 @@
       {
         "sujet": "L'Europe",
         "pour": 2,
-        "accroche_pour": "Mieux vaut monter par étapes que subir un choc en 2028.",
+        "accroche_pour": "Mieux vaut s'y préparer par une hausse annoncée que subir d'un coup le prix européen.",
         "contre": 2,
         "accroche_contre": "L'Europe ajoutera déjà son prix : pas besoin d'en remettre.",
         "cartes": [

@@ -2,7 +2,7 @@
   "id": "finances_deficit_3pct",
   "theme_id": "finances",
   "intitule": "Faut-il ramener le déficit public sous 3 % du PIB d'ici la fin du prochain quinquennat ?",
-  "contexte": "En 2025, le déficit public a atteint 5,1 % du PIB et la dette 115,7 % du PIB (Insee). Le Conseil de l'UE a constaté en juillet 2024 un déficit excessif de la France, le seuil européen étant de 3 % du PIB ; le Gouvernement vise un retour sous ce seuil en 2029. Pour 2026, il prévoit 5,4 %. Le budget 2027, qui affichait 5,0 % avant son adoption, a été adopté le 18 décembre 2026 avec l'article 49.3 et soumis au Conseil constitutionnel.",
+  "contexte": "En 2025, le déficit public a atteint 5,1 % du PIB et la dette 115,7 % du PIB (Insee). Le Conseil de l'UE a constaté en juillet 2024 un déficit excessif de la France, le seuil européen étant de 3 % du PIB ; le Gouvernement vise un retour sous ce seuil en 2029. Selon le rapport général de l'Assemblée, suivre la trajectoire de dépenses convenue avec l'Union ne le garantirait pas. Pour 2026, le Gouvernement prévoit 5,4 %. Le budget 2027, qui prévoit 5,0 %, a été adopté le 18 décembre 2026 avec l'article 49.3 et soumis au Conseil constitutionnel.",
   "indicateurs": [
     "finances_solde_public_pib",
     "finances_dette_publique_pib",
@@ -15,7 +15,7 @@
   },
   "arguments_pour": [
     {
-      "texte": "La charge d'intérêts de la dette publique passerait de 65,7 milliards d'euros en 2025 à 125,8 milliards d'euros en 2030 selon les prévisions associées au budget 2027, soit de 2,2 à 3,7 points de PIB.",
+      "texte": "La charge d'intérêts de la dette publique passerait de 65,7 milliards d'euros en 2025 à 125,8 milliards d'euros en 2030 selon les prévisions associées au budget 2027, soit de 2,2 à 3,7 points de PIB. Ce calcul suppose déjà la baisse du déficit prévue par le Gouvernement.",
       "nature": "projection",
       "source_ids": [
         "fin_an_rapport_general_plf2027_t1"
@@ -564,7 +564,7 @@
         {
           "id": "retraites_gel",
           "titre": "Ne pas revaloriser les retraites de base pendant un an",
-          "cadre": "Les retraites de base suivent normalement la hausse des prix, chaque 1er janvier. Ici, elles restent au même montant toute l'année 2027. Les retraites complémentaires ne sont pas concernées.",
+          "cadre": "Les retraites de base suivent normalement la hausse des prix, chaque 1er janvier. Ici, elles restent au même montant toute l'année 2027. Les retraites complémentaires ne sont pas concernées. Le budget de la Sécu 2027, voté en décembre, a fait l'autre choix : les pensions de base suivent les prix.",
           "type": "depense",
           "min": 4.5,
           "max": 5.9,
@@ -575,7 +575,8 @@
           "source_ids": [
             "mes_ccomptes_nov_2026",
             "mes_ipp_retraites",
-            "des_drees_retraites_2026"
+            "des_drees_retraites_2026",
+            "def_weka_lfss_2027"
           ],
           "cartes": [
             "qui_modestes",
@@ -588,7 +589,7 @@
         {
           "id": "fonctionnaires",
           "titre": "Ne pas remplacer un départ de fonctionnaire sur deux",
-          "cadre": "Quand deux agents publics partent, un seul est remplacé, dans l'État, les collectivités locales et les hôpitaux. L'économie grandit peu à peu : les 18,2 milliards par an ne sont atteints qu'en 2032.",
+          "cadre": "Quand deux agents publics partent, un seul est remplacé, dans l'État, les collectivités locales et les hôpitaux. L'économie grandit peu à peu : les 18,2 milliards par an ne sont atteints qu'en 2032, donc après 2029, la date visée pour revenir sous 3 %.",
           "type": "depense",
           "min": 18.2,
           "max": 18.2,
@@ -703,7 +704,7 @@
             "tva_abattement"
           ],
           "personnes": "tous les consommateurs, y compris les administrations, qui paient aussi la TVA.",
-          "calcul": "la direction du Trésor l'estime à 8,9 milliards. En retirant la TVA que les administrations se paient à elles-mêmes, il reste 7,5 milliards.",
+          "calcul": "la direction du Trésor l'estime à 8,9 milliards. Une partie est payée par les administrations elles-mêmes. En la retirant, nous arrivons à environ 7,5 milliards : c'est notre calcul.",
           "non_compte": "le calcul suppose que les gens achètent autant qu'avant. Une hausse des prix peut faire baisser les achats, donc le gain."
         },
         {
@@ -780,7 +781,7 @@
         {
           "id": "allegements",
           "titre": "Geler en 2027 les allègements de cotisations des employeurs",
-          "cadre": "Les employeurs paient moins de cotisations sur une partie des salaires, ce qui coûte 77,5 milliards en 2026. Cette aide grossit quand le Smic augmente. Avec le gel, son barème ne bouge pas en 2027. Le gouvernement l'avait prévu dans son projet de budget de la Sécu.",
+          "cadre": "Les employeurs paient moins de cotisations sur une partie des salaires, ce qui coûte 77,5 milliards en 2026. Cette aide grossit quand le Smic augmente. Avec le gel, son barème ne bouge pas en 2027. Le budget de la Sécu 2027, voté en décembre, le prévoit déjà : cette somme serait donc déjà prise.",
           "type": "recette",
           "min": 2.5,
           "max": 2.5,
@@ -791,7 +792,8 @@
           "source_ids": [
             "mes_ccomptes_nov_2026",
             "mes_cae_91",
-            "des_ccomptes_allegements_2025"
+            "des_ccomptes_allegements_2025",
+            "def_weka_lfss_2027"
           ],
           "cartes": [
             "depenses_ou_impots"
@@ -801,7 +803,7 @@
           "non_compte": "les emplois qui pourraient disparaître. La Cour juge cet effet plus limité qu'avant."
         }
       ],
-      "limites": "ce total est un ordre de grandeur, pas une prévision. Les montants datent d'avant le vote du budget 2027, qui reprend déjà une partie de ces mesures. Ils viennent d'études différentes, certains sont bruts, d'autres ne sont atteints qu'après plusieurs années, et l'effet sur la croissance n'est pas compté. L'effort réel pourrait être plus lourd : en comptant la hausse des intérêts et de la défense d'ici 2029, l'OFCE l'estime à environ 100 milliards. La liste ne contient que des mesures chiffrées par une source publique ou un institut de recherche : il en existe beaucoup d'autres."
+      "limites": "ce total est un ordre de grandeur, pas une prévision. Les montants datent d'avant le vote du budget 2027, qui reprend déjà une partie de ces mesures. Ils viennent d'études différentes, certains sont bruts, d'autres ne sont atteints qu'après plusieurs années, et l'effet sur la croissance n'est pas compté. Avec les chiffres de 2025, passer de 5,1 à 3 % du PIB demande environ 63 milliards, d'après notre calcul. L'effort réel pourrait être plus lourd : en comptant la hausse des intérêts et de la défense d'ici 2029, l'OFCE l'estime à environ 100 milliards. La liste ne contient que des mesures chiffrées par une source publique ou un institut de recherche : il en existe beaucoup d'autres."
     },
     "debat": [
       {
@@ -855,5 +857,6 @@
       "fonctionnaires_deja_essaye"
     ]
   },
-  "date_maj": "2026-12-25"
+  "date_maj": "2026-12-25",
+  "revision": 2
 }

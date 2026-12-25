@@ -2,14 +2,14 @@
   "id": "finances_impots_production",
   "theme_id": "finances",
   "intitule": "Faut-il poursuivre la baisse des impôts de production pesant sur les entreprises ?",
-  "contexte": "Les impôts de production (CVAE, cotisation foncière, C3S, taxes sur la masse salariale…) sont dus par les entreprises indépendamment de leurs bénéfices. Ils ont été réduits par les lois de finances pour 2021 et 2022, et la suppression de la CVAE a été reportée à 2030 par la loi de finances pour 2025. La loi de finances pour 2026 a renoncé à la baisse de CVAE que prévoyait le projet du Gouvernement. En 2025, ces impôts représentent 4,4 % du PIB en France contre 2,3 % dans l'UE (Eurostat).",
+  "contexte": "Les impôts de production (CVAE, cotisation foncière, C3S, taxes sur la masse salariale…) sont dus par les entreprises indépendamment de leurs bénéfices. Ils ont été réduits par les lois de finances pour 2021 et 2023, et la suppression de la CVAE a été reportée à 2030 par la loi de finances pour 2025. La loi de finances pour 2026 a renoncé à la baisse de CVAE que prévoyait le projet du Gouvernement. En 2025, ces impôts représentent 4,4 % du PIB en France contre 2,3 % dans l'UE (Eurostat).",
   "indicateurs": [
     "finances_impots_production_pib"
   ],
   "question_estimation": null,
   "arguments_pour": [
     {
-      "texte": "Selon une note du Conseil d'analyse économique (2019), ils pesaient 3,6 % de la valeur ajoutée des entreprises en France contre 0,5 % en Allemagne (une autre mesure que les 4,4 % du PIB cités plus haut), et figurent parmi les impôts les plus nuisibles à la productivité et aux exportations.",
+      "texte": "Selon une note du Conseil d'analyse économique (2019), hors taxes sur les salaires, ils pesaient en 2016 3,6 % de la valeur ajoutée des entreprises en France contre 0,5 % en Allemagne. C'est une autre mesure que les 4,4 % du PIB cités plus haut. La note les juge parmi les impôts les plus nuisibles à la productivité et aux exportations.",
       "nature": "fait",
       "source_ids": [
         "fin_cae_note_53_impots_production"
@@ -17,12 +17,12 @@
       "conclusion": "Ces impôts sont dus avant tout bénéfice et freinent les entreprises."
     },
     {
-      "texte": "De 2015 à 2025, l'écart avec l'Allemagne n'est passé que de 3,9 à 3,5 points de PIB, et celui avec la moyenne de l'UE est resté stable (2,0 puis 2,1 points), malgré les réductions de 2021 et 2022.",
+      "texte": "De 2019, avant les baisses, à 2025, l'écart avec l'Allemagne est passé de 4,2 à 3,5 points de PIB, et celui avec la moyenne de l'UE de 2,4 à 2,1 points.",
       "nature": "fait",
       "source_ids": [
         "fin_eurostat_impots_production_d29"
       ],
-      "conclusion": "Les baisses passées n'ont pas comblé le retard."
+      "conclusion": "L'écart avec les voisins s'est réduit, sans être comblé."
     }
   ],
   "arguments_contre": [
@@ -45,7 +45,7 @@
     }
   ],
   "consensus_experts": "partiel",
-  "consensus_note": "Une note du Conseil d'analyse économique (2019) juge ces impôts particulièrement nuisibles et recommandait de supprimer la C3S puis la CVAE, en jugeant la cotisation foncière peu distorsive. L'évaluation empirique de l'IPP (2025) ne trouve pas d'effet mesurable et robuste des baisses de 2021, en partie à cause du contexte de crise sanitaire : le diagnostic théorique est partagé, l'effet concret reste incertain.",
+  "consensus_note": "Une note du Conseil d'analyse économique (2019) juge ces impôts particulièrement nuisibles et recommandait de supprimer la C3S puis la CVAE, en jugeant la cotisation foncière peu distorsive. L'évaluation empirique de l'IPP (2025) ne trouve pas d'effet mesurable et robuste des baisses de 2021, en partie à cause du contexte de crise sanitaire : l'effet concret des baisses reste incertain.",
   "consensus_source_ids": [
     "fin_cae_note_53_impots_production",
     "fin_ipp_rapport_60_impots_production"
@@ -494,6 +494,7 @@
     }
   ],
   "date_maj": "2026-12-25",
+  "revision": 2,
   "parcours": {
     "enjeu": "Une entreprise paie un impôt sur ses bénéfices. Elle paie aussi des impôts qui ne dépendent pas de ses bénéfices : sur ses locaux, ses ventes, ses salaires ou la richesse qu'elle crée. Plusieurs ont été réduits. Faut-il continuer, et qui paierait à la place ?",
     "paris": [
@@ -527,7 +528,7 @@
     ],
     "reperes": [
       {
-        "texte": "Depuis 2021, ces impôts ont été réduits d'environ 10 milliards d'euros par an. Ils pèsent encore 4,4 % du PIB en 2025.",
+        "texte": "La baisse de 2021 représente environ 10 milliards d'euros par an. Ces impôts sont passés de 4,9 % du PIB en 2019 à 4,4 % en 2025.",
         "source_ids": [
           "ipr_plan_ipp",
           "fin_eurostat_impots_production_d29"
@@ -564,7 +565,7 @@
         "pour": 0,
         "accroche_pour": "Ils frappent avant tout bénéfice et freinent la production.",
         "contre": 0,
-        "accroche_contre": "Les baisses déjà faites ont eu peu d'effet mesuré, et aucun sur l'emploi à court terme.",
+        "accroche_contre": "Les baisses déjà faites ont eu peu d'effet mesuré, et aucun mesuré sur l'emploi à court terme.",
         "cartes": [
           "ipr_critique",
           "ipr_emploi"

@@ -14,7 +14,7 @@
   },
   "arguments_pour": [
     {
-      "texte": "Au 1er novembre 2026, 58 010 détenus vivaient dans une structure occupée à plus de 150 %, 9 297 dormaient sur un matelas au sol et 31,0 % seulement avaient une cellule individuelle (6 515 et 34,3 % un an plus tôt).",
+      "texte": "Au 1er novembre 2026, 58 010 détenus vivaient dans une structure occupée à plus de 150 %, 9 297 dormaient sur un matelas au sol et 31,0 % seulement avaient une cellule individuelle. Un an plus tôt, ils étaient 6 515 sur un matelas et 34,3 % en cellule individuelle.",
       "nature": "fait",
       "source_ids": [
         "jus_dap_mesure_incarceration_202611"
@@ -30,7 +30,7 @@
       "conclusion": "Les capacités ne suivent pas."
     },
     {
-      "texte": "Selon la Cour des comptes, la saturation conduit à utiliser aménagements et réductions de peine comme outil de gestion des flux, ce qui réduit l'efficacité de la sanction.",
+      "texte": "Selon la Cour des comptes, la saturation conduit à utiliser aménagements et réductions de peine comme outil de gestion des flux, ce qui réduit l'efficacité de la sanction. La Cour propose aussi une loi qui régule le nombre de détenus, en plus des places.",
       "nature": "fait",
       "source_ids": [
         "jus_cdc_execution_sanctions_2026"
@@ -442,6 +442,7 @@
     }
   ],
   "date_maj": "2026-12-25",
+  "revision": 2,
   "parcours": {
     "enjeu": "Les prisons françaises accueillent plus de personnes qu'elles n'ont de places. On peut construire, faire sortir plus tôt, ou envoyer moins de monde en détention. Faut-il d'abord construire beaucoup plus ?",
     "paris": [
@@ -490,7 +491,7 @@
     ],
     "reperes": [
       {
-        "texte": "Au 1er novembre 2026, il y avait 91 511 détenus pour 63 434 places, soit 28 077 personnes de trop. Parmi elles, 9 297 dormaient sur un matelas au sol.",
+        "texte": "Au 1er novembre 2026, il y avait 91 511 détenus pour 63 434 places, soit 28 077 détenus de plus que de places. Au total, 9 297 détenus dormaient sur un matelas au sol.",
         "source_ids": [
           "jus_dap_mesure_incarceration_202611"
         ],
@@ -501,8 +502,7 @@
       {
         "texte": "Le plan lancé en 2018 devait ajouter 15 471 places d'ici 2027. En novembre 2026, 6 111 l'étaient.",
         "source_ids": [
-          "jus_cdc_plan_15000_2025",
-          "jus_senat_avis_162_prisons_2026"
+          "jus_cdc_plan_15000_2025"
         ],
         "cartes": [
           "pri_plan",

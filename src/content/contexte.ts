@@ -22,7 +22,11 @@ export function construireContenu(raw: RawContent) {
     carteParId: new Map((bundle.cartes ?? []).map((c) => [c.id, c])),
     themeParId: new Map(bundle.themes.map((t) => [t.id, t])),
     questionParId: new Map(bundle.questions.map((q) => [q.id, q])),
-    questionsDuTheme: (theme_id: string) => bundle.questions.filter((q) => q.theme_id === theme_id),
+    questionsDuTheme: (theme_id: string) => {
+      const ordre = bundle.themes.find((t) => t.id === theme_id)?.chapitres?.flatMap((c) => c.questions.map((q) => q.id)) ?? []
+      const rang = (id: string) => (ordre.includes(id) ? ordre.indexOf(id) : ordre.length)
+      return bundle.questions.filter((q) => q.theme_id === theme_id).sort((a, b) => rang(a.id) - rang(b.id))
+    },
   }
 }
 

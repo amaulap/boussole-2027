@@ -1,46 +1,71 @@
-import { content } from '../content/load'
+import { content, questionsDuTheme } from '../content/load'
 import { href } from '../router'
 import './pages.css'
 
 export default function Accueil() {
-  const nbThemes = content.themes.length
+  const themes = [...content.themes].sort((a, b) => a.ordre - b.ordre)
+  const nbThemes = themes.length
   const nbQuestions = content.questions.length
   return (
     <section className="page" aria-labelledby="titre-accueil">
-      <h1 id="titre-accueil">Boussole 2027</h1>
-      <p className="chapo">
-        Un jeu pour te faire un avis <strong>éclairé, sourcé et personnel</strong> avant les élections de 2027.
-        L’app ne te dit jamais pour qui voter : elle rend visibles les faits, les arbitrages et tes propres préférences.
-      </p>
-      <p className="discret">
-        Contenu actuellement chargé : {nbThemes} {nbThemes > 1 ? 'quêtes' : 'quête'}, {nbQuestions}{' '}
-        {nbQuestions > 1 ? 'questions' : 'question'}.
-      </p>
-
-      <div className="actions">
+      <div className="accueil-tete">
+        <h1 id="titre-accueil">Boussole 2027</h1>
+        <p className="chapo">
+          Un jeu pour te faire un avis <strong>éclairé, sourcé et personnel</strong> avant les élections de 2027.
+        </p>
+        <p>
+          L’app ne te dit jamais pour qui voter : elle rend visibles les faits, les arbitrages et tes propres préférences.
+        </p>
         <a className="bouton" href={href({ nom: 'carte' })}>Commencer</a>
       </div>
 
+      <h2>{nbThemes} {nbThemes > 1 ? 'thèmes' : 'thème'}, {nbQuestions} {nbQuestions > 1 ? 'questions' : 'question'}</h2>
+      <ul className="tuiles">
+        {themes.map((t) => (
+          <li key={t.id} data-theme={t.id}>
+            <a href={href({ nom: 'carte' })}>
+              <span className="tuile-icone" aria-hidden="true">{t.icone}</span>
+              <strong>{t.titre}</strong>
+              <span>{questionsDuTheme(t.id).length} questions</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+
       <h2>Comment ça marche</h2>
-      <ol>
-        <li><strong>Choisis une quête</strong> : un grand thème (finances publiques, énergie, justice…).</li>
-        <li><strong>Fais un pari</strong> sur un chiffre, sans te renseigner avant. Puis découvre le vrai, avec sa source.</li>
+      <ol className="pas">
         <li>
-          <strong>Regarde où on en est</strong> : les faits clés, un petit jeu quand le sujet s’y prête, et des{' '}
-          <strong>cartes</strong> qui répondent aux questions qu’on se pose. Tu ouvres celles qui t’intriguent.
-          Les mots <a href={href({ nom: 'lexique' })}>expliqués</a> se touchent aussi.
+          <span aria-hidden="true">🎲</span>
+          <div><strong>Fais un pari</strong> sur un chiffre, sans te renseigner avant. Puis découvre le vrai, avec sa source.</div>
         </li>
         <li>
-          <strong>Écoute les deux camps</strong>, face à face sur les vrais points de désaccord. Chaque argument est
-          étiqueté « fait », « projection » ou « valeur ».
+          <span aria-hidden="true">🔎</span>
+          <div>
+            <strong>Regarde où on en est</strong> : les faits clés, un petit jeu quand le sujet s’y prête, et des{' '}
+            <strong>cartes</strong> qui répondent aux questions qu’on se pose. Les mots{' '}
+            <a href={href({ nom: 'lexique' })}>expliqués</a> se touchent aussi.
+          </div>
         </li>
         <li>
-          <strong>Donne ta position</strong> (de « fortement contre » à « fortement pour ») et l’importance que tu accordes
-          à la question. Tu peux aussi répondre « je ne sais pas ».
+          <span aria-hidden="true">💬</span>
+          <div>
+            <strong>Écoute les deux camps</strong>, face à face sur les vrais points de désaccord. Chaque argument est
+            étiqueté « fait », « projection » ou « valeur ».
+          </div>
         </li>
         <li>
-          <strong>À la fin seulement, les noms apparaissent</strong> : tu vois avec qui tu es d’accord, sur quoi, et à quel point ce
-          résultat dépend du poids que tu donnes à chaque thème.
+          <span aria-hidden="true">🧭</span>
+          <div>
+            <strong>Donne ta position</strong>, et l’importance que tu accordes à la question. Tu peux aussi répondre
+            « je ne sais pas ».
+          </div>
+        </li>
+        <li>
+          <span aria-hidden="true">🎭</span>
+          <div>
+            <strong>À la fin seulement, les noms apparaissent</strong> : tu vois avec qui tu es d’accord, sur quoi, et à quel
+            point ce résultat dépend du poids que tu donnes à chaque thème.
+          </div>
         </li>
       </ol>
 
