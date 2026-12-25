@@ -790,7 +790,7 @@
         "pour": 1,
         "accroche_pour": "Si la demande monte vite, l'éolien aide à contenir les coûts.",
         "contre": 1,
-        "accroche_contre": "Si elle stagne, on produit en trop et on vend sous le coût de production à long terme.",
+        "accroche_contre": "Si elle stagne, on produit en trop et on vend l'électricité moins cher que ce qu'elle coûte à produire sur la durée.",
         "cartes": [
           "eol_couts_systeme",
           "eol_scenarios"

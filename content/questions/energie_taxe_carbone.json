@@ -66,7 +66,7 @@
     }
   ],
   "consensus_experts": "partiel",
-  "consensus_note": "Les économistes du Conseil d'analyse économique considèrent la tarification du carbone comme l'instrument le plus efficace, à condition de redistribuer les recettes pour la rendre juste. Le Haut Conseil pour le climat demande de « préciser le rôle de la fiscalité des énergies et du signal-prix » et souligne les difficultés d'investissement des ménages modestes. En 2019, le premier recommandait de poursuivre la hausse. Aucun des deux ne fixe aujourd'hui de calendrier.",
+  "consensus_note": "Les économistes du Conseil d'analyse économique considèrent la tarification du carbone comme l'instrument le plus efficace, à condition de redistribuer les recettes pour la rendre juste. Le Haut Conseil pour le climat demande de « préciser le rôle de la fiscalité des énergies et du signal-prix » et souligne les difficultés d'investissement des ménages modestes. En 2019, le Conseil d'analyse économique recommandait de poursuivre la hausse. Dans ces deux textes, aucun calendrier de reprise n'est fixé.",
   "consensus_source_ids": [
     "ene_cae_note50_2019",
     "ene_hcc_avis_snbc3_2026"

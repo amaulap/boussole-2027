@@ -7,7 +7,8 @@ import { resolve } from 'node:path'
 import { parseContent, type RawContent } from '../src/content/parse'
 import { lireContenuBrut } from './lire-contenu'
 
-const root = resolve(import.meta.dirname, '..', 'content')
+/** BOUSSOLE_CONTENU : valider un autre dossier (un brouillon assemblé à part, avant de l'ajouter au contenu). */
+const root = process.env.BOUSSOLE_CONTENU ?? resolve(import.meta.dirname, '..', 'content')
 const strict = process.argv.includes('--strict') || process.env.BOUSSOLE_STRICT === '1'
 
 let brut: RawContent

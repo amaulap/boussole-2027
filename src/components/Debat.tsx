@@ -30,11 +30,11 @@ export default function Debat({ q, parcours, graine, votes, onVote }: {
           graine ^ (0x9e3779b9 + k),
         )
         return (
-          <section key={k} className="duel" aria-labelledby={`duel-${k}`}>
+          <section key={k} className="duel" data-ancre={`debat:${k}`} aria-labelledby={`duel-${k}`}>
             <h3 id={`duel-${k}`}><span className="muet">Sujet {i + 1} sur {duels.length} ·</span> {d.sujet}</h3>
             <div className="duel-camps">
               {camps.map((c) => (
-                <details key={c.camp} className="duel-camp">
+                <details key={c.camp} className="duel-camp" data-ancre={`${c.camp}:${c.camp === 'pour' ? d.pour : d.contre}`}>
                   <summary>
                     <span><span className="camp">{c.camp === 'pour' ? 'Pour la mesure' : 'Contre la mesure'}</span>{insecables(c.accroche)}</span>
                   </summary>
@@ -60,7 +60,7 @@ export default function Debat({ q, parcours, graine, votes, onVote }: {
 export function BilanDebat({ parcours, votes }: { parcours: ParcoursInteractif; votes: Votes }) {
   if (Object.keys(votes).length === 0) return null
   return (
-    <div className="carte">
+    <div className="carte" data-prive>
       <h3>Ce qui t’a parlé dans le débat</h3>
       <ul>
         {parcours.debat.map((d, k) => votes[k] && <li key={k}>{insecables(`${d.sujet} : ${LIBELLES[votes[k]].toLowerCase()}`)}</li>)}

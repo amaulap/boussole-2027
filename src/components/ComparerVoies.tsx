@@ -31,7 +31,7 @@ export default function ComparerVoies({ v, graine }: { v: Voies; graine: number 
         ))}
       </div>
       {o && (
-        <div className="pile" aria-live="polite">
+        <div className="pile" aria-live="polite" data-ancre={`voie:${o.id}`}>
           <p><strong>Concrètement :</strong> <TexteLexique key={o.id} texte={o.cadre} /></p>
           {v.criteres.some((c) => c.aujourdhui !== undefined) && (
             <p className="voies-legende petit"><span className="pari-barre" /> Aujourd’hui <span className="pari-barre reel" /> Avec ce chemin</p>

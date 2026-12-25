@@ -128,7 +128,7 @@ function Parcours({ q }: { q: Question }) {
       </header>
 
       {etapes.slice(0, nbVisibles).map((e, i) => (
-        <section key={e.cle} className="etape pile" aria-labelledby={`etape-${e.cle}`}>
+        <section key={e.cle} className="etape pile" data-ancre={`etape:${e.cle}`} data-prive={e.cle === 'reponse' ? true : undefined} aria-labelledby={`etape-${e.cle}`}>
           <h2 id={`etape-${e.cle}`} tabIndex={-1} ref={(el) => { titres.current[i] = el }}>
             {e.icone && <span className="etape-icone" aria-hidden="true">{e.icone}</span>}
             <span><span className="etape-numero">Étape {i + 1} sur {etapes.length}</span> {e.titre}</span>

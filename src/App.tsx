@@ -2,6 +2,7 @@ import { useEffect, useLayoutEffect, useRef } from 'react'
 import { useRoute, href, type Route } from './router'
 import { contientFactice, questionParId } from './content/load'
 import BarriereErreur from './components/BarriereErreur'
+import Commenter from './components/Commenter'
 import Accueil from './screens/Accueil'
 import Carte from './screens/Carte'
 import QuestionFlow from './screens/QuestionFlow'
@@ -108,6 +109,7 @@ export default function App() {
           {route.nom === 'parametres' && <Parametres />}
         </BarriereErreur>
       </main>
+      <Commenter />
     </div>
   )
 }

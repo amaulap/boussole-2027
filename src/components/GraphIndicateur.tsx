@@ -11,7 +11,7 @@ import {
 } from 'recharts'
 import type { Indicateur } from '../content/schemas'
 import { indicateurParId } from '../content/load'
-import { enUnite, formatEcart, formatNombre, formatPeriode, formatValeur } from '../util/format'
+import { enUnite, formatBarre, formatEcart, formatNombre, formatPeriode, formatValeur } from '../util/format'
 import { insecables } from '../util/lexique'
 import { nomPays } from '../util/pays'
 import EtiquetteNature from './EtiquetteNature'
@@ -47,6 +47,27 @@ function resumeSerie(ind: Indicateur): string {
   return `${ind.titre} : de ${formatValeur(premier.valeur, ind.unite)} en ${formatPeriode(premier.periode)} à ${formatValeur(dernier.valeur, ind.unite)} en ${formatPeriode(dernier.periode)} (${s.length} points).`
 }
 
+/** Une série n'est une évolution que si chaque point porte une année ; sinon ce sont des catégories (« Gaz », « Charbon »…). */
+const estChronologique = (ind: Indicateur) => ind.serie.every((p) => /\b(19|20)\d{2}\b/.test(p.periode))
+
+/** Des catégories se comparent avec des barres : une courbe laisserait croire que l'une suit l'autre. */
+function Categories({ ind }: { ind: Indicateur }) {
+  const max = Math.max(...ind.serie.map((p) => Math.abs(p.valeur)))
+  return (
+    <dl className="pari-barres">
+      {ind.serie.map((p) => (
+        <div key={p.periode}>
+          <dt>{insecables(p.periode)}</dt>
+          <dd>
+            <span className="pari-barre reel" style={{ width: `${max === 0 ? 0 : (Math.abs(p.valeur) / max) * 100}%` }} />
+            <strong>{formatBarre(p.valeur, max)}</strong>
+          </dd>
+        </div>
+      ))}
+    </dl>
+  )
+}
+
 /** Deux dates ne font pas une tendance : on écrit les deux valeurs et l'écart, sans courbe. */
 function DeuxValeurs({ ind }: { ind: Indicateur }) {
   const [a, b] = ind.serie
@@ -67,7 +88,7 @@ export default function GraphIndicateur({ indicateur: ind }: { indicateur: Indic
   const sourcesComp = [...new Set((ind.comparaisons_ue ?? []).map((c) => c.source_id))]
   const titreId = `ind-${ind.id}`
   return (
-    <article className="carte indicateur" aria-labelledby={titreId}>
+    <article className="carte indicateur" data-ancre={`indicateur:${ind.id}`} aria-labelledby={titreId}>
       <header className="indicateur-entete">
         <h3 id={titreId}>{insecables(ind.titre)}</h3>
         <EtiquetteNature nature={ind.nature} />
@@ -78,7 +99,7 @@ export default function GraphIndicateur({ indicateur: ind }: { indicateur: Indic
         <p className="hypotheses"><strong>Hypothèses de la projection :</strong> {ind.hypotheses}</p>
       )}
 
-      {ind.serie.length === 2 ? <DeuxValeurs ind={ind} /> : ind.serie.length > 2 ? (
+      {ind.serie.length === 2 ? <DeuxValeurs ind={ind} /> : ind.serie.length > 2 && !estChronologique(ind) ? <Categories ind={ind} /> : ind.serie.length > 2 ? (
         <figure className="graphe">
           <div role="img" aria-label={`Graphique d’évolution. ${resumeSerie(ind)}`}>
             <ResponsiveContainer width="100%" height={220}>
@@ -128,7 +149,7 @@ export default function GraphIndicateur({ indicateur: ind }: { indicateur: Indic
         <table>
           <caption className="sr-only">{ind.titre} ({ind.unite})</caption>
           <thead>
-            <tr><th scope="col">Période</th><th scope="col">Valeur ({ind.unite})</th></tr>
+            <tr><th scope="col">{estChronologique(ind) ? 'Période' : 'Catégorie'}</th><th scope="col">Valeur ({ind.unite})</th></tr>
           </thead>
           <tbody>
             {ind.serie.map((p) => (

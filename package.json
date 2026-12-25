@@ -1,7 +1,7 @@
 {
   "name": "boussole-2027",
   "private": true,
-  "version": "3.0.0",
+  "version": "3.0.1",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -9,6 +9,8 @@
     "validate-content:strict": "tsx scripts/validate-content.ts --strict",
     "check-sources": "tsx scripts/check-sources.ts",
     "compare-echelles": "tsx scripts/compare-echelles.ts",
+    "creer-formulaire": "tsx scripts/creer-formulaire.ts",
+    "retours": "tsx scripts/retours.ts",
     "appliquer-via-parti": "tsx scripts/appliquer-via-parti.ts",
     "prebuild": "npm run validate-content:strict",
     "build": "tsc -b && vite build",

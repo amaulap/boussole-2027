@@ -21,6 +21,13 @@ it('trace une courbe à partir de trois valeurs', () => {
   expect(screen.getByRole('img')).toBeTruthy()
 })
 
+it('compare des catégories avec des barres, sans courbe', () => {
+  render(<GraphIndicateur indicateur={ind([['Gaz', 400], ['Charbon', 900], ['Nucléaire', 6]].map(([periode, valeur]) => ({ periode: String(periode), valeur: Number(valeur) })))} />)
+  expect(screen.queryByRole('img')).toBeNull()
+  expect(screen.getAllByText('Charbon').length).toBeGreaterThan(0)
+  expect(screen.getByText('Catégorie')).toBeTruthy()
+})
+
 it('sépare le fait de ce que le camp en conclut', () => {
   render(<CarteArgument argument={{ texte: 'Un fait.', conclusion: 'Un avis.', nature: 'fait', source_ids: [] } as unknown as Argument} camp="pour" />)
   expect(screen.getByText('Ce que ce camp en conclut :').parentElement?.textContent).toContain('Un avis.')

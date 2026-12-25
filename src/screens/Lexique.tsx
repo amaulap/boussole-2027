@@ -37,7 +37,7 @@ export default function Lexique({ id }: { id?: string }) {
       {termes.map((t) => {
         const liees = questions.get(t.id) ?? []
         return (
-          <article key={t.id} id={`terme-${t.id}`} className="carte terme">
+          <article key={t.id} id={`terme-${t.id}`} className="carte terme" data-ancre={`lexique:${t.id}`}>
             <h2>{t.terme}</h2>
             <p>{t.definition}</p>
             <p><strong>Pourquoi ça compte :</strong> {t.pourquoi}</p>

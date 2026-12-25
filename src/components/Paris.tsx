@@ -28,7 +28,7 @@ export default function Paris({ q, parcours, verrouille }: { q: Question; parcou
         const ind = indicateurParId.get(p.indicateur_id)
         if (!ind) return <p key={p.id} className="alerte">Donnée non disponible.</p>
         return (
-          <article key={p.id} className="carte pari">
+          <article key={p.id} className="carte pari" data-ancre={`pari:${p.id}`}>
             <p className="camp">{i === 0 ? 'Ton pari' : `Pari bonus ${i} sur ${parcours.paris.length - 1} · facultatif`}</p>
             <h3><TexteLexique texte={p.enonce} /></h3>
             <UnPari q={q} pari={p} ind={ind} valeurs={joues[i]} montrer={verrouille} />
@@ -107,7 +107,7 @@ function ReponseCurseur({ pari, ind, devine }: { pari: PariCurseur; ind: Indicat
       )}
       <dl className="pari-barres">
         {lignes.map((l) => (
-          <div key={l.nom}>
+          <div key={l.nom} data-prive={l.reel ? undefined : true}>
             <dt>{l.nom}</dt>
             <dd>
               <span className={l.reel ? 'pari-barre reel' : 'pari-barre'} style={{ width: largeur(l.v) }} />

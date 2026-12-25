@@ -48,7 +48,7 @@ export default function ChoixMesures({ s, graine, sujet }: { s: Simulateur; grai
         {melanger(s.mesures, graine ^ 0x2545f491).map((m) => {
           const pris = choix.includes(m.id)
           return (
-            <li key={m.id} className={pris ? 'mesure prise' : 'mesure'}>
+            <li key={m.id} data-ancre={`mesure:${m.id}`} className={pris ? 'mesure prise' : 'mesure'}>
               <button
                 type="button" aria-pressed={pris}
                 onClick={() => setChoix((c) => (pris ? c.filter((x) => x !== m.id) : [...c, m.id]))}
@@ -80,7 +80,7 @@ export default function ChoixMesures({ s, graine, sujet }: { s: Simulateur; grai
         })}
       </ul>
       {prises.length > 0 && (
-        <div className="alerte">
+        <div className="alerte" data-prive>
           <p><strong>Ton budget touche :</strong></p>
           <ul>{prises.map((m) => <li key={m.id}>{m.public}</li>)}</ul>
         </div>

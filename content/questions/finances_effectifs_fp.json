@@ -15,7 +15,7 @@
   },
   "arguments_pour": [
     {
-      "texte": "La masse salariale publique pèse 12,4 % du PIB en France en 2025, contre 10,3 % en moyenne dans l'UE et 8,5 % en Allemagne (Eurostat). Selon la Cour des comptes, l'écart avec l'Allemagne vient surtout de l'hôpital : là-bas, tous ses agents ont un contrat de droit privé.",
+      "texte": "La masse salariale publique pèse 12,4 % du PIB en France en 2025, contre 10,3 % en moyenne dans l'UE et 8,5 % en Allemagne (Eurostat). Selon la Cour des comptes, l'écart avec l'Allemagne vient surtout de l'hôpital : en Allemagne, tout le personnel hospitalier a un contrat de droit privé.",
       "nature": "fait",
       "source_ids": [
         "fin_eurostat_remuneration_salaries",

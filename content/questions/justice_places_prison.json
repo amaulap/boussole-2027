@@ -502,7 +502,8 @@
       {
         "texte": "Le plan lancé en 2018 devait ajouter 15 471 places d'ici 2027. En novembre 2026, 6 111 l'étaient.",
         "source_ids": [
-          "jus_cdc_plan_15000_2025"
+          "jus_cdc_plan_15000_2025",
+          "jus_senat_avis_162_prisons_2026"
         ],
         "cartes": [
           "pri_plan",

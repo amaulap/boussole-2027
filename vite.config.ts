@@ -1,5 +1,6 @@
 import react from '@vitejs/plugin-react'
 import { VitePWA } from 'vite-plugin-pwa'
+import paquet from './package.json' with { type: 'json' }
 import { defineConfig } from 'vitest/config'
 
 /**
@@ -31,6 +32,7 @@ export const manifeste = {
 // https://vite.dev/config/
 export default defineConfig({
   base: './',
+  define: { __VERSION__: JSON.stringify(paquet.version) },
   plugins: [
     react(),
     VitePWA({

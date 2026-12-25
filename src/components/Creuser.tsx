@@ -9,6 +9,7 @@ import { ANGLES, type Carte } from '../content/schemas'
 import { store, useEtat } from '../state/store'
 import { melanger, nouvelleGraine } from '../util/aleatoire'
 import { insecables } from '../util/lexique'
+import Commenter from './Commenter'
 import SourcesDepliables from './SourcesDepliables'
 import TexteLexique from './TexteLexique'
 
@@ -96,7 +97,7 @@ function FenetreCarte({ depart, onFermer }: { depart: string; onFermer: () => vo
   const suite = existantes(c.suite)
   return createPortal(
     <dialog
-      ref={ref} className="fenetre-lexique fenetre-carte" aria-labelledby="fenetre-carte-titre"
+      ref={ref} className="fenetre-lexique fenetre-carte" data-ancre={`carte:${c.id}`} aria-labelledby="fenetre-carte-titre"
       onClose={(e) => { if (e.target === e.currentTarget) onFermer() }}
       onClick={(e) => { if (e.target === e.currentTarget) fermer() }}
     >
@@ -123,6 +124,7 @@ function FenetreCarte({ depart, onFermer }: { depart: string; onFermer: () => vo
           </div>
         )}
         <button type="button" className="bouton" onClick={fermer}>Revenir à la question</button>
+        <Commenter />
       </div>
     </dialog>,
     document.body,

@@ -8,6 +8,7 @@ import { lexique } from '../content/load'
 import type { Terme } from '../content/schemas'
 import { href } from '../router'
 import { decouper, insecables } from '../util/lexique'
+import Commenter from './Commenter'
 import SourcesDepliables from './SourcesDepliables'
 
 export default function TexteLexique({ texte }: { texte: string }) {
@@ -53,6 +54,7 @@ function FenetreDefinition({ terme: t, onFermer }: { terme: Terme; onFermer: () 
     <dialog
       ref={ref}
       className="fenetre-lexique"
+      data-ancre={`lexique:${t.id}`}
       aria-labelledby="fenetre-lexique-titre"
       onClose={onFermer}
       onClick={(e) => { if (e.target === e.currentTarget) fermer() }}
@@ -66,6 +68,7 @@ function FenetreDefinition({ terme: t, onFermer }: { terme: Terme; onFermer: () 
           <button type="button" className="bouton" onClick={fermer}>Compris</button>
           <a className="bouton bouton-secondaire" href={href({ nom: 'lexique', id: t.id })} onClick={fermer}>Voir le lexique</a>
         </div>
+        <Commenter />
       </div>
     </dialog>
   )

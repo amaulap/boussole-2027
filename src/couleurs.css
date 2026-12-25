@@ -16,11 +16,29 @@
 [data-theme='finances'] { --accent: #0a666b; --accent-doux: #d2eeec; --fond: #eff9f8; --surface-2: #e6f4f3; --bordure: #b9d6d5; }
 [data-theme='energie'] { --accent: #914500; --accent-doux: #ffe3c2; --fond: #fff8ef; --surface-2: #fdf0e0; --bordure: #e5cdb1; }
 [data-theme='justice'] { --accent: #6b3a99; --accent-doux: #eadcf8; --fond: #f9f5fd; --surface-2: #f2eafa; --bordure: #d6c6e6; }
+[data-theme='economie'] { --accent: #155a95; --accent-doux: #d1e7fa; --fond: #f5f9fc; --surface-2: #eaf1f8; --bordure: #b9cbda; }
+[data-theme='sante'] { --accent: #9b2442; --accent-doux: #f8d3dc; --fond: #fcf5f7; --surface-2: #f8eaed; --bordure: #dab9c1; }
+[data-theme='immigration'] { --accent: #715c09; --accent-doux: #faf2d1; --fond: #fcfbf5; --surface-2: #f8f5ea; --bordure: #dad3b9; }
+[data-theme='retraites'] { --accent: #8c2f74; --accent-doux: #f5d6ed; --fond: #fcf5fb; --surface-2: #f8eaf4; --bordure: #dab9d1; }
+[data-theme='education'] { --accent: #3948aa; --accent-doux: #d6daf5; --fond: #f5f6fc; --surface-2: #eaecf8; --bordure: #b9beda; }
+[data-theme='europe'] { --accent: #0e627e; --accent-doux: #d1f0fa; --fond: #f5fbfc; --surface-2: #eaf4f8; --bordure: #b9d1da; }
+[data-theme='logement'] { --accent: #953720; --accent-doux: #f9dad2; --fond: #fcf6f5; --surface-2: #f8edea; --bordure: #dac0b9; }
+[data-theme='institutions'] { --accent: #594497; --accent-doux: #dfd9f2; --fond: #f7f5fc; --surface-2: #edeaf8; --bordure: #c1b9da; }
+[data-theme='agriculture'] { --accent: #256b1f; --accent-doux: #d8f6d5; --fond: #f5fcf5; --surface-2: #ebf8ea; --bordure: #bcdab9; }
 @media (prefers-color-scheme: dark) {
   :root { --fond: #12121f; --surface: #1b1b2d; --surface-2: #25253b; --texte: #ebebf7; --texte-muet: #b3b3cb; --bordure: #414160; --accent: #b6bcff; --accent-texte: #14152e; --accent-doux: #2d3059; }
   [data-theme='finances'] { --accent: #79d6d2; --accent-texte: #06282a; --accent-doux: #13403f; --fond: #0c1a1b; --surface: #132627; --surface-2: #1a3233; --bordure: #315052; }
   [data-theme='energie'] { --accent: #ffc078; --accent-texte: #331a00; --accent-doux: #4d3010; --fond: #1b140c; --surface: #281e13; --surface-2: #35291b; --bordure: #5a4730; }
   [data-theme='justice'] { --accent: #d5b5f8; --accent-texte: #29113f; --accent-doux: #42295c; --fond: #171020; --surface: #22182f; --surface-2: #2e213e; --bordure: #503d66; }
+  [data-theme='economie'] { --accent: #81bdf1; --accent-texte: #081b2b; --accent-doux: #1b3246; --fond: #0d151c; --surface: #151f28; --surface-2: #1e2c38; --bordure: #374b5c; }
+  [data-theme='sante'] { --accent: #f391a9; --accent-texte: #2b0811; --accent-doux: #461b26; --fond: #1c0d11; --surface: #28151a; --surface-2: #381e25; --bordure: #5c3741; }
+  [data-theme='immigration'] { --accent: #ebca47; --accent-texte: #2b2408; --accent-doux: #463e1b; --fond: #1c190d; --surface: #282415; --surface-2: #38331e; --bordure: #5c5537; }
+  [data-theme='retraites'] { --accent: #f38fda; --accent-texte: #2b0822; --accent-doux: #461b3b; --fond: #1c0d18; --surface: #281523; --surface-2: #381e32; --bordure: #5c3753; }
+  [data-theme='education'] { --accent: #95a2f3; --accent-texte: #080c2b; --accent-doux: #1b2046; --fond: #0d0f1c; --surface: #151828; --surface-2: #1e2238; --bordure: #373c5c; }
+  [data-theme='europe'] { --accent: #68cdee; --accent-texte: #08222b; --accent-doux: #1b3b46; --fond: #0d181c; --surface: #152328; --surface-2: #1e3238; --bordure: #37535c; }
+  [data-theme='logement'] { --accent: #f29d88; --accent-texte: #2b0f08; --accent-doux: #46231b; --fond: #1c100d; --surface: #281915; --surface-2: #38241e; --bordure: #5c3f37; }
+  [data-theme='institutions'] { --accent: #b09af4; --accent-texte: #11082b; --accent-doux: #261b46; --fond: #110d1c; --surface: #1a1528; --surface-2: #251e38; --bordure: #41375c; }
+  [data-theme='agriculture'] { --accent: #55eb47; --accent-texte: #0b2b08; --accent-doux: #1e461b; --fond: #0e1c0d; --surface: #172815; --surface-2: #21381e; --bordure: #3b5c37; }
 }
 
 /* ---------- Bandeau : une seule ligne, qui défile sur téléphone ---------- */
@@ -101,3 +119,17 @@
 .pari { border-color: var(--accent); }
 .pari-valeur { color: var(--accent); font-size: 2.1rem; }
 .pari-barre.reel { background: var(--accent); }
+
+/* ---------- Commenter un passage ---------- */
+.commenter { position: fixed; right: 0.75rem; bottom: 0.75rem; z-index: 5; max-width: min(26rem, calc(100vw - 1.5rem)); }
+.commenter-bouton { box-shadow: 0 2px 10px rgb(0 0 0 / 0.25); }
+.commenter-panneau { padding: 0.9rem 1rem; border: 2px solid var(--accent); border-radius: var(--rayon); background: var(--surface); box-shadow: 0 4px 20px rgb(0 0 0 / 0.3); }
+.commenter-panneau p { margin: 0 0 0.5rem; }
+.commenter-panneau blockquote { margin: 0 0 0.5rem; padding-left: 0.75rem; border-left: 4px solid var(--accent); max-height: 7.5rem; overflow: auto; }
+dialog .commenter { position: sticky; right: auto; margin-top: 1rem; max-width: none; text-align: right; }
+dialog .commenter-panneau { text-align: left; }
+.commenter .lien { min-height: var(--cible); padding: 0 0.5rem; border: 0; background: none; color: var(--accent); font: inherit; text-decoration: underline; cursor: pointer; }
+[data-choix] main, [data-choix] dialog { cursor: crosshair; }
+[data-choix] :is(main, dialog) :is(p, li, dt, dd, td, th, h1, h2, h3, h4, summary, button, figure):hover:not(:has(:is(p, li, dt, dd, td, th, h1, h2, h3, h4, summary, button, figure):hover)):not(.commenter *) { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+.app .contenu { padding-bottom: 5rem; }
+@media print { .commenter { display: none; } }

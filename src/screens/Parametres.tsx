@@ -1,3 +1,4 @@
+import { ADRESSE_FORMULAIRE } from '../util/adresseFormulaire'
 import { useState } from 'react'
 import { STORAGE_KEY, store, useEtat } from '../state/store'
 import './pages.css'
@@ -44,6 +45,12 @@ export default function Parametres() {
         Tout reste sur ton appareil. Pas de compte, pas de serveur, pas de traqueur : l’app n’envoie aucune donnée nulle
         part.
       </p>
+      {ADRESSE_FORMULAIRE && (
+        <p>
+          Le bouton « Commenter » ouvre un formulaire sur un autre site, Tally. Ce que tu y écris part chez Tally quand tu
+          l’envoies, avec le passage choisi, son emplacement et la version de l’app. Jamais tes réponses ni tes résultats.
+        </p>
+      )}
 
       <h2>Ce qui est stocké</h2>
       <p>

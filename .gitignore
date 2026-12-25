@@ -22,3 +22,7 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Retours des lecteurs : jamais publiés
+retours/
+.env.local*
