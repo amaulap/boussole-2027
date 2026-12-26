@@ -1,0 +1,33 @@
+{
+  "id": "institutions_simulation_2017",
+  "titre": "Sièges du premier camp avec les voix de 2017, selon la règle",
+  "unite": "% des sièges",
+  "serie": [
+    {
+      "periode": "Vraie règle",
+      "valeur": 60
+    },
+    {
+      "periode": "Listes par département",
+      "valeur": 35
+    },
+    {
+      "periode": "Un quart de sièges pour corriger",
+      "valeur": 45
+    },
+    {
+      "periode": "Moitié listes, moitié circonscriptions",
+      "valeur": 49
+    },
+    {
+      "periode": "Un quart avec les voix non utilisées",
+      "valeur": 64
+    }
+  ],
+  "source_ids": [
+    "pro_terranova"
+  ],
+  "nature": "projection",
+  "note_methodo": "Simulation de Terra Nova (2023), un cercle de réflexion favorable à un système mixte. Elle suppose que les gens auraient voté pareil avec une autre règle, ce qui n'est pas sûr. Le premier camp compte ses alliés proches : c'est plus large que la seule formation arrivée en tête.",
+  "hypotheses": "Les électeurs auraient voté comme en 2017, et les partis auraient fait les mêmes alliances, même avec une autre règle."
+}

@@ -1,0 +1,773 @@
+[
+  {
+    "id": "pro_an_fiche3",
+    "organisme": "Assemblée nationale",
+    "titre": "Fiche n° 3 : L'élection des députés",
+    "url": "https://www.assemblee-nationale.fr/dyn/synthese/deputes-groupes-parlementaires/l-election-des-deputes",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "« Les députés sont élus au suffrage universel direct, au scrutin uninominal majoritaire à deux tours » ; « Pour être élu dès le premier tour, il faut obtenir la majorité absolue, c'est-à-dire plus de la moitié des suffrages exprimés, et un nombre de suffrages au moins égal au quart des électeurs inscrits » ; second tour : « au moins égal à 12,5 % des électeurs inscrits » ; « la majorité relative suffit » ; circonscriptions : « leur nombre varie ainsi selon les départements de 1 à 21 » ; « le troisième mardi de juin de la cinquième année qui suit son élection » ; droit de dissolution (article 12). 577 députés."
+  },
+  {
+    "id": "pro_int_2002",
+    "organisme": "Ministère de l’Intérieur",
+    "titre": "Élections législatives 2002, résultats (data.gouv.fr), feuille « France entière T1T2 »",
+    "url": "https://static.data.gouv.fr/resources/elections-legislatives-2002-resultats-572065/49e60cb4-6dd5-4dee-9246-c8cc606b84e3/20140507-035940/96f64b379471595907b6abb0267e7b9e36a1d9ccd06521e377c8330c3130de.xls",
+    "date_consultation": "2026-12-26",
+    "type": "statistique_officielle",
+    "note": "Nuance arrivée en tête des voix au premier tour : 33,37 % des exprimés, 355 sièges sur 577 (46 au premier tour, 309 au second)."
+  },
+  {
+    "id": "pro_int_2007",
+    "organisme": "Ministère de l’Intérieur",
+    "titre": "Élections législatives 2007, résultats (data.gouv.fr), feuille « France entière T1T2 »",
+    "url": "https://static.data.gouv.fr/resources/elections-legislatives-2007-resultats-572071/a837f4dc-cc0e-410a-9533-dd0b762143d5/20140507-035941/0c89caeccc170effac852b1ffa2e3b318827fa7b0fd418c92b66ed8f986aef.xls",
+    "date_consultation": "2026-12-26",
+    "type": "statistique_officielle",
+    "note": "Nuance arrivée en tête des voix au premier tour : 39,54 % des exprimés, 313 sièges sur 577."
+  },
+  {
+    "id": "pro_int_2012",
+    "organisme": "Ministère de l’Intérieur",
+    "titre": "Élections législatives 2012, résultats (data.gouv.fr), feuille « France entière T1T2 »",
+    "url": "https://static.data.gouv.fr/resources/elections-legislatives-2012-resultats-572077/b0a41623-d375-428d-b988-75f336b37361/20140507-035944/7e916e0ab5bf0dc817a679c838dae7c2db500c1f8e831f09a6d157078860c9.xls",
+    "date_consultation": "2026-12-26",
+    "type": "statistique_officielle",
+    "note": "Nuance arrivée en tête des voix au premier tour : 29,35 % des exprimés, 280 sièges sur 577. Nuance arrivée troisième : 13,60 % des exprimés, 2 sièges."
+  },
+  {
+    "id": "pro_int_2017_t1",
+    "organisme": "Ministère de l’Intérieur",
+    "titre": "Élections législatives des 11 et 18 juin 2017, résultats du 1er tour (data.gouv.fr)",
+    "url": "https://static.data.gouv.fr/resources/elections-legislatives-des-11-et-18-juin-2017-resultats-du-1er-tour/20170613-095447/Leg_2017_Resultats_T1_c.xlsx",
+    "date_consultation": "2026-12-26",
+    "type": "statistique_officielle",
+    "note": "France entière. Nuance arrivée en tête : 6 391 269 voix, 28,21 % des exprimés, 2 sièges au premier tour. Autres nuances citées : 13,20 %, 11,03 %, 4,12 %. Participation : 48,70 % des inscrits."
+  },
+  {
+    "id": "pro_int_2017_t2",
+    "organisme": "Ministère de l’Intérieur",
+    "titre": "Élections législatives des 11 et 18 juin 2017, résultats du 2nd tour (data.gouv.fr)",
+    "url": "https://static.data.gouv.fr/resources/elections-legislatives-des-11-et-18-juin-2017-resultats-du-2nd-tour/20170620-101625/Leg_2017_Resultats_T2_c.xlsx",
+    "date_consultation": "2026-12-26",
+    "type": "statistique_officielle",
+    "note": "France entière, sièges du second tour : 306 pour la nuance en tête (308 avec les 2 du premier tour, soit 53,4 % de 577) ; 8, 17 et 42 sièges pour les nuances à 13,20 %, 11,03 % et 4,12 % au premier tour."
+  },
+  {
+    "id": "pro_int_2022_t1",
+    "organisme": "Ministère de l’Intérieur",
+    "titre": "Élections législatives des 12 et 19 juin 2022, résultats du 1er tour, France entière (data.gouv.fr)",
+    "url": "https://static.data.gouv.fr/resources/elections-legislatives-des-12-et-19-juin-2022-resultats-du-1er-tour/20220613-094744/resultats-par-niveau-fe-t1-france-entiere.txt",
+    "date_consultation": "2026-12-26",
+    "type": "statistique_officielle",
+    "note": "Première alliance : 5 857 573 voix, 25,75 % des exprimés, 1 siège. Deuxième : 5 836 235 voix, 25,66 %, 4 sièges."
+  },
+  {
+    "id": "pro_int_2022_t2",
+    "organisme": "Ministère de l’Intérieur",
+    "titre": "Élections législatives des 12 et 19 juin 2022, résultats du 2nd tour, France entière (data.gouv.fr)",
+    "url": "https://static.data.gouv.fr/resources/elections-legislatives-des-12-et-19-juin-2022-resultats-du-2nd-tour/20220620-093204/resultats-par-niveau-fe-t2-france-entiere.txt",
+    "date_consultation": "2026-12-26",
+    "type": "statistique_officielle",
+    "note": "Second tour : 244 sièges pour la première alliance (245 au total, 42,5 % de 577), 127 pour la deuxième (131 au total, 22,7 %)."
+  },
+  {
+    "id": "pro_int_2024_t1",
+    "organisme": "Ministère de l’Intérieur",
+    "titre": "Élections législatives des 30 juin et 7 juillet 2024, résultats définitifs du 1er tour, par circonscription (data.gouv.fr)",
+    "url": "https://static.data.gouv.fr/resources/elections-legislatives-des-30-juin-et-7-juillet-2024-resultats-definitifs-du-1er-tour/20240710-171413/resultats-definitifs-par-circonscriptions-legislatives.csv",
+    "date_consultation": "2026-12-26",
+    "type": "statistique_officielle",
+    "note": "Somme des 577 circonscriptions : 32 057 944 exprimés. Nuance en tête : 9 379 092 voix, 29,26 %. Alliance classée deuxième : 8 971 581 voix, 27,99 %. Alliance classée troisième : 6 425 707 voix, 20,04 %. Les candidats soutenus par la nuance en tête mais classés sous une autre étiquette ont 3,90 % des voix à part."
+  },
+  {
+    "id": "pro_int_2024_t2",
+    "organisme": "Ministère de l’Intérieur",
+    "titre": "Élections législatives des 30 juin et 7 juillet 2024, résultats définitifs du 2nd tour, par circonscription (data.gouv.fr)",
+    "url": "https://static.data.gouv.fr/resources/elections-legislatives-des-30-juin-et-7-juillet-2024-resultats-definitifs-du-2nd-tour/20240710-170728/resultats-definitifs-par-circonscription.csv",
+    "date_consultation": "2026-12-26",
+    "type": "statistique_officielle",
+    "note": "Élus des deux tours additionnés, par nuance : 125 sièges (21,7 % de 577) pour la nuance en tête des voix au premier tour, 178 (30,8 %) pour la deuxième, 150 (26,0 %) pour la troisième. Avec ses alliés classés à part (17 sièges), la première a 33,2 % des voix et 24,6 % des sièges."
+  },
+  {
+    "id": "pro_cpds",
+    "organisme": "Universités de Zurich, Lunebourg et Lucerne",
+    "titre": "Comparative Political Data Set 1960-2024 (mise à jour 2026)",
+    "url": "https://cpds-data.org/wp-content/uploads/2026/11/cpds_1960-2024_2026.xlsx",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "Variables dis_gall (indice de Gallagher), gov_chan (changements de gouvernement), vturn (participation), parts de voix et de sièges par parti. France, dis_gall : 1962 15,0 ; 1967 10,0 ; 1968 19,2 ; 1973 11,0 ; 1978 6,4 ; 1981 15,9 ; 1986 7,0 ; 1988 11,8 ; 1993 24,6 ; 1997 17,7 ; 2002 22,9 ; 2007 13,7 ; 2012 17,8 ; 2017 20,8 ; 2022 12,7 ; 2024 7,2. Somme de gov_chan 2000-2024 : France 21, Allemagne 7, Italie 13, Roumanie 24 ; médiane des 27 pays : 13. Participation France : 1981 70,9 ; 1986 78,5 ; 1988 66,2. Bulgarie 2024 : 38,9. Écart sièges moins voix du premier parti : calcul de Boussole, moyenne des élections de 2000 à 2024."
+  },
+  {
+    "id": "pro_cpds_codebook",
+    "organisme": "Universités de Zurich, Lunebourg et Lucerne",
+    "titre": "Codebook: Comparative Political Data Set 1960-2024",
+    "url": "https://cpds-data.org/wp-content/uploads/2026/11/codebook_comparative_political_data_set_1960_2024.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "p. 3-4, gov_chan : « Number of changes in government per year [termination of government due to (a) elections, (b) voluntary resignation of Prime Minister, (c) […] health reasons, (d) dissension within government, (e) lack of parliamentary support, (f) intervention by the head of state, (g) broadening of the coalition] ». p. 9, dis_gall : formule de Gallagher (1991). Bulgarie 2021 : « three elections in 2021 »."
+  },
+  {
+    "id": "pro_grossman",
+    "organisme": "La Vie des idées",
+    "titre": "Emiliano Grossman et Isabelle Guinaudeau, « La proportionnelle : une urgence démocratique »",
+    "url": "https://laviedesidees.fr/IMG/pdf/20251216_proportionnelle.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "Article de chercheurs favorables à la réforme. p. 3 : durée moyenne des gouvernements passée « d'environ douze mois sous la IVe République à près de vingt sous la Ve » ; prime au vainqueur « en moyenne 8 %, contre 1 % seulement dans les systèmes proportionnels ». p. 2-3, note 1 : sous la IVe République, circonscriptions « avec 4 à 10 sièges à pourvoir » ; à partir de 1951, règle des 50 %. p. 5 : « Le système électoral français se distingue quant à lui par l'écart moyen le plus élevé d'Europe entre part de voix et part de sièges ». p. 12 : « Sans être une panacée ».",
+    "date_publication": "2025-12-16"
+  },
+  {
+    "id": "pro_an_rapport_615",
+    "organisme": "Assemblée nationale",
+    "titre": "Rapport n° 615 sur la proposition de loi visant à instaurer un scrutin proportionnel de liste (commission des lois)",
+    "url": "https://www.assemblee-nationale.fr/dyn/16/rapports/cion_lois/l16b0615_rapport-fond.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "Rapport d'un député favorable au texte ; « La Commission n'a pas adopté le présent article ». p. 7 : « Alors que la IVe République avait mis en place un scrutin proportionnel de liste » ; mode proportionnel utilisé sous la Ve « qu'à une seule reprise, pour les élections législatives de 1986 ». p. 9 : « la France est le seul État membre à élire ses députés au scrutin majoritaire uninominal. Les autres pays utilisent des scrutins proportionnels ou des scrutins mixtes » ; Espagne : 52 circonscriptions, seuil 3 % ; p. 10 : Italie, trois huitièmes au majoritaire ; Pays-Bas, 150 sièges, une circonscription nationale ; Suède, seuil 4 %. p. 12 : la loi ordinaire suffit. p. 13 : 35 sièges en 1986 pour une formation. p. 14 : projet de 2018, dose de 15 %. p. 15-16 : critiques des formules. Loi n° 85-690 du 10 juillet 1985 ; loi n° 86-825 du 11 juillet 1986.",
+    "date_publication": "2022-12-14"
+  },
+  {
+    "id": "pro_ccel_colliard",
+    "organisme": "Conseil constitutionnel",
+    "titre": "Jean-Claude Colliard, « Les systèmes électoraux dans les Constitutions des pays de l’Union européenne », Cahiers n° 13",
+    "url": "https://www.conseil-constitutionnel.fr/nouveaux-cahiers-du-conseil-constitutionnel/les-systemes-electoraux-dans-les-constitutions-des-pays-de-l-union-europeenne",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "« la surreprésentation du premier parti est générale » ; + 20,1 points pour les scrutins majoritaires, + 3,9 pour les proportionnels (quinze pays, 1999-2002). Proportionnelle : « la formation du gouvernement, souvent longue et complexe (notamment aux Pays-Bas), relève alors de simples alliances parlementaires, évidemment plus fragiles » ; « la désignation du gouvernement procède moins de la volonté de l'électeur ». « le système électoral n'explique pas tout ». L'article 34 attribue le régime électoral à la loi ordinaire."
+  },
+  {
+    "id": "pro_terranova",
+    "organisme": "Terra Nova",
+    "titre": "Pour un scrutin proportionnel aux élections législatives : propositions et projections (Laslier, Lang, Pech, Ayadi)",
+    "url": "https://www.lagrandeconversation.com/app/uploads/2023/09/pour-un-scrutin-proportionnel-aux-elections-legislatives-propositions-et-projections.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "p. 4 : « de nombreux électeurs n'auraient peut-être pas voté de la même façon si le scrutin avait été différent. Les résultats de ces projections doivent donc être pris avec précaution ». p. 3 : « dans un scrutin de liste, la plupart des électeurs ne connaissent pas leurs représentants ». p. 13 : « Tous les systèmes envisagés induisent une plus forte représentation des partis moyens marginalisés par le scrutin majoritaire ». p. 11-12 : règles additive et compensatoire. p. 22 : système 1 : 42 % en 2012, 35 % en 2017, 28 % en 2022 ; système 2 : 51, 49, 36 ; système 3 : 47, 45, 32 ; système 4 : 50, 64, 32 ; scrutin majoritaire réel en 2017 : 60 %. p. 16 : 289 circonscriptions ; p. 18 et 20 : 433. p. 23 : les auteurs recommandent un système mixte à 25 %. p. 8 : tailles « comprises entre 4 et 8 ».",
+    "date_publication": "2023-09-20"
+  },
+  {
+    "id": "pro_carey_hix",
+    "organisme": "London School of Economics",
+    "titre": "John Carey et Simon Hix, « The Electoral Sweet Spot », American Journal of Political Science, 2011",
+    "url": "https://researchonline.lse.ac.uk/id/eprint/25125",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "Version publiée : American Journal of Political Science, 2011, 609 élections dans 81 pays, 1945-2006. Conclusion, p. 27 : passer d'un siège à environ cinq par circonscription « reduces the disproportionality of representation a parliament by three-quarters » et « increases the number of parties in government by about a half ». Coalitions « likely to be between two or a maximum of three parties ». Modèles à effets fixes : pas d'effet mesurable sur le nombre de partis au gouvernement."
+  },
+  {
+    "id": "pro_british_academy",
+    "organisme": "British Academy",
+    "titre": "Choosing an electoral system (Simon Hix, Ron Johnston, Iain McLean)",
+    "url": "https://www.thebritishacademy.ac.uk/documents/246/Choosing-an-electoral-system.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "Synthèse de recherches, mars 2010, p. 15-24. « there is no deterministic relationship between the type of system and particular election outcomes ». Point 2 : participation « usually higher » avec la proportionnelle, mais « these effects are not particularly strong ». Point 3 : le majoritaire produit plus souvent « single-party majority and long-lasting governments », « this effect is also fairly weak ». Point 8 : « candidate nominating procedures are much more important ». p. 23 : « The 'constituency link' seems to be stronger under Open-List PR in Denmark or STV in Ireland than under the British FPTP system »."
+  },
+  {
+    "id": "pro_stockemer",
+    "organisme": "Government and Opposition",
+    "titre": "Daniel Stockemer, « What Affects Voter Turnout? A Review Article/Meta-Analysis of Aggregate Research »",
+    "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/2CCC1F9A8B742953B2D10C87C13D9F12/S0017257X16000300a.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "p. 704-705 : « In about 80 per cent of models proportional representation is unrelated to turnout ». Tableau 2 : 19 études, 68 modèles, 3 favorables, 7 défavorables, 58 sans lien. Taille des circonscriptions : 25 modèles sur 52 favorables."
+  },
+  {
+    "id": "pro_lille_communes",
+    "organisme": "Université de Lille (LEM)",
+    "titre": "Document de travail 2019-14 : effet du passage au scrutin de liste proportionnel dans les communes françaises, 2008-2014",
+    "url": "https://lem.univ-lille.fr/fileadmin/user_upload/laboratoires/lem/DocTravail2019/DP2019-14.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "Résumé : la réforme « had a negative impact on both ballot box turnout and valid vote turnout » ; à nombre de listes contrôlé, l'effet est « positive and significant ». Conclusion, p. 35-36 : baisse modeste ; davantage de communes avec une seule liste ; « In municipalities where there was some electoral competition (more than one list), the impact […] was positive ». Le seuil est passé de 3 500 à 1 000 habitants."
+  },
+  {
+    "id": "pro_profeta",
+    "organisme": "University College London",
+    "titre": "Paola Profeta et Eleanor Woodhouse, « Electoral Rules, Women’s Representation and the Qualification of Politicians » (version acceptée)",
+    "url": "https://discovery.ucl.ac.uk/id/eprint/10143422/1/Woodhouse_Anonymous_Electoral%20Rules_CPS_RR_ACCEPTED.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "Italie, réforme de 2005, du scrutin surtout majoritaire (75 % des élus) au proportionnel. p. 20 : la probabilité qu'une personne élue au Parlement soit une femme passe « from 12% prior to the reform to 17% following the reform, an increase of 5 percentage points ». Résumé : le niveau de qualification des élus ne baisse pas."
+  },
+  {
+    "id": "pro_eurostat_femmes",
+    "organisme": "Eurostat",
+    "titre": "Sièges occupés par des femmes dans les parlements nationaux (sdg_05_50)",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/sdg_05_50/default/table",
+    "date_consultation": "2026-12-26",
+    "type": "organisation_internationale",
+    "note": "PARL_NAT, 2025 : Finlande 46,0 % ; Suède 44,8 ; Danemark 44,7 ; France 37,2 ; UE 33,6 ; Hongrie 15,6 ; Chypre 14,3. France : 26,2 en 2016, 36,3 en 2017. Les deux chambres du Parlement sont comptées.",
+    "date_publication": "2026-10-29"
+  },
+  {
+    "id": "pro_carella",
+    "organisme": "Université d’Oxford",
+    "titre": "Leonardo Carella, « Essays on Electoral Institutions », thèse de doctorat",
+    "url": "https://ora.ox.ac.uk/objects/uuid:cdd31d1c-da94-4d6f-9b16-5633344adb8d/files/db2773w28d",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "Résumé : « mixed-member systems and preferential voting mechanisms are associated with more geographically representative parliaments » ; dans les parlements régionaux allemands, les élus de liste tentent plus souvent de passer au parlement national que ceux élus dans une circonscription."
+  },
+  {
+    "id": "pro_ppl_2010",
+    "organisme": "Assemblée nationale",
+    "titre": "Proposition de loi n° 2010 instaurant un scrutin proportionnel pour les députés",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b2010_proposition-loi.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "« 347 sièges sont attribués dans des circonscriptions uninominales au scrutin majoritaire à deux tours. […] 230 sièges sont attribués sur une base compensatoire via une liste nationale unique. Chaque électeur dispose de deux voix » ; seuil de 4 %, ou trois élus ; alternance femme-homme. Signée par des députés de plusieurs groupes.",
+    "date_publication": "2025-10-28"
+  },
+  {
+    "id": "pro_ppl_357",
+    "organisme": "Assemblée nationale",
+    "titre": "Proposition de loi n° 357 : proportionnelle dans les départements élisant douze députés ou plus",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b0357_proposition-loi.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "Majoritaire dans les départements élisant onze députés ou moins ; proportionnelle à partir de douze. Exposé des motifs : « Au sein de l'Union européenne, seule la France élit ses députés au scrutin majoritaire ; vingt-et-un pays ont des systèmes proportionnels, et cinq ont des systèmes mixtes ».",
+    "date_publication": "2024-10-15"
+  },
+  {
+    "id": "pro_pplc_1477",
+    "organisme": "Assemblée nationale",
+    "titre": "Proposition de loi constitutionnelle n° 1477 inscrivant le scrutin majoritaire à deux tours dans la Constitution",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b1477_proposition-loi.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "Exposé des motifs : inscrire dans la Constitution « le mode de scrutin uninominal majoritaire à deux tours » ; la proportionnelle « favoriserait l'émiettement politique » ; « les électeurs ne seraient plus appelés à voter pour un député, qu'il connaisse, mais pour une liste ».",
+    "date_publication": "2025-05-28"
+  },
+  {
+    "id": "pro_senat_375",
+    "organisme": "Sénat",
+    "titre": "Dossier législatif : proposition de loi n° 375 visant à instaurer le mode de scrutin proportionnel aux élections législatives",
+    "url": "https://www.senat.fr/dossier-legislatif/ppl25-375.html",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "Déposée le 11 février 2026, renvoyée à la commission des lois. Aucune étape après le dépôt (page mise à jour le 18 août 2026, consultée le 26 décembre 2026). Prévoit 230 députés élus sur liste nationale.",
+    "date_publication": "2026-02-11"
+  },
+  {
+    "id": "pro_senat_resolution",
+    "organisme": "Sénat",
+    "titre": "Résolution appelant à l’introduction de la proportionnelle pour les élections législatives, adoptée le 30 janvier 2025",
+    "url": "https://www.senat.fr/tableau-historique/ppr24-163.html",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "« Texte adopté par le Sénat le 30 janvier 2025 ».",
+    "date_publication": "2025-01-30"
+  },
+  {
+    "id": "pro_publicsenat",
+    "organisme": "Public Sénat",
+    "titre": "Le Sénat adopte une résolution pour introduire la proportionnelle aux élections législatives",
+    "url": "https://www.publicsenat.fr/actualites/parlementaire/le-senat-adopte-une-resolution-pour-introduire-la-proportionnelle-aux-elections-legislatives",
+    "date_consultation": "2026-12-26",
+    "type": "presse",
+    "note": "« A 162 voix contre 152 » ; « La résolution, non contraignante ».",
+    "date_publication": "2025-01-30"
+  },
+  {
+    "id": "pro_maire_info",
+    "organisme": "Maire-info",
+    "titre": "Manifeste proposant notamment la proportionnelle intégrale (décembre 2026)",
+    "url": "https://www.maire-info.com/imprimer2.php?param=31382",
+    "date_consultation": "2026-12-26",
+    "type": "presse",
+    "note": "10 décembre 2026 : manifeste de 25 propositions, « la proportionnelle intégrale », présentée comme le « seul mode de scrutin qui permettra de construire des coalitions ». Aucune chance d'aboutir, selon l'article, dans les quatre mois avant l'élection présidentielle.",
+    "date_publication": "2026-12-10"
+  },
+  {
+    "id": "pro_nosparlementaires",
+    "organisme": "NosParlementaires",
+    "titre": "Proportionnelle : les propositions en débat (6 décembre 2026)",
+    "url": "https://nosparlementaires.fr/actualites/braun-pivet-proportionnelle-vote-de-confiance-fin-49-3",
+    "date_consultation": "2026-12-26",
+    "type": "presse",
+    "note": "6 décembre 2026 : « les propositions de loi déposées sur le sujet n'ont pas été examinées en séance. Aucun scrutin public n'a porté sur le mode d'élection des députés depuis juillet 2024 ».",
+    "date_publication": "2026-12-06"
+  },
+  {
+    "id": "pro_an_rapport_2208",
+    "organisme": "Assemblée nationale",
+    "titre": "Rapport n° 2208 sur la proposition de loi de clarification du droit électoral, article 6",
+    "url": "https://www.assemblee-nationale.fr/dyn/15/rapports/cion_lois/l15b2208_rapport-fond.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "Article 6 : un article L. 567-1 A du code électoral « selon lequel il ne pourrait être procédé à une modification du régime électoral ou du périmètre des circonscriptions dans l'année qui précède le premier tour du scrutin » ; « Le législateur « ordinaire » demeurerait libre d'y déroger au cas par cas »."
+  },
+  {
+    "id": "pro_landot",
+    "organisme": "Landot & associés, avocats",
+    "titre": "Peut-on changer le mode de scrutin pour les municipales ?",
+    "url": "https://blog.landot-avocats.net/2025/03/13/peut-on-changer-le-mode-de-scrutin-pour-les-municipales-comme-il-en-est-question-pour-les-moins-de-1000-hab-et-pour-plm-video-et-article/amp/",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "Article L. 567-1 A en vigueur en 2025 : pas de changement du mode de scrutin « dans l'année qui précède le premier tour » ; « ce texte est de rang législatif : ce qu'une loi peut faire… une autre peut le défaire ».",
+    "date_publication": "2025-03-13"
+  },
+  {
+    "id": "pro_bundestag",
+    "organisme": "Bundestag",
+    "titre": "Vorläufiges Ergebnis der Bundestagswahl 2025 : 23 Wahlkreissieger ziehen nicht in den Bundestag ein",
+    "url": "https://www.bundestag.de/dokumente/textarchiv/2025/kw09-wahlergebnis-1049580",
+    "date_consultation": "2026-12-26",
+    "type": "statistique_officielle",
+    "note": "« Mit 630 Abgeordneten […] der zuletzt 733 Abgeordnete zählte » ; « 23 Bewerberinnen und Bewerber werden dem neuen Bundestag nicht angehören, obwohl sie in ihren Wahlkreisen die meisten Erststimmen erhalten haben » : réforme de 2023, un parti n'a que les sièges correspondant à ses secondes voix. 299 circonscriptions."
+  },
+  {
+    "id": "pro_guinness",
+    "organisme": "Guinness World Records",
+    "titre": "Longest time without a government in peacetime",
+    "url": "https://www.guinnessworldrecords.com/world-records/96893-longest-time-without-a-government-in-peacetime",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "Belgique : 541 jours sans nouveau gouvernement après les élections du 13 juin 2010 ; « A caretaker government ruled in the interim period »."
+  },
+  {
+    "id": "pro_an_gtinst",
+    "organisme": "Assemblée nationale",
+    "titre": "Groupe de travail sur l'avenir des institutions : compte rendu n° 1 (2014-2015)",
+    "url": "https://www.assemblee-nationale.fr/14/cr-gtinstit/14-15/c1415001.asp",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "« De janvier 1947 à décembre 1958, en douze ans, la IVe République compta ainsi vingt-deux gouvernements ; moyenne de durée : environ six mois. » Propos tenu en réunion."
+  },
+  {
+    "id": "pro_rfsp_2026",
+    "organisme": "Revue française de science politique",
+    "titre": "Pierre-Henri Bono et Sylvain Brouard, étude de 2026 sur le scrutin de liste dans les communes (résumé)",
+    "url": "https://econpapers.repec.org/RePEc:hal:spmain:hal-05657631",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "« a decline in voter turnout (both nominal and effective) was observed » (résumé seul lu)."
+  },
+  {
+    "id": "ric_constitution",
+    "organisme": "Conseil constitutionnel",
+    "titre": "Texte intégral de la Constitution du 4 octobre 1958 en vigueur",
+    "url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "Article 3 : « La souveraineté nationale appartient au peuple qui l'exerce par ses représentants et par la voie du référendum ». Article 11, alinéa 1 : « Le Président de la République, sur proposition du Gouvernement […] ou sur proposition conjointe des deux Assemblées […] peut soumettre au référendum tout projet de loi portant sur l'organisation des pouvoirs publics, sur des réformes relatives à la politique économique, sociale ou environnementale de la nation ». Alinéa 3 : « à l'initiative d'un cinquième des membres du Parlement, soutenue par un dixième des électeurs inscrits ». Article 89 : révision votée par les deux assemblées en termes identiques, puis référendum ou Congrès aux trois cinquièmes. Article 61 : propositions de loi de l'article 11 soumises au Conseil constitutionnel avant le référendum."
+  },
+  {
+    "id": "ric_dossier_rip",
+    "organisme": "Conseil constitutionnel",
+    "titre": "Dossier : Référendum d'initiative partagée (RIP)",
+    "url": "https://www.conseil-constitutionnel.fr/dossier-referendum-d-initiative-partagee-rip",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "« La procédure dite du référendum d'initiative partagée est organisée par l'article 11 de la Constitution, dans sa rédaction issue de la loi constitutionnelle du 23 juillet 2008 » ; loi organique n° 2013-1114 du 6 décembre 2013."
+  },
+  {
+    "id": "ric_rip1",
+    "organisme": "Conseil constitutionnel",
+    "titre": "Décision n° 2019-1 RIP du 9 mai 2019 (aérodromes de Paris)",
+    "url": "https://www.conseil-constitutionnel.fr/decision/2019/20191RIP.htm",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "« est conforme aux conditions fixées par l'article 11 » ; seuil à atteindre : « au moins 4 717 396 électeurs inscrits ».",
+    "date_publication": "2019-05-09"
+  },
+  {
+    "id": "ric_rip18",
+    "organisme": "Conseil constitutionnel",
+    "titre": "Décision n° 2019-1-8 RIP du 26 mars 2020 (nombre de soutiens)",
+    "url": "https://www.conseil-constitutionnel.fr/decision/2020/201918RIP.htm",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "Recueil de neuf mois, du 13 juin 2019 au 12 mars 2020 ; « la proposition de loi a recueilli le soutien de 1 093 030 électeurs inscrits » ; seuil : 4 717 396. « Elle n'a donc pas obtenu le soutien d'au moins un dixième des électeurs ».",
+    "date_publication": "2020-03-26"
+  },
+  {
+    "id": "ric_rip19",
+    "organisme": "Conseil constitutionnel",
+    "titre": "Décision n° 2019-1-9 RIP du 18 juin 2020 (observations sur la procédure)",
+    "url": "https://www.conseil-constitutionnel.fr/decision/2020/201919RIP.htm",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "« la procédure reste dissuasive et peu lisible pour des citoyens […] dès lors que le nombre de soutiens à atteindre est très élevé (environ 4,7 millions) et que, même dans le cas où ce nombre serait atteint, la tenue d'un référendum n'est qu'hypothétique (un examen du texte par les deux assemblées suffisant à mettre un terme à la procédure) ». Site « peu intuitif ».",
+    "date_publication": "2020-06-18"
+  },
+  {
+    "id": "ric_rip2",
+    "organisme": "Conseil constitutionnel",
+    "titre": "Décision n° 2021-2 RIP du 6 août 2021 (hôpital public)",
+    "url": "https://www.conseil-constitutionnel.fr/decision/2021/20212RIP.htm",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "« La proposition de loi de programmation pour garantir un accès universel à un service public hospitalier de qualité est contraire à la Constitution » (article 7, qui limite le pouvoir réglementaire du Premier ministre).",
+    "date_publication": "2021-08-06"
+  },
+  {
+    "id": "ric_rip3",
+    "organisme": "Conseil constitutionnel",
+    "titre": "Décision n° 2022-3 RIP du 25 octobre 2022 (bénéfices exceptionnels des grandes entreprises)",
+    "url": "https://www.conseil-constitutionnel.fr/decision/2022/20223RIP.htm",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "Mesure « qui se borne à augmenter le niveau de l'imposition existante » : elle ne porte pas « sur une réforme relative à la politique économique de la nation ».",
+    "date_publication": "2022-10-25"
+  },
+  {
+    "id": "ric_rip4",
+    "organisme": "Conseil constitutionnel",
+    "titre": "Décision n° 2023-4 RIP du 14 avril 2023 (âge de la retraite)",
+    "url": "https://www.conseil-constitutionnel.fr/decision/2023/20234RIP.htm",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "À la date de la saisine, la proposition fixant un maximum de 62 ans « n'emporte pas de changement de l'état du droit ».",
+    "date_publication": "2023-04-14"
+  },
+  {
+    "id": "ric_rip5",
+    "organisme": "Conseil constitutionnel",
+    "titre": "Décision n° 2023-5 RIP du 3 mai 2023 (âge de la retraite et contribution sur les revenus du capital)",
+    "url": "https://www.conseil-constitutionnel.fr/decision/2023/20235RIP.htm",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "« La proposition de loi soumise au Conseil constitutionnel ne satisfait pas aux conditions fixées par l'article 11 ».",
+    "date_publication": "2023-05-03"
+  },
+  {
+    "id": "ric_rip6",
+    "organisme": "Conseil constitutionnel",
+    "titre": "Décision n° 2024-6 RIP du 11 avril 2024 (prestations sociales des étrangers)",
+    "url": "https://www.conseil-constitutionnel.fr/decision/2024/20246RIP.htm",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "La condition de cinq ans de résidence ou de trente mois d'activité porte « une atteinte disproportionnée » aux exigences constitutionnelles.",
+    "date_publication": "2024-04-11"
+  },
+  {
+    "id": "ric_rip7",
+    "organisme": "Conseil constitutionnel",
+    "titre": "Décision n° 2026-7 RIP du 17 juin 2026 (fin de vie)",
+    "url": "https://www.conseil-constitutionnel.fr/decision/2026/20267RIP.htm",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "Paragraphe 7 : « le constituant a entendu exclure les questions de société des objets mentionnés au premier alinéa de l'article 11 ». Paragraphe 13 : la proposition « ne porte pas non plus sur une “réforme” ». Septième décision sur une proposition de référendum d'initiative partagée.",
+    "date_publication": "2026-06-17"
+  },
+  {
+    "id": "ric_tableau_ref",
+    "organisme": "Conseil constitutionnel",
+    "titre": "Tableau récapitulatif des référendums de la Ve République",
+    "url": "https://www.conseil-constitutionnel.fr/referendum-sous-la-ve-republique/tableau-recapitulatif-des-referendums-de-la-veme-republique",
+    "date_consultation": "2026-12-26",
+    "type": "statistique_officielle",
+    "note": "Abstention, en % des inscrits : 1958 19,37 ; 1961 26,24 ; avril 1962 24,66 ; octobre 1962 23,03 ; 1969 19,87 ; 1972 39,76 ; 1988 63,11 ; 1992 30,30 ; 2000 69,81 ; 2005 30,63. Oui : 1969 47,59 ; 1992 51,04 ; 2005 45,33 (non 54,67). Participation = 100 moins l'abstention, calcul de Boussole."
+  },
+  {
+    "id": "ric_rapport_2424",
+    "organisme": "Assemblée nationale",
+    "titre": "Rapport n° 2424 sur la proposition de loi constitutionnelle visant à instaurer un référendum d'initiative citoyenne délibératif",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/rapports/cion_lois/l17b2424_rapport-fond.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "Rapport d'une députée favorable au texte. p. 6 : « une seule des vingt-cinq révisions constitutionnelles a été approuvée par référendum de l'article 89 ». p. 7 : l'initiative populaire « existe sous différentes formes dans 17 pays sur 27 dans l'Union européenne » ; première revendication des gilets jaunes en 2018. p. 20 : votes favorables représentant « au minimum, 35 % du nombre total des personnes inscrites » pour la Constitution. p. 21 : loi suspendue si « un centième des électeurs inscrits » le demande en un mois. p. 23 : contrôle du Conseil constitutionnel. p. 37 : « Nous avons choisi de ne pas instaurer de seuils ». p. 44 : critique d'« arbitrages binaires, effectués souvent sous l'empire de l'émotion et parfois sous la pression de minorités très mobilisées ». p. 61 : « La commission adopte l'ensemble de la proposition de loi constitutionnelle modifiée ».",
+    "date_publication": "2026-02-04"
+  },
+  {
+    "id": "ric_seance_fev",
+    "organisme": "Assemblée nationale",
+    "titre": "Compte rendu de la troisième séance du jeudi 12 février 2026",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2025-2026/troisieme-seance-du-jeudi-12-fevrier-2026",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "Dernière séance de la journée où le texte était inscrit : il n'y est pas discuté. « La séance est levée à minuit ». Le matin et l’après-midi, il figurait encore dans la liste des discussions à venir.",
+    "date_publication": "2026-02-12"
+  },
+  {
+    "id": "ric_rapport_3524",
+    "organisme": "Assemblée nationale",
+    "titre": "Rapport n° 3524 sur la proposition de loi constitutionnelle visant à consacrer l'exclusivité de la révision par l'article 89",
+    "url": "https://www.assemblee-nationale.fr/dyn/docs/RAPPANR5L17B3524.raw",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "« aucune des vingt-trois révisions constitutionnelles réalisées sur le fondement de l'article 89 depuis 1958 ne résulte d'une initiative parlementaire ». Référendums de 1962 et 1969 sur la Constitution organisés par l'article 11, « choix controversé ». « le 11 novembre 2026 […] 110 universitaires constitutionnalistes ont rappelé cette interprétation ». « Des responsables politiques continuent d'envisager de recourir au référendum de l'article 11 pour réviser la Constitution ». « L'ensemble de la proposition de loi constitutionnelle est ainsi rejeté » (commission des lois). Le président doit organiser le référendum d'initiative partagée si les assemblées n'ont pas examiné le texte dans les six mois.",
+    "date_publication": "2026-11-25"
+  },
+  {
+    "id": "ric_seance_dec",
+    "organisme": "Assemblée nationale",
+    "titre": "Compte rendu de la troisième séance du jeudi 3 décembre 2026",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/troisieme-seance-du-jeudi-03-decembre-2026",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "Dernière séance de la journée où la proposition sur l'article 89 était inscrite : elle n'y est pas discutée. « La séance est levée à vingt-trois heures cinquante-cinq ».",
+    "date_publication": "2026-12-03"
+  },
+  {
+    "id": "ric_lisbonne_loi",
+    "organisme": "Sénat",
+    "titre": "Dossier législatif : loi n° 2008-125 autorisant la ratification du traité de Lisbonne",
+    "url": "https://www.senat.fr/dossier-legislatif/pjl07-200.html",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "Assemblée nationale 6 février 2008, Sénat 7 février 2008, « Loi n° 2008-125 du 13 février 2008 ».",
+    "date_publication": "2008-02-13"
+  },
+  {
+    "id": "ric_lisbonne_reponse",
+    "organisme": "Assemblée nationale",
+    "titre": "Réponse ministérielle à la question écrite n° 9017 (traité de Lisbonne)",
+    "url": "https://questions.assemblee-nationale.fr/dyn/13/questions/QANR5L13QE9017.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "Congrès du 4 février 2008 : « 560 voix pour et 181 contre ». Les assemblées « ont rejeté deux motions tendant à proposer de soumettre cette ratification à référendum ». « Cette procédure a correspondu aux engagements pris par le président de la République pendant la campagne électorale ».",
+    "date_publication": "2008-03-04"
+  },
+  {
+    "id": "ric_lisbonne_rapport",
+    "organisme": "Sénat",
+    "titre": "Rapport n° 201 (2007-2008) sur la ratification du traité de Lisbonne",
+    "url": "https://www.senat.fr/rap/l07-201/l07-201.html",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "Le rapporteur : le traité de Lisbonne « abandonne l'ambition constitutionnelle » et « ne reprend pas l'essentiel de la troisième partie de la constitution européenne ». Une motion soutenait l'inverse : le peuple avait déjà refusé ce texte le 29 mai 2005."
+  },
+  {
+    "id": "ric_cout_2005",
+    "organisme": "Assemblée nationale",
+    "titre": "Réponse ministérielle à la question écrite n° 70440 (coût du référendum de 2005)",
+    "url": "https://questions.assemblee-nationale.fr/q12/12-70440QE.htm",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "« évalué à 130,6 millions d'euros » : impressions 35,8 ; mise sous pli 19,7 ; envoi aux électeurs 58,8 ; communes 7,0 ; campagne audiovisuelle et partis 9,3."
+  },
+  {
+    "id": "ric_senat_lc274",
+    "organisme": "Sénat",
+    "titre": "Le référendum : étude de législation comparée LC 274 (octobre 2016)",
+    "url": "https://www.senat.fr/lc/lc274/lc274.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "p. 10, signatures en % du corps électoral : Californie 585 407, soit 3,2 % (Constitution) et 365 880, soit 2 % (loi) ; Suisse 100 000, soit 1,90 % (Constitution) et 50 000, soit 0,95 % (contre une loi) ; Italie 500 000, soit 1,07 %. Suisse : 18 mois pour réunir 100 000 signatures. Italie : demande de 500 000 électeurs ou de cinq conseils régionaux ; il faut que la majorité des inscrits vote. p. 38-43 : tableau de tous les référendums italiens de 1946 à 2016. Calcul de Boussole, sans les votes de 1946, 1989, 2001 et 2006 (autre nature) : 67 questions, 39 avec plus de 50 % de participation, 23 lois ou articles supprimés. De 1997 à 2016 : 29 questions, 4 avec plus de 50 %.",
+    "date_publication": "2016-10-01"
+  },
+  {
+    "id": "ric_italie_2025",
+    "organisme": "Ministère de l’Intérieur italien (document publié par la Chambre des députés)",
+    "titre": "Rapport sur le vote hors de sa commune aux référendums des 8 et 9 juin 2025",
+    "url": "https://www.camera.it/temiap/2025/12/05/OCD177-8687.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "statistique_officielle",
+    "note": "p. 37 : 45 997 941 électeurs ; participation de 30,58 % à 30,59 % selon les cinq questions. Italiens de l'étranger non compris."
+  },
+  {
+    "id": "ric_italie_2022",
+    "organisme": "Sky TG24",
+    "titre": "Référendums sur la justice du 12 juin 2022 : pas de quorum",
+    "url": "https://tg24.sky.it/politica/2022/06/13/risultati-referendum-giustizia",
+    "date_consultation": "2026-12-26",
+    "type": "presse",
+    "note": "Cinq questions, participation « intorno al 20,9% mentre la soglia minima […] era del 50% più uno degli aventi diritto ». Chiffre pour l'Italie seule.",
+    "date_publication": "2022-06-13"
+  },
+  {
+    "id": "ric_swissvotes",
+    "organisme": "Université de Berne (Année politique suisse)",
+    "titre": "Swissvotes : base de données de toutes les votations fédérales depuis 1848",
+    "url": "https://swissvotes.ch/page/dataset/swissvotes_dataset.csv",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "Fichier lu le 26 décembre 2026, résultats jusqu'au 29 novembre 2026. Calculs de Boussole. Initiatives populaires (rechtsform 3) : 246 votées depuis 1891, 27 acceptées ; depuis 2000, 119 votées, 15 acceptées. Lois contestées par référendum facultatif (rechtsform 2) : 219 votes, 91 lois refusées. Participation : moyenne de 46,4 % sur les 85 dimanches de vote de 2000 à 2026 ; 40,4 % dans les années 1980 ; 49,5 % de 2020 à 2026. Initiatives acceptées : minarets 2009 57,50 % ; renvoi d'étrangers criminels 2010 52,91 % ; rémunérations abusives 2013 67,96 % ; immigration de masse 2014 50,33 % ; soins infirmiers 2021 60,98 % ; treizième rente 2024 58,25 % ; feux d'artifice 29.11.2026 59,76 %. Refusée malgré 50,73 % de oui : entreprises responsables, 29.11.2020. Refusée le 14.06.2026 : 45,21 % de oui."
+  },
+  {
+    "id": "ric_suisse_comparaison",
+    "organisme": "Université de Neuchâtel",
+    "titre": "Référendum national : comparaison France et Suisse",
+    "url": "https://libra.unine.ch/bitstreams/18311d83-cfa9-422f-aecc-3e151c54155e/download",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "Initiatives suisses depuis 1891 : « quelque 540 lancées […] dont 365 valablement déposées, dont une centaine retirée et 4 invalidées » ; invalidation « pour contradiction avec le droit international impératif ou violation de certaines règles de forme ». Vote « en principe, du peuple et des cantons »."
+  },
+  {
+    "id": "ric_iri_2025",
+    "organisme": "Initiative & Referendum Institute (Université de Californie du Sud)",
+    "titre": "Overview of Initiative Use 1904-2025",
+    "url": "https://www.initiativeandreferenduminstitute.org/s/IRI-Initiative-Use-1904-2025.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "« A total of 2,746 state-level initiatives appeared on ballots from 1904 […] through 2025. Voters have approved 1,162, or 42% ». Californie 396, Oregon 379. Années 2020 : 135, dont 82 adoptées. Le tableau montre 24 États. Référendums contre une loi et textes des parlements non comptés."
+  },
+  {
+    "id": "ric_iri_2020",
+    "organisme": "Initiative & Referendum Institute (Université de Californie du Sud)",
+    "titre": "Ballotwatch 2020 : résultats",
+    "url": "https://www.initiativeandreferenduminstitute.org/s/BW-2020-2-Results.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "p. 2 : « California voters approved Proposition 22, with 59% in favor, the most expensive proposition of the year, and of all time, with over $220 million spent in total ». Les entreprises « massively outspent the opposition more than 10 to 1 ». Le texte annule une loi récente du parlement de l'État."
+  },
+  {
+    "id": "ric_recall",
+    "organisme": "Secrétaire d'État de Californie",
+    "titre": "Recall History in California (1913 to Present)",
+    "url": "https://www.sos.ca.gov/elections/recalls/recall-history-california-1913-present",
+    "date_consultation": "2026-12-26",
+    "type": "statistique_officielle",
+    "note": "« Since 1913, there have been 182 recall attempts of state elected officials in California. Eleven recall efforts collected enough signatures to qualify for the ballot and of those, the elected official was recalled in six instances. »"
+  },
+  {
+    "id": "ric_kiesraad",
+    "organisme": "Conseil électoral néerlandais",
+    "titre": "Senate approves repeal of Advisory Referendum Act",
+    "url": "https://english.kiesraad.nl/latest/news/2018/07/12/senate-approves-repeal-of-advisory-referendum-act",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "« On Tuesday 10 July, the Senate approved the repeal of the Advisory Referendum Act ». Référendums possibles depuis le 1er juillet 2015 ; deux ont eu lieu, en avril 2016 et mars 2018.",
+    "date_publication": "2018-07-12"
+  },
+  {
+    "id": "ric_naturalisations",
+    "organisme": "American Journal of Political Science",
+    "titre": "Hainmueller et Hangartner, « Does Direct Democracy Hurt Immigrant Minorities? Evidence from Naturalization Decisions in Switzerland », 2019",
+    "url": "https://j-hai.github.io/assets/pdf/directdem.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "p. 1 : environ 1 400 communes, 1991-2009 : « naturalization rates surged by about 60% once politicians rather than citizens began deciding on naturalization applications ». Le vote portait sur des demandes individuelles, dans la commune."
+  },
+  {
+    "id": "ric_gamble",
+    "organisme": "American Journal of Political Science",
+    "titre": "Barbara Gamble, « Putting Civil Rights to a Popular Vote », 1997 (résumé)",
+    "url": "https://doi.org/10.2307/2111715",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "« Citizen initiatives that restrict civil rights experience extraordinary electoral success: voters have approved over three-quarters of these, while endorsing only a third of all initiatives and popular referenda ». États-Unis, plus de trois décennies. Résumé seul lu."
+  },
+  {
+    "id": "ric_frey_goette",
+    "organisme": "American Journal of Political Science",
+    "titre": "Frey et Goette, « Does the Popular Vote Destroy Civil Rights? », 1998 (résumé)",
+    "url": "https://doi.org/10.2307/2991861",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "Réponse à Gamble : « we find the opposite result for Switzerland » ; votes fédéraux, et canton et ville de Zurich : « direct democracy protects civil rights ». Précise que l'étude de Gamble porte sur 74 votes, de 1959 à 1993. Résumé seul lu."
+  },
+  {
+    "id": "ric_hajnal",
+    "organisme": "Journal of Politics",
+    "titre": "Hajnal, Gerber et Louch, « Minorities and Direct Legislation: Evidence from California Ballot Proposition Elections », 2002",
+    "url": "https://pages.ucsd.edu/~zhajnal/page1/page2/files/page2_4.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "Résumé : les minorités, « in particular Latinos », perdent régulièrement sur les textes qui les visent, « less than 5% of all ballot propositions ». Sur l'ensemble, « the majority of Latino, Asian American, and African American voters were on the winning side ». Californie, depuis 1978."
+  },
+  {
+    "id": "ric_vatter",
+    "organisme": "Politische Vierteljahresschrift",
+    "titre": "Vatter et Danaci, « Mehrheitstyrannei durch Volksentscheide? », 2010",
+    "url": "https://www.sowi.unibe.ch/inst_pw/content/ueber_uns/personen/e137574/e139913/e139954/Vatter.Danaci.2010_ger.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "Résumé : la démocratie directe n'est en soi ni une épée de la majorité ni un bouclier des minorités ; l'effet « strongly depends on the degree of integration of the affected minority and the perception as a foreign group ». Suisse. P. 210-211 : sur 193 votes de 1960 à 2007, 41 effets défavorables aux minorités, 3 protecteurs, 149 sans changement par rapport au Parlement ; surtout des extensions de droits refusées (retraits de droits : 2 défavorables, 1 protecteur, 26 sans effet).",
+    "date_publication": "2010-06-03"
+  },
+  {
+    "id": "ric_cir",
+    "organisme": "PLOS ONE",
+    "titre": "Gastil et autres, « Deliberative panels as a source of public knowledge: A large-sample test of the Citizens' Initiative Review », 2023 (résumé)",
+    "url": "https://doi.org/10.1371/journal.pone.0288188",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "Treize panels de 2010 à 2018, 10 872 électeurs, 82 affirmations : « reading the CIR guide had a positive effect on voters' policy knowledge ». Quatre à cinq jours de travail. Inscrit dans la loi en Oregon. Résumé seul lu."
+  },
+  {
+    "id": "ric_argent",
+    "organisme": "Journal of Law, Economics, and Organization",
+    "titre": "de Figueiredo, Ji et Kousser, « Financing Direct Democracy », 2011 (résumé)",
+    "url": "https://econpapers.repec.org/RePEc:oup:jleorg:v:27:y::i:3:p:485-514",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "Californie, 1976-2004 : « spending in favor of citizen initiatives substantially increases their chances of passage, just as opposition spending decreases this likelihood ». L'ancienne thèse : dépenser contre marche mieux que dépenser pour. Résumé seul lu."
+  },
+  {
+    "id": "ric_satisfaction",
+    "organisme": "Comparative Political Studies",
+    "titre": "Leemann et Stadelmann-Steffen, « Satisfaction With Democracy: When Government by the People Brings Electoral Losers and Winners Together », 2021 (résumé)",
+    "url": "https://doi.org/10.1177/00104140211024302",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "« direct democracy is not generally related to more satisfied people but rather closes the “satisfaction-gap” between electoral winners and losers ». Régions des États-Unis, de Suisse, d'Allemagne et d'Autriche. Résumé seul lu."
+  },
+  {
+    "id": "ric_funk",
+    "organisme": "Universitat Pompeu Fabra",
+    "titre": "Funk et Gathmann, « Does Direct Democracy Reduce the Size of Government? New Evidence from Historical Data, 1890-2000 »",
+    "url": "https://econ-papers.upf.edu/papers/1123.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "Résumé, p. 1 : « a mandatory budget referendum reduces the size of canton spending between 13 and 19 percent. A 1 percent lower signature requirement for the initiative reduces canton spending by up to 2 percent ». Une autre méthode de la même étude donne 3,4 % de moins pour le vote obligatoire sur les dépenses. Cantons suisses."
+  },
+  {
+    "id": "ric_bavaria",
+    "organisme": "Scandinavian Journal of Economics",
+    "titre": "Asatryan, Baskaran, Grigoriadis et Heinemann, « Direct Democracy and Local Public Finances under Cooperative Federalism », 2017 (résumé)",
+    "url": "https://ideas.repec.org/a/bla/scandj/v119y2017i3p801-820.html",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "Bavière, initiatives locales créées en 1995 : « stronger direct democratic institutions lead to an expansion of local government size ». Résumé seul lu."
+  },
+  {
+    "id": "ric_matsusaka_1995",
+    "organisme": "Journal of Political Economy",
+    "titre": "John Matsusaka, « Fiscal Effects of the Voter Initiative: Evidence from the Last 30 Years », 1995 (résumé)",
+    "url": "https://econpapers.repec.org/RePEc:ucp:jpolec:v:103:y:1995:i:3:p:587-623",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "« total spending was significantly lower in initiative states than in noninitiative states ». Résumé seul lu."
+  },
+  {
+    "id": "ric_matsusaka_2000",
+    "organisme": "Journal of Law and Economics",
+    "titre": "John Matsusaka, « Fiscal Effects of the Voter Initiative in the First Half of the Twentieth Century », 2000 (résumé)",
+    "url": "https://econpapers.repec.org/RePEc:ucp:jlawec:v:43:y:2000:i:2:p:619-50",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "« States with initiatives had higher combined state and local expenditure » dans la première moitié du XXe siècle ; « the voter initiative does not have a consistent effect on the overall size of state and local government ». Résumé seul lu."
+  },
+  {
+    "id": "ric_marschall",
+    "organisme": "State Politics & Policy Quarterly",
+    "titre": "« Fiscal Effects of the Voter Initiative Reconsidered: Addressing Endogeneity », 2005 (résumé)",
+    "url": "https://doi.org/10.1177/153244000500500401",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "États américains, 1960-2000 : « once factors that predict whether a state has adopted the initiative are controlled, the initiative has a positive effect on state revenue generation and spending ». Résumé seul lu."
+  },
+  {
+    "id": "ric_ifop_2022",
+    "organisme": "Ifop",
+    "titre": "Les Français et le référendum constituant d'initiative citoyenne (février 2022)",
+    "url": "https://www.ifop.com/wp-content/uploads/2022/02/118859_ppt_ric_2022.02.07.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "p. 2-3 : sondage pour l'association Espoir RIC, 1 502 personnes, 3 au 5 février 2022. « Seriez-vous favorable ou opposé à ce que 700 000 citoyens puissent soumettre à référendum une révision d'un article de la Constitution ? » : 73 % favorables."
+  },
+  {
+    "id": "ric_texte_2424",
+    "organisme": "Assemblée nationale",
+    "titre": "Proposition de loi constitutionnelle sur le référendum d'initiative citoyenne, texte de la commission",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b2424_texte-adopte-commission.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "Article 2 : « La promulgation d'une loi définitivement adoptée est suspendue lorsqu'une proposition […] est soutenue par au moins un centième des électeurs inscrits ».",
+    "date_publication": "2026-02-04"
+  },
+  {
+    "id": "ric_pe_2023",
+    "organisme": "Parlement européen",
+    "titre": "Étude sur l'initiative citoyenne dans les États membres (PE 757.732)",
+    "url": "https://www.europarl.europa.eu/RegData/etudes/STUD/2024/757732/IPOL_STU(2024)757732_EN.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "P. 20-23 : « fourteen EU Member States have incorporated some of these elements at the national level » ; la liste comprend des pays où les citoyens peuvent seulement adresser une proposition au Parlement (Autriche, Pologne, Roumanie, Espagne…) et la France avec l'initiative partagée."
+  }
+]

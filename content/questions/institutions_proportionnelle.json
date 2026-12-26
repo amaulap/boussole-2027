@@ -1,0 +1,607 @@
+{
+  "id": "institutions_proportionnelle",
+  "theme_id": "institutions",
+  "intitule": "Faut-il élire les députés à la proportionnelle ?",
+  "contexte": "Les 577 députés sont élus un par un, chacun dans sa circonscription, au scrutin majoritaire à deux tours. Avec la proportionnelle, on vote pour des listes, et chacune reçoit des sièges selon sa part de voix. La France l'a utilisée une fois depuis 1958, aux législatives de 1986. Fin 2026, plusieurs propositions de loi sont déposées, dont un système mixte, mais nous n'avons trouvé aucun vote des députés en séance. Une loi suffirait pour changer la règle.",
+  "indicateurs": [
+    "institutions_voix_sieges_2017",
+    "institutions_prime_premiere_formation",
+    "institutions_simulation_2017",
+    "institutions_indice_ecart_voix_sieges",
+    "institutions_changements_gouvernement"
+  ],
+  "question_estimation": {
+    "indicateur_id": "institutions_voix_sieges_2017",
+    "enonce": "En 2017, la formation arrivée en tête a eu 28,2 % des voix au premier tour. Quelle part des sièges a-t-elle obtenue ?",
+    "periode": "Sièges obtenus"
+  },
+  "arguments_pour": [
+    {
+      "texte": "De 2002 à 2022, la formation arrivée en tête a eu environ 15 à 28 points de sièges de plus que sa part de voix au premier tour. En 2024, la première en voix a eu près de 8 points de moins. La France est le seul pays de l'Union européenne à élire tous ses députés au scrutin majoritaire.",
+      "conclusion": "L'Assemblée ne ressemble pas assez au vote : chaque voix devrait peser autant.",
+      "nature": "fait",
+      "source_ids": [
+        "pro_int_2002",
+        "pro_int_2007",
+        "pro_int_2012",
+        "pro_int_2017_t1",
+        "pro_int_2017_t2",
+        "pro_int_2022_t1",
+        "pro_int_2022_t2",
+        "pro_int_2024_t1",
+        "pro_int_2024_t2",
+        "pro_an_rapport_615"
+      ]
+    },
+    {
+      "texte": "En 2022 puis en 2024, le scrutin majoritaire n'a donné la majorité absolue à personne. De 2000 à 2024, la France a connu 21 changements de gouvernement, élections et changements de Premier ministre décidés par le président compris. L'Allemagne, qui mêle proportionnelle et circonscriptions, en a connu 7. D'autres pays à la proportionnelle font moins bien, comme la Roumanie (24).",
+      "conclusion": "Le scrutin actuel ne garantit pas la stabilité ; autant choisir une règle qui pousse les partis à s'entendre.",
+      "nature": "fait",
+      "source_ids": [
+        "pro_int_2022_t1",
+        "pro_int_2022_t2",
+        "pro_int_2024_t1",
+        "pro_int_2024_t2",
+        "pro_cpds",
+        "pro_an_rapport_615",
+        "pro_cpds_codebook"
+      ]
+    },
+    {
+      "texte": "Avec deux tours, beaucoup d'électeurs se demandent qui peut gagner, ou qui il faut battre. Avec des listes, on peut voter pour le parti qu'on préfère, même s'il est minoritaire dans son territoire. Selon la formule choisie, un petit score local peut quand même aider à obtenir un siège.",
+      "conclusion": "Un vote doit d'abord servir à dire ce qu'on veut, pas à éviter ce qu'on craint.",
+      "nature": "valeur",
+      "source_ids": [
+        "pro_grossman",
+        "pro_terranova"
+      ]
+    }
+  ],
+  "arguments_contre": [
+    {
+      "texte": "Selon une synthèse de la British Academy, le scrutin majoritaire donne plus souvent un gouvernement d'un seul parti et qui dure, même si l'effet est assez faible. En France, la IVe République, élue à la proportionnelle, a connu 22 gouvernements de 1947 à 1958, soit environ six mois chacun (douze selon des chercheurs, qui comptent autrement). Ils durent plus longtemps depuis 1958. D'autres règles ont changé en même temps.",
+      "conclusion": "Un pays doit pouvoir être gouverné : la proportionnelle rendrait les majorités encore plus rares.",
+      "nature": "fait",
+      "source_ids": [
+        "pro_british_academy",
+        "pro_grossman",
+        "pro_an_gtinst"
+      ]
+    },
+    {
+      "texte": "À la proportionnelle, un parti a moins souvent la majorité seul : le gouvernement se négocie alors après le vote. En Belgique, il a fallu 541 jours après les élections de 2010. Pour un ancien membre du Conseil constitutionnel, le choix du gouvernement dépend alors moins de l'électeur et plus des accords entre partis.",
+      "conclusion": "L'électeur doit choisir qui gouverne, pas découvrir l'alliance après coup.",
+      "nature": "fait",
+      "source_ids": [
+        "pro_ccel_colliard",
+        "pro_guinness",
+        "pro_british_academy"
+      ]
+    },
+    {
+      "texte": "Aujourd'hui, chaque député est élu sur son nom, dans un territoire précis, et peut y être battu. Avec des listes bloquées, le parti choisit l'ordre des candidats, et ceux du haut de la liste sont presque sûrs d'être élus. Plus la liste est longue, moins on connaît les personnes.",
+      "conclusion": "Mieux vaut un élu qu'on connaît et qui rend des comptes sur place.",
+      "nature": "valeur",
+      "source_ids": [
+        "pro_terranova",
+        "pro_pplc_1477"
+      ]
+    }
+  ],
+  "consensus_experts": "partiel",
+  "consensus_note": "Les études s'accordent sur un point : la proportionnelle rapproche les sièges des voix, surtout quand chaque circonscription élit plusieurs députés. Elle rend aussi les gouvernements d'un seul parti plus rares. Sur la durée des gouvernements, la participation et la place des femmes, les résultats varient selon les pays et les méthodes. La British Academy rappelle qu'aucun mode de scrutin ne produit un résultat automatique.",
+  "consensus_source_ids": [
+    "pro_british_academy",
+    "pro_carey_hix",
+    "pro_stockemer",
+    "pro_terranova"
+  ],
+  "cout_estime": null,
+  "arbitrage_avec": [],
+  "date_maj": "2026-12-26",
+  "parcours": {
+    "enjeu": "Quand tu votes aux législatives, ta voix sert à choisir un député dans ta circonscription. Une autre règle existe : voter pour des listes, et partager les sièges selon les voix. Que veux-tu d'abord : une Assemblée qui ressemble au vote, une majorité pour gouverner, ou un élu près de chez toi ?",
+    "paris": [
+      {
+        "type": "curseur",
+        "id": "sieges_2017",
+        "indicateur_id": "institutions_voix_sieges_2017",
+        "periode": "Sièges obtenus",
+        "enonce": "En 2017, la formation arrivée en tête a eu 28,2 % des voix au premier tour. Quelle part des sièges de députés a-t-elle obtenue ?",
+        "min": 0,
+        "max": 100,
+        "pas": 1,
+        "lecon": "Plus de la moitié des sièges, avec moins d'un tiers des voix au premier tour. C'est l'effet du scrutin majoritaire : dans chaque circonscription, seul le premier du second tour a un siège.",
+        "cartes": [
+          "pro_ecart",
+          "pro_aujourdhui"
+        ]
+      },
+      {
+        "type": "courbe",
+        "id": "prime",
+        "indicateur_id": "institutions_prime_premiere_formation",
+        "cache_apres": "2017",
+        "min": -20,
+        "max": 40,
+        "inverser": false,
+        "libelle": "Part des sièges moins part des voix",
+        "repere": {
+          "valeur": 0,
+          "libelle": "autant de sièges que de voix"
+        },
+        "enonce": "Entre 2002 et 2017, la formation arrivée en tête a toujours eu bien plus de sièges que de voix. Et ensuite, en 2022 et en 2024 ?",
+        "lecon": "En 2024, tout s'est inversé : la première en voix a eu moins de sièges que sa part de voix. La même règle peut donc aider ou pénaliser le premier parti, selon les alliances du second tour.",
+        "cartes": [
+          "pro_ecart",
+          "pro_gagnants"
+        ]
+      },
+      {
+        "type": "curseur",
+        "id": "majorite",
+        "indicateur_id": "institutions_simulation_2017",
+        "periode": "Listes par département",
+        "enonce": "En 2017, le premier camp, avec ses alliés proches, a eu 60 % des sièges : une large majorité. Avec les mêmes voix, mais des listes à la proportionnelle par département, combien en aurait-il eu ?",
+        "min": 0,
+        "max": 100,
+        "pas": 1,
+        "lecon": "35 % : plus de majorité, il aurait fallu s'allier avec d'autres pour gouverner. Pour les uns, c'est plus fidèle au vote. Pour les autres, c'est plus difficile à gouverner. C'est une simulation : avec une autre règle, on voterait peut-être autrement.",
+        "cartes": [
+          "pro_gagnants",
+          "pro_stabilite"
+        ]
+      }
+    ],
+    "reperes": [
+      {
+        "texte": "Les 577 députés sont élus un par un, dans leur circonscription, avec un second tour si personne ne gagne au premier.",
+        "source_ids": [
+          "pro_an_fiche3"
+        ],
+        "cartes": [
+          "pro_aujourdhui"
+        ]
+      },
+      {
+        "texte": "En 1986, les députés ont été élus à la proportionnelle, par département. Une loi a rétabli l'ancienne règle la même année.",
+        "source_ids": [
+          "pro_an_rapport_615"
+        ],
+        "cartes": [
+          "pro_1986"
+        ]
+      },
+      {
+        "texte": "Dans l'Union européenne, la France est le seul pays qui élit tous ses députés au scrutin majoritaire. Les 26 autres utilisent la proportionnelle, seule ou mélangée.",
+        "source_ids": [
+          "pro_an_rapport_615"
+        ],
+        "cartes": [
+          "pro_ue"
+        ]
+      },
+      {
+        "texte": "Une loi suffit pour changer la règle. Fin 2026, des textes sont déposés, mais aucun n'a changé la façon d'élire les députés.",
+        "source_ids": [
+          "pro_an_rapport_615",
+          "pro_ppl_2010",
+          "pro_senat_375",
+          "pro_an_fiche3"
+        ],
+        "cartes": [
+          "pro_decision",
+          "pro_regle"
+        ]
+      }
+    ],
+    "voies": {
+      "titre": "À toi de choisir : quelle règle pour élire les députés ?",
+      "intro": "Des chercheurs ont rejoué trois élections passées avec quatre règles différentes. Choisis-en une et regarde la part de sièges du premier camp, alliés proches compris. Il faut plus de 50 % des sièges pour avoir la majorité absolue. Le premier camp n'est pas le même en 2012 que les deux autres années.",
+      "criteres": [
+        {
+          "libelle": "Députés élus un par un",
+          "unite": "députés",
+          "precision": "sur 577 au total",
+          "aujourdhui": 577
+        },
+        {
+          "libelle": "Premier camp, avec les voix de 2012",
+          "unite": "% des sièges",
+          "precision": "simulation"
+        },
+        {
+          "libelle": "Premier camp, avec les voix de 2017",
+          "unite": "% des sièges",
+          "precision": "simulation",
+          "aujourdhui": 60
+        },
+        {
+          "libelle": "Premier camp, avec les voix de 2022",
+          "unite": "% des sièges",
+          "precision": "simulation",
+          "aujourdhui": 42
+        }
+      ],
+      "options": [
+        {
+          "id": "departement",
+          "titre": "Tout à la proportionnelle, par département",
+          "cadre": "On vote une seule fois, pour une liste dans son département. Pas de seuil minimal, et le parti fixe l'ordre des noms.",
+          "valeurs": [
+            0,
+            42,
+            35,
+            28
+          ],
+          "revers": "aucun camp n'a la majorité absolue, il faut des coalitions larges. Dans les départements à un ou deux sièges, les petits partis n'ont presque aucune chance.",
+          "interet": "les sièges suivent les voix d'assez près, sauf pour les petits partis, et les listes restent locales.",
+          "cartes": [
+            "pro_exemple",
+            "pro_1986"
+          ]
+        },
+        {
+          "id": "moitie",
+          "titre": "Moitié listes, moitié circonscriptions",
+          "cadre": "On vote deux fois au premier tour : pour une personne et pour une liste régionale. Les deux résultats s'ajoutent. Il faut 4 % des voix dans la région pour avoir des élus de liste.",
+          "valeurs": [
+            289,
+            51,
+            49,
+            36
+          ],
+          "revers": "les circonscriptions deviennent deux fois plus grandes, et une partie de l'écart entre voix et sièges demeure.",
+          "interet": "chacun garde un député local, et les partis moyens ont des élus grâce aux listes.",
+          "cartes": [
+            "pro_formes",
+            "pro_depute_local"
+          ]
+        },
+        {
+          "id": "compensation",
+          "titre": "Un quart de sièges pour corriger les écarts",
+          "cadre": "Un seul tour, deux bulletins : une personne et une liste nationale. Les sièges de liste vont aux partis qui ont eu trop peu d'élus locaux.",
+          "valeurs": [
+            433,
+            47,
+            45,
+            32
+          ],
+          "revers": "il n'y a plus de second tour : la personne en tête gagne tout de suite, même avec moins de la moitié des voix. Et aucun camp n'a la majorité absolue.",
+          "interet": "les trois quarts des députés restent locaux, et les écarts sont en partie corrigés.",
+          "cartes": [
+            "pro_compromis",
+            "pro_depute_local"
+          ]
+        },
+        {
+          "id": "transfert",
+          "titre": "Un quart de sièges avec les voix non utilisées",
+          "cadre": "Un seul tour, un seul bulletin. Les voix qui n'ont pas servi à élire quelqu'un sur place sont comptées au niveau national pour donner les autres sièges.",
+          "valeurs": [
+            433,
+            50,
+            64,
+            32
+          ],
+          "revers": "le résultat peut rester loin des voix : en 2017, le premier camp aurait eu encore plus de sièges qu'avec la vraie règle.",
+          "interet": "on vote pour une personne, et une voix perdue localement peut encore servir.",
+          "cartes": [
+            "pro_compromis",
+            "pro_formes"
+          ]
+        }
+      ],
+      "limites": "ce sont des simulations, pas des prévisions. Elles reprennent les voix d'élections passées, alors qu'avec une autre règle les électeurs voteraient autrement et les partis feraient d'autres alliances. Les valeurs sont arrondies. L'étude vient de Terra Nova, un cercle de réflexion, et ses auteurs prennent parti : ils recommandent un système mixte avec un quart de sièges à la proportionnelle. Les chiffres « aujourd'hui » sont ceux des vrais scrutins de 2017 et 2022. L'élection de 2024 n'y est pas : c'est la seule récente où la première formation a eu moins de sièges que sa part de voix.",
+      "source_ids": [
+        "pro_terranova",
+        "pro_int_2022_t2",
+        "pro_int_2024_t1",
+        "pro_int_2024_t2"
+      ]
+    },
+    "debat": [
+      {
+        "sujet": "La fidélité au vote",
+        "pour": 0,
+        "accroche_pour": "Les sièges devraient suivre les voix.",
+        "contre": 1,
+        "accroche_contre": "L'électeur doit choisir un gouvernement, pas une négociation.",
+        "cartes": [
+          "pro_ecart",
+          "pro_ailleurs_bilan"
+        ]
+      },
+      {
+        "sujet": "La stabilité",
+        "pour": 1,
+        "accroche_pour": "La règle actuelle ne donne plus de majorité.",
+        "contre": 0,
+        "accroche_contre": "La proportionnelle rendrait les majorités encore plus rares.",
+        "cartes": [
+          "pro_stabilite",
+          "pro_histoire"
+        ]
+      },
+      {
+        "sujet": "Mon vote, mon député",
+        "pour": 2,
+        "accroche_pour": "Voter pour ses idées, sans calcul.",
+        "contre": 2,
+        "accroche_contre": "Garder un élu connu, dans son territoire.",
+        "cartes": [
+          "pro_depute_local",
+          "pro_formes"
+        ]
+      }
+    ],
+    "cartes": [
+      "pro_aujourdhui",
+      "pro_exemple",
+      "pro_formes",
+      "pro_histoire",
+      "pro_1986",
+      "pro_ecart",
+      "pro_depute_local",
+      "pro_femmes",
+      "pro_gagnants",
+      "pro_compromis",
+      "pro_decision",
+      "pro_regle",
+      "pro_ue",
+      "pro_ailleurs_bilan",
+      "pro_participation",
+      "pro_stabilite",
+      "pro_radicaux",
+      "pro_desaccords"
+    ]
+  },
+  "positions": [
+    {
+      "candidat_id": "parti_rn",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_renaissance",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lfi",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_ps",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lr",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_ecologistes",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_modem",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_horizons",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_pcf",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_udr",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_place_publique",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_generation_ecologie",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lutte_ouvriere",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_equinoxe",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_nouvelle_energie",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_reconquete",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_marine_le_pen",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_jean_luc_melenchon",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_raphael_glucksmann",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_gabriel_attal",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_edouard_philippe",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_bruno_retailleau",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_fabien_roussel",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_nathalie_arthaud",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_anasse_kazib",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_delphine_batho",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_antoine_mikolajczak",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_clara_egger",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_juan_branco",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_natacha_polony",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_dominique_de_villepin",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_david_lisnard",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_nicolas_dupont_aignan",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_florian_philippot",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_eric_zemmour",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    }
+  ]
+}

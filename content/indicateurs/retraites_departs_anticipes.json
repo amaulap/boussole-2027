@@ -1,0 +1,32 @@
+{
+  "id": "retraites_departs_anticipes",
+  "titre": "Départs anticipés ou progressifs à la retraite (France, 2025)",
+  "unite": "% des nouveaux retraités",
+  "serie": [
+    {
+      "periode": "Départs anticipés ou progressifs",
+      "valeur": 47
+    },
+    {
+      "periode": "Carrières longues",
+      "valeur": 18
+    },
+    {
+      "periode": "Invalidité ou inaptitude",
+      "valeur": 17
+    },
+    {
+      "periode": "Retraite progressive",
+      "valeur": 7
+    },
+    {
+      "periode": "Métiers à départ avancé et pénibilité",
+      "valeur": 5
+    }
+  ],
+  "source_ids": [
+    "ret_ccomptes_2026"
+  ],
+  "nature": "fait",
+  "note_methodo": "Calculs de la Cour des comptes à partir des données des régimes et de la DREES. L'âge des personnes parties pour invalidité ou inaptitude n'est pas donné : certaines ont pu partir après l'âge légal. « Retraite progressive » : on travaille à temps partiel en touchant une part de sa pension. « Métiers à départ avancé » : policiers, pompiers, aides-soignants, militaires, et salariés ayant un compte de prévention de la pénibilité."
+}

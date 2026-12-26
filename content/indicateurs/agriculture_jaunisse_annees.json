@@ -1,0 +1,28 @@
+{
+  "id": "agriculture_jaunisse_annees",
+  "titre": "Neuf saisons de betteraves, de 2018 à 2026, selon le risque de jaunisse",
+  "unite": "saisons",
+  "serie": [
+    {
+      "periode": "Risque faible",
+      "valeur": 5
+    },
+    {
+      "periode": "Risque possible, parfois élevé localement",
+      "valeur": 2
+    },
+    {
+      "periode": "Risque élevé avéré",
+      "valeur": 1
+    },
+    {
+      "periode": "Risque peut-être élevé, difficile à estimer",
+      "valeur": 1
+    }
+  ],
+  "source_ids": [
+    "pes_inrae_2026"
+  ],
+  "nature": "fait",
+  "note_methodo": "Classement d'INRAE (octobre 2026, p. 10). Risque faible : 2018, 2019, 2021, 2023, 2024. Risque élevé avéré : 2020. Risque possible, parfois élevé localement : 2022 et 2025. Risque peut-être élevé mais difficile à estimer : 2026, à cause de la sécheresse. Les semences traitées aux néonicotinoïdes étaient utilisées en 2018, 2021 et 2022 : le classement décrit le risque de maladie, pas l'effet de l'interdiction. Neuf saisons, c'est court pour calculer une fréquence."
+}

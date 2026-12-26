@@ -1,0 +1,107 @@
+{
+  "id": "agriculture_betterave_rendement",
+  "titre": "Rendement de la betterave sucrière en France",
+  "unite": "tonnes par hectare",
+  "serie": [
+    {
+      "periode": "2010",
+      "valeur": 83.06
+    },
+    {
+      "periode": "2011",
+      "valeur": 97.0
+    },
+    {
+      "periode": "2012",
+      "valeur": 86.44
+    },
+    {
+      "periode": "2013",
+      "valeur": 85.46
+    },
+    {
+      "periode": "2014",
+      "valeur": 92.96
+    },
+    {
+      "periode": "2015",
+      "valeur": 87.28
+    },
+    {
+      "periode": "2016",
+      "valeur": 85.39
+    },
+    {
+      "periode": "2017",
+      "valeur": 95.27
+    },
+    {
+      "periode": "2018",
+      "valeur": 82.09
+    },
+    {
+      "periode": "2019",
+      "valeur": 85.14
+    },
+    {
+      "periode": "2020",
+      "valeur": 62.19
+    },
+    {
+      "periode": "2021",
+      "valeur": 84.25
+    },
+    {
+      "periode": "2022",
+      "valeur": 78.43
+    },
+    {
+      "periode": "2023",
+      "valeur": 80.36
+    },
+    {
+      "periode": "2024",
+      "valeur": 79.18
+    },
+    {
+      "periode": "2025",
+      "valeur": 90.3
+    },
+    {
+      "periode": "2026",
+      "valeur": 64.33
+    }
+  ],
+  "source_ids": [
+    "pes_eurostat_betterave",
+    "pes_inrae_2026"
+  ],
+  "nature": "fait",
+  "note_methodo": "Eurostat, apro_cpsh1, rendement à humidité standard, données du 16 décembre 2026 ; la valeur 2026 peut être révisée. Semences traitées aux néonicotinoïdes jusqu'aux semis de 2018, puis de nouveau en 2021 et 2022. La météo joue beaucoup : INRAE attribue surtout la chute de 2020 à la jaunisse, « possiblement » aggravée par la sécheresse, et décrit en 2026 de très gros dégâts dus à une sécheresse exceptionnelle.",
+  "comparaisons_ue": [
+    {
+      "pays": "DE",
+      "valeur": 83.45,
+      "periode": "2025",
+      "source_id": "pes_eurostat_betterave"
+    },
+    {
+      "pays": "BE",
+      "valeur": 97.74,
+      "periode": "2025",
+      "source_id": "pes_eurostat_betterave"
+    },
+    {
+      "pays": "NL",
+      "valeur": 91.18,
+      "periode": "2025",
+      "source_id": "pes_eurostat_betterave"
+    },
+    {
+      "pays": "PL",
+      "valeur": 71.9,
+      "periode": "2025",
+      "source_id": "pes_eurostat_betterave"
+    }
+  ]
+}

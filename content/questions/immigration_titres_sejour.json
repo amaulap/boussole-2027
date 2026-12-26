@@ -1,0 +1,478 @@
+{
+  "id": "immigration_titres_sejour",
+  "theme_id": "immigration",
+  "intitule": "Faut-il réduire le nombre de premiers titres de séjour délivrés chaque année ?",
+  "contexte": "Un premier titre de séjour autorise une personne d'un pays hors Union européenne (sauf Suisse, Norvège, Islande et Liechtenstein) à vivre en France. En 2025, environ 377 000 ont été délivrés, pour les études, la famille, un motif humanitaire, le travail ou d'autres motifs. La loi du 26 janvier 2024 a changé des règles du séjour, mais le Conseil constitutionnel en a retiré les objectifs chiffrés que le Parlement devait fixer. Fin décembre 2026, aucun plafond annuel n'est en vigueur.",
+  "indicateurs": [
+    "immigration_premiers_titres",
+    "immigration_premiers_titres_1000",
+    "immigration_premiers_titres_motifs",
+    "immigration_part_immigres",
+    "immigration_taux_emploi",
+    "immigration_entrees_immigres",
+    "immigration_premiers_titres_total",
+    "immigration_premiers_titres_1000_six"
+  ],
+  "question_estimation": {
+    "indicateur_id": "immigration_premiers_titres",
+    "enonce": "Selon toi, combien de premiers titres de séjour la France a-t-elle délivrés en 2025, en milliers ?",
+    "periode": "2025"
+  },
+  "arguments_pour": [
+    {
+      "texte": "Le nombre de premiers titres de séjour est passé d'environ 204 000 en 2010 à 377 000 en 2025, soit 85 % de plus. La part des immigrés dans la population est passée de 7,3 % en 1999 à 11,6 % en 2025, en partie grâce à un meilleur comptage depuis 2024. En 2025, une première demande de titre prenait en moyenne 175 jours à traiter.",
+      "conclusion": "Le rythme dépasse ce que le pays peut bien accueillir. Le ralentir permettrait de mieux loger, former et intégrer ceux qui sont déjà là.",
+      "nature": "fait",
+      "source_ids": [
+        "imm_eurostat_resfirst",
+        "imm_insee_serie",
+        "imm_senat_2027"
+      ]
+    },
+    {
+      "texte": "En 2025, 61,9 % des immigrés de 15 à 64 ans ont un emploi, contre 71,9 % des personnes sans ascendance migratoire. Sur la période 1979-2011, une étude du CEPII trouve que les immigrés ont le plus souvent un peu moins versé aux comptes publics qu'ils n'ont reçu, jusqu'à 0,5 % du PIB en 2011.",
+      "conclusion": "Il faut accueillir moins de personnes et mieux choisir selon l'emploi et les qualifications.",
+      "nature": "fait",
+      "source_ids": [
+        "imm_insee_emploi_2025",
+        "imm_cepii_394"
+      ]
+    },
+    {
+      "texte": "C'est aux citoyens de décider combien de personnes s'installent dans leur pays, et à quel rythme. Une société a besoin de temps pour créer une langue commune, des habitudes communes et de la confiance.",
+      "conclusion": "Le nombre de titres doit être un choix démocratique, pas le simple résultat des demandes.",
+      "nature": "valeur",
+      "source_ids": []
+    }
+  ],
+  "arguments_contre": [
+    {
+      "texte": "Pour sa population, la France délivre moins de premiers titres que la moyenne européenne : 5,5 pour 1 000 habitants en 2025, contre 8,6. Selon la Cour des comptes, la moitié des titres de 2018 découlait de droits protégés par la Constitution et des traités, comme l'asile ou la vie de famille.",
+      "conclusion": "La France n'est pas dans une situation exceptionnelle. Une forte baisse toucherait surtout les étudiants et les travailleurs, ou remettrait en cause des droits.",
+      "nature": "fait",
+      "source_ids": [
+        "imm_eurostat_resfirst",
+        "imm_eurostat_pop",
+        "imm_ccomptes_2020"
+      ]
+    },
+    {
+      "texte": "En 2025, la France a compté 6 000 décès de plus que de naissances, une première depuis la fin de la Seconde Guerre mondiale. En 2017, les immigrés occupaient 23 % des emplois de la propreté et de l'aide à domicile et 17 % des postes de médecins hospitaliers, pour 10,3 % de l'emploi total.",
+      "conclusion": "Le pays vieillit et des services essentiels comptent sur ces travailleurs. Réduire les titres risquerait de priver ces services de travailleurs.",
+      "nature": "fait",
+      "source_ids": [
+        "imm_insee_demo_2025",
+        "imm_cepii_424"
+      ]
+    },
+    {
+      "texte": "Derrière chaque titre, il y a une personne : un conjoint, un enfant devenu adulte, un étudiant, quelqu'un qui fuit la guerre. Vivre en famille et être protégé sont des droits humains, qui ne dépendent pas d'un nombre.",
+      "conclusion": "Il faut juger chaque situation, pas fixer un total à ne pas dépasser.",
+      "nature": "valeur",
+      "source_ids": []
+    }
+  ],
+  "consensus_experts": "partiel",
+  "consensus_note": "Les études citées trouvent en général des effets moyens modestes sur les salaires et les comptes publics. Elles divergent sur les pertes de certains travailleurs et sur ce qu'il faut compter, comme les enfants ou la défense. Elles mesurent la présence des immigrés, pas l'effet d'une baisse du nombre de titres. Le bon niveau d'immigration est un choix politique que ces études ne tranchent pas.",
+  "consensus_source_ids": [
+    "imm_cae_67",
+    "imm_cepii_394",
+    "imm_cepii_347",
+    "imm_borjas_edo_2021"
+  ],
+  "cout_estime": null,
+  "arbitrage_avec": [],
+  "date_maj": "2026-12-25",
+  "parcours": {
+    "enjeu": "Chaque année, la France donne un premier titre de séjour à des personnes venues de pays hors de l'Union européenne, pour étudier, rejoindre leur famille, travailler ou être protégées. Certains veulent réduire ce nombre pour garder la maîtrise du rythme, d'autres y voient un risque pour des droits et pour l'économie. Et toi, qu'en penses-tu ?",
+    "paris": [
+      {
+        "type": "curseur",
+        "id": "nombre",
+        "indicateur_id": "immigration_premiers_titres",
+        "periode": "2025",
+        "enonce": "En 2010, la France avait délivré environ 204 000 premiers titres de séjour. Et en 2025, combien de milliers ?",
+        "min": 0,
+        "max": 1000,
+        "pas": 5,
+        "lecon": "Environ 377 000 : c'est 85 % de plus qu'en 2010. Mais un premier titre n'est pas une arrivée : certains vivent déjà en France, d'autres repartent au bout de quelques mois.",
+        "cartes": [
+          "imm_premier_titre",
+          "imm_motifs"
+        ]
+      },
+      {
+        "type": "classement",
+        "id": "europe",
+        "indicateur_id": "immigration_premiers_titres_1000",
+        "periode": "2025",
+        "enonce": "Pour 1 000 habitants, la France donne-t-elle plus ou moins de premiers titres que ses voisins européens ?",
+        "lecon": "La France est sous la moyenne européenne : 21e sur 27 pays. Les titres ne sont pas tout à fait les mêmes d'un pays à l'autre : retiens l'ordre de grandeur.",
+        "cartes": [
+          "imm_record",
+          "imm_ailleurs"
+        ]
+      },
+      {
+        "type": "curseur",
+        "id": "travail",
+        "indicateur_id": "immigration_premiers_titres_motifs",
+        "periode": "Travail",
+        "enonce": "Études, famille, protection humanitaire, travail… En 2025, combien de milliers de premiers titres ont été donnés pour le travail ?",
+        "min": 0,
+        "max": 300,
+        "pas": 1,
+        "lecon": "51 000, soit environ un sur sept. Les études, la famille et la protection humanitaire comptent chacune davantage. Or l'État n'a pas la même liberté de refuser selon le motif.",
+        "cartes": [
+          "imm_motifs",
+          "imm_limiter"
+        ]
+      }
+    ],
+    "reperes": [
+      {
+        "texte": "En 2025, la France a délivré environ 377 000 premiers titres de séjour : 117 000 pour les études, 91 000 pour la famille, 88 000 pour un motif humanitaire, 51 000 pour le travail et 31 000 pour d'autres motifs.",
+        "source_ids": [
+          "imm_insee_debat"
+        ],
+        "cartes": [
+          "imm_motifs"
+        ]
+      },
+      {
+        "texte": "Selon la Cour des comptes, l'État maîtrise entièrement les titres pour le travail et les études. L'asile et la vie de famille sont protégés par la Constitution et des traités : il peut poser des conditions, pas supprimer ces droits.",
+        "source_ids": [
+          "imm_ccomptes_2020"
+        ],
+        "cartes": [
+          "imm_limiter"
+        ]
+      },
+      {
+        "texte": "En 2025, 11,6 % des habitants sont immigrés, contre 7,3 % en 1999 ; une partie de la hausse vient d'un meilleur comptage depuis 2024. Un tiers des immigrés sont devenus français.",
+        "source_ids": [
+          "imm_insee_serie",
+          "imm_insee_debat"
+        ],
+        "cartes": [
+          "imm_histoire",
+          "imm_mots"
+        ]
+      },
+      {
+        "texte": "En janvier 2024, le Conseil constitutionnel a annulé l'obligation faite au Parlement de fixer un nombre d'étrangers admis. Fin 2026, il n'existe pas de plafond annuel.",
+        "source_ids": [
+          "imm_cc_2023_863"
+        ],
+        "cartes": [
+          "imm_quotas",
+          "imm_decision"
+        ]
+      }
+    ],
+    "debat": [
+      {
+        "sujet": "Le nombre",
+        "pour": 0,
+        "accroche_pour": "Le nombre de premiers titres a augmenté de 85 % en quinze ans.",
+        "contre": 0,
+        "accroche_contre": "Pour sa taille, la France en donne moins que la moyenne européenne.",
+        "cartes": [
+          "imm_record",
+          "imm_histoire",
+          "imm_limiter"
+        ]
+      },
+      {
+        "sujet": "L'économie",
+        "pour": 1,
+        "accroche_pour": "Les immigrés ont moins souvent un emploi. De 1979 à 2011, ils versaient un peu moins qu'ils ne recevaient.",
+        "contre": 1,
+        "accroche_contre": "La population vieillit et des métiers essentiels comptent sur eux.",
+        "cartes": [
+          "imm_comptes",
+          "imm_metiers",
+          "imm_salaires"
+        ]
+      },
+      {
+        "sujet": "Le choix de société",
+        "pour": 2,
+        "accroche_pour": "Aux citoyens de choisir le rythme.",
+        "contre": 2,
+        "accroche_contre": "Des droits humains ne se comptent pas.",
+        "cartes": [
+          "imm_desaccords",
+          "imm_quotas"
+        ]
+      }
+    ],
+    "cartes": [
+      "imm_premier_titre",
+      "imm_mots",
+      "imm_motifs",
+      "imm_histoire",
+      "imm_combien",
+      "imm_salaires",
+      "imm_emploi",
+      "imm_metiers",
+      "imm_comptes",
+      "imm_limiter",
+      "imm_quotas",
+      "imm_effets",
+      "imm_decision",
+      "imm_ailleurs",
+      "imm_record",
+      "imm_rapporte",
+      "imm_delinquance",
+      "imm_desaccords"
+    ]
+  },
+  "positions": [
+    {
+      "candidat_id": "parti_rn",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_renaissance",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lfi",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_ps",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lr",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_ecologistes",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_modem",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_horizons",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_pcf",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_udr",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_place_publique",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_generation_ecologie",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lutte_ouvriere",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_equinoxe",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_nouvelle_energie",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_reconquete",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_marine_le_pen",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_jean_luc_melenchon",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_raphael_glucksmann",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_gabriel_attal",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_edouard_philippe",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_bruno_retailleau",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_fabien_roussel",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_nathalie_arthaud",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_anasse_kazib",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_delphine_batho",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_antoine_mikolajczak",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_clara_egger",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_juan_branco",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_natacha_polony",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_dominique_de_villepin",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_david_lisnard",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_nicolas_dupont_aignan",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_florian_philippot",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_eric_zemmour",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    }
+  ]
+}

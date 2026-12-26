@@ -1,0 +1,28 @@
+{
+  "id": "retraites_esperance_vie_revenu",
+  "titre": "Espérance de vie à la naissance selon le niveau de vie (France, 2020-2024)",
+  "unite": "ans",
+  "serie": [
+    {
+      "periode": "Hommes, 5 % les plus modestes",
+      "valeur": 72.0
+    },
+    {
+      "periode": "Hommes, 5 % les plus aisés",
+      "valeur": 85.0
+    },
+    {
+      "periode": "Femmes, 5 % les plus modestes",
+      "valeur": 80.1
+    },
+    {
+      "periode": "Femmes, 5 % les plus aisées",
+      "valeur": 88.7
+    }
+  ],
+  "source_ids": [
+    "ret_insee_ip2085"
+  ],
+  "nature": "fait",
+  "note_methodo": "France hors Mayotte. Ce sont des moyennes à la naissance : elles comptent aussi les décès avant l'âge de la retraite. L'écart ne vient pas du revenu seul. Un métier usant, le tabac ou le diplôme jouent aussi, et une mauvaise santé peut faire baisser les revenus."
+}

@@ -1,0 +1,36 @@
+{
+  "id": "europe_ukraine_commandes_france",
+  "titre": "Commandes d’armes passées par l’Ukraine à la France",
+  "unite": "millions d’euros",
+  "serie": [
+    {
+      "periode": "2020",
+      "valeur": 97.7
+    },
+    {
+      "periode": "2021",
+      "valeur": 63.2
+    },
+    {
+      "periode": "2022",
+      "valeur": 118.6
+    },
+    {
+      "periode": "2023",
+      "valeur": 363.0
+    },
+    {
+      "periode": "2024",
+      "valeur": 907.4
+    },
+    {
+      "periode": "2025",
+      "valeur": 781.3
+    }
+  ],
+  "source_ids": [
+    "dfs_export"
+  ],
+  "nature": "fait",
+  "note_methodo": "Commandes signées dans l’année, pas livraisons. Ces achats peuvent être payés par l’Ukraine ou par une aide étrangère : le rapport ne donne pas ce partage. Euros courants."
+}

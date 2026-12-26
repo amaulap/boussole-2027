@@ -1,0 +1,481 @@
+{
+  "id": "retraites_rsa_activite",
+  "theme_id": "retraites",
+  "intitule": "Faut-il garder l'obligation d'activité pour toucher le RSA ?",
+  "contexte": "Depuis le 1er janvier 2025, une personne au RSA doit signer un contrat qui prévoit, en principe, au moins 15 heures d'activité par semaine : formation, démarches, recherche d'emploi. La durée peut être réduite, et certaines personnes peuvent en être dispensées. Depuis juin 2025, un manquement au contrat peut suspendre une partie ou la totalité du RSA. Garder la règle peut aussi vouloir dire la durcir ; la supprimer ne supprime pas l'accompagnement.",
+  "indicateurs": [
+    "retraites_rsa_gain_smic",
+    "retraites_rsa_foyers",
+    "retraites_rsa_contrats",
+    "retraites_rsa_minimum_europe",
+    "retraites_rsa_experimentation"
+  ],
+  "question_estimation": {
+    "indicateur_id": "retraites_rsa_gain_smic",
+    "enonce": "Selon toi, avec les règles d'avril 2024, combien une personne seule au RSA gagnait-elle en plus par mois si elle prenait un emploi au Smic à temps plein, toutes aides nationales comptées ?",
+    "periode": "Personne seule sans travail"
+  },
+  "arguments_pour": [
+    {
+      "texte": "Aux États-Unis, dans les années 1990, 11 programmes obligatoires ont été testés par tirage au sort auprès de plus de 40 000 parents isolés. Presque tous ont augmenté l'emploi et les salaires sur cinq ans, mais l'effet s'effaçait souvent la cinquième année. Là où l'obligation était peu appliquée, il était nul ou faible. Le revenu total a peu changé, car les aides ont baissé.",
+      "conclusion": "Une obligation vraiment suivie peut ramener des personnes vers le travail.",
+      "nature": "fait",
+      "source_ids": [
+        "rsa_newws"
+      ]
+    },
+    {
+      "texte": "Lors de l'essai français de 2023-2024, qui mêlait suivi renforcé et heures d'activité, l'emploi des participants a augmenté de 3,2 points en moyenne l'année suivante, par rapport à des allocataires comparables. L'étude demande de la prudence : les participants allaient déjà mieux avant d'entrer. Pour tous les allocataires de ces territoires, la hausse est de 0,9 point à six mois, sans compter les allocataires voisins, qui ont trouvé moins d'emplois.",
+      "conclusion": "Un cadre plus exigeant peut aider ceux qui en bénéficient : mieux vaut l'améliorer que l'abandonner.",
+      "nature": "fait",
+      "source_ids": [
+        "rsa_ipp_dares",
+        "rsa_ipp_rapport"
+      ]
+    },
+    {
+      "texte": "Les heures peuvent être une formation, le permis de conduire ou des démarches. La durée s'adapte à la personne, et un plan sans heures est possible en cas de problème de santé ou de garde. Si la personne respecte à nouveau son contrat, les sommes suspendues lui sont rendues, dans la limite de trois mois.",
+      "conclusion": "Il est juste de demander un effort adapté à chacun en échange de la solidarité.",
+      "nature": "fait",
+      "source_ids": [
+        "rsa_code_travail",
+        "rsa_sp_montant",
+        "rsa_conseil_etat"
+      ]
+    }
+  ],
+  "arguments_contre": [
+    {
+      "texte": "L'évaluation de l'essai français ne trouve pas d'effet net significatif sur l'emploi : d'autres allocataires des mêmes zones ont trouvé moins d'emplois. Près des deux tiers du gain en emploi durable des participants viennent de contrats aidés. L'essai s'est fait avant les nouvelles sanctions et sans moyens en plus pour France Travail.",
+      "conclusion": "On ne peut pas priver des gens d'un revenu minimum au nom d'un effet qui n'est pas démontré.",
+      "nature": "fait",
+      "source_ids": [
+        "rsa_ipp_dares",
+        "rsa_ipp_rapport"
+      ]
+    },
+    {
+      "texte": "Fin 2021, entre 33 % et 37 % des foyers qui avaient droit au RSA ne le touchaient pas. Dans un département, des courriers d'avertissement ont augmenté les démarches, mais aussi les sorties du RSA, sans qu'on sache si les personnes avaient trouvé un emploi. L'essai de 2023-2024, mené avant les nouvelles sanctions, n'a toutefois pas découragé les gens de demander le RSA.",
+      "conclusion": "La menace de sanction risque d'éloigner de l'aide des personnes qui en ont besoin.",
+      "nature": "fait",
+      "source_ids": [
+        "rsa_drees_nonrecours",
+        "rsa_chareyron",
+        "rsa_ipp_dares"
+      ]
+    },
+    {
+      "texte": "Fin 2025, 51 % des personnes suivies hors de France Travail avaient un contrat signé. Parmi ces contrats, 37 % prévoyaient une action sur la santé et 22 % une aide à la recherche d'emploi. Les départements décident des sanctions dans les limites du décret, et leurs pratiques diffèrent.",
+      "conclusion": "Un minimum pour vivre ne doit pas dépendre d'un contrat que tous n'ont pas et de sanctions qui changent selon le lieu.",
+      "nature": "fait",
+      "source_ids": [
+        "rsa_drees_oarsa",
+        "rsa_conseil_etat",
+        "rsa_bdt_retrait"
+      ]
+    }
+  ],
+  "consensus_experts": "divise",
+  "consensus_note": "Les études étrangères trouvent souvent que l'obligation et la menace de sanction accélèrent le retour à l'emploi. Elles signalent aussi des emplois moins stables, et peu ou pas de gain de revenu. Certaines ne trouvent aucun effet. En France, l'essai de 2023-2024 suggère un gain pour les participants, à prendre avec prudence, mais pas d'effet net significatif une fois comptés les allocataires voisins. Aucune étude trouvée ne mesure l'effet des 15 heures seules, ni celui des sanctions en vigueur depuis juin 2025.",
+  "consensus_source_ids": [
+    "rsa_comite_2025",
+    "rsa_pattaro",
+    "rsa_newws",
+    "rsa_norvege_2022",
+    "rsa_ipp_dares"
+  ],
+  "cout_estime": null,
+  "arbitrage_avec": [
+    "economie_smic",
+    "finances_depense_publique"
+  ],
+  "date_maj": "2026-12-26",
+  "parcours": {
+    "enjeu": "Le RSA est le revenu minimum des personnes qui n'ont presque rien d'autre pour vivre. Depuis 2025, il faut en principe consacrer des heures chaque semaine à son insertion pour le garder. Est-ce une aide pour repartir, ou une condition de trop pour des personnes déjà fragiles ?",
+    "paris": [
+      {
+        "type": "curseur",
+        "id": "gain",
+        "indicateur_id": "retraites_rsa_gain_smic",
+        "periode": "Personne seule sans travail",
+        "enonce": "Avec les règles d'avril 2024, une personne seule, locataire dans le privé, vit du RSA et des aides au logement. Elle prend un emploi au Smic à temps plein. Une fois toutes les aides nationales comptées, combien a-t-elle en plus chaque mois ?",
+        "min": 0,
+        "max": 1500,
+        "pas": 25,
+        "lecon": "Environ 805 € de plus : elle passait de 851 € à 1 656 €. Elle perd le RSA et une partie des aides au logement, mais touche la prime d'activité. Le calcul laisse dehors les frais de transport et les aides locales. La prime d'activité a changé en 2026 : le chiffre d'aujourd'hui est différent.",
+        "cartes": [
+          "rsa_ir_plus"
+        ]
+      },
+      {
+        "type": "courbe",
+        "id": "foyers",
+        "indicateur_id": "retraites_rsa_foyers",
+        "cache_apres": "2019",
+        "enonce": "Voici le nombre de foyers qui touchent le RSA à la fin de chaque année. Dessine la suite, jusqu'à fin 2025.",
+        "min": 1.5,
+        "max": 2.5,
+        "libelle": "Foyers au RSA",
+        "lecon": "Le nombre a bondi en 2020, l'année du Covid, puis il est redescendu jusqu'en 2024. Il est remonté un peu en 2025. L'échelle ne part pas de zéro : elle grossit les variations. La courbe ne dit pas si l'obligation y est pour quelque chose.",
+        "cartes": [
+          "rsa_qui",
+          "rsa_depuis_2025"
+        ]
+      },
+      {
+        "type": "classement",
+        "id": "europe",
+        "indicateur_id": "retraites_rsa_minimum_europe",
+        "periode": "2025",
+        "enonce": "On regarde ce que reçoit une personne seule sans travail, aides au logement comprises, comparé au revenu médian de son pays. Où places-tu la France parmi ces pays de l'Union européenne ?",
+        "lecon": "La France est au milieu, à égalité avec l'Allemagne. Ce classement compare des niveaux relatifs, pas des euros. Il ne dit rien des obligations demandées dans chaque pays.",
+        "cartes": [
+          "rsa_montant",
+          "rsa_regles_ailleurs"
+        ]
+      }
+    ],
+    "reperes": [
+      {
+        "texte": "Le RSA est de 651,69 € par mois au maximum pour une personne seule depuis avril 2026. Les autres ressources en sont déduites.",
+        "source_ids": [
+          "rsa_sp_montant"
+        ],
+        "cartes": [
+          "rsa_montant"
+        ]
+      },
+      {
+        "texte": "1,86 million de foyers touchaient le RSA au 3e trimestre 2026. Cela fait 3,64 millions de personnes, enfants compris.",
+        "source_ids": [
+          "rsa_cnaf_t3"
+        ],
+        "cartes": [
+          "rsa_qui"
+        ]
+      },
+      {
+        "texte": "La règle prévoit au moins 15 heures d'activité par semaine en principe. La durée s'adapte, et des dispenses existent.",
+        "source_ids": [
+          "rsa_code_travail"
+        ],
+        "cartes": [
+          "rsa_heures"
+        ]
+      },
+      {
+        "texte": "Un manquement peut suspendre au moins 30 % du RSA, et jusqu'à 100 % pour une personne seule. Le nombre de sanctions du RSA depuis juin 2025 n'est pas connu au niveau national.",
+        "source_ids": [
+          "rsa_conseil_etat"
+        ],
+        "cartes": [
+          "rsa_sanctions",
+          "rsa_sanctions_reelles"
+        ]
+      }
+    ],
+    "debat": [
+      {
+        "sujet": "Le retour à l'emploi",
+        "pour": 0,
+        "accroche_pour": "Des programmes obligatoires ont fait travailler davantage aux États-Unis.",
+        "contre": 0,
+        "accroche_contre": "En France, aucun effet net n'est démontré.",
+        "cartes": [
+          "rsa_etranger_emploi",
+          "rsa_essai"
+        ]
+      },
+      {
+        "sujet": "Aider ou décourager",
+        "pour": 1,
+        "accroche_pour": "Les participants à l'essai français ont plus souvent trouvé un emploi.",
+        "contre": 1,
+        "accroche_contre": "Des avertissements font aussi sortir des personnes de l'aide.",
+        "cartes": [
+          "rsa_non_recours",
+          "rsa_effets_pauvrete"
+        ]
+      },
+      {
+        "sujet": "Une règle juste ?",
+        "pour": 2,
+        "accroche_pour": "L'effort demandé s'adapte à chaque personne.",
+        "contre": 2,
+        "accroche_contre": "Le suivi et les sanctions varient selon le lieu.",
+        "cartes": [
+          "rsa_moyens",
+          "rsa_sanctions",
+          "rsa_desaccord"
+        ]
+      }
+    ],
+    "cartes": [
+      "rsa_montant",
+      "rsa_trois_aides",
+      "rsa_heures",
+      "rsa_sanctions",
+      "rsa_sanctions_reelles",
+      "rsa_histoire",
+      "rsa_qui",
+      "rsa_non_recours",
+      "rsa_essai",
+      "rsa_depuis_2025",
+      "rsa_etranger_emploi",
+      "rsa_effets_pauvrete",
+      "rsa_regles_ailleurs",
+      "rsa_moyens",
+      "rsa_decision",
+      "rsa_ir_plus",
+      "rsa_ir_gratuit",
+      "rsa_desaccord"
+    ]
+  },
+  "positions": [
+    {
+      "candidat_id": "parti_rn",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_renaissance",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lfi",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_ps",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lr",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_ecologistes",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_modem",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_horizons",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_pcf",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_udr",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_place_publique",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_generation_ecologie",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lutte_ouvriere",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_equinoxe",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_nouvelle_energie",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_reconquete",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_marine_le_pen",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_jean_luc_melenchon",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_raphael_glucksmann",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_gabriel_attal",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_edouard_philippe",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_bruno_retailleau",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_fabien_roussel",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_nathalie_arthaud",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_anasse_kazib",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_delphine_batho",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_antoine_mikolajczak",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_clara_egger",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_juan_branco",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_natacha_polony",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_dominique_de_villepin",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_david_lisnard",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_nicolas_dupont_aignan",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_florian_philippot",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_eric_zemmour",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    }
+  ]
+}

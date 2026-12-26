@@ -1,0 +1,32 @@
+{
+  "id": "immigration_ame_recours",
+  "titre": "Part des personnes ayant droit à l'AME qui l'ont, selon la durée de séjour, enquête de 2019",
+  "unite": "% des personnes qui y ont droit",
+  "serie": [
+    {
+      "periode": "Ensemble",
+      "valeur": 51
+    },
+    {
+      "periode": "3 mois à 1 an",
+      "valeur": 24
+    },
+    {
+      "periode": "1 à 3 ans",
+      "valeur": 54
+    },
+    {
+      "periode": "3 à 5 ans",
+      "valeur": 70
+    },
+    {
+      "periode": "Plus de 5 ans",
+      "valeur": 65
+    }
+  ],
+  "source_ids": [
+    "ame_irdes_recours"
+  ],
+  "nature": "fait",
+  "note_methodo": "Enquête Premiers pas, menée en 2019 à Paris et dans l'agglomération de Bordeaux, auprès de personnes sans titre de séjour rencontrées dans des lieux d'aide. Elle ne décrit pas tout le pays et n'a pas été refaite depuis."
+}

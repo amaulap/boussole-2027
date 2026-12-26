@@ -50,6 +50,13 @@ function resumeSerie(ind: Indicateur): string {
 /** Une série n'est une évolution que si chaque point porte une année ; sinon ce sont des catégories (« Gaz », « Charbon »…). */
 const estChronologique = (ind: Indicateur) => ind.serie.every((p) => /\b(19|20)\d{2}\b/.test(p.periode))
 
+/** Des années trop inégalement espacées (1921, 1999, 2006…) : l'axe suit alors le temps réel, sinon la pente ment. */
+function anneesInegales(ind: Indicateur): boolean {
+  if (!ind.serie.every((p) => /^\d{4}$/.test(p.periode))) return false
+  const ecarts = ind.serie.slice(1).map((p, i) => Number(p.periode) - Number(ind.serie[i].periode))
+  return new Set(ecarts).size > 1
+}
+
 /** Des catégories se comparent avec des barres : une courbe laisserait croire que l'une suit l'autre. */
 function Categories({ ind }: { ind: Indicateur }) {
   const max = Math.max(...ind.serie.map((p) => Math.abs(p.valeur)))
@@ -87,6 +94,8 @@ export default function GraphIndicateur({ indicateur: ind }: { indicateur: Indic
   const barres = barresComparaison(ind)
   const sourcesComp = [...new Set((ind.comparaisons_ue ?? []).map((c) => c.source_id))]
   const titreId = `ind-${ind.id}`
+  const inegales = anneesInegales(ind)
+  const points: { periode: string | number; valeur: number }[] = inegales ? ind.serie.map((p) => ({ ...p, periode: Number(p.periode) })) : ind.serie
   return (
     <article className="carte indicateur" data-ancre={`indicateur:${ind.id}`} aria-labelledby={titreId}>
       <header className="indicateur-entete">
@@ -103,9 +112,9 @@ export default function GraphIndicateur({ indicateur: ind }: { indicateur: Indic
         <figure className="graphe">
           <div role="img" aria-label={`Graphique d’évolution. ${resumeSerie(ind)}`}>
             <ResponsiveContainer width="100%" height={220}>
-              <LineChart data={ind.serie} margin={{ top: 8, right: 12, bottom: 4, left: 0 }} accessibilityLayer={false}>
+              <LineChart data={points} margin={{ top: 8, right: 12, bottom: 4, left: 0 }} accessibilityLayer={false}>
                 <CartesianGrid stroke="var(--graphe-grille)" vertical={false} />
-                <XAxis dataKey="periode" tickFormatter={(p: string) => formatPeriode(p, true)} tick={AXE} stroke="var(--graphe-axe)" />
+                <XAxis dataKey="periode" type={inegales ? 'number' : 'category'} domain={inegales ? ['dataMin', 'dataMax'] : undefined} tickFormatter={(p: string | number) => formatPeriode(String(p), true)} tick={AXE} stroke="var(--graphe-axe)" />
                 <YAxis tick={AXE} stroke="var(--graphe-axe)" width={56} tickFormatter={(v: number) => formatNombre(v)} />
                 <Tooltip formatter={(v) => [formatValeur(Number(v), ind.unite), ind.titre]} />
                 <Line type="monotone" dataKey="valeur" stroke="var(--graphe-serie)" strokeWidth={2} dot={{ r: 4, fill: 'var(--graphe-serie)' }} isAnimationActive={false} />

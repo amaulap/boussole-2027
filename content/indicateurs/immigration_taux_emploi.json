@@ -1,0 +1,28 @@
+{
+  "id": "immigration_taux_emploi",
+  "titre": "Part des 15-64 ans qui ont un emploi, France hors Mayotte, 2025",
+  "unite": "% des 15-64 ans",
+  "serie": [
+    {
+      "periode": "Immigrés",
+      "valeur": 61.9
+    },
+    {
+      "periode": "Descendants d'immigrés",
+      "valeur": 59.5
+    },
+    {
+      "periode": "Sans ascendance migratoire",
+      "valeur": 71.9
+    },
+    {
+      "periode": "Ensemble",
+      "valeur": 69.3
+    }
+  ],
+  "source_ids": [
+    "imm_insee_emploi_2025"
+  ],
+  "nature": "fait",
+  "note_methodo": "Insee, enquête Emploi 2025, personnes de 15 à 64 ans en logement ordinaire. Ce sont des moyennes brutes : elles ne tiennent pas compte de l'âge, du sexe ni du diplôme. Les descendants d'immigrés sont plus jeunes et plus souvent en études (18,8 %, contre 9,6 % des personnes sans ascendance migratoire). « Sans ascendance migratoire » : ni immigré, ni enfant d'immigré."
+}

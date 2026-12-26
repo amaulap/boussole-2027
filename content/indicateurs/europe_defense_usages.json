@@ -1,0 +1,52 @@
+{
+  "id": "europe_defense_usages",
+  "titre": "À quoi sert le budget de la défense (projet de budget 2027)",
+  "unite": "milliards d’euros",
+  "serie": [
+    {
+      "periode": "Grands programmes d’armement",
+      "valeur": 17.2
+    },
+    {
+      "periode": "Salaires",
+      "valeur": 14.2
+    },
+    {
+      "periode": "Pensions des militaires",
+      "valeur": 9.7
+    },
+    {
+      "periode": "Dissuasion nucléaire",
+      "valeur": 7.9
+    },
+    {
+      "periode": "Entretien du matériel",
+      "valeur": 7.3
+    },
+    {
+      "periode": "Fonctionnement et activité",
+      "valeur": 6.0
+    },
+    {
+      "periode": "Autres équipements",
+      "valeur": 4.8
+    },
+    {
+      "periode": "Bâtiments et bases",
+      "valeur": 2.9
+    },
+    {
+      "periode": "Renseignement et recherche",
+      "valeur": 1.9
+    },
+    {
+      "periode": "Réserve pour les opérations",
+      "valeur": 1.2
+    }
+  ],
+  "source_ids": [
+    "dfs_senat_2027"
+  ],
+  "nature": "fait",
+  "note_methodo": "Projet de budget 2027, pensions comprises : 73,15 milliards. Le texte final en prévoit 72,9, mais ce détail n’a pas été republié. Regroupement des catégories du ministère fait par nous. Les munitions sont réparties entre plusieurs lignes. « Dissuasion nucléaire » ne compte pas la solde des militaires."
+}

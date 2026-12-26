@@ -1,0 +1,485 @@
+{
+  "id": "economie_smic",
+  "theme_id": "economie",
+  "intitule": "Faut-il augmenter le Smic au-delà de sa hausse automatique ?",
+  "contexte": "Le Smic suit les prix et la moitié du gain de pouvoir d'achat des ouvriers et des employés. Le gouvernement peut y ajouter un « coup de pouce ». Il l'a fait au 1er décembre 2026 : la hausse automatique de janvier 2027 a été avancée, avec un supplément évalué à 0,6 % par le gouvernement et à un peu plus de 1,1 % par le groupe d'experts sur le Smic. Le Smic est depuis de 1 897 € brut par mois à temps plein, soit environ 1 502 € net. Une proposition de loi à 2 176 € brut a été adoptée en commission en octobre 2026 ; au 25 décembre, l'Assemblée ne l'a pas votée.",
+  "indicateurs": [
+    "economie_smic_hausse_100",
+    "economie_smic_part_salaries",
+    "economie_smic_salaire_median",
+    "economie_smic_brut_europe",
+    "economie_smic_pauvrete_2011"
+  ],
+  "question_estimation": {
+    "indicateur_id": "economie_smic_part_salaries",
+    "enonce": "Selon toi, quelle part des salariés du privé était directement concernée par la hausse du Smic de janvier 2026 ?",
+    "periode": "2026"
+  },
+  "arguments_pour": [
+    {
+      "texte": "En 2011, 21 % des salariés au Smic vivaient sous le seuil de pauvreté, contre 4 % des salariés mieux payés. Une hausse touche beaucoup de monde : en 2017, le Trésor estimait qu'une hausse de 1 % augmentait le revenu de 9,7 millions de ménages, de 6 € par mois en moyenne, sans compter les effets sur l'emploi.",
+      "conclusion": "Une hausse plus forte améliorerait la vie de millions de travailleurs modestes.",
+      "nature": "projection",
+      "source_ids": [
+        "smi_insee_es448",
+        "smi_experts_2017"
+      ]
+    },
+    {
+      "texte": "Sur 78 études du salaire minimum publiées dans des revues scientifiques, 33 % trouvent un effet faible sur l'emploi et 40 % un effet positif ; 27 % trouvent un effet très négatif. Aux États-Unis, après 138 hausses entre 1979 et 2016, une étude voit très peu de changement dans les emplois à bas salaire ; un réexamen de 2026 conteste ce résultat.",
+      "conclusion": "La peur de détruire des emplois ne suffit pas pour refuser toute hausse.",
+      "nature": "fait",
+      "source_ids": [
+        "smi_cae_91",
+        "smi_nber_cengiz",
+        "smi_experts_2026"
+      ]
+    },
+    {
+      "texte": "L'alternative souvent proposée est la prime d'activité, payée par l'État. Or 45 % des travailleurs aux revenus proches du Smic ne la touchaient pas, selon une simulation de l'OFCE avec les règles de 2019. Certains ne la demandent pas ; d'autres n'y ont pas droit à cause des revenus de leur foyer.",
+      "conclusion": "C'est à l'employeur de payer le travail à sa valeur, pas à une aide publique de compléter la paie.",
+      "nature": "fait",
+      "source_ids": [
+        "smi_ofce_prime_2024"
+      ]
+    }
+  ],
+  "arguments_contre": [
+    {
+      "texte": "En 2025, le Smic brut valait 62,5 % du salaire médian, le ratio le plus haut de l'Union parmi les pays suivis par l'OCDE. Le groupe d'experts juge que le risque pour l'emploi des moins qualifiés augmente à ce niveau. Il simule qu'un coup de pouce de 0,6 point, avec les règles de 2026, supprimerait environ 13 000 à 20 000 emplois si la hausse gagne les salaires voisins, et 1 000 à 5 000 sinon. C'est un calcul, pas une mesure.",
+      "conclusion": "Le Smic est déjà haut : aller plus loin menacerait d'abord les salariés les plus fragiles.",
+      "nature": "projection",
+      "source_ids": [
+        "smi_ocde_ratio",
+        "smi_experts_2025",
+        "smi_experts_2026"
+      ]
+    },
+    {
+      "texte": "Une hausse du Smic profite surtout aux ménages du milieu de l'échelle. En 2017, le Trésor l'a comparée à une hausse de la prime d'activité qui donnait autant d'argent au total aux ménages. Les 10 % les plus modestes gagnaient 30 millions d'euros par an avec le Smic, et 140 millions avec la prime. Mais la prime est payée par l'État, et ses règles ont changé depuis.",
+      "conclusion": "Pour aider les plus modestes, il existe un outil plus précis que le Smic.",
+      "nature": "projection",
+      "source_ids": [
+        "smi_experts_2017"
+      ]
+    },
+    {
+      "texte": "En janvier 2026, 21,9 % des salariés des entreprises de moins de 10 personnes étaient concernés par la hausse du Smic, contre 9,5 % dans les autres. Depuis 2026, les réductions de cotisations ne suivent plus le Smic : chaque hausse coûte donc plus cher à l'employeur qu'avant.",
+      "conclusion": "Une hausse supplémentaire pèserait surtout sur les petites entreprises, qui ont moins de marge pour l'absorber.",
+      "nature": "fait",
+      "source_ids": [
+        "smi_experts_2026",
+        "smi_decret_rgdu"
+      ]
+    }
+  ],
+  "consensus_experts": "partiel",
+  "consensus_note": "Les travaux cités s'accordent sur un point : le Smic seul réduit peu la pauvreté, car celle-ci dépend aussi des heures travaillées et du ménage. Ils divergent sur l'emploi. Le groupe d'experts sur le Smic ne recommande aucun coup de pouce. Le Conseil d'analyse économique relève que les études récentes trouvent des effets sur l'emploi souvent modérés, tout en rappelant que le marché du travail français est différent. Aucune étude trouvée ne mesure une forte hausse en France avec les règles actuelles.",
+  "consensus_source_ids": [
+    "smi_experts_2025",
+    "smi_experts_2017",
+    "smi_cae_91",
+    "smi_ofce_2012",
+    "smi_experts_2026"
+  ],
+  "cout_estime": null,
+  "arbitrage_avec": [
+    "finances_impots_production",
+    "finances_deficit_3pct"
+  ],
+  "date_maj": "2026-12-25",
+  "parcours": {
+    "enjeu": "Le Smic est le salaire le plus bas qu'un employeur a le droit de payer. Il augmente déjà tout seul avec les prix, mais le gouvernement peut décider d'aller plus loin. Faut-il le faire, et qui paierait : l'entreprise, le client ou l'État ?",
+    "paris": [
+      {
+        "type": "curseur",
+        "id": "cent_euros",
+        "indicateur_id": "economie_smic_hausse_100",
+        "periode": "Coût pour l'employeur",
+        "enonce": "Une personne seule, sans enfant, est payée au Smic à temps plein. Pour qu'elle ait 100 € de plus à la fin du mois, combien son employeur doit-il payer en plus ?",
+        "min": 100,
+        "max": 500,
+        "pas": 10,
+        "lecon": "Près de trois fois plus. Une partie part en cotisations, l'employeur perd une part de ses réductions, et la prime d'activité baisse un peu. C'était pire en 2025 : 404 €. C'est un calcul pour cette seule situation, sans hausse du Smic lui-même.",
+        "cartes": [
+          "smi_montant",
+          "smi_prime",
+          "smi_allegements"
+        ]
+      },
+      {
+        "type": "courbe",
+        "id": "part",
+        "indicateur_id": "economie_smic_part_salaries",
+        "cache_apres": "2019",
+        "enonce": "Voici la part des salariés du privé dont la paie a été relevée par la hausse du Smic. Dessine la suite, jusqu'à la hausse de janvier 2026.",
+        "min": 0,
+        "max": 25,
+        "libelle": "Part des salariés du privé",
+        "lecon": "Après deux années de baisse, la part a grimpé jusqu'en 2023 : les prix montaient vite, le Smic aussi, et il rattrapait les salaires juste au-dessus. Elle a baissé ensuite, quand ces salaires ont augmenté à leur tour.",
+        "cartes": [
+          "smi_combien",
+          "smi_tassement"
+        ]
+      },
+      {
+        "type": "classement",
+        "id": "europe",
+        "indicateur_id": "economie_smic_salaire_median",
+        "periode": "2025",
+        "enonce": "On compare le salaire minimum au salaire médian de chaque pays, en brut. Où places-tu la France parmi ces pays de l'Union européenne ?",
+        "lecon": "La France est première. Cela peut vouloir dire que le Smic est haut, ou que les autres salaires sont bas. En euros par mois, elle est sixième.",
+        "cartes": [
+          "smi_ailleurs",
+          "smi_ir_trop_haut"
+        ]
+      }
+    ],
+    "reperes": [
+      {
+        "texte": "Depuis le 1er décembre 2026, le Smic est de 12,51 € brut de l'heure. À temps plein, cela fait environ 1 502 € net par mois.",
+        "source_ids": [
+          "smi_decret_2026",
+          "smi_sp_decembre_2026"
+        ],
+        "cartes": [
+          "smi_montant"
+        ]
+      },
+      {
+        "texte": "Il augmente automatiquement avec les prix. De 2021 à mi-2026, il a gagné 20,1 %, contre 16,6 % pour les prix et 15,8 % pour le salaire de base moyen.",
+        "source_ids": [
+          "smi_sp_f2300",
+          "smi_experts_2026"
+        ],
+        "cartes": [
+          "smi_regle"
+        ]
+      },
+      {
+        "texte": "Le coup de pouce de décembre 2026 est le premier depuis juillet 2012. Le gouvernement l'évaluait à 0,6 %, le groupe d'experts à un peu plus de 1,1 %.",
+        "source_ids": [
+          "smi_decret_2026",
+          "smi_an_3350",
+          "smi_afp_decembre_2026",
+          "smi_experts_2026"
+        ],
+        "cartes": [
+          "smi_decision",
+          "smi_histoire"
+        ]
+      },
+      {
+        "texte": "L'État réduit les cotisations des employeurs, surtout au niveau du Smic. La Cour des comptes estime le total à 77,5 milliards d'euros en 2026, tous salaires concernés.",
+        "source_ids": [
+          "smi_ccomptes_2026"
+        ],
+        "cartes": [
+          "smi_allegements"
+        ]
+      }
+    ],
+    "debat": [
+      {
+        "sujet": "L'emploi",
+        "pour": 1,
+        "accroche_pour": "La plupart des études trouvent un effet faible ou positif.",
+        "contre": 0,
+        "accroche_contre": "Le Smic français est déjà haut comparé aux autres salaires.",
+        "cartes": [
+          "smi_ir_emploi",
+          "smi_grosses_hausses"
+        ]
+      },
+      {
+        "sujet": "Aider les plus modestes",
+        "pour": 0,
+        "accroche_pour": "Une hausse augmente le revenu de millions de ménages.",
+        "contre": 1,
+        "accroche_contre": "Elle profite surtout au milieu ; la prime d'activité vise mieux.",
+        "cartes": [
+          "smi_gagnants",
+          "smi_pauvre"
+        ]
+      },
+      {
+        "sujet": "Qui doit payer",
+        "pour": 2,
+        "accroche_pour": "L'employeur doit payer le travail, pas une aide que beaucoup ne touchent pas.",
+        "contre": 2,
+        "accroche_contre": "Les petites entreprises porteraient une grande part de l'effort.",
+        "cartes": [
+          "smi_employeurs",
+          "smi_allegements"
+        ]
+      }
+    ],
+    "cartes": [
+      "smi_montant",
+      "smi_regle",
+      "smi_allegements",
+      "smi_histoire",
+      "smi_combien",
+      "smi_pauvre",
+      "smi_temps_partiel",
+      "smi_tassement",
+      "smi_gagnants",
+      "smi_employeurs",
+      "smi_prime",
+      "smi_decision",
+      "smi_ailleurs",
+      "smi_grosses_hausses",
+      "smi_ir_emploi",
+      "smi_ir_trop_haut",
+      "smi_ir_pauvrete",
+      "smi_desaccords"
+    ]
+  },
+  "positions": [
+    {
+      "candidat_id": "parti_rn",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_renaissance",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lfi",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_ps",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lr",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_ecologistes",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_modem",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_horizons",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_pcf",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_udr",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_place_publique",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_generation_ecologie",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lutte_ouvriere",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_equinoxe",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_nouvelle_energie",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_reconquete",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_marine_le_pen",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_jean_luc_melenchon",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_raphael_glucksmann",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_gabriel_attal",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_edouard_philippe",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_bruno_retailleau",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_fabien_roussel",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_nathalie_arthaud",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_anasse_kazib",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_delphine_batho",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_antoine_mikolajczak",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_clara_egger",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_juan_branco",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_natacha_polony",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_dominique_de_villepin",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_david_lisnard",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_nicolas_dupont_aignan",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_florian_philippot",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_eric_zemmour",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    }
+  ]
+}

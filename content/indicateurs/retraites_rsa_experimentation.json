@@ -1,0 +1,21 @@
+{
+  "id": "retraites_rsa_experimentation",
+  "titre": "Emploi salarié : écart mesuré avec des allocataires comparables, pendant l'essai de 2023-2024",
+  "unite": "points de pourcentage",
+  "serie": [
+    {
+      "periode": "Participants, moyenne sur l'année suivante",
+      "valeur": 3.2
+    },
+    {
+      "periode": "Tous les allocataires du territoire, à six mois",
+      "valeur": 0.9
+    }
+  ],
+  "source_ids": [
+    "rsa_ipp_dares",
+    "rsa_ipp_rapport"
+  ],
+  "nature": "fait",
+  "note_methodo": "Comparaison sans tirage au sort, dans 18 territoires volontaires. Les deux barres n'ont ni le même public ni la même durée : elles ne se soustraient pas. Les participants allaient déjà mieux avant d'entrer, ce qui rend la première barre incertaine. Si on compte aussi les allocataires voisins, qui ont trouvé moins d'emplois, l'effet net n'est pas significatif. L'essai mesure tout l'accompagnement, avec les anciennes sanctions."
+}

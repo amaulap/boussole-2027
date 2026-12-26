@@ -1,0 +1,55 @@
+{
+  "id": "retraites_age_legal_europe",
+  "titre": "Âge légal de départ au 1er janvier 2026",
+  "unite": "ans",
+  "serie": [
+    {
+      "periode": "2026",
+      "valeur": 62.75
+    }
+  ],
+  "source_ids": [
+    "ret_cor_2026_seniors",
+    "ret_lfss_2026"
+  ],
+  "nature": "fait",
+  "note_methodo": "France : 62,75 veut dire 62 ans et 9 mois. Âge à partir duquel on peut partir sans condition particulière, hors carrières longues, pénibilité et invalidité. Prudence : dans chaque pays, une pension complète peut demander plus d'années de cotisation ou un âge plus élevé. En France, il faut jusqu'à 43 ans de cotisation, ou attendre 67 ans.",
+  "comparaisons_ue": [
+    {
+      "pays": "SE",
+      "valeur": 64,
+      "periode": "2026",
+      "source_id": "ret_cor_2026_seniors"
+    },
+    {
+      "pays": "BE",
+      "valeur": 66,
+      "periode": "2026",
+      "source_id": "ret_cor_2026_seniors"
+    },
+    {
+      "pays": "DE",
+      "valeur": 66.3,
+      "periode": "2026",
+      "source_id": "ret_cor_2026_seniors"
+    },
+    {
+      "pays": "ES",
+      "valeur": 66.7,
+      "periode": "2026",
+      "source_id": "ret_cor_2026_seniors"
+    },
+    {
+      "pays": "NL",
+      "valeur": 67,
+      "periode": "2026",
+      "source_id": "ret_cor_2026_seniors"
+    },
+    {
+      "pays": "IT",
+      "valeur": 67,
+      "periode": "2026",
+      "source_id": "ret_cor_2026_seniors"
+    }
+  ]
+}

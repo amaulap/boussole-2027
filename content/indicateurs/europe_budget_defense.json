@@ -1,0 +1,82 @@
+{
+  "id": "europe_budget_defense",
+  "titre": "Budget annuel de la défense, voté puis programmé par la loi",
+  "unite": "milliards d’euros",
+  "serie": [
+    {
+      "periode": "2014",
+      "valeur": 31.3
+    },
+    {
+      "periode": "2015",
+      "valeur": 31.4
+    },
+    {
+      "periode": "2016",
+      "valeur": 32.1
+    },
+    {
+      "periode": "2017",
+      "valeur": 32.7
+    },
+    {
+      "periode": "2018",
+      "valeur": 34.4
+    },
+    {
+      "periode": "2019",
+      "valeur": 35.9
+    },
+    {
+      "periode": "2020",
+      "valeur": 37.5
+    },
+    {
+      "periode": "2021",
+      "valeur": 39.2
+    },
+    {
+      "periode": "2022",
+      "valeur": 40.9
+    },
+    {
+      "periode": "2023",
+      "valeur": 43.9
+    },
+    {
+      "periode": "2024",
+      "valeur": 47.2
+    },
+    {
+      "periode": "2025",
+      "valeur": 50.5
+    },
+    {
+      "periode": "2026",
+      "valeur": 56.9
+    },
+    {
+      "periode": "2027",
+      "valeur": 63.3
+    },
+    {
+      "periode": "2028",
+      "valeur": 69.5
+    },
+    {
+      "periode": "2029",
+      "valeur": 72.6
+    },
+    {
+      "periode": "2030",
+      "valeur": 75.7
+    }
+  ],
+  "source_ids": [
+    "dfs_senat_2027",
+    "dfs_lpm2026"
+  ],
+  "nature": "projection",
+  "note_methodo": "Euros courants : la hausse des prix n’est pas retirée. Crédits de paiement de la mission Défense, sans les pensions des militaires. De 2014 à 2018, des recettes exceptionnelles sont comprises. Ce sont des budgets de début d’année, pas les dépenses finales.",
+  "hypotheses": "De 2014 à 2026 : budget voté en début d’année. De 2027 à 2030 : montants inscrits dans la loi de programmation actualisée en août 2026. Chaque budget annuel doit encore les confirmer. Le Parlement peut voter plus ou moins."
+}

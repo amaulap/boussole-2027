@@ -1,0 +1,459 @@
+[
+  {
+    "id": "imm_insee_debat",
+    "organisme": "Insee",
+    "titre": "Immigration, intégration et discriminations : quelques questions (2027, la statistique publique au service des débats)",
+    "url": "https://www.insee.fr/fr/statistiques/8996938",
+    "date_consultation": "2026-12-25",
+    "date_publication": "2026-10-15",
+    "type": "statistique_officielle",
+    "note": "Extraits : « en 2025, 377 000 titres de séjour ont été délivrés en « primo-délivrance » […] dont 117 000 pour motif d’études, 91 000 pour motif familial, 88 000 pour motif humanitaire, 51 000 pour motif économique et 31 000 pour des motifs divers » ; « 5,48 premiers titres pour 1 000 habitants, soit près de deux points de moins que la moyenne de l'Union européenne, plaçant la France au 22ᵉ rang » ; « En 2024, 313 000 personnes immigrées sont arrivées en France » ; « sur la période 2006-2022, 272 000 entrées […] en moyenne chaque année, […] 90 000 sorties et 56 000 décès » ; « 192 000 d’entre elles […] susceptibles d’engager une demande de titre » ; « 345 600 primo-délivrances […] : 57 700 titres de moins d’un an, 190 000 titres d’exactement un an et seulement 97 900 pour une durée strictement supérieure à un an » ; « plus de la moitié des étudiants […] sont toujours présents sur le territoire cinq ans après » ; réfugiés : « 3 ans en France avant d’obtenir ce titre » ; « En 2025, 8,0 millions d’immigrés […] 2,6 millions d'immigrés, soit 33 % d'entre eux sont devenus Français » ; « 9,1 % d'étrangers » contre 9,5 % dans l'UE, « 14,0 % de personnes nées à l'étranger » contre 14,4 % ; « de 31,6 % en Seine-Saint-Denis à 2,7 % dans le Pas-de-Calais », Île-de-France « 38 % des immigrés » ; « 1,69 premières demandes d'asile pour 1 000 habitants, soit environ 0,2 point de plus que la moyenne de l'Union européenne » ; « deux fois plus fréquemment en situation de pauvreté monétaire » ; « 68 % occupent un emploi, soit 14 points de plus qu'en 2019 » ; en Île-de-France « agents de propreté (76 %), les aides à domicile et les aides ménagères (54 %) » ; motif familial 45 % en 2011, humanitaire 9 % en 2011 ; « il n’est pas possible de quantifier le nombre d’immigrés en situation irrégulière » par les sources administratives."
+  },
+  {
+    "id": "imm_eurostat_resfirst",
+    "organisme": "Eurostat",
+    "titre": "First permits by reason, length of validity and citizenship (migr_resfirst)",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_resfirst?format=JSON&lang=EN&citizen=TOTAL&duration=TOTAL&unit=PER&reason=TOTAL&sinceTimePeriod=2010",
+    "date_consultation": "2026-12-25",
+    "date_publication": "2026-11-23",
+    "type": "organisation_internationale",
+    "note": "Mise à jour du 23 novembre 2026. France : 204 321 (2010), 237 134 (2020), 326 948 (2022), 345 587 (2024), 377 462 (2025). 2025 : UE27 3 860 000 ; Allemagne 605 292 ; Espagne 635 438 ; Italie 433 099 ; Pologne 467 314 ; Portugal 310 639 ; Belgique 73 667 ; Pays-Bas 120 161 ; Suède 61 196 ; Danemark 49 882 ; Autriche 55 486 ; Irlande 72 978. UE27 : 1 643 350 en 2013."
+  },
+  {
+    "id": "imm_eurostat_pop",
+    "organisme": "Eurostat",
+    "titre": "Population on 1 January by age and sex (demo_pjan)",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_pjan?format=JSON&lang=EN&sex=T&age=TOTAL&sinceTimePeriod=2010",
+    "date_consultation": "2026-12-25",
+    "type": "organisation_internationale",
+    "note": "Population au 1er janvier 2025 : France 68 882 600 ; UE27 451 284 558 ; Allemagne 83 577 140 ; Espagne 49 128 297 ; Italie 58 943 464. Sert de dénominateur au nombre de premiers titres pour 1 000 habitants."
+  },
+  {
+    "id": "imm_dgef_rapport_2025",
+    "organisme": "Ministère de l'Intérieur (DGEF)",
+    "titre": "Les étrangers en France 2025, rapport au Parlement",
+    "url": "https://www.immigration.interieur.gouv.fr/sites/dgef/files/medias/documents/2026-10/INTV2623196X_Rapport%20au_Parlement_2025_28sept2026.pdf",
+    "date_consultation": "2026-12-25",
+    "date_publication": "2026-09-28",
+    "type": "statistique_officielle",
+    "note": "Extraits : premiers titres « 384 230, en hausse de 11,2 % » (chiffre provisoire), 955 080 renouvellements (p. 7) ; « près de 3 millions de visas ont été délivrés » dont 290 772 de long séjour (partie 2) ; tableau par motif détaillé (p. 43) : 2024 définitif, humanitaire 56 115, étudiants 110 914, familial 91 030, économique 58 603, divers 28 925 ; 2025 provisoire, famille de Français 40 710, membre de famille 32 090, liens personnels et familiaux 18 300 ; réfugié et apatride 54 230, protection subsidiaire 35 000 (15 047 en 2024) ; 4 470 970 ressortissants de pays tiers avec un document valide fin 2025 (p. 36) ; pic de 2021 : environ 96 000 titres liés au Brexit (p. 41) ; entrée en vigueur du Pacte européen le 12 juin 2026 (p. 7) ; « Au 1er janvier 2024, l’INSEE estime à 6 millions le nombre d’étrangers résidant en France. Ils représentent alors 8,8 % de la population » (p. 11)."
+  },
+  {
+    "id": "imm_insee_serie",
+    "organisme": "Insee",
+    "titre": "L'essentiel sur… les immigrés et les étrangers",
+    "url": "https://www.insee.fr/fr/statistiques/3633212",
+    "date_consultation": "2026-12-25",
+    "date_publication": "2026-06-25",
+    "type": "statistique_officielle",
+    "note": "Tableau « Évolution de la population immigrée en France » : 1921 3,7 % ; 1931 6,6 % ; 1946 5,0 % ; 1975 7,4 % ; 1999 7,3 % ; 2010 8,5 % ; 2020 10,2 % ; 2023 10,7 % ; 2024 (p) 11,3 % ; 2025 (p) 11,6 %, soit 7 970 milliers. Rupture de série en 2024. « En 1974, dans un contexte économique dégradé, l'immigration de travail a été ralentie. »"
+  },
+  {
+    "id": "imm_insee_emploi_2025",
+    "organisme": "Insee",
+    "titre": "Inactivité, chômage et emploi des immigrés et des descendants d'immigrés par origine géographique, données annuelles 2025",
+    "url": "https://www.insee.fr/fr/statistiques/4195420",
+    "date_consultation": "2026-12-25",
+    "date_publication": "2026-06-22",
+    "type": "statistique_officielle",
+    "note": "Tableau, 15 à 64 ans, France hors Mayotte : ensemble des immigrés, taux d'emploi 61,9 %, taux de chômage 12,4 % ; personnes sans ascendance migratoire 71,9 % et 6,5 % ; descendants d'immigrés 59,5 % et 11,7 % (18,8 % en études) ; ensemble 69,3 % et 7,7 %."
+  },
+  {
+    "id": "imm_insee_demo_2025",
+    "organisme": "Insee",
+    "titre": "Bilan démographique 2025, Insee Première n° 2087",
+    "url": "https://www.insee.fr/fr/statistiques/fichier/8719824/ip2087.pdf",
+    "date_consultation": "2026-12-25",
+    "type": "statistique_officielle",
+    "note": "P. 1 : « En 2025, 651 000 personnes sont décédées en France » ; naissances estimées à 645 000 ; « le solde naturel en France est négatif en 2025 : il s’établit à ‑6 000 » ; « Le solde migratoire est quant à lui estimé provisoirement à +176 000 personnes pour 2025 » (fixé par convention à la moyenne des trois derniers soldes connus)."
+  },
+  {
+    "id": "imm_insee_legislation",
+    "organisme": "Insee",
+    "titre": "Immigrés et descendants d'immigrés, édition 2023, annexe Législation",
+    "url": "https://insee.fr/fr/statistiques/fichier/6793316/IMMFRA23-Legislation.pdf",
+    "date_consultation": "2026-12-25",
+    "type": "statistique_officielle",
+    "note": "P. 167 : « tout ressortissant étranger a le droit de faire venir son conjoint et ses enfants de moins de 19 ans, dès lors qu’il est régulièrement installé en France depuis au moins dix-huit mois […] L’exercice de ce droit est soumis à des conditions de ressources et de logement »."
+  },
+  {
+    "id": "imm_ccomptes_2020",
+    "organisme": "Cour des comptes",
+    "titre": "L'entrée, le séjour et le premier accueil des personnes étrangères",
+    "url": "https://www.ccomptes.fr/sites/default/files/2023-10/20200505-rapport-entree-sejour-premier-accueil-personnes-etrangeres_0.pdf",
+    "date_consultation": "2026-12-25",
+    "date_publication": "2020-05-05",
+    "type": "rapport_institutionnel",
+    "note": "P. 15-16 : « seule la moitié des premiers titres accordés en 2018 – et seulement un quart si l’on excepte l’accueil d’étudiants […] – procède d’une décision entièrement maîtrisée par les autorités publiques, l’autre moitié étant la contrepartie de droits individuels protégés par la Constitution et l’ordre juridique international » ; « Seules l’immigration professionnelle et l’immigration étudiante sont entièrement sous contrôle » ; « s’inspirant du modèle canadien, fondé sur des cibles quantitatives pluriannuelles […] La Cour recommande d’engager une expérimentation en ce sens ». P. 49 : article 8 de la CEDH. P. 52 : asile, « triple fondement constitutionnel, conventionnel et européen ». P. 54 : régularisations pour liens personnels et familiaux, « en grande partie à des décisions discrétionnaires » ; immigration familiale, « droit individuel garanti dans son principe mais encadré par plusieurs conditions ». P. 63 : le système canadien « n’a pas pour objectif de limiter l’immigration mais de la développer à un rythme maîtrisé ». P. 180, réponse de l'administration : ce vivier est « adaptée à un pays ayant d'importants besoins de main d'œuvre […] Cette situation n'est pas celle de la France »."
+  },
+  {
+    "id": "imm_cc_2023_863",
+    "organisme": "Conseil constitutionnel",
+    "titre": "Décision n° 2023-863 DC du 25 janvier 2024, loi pour contrôler l'immigration, améliorer l'intégration",
+    "url": "https://www.conseil-constitutionnel.fr/decision/2024/2023863DC.htm",
+    "date_consultation": "2026-12-25",
+    "date_publication": "2024-01-25",
+    "type": "texte_juridique",
+    "note": "Cons. 6 à 8 : le texte prévoyait « que le Parlement détermine, pour les trois années à venir, le nombre des étrangers admis à s’installer durablement en France, pour chacune des catégories de séjour à l’exception de l’asile » ; « Il ne résulte ni de l’article 48 de la Constitution ni d’aucune autre exigence constitutionnelle que le législateur peut imposer au Parlement […] la fixation par ce dernier de certains objectifs chiffrés en matière d’immigration » ; « sans qu’il soit besoin d’examiner les autres griefs », dispositions contraires à la Constitution."
+  },
+  {
+    "id": "imm_sp_decret_2026",
+    "organisme": "Service Public",
+    "titre": "Titres de séjour : ce qui change depuis le 30 octobre 2026",
+    "url": "https://www.service-public.gouv.fr/particuliers/actualites/A19128",
+    "date_consultation": "2026-12-25",
+    "type": "texte_juridique",
+    "note": "« depuis le 30 octobre, pour la plupart des demandes de titres de séjour, la décision du préfet doit intervenir dans un délai de 90 jours (contre 4 mois auparavant) ». Décret n° 2026-1001 du 26 octobre 2026."
+  },
+  {
+    "id": "imm_an_3448",
+    "organisme": "Assemblée nationale, commission des lois",
+    "titre": "Rapport n° 3448 sur la proposition de loi visant à régulariser les travailleurs sans-papiers",
+    "url": "https://www.assemblee-nationale.fr/dyn/docs/RAPPANR5L17B3448.raw",
+    "date_consultation": "2026-12-25",
+    "date_publication": "2026-11-09",
+    "type": "rapport_institutionnel",
+    "note": "Article L. 435-4 créé par la loi du 26 janvier 2024, « à titre expérimental jusqu’au 31 décembre 2026, la régularisation des travailleurs exerçant dans un métier en tension » ; « 58 régularisations en 2024 et seulement 1 476 en 2025 » ; « la commission des Lois a rejeté l’article unique » (9 novembre 2026) ; Espagne : « 1,17 million de dossiers déposés au 30 juin 2026 »."
+  },
+  {
+    "id": "imm_senat_2027",
+    "organisme": "Sénat, commission des lois",
+    "titre": "Projet de loi de finances pour 2027, mission « Immigration, asile et intégration », synthèse",
+    "url": "https://www.senat.fr/rap/a26-162-2/a26-162-2-syn.pdf",
+    "date_consultation": "2026-12-25",
+    "type": "rapport_institutionnel",
+    "note": "« le nombre d’étrangers en situation irrégulière est estimé entre 600 000 et 900 000 » (p. 2, source ministère de l'Intérieur) ; « Les délais moyens d’instruction […] s’élèvent en 2025 à 175 jours pour les premières demandes (+ 51 % par rapport à 2018) » ; pacte européen « entré en application le 12 juin 2026 »."
+  },
+  {
+    "id": "imm_dpt_2026",
+    "organisme": "Gouvernement, annexe au projet de loi de finances pour 2026",
+    "titre": "Document de politique transversale : politique française de l'immigration et de l'intégration",
+    "url": "https://www.assemblee-nationale.fr/dyn/dyn/contenu/visualisation/1090089/file/8-DPT2026_Immigration.pdf",
+    "date_consultation": "2026-12-25",
+    "type": "rapport_institutionnel",
+    "note": "Récapitulation des crédits (p. 15-16), crédits de paiement du projet pour 2026 : total 7 822 256 714 € ; P303 Immigration et asile 1 792 471 706 € ; P150 formations supérieures 1 789 404 901 € ; P176 police nationale 1 530 057 191 € ; aide médicale de l'État 1 208 300 000 €."
+  },
+  {
+    "id": "imm_cepii_394",
+    "organisme": "CEPII",
+    "titre": "L'impact sur les finances publiques de 30 ans d'immigration en France, La Lettre du CEPII n° 394",
+    "url": "https://www.cepii.fr/PDF_PUB/lettre/2018/let394.pdf",
+    "date_consultation": "2026-12-25",
+    "type": "etude",
+    "note": "P. 1 et 3 : contribution nette des immigrés « globalement négative sur l'ensemble de la période considérée mais, comparée à celle des natifs, elle demeure relativement faible, comprise entre - 0,5 % et + 0,05 % du PIB » (1979-2011). P. 4 : si les enfants de moins de 16 ans nés en France sont comptés avec leurs parents, « entre - 1 % et - 1,6 % » ; si la défense et la sécurité ne sont pas imputées aux immigrés, « entre 0,02 % (en 2011) et 0,55 % (en 1989) ». « l'immigration n'a jamais déterminé l'ampleur et l'évolution du solde budgétaire »."
+  },
+  {
+    "id": "imm_dk_finans_2018",
+    "organisme": "Ministère des Finances du Danemark",
+    "titre": "Indvandreres nettobidrag til de offentlige finanser i 2018",
+    "url": "https://fm.dk/media/0qmmvey5/indvandreres-nettobidrag-til-de-offentlige-finanser-i-2018-a.pdf",
+    "date_consultation": "2026-12-25",
+    "type": "etude",
+    "note": "P. 4-5 : « I 2018 indebar ikke-vestlige indvandrere og efterkommere en nettoudgift for de offentlige finanser på godt 31 mia. kr. » ; « fra vestlige lande bidrog i 2018 positivt […] med godt 7 mia. kr. » ; « Indvandrere med erhverv som opholdsgrundlag bidrager i gennemsnit positivt » ; pour les descendants, résultat négatif dû « i høj grad » à l'âge, car ce sont surtout des enfants et des jeunes."
+  },
+  {
+    "id": "imm_campusfrance_2022",
+    "organisme": "Campus France",
+    "titre": "Les étudiants internationaux : un apport de 5 milliards d’euros à l’économie française (communiqué)",
+    "url": "https://www.campusfrance.org/system/files/medias/documents/2022-11/CP%20Impact%20%C3%A9conomique%20des%20%C3%A9tudiants%20internationaux%20en%20France.pdf",
+    "date_consultation": "2026-12-25",
+    "date_publication": "2022-11-28",
+    "type": "etude",
+    "note": "« leur apport se monte à 5 milliards d’euros pour le pays, soit un solde positif net de 1,35 milliard d’euros en tenant compte des dépenses publiques liées ». Enquête auprès de 9 992 étudiants, février-avril 2022. Campus France est l'agence chargée d'attirer ces étudiants."
+  },
+  {
+    "id": "imm_cepii_347",
+    "organisme": "CEPII",
+    "titre": "L'immigration en France, quelles réactions des salaires et de l'emploi ?, La Lettre du CEPII n° 347",
+    "url": "https://www.cepii.fr/PDF_PUB/lettre/2014/let347.pdf",
+    "date_consultation": "2026-12-25",
+    "type": "etude",
+    "note": "P. 2 : « une hausse de 10 % de la part des immigrés dans une classe de compétence dégrade d'environ 3 % le taux d'emploi des natifs ayant des caractéristiques individuelles similaires » (hommes, 1990-2002). P. 3-4 : « entre 1990 et 2010, l’immigration n’a eu aucun effet global sur les salaires des natifs » ; salaires horaires des très qualifiés « négatif (- 1 %) », des faiblement qualifiés « (+ 0,4 %) »."
+  },
+  {
+    "id": "imm_borjas_edo_2021",
+    "organisme": "CEPII (G. Borjas et A. Edo)",
+    "titre": "Gender, Selection into Employment, and the Wage Impact of Immigration, document de travail n° 2021-05",
+    "url": "https://www.cepii.fr/PDF_PUB/wp/2021/wp2021-05.pdf",
+    "date_consultation": "2026-12-25",
+    "date_publication": "2021-04-16",
+    "type": "etude",
+    "note": "Résumé : « the immigrant supply shock did not change the wage of French women, but led to a sizable decline in their employment rate. In contrast, immigration had little impact on the employment rate of men, but led to a sizable drop in the male wage. » Élasticité corrigée des salaires « between -0.8 and -1.0 », pour les travailleurs comparables."
+  },
+  {
+    "id": "imm_cepii_424",
+    "organisme": "CEPII",
+    "titre": "Métiers essentiels : quelle contribution des travailleurs immigrés ?, La Lettre du CEPII n° 424",
+    "url": "https://www.cepii.fr/PDF_PUB/lettre/2022/let424.pdf",
+    "date_consultation": "2026-12-25",
+    "type": "etude",
+    "note": "P. 2, recensement 2017, 18-64 ans en emploi : immigrés 10,3 % de l'emploi ; « agents de propreté et d’aides à domicile […] (23 %) » ; « 17 % des médecins hospitaliers sont en effet immigrés » ; éboueurs, caissiers et vendeurs entre 12 % et 13 % ; police et pompiers « moins de 3 % »."
+  },
+  {
+    "id": "imm_cae_67",
+    "organisme": "Conseil d'analyse économique",
+    "titre": "L'immigration qualifiée : un visa pour la croissance, note n° 67",
+    "url": "https://cae-eco.fr/static/pdf/cae-note067.pdf",
+    "date_consultation": "2026-12-25",
+    "type": "etude",
+    "note": "P. 1 : « L’immigration en France est, comparativement à celle des autres pays de l’OCDE, peu qualifiée, peu diversifiée et peu nombreuse » ; « les effets de l’immigration sont généralement modestes à court terme, en France y compris » ; bienfaits d'une immigration de travail qualifiée sur l'innovation et la productivité ; propose un système à points."
+  },
+  {
+    "id": "imm_cepii_436",
+    "organisme": "CEPII",
+    "titre": "Immigration et délinquance : réalités et perceptions, La Lettre du CEPII n° 436",
+    "url": "https://www.cepii.fr/PDF_PUB/lettre/2023/let436.pdf",
+    "date_consultation": "2026-12-25",
+    "type": "etude",
+    "note": "P. 1 : « les études réalisées dans différents pays concluent sans ambiguïté que les immigrés ne sont pas à l’origine d’une augmentation des taux d’infraction dans les pays d’accueil ». P. 2-3 : « la proportion d’étrangers dans la population totale était en 2019 de 7,4 %, mais s’élevait à 14 % parmi les auteurs d’affaires traitées par la justice, à 16 % dans ceux ayant fait l’objet d’une réponse pénale et à 23 % des individus en prison » ; jeunes hommes surreprésentés et immigrés plus pauvres en moyenne ; à délit, passé et profil égaux, « une probabilité plus forte (de 5 points de pourcentage) […] d’avoir une peine de prison ferme » ; Italie : les immigrés ayant obtenu un visa « ont eu une probabilité deux fois plus faible de commettre une infraction au cours de l’année suivante »."
+  },
+  {
+    "id": "imm_bra_2025",
+    "organisme": "Conseil national suédois de prévention du crime (Brå)",
+    "titre": "Migration and crime, revue de la recherche, rapport 2025:7",
+    "url": "https://bra.se/english/publications/archive/2026-06-29-migration-and-crime",
+    "date_consultation": "2026-12-25",
+    "type": "etude",
+    "note": "« the large wave of migration that reached Europe in the mid-2010s led to an increase in the crime rate in countries with a large inflow of asylum seekers in relation to their population size. At the same time, the magnitude of the effect must be considered uncertain » ; hors arrivées massives, « either no significant effect on crime rates, or an effect on property crime (in both directions) but not violent crime » ; « migrants in Western Europe and the Nordic countries exhibit a higher average level of involvement in crime than native-born individuals »."
+  },
+  {
+    "id": "imm_czaika_2016",
+    "organisme": "European Union Politics (M. Czaika et M. Hobolth)",
+    "titre": "Do restrictive asylum and visa policies increase irregular migration into Europe?",
+    "url": "https://econpapers.repec.org/RePEc:sae:eeupol:v:17:y:2016:i:3:p:345-365",
+    "date_consultation": "2026-12-25",
+    "type": "etude",
+    "note": "Résumé, 29 pays européens dans les années 2000 : « a 10% increase in asylum rejections raises the number of irregular migrants by on average 2% to 4%, and similarly, a 10% increase in short-stay visa rejections leads to a 4% to 7% increase in irregular border entries »."
+  },
+  {
+    "id": "imm_ons_2026",
+    "organisme": "Office for National Statistics (Royaume-Uni)",
+    "titre": "Long-term international migration, provisional: year ending June 2026",
+    "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/bulletins/longterminternationalmigrationprovisional/yearendingjune2026",
+    "date_consultation": "2026-12-25",
+    "date_publication": "2026-11-26",
+    "type": "statistique_officielle",
+    "note": "« net migration stood at 77,000 in year ending (YE) June 2026 » ; « its peak of 944,000 in year ending (YE) March 2023 » ; arrivées hors UE sur un an : travail - 45 000, études - 33 000, asile - 19 000. Chiffres provisoires."
+  },
+  {
+    "id": "imm_swissinfo_2026",
+    "organisme": "Swissinfo",
+    "titre": "La Suisse refuse de plafonner sa population à 10 millions d'habitants",
+    "url": "https://www.swissinfo.ch/fre/politique-suisse/resultats-votation-du-14-juin-pas-de-suisse-a-10-millions/91552392",
+    "date_consultation": "2026-12-25",
+    "date_publication": "2026-06-14",
+    "type": "presse",
+    "note": "« Peuple et cantons ont rejeté dimanche l’initiative […] à 54,8% », participation 58 %."
+  },
+  {
+    "id": "imm_canada_2026",
+    "organisme": "Gouvernement du Canada",
+    "titre": "Supplementary Information for the 2026-2028 Immigration Levels Plan",
+    "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/immigration-system/levels/supplementary-immigration-levels-2026-2028.html",
+    "date_consultation": "2026-12-25",
+    "type": "rapport_institutionnel",
+    "note": "Objectif de 380 000 résidents permanents par an de 2026 à 2028 ; « reducing Canada's temporary population to less than 5% of the total population by the end of 2027 »."
+  },
+  {
+    "id": "imm_cae_focus_72",
+    "organisme": "Conseil d'analyse économique (L. Ragot)",
+    "titre": "L'impact de l'immigration sur les finances publiques, Focus n° 72",
+    "url": "https://cae-eco.fr/static/pdf/cae-focus072.pdf",
+    "date_consultation": "2026-12-25",
+    "type": "etude",
+    "note": "P. 1 : « Une immigration, jeune et qualifiée, a donc un impact positif sur les finances de la protection sociale. Néanmoins, ces gains financiers restent relativement modérés, ce qui fait que l’immigration ne peut pas être l’unique solution face au fardeau fiscal du vieillissement »."
+  },
+  {
+    "id": "imm_ssmsi_2025",
+    "organisme": "Ministère de l'Intérieur (SSMSI)",
+    "titre": "Insécurité et délinquance en 2025 : bilan statistique, édition 2026",
+    "url": "https://statistiques.interieur.gouv.fr/ssmsi/files/ssmsi/2026-07/Ins%C3%A9curit%C3%A9%20et%20d%C3%A9linquance%20en%202025%20-%20Bilan%20statistique%20-%20%C3%A9dition%202026%20-%20SSMSI.pdf",
+    "date_consultation": "2026-12-25",
+    "date_publication": "2026-07-01",
+    "type": "statistique_officielle",
+    "note": "P. 18 : les étrangers sont « 9 % de la population résidant en France » ; « ils représentent 37 % des mis en cause pour les vols dans les véhicules, 36 % pour les cambriolages, 33 % pour les vols violents sans arme » ; « 18 % pour les homicides en 2025, 16 % pour les violences physiques et 13 % pour les violences sexuelles ». P. 15 : 7 % des cambriolages de logement et 66 % des violences physiques enregistrés en 2024 élucidés à 12 mois. P. 173 : une personne étrangère « peut ou non résider en France (cas des touristes, voyageurs d’affaires, etc.) »."
+  },
+  {
+    "id": "imm_insee_ip2107",
+    "organisme": "Insee",
+    "titre": "Les entrées sur le territoire diminuent en 2024 et retrouvent leur niveau d'avant-crise sanitaire, Insee Première n° 2107",
+    "url": "https://www.insee.fr/fr/statistiques/fichier/8998082/IP2107.pdf",
+    "date_consultation": "2026-12-25",
+    "type": "statistique_officielle",
+    "note": "P. 1 : « En 2024, 438 000 personnes sont arrivées en France. Parmi elles, 85 000 sont nées en France, 40 000 sont nées françaises à l’étranger et 313 000 sont immigrées » ; « En 2022, le solde migratoire des immigrés est historiquement haut (348 000) »."
+  },
+  {
+    "id": "ame_senat_plf2027",
+    "organisme": "Sénat, commission des finances",
+    "titre": "Projet de loi de finances pour 2027 : Santé (rapport n° 156, annexe 28)",
+    "url": "https://www.senat.fr/rap/l26-156-328/l26-156-3281.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "P. 15 : AME de droit commun pour les personnes « vivant en France depuis au moins trois mois consécutifs en situation irrégulière » ; plafond « 10 339 euros pour une personne seule en métropole en 2025 » ; soins urgents « sans condition de résidence, dès lors que leur pronostic vital est engagé ou qu'ils sont victimes d'une altération grave et durable de leur état de santé ». P. 16 : « 1 465 millions d'euros en 2025, contre 1 208,3 millions d'euros votés en LFI 2025, soit un écart de 21 % ». P. 19, graphique des dépenses réelles (droit commun + soins urgents), en M€ : 860 (2016), 867, 918, 944, 890, 991 (2021), 1 054, 1 202, 1 387, 1 465 (2025) ; 1 340 M€ de droit commun et 124,7 M€ de soins urgents en 2025. P. 20 : « 454 111 bénéficiaires, soit 2,4 % de moins qu'un an plus tôt (465 208) » ; 447 560 au 31 mars 2026 ; hausse de 2021 à 2024 due « surtout » au nombre de bénéficiaires, plus le cas en 2025 ; dépense moyenne 2 912 € en 2025, + 7,5 %. P. 21 : prestations hospitalières 824 M€, autres soins de ville 344, produits de santé 172, total 1 340 ; l'hôpital concerne 15 % des bénéficiaires ; dispositif non applicable à Mayotte ; 1 566,3 M€ prévus en 2027 pour le droit commun. P. 22 : Danemark, Royaume-Uni, Allemagne, Espagne, Belgique ; accès restreint en Espagne en 2012, rétabli en 2018. P. 23 : décrets n° 2026-66 et 2026-67 du 6 février 2026 ; « Sur les 50 601 dossiers contrôlés, 1 028 ont présenté une anomalie conduisant à un rejet, soit 2 % » ; 16,2 % des dossiers contrôlés ; préjudices évités 2,2 M€ ; limites relevées par la Cour des comptes ; délai de neuf mois pour certaines prestations programmées ; aucune nouvelle mesure réglementaire prévue."
+  },
+  {
+    "id": "ame_senat_avis2027",
+    "organisme": "Sénat, commission des affaires sociales",
+    "titre": "Projet de loi de finances pour 2027 : avis sur la mission « Santé »",
+    "url": "https://www.senat.fr/rap/a26-159-4/a26-159-41.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "P. 10 : « Au 31 décembre 2025, la dette de l'État au titre de l'AME était estimée à 387,3 millions d'euros alors qu'elle était quasiment nulle en 2022 » ; elle pourrait atteindre 682 M€ fin 2026 ; taux de consommants « en moyenne à 70 % entre 2019 et 2025 »."
+  },
+  {
+    "id": "ame_senat_2025",
+    "organisme": "Sénat, commission des finances",
+    "titre": "L'aide médicale de l'État (rapport d'information n° 841)",
+    "url": "https://www.senat.fr/rap/r24-841/r24-8411.pdf",
+    "date_consultation": "2026-12-26",
+    "date_publication": "2025-07-09",
+    "type": "rapport_institutionnel",
+    "note": "P. 5 : « Les demandeurs d'asile bénéficient après trois mois de résidence en France de la protection universelle maladie (PUMa). Toutefois, lorsque la demande est déboutée […] ils n'ont plus droit à la PUMa et ne peuvent demander que l'aide médicale de l'État ». P. 20 : droit de timbre de 30 € au 1er mars 2011, supprimé par la loi du 16 août 2012. 43 % des bénéficiaires ont de 20 à 39 ans, contre 23,4 % de la population. P. 34-37 : pays voisins (Danemark et Suisse ; Allemagne, Royaume-Uni, Suède, Italie ; Espagne, Belgique) ; Espagne, cadre revu en 2018 « pour décharger les urgences hospitalières », 40 % du prix des médicaments à payer ; Belgique, soins jugés « nécessaires » par un médecin. P. 44 : dépense par bénéficiaire inférieure à celle de l'ensemble de la population ; en 2023, 3 658,9 € de soins et biens médicaux par habitant, dont 2 927 € financés par les administrations publiques, contre 2 396 € par bénéficiaire de l'AME. Recommandations n° 6 (ordre public), n° 8 (« limiter le panier de soins pris en charge, sur le modèle de la recommandation cadre de l'Allemagne ») et n° 10 (extrait d'acte de naissance)."
+  },
+  {
+    "id": "ame_rapport_2023",
+    "organisme": "Rapport au Gouvernement",
+    "titre": "Rapport sur l'aide médicale de l'État (décembre 2023)",
+    "url": "https://www.vie-publique.fr/files/rapport/pdf/292122.pdf",
+    "date_consultation": "2026-12-26",
+    "date_publication": "2023-12-04",
+    "type": "rapport_institutionnel",
+    "note": "P. 7 : « un dispositif sanitaire utile, maîtrisé pour l'essentiel mais exposé à l'augmentation récente du nombre de ses bénéficiaires ». P. 12 : consommation trimestrielle moyenne par bénéficiaire, « 642 € en 2009 » et « 604 € en 2022 ». P. 14 : anomalies « à un taux inférieur à 3 % ». P. 17 : au-dessus du plafond, aucun droit « en dehors des soins urgents et vitaux » ; lunettes, dentaire et dépassements peuvent rester à payer. P. 18 : enquête par appels, « entre 14 et 36 % de chances en moins d'avoir un rendez-vous chez le généraliste » ; prudence sur les 51 % de recours. P. 22 : une partie des consultations « basculerait sur l'hôpital » ; dépense moyenne « 1.468 € vs 212 € » en 2022 (séjours hospitaliers et honoraires médicaux en ville) ; « il n'est pas acquis que le remplacement […] par une aide médicale urgente se traduirait par des économies » ; l'AME « n'apparaît pas comme un facteur d'attractivité pour les candidats à l'immigration, mais elle contribue au maintien en situation de clandestinité ». P. 23-24 : huit pays comparés ; hors Espagne, « les sept autres pays font une distinction entre un noyau dur […] et d'autres soins ». P. 41 : propositions, dont accord préalable étendu et exclusion pour motif d'ordre public."
+  },
+  {
+    "id": "ame_igf_igas_2019",
+    "organisme": "Inspection générale des finances et Inspection générale des affaires sociales",
+    "titre": "L'aide médicale d'État : diagnostic et propositions",
+    "url": "https://www.vie-publique.fr/files/rapport/pdf/271649.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "Synthèse : les atypies « renforcent de façon convaincante l'hypothèse d'une migration pour soins, qui n'est clairement pas un phénomène marginal ». § 2.3.3 (p. 15) : « L'analyse de 99 dossiers de dialyse montre que dans 43 cas […] le patient, déjà porteur d'une fistule artério-veineuse et dialysé dans son pays d'origine, est venu sur le territoire français dans un objectif de prise en charge sanitaire » ; chimiothérapie : 10 dossiers sur 40. § 4.1.1 (p. 23) : « Une réduction du panier de soins de l'AME paraît peu pertinente, y compris dans une perspective de diminution de la dépense publique »."
+  },
+  {
+    "id": "ame_pap_2026",
+    "organisme": "Gouvernement, annexe au projet de loi de finances pour 2026",
+    "titre": "Projet annuel de performances de la mission « Santé »",
+    "url": "https://www.assemblee-nationale.fr/dyn/contenu/visualisation/1088032/file/PAP2026_BG_Sante_SA.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "P. 77 : AME « instaurée le 1er janvier 2000 ». P. 78 : fin 2024, femmes 45 % et mineurs un quart ; 326 734 bénéficiaires, soit 70 %, ont eu au moins un remboursement au dernier trimestre 2024. P. 79, bénéficiaires au 31 décembre : 180 415 (2003), 154 971, 189 284, 202 396, 194 615, 202 503, 215 763, 228 036, 208 974, 252 437, 282 425, 294 298, 316 314, 311 310, 315 835, 318 106, 334 546, 382 899, 380 762, 411 364, 456 689, 465 208 (2024)."
+  },
+  {
+    "id": "ame_drees_2026",
+    "organisme": "DREES",
+    "titre": "Les dépenses de santé en 2025, édition 2026",
+    "url": "https://www.vie-publique.fr/files/rapport/pdf/304836.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "statistique_officielle",
+    "note": "Vue d'ensemble, tableau 1 : consommation de soins et de biens médicaux, en milliards d'euros : 221,1 (2021), 229,9 (2022), 241,3 (2023), 249,7 (2024), 256,5 (2025)."
+  },
+  {
+    "id": "ame_amendement_senat",
+    "organisme": "Sénat",
+    "titre": "Amendement n° II-1890 rectifié ter au projet de loi de finances pour 2027",
+    "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1890.html",
+    "date_consultation": "2026-12-26",
+    "type": "vote_parlementaire",
+    "note": "Adopté, avis favorable de la commission, défavorable du Gouvernement : - 400 000 000 € sur le programme « Protection maladie ». Objet : « transformer l'AME en aide médicale d'urgence », centrée sur « la prophylaxie et le traitement des maladies graves et des douleurs aiguës », « les soins liés à la grossesse et ses suites », « les vaccinations réglementaires », « les examens de médecine préventive » ; accord préalable étendu à tous les bénéficiaires ; rappelle les votes du Sénat de 2018 et de la loi sur l'immigration suivante."
+  },
+  {
+    "id": "ame_plf2027_dossier",
+    "organisme": "Assemblée nationale",
+    "titre": "Dossier législatif du projet de loi de finances pour 2027",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLF_2027",
+    "date_consultation": "2026-12-26",
+    "type": "vote_parlementaire",
+    "note": "Commission mixte paritaire en échec le 9 décembre 2026 ; recours à l'article 49, alinéa 3 ; motions de censure rejetées le 18 décembre 2026 ; Conseil constitutionnel saisi les 21 et 23 décembre 2026."
+  },
+  {
+    "id": "ame_plf2027_texte",
+    "organisme": "Assemblée nationale",
+    "titre": "Projet de loi de finances pour 2027, texte considéré comme adopté (T.A. n° 413)",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-provisoire",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "État B (p. 314 du PDF) : « Protection maladie 1 216 300 000 », soit les 1 208,3 M€ d'AME et les 8 M€ du fonds amiante du projet initial. Aucun article du texte ne modifie les articles L. 251-1 et L. 251-2 du code de l'action sociale et des familles, qui fixent les droits à l'AME."
+  },
+  {
+    "id": "ame_irdes_recours",
+    "organisme": "Irdes",
+    "titre": "Le recours à l'Aide médicale de l'État des personnes en situation irrégulière en France (Questions d'économie de la santé n° 245)",
+    "url": "https://www.irdes.fr/recherche/questions-d-economie-de-la-sante/245-le-recours-a-l-aide-medicale-de-l-etat-des-personnes-en-situation-irreguliere-en-france-enquete-premiers-pas.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "« Seules 51 % des personnes qui y sont éligibles bénéficient de l'AME » (p. 1). Tableau p. 4, part couverte selon la durée de séjour : 24 % (3 mois à un an), 54 % (1 à 3 ans), 70 % (3 à 5 ans), 65 % (plus de 5 ans). Enquête Premiers pas, 2019, Paris et agglomération de Bordeaux."
+  },
+  {
+    "id": "ame_irdes_motifs",
+    "organisme": "Irdes",
+    "titre": "Immigrer pour raisons de santé : enseignements de l'enquête Premiers pas (note méthodologique)",
+    "url": "https://www.irdes.fr/recherche/enquetes/premiers-pas/note-methodologique-immigrer-pour-raisons-de-sante-enseignements-de-l-enquete-premiers-pas.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "P. 2 : la santé est évoquée « par 9,5 % des personnes éligibles à l'AME », derrière les raisons économiques (48,9 %), politiques (23,2 %) et de sécurité personnelle (15,5 %). P. 3 : à la question fermée « venu en France pour vous faire soigner ou faire soigner l'un de vos enfants ? », 21,7 % de oui ; « les questions fermées sont mécaniquement plus inductives »."
+  },
+  {
+    "id": "ame_irdes_ville",
+    "organisme": "Irdes",
+    "titre": "Une analyse des consommations de soins de ville des personnes couvertes par l'Aide médicale de l'État (Questions d'économie de la santé n° 284)",
+    "url": "https://www.irdes.fr/recherche/questions-d-economie-de-la-sante/284-une-analyse-des-consommations-de-soins-de-ville-des-personnes-couvertes-par-l-aide-medicale-de-l-etat.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "P. 3 : en Gironde en 2018, à âge et sexe comparables, 1 194 € par personne à l'AME contre 1 436 € avec la complémentaire santé solidaire gratuite ; hors dentaire et optique, 1 139 € contre 1 219 €, écart « pas significatif au seuil de 5 % ». Les dépenses hospitalières ne sont pas comptées."
+  },
+  {
+    "id": "ame_espagne_mortalite",
+    "organisme": "Université de Barcelone (Juanmarti Mestres, López Casasnovas, Vall Castelló)",
+    "titre": "The deadly effects of losing health insurance (document de travail)",
+    "url": "https://diposit.ub.edu/bitstreams/7ae3cbe6-de03-4e8b-bae7-b4bbc3532113/download",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "Résumé : la restriction de 2012 aurait augmenté la mortalité de 0,31 décès pour 100 000 personnes et par mois, soit « about 82 additional deaths each year ». Le statut irrégulier est estimé à partir de la nationalité ; « lack (and poor quality) of the data available » (p. 9). Effet plus fort pour les décès évitables par des soins. Version publiée : European Economic Review, vol. 131, 2021. Effet mesuré sur les trois premières années."
+  },
+  {
+    "id": "ame_espagne_recours",
+    "organisme": "Universités de Grenade et de Barcelone (Jiménez-Rubio, Vall Castelló)",
+    "titre": "Effects on utilization, health, and user satisfaction when access to health services is limited (document de travail, 2018)",
+    "url": "https://www.ugr.es/~dolores/JimenezVall.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "P. 14 : visites programmées à l'hôpital « fell by approximately 26% », spécialistes environ - 17 %, généralistes - 10 %, urgences + 19 % dans les régions appliquant la règle plus strictement. La hausse des urgences ne résiste pas à toutes les vérifications. P. 3 : les baisses « do not seem to be fully compensated by higher emergency care use »."
+  },
+  {
+    "id": "ame_espagne_flux",
+    "organisme": "Institut d'économie de Barcelone (Terskaya, Vázquez-Grenno)",
+    "titre": "The Welfare Magnet Hypothesis Revisited: Insights from Healthcare Access for Irregular Immigrants (document de travail 2026/21)",
+    "url": "https://hdl.handle.net/2445/233776",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "Résumé : pas de baisse détectée de l'immigration nette ; « we can rule out reductions larger than about 3 percentage points of the 2008 stock » sur les trois premières années, soit environ 95 000 personnes par an (p. 12). P. 4 : 873 000 cartes de santé annulées la première année."
+  },
+  {
+    "id": "ame_danemark_aides",
+    "organisme": "Agersnap, Jensen, Kleven (NBER)",
+    "titre": "The Welfare Magnet Hypothesis: Evidence From an Immigrant Welfare Scheme in Denmark",
+    "url": "https://www.nber.org/papers/w26454",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "Au Danemark, une baisse d'environ 50 % des aides en argent pour les immigrés venus de pays hors Union européenne, en 2002, a réduit l'immigration nette d'environ 5 000 personnes par an ; l'effet s'inverse quand la mesure est abrogée. L'étude porte sur des aides en argent, pas sur les soins."
+  },
+  {
+    "id": "ame_allemagne_cout",
+    "organisme": "Bozorgmehr, Razum (PLOS ONE)",
+    "titre": "Effect of Restricting Access to Health Care on Health Expenditures among Asylum-Seekers and Refugees",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0131483",
+    "date_consultation": "2026-12-26",
+    "date_publication": "2015-07-22",
+    "type": "etude",
+    "note": "Allemagne, 1994-2013 : dépense de santé par personne plus élevée de 376 € (+ 39 %) dans le groupe à accès restreint. Données agrégées sur les demandeurs d'asile et réfugiés, pas sur les personnes sans titre. L'âge et le type de logement expliquent une grande partie des variations."
+  },
+  {
+    "id": "ame_amendement_accord",
+    "organisme": "Sénat",
+    "titre": "Amendement n° II-78 au projet de loi de finances pour 2027",
+    "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-78.html",
+    "date_consultation": "2026-12-26",
+    "type": "vote_parlementaire",
+    "note": "Adopté au Sénat : accord préalable du contrôle médical étendu à tous les bénéficiaires de l'AME pour les soins programmés non urgents (article L. 251-2). Absent du texte final (T.A. n° 413)."
+  }
+]

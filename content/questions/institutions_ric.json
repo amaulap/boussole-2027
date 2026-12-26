@@ -1,0 +1,507 @@
+{
+  "id": "institutions_ric",
+  "theme_id": "institutions",
+  "intitule": "Faut-il créer un référendum d'initiative citoyenne ?",
+  "contexte": "Avec ce référendum, des citoyens réunissent des signatures, puis tout le pays vote, sans que les élus puissent l'empêcher. Il n'existe pas en France. L'initiative partagée, créée en 2008, part des parlementaires et n'a jamais mené à un vote. Une proposition de loi pour créer ce référendum a été adoptée en commission à l'Assemblée le 4 février 2026, mais pas discutée en séance. Il faudrait changer la Constitution. Ton avis peut dépendre de la forme : proposer une loi, en refuser une, changer la Constitution ou révoquer un élu.",
+  "indicateurs": [
+    "institutions_ric_propositions_adoptees",
+    "institutions_ric_rip_soutiens",
+    "institutions_ric_participation_referendums",
+    "institutions_ric_seuils_signatures",
+    "institutions_ric_italie_participation"
+  ],
+  "question_estimation": {
+    "indicateur_id": "institutions_ric_propositions_adoptees",
+    "enonce": "En Suisse, sur 100 initiatives citoyennes soumises au vote depuis 1891, combien ont été acceptées ?",
+    "periode": "Suisse"
+  },
+  "arguments_pour": [
+    {
+      "texte": "L'initiative partagée existe dans la Constitution depuis 2008, mais aucun référendum n'en est sorti. Le Conseil constitutionnel a examiné sept propositions et en a autorisé une, qui a réuni 1,1 million de soutiens sur 4,7 millions exigés. Le dernier référendum national, décidé par le président, date de 2005.",
+      "conclusion": "Tant que les élus gardent la clé, les citoyens ne sont pas consultés : il leur faut un droit à eux.",
+      "nature": "fait",
+      "source_ids": [
+        "ric_rip1",
+        "ric_rip18",
+        "ric_rip2",
+        "ric_rip3",
+        "ric_rip4",
+        "ric_rip5",
+        "ric_rip6",
+        "ric_rip7",
+        "ric_tableau_ref",
+        "ric_dossier_rip"
+      ]
+    },
+    {
+      "texte": "La Suisse vote sur des initiatives citoyennes depuis 1891. Les électeurs en ont accepté 27 sur 246, soit 11 %. Ils ont aussi refusé 91 lois sur les 219 contestées par référendum depuis 1875. Les textes acceptés vont dans des sens différents.",
+      "conclusion": "Un pays peut vivre longtemps avec ce droit : les électeurs trient et ne disent pas oui à tout.",
+      "nature": "fait",
+      "source_ids": [
+        "ric_swissvotes"
+      ]
+    },
+    {
+      "texte": "Aux élections, on choisit un élu pour tout son programme, même si l'on refuse une partie de ses idées. Un référendum permet de répondre à une question précise. Il peut aussi mettre sur la table un sujet que les partis évitent, sans attendre la prochaine élection.",
+      "conclusion": "Dans une démocratie, le peuple doit pouvoir avoir le dernier mot sur un sujet qu'il choisit.",
+      "nature": "valeur",
+      "source_ids": [
+        "ric_rapport_2424"
+      ]
+    }
+  ],
+  "arguments_contre": [
+    {
+      "texte": "Aux États-Unis, une étude sur des votes de 1959 à 1993 trouve que plus des trois quarts des initiatives réduisant des droits de minorités ont été adoptées. En Suisse, sur 193 votes de 1960 à 2007, une autre trouve que le peuple suit le plus souvent le Parlement ; quand il s'en écarte, c'est surtout au détriment des minorités, par exemple en refusant des droits nouveaux.",
+      "conclusion": "Les droits d'une minorité ne doivent pas dépendre d'un vote de la majorité.",
+      "nature": "fait",
+      "source_ids": [
+        "ric_gamble",
+        "ric_vatter"
+      ]
+    },
+    {
+      "texte": "En Suisse, moins de la moitié des électeurs votent en moyenne depuis 2000 (46 %). En Californie, une étude montre que l'argent dépensé dans une campagne pèse sur le résultat. En 2020, des entreprises y ont dépensé plus de dix fois plus que leurs opposants pour faire adopter un texte qui les concernait.",
+      "conclusion": "Le pouvoir irait surtout aux plus mobilisés et aux plus riches, pas à tous les citoyens.",
+      "nature": "fait",
+      "source_ids": [
+        "ric_swissvotes",
+        "ric_argent",
+        "ric_iri_2020"
+      ]
+    },
+    {
+      "texte": "Au Parlement, un texte est discuté, chiffré, corrigé, et des camps opposés peuvent trouver un compromis. Un référendum pose une question fermée : oui ou non. Et après le vote, personne ne répond des conséquences, alors qu'un élu peut être battu à l'élection suivante.",
+      "conclusion": "Mieux vaut des élus qui débattent et rendent des comptes qu'une suite de votes par oui ou non.",
+      "nature": "valeur",
+      "source_ids": [
+        "ric_rapport_2424"
+      ]
+    }
+  ],
+  "consensus_experts": "divise",
+  "consensus_note": "Les chercheurs s'accordent sur un point : les effets dépendent beaucoup des règles choisies et du pays. Sur les dépenses publiques et sur les droits des minorités, des études sérieuses arrivent à des résultats opposés. Sur la satisfaction, une comparaison de quatre pays ne trouve pas de hausse générale, mais un écart plus faible entre gagnants et perdants des élections. Aucune de ces études ne porte sur la France.",
+  "consensus_source_ids": [
+    "ric_matsusaka_1995",
+    "ric_matsusaka_2000",
+    "ric_marschall",
+    "ric_bavaria",
+    "ric_funk",
+    "ric_gamble",
+    "ric_frey_goette",
+    "ric_vatter",
+    "ric_satisfaction"
+  ],
+  "cout_estime": null,
+  "arbitrage_avec": [],
+  "date_maj": "2026-12-26",
+  "parcours": {
+    "enjeu": "Entre deux élections, tu peux signer une pétition ou manifester, mais tu ne peux pas obliger le pays à voter sur un sujet. Avec un référendum d'initiative citoyenne, assez de signatures suffiraient pour déclencher un vote. Est-ce un droit qui manque, ou un risque pour les lois et pour les minorités ?",
+    "paris": [
+      {
+        "type": "curseur",
+        "id": "suisse",
+        "indicateur_id": "institutions_ric_propositions_adoptees",
+        "periode": "Suisse",
+        "enonce": "En Suisse, des citoyens peuvent faire voter le pays sur un changement de la Constitution. Sur 100 propositions votées depuis 1891, combien ont été acceptées ?",
+        "min": 0,
+        "max": 100,
+        "pas": 1,
+        "lecon": "Environ 11 sur 100. Les électeurs suisses refusent la plupart des initiatives. Dans les États américains, ils en acceptent 42 sur 100 : le résultat dépend du pays et de l'outil.",
+        "cartes": [
+          "ric_suisse"
+        ]
+      },
+      {
+        "type": "curseur",
+        "id": "rip",
+        "indicateur_id": "institutions_ric_rip_soutiens",
+        "periode": "Soutiens recueillis",
+        "enonce": "En France, une seule proposition d'initiative partagée est arrivée à l'étape des soutiens, en 2019, sur les aéroports de Paris. Il fallait 4,7 millions d'électeurs en neuf mois. Combien de millions l'ont soutenue ?",
+        "min": 0,
+        "max": 5,
+        "pas": 0.1,
+        "lecon": "1,1 million, soit moins d'un quart du nombre exigé. Pour les uns, la barre est trop haute. Pour les autres, un vote national demande un soutien très large.",
+        "cartes": [
+          "ric_rip",
+          "ric_reglages"
+        ]
+      },
+      {
+        "type": "courbe",
+        "id": "participation",
+        "indicateur_id": "institutions_ric_participation_referendums",
+        "cache_apres": "1992",
+        "min": 0,
+        "max": 100,
+        "inverser": false,
+        "libelle": "Participation aux référendums",
+        "repere": {
+          "valeur": 50,
+          "libelle": "la moitié des inscrits"
+        },
+        "enonce": "En 1992, 70 % des inscrits ont voté au référendum sur le traité de Maastricht. Et aux deux suivants, en 2000 sur la durée du mandat du président, et en 2005 sur l'Europe ?",
+        "lecon": "30 % en 2000, puis 69 % en 2005. Le sujet compte beaucoup. Si la France exigeait la moitié des inscrits, comme l'Italie, le vote de 2000 n'aurait pas compté.",
+        "cartes": [
+          "ric_histoire",
+          "ric_participation",
+          "ric_italie"
+        ]
+      }
+    ],
+    "reperes": [
+      {
+        "texte": "Aujourd'hui, les citoyens ne peuvent pas déclencher seuls un référendum national. Il faut le président, ou un cinquième des parlementaires au départ.",
+        "source_ids": [
+          "ric_constitution"
+        ],
+        "cartes": [
+          "ric_definition",
+          "ric_rip"
+        ]
+      },
+      {
+        "texte": "Sept propositions d'initiative partagée ont été examinées par le Conseil constitutionnel. Une a été autorisée. Aucune n'a mené à un référendum.",
+        "source_ids": [
+          "ric_rip1",
+          "ric_rip18",
+          "ric_rip2",
+          "ric_rip3",
+          "ric_rip4",
+          "ric_rip5",
+          "ric_rip6",
+          "ric_rip7"
+        ],
+        "cartes": [
+          "ric_rip"
+        ]
+      },
+      {
+        "texte": "Il existe plusieurs formes : proposer une loi, en refuser une, changer la Constitution, révoquer un élu. On peut répondre oui à l'une et non à l'autre.",
+        "source_ids": [
+          "ric_rapport_2424",
+          "ric_recall"
+        ],
+        "cartes": [
+          "ric_formes",
+          "ric_reglages"
+        ]
+      },
+      {
+        "texte": "Une proposition a été adoptée en commission à l'Assemblée en février 2026, sans être discutée ensuite par tous les députés. Il faudrait changer la Constitution.",
+        "source_ids": [
+          "ric_rapport_2424",
+          "ric_seance_fev",
+          "ric_constitution"
+        ],
+        "cartes": [
+          "ric_decision",
+          "ric_qui_decide"
+        ]
+      }
+    ],
+    "debat": [
+      {
+        "sujet": "Qui déciderait vraiment ?",
+        "pour": 0,
+        "accroche_pour": "Aujourd'hui, les élus gardent la clé : aucun référendum national depuis 2005.",
+        "contre": 1,
+        "accroche_contre": "Les plus mobilisés et les plus riches pèseraient davantage.",
+        "cartes": [
+          "ric_rip",
+          "ric_argent",
+          "ric_participation"
+        ]
+      },
+      {
+        "sujet": "Les choix des électeurs",
+        "pour": 1,
+        "accroche_pour": "En Suisse, ils trient et refusent la plupart des initiatives.",
+        "contre": 0,
+        "accroche_contre": "Des votes ont pénalisé des minorités.",
+        "cartes": [
+          "ric_suisse",
+          "ric_minorites"
+        ]
+      },
+      {
+        "sujet": "Voter soi-même ou par ses élus",
+        "pour": 2,
+        "accroche_pour": "Répondre à une question précise, sans attendre l'élection.",
+        "contre": 2,
+        "accroche_contre": "Une loi se discute et se corrige, elle ne se résume pas à oui ou non.",
+        "cartes": [
+          "ric_information",
+          "ric_desaccords"
+        ]
+      }
+    ],
+    "cartes": [
+      "ric_definition",
+      "ric_formes",
+      "ric_reglages",
+      "ric_histoire",
+      "ric_2005",
+      "ric_rip",
+      "ric_confiance",
+      "ric_minorites",
+      "ric_argent",
+      "ric_information",
+      "ric_depenses",
+      "ric_decision",
+      "ric_qui_decide",
+      "ric_suisse",
+      "ric_italie",
+      "ric_etats_unis",
+      "ric_participation",
+      "ric_desaccords"
+    ]
+  },
+  "positions": [
+    {
+      "candidat_id": "parti_rn",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_renaissance",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lfi",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_ps",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lr",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_ecologistes",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_modem",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_horizons",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_pcf",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_udr",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_place_publique",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_generation_ecologie",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lutte_ouvriere",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_equinoxe",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_nouvelle_energie",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_reconquete",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_marine_le_pen",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_jean_luc_melenchon",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_raphael_glucksmann",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_gabriel_attal",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_edouard_philippe",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_bruno_retailleau",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_fabien_roussel",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_nathalie_arthaud",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_anasse_kazib",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_delphine_batho",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_antoine_mikolajczak",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_clara_egger",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_juan_branco",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_natacha_polony",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_dominique_de_villepin",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_david_lisnard",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_nicolas_dupont_aignan",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_florian_philippot",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_eric_zemmour",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    }
+  ]
+}

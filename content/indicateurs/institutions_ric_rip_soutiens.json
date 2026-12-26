@@ -1,0 +1,20 @@
+{
+  "id": "institutions_ric_rip_soutiens",
+  "titre": "Aéroports de Paris, 2019-2020 : soutiens recueillis et soutiens exigés",
+  "unite": "millions d'électeurs",
+  "serie": [
+    {
+      "periode": "Soutiens recueillis",
+      "valeur": 1.1
+    },
+    {
+      "periode": "Soutiens exigés",
+      "valeur": 4.7
+    }
+  ],
+  "source_ids": [
+    "ric_rip18"
+  ],
+  "nature": "fait",
+  "note_methodo": "Nombre exact : 1 093 030 soutiens validés en neuf mois, pour 4 717 396 exigés (un dixième des électeurs inscrits). C'est la seule proposition arrivée à cette étape."
+}

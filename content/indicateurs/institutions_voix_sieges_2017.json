@@ -1,0 +1,21 @@
+{
+  "id": "institutions_voix_sieges_2017",
+  "titre": "Législatives de 2017 : voix et sièges de la formation arrivée en tête",
+  "unite": "%",
+  "serie": [
+    {
+      "periode": "Voix au premier tour",
+      "valeur": 28.2
+    },
+    {
+      "periode": "Sièges obtenus",
+      "valeur": 53.4
+    }
+  ],
+  "source_ids": [
+    "pro_int_2017_t1",
+    "pro_int_2017_t2"
+  ],
+  "nature": "fait",
+  "note_methodo": "Ministère de l'Intérieur, France entière. Voix : part des suffrages exprimés au premier tour (28,21 %). Sièges : 308 sur 577, les deux tours additionnés. La formation est celle définie par l'étiquette officielle ; une formation alliée, comptée à part, a eu 4,1 % des voix et 42 sièges. Dans certaines circonscriptions, la formation n'avait pas de candidat, ce qui baisse un peu sa part de voix."
+}

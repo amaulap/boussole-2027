@@ -1,0 +1,36 @@
+{
+  "id": "immigration_premiers_titres_total",
+  "titre": "Premiers titres de séjour en nombre total, 2025 : les six pays de l'Union qui en donnent le plus",
+  "unite": "milliers de titres",
+  "serie": [
+    {
+      "periode": "Espagne",
+      "valeur": 635.4
+    },
+    {
+      "periode": "Allemagne",
+      "valeur": 605.3
+    },
+    {
+      "periode": "Pologne",
+      "valeur": 467.3
+    },
+    {
+      "periode": "Italie",
+      "valeur": 433.1
+    },
+    {
+      "periode": "France",
+      "valeur": 377.5
+    },
+    {
+      "periode": "Portugal",
+      "valeur": 310.6
+    }
+  ],
+  "source_ids": [
+    "imm_eurostat_resfirst"
+  ],
+  "nature": "fait",
+  "note_methodo": "Eurostat (migr_resfirst, mise à jour de novembre 2026). Un grand pays en donne souvent plus qu'un petit : pour comparer, regarde aussi le chiffre pour 1 000 habitants. Les Européens, qui n'ont pas besoin de titre, ne sont pas comptés. Les pays ne donnent pas tous les mêmes titres. Le Portugal a changé sa façon de compter en 2025."
+}

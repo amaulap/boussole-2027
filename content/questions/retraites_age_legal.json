@@ -1,0 +1,579 @@
+{
+  "id": "retraites_age_legal",
+  "theme_id": "retraites",
+  "intitule": "Faut-il fixer l'âge légal de la retraite en dessous de 64 ans ?",
+  "contexte": "La réforme de 2023 fait passer l'âge légal de départ de 62 à 64 ans, par étapes. La loi du 30 décembre 2025 a décalé ce calendrier d'une génération : 62 ans et 9 mois pour les personnes nées entre janvier 1963 et mars 1965, puis une hausse progressive jusqu'à 64 ans pour celles nées à partir de 1969. La hausse reprend sans nouveau vote. Le budget 2027 de la Sécurité sociale, adopté le 18 décembre 2026 et soumis au Conseil constitutionnel, ne modifie pas ces âges. La durée de cotisation pour une pension complète atteint 43 ans dès la génération 1966.",
+  "indicateurs": [
+    "retraites_departs_anticipes",
+    "retraites_age_depart",
+    "retraites_solde",
+    "retraites_age_legal_europe",
+    "retraites_esperance_vie_revenu"
+  ],
+  "question_estimation": {
+    "indicateur_id": "retraites_departs_anticipes",
+    "enonce": "Selon toi, sur 100 nouveaux retraités en 2025, combien ont profité d'un départ anticipé ou progressif ?",
+    "periode": "Départs anticipés ou progressifs"
+  },
+  "arguments_pour": [
+    {
+      "texte": "À 61 ans, 24,5 % des gens ne sont ni en emploi ni à la retraite, souvent à cause de leur santé (moyenne 2023-2025). Pendant le relèvement de 60 à 62 ans, une étude a suivi ceux qui ont repoussé leur départ, hors carrières longues : la moitié a continué à travailler, environ un quart a touché le chômage. Et les 5 % d'hommes les plus modestes vivent en moyenne 13 ans de moins que les 5 % les plus aisés (2020-2024).",
+      "conclusion": "Pour ce camp, un âge plus élevé demande le plus gros effort à ceux qui ont la santé la plus fragile et la vie la plus courte.",
+      "nature": "fait",
+      "source_ids": [
+        "ret_cor_2026_seniors",
+        "ret_ipp_61",
+        "ret_insee_ip2085"
+      ]
+    },
+    {
+      "texte": "Selon les prévisions de juin 2026, les dépenses de retraite resteraient proches de 14 % du PIB jusqu'en 2045, et le déficit passerait de 0,2 % du PIB en 2030 à 0,9 % en 2045. Le Conseil d'orientation des retraites montre aussi qu'on peut équilibrer le système sans toucher à l'âge : par exemple avec 2,1 points de prélèvements de plus en 2045. Ces calculs gardent toutefois les 64 ans prévus par la loi.",
+      "conclusion": "Pour ce camp, rien n'oblige à choisir l'âge : on peut agir sur les prélèvements ou sur les pensions.",
+      "nature": "projection",
+      "source_ids": [
+        "ret_cor_2026",
+        "ret_cor_2026_leviers"
+      ]
+    },
+    {
+      "texte": "Les années de retraite en bonne santé sont précieuses, et elles ne se rattrapent pas. Une société plus riche peut choisir d'utiliser une part de cette richesse pour travailler moins longtemps, après une vie de travail.",
+      "conclusion": "Pour ce camp, le temps libre est un progrès social à défendre, pas un simple coût.",
+      "nature": "valeur",
+      "source_ids": []
+    }
+  ],
+  "arguments_contre": [
+    {
+      "texte": "Selon la Cour des comptes, un âge légal de 63 ans au lieu de 64 coûterait 13 milliards d'euros par an en 2035 : 5,8 pour les retraites, et 7,2 d'impôts et d'autres cotisations en moins, car moins de gens travailleraient. Ce calcul de février 2025 est en euros de 2024. Il suppose que les personnes en emploi le garderaient jusqu'à leur départ. Le Conseil d'orientation des retraites calcule aussi qu'un âge plus élevé d'un an donnerait, à long terme, 210 000 à 240 000 emplois de plus.",
+      "conclusion": "Pour ce camp, il faudrait alors baisser les pensions, augmenter les prélèvements ou s'endetter davantage.",
+      "nature": "projection",
+      "source_ids": [
+        "ret_ccomptes_2025",
+        "ret_cor_2026_leviers"
+      ]
+    },
+    {
+      "texte": "En 2009, la France comptait 3,6 personnes de 20 à 64 ans pour une personne de 65 ans ou plus. En 2025, c'est 2,5. Et parmi les onze pays suivis par le Conseil d'orientation des retraites, c'est en France qu'on peut espérer vivre le plus longtemps après avoir quitté le travail : 22,5 ans pour les hommes et 26,1 ans pour les femmes, en moyenne (2024).",
+      "conclusion": "Pour ce camp, travailler un peu plus longtemps est la suite logique d'une population qui vieillit.",
+      "nature": "fait",
+      "source_ids": [
+        "ret_cor_2026",
+        "ret_cor_2026_seniors"
+      ]
+    },
+    {
+      "texte": "Les retraites sont payées surtout par ceux qui travaillent. Avancer l'âge de départ, c'est leur demander plus, ou laisser une dette à leurs enfants. Il peut sembler plus juste que chaque génération prenne sa part de l'effort.",
+      "conclusion": "Pour ce camp, il vaut mieux garder 64 ans et protéger à part ceux qui ont eu un métier usant.",
+      "nature": "valeur",
+      "source_ids": []
+    }
+  ],
+  "consensus_experts": "partiel",
+  "consensus_note": "Les organismes publics s'accordent sur un point : un âge légal plus élevé améliore les comptes et l'emploi à long terme. Le Conseil d'orientation des retraites le constate avec trois équipes d'économistes, et la Cour des comptes aussi. L'ampleur de l'effet varie selon les modèles. Ils reconnaissent aussi un revers : une partie des personnes sans emploi ou en mauvaise santé attend plus longtemps. Savoir quel âge est juste, et qui doit faire l'effort, est un choix politique.",
+  "consensus_source_ids": [
+    "ret_cor_2026_leviers",
+    "ret_ccomptes_2025",
+    "ret_ccomptes_2026",
+    "ret_ipp_61"
+  ],
+  "cout_estime": {
+    "min": 13,
+    "max": 13,
+    "unite": "Md€/an",
+    "source_ids": [
+      "ret_ccomptes_2025"
+    ],
+    "note": "Pour un âge légal de 63 ans au lieu de 64, en 2035, en euros de 2024 : 5,8 milliards pour les retraites et 7,2 milliards d'autres recettes publiques en moins. Calcul de février 2025, avant le décalage du calendrier d'une génération. Un âge plus bas que 63 ans n'est pas chiffré ici."
+  },
+  "arbitrage_avec": [
+    "finances_deficit_3pct",
+    "finances_depense_publique"
+  ],
+  "date_maj": "2026-12-25",
+  "parcours": {
+    "enjeu": "En France, ceux qui travaillent paient les pensions des retraités, et les retraités sont de plus en plus nombreux. Partir plus tôt donne du temps libre, mais il faut trouver l'argent ; partir plus tard aide les comptes, mais tout le monde n'arrive pas en forme à la fin de sa carrière. À quel âge veux-tu que la loi permette de partir ?",
+    "paris": [
+      {
+        "type": "curseur",
+        "id": "anticipes",
+        "indicateur_id": "retraites_departs_anticipes",
+        "periode": "Départs anticipés ou progressifs",
+        "enonce": "La loi fixe un âge légal, mais prévoit aussi des départs anticipés ou progressifs. Sur 100 nouveaux retraités en 2025, combien en ont profité ?",
+        "min": 0,
+        "max": 100,
+        "pas": 1,
+        "lecon": "Près d'un sur deux. Les deux grandes raisons sont une carrière commencée jeune et la santé. L'âge légal ne s'applique donc pas à tout le monde de la même façon.",
+        "cartes": [
+          "ret_qui_avant",
+          "ret_idee_tous_64"
+        ]
+      },
+      {
+        "type": "courbe",
+        "id": "age_reel",
+        "indicateur_id": "retraites_age_depart",
+        "enonce": "Jusqu'en 2010, on partait en moyenne vers 60 ans et demi. Dessine la suite, jusqu'en 2025.",
+        "cache_apres": "2010",
+        "min": 59,
+        "max": 66,
+        "libelle": "Âge moyen de départ à la retraite",
+        "lecon": "L'âge moyen a gagné plus de deux ans et demi en quinze ans, surtout parce que l'âge légal a monté. Il dépasse l'âge légal actuel, car beaucoup attendent d'avoir assez cotisé, ou d'avoir 67 ans.",
+        "cartes": [
+          "ret_quatre_ages",
+          "ret_histoire"
+        ]
+      }
+    ],
+    "reperes": [
+      {
+        "texte": "Aujourd'hui, l'âge légal est de 62 ans et 9 mois pour les personnes nées entre janvier 1963 et mars 1965. La loi prévoit 64 ans pour celles nées à partir de 1969.",
+        "source_ids": [
+          "ret_lfss_2026"
+        ],
+        "cartes": [
+          "ret_ma_generation",
+          "ret_decision"
+        ]
+      },
+      {
+        "texte": "L'âge légal ne suffit pas pour une pension complète. Il faut aussi jusqu'à 43 ans de cotisation, ou attendre 67 ans.",
+        "source_ids": [
+          "ret_cor_2026",
+          "ret_drees_decote"
+        ],
+        "cartes": [
+          "ret_quatre_ages",
+          "ret_decote"
+        ]
+      },
+      {
+        "texte": "En 2025, il manquait 5,1 milliards d'euros au système de retraite, sur 422 milliards de dépenses. Le déficit passerait de 0,2 % du PIB en 2025 à 0,9 % en 2045, avec les lois actuelles.",
+        "source_ids": [
+          "ret_cor_2026"
+        ],
+        "cartes": [
+          "ret_solde",
+          "ret_demographie"
+        ]
+      },
+      {
+        "texte": "Les 5 % d'hommes les plus modestes vivent en moyenne 72 ans, les 5 % les plus aisés 85 ans (2020-2024).",
+        "source_ids": [
+          "ret_insee_ip2085"
+        ],
+        "cartes": [
+          "ret_inegalites"
+        ]
+      }
+    ],
+    "voies": {
+      "titre": "À toi de choisir : comment équilibrer les retraites en 2045 ?",
+      "intro": "Le Conseil d'orientation des retraites a calculé trois façons d'équilibrer le système, en ne jouant que sur un réglage à la fois. Choisis un chemin et compare. Tous les chiffres sont des prévisions pour 2045.",
+      "criteres": [
+        {
+          "libelle": "Âge moyen de départ",
+          "unite": "ans",
+          "precision": "Âge réel moyen, pas l'âge légal. Aujourd'hui : 2025.",
+          "aujourdhui": 63.1
+        },
+        {
+          "libelle": "Pension moyenne",
+          "unite": "%",
+          "precision": "Par rapport au revenu moyen du travail, avant prélèvements. Aujourd'hui : 2025.",
+          "aujourdhui": 54.6
+        },
+        {
+          "libelle": "Prélèvements pour les retraites",
+          "unite": "%",
+          "precision": "Cotisations, impôts et contributions, par rapport aux revenus du travail. Aujourd'hui : 2025.",
+          "aujourdhui": 32.1
+        },
+        {
+          "libelle": "Déficit du système",
+          "unite": "% du PIB",
+          "precision": "Avant intérêts et produits financiers. Aujourd'hui : 2025.",
+          "aujourdhui": 0.2
+        }
+      ],
+      "options": [
+        {
+          "id": "lois_actuelles",
+          "titre": "Garder les lois actuelles",
+          "cadre": "L'âge légal monte à 64 ans et la durée de cotisation à 43 ans, comme prévu. Rien d'autre ne change.",
+          "valeurs": [
+            64.5,
+            50.6,
+            30.9,
+            0.9
+          ],
+          "revers": "le système reste en déficit chaque année, et il faut emprunter.",
+          "interet": "aucun effort de plus que ceux déjà votés.",
+          "cartes": [
+            "ret_solde",
+            "ret_decision"
+          ]
+        },
+        {
+          "id": "age",
+          "titre": "Jouer uniquement sur l'âge",
+          "cadre": "On part en moyenne 1,2 an plus tard que prévu.",
+          "valeurs": [
+            65.6,
+            50.6,
+            30.9,
+            0
+          ],
+          "revers": "les personnes sans emploi ou en mauvaise santé attendent plus longtemps, et chacun a moins de temps libre.",
+          "interet": "plus de gens travaillent, ce qui aide aussi le reste des comptes publics.",
+          "cartes": [
+            "ret_sans_emploi",
+            "ret_inegalites"
+          ]
+        },
+        {
+          "id": "pensions",
+          "titre": "Jouer uniquement sur les pensions",
+          "cadre": "Les pensions montent moins vite que prévu : 3,3 points de moins par rapport aux revenus du travail.",
+          "valeurs": [
+            64.5,
+            47.3,
+            30.9,
+            0
+          ],
+          "revers": "le niveau de vie des retraités recule davantage par rapport à celui des autres, et la consommation baisse, ce qui freine l'activité un temps.",
+          "interet": "on ne travaille pas plus longtemps et on ne paie pas plus.",
+          "cartes": [
+            "ret_idee_faillite",
+            "ret_autres_leviers"
+          ]
+        },
+        {
+          "id": "prelevements",
+          "titre": "Jouer uniquement sur les prélèvements",
+          "cadre": "On prélève 2,1 points de plus que prévu sur les revenus du travail.",
+          "valeurs": [
+            64.5,
+            50.6,
+            33.0,
+            0
+          ],
+          "revers": "les salaires nets baissent ou l'embauche coûte plus cher, ce qui freine l'emploi.",
+          "interet": "l'âge de départ et les pensions restent ceux prévus.",
+          "cartes": [
+            "ret_qui_paie",
+            "ret_autres_leviers"
+          ]
+        }
+      ],
+      "limites": "ce sont des calculs, pas des propositions. Ils ignorent les effets d'un réglage sur les autres et sur l'économie. Aucun chemin ne teste un âge légal plus bas : dans ce cas, il faudrait demander davantage aux pensions, aux prélèvements ou à la dette. Une « baisse » de la pension est relative : en euros, hors inflation, la pension moyenne augmenterait quand même selon les lois actuelles. Hypothèses : 1,45 enfant par femme, 7 % de chômage à long terme, productivité en hausse de 0,7 % par an.",
+      "source_ids": [
+        "ret_cor_2026_leviers",
+        "ret_cor_2026"
+      ]
+    },
+    "debat": [
+      {
+        "sujet": "Les comptes",
+        "pour": 1,
+        "accroche_pour": "La dépense reste stable jusqu'en 2045, et l'âge n'est pas le seul réglage.",
+        "contre": 0,
+        "accroche_contre": "Un an de moins coûterait 13 milliards d'euros par an en 2035.",
+        "cartes": [
+          "ret_cout_63",
+          "ret_autres_leviers"
+        ]
+      },
+      {
+        "sujet": "Vivre plus longtemps, mais pas tous",
+        "pour": 0,
+        "accroche_pour": "Tout le monde n'arrive pas à 64 ans en emploi et en bonne santé.",
+        "contre": 1,
+        "accroche_contre": "Il y a plus de retraités, et on vit longtemps en France après avoir arrêté de travailler.",
+        "cartes": [
+          "ret_inegalites",
+          "ret_demographie"
+        ]
+      },
+      {
+        "sujet": "Le choix de société",
+        "pour": 2,
+        "accroche_pour": "Avoir du temps libre tant qu'on est en forme.",
+        "contre": 2,
+        "accroche_contre": "Partager l'effort entre les générations.",
+        "cartes": [
+          "ret_desaccords",
+          "ret_ailleurs"
+        ]
+      }
+    ],
+    "cartes": [
+      "ret_quatre_ages",
+      "ret_ma_generation",
+      "ret_decote",
+      "ret_qui_paie",
+      "ret_histoire",
+      "ret_solde",
+      "ret_demographie",
+      "ret_qui_avant",
+      "ret_inegalites",
+      "ret_sans_emploi",
+      "ret_cout_63",
+      "ret_autres_leviers",
+      "ret_decision",
+      "ret_ailleurs",
+      "ret_danemark",
+      "ret_idee_tous_64",
+      "ret_idee_faillite",
+      "ret_idee_gratuit",
+      "ret_idee_seniors",
+      "ret_desaccords"
+    ]
+  },
+  "positions": [
+    {
+      "candidat_id": "parti_rn",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_renaissance",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lfi",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_ps",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lr",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_ecologistes",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_modem",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_horizons",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_pcf",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_udr",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_place_publique",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_generation_ecologie",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lutte_ouvriere",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_equinoxe",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_nouvelle_energie",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_reconquete",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_marine_le_pen",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_jean_luc_melenchon",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_raphael_glucksmann",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_gabriel_attal",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_edouard_philippe",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_bruno_retailleau",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_fabien_roussel",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_nathalie_arthaud",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_anasse_kazib",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_delphine_batho",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_antoine_mikolajczak",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_clara_egger",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_juan_branco",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_natacha_polony",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_dominique_de_villepin",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_david_lisnard",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_nicolas_dupont_aignan",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_florian_philippot",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_eric_zemmour",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    }
+  ]
+}

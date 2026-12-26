@@ -1,0 +1,32 @@
+{
+  "id": "immigration_premiers_titres_motifs",
+  "titre": "Premiers titres de séjour par motif, France, 2025",
+  "unite": "milliers de titres",
+  "serie": [
+    {
+      "periode": "Études",
+      "valeur": 117
+    },
+    {
+      "periode": "Famille",
+      "valeur": 91
+    },
+    {
+      "periode": "Humanitaire",
+      "valeur": 88
+    },
+    {
+      "periode": "Travail",
+      "valeur": 51
+    },
+    {
+      "periode": "Autres motifs",
+      "valeur": 31
+    }
+  ],
+  "source_ids": [
+    "imm_insee_debat"
+  ],
+  "nature": "fait",
+  "note_methodo": "Chiffres du ministère de l'Intérieur publiés en juin 2026, repris par l'Insee et arrondis au millier. Le total est de 377 000 (la somme des arrondis donne 378 000). « Humanitaire » : surtout réfugiés et protection subsidiaire. « Autres motifs » : par exemple les visiteurs et les étrangers entrés mineurs. Le motif est celui du titre, pas forcément toutes les raisons de la venue."
+}

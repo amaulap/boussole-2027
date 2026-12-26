@@ -1,0 +1,56 @@
+{
+  "id": "retraites_rsa_contrats",
+  "titre": "Personnes au RSA suivies hors de France Travail qui ont un contrat d'accompagnement signé",
+  "unite": "% des personnes suivies hors de France Travail",
+  "serie": [
+    {
+      "periode": "2015",
+      "valeur": 54
+    },
+    {
+      "periode": "2016",
+      "valeur": 55
+    },
+    {
+      "periode": "2017",
+      "valeur": 52
+    },
+    {
+      "periode": "2018",
+      "valeur": 51
+    },
+    {
+      "periode": "2019",
+      "valeur": 50
+    },
+    {
+      "periode": "2020",
+      "valeur": 47
+    },
+    {
+      "periode": "2021",
+      "valeur": 48
+    },
+    {
+      "periode": "2022",
+      "valeur": 47
+    },
+    {
+      "periode": "2023",
+      "valeur": 49
+    },
+    {
+      "periode": "2024",
+      "valeur": 51
+    },
+    {
+      "periode": "2025",
+      "valeur": 51
+    }
+  ],
+  "source_ids": [
+    "rsa_drees_oarsa"
+  ],
+  "nature": "fait",
+  "note_methodo": "Situation à la fin de chaque année. Le champ couvre les personnes soumises aux droits et devoirs et orientées vers un département ou un autre organisme que France Travail. Les personnes suivies par France Travail n'y sont pas. Un contrat signé ne dit rien du nombre d'heures faites."
+}

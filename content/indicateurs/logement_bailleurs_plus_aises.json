@@ -1,0 +1,24 @@
+{
+  "id": "logement_bailleurs_plus_aises",
+  "titre": "Propriétaires bailleurs faisant partie des 10 % les plus aisés du pays",
+  "unite": "% des ménages bailleurs",
+  "serie": [
+    {
+      "periode": "Paris",
+      "valeur": 51.8
+    },
+    {
+      "periode": "Seine-Saint-Denis encadrée",
+      "valeur": 34.5
+    },
+    {
+      "periode": "Autres villes encadrées",
+      "valeur": 45.4
+    }
+  ],
+  "source_ids": [
+    "loy_mission_2026"
+  ],
+  "nature": "fait",
+  "note_methodo": "Ménages qui louent un logement dans les villes où les loyers sont encadrés, hors sociétés et organismes. La Seine-Saint-Denis encadrée regroupe Plaine Commune et Est Ensemble. Si les bailleurs ressemblaient au reste du pays, la part serait de 10 %."
+}

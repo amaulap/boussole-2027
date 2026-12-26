@@ -1,0 +1,511 @@
+{
+  "id": "economie_mercosur",
+  "theme_id": "economie",
+  "intitule": "Faut-il que la France s'oppose à l'accord de commerce entre l'Union européenne et le Mercosur ?",
+  "contexte": "L'accord a été signé le 17 janvier 2026, malgré le vote contre de la France et de quatre autres pays. Sa partie commerciale s'applique à titre provisoire depuis le 1er mai 2026. Elle n'est pas encore définitive : le Parlement européen a demandé l'avis de la Cour de justice de l'Union et votera ensuite. La France ne peut pas l'arrêter seule. Elle peut encore voter contre sa conclusion, chercher des alliés ou refuser de ratifier l'accord plus large qui doit le remplacer.",
+  "indicateurs": [
+    "economie_mercosur_quotas_production",
+    "economie_mercosur_importations_boeuf",
+    "economie_mercosur_aloyau",
+    "economie_mercosur_exportations_habitant",
+    "economie_mercosur_deforestation_amazonie"
+  ],
+  "question_estimation": {
+    "indicateur_id": "economie_mercosur_quotas_production",
+    "enonce": "Selon toi, le quota de bœuf accordé au Mercosur représente quelle part de la production de bœuf de l'Union européenne ?",
+    "periode": "Bœuf"
+  },
+  "arguments_pour": [
+    {
+      "texte": "Un rapport d'experts français de 2020, sur le texte de 2019, prévoit que la part du Mercosur dans les aloyaux vendus dans l'Union, les morceaux de bœuf les plus chers, passe de 12 % en 2018 à 21 % ou 24 % en 2030. L'accord explique une partie de cette hausse. Produire du bœuf dans les pays du Mercosur coûte en moyenne 40 % de moins, selon le Sénat.",
+      "conclusion": "Une moyenne européenne rassurante cache une concurrence forte sur ce qui fait vivre les éleveurs.",
+      "nature": "projection",
+      "source_ids": [
+        "mer_ambec",
+        "mer_senat_147"
+      ]
+    },
+    {
+      "texte": "L'accord n'impose pas aux produits importés toutes les règles de production européennes. Un audit européen d'octobre 2025 a relevé au Brésil des failles sur la viande de vaches traitées aux hormones. Pour une autre raison, les antibiotiques et produits proches, l'Union refuse le bœuf et la volaille de ce pays depuis septembre 2026.",
+      "conclusion": "Ouvrir davantage le marché avant d'avoir des règles égales et des contrôles sûrs est injuste et risqué.",
+      "nature": "fait",
+      "source_ids": [
+        "mer_senat_147",
+        "mer_audit_2025",
+        "mer_reg_1189"
+      ]
+    },
+    {
+      "texte": "Les pays s'engagent à arrêter la déforestation à partir de 2030, mais aucune sanction n'est prévue. Le rapport français de 2020, sur le texte de 2019, estimait que le déboisement irait 5 % plus vite pendant six ans, si la viande en plus demandait de nouveaux pâturages.",
+      "conclusion": "Un gain économique faible ne justifie pas de prendre ce risque pour la forêt et le climat.",
+      "nature": "projection",
+      "source_ids": [
+        "mer_senat_147",
+        "mer_ambec"
+      ]
+    },
+    {
+      "texte": "La Commission européenne, qui a négocié l'accord, prévoit un PIB de l'Union plus haut de 0,05 % en 2040. La banque centrale d'Autriche trouve 0,02 %. Aucune des études lues ici ne donne un gain chiffré pour la France.",
+      "conclusion": "Un gain aussi petit ne vaut pas les risques pris par certaines filières.",
+      "nature": "projection",
+      "source_ids": [
+        "mer_ce_etude",
+        "mer_oenb"
+      ]
+    }
+  ],
+  "arguments_contre": [
+    {
+      "texte": "Le quota de bœuf équivaut à 1,5 % de la production de l'Union, et celui de volaille à 1,3 %. Des droits peuvent être rétablis si les importations causent un préjudice grave. Après six mois, la Commission européenne n'en constate pas à ce stade.",
+      "conclusion": "Les filières sensibles sont protégées : les pertes redoutées ne justifient pas de rejeter tout l'accord.",
+      "nature": "fait",
+      "source_ids": [
+        "mer_douane_t3",
+        "mer_reg_687",
+        "mer_com_667"
+      ]
+    },
+    {
+      "texte": "Le Mercosur taxait les voitures à 35 % et les vins et spiritueux de 20 à 35 % en général. Ces droits baissent ou disparaissent par étapes. La Commission européenne prévoit des exportations de l'Union vers ces pays plus hautes de 39 % en 2040.",
+      "conclusion": "S'opposer à l'accord, c'est priver des entreprises et des salariés français d'un marché qui s'ouvre.",
+      "nature": "projection",
+      "source_ids": [
+        "mer_douane_t3",
+        "mer_ce_etude"
+      ]
+    },
+    {
+      "texte": "La Chine est aujourd'hui le premier partenaire commercial du Mercosur, devant l'Union européenne. L'accord réduit les droits des deux côtés et lie aussi ces pays au respect de l'accord de Paris sur le climat.",
+      "conclusion": "Mieux vaut des partenaires liés par des règles communes que de laisser la place à d'autres puissances.",
+      "nature": "valeur",
+      "source_ids": [
+        "mer_ce_partenaire",
+        "mer_senat_147"
+      ]
+    },
+    {
+      "texte": "L'accord ne change pas les règles sanitaires de l'Union, qui s'appliquent à la viande importée. Faute de garanties sur les antibiotiques et produits proches, l'Union a fermé son marché au bœuf et à la volaille du Brésil en septembre 2026.",
+      "conclusion": "L'Union garde le droit de refuser : on peut faire respecter les règles sans rejeter l'accord.",
+      "nature": "fait",
+      "source_ids": [
+        "mer_cjue_135",
+        "mer_reg_1189"
+      ]
+    }
+  ],
+  "consensus_experts": "partiel",
+  "consensus_note": "Les études de la Commission européenne et de la banque centrale d'Autriche s'accordent sur un gain moyen positif et petit pour l'Union. Une étude universitaire de 2025 juge que les quotas réduisent fortement les pertes des éleveurs ; le rapport français de 2020 insiste sur la concurrence dans les morceaux chers. Le désaccord est plus net sur la déforestation, où les résultats vont d'une légère baisse à une hausse de 5 % du déboisement annuel.",
+  "consensus_source_ids": [
+    "mer_ce_etude",
+    "mer_oenb",
+    "mer_gohin",
+    "mer_ambec"
+  ],
+  "cout_estime": null,
+  "arbitrage_avec": [
+    "agriculture_pesticides"
+  ],
+  "date_maj": "2026-12-26",
+  "parcours": {
+    "enjeu": "Un accord de commerce avec quatre pays d'Amérique du Sud s'applique depuis quelques mois, sans être encore définitif. Il aide des secteurs français à vendre là-bas et ouvre un peu plus notre marché à leur viande. À toi de peser ce que chacun y gagne, ce qu'il y perd et ce que la France peut encore changer.",
+    "paris": [
+      {
+        "type": "curseur",
+        "id": "mer_pari_quota",
+        "indicateur_id": "economie_mercosur_quotas_production",
+        "periode": "Bœuf",
+        "enonce": "L'accord fixe un quota de bœuf du Mercosur à droit de douane réduit. À ton avis, combien pèse-t-il par rapport à tout le bœuf produit dans l'Union européenne ?",
+        "min": 0,
+        "max": 20,
+        "pas": 0.5,
+        "lecon": "Le quota représente 1,5 % de la production de l'Union. Cette moyenne ne dit pas tout : les ventes du Mercosur se concentrent sur les morceaux les plus chers, où sa part est bien plus grande.",
+        "cartes": [
+          "mer_quota",
+          "mer_boeuf"
+        ]
+      },
+      {
+        "type": "courbe",
+        "id": "mer_pari_import",
+        "indicateur_id": "economie_mercosur_importations_boeuf",
+        "enonce": "Voici le bœuf acheté au Mercosur par l'Union jusqu'en 2007, bien avant l'accord. Trace la suite jusqu'en 2025.",
+        "lecon": "Les achats ont reculé à partir de 2007, surtout quand l'Union a exigé, en 2008, une meilleure traçabilité du bœuf brésilien. La hausse des prix a aussi joué. Ils sont remontés à 197 000 tonnes en 2025, avant l'accord. Les règles sanitaires pèsent donc aussi sur ce commerce, pas les seuls droits de douane.",
+        "cartes": [
+          "mer_boeuf",
+          "mer_normes"
+        ],
+        "cache_apres": "2007",
+        "min": 0,
+        "max": 400,
+        "libelle": "Bœuf importé du Mercosur"
+      },
+      {
+        "type": "classement",
+        "id": "mer_pari_pays",
+        "indicateur_id": "economie_mercosur_exportations_habitant",
+        "periode": "2025",
+        "enonce": "Par habitant, quels pays vendent le plus de biens au Mercosur ? Classe la France parmi ses voisins.",
+        "lecon": "Par habitant, la France vend moins que la moyenne de l'Union. Au total, elle est pourtant l'un des plus gros vendeurs, avec 4,9 milliards d'euros en 2025 selon les statistiques européennes, loin derrière l'Allemagne et ses 16,2 milliards.",
+        "cartes": [
+          "mer_pays",
+          "mer_gagnants"
+        ]
+      }
+    ],
+    "reperes": [
+      {
+        "texte": "L'accord commercial s'applique depuis le 1er mai 2026, à titre provisoire. Le Parlement européen n'a pas encore voté sur sa conclusion.",
+        "source_ids": [
+          "mer_cjue_135",
+          "mer_oeil"
+        ],
+        "cartes": [
+          "mer_ou_en_est",
+          "mer_leviers"
+        ]
+      },
+      {
+        "texte": "La Commission européenne prévoit un PIB de l'Union plus haut de 0,05 % en 2040 grâce à l'accord, et une production de bœuf plus basse de 0,4 %.",
+        "source_ids": [
+          "mer_ce_etude"
+        ],
+        "cartes": [
+          "mer_gain",
+          "mer_perdants"
+        ]
+      },
+      {
+        "texte": "En 2025, la France a vendu 5,4 milliards d'euros de biens au Mercosur et lui en a acheté 4,5 milliards.",
+        "source_ids": [
+          "mer_douane_t3"
+        ],
+        "cartes": [
+          "mer_gagnants",
+          "mer_pays"
+        ]
+      },
+      {
+        "texte": "Depuis le 3 septembre 2026, l'Union refuse la viande bovine et la volaille du Brésil, pour une raison sanitaire distincte de l'accord.",
+        "source_ids": [
+          "mer_reg_1189"
+        ],
+        "cartes": [
+          "mer_normes"
+        ]
+      }
+    ],
+    "debat": [
+      {
+        "sujet": "Les éleveurs",
+        "pour": 0,
+        "accroche_pour": "La concurrence vise les morceaux les plus chers.",
+        "contre": 0,
+        "accroche_contre": "Les quotas sont limités et un frein existe.",
+        "cartes": [
+          "mer_boeuf",
+          "mer_frein"
+        ]
+      },
+      {
+        "sujet": "Les règles",
+        "pour": 1,
+        "accroche_pour": "Les produits importés ne suivent pas toutes nos règles.",
+        "contre": 3,
+        "accroche_contre": "L'Union peut toujours fermer sa porte.",
+        "cartes": [
+          "mer_normes",
+          "mer_entendu_hormones"
+        ]
+      },
+      {
+        "sujet": "Ce qu'on y gagne",
+        "pour": 3,
+        "accroche_pour": "Le gain pour l'Union est très petit.",
+        "contre": 1,
+        "accroche_contre": "Nos entreprises paieront moins de droits.",
+        "cartes": [
+          "mer_gain",
+          "mer_gagnants"
+        ]
+      },
+      {
+        "sujet": "La planète et les alliances",
+        "pour": 2,
+        "accroche_pour": "Les promesses sur la forêt sont sans sanction.",
+        "contre": 2,
+        "accroche_contre": "Sans accord, d'autres puissances prennent la place.",
+        "cartes": [
+          "mer_foret",
+          "mer_desaccords"
+        ]
+      }
+    ],
+    "cartes": [
+      "mer_quoi",
+      "mer_quota",
+      "mer_origine",
+      "mer_gain",
+      "mer_boeuf",
+      "mer_normes",
+      "mer_foret",
+      "mer_assiette",
+      "mer_gagnants",
+      "mer_perdants",
+      "mer_frein",
+      "mer_leviers",
+      "mer_ou_en_est",
+      "mer_canada",
+      "mer_pays",
+      "mer_entendu_hormones",
+      "mer_entendu_rien",
+      "mer_desaccords"
+    ]
+  },
+  "positions": [
+    {
+      "candidat_id": "parti_rn",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_renaissance",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lfi",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_ps",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lr",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_ecologistes",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_modem",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_horizons",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_pcf",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_udr",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_place_publique",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_generation_ecologie",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lutte_ouvriere",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_equinoxe",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_nouvelle_energie",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_reconquete",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_marine_le_pen",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_jean_luc_melenchon",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_raphael_glucksmann",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_gabriel_attal",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_edouard_philippe",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_bruno_retailleau",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_fabien_roussel",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_nathalie_arthaud",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_anasse_kazib",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_delphine_batho",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_antoine_mikolajczak",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_clara_egger",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_juan_branco",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_natacha_polony",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_dominique_de_villepin",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_david_lisnard",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_nicolas_dupont_aignan",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_florian_philippot",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_eric_zemmour",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    }
+  ]
+}

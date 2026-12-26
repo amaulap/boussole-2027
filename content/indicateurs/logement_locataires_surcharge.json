@@ -1,0 +1,90 @@
+{
+  "id": "logement_locataires_surcharge",
+  "titre": "Locataires du privé dont le logement prend plus de 40 % du revenu",
+  "unite": "% des locataires au prix du marché",
+  "serie": [
+    {
+      "periode": "2022",
+      "valeur": 21.9
+    },
+    {
+      "periode": "2023",
+      "valeur": 19.3
+    },
+    {
+      "periode": "2024",
+      "valeur": 20.2
+    },
+    {
+      "periode": "2025",
+      "valeur": 18.7
+    }
+  ],
+  "source_ids": [
+    "loy_eurostat_surcharge"
+  ],
+  "nature": "fait",
+  "note_methodo": "Part des personnes louant au prix du marché dont le ménage consacre plus de 40 % de son revenu au logement, charges comprises et aides au logement déduites. La méthode a changé en France en 2022 : les années d'avant ne sont pas comparables et ne figurent pas ici. Les pays n'ont pas la même part de locataires : la comparaison ne mesure pas l'effet des règles sur les loyers.",
+  "comparaisons_ue": [
+    {
+      "pays": "FR",
+      "valeur": 18.7,
+      "periode": "2025",
+      "source_id": "loy_eurostat_surcharge"
+    },
+    {
+      "pays": "UE27",
+      "valeur": 18.5,
+      "periode": "2025",
+      "source_id": "loy_eurostat_surcharge"
+    },
+    {
+      "pays": "NL",
+      "valeur": 39.5,
+      "periode": "2025",
+      "source_id": "loy_eurostat_surcharge"
+    },
+    {
+      "pays": "PT",
+      "valeur": 27.2,
+      "periode": "2025",
+      "source_id": "loy_eurostat_surcharge"
+    },
+    {
+      "pays": "ES",
+      "valeur": 26.8,
+      "periode": "2025",
+      "source_id": "loy_eurostat_surcharge"
+    },
+    {
+      "pays": "BE",
+      "valeur": 25.4,
+      "periode": "2025",
+      "source_id": "loy_eurostat_surcharge"
+    },
+    {
+      "pays": "IT",
+      "valeur": 22.3,
+      "periode": "2025",
+      "source_id": "loy_eurostat_surcharge"
+    },
+    {
+      "pays": "SE",
+      "valeur": 18.4,
+      "periode": "2025",
+      "source_id": "loy_eurostat_surcharge"
+    },
+    {
+      "pays": "PL",
+      "valeur": 14.4,
+      "periode": "2025",
+      "source_id": "loy_eurostat_surcharge"
+    },
+    {
+      "pays": "DE",
+      "valeur": 13.2,
+      "periode": "2025",
+      "source_id": "loy_eurostat_surcharge"
+    }
+  ]
+}

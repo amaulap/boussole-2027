@@ -1,0 +1,89 @@
+{
+  "id": "immigration_entrees_immigres",
+  "titre": "Immigrés arrivés en France chaque année",
+  "unite": "milliers de personnes",
+  "serie": [
+    {
+      "periode": "2006",
+      "valeur": 234
+    },
+    {
+      "periode": "2007",
+      "valeur": 230
+    },
+    {
+      "periode": "2008",
+      "valeur": 235
+    },
+    {
+      "periode": "2009",
+      "valeur": 238
+    },
+    {
+      "periode": "2010",
+      "valeur": 251
+    },
+    {
+      "periode": "2011",
+      "valeur": 255
+    },
+    {
+      "periode": "2012",
+      "valeur": 278
+    },
+    {
+      "periode": "2013",
+      "valeur": 277
+    },
+    {
+      "periode": "2014",
+      "valeur": 259
+    },
+    {
+      "periode": "2015",
+      "valeur": 278
+    },
+    {
+      "periode": "2016",
+      "valeur": 287
+    },
+    {
+      "periode": "2017",
+      "valeur": 291
+    },
+    {
+      "periode": "2018",
+      "valeur": 305
+    },
+    {
+      "periode": "2019",
+      "valeur": 307
+    },
+    {
+      "periode": "2020",
+      "valeur": 246
+    },
+    {
+      "periode": "2021",
+      "valeur": 283
+    },
+    {
+      "periode": "2022",
+      "valeur": 375
+    },
+    {
+      "periode": "2023",
+      "valeur": 347
+    },
+    {
+      "periode": "2024",
+      "valeur": 313
+    }
+  ],
+  "source_ids": [
+    "imm_insee_serie",
+    "imm_insee_ip2107"
+  ],
+  "nature": "fait",
+  "note_methodo": "Insee. Ce sont les arrivées, sans retirer les départs. Tous les immigrés sont comptés, Européens et enfants compris : ce n'est donc pas le nombre de titres de séjour. 2020 est une estimation, l'année du Covid. En 2022, la guerre en Ukraine explique une partie du pic. Le territoire change en 2014 : Mayotte est comptée à partir de là."
+}

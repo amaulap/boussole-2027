@@ -1,0 +1,113 @@
+{
+  "id": "agriculture_risque_pesticides",
+  "titre": "Indicateur européen de risque des pesticides en France",
+  "unite": "indice (100 = moyenne 2011-2013)",
+  "serie": [
+    {
+      "periode": "2011",
+      "valeur": 99
+    },
+    {
+      "periode": "2012",
+      "valeur": 99
+    },
+    {
+      "periode": "2013",
+      "valeur": 101
+    },
+    {
+      "periode": "2014",
+      "valeur": 118
+    },
+    {
+      "periode": "2015",
+      "valeur": 95
+    },
+    {
+      "periode": "2016",
+      "valeur": 99
+    },
+    {
+      "periode": "2017",
+      "valeur": 89
+    },
+    {
+      "periode": "2018",
+      "valeur": 111
+    },
+    {
+      "periode": "2019",
+      "valeur": 59
+    },
+    {
+      "periode": "2020",
+      "valeur": 60
+    },
+    {
+      "periode": "2021",
+      "valeur": 60
+    },
+    {
+      "periode": "2022",
+      "valeur": 54
+    },
+    {
+      "periode": "2023",
+      "valeur": 50
+    },
+    {
+      "periode": "2024",
+      "valeur": 53
+    }
+  ],
+  "source_ids": [
+    "pes_eurostat_hri",
+    "pes_ecophyto_2024"
+  ],
+  "nature": "fait",
+  "note_methodo": "HRI1 : quantités de substances vendues, multipliées par un coefficient selon leur classement de danger. Il mesure l'évolution propre à chaque pays depuis 2011-2013, pas son niveau : un pays à 40 n'utilise pas forcément moins de pesticides qu'un pays à 60. Il ne mesure ni l'exposition des gens ni les effets réels. Les ventes sont comptées l'année de l'achat ; le ministère signale un fort stockage en 2018.",
+  "comparaisons_ue": [
+    {
+      "pays": "UE27",
+      "valeur": 41,
+      "periode": "2024",
+      "source_id": "pes_eurostat_hri"
+    },
+    {
+      "pays": "DE",
+      "valeur": 55,
+      "periode": "2024",
+      "source_id": "pes_eurostat_hri"
+    },
+    {
+      "pays": "ES",
+      "valeur": 35,
+      "periode": "2024",
+      "source_id": "pes_eurostat_hri"
+    },
+    {
+      "pays": "IT",
+      "valeur": 36,
+      "periode": "2024",
+      "source_id": "pes_eurostat_hri"
+    },
+    {
+      "pays": "BE",
+      "valeur": 29,
+      "periode": "2024",
+      "source_id": "pes_eurostat_hri"
+    },
+    {
+      "pays": "PL",
+      "valeur": 46,
+      "periode": "2024",
+      "source_id": "pes_eurostat_hri"
+    },
+    {
+      "pays": "NL",
+      "valeur": 24,
+      "periode": "2024",
+      "source_id": "pes_eurostat_hri"
+    }
+  ]
+}

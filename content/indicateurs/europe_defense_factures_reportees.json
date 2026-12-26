@@ -1,0 +1,28 @@
+{
+  "id": "europe_defense_factures_reportees",
+  "titre": "Dépenses de défense reportées sur l’année suivante",
+  "unite": "% des crédits hors personnel",
+  "serie": [
+    {
+      "periode": "2022",
+      "valeur": 13.7
+    },
+    {
+      "periode": "2023",
+      "valeur": 19.8
+    },
+    {
+      "periode": "2024",
+      "valeur": 23.8
+    },
+    {
+      "periode": "2025",
+      "valeur": 22
+    }
+  ],
+  "source_ids": [
+    "dfs_senat_2027"
+  ],
+  "nature": "fait",
+  "note_methodo": "Report de charges à la fin de l’année : le travail est fait ou le matériel livré, mais le paiement tombe l’année suivante. En euros : 3,88 milliards fin 2022, 8,08 milliards fin 2025. Toutes ces factures ne sont pas en retard : certaines arrivent trop tard pour être payées dans l’année."
+}

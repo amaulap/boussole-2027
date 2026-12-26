@@ -1,0 +1,84 @@
+{
+  "id": "europe_ukraine_aide_pib",
+  "titre": "Aide militaire directe à l’Ukraine depuis 2022, comparée à la richesse du pays",
+  "unite": "% du PIB de 2021",
+  "serie": [
+    {
+      "periode": "2022-2026",
+      "valeur": 0.25
+    }
+  ],
+  "source_ids": [
+    "ukr_kiel"
+  ],
+  "nature": "fait",
+  "note_methodo": "Total alloué du 24 janvier 2022 au 31 octobre 2026, divisé par la richesse produite en 2021 (calcul fait par nous). C’est un total sur presque cinq ans, pas un montant par an. Alloué ne veut pas dire livré. L’aide qui passe par l’Union européenne n’est pas comptée. Sélection de 12 pays ; sur les 27 pays de l’Union, la France est 16e.",
+  "comparaisons_ue": [
+    {
+      "pays": "DK",
+      "valeur": 3.19,
+      "periode": "2022-2026",
+      "source_id": "ukr_kiel"
+    },
+    {
+      "pays": "EE",
+      "valeur": 2.85,
+      "periode": "2022-2026",
+      "source_id": "ukr_kiel"
+    },
+    {
+      "pays": "LT",
+      "valeur": 2.08,
+      "periode": "2022-2026",
+      "source_id": "ukr_kiel"
+    },
+    {
+      "pays": "SE",
+      "valeur": 1.72,
+      "periode": "2022-2026",
+      "source_id": "ukr_kiel"
+    },
+    {
+      "pays": "FI",
+      "valeur": 1.44,
+      "periode": "2022-2026",
+      "source_id": "ukr_kiel"
+    },
+    {
+      "pays": "NL",
+      "valeur": 1.18,
+      "periode": "2022-2026",
+      "source_id": "ukr_kiel"
+    },
+    {
+      "pays": "PL",
+      "valeur": 0.76,
+      "periode": "2022-2026",
+      "source_id": "ukr_kiel"
+    },
+    {
+      "pays": "DE",
+      "valeur": 0.71,
+      "periode": "2022-2026",
+      "source_id": "ukr_kiel"
+    },
+    {
+      "pays": "BE",
+      "valeur": 0.54,
+      "periode": "2022-2026",
+      "source_id": "ukr_kiel"
+    },
+    {
+      "pays": "IT",
+      "valeur": 0.17,
+      "periode": "2022-2026",
+      "source_id": "ukr_kiel"
+    },
+    {
+      "pays": "ES",
+      "valeur": 0.13,
+      "periode": "2022-2026",
+      "source_id": "ukr_kiel"
+    }
+  ]
+}

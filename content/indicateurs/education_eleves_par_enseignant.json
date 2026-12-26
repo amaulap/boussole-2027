@@ -1,0 +1,114 @@
+{
+  "id": "education_eleves_par_enseignant",
+  "titre": "Élèves par enseignant à l’école élémentaire",
+  "unite": "élèves par enseignant",
+  "serie": [
+    {
+      "periode": "2015",
+      "valeur": 19.7
+    },
+    {
+      "periode": "2016",
+      "valeur": 19.6
+    },
+    {
+      "periode": "2017",
+      "valeur": 19.4
+    },
+    {
+      "periode": "2018",
+      "valeur": 19.1
+    },
+    {
+      "periode": "2019",
+      "valeur": 18.7
+    },
+    {
+      "periode": "2020",
+      "valeur": 18.4
+    },
+    {
+      "periode": "2021",
+      "valeur": 18.3
+    },
+    {
+      "periode": "2022",
+      "valeur": 18.2
+    },
+    {
+      "periode": "2023",
+      "valeur": 18.1
+    },
+    {
+      "periode": "2024",
+      "valeur": 17.9
+    }
+  ],
+  "source_ids": [
+    "cla_eurostat_ratio"
+  ],
+  "nature": "fait",
+  "note_methodo": "Eurostat. On divise le nombre d’élèves par le nombre d’enseignants, en équivalents temps plein. Ce n’est pas la taille des classes : remplaçants et temps partiels font baisser ce chiffre. Eurostat signale que la définition française diffère un peu de la définition commune.",
+  "comparaisons_ue": [
+    {
+      "pays": "NL",
+      "valeur": 16.3,
+      "periode": "2024",
+      "source_id": "cla_eurostat_ratio"
+    },
+    {
+      "pays": "DE",
+      "valeur": 15.2,
+      "periode": "2024",
+      "source_id": "cla_eurostat_ratio"
+    },
+    {
+      "pays": "UE27",
+      "valeur": 13.3,
+      "periode": "2024",
+      "source_id": "cla_eurostat_ratio"
+    },
+    {
+      "pays": "PL",
+      "valeur": 13.0,
+      "periode": "2024",
+      "source_id": "cla_eurostat_ratio"
+    },
+    {
+      "pays": "PT",
+      "valeur": 12.5,
+      "periode": "2024",
+      "source_id": "cla_eurostat_ratio"
+    },
+    {
+      "pays": "SE",
+      "valeur": 12.4,
+      "periode": "2024",
+      "source_id": "cla_eurostat_ratio"
+    },
+    {
+      "pays": "FI",
+      "valeur": 12.0,
+      "periode": "2024",
+      "source_id": "cla_eurostat_ratio"
+    },
+    {
+      "pays": "ES",
+      "valeur": 11.9,
+      "periode": "2024",
+      "source_id": "cla_eurostat_ratio"
+    },
+    {
+      "pays": "BE",
+      "valeur": 11.8,
+      "periode": "2024",
+      "source_id": "cla_eurostat_ratio"
+    },
+    {
+      "pays": "IT",
+      "valeur": 10.5,
+      "periode": "2024",
+      "source_id": "cla_eurostat_ratio"
+    }
+  ]
+}

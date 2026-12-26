@@ -1,0 +1,24 @@
+{
+  "id": "immigration_ame_postes",
+  "titre": "Dépense d'AME par type de soins, 2025",
+  "unite": "millions d'euros",
+  "serie": [
+    {
+      "periode": "Hôpital",
+      "valeur": 824
+    },
+    {
+      "periode": "Soins de ville",
+      "valeur": 344
+    },
+    {
+      "periode": "Médicaments et autres produits",
+      "valeur": 172
+    }
+  ],
+  "source_ids": [
+    "ame_senat_plf2027"
+  ],
+  "nature": "fait",
+  "note_methodo": "AME de droit commun seule, 1 340 millions d'euros ; les 125 millions de soins urgents ne sont pas compris. L'hôpital pèse 61 % de la dépense mais concerne 15 % des bénéficiaires."
+}

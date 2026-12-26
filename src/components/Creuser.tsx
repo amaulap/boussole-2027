@@ -10,6 +10,7 @@ import { store, useEtat } from '../state/store'
 import { melanger, nouvelleGraine } from '../util/aleatoire'
 import { insecables } from '../util/lexique'
 import Commenter from './Commenter'
+import { IndicateurParId } from './GraphIndicateur'
 import SourcesDepliables from './SourcesDepliables'
 import TexteLexique from './TexteLexique'
 
@@ -111,6 +112,7 @@ function FenetreCarte({ depart, onFermer }: { depart: string; onFermer: () => vo
         <h2 id="fenetre-carte-titre" ref={titre} tabIndex={-1}>{insecables(c.question)}</h2>
         <p className="eclairage-court"><TexteLexique key={c.id} texte={c.en_bref} /></p>
         <ul className="carte-points">{c.points.map((p) => <li key={p}><TexteLexique texte={p} /></li>)}</ul>
+        {c.indicateur_ids.map((i) => <IndicateurParId key={i} id={i} />)}
         {c.camps && (
           <div className="carte-camps">
             {melanger(c.camps, graine).map((x) => <div key={x.titre}><strong>{x.titre}</strong><p><TexteLexique texte={x.texte} /></p></div>)}

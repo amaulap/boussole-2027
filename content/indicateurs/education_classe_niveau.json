@@ -1,0 +1,32 @@
+{
+  "id": "education_classe_niveau",
+  "titre": "Élèves par classe selon le niveau, rentrée 2025",
+  "unite": "élèves par classe",
+  "serie": [
+    {
+      "periode": "Maternelle",
+      "valeur": 21.7
+    },
+    {
+      "periode": "École élémentaire",
+      "valeur": 21.1
+    },
+    {
+      "periode": "Collège",
+      "valeur": 25.7
+    },
+    {
+      "periode": "Lycée général et technologique",
+      "valeur": 30.2
+    },
+    {
+      "periode": "Lycée professionnel",
+      "valeur": 18.4
+    }
+  ],
+  "source_ids": [
+    "cla_rers2026"
+  ],
+  "nature": "fait",
+  "note_methodo": "France, public et privé sous contrat. Ce sont des moyennes : elles cachent des classes de 12 et des classes de 35. Les classes spécialisées du collège (Segpa) ne sont pas comptées, ni, à l’école, les dispositifs pour élèves handicapés (Ulis). Au collège et au lycée, une partie des cours se fait en groupes plus petits."
+}

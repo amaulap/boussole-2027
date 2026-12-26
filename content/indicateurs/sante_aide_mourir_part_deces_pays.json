@@ -1,0 +1,36 @@
+{
+  "id": "sante_aide_mourir_part_deces_pays",
+  "titre": "Part des décès survenus après une aide à mourir, selon le pays",
+  "unite": "% des décès",
+  "serie": [
+    {
+      "periode": "Pays-Bas",
+      "valeur": 6.0
+    },
+    {
+      "periode": "Canada",
+      "valeur": 5.5
+    },
+    {
+      "periode": "Belgique",
+      "valeur": 4
+    },
+    {
+      "periode": "Oregon (États-Unis)",
+      "valeur": 1.0
+    },
+    {
+      "periode": "Espagne",
+      "valeur": 0.1
+    }
+  ],
+  "source_ids": [
+    "fdv_monde",
+    "fdv_nl_lettre",
+    "fdv_canada",
+    "fdv_oregon",
+    "fdv_espagne"
+  ],
+  "nature": "fait",
+  "note_methodo": "Chiffres de 2025, provisoires pour le Canada. Pour l'Espagne, 574 personnes en 2025 ; la part des décès est la dernière publiée (2024), car nous n'en avons pas trouvé pour 2025. Cas déclarés aux autorités. D'autres pays autorisent une aide à mourir et ne sont pas montrés, comme la Suisse et le Luxembourg. Les lois diffèrent : l'Oregon n'autorise que le suicide assisté, pour des personnes à qui il reste six mois de vie au plus. L'ancienneté des lois diffère aussi : 1997 en Oregon, 2021 en Espagne. Ces chiffres ne disent pas si les demandes étaient libres, ni ce qui se passerait en France."
+}

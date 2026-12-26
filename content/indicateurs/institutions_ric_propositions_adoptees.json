@@ -1,0 +1,28 @@
+{
+  "id": "institutions_ric_propositions_adoptees",
+  "titre": "Propositions de citoyens soumises au vote et adoptées, sur 100",
+  "unite": "% des votes",
+  "serie": [
+    {
+      "periode": "Suisse",
+      "valeur": 11.0
+    },
+    {
+      "periode": "Italie",
+      "valeur": 29.9
+    },
+    {
+      "periode": "États américains",
+      "valeur": 42.3
+    }
+  ],
+  "source_ids": [
+    "ric_swissvotes",
+    "ric_senat_lc274",
+    "ric_iri_2025",
+    "ric_italie_2022",
+    "ric_italie_2025"
+  ],
+  "nature": "fait",
+  "note_methodo": "Trois outils différents. Suisse : 27 changements de la Constitution acceptés sur 246 votés, de 1891 à novembre 2026. États américains : 1 162 sur 2 746, lois et Constitutions des États, de 1904 à 2025. Italie : 23 lois ou articles supprimés sur 77 questions, de 1974 à 2025 ; certaines questions venaient de régions, et non de signatures. En Italie, un vote ne compte que si plus de la moitié des inscrits votent. Pourcentages calculés par Boussole."
+}

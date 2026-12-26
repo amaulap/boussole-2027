@@ -206,6 +206,8 @@ export const Carte = z.object({
   points: z.array(z.string().min(1)).min(1).max(6, 'une carte se lit en une minute : 6 points au plus'),
   /** Thèses opposées, quand la question divise : jamais une seule. */
   camps: z.array(z.object({ titre: z.string().min(1), texte: z.string().min(1) })).min(2).optional(),
+  /** Graphiques montrés dans la carte, quand une courbe se lit mieux qu'une liste de chiffres. */
+  indicateur_ids: z.array(id).max(2, 'une carte montre 2 graphiques au plus').default([]),
   source_ids: z.array(id).min(1, 'une carte doit citer au moins une source'),
   suite: z.array(id).default([]),
   factice,
@@ -521,6 +523,7 @@ export function validateBundle(b: ContentBundle, opts: { strict?: boolean } = {}
     checkSources(f, c.source_ids, 'carte')
     if (quePresse(c.source_ids)) err(f, 'une carte ne peut pas reposer sur la seule presse')
     checkCartes(f, c.suite, 'suite')
+    for (const i of c.indicateur_ids) if (!indicateurs.has(i)) err(f, `indicateur inconnu « ${i} »`)
     if (c.suite.includes(c.id)) err(f, 'une carte ne peut pas mener à elle-même')
   }
 

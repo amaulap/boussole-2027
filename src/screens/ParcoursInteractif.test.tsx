@@ -240,6 +240,7 @@ describe('validation du parcours', () => {
   it('refuse une carte inconnue ou qui boucle sur elle-même ; signale les angles oubliés', async () => {
     expect(await erreurs((p) => { p.cartes = ['absente'] })).toMatch(/carte inconnue/)
     expect(await erreurs((_, b) => { (b.cartes as any)[0].suite = ['c1'] })).toMatch(/elle-même/)
+    expect(await erreurs((_, b) => { (b.cartes as any)[0].indicateur_ids = ['absent'] })).toMatch(/indicateur inconnu « absent »/)
     const alertes = parseContent(await brutInteractif()).issues.map((i) => i.message)
     expect(alertes).toContain('angle sans carte : Et ailleurs ?')
     expect(alertes).not.toContain('angle sans carte : Comment ça marche ?')

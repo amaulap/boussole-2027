@@ -1,0 +1,28 @@
+{
+  "id": "europe_ukraine_cout_direct",
+  "titre": "Coût direct du soutien à l’Ukraine pour le ministère des Armées",
+  "unite": "millions d’euros",
+  "serie": [
+    {
+      "periode": "2022",
+      "valeur": 114
+    },
+    {
+      "periode": "2023",
+      "valeur": 397
+    },
+    {
+      "periode": "2024",
+      "valeur": 547
+    },
+    {
+      "periode": "2025",
+      "valeur": 588
+    }
+  ],
+  "source_ids": [
+    "ukr_senat_ops"
+  ],
+  "nature": "fait",
+  "note_methodo": "Compte le remplacement déjà payé du matériel donné, le transport, l’entretien, la formation de soldats et la contribution nette au fonds européen qui rembourse des livraisons d’armes. Ne compte pas le matériel à remplacer plus tard, ni l’aide civile, ni la part française des autres aides européennes. Euros courants : la hausse des prix n’est pas retirée."
+}

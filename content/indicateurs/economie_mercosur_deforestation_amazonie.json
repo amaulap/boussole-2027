@@ -1,0 +1,168 @@
+{
+  "id": "economie_mercosur_deforestation_amazonie",
+  "titre": "Forêt rasée chaque année en Amazonie brésilienne",
+  "unite": "km²",
+  "serie": [
+    {
+      "periode": "1988",
+      "valeur": 21050
+    },
+    {
+      "periode": "1989",
+      "valeur": 17770
+    },
+    {
+      "periode": "1990",
+      "valeur": 13730
+    },
+    {
+      "periode": "1991",
+      "valeur": 11030
+    },
+    {
+      "periode": "1992",
+      "valeur": 13786
+    },
+    {
+      "periode": "1993",
+      "valeur": 14896
+    },
+    {
+      "periode": "1994",
+      "valeur": 14896
+    },
+    {
+      "periode": "1995",
+      "valeur": 29059
+    },
+    {
+      "periode": "1996",
+      "valeur": 18161
+    },
+    {
+      "periode": "1997",
+      "valeur": 13227
+    },
+    {
+      "periode": "1998",
+      "valeur": 17383
+    },
+    {
+      "periode": "1999",
+      "valeur": 17259
+    },
+    {
+      "periode": "2000",
+      "valeur": 18226
+    },
+    {
+      "periode": "2001",
+      "valeur": 18165
+    },
+    {
+      "periode": "2002",
+      "valeur": 21650
+    },
+    {
+      "periode": "2003",
+      "valeur": 25396
+    },
+    {
+      "periode": "2004",
+      "valeur": 27772
+    },
+    {
+      "periode": "2005",
+      "valeur": 19014
+    },
+    {
+      "periode": "2006",
+      "valeur": 14286
+    },
+    {
+      "periode": "2007",
+      "valeur": 11651
+    },
+    {
+      "periode": "2008",
+      "valeur": 12911
+    },
+    {
+      "periode": "2009",
+      "valeur": 7464
+    },
+    {
+      "periode": "2010",
+      "valeur": 7000
+    },
+    {
+      "periode": "2011",
+      "valeur": 6418
+    },
+    {
+      "periode": "2012",
+      "valeur": 4571
+    },
+    {
+      "periode": "2013",
+      "valeur": 5891
+    },
+    {
+      "periode": "2014",
+      "valeur": 5012
+    },
+    {
+      "periode": "2015",
+      "valeur": 6207
+    },
+    {
+      "periode": "2016",
+      "valeur": 7893
+    },
+    {
+      "periode": "2017",
+      "valeur": 6947
+    },
+    {
+      "periode": "2018",
+      "valeur": 7536
+    },
+    {
+      "periode": "2019",
+      "valeur": 10129
+    },
+    {
+      "periode": "2020",
+      "valeur": 10851
+    },
+    {
+      "periode": "2021",
+      "valeur": 13038
+    },
+    {
+      "periode": "2022",
+      "valeur": 11594
+    },
+    {
+      "periode": "2023",
+      "valeur": 9064
+    },
+    {
+      "periode": "2024",
+      "valeur": 6518
+    },
+    {
+      "periode": "2025",
+      "valeur": 5731
+    },
+    {
+      "periode": "2026",
+      "valeur": 3335
+    }
+  ],
+  "source_ids": [
+    "mer_inpe_2025"
+  ],
+  "nature": "fait",
+  "note_methodo": "Années comptées d'août à juillet, par satellite. La valeur de 2026 est une estimation. La série ne couvre que l'Amazonie brésilienne, pas les autres régions ni les autres pays. Presque toute la période précède l'accord, appliqué depuis mai 2026."
+}

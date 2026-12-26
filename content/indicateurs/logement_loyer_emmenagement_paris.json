@@ -1,0 +1,112 @@
+{
+  "id": "logement_loyer_emmenagement_paris",
+  "titre": "Loyer moyen des logements privés loués dans l'année, à Paris",
+  "unite": "€ par m² et par mois",
+  "serie": [
+    {
+      "periode": "2001",
+      "valeur": 15.1
+    },
+    {
+      "periode": "2002",
+      "valeur": 16.2
+    },
+    {
+      "periode": "2003",
+      "valeur": 16.8
+    },
+    {
+      "periode": "2004",
+      "valeur": 17.6
+    },
+    {
+      "periode": "2005",
+      "valeur": 18.2
+    },
+    {
+      "periode": "2006",
+      "valeur": 18.6
+    },
+    {
+      "periode": "2007",
+      "valeur": 19.2
+    },
+    {
+      "periode": "2008",
+      "valeur": 20.2
+    },
+    {
+      "periode": "2009",
+      "valeur": 21.4
+    },
+    {
+      "periode": "2010",
+      "valeur": 21.8
+    },
+    {
+      "periode": "2011",
+      "valeur": 22.6
+    },
+    {
+      "periode": "2012",
+      "valeur": 23.4
+    },
+    {
+      "periode": "2013",
+      "valeur": 23.9
+    },
+    {
+      "periode": "2014",
+      "valeur": 24.2
+    },
+    {
+      "periode": "2015",
+      "valeur": 24.4
+    },
+    {
+      "periode": "2016",
+      "valeur": 24.8
+    },
+    {
+      "periode": "2017",
+      "valeur": 24.5
+    },
+    {
+      "periode": "2018",
+      "valeur": 24.7
+    },
+    {
+      "periode": "2019",
+      "valeur": 25.6
+    },
+    {
+      "periode": "2020",
+      "valeur": 25.8
+    },
+    {
+      "periode": "2021",
+      "valeur": 26.0
+    },
+    {
+      "periode": "2022",
+      "valeur": 26.2
+    },
+    {
+      "periode": "2023",
+      "valeur": 26.4
+    },
+    {
+      "periode": "2024",
+      "valeur": 27.2
+    },
+    {
+      "periode": "2025",
+      "valeur": 28.3
+    }
+  ],
+  "source_ids": [
+    "loy_olap_apur"
+  ],
+  "nature": "fait",
+  "note_methodo": "Loyer hors charges au 1er janvier, pour les locataires arrivés dans l'année. Euros de chaque année, sans retirer l'inflation. Les locataires installés depuis longtemps paient en moyenne moins cher. Paris ne représente pas le reste du pays."
+}

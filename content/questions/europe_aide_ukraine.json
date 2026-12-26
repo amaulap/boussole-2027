@@ -1,0 +1,475 @@
+{
+  "id": "europe_aide_ukraine",
+  "theme_id": "europe",
+  "intitule": "La France doit-elle augmenter son aide militaire à l'Ukraine ?",
+  "contexte": "Au 26 décembre 2026, aucun accord de paix n'est signé. De courtes trêves ont été annoncées pour les fêtes. En 2025, le soutien à l'Ukraine a coûté 588 millions d'euros au ministère des Armées. Le projet de budget 2027 ne prévoyait aucune somme au départ sur la ligne d'aide aux pays tiers. L'Union européenne, elle, prête 60 milliards d'euros pour la défense de l'Ukraine en 2026 et 2027. La question porte sur l'aide militaire décidée par la France : armes, formation et achats. Elle ne porte pas sur l'envoi de soldats.",
+  "indicateurs": [
+    "europe_ukraine_cout_direct",
+    "europe_ukraine_aide_pib",
+    "europe_ukraine_aide_pays",
+    "europe_ukraine_commandes_france",
+    "europe_ukraine_opinion"
+  ],
+  "question_estimation": {
+    "indicateur_id": "europe_ukraine_cout_direct",
+    "enonce": "Selon toi, combien de millions d'euros le soutien à l'Ukraine a-t-il coûté directement au ministère des Armées en 2025 ?",
+    "periode": "2025"
+  },
+  "arguments_pour": [
+    {
+      "texte": "Le besoin grandit. De juin à novembre 2026, l'ONU a compté au moins 2 087 civils tués dans les zones tenues par l'Ukraine, 76 % de plus qu'un an avant. Le 16 décembre, les dirigeants européens ont demandé aux États d'augmenter d'urgence leur aide, surtout contre les missiles. La France est 5e de l'Union en montant, mais 16e rapportée à sa richesse de 2021.",
+      "conclusion": "Pour ce camp, la France peut faire plus, et cela protégerait des vies.",
+      "nature": "fait",
+      "source_ids": [
+        "ukr_onu_civils",
+        "ukr_conseil_ue",
+        "ukr_kiel"
+      ]
+    },
+    {
+      "texte": "Ne pas assez aider pourrait coûter plus cher. Une étude norvégienne de 2025 chiffre une victoire russe partielle entre 1 205 et 1 633 milliards d'euros en quatre ans pour l'Europe, entre réfugiés et armement. Aider l'Ukraine à l'emporter en partie coûterait 522 à 838 milliards. Ses auteurs défendent une aide plus forte et n'ont pas chiffré une paix négociée.",
+      "conclusion": "Pour ce camp, aider maintenant est aussi une façon de protéger la France.",
+      "nature": "projection",
+      "source_ids": [
+        "ukr_nupi"
+      ]
+    },
+    {
+      "texte": "Un pays envahi a le droit de se défendre, et ceux qui le peuvent doivent l'y aider. Laisser la force changer les frontières, c'est accepter que d'autres pays soient attaqués demain. Et une paix juste se négocie mieux quand on n'est pas en train de perdre.",
+      "conclusion": "Pour ce camp, la solidarité avec l'Ukraine est un devoir autant qu'un intérêt.",
+      "nature": "valeur",
+      "source_ids": []
+    }
+  ],
+  "arguments_contre": [
+    {
+      "texte": "Cette aide pèse sur nos propres armées. Remplacer le matériel donné coûterait 2,80 milliards d'euros d'ici 2030, contre 1,26 milliard prévu au départ. De 2023 à 2025, 1,72 milliard destiné à l'équipement a payé des missions à l'étranger et d'autres dépenses mal prévues, dont cette aide. Et l'Europe prête déjà 60 milliards pour la défense de l'Ukraine.",
+      "conclusion": "Pour ce camp, la France doit d'abord remplir ses stocks et tenir son budget.",
+      "nature": "fait",
+      "source_ids": [
+        "ukr_senat_ops",
+        "ukr_pret_page"
+      ]
+    },
+    {
+      "texte": "Plus d'armes peut vouloir dire plus de risques. En mars 2026, les services de renseignement américains jugent qu'un engrenage, en Ukraine ou ailleurs, est la menace russe la plus dangereuse pour leur pays, jusqu'à l'usage de l'arme nucléaire. Ils jugent aussi que la poursuite de la guerre augmente le risque d'un affrontement direct entre la Russie et l'OTAN. Ils ne parlent pas de l'aide française.",
+      "conclusion": "Pour ce camp, mieux vaut ne pas s'engager davantage dans ce conflit.",
+      "nature": "fait",
+      "source_ids": [
+        "ukr_odni"
+      ]
+    },
+    {
+      "texte": "Le premier devoir d'un État est de s'occuper de ses habitants et de leur sécurité. La France peut soutenir l'Ukraine autrement : par la diplomatie, l'accueil et l'aide aux civils. Et l'effort devrait aller d'abord vers la fin des combats, même au prix de compromis difficiles.",
+      "conclusion": "Pour ce camp, la priorité est de négocier, pas d'envoyer plus d'armes.",
+      "nature": "valeur",
+      "source_ids": []
+    }
+  ],
+  "consensus_experts": "divise",
+  "consensus_note": "Les chiffres de l'aide changent selon ce qu'on compte, et ses effets sont discutés. Deux experts d'un centre français jugent qu'une aide plus rapide et plus forte aurait pu mener à une défaite stratégique de la Russie. Une étude norvégienne estime que l'Europe paierait plus cher une victoire russe. Les services américains signalent un risque d'engrenage. Nous n'avons trouvé aucune étude solide mesurant si les livraisons d'armes allongent la guerre ou rapprochent d'un accord.",
+  "consensus_source_ids": [
+    "ukr_frs",
+    "ukr_nupi",
+    "ukr_odni"
+  ],
+  "cout_estime": null,
+  "arbitrage_avec": [
+    "europe_defense_budget",
+    "finances_deficit_3pct"
+  ],
+  "date_maj": "2026-12-26",
+  "parcours": {
+    "enjeu": "Depuis 2022, la France envoie des armes à l'Ukraine, envahie par la Russie, et elle forme ses soldats. Certains veulent en faire plus pour que l'Ukraine tienne, d'autres craignent pour notre budget, nos stocks ou un engrenage. Et toi, ferais-tu plus qu'aujourd'hui ?",
+    "paris": [
+      {
+        "type": "curseur",
+        "id": "cout",
+        "indicateur_id": "europe_ukraine_cout_direct",
+        "periode": "2025",
+        "enonce": "En 2025, le ministère des Armées a dépensé 62,1 milliards d'euros, soit 62 100 millions. Combien de millions ont servi directement à soutenir l'Ukraine ?",
+        "min": 0,
+        "max": 6000,
+        "pas": 1,
+        "lecon": "588 millions, soit environ 1 euro sur 100. C'est cinq fois plus qu'en 2022. Ce chiffre ne compte pas le matériel encore à remplacer, ni la part française des prêts européens.",
+        "cartes": [
+          "ukr_ir_milliards",
+          "ukr_chiffres"
+        ]
+      },
+      {
+        "type": "classement",
+        "id": "rang",
+        "indicateur_id": "europe_ukraine_aide_pib",
+        "periode": "2022-2026",
+        "enonce": "Parmi ces douze pays de l'Union européenne, où se place la France pour l'aide militaire directe à l'Ukraine, comparée à sa richesse ?",
+        "lecon": "Dixième sur douze ici, avec 0,25 % de sa richesse de 2021, en presque cinq ans. Sur les 27 pays de l'Union, elle est 16e. En montant, elle est 5e de l'Union. Les aides versées par l'Union ne sont pas comptées.",
+        "cartes": [
+          "ukr_voisins",
+          "ukr_ir_rien"
+        ]
+      },
+      {
+        "type": "courbe",
+        "id": "commandes",
+        "indicateur_id": "europe_ukraine_commandes_france",
+        "enonce": "L'Ukraine achète aussi des armes à la France. Dessine la suite des commandes après 2022.",
+        "cache_apres": "2022",
+        "min": 0,
+        "max": 1500,
+        "libelle": "Commandes de l'Ukraine à la France",
+        "lecon": "781 millions d'euros en 2025, après 907 millions en 2024. C'est environ 4 % des commandes étrangères de 2025. Une partie peut être payée par des aides : le rapport officiel ne dit pas combien.",
+        "cartes": [
+          "ukr_industrie"
+        ]
+      }
+    ],
+    "reperes": [
+      {
+        "texte": "Au 26 décembre 2026, la guerre continue et aucun accord de paix n'est signé. De courtes trêves ont été annoncées pour les fêtes, entre le 24 décembre et le 8 janvier.",
+        "source_ids": [
+          "ukr_onu_treve",
+          "ukr_treve",
+          "ukr_fin_treve"
+        ],
+        "cartes": [
+          "ukr_situation",
+          "ukr_origine"
+        ]
+      },
+      {
+        "texte": "Le ministère des Armées évalue l'aide militaire française à environ 6,5 milliards d'euros. Ce total compte du matériel ancien, la part française d'un fonds européen et des sommes prévues jusqu'en 2027, avant environ 1 milliard de remboursements européens.",
+        "source_ids": [
+          "ukr_senat_ops"
+        ],
+        "cartes": [
+          "ukr_chiffres",
+          "ukr_formes"
+        ]
+      },
+      {
+        "texte": "L'Union européenne prête 90 milliards d'euros à l'Ukraine pour 2026 et 2027, dont 60 pour sa défense. L'Ukraine ne remboursera que si la Russie lui verse des réparations. L'Union se réserve aussi le droit d'utiliser l'argent russe bloqué.",
+        "source_ids": [
+          "ukr_pret_page",
+          "ukr_reglement",
+          "ukr_kiel_222"
+        ],
+        "cartes": [
+          "ukr_pret",
+          "ukr_avoirs"
+        ]
+      },
+      {
+        "texte": "Remplacer le matériel donné par la France coûterait 2,80 milliards d'euros de 2024 à 2030, selon un rapport du Sénat d'avril 2026.",
+        "source_ids": [
+          "ukr_senat_ops"
+        ],
+        "cartes": [
+          "ukr_stocks"
+        ]
+      }
+    ],
+    "debat": [
+      {
+        "sujet": "Les besoins de l'Ukraine et les nôtres",
+        "pour": 0,
+        "accroche_pour": "L'Ukraine a besoin de plus, et la France peut faire plus.",
+        "contre": 0,
+        "accroche_contre": "Nos armées et notre budget passent d'abord.",
+        "cartes": [
+          "ukr_stocks",
+          "ukr_voisins"
+        ]
+      },
+      {
+        "sujet": "Le plus grand danger",
+        "pour": 1,
+        "accroche_pour": "Le danger, c'est une Russie qui gagne.",
+        "contre": 1,
+        "accroche_contre": "Le danger, c'est l'engrenage.",
+        "cartes": [
+          "ukr_arret",
+          "ukr_escalade"
+        ]
+      },
+      {
+        "sujet": "Ce qui est juste",
+        "pour": 2,
+        "accroche_pour": "On n'abandonne pas un pays envahi.",
+        "contre": 2,
+        "accroche_contre": "Il faut d'abord chercher la fin des combats.",
+        "cartes": [
+          "ukr_ukrainiens",
+          "ukr_desaccords"
+        ]
+      }
+    ],
+    "cartes": [
+      "ukr_formes",
+      "ukr_chiffres",
+      "ukr_pret",
+      "ukr_origine",
+      "ukr_situation",
+      "ukr_arret",
+      "ukr_escalade",
+      "ukr_ukrainiens",
+      "ukr_stocks",
+      "ukr_industrie",
+      "ukr_avoirs",
+      "ukr_decision",
+      "ukr_voisins",
+      "ukr_ir_milliards",
+      "ukr_ir_rien",
+      "ukr_ir_sanctions",
+      "ukr_francais",
+      "ukr_desaccords"
+    ]
+  },
+  "positions": [
+    {
+      "candidat_id": "parti_rn",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_renaissance",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lfi",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_ps",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lr",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_ecologistes",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_modem",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_horizons",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_pcf",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_udr",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_place_publique",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_generation_ecologie",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lutte_ouvriere",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_equinoxe",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_nouvelle_energie",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_reconquete",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_marine_le_pen",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_jean_luc_melenchon",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_raphael_glucksmann",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_gabriel_attal",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_edouard_philippe",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_bruno_retailleau",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_fabien_roussel",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_nathalie_arthaud",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_anasse_kazib",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_delphine_batho",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_antoine_mikolajczak",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_clara_egger",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_juan_branco",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_natacha_polony",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_dominique_de_villepin",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_david_lisnard",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_nicolas_dupont_aignan",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_florian_philippot",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_eric_zemmour",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    }
+  ]
+}

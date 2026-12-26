@@ -1,0 +1,126 @@
+{
+  "id": "europe_depenses_otan_pib",
+  "titre": "Dépenses de défense au sens de l’OTAN",
+  "unite": "% du PIB",
+  "serie": [
+    {
+      "periode": "2014",
+      "valeur": 1.82
+    },
+    {
+      "periode": "2015",
+      "valeur": 1.78
+    },
+    {
+      "periode": "2016",
+      "valeur": 1.79
+    },
+    {
+      "periode": "2017",
+      "valeur": 1.78
+    },
+    {
+      "periode": "2018",
+      "valeur": 1.81
+    },
+    {
+      "periode": "2019",
+      "valeur": 1.82
+    },
+    {
+      "periode": "2020",
+      "valeur": 1.99
+    },
+    {
+      "periode": "2021",
+      "valeur": 1.9
+    },
+    {
+      "periode": "2022",
+      "valeur": 1.87
+    },
+    {
+      "periode": "2023",
+      "valeur": 1.88
+    },
+    {
+      "periode": "2024",
+      "valeur": 2.04
+    },
+    {
+      "periode": "2025",
+      "valeur": 2.04
+    },
+    {
+      "periode": "2026",
+      "valeur": 2.22
+    }
+  ],
+  "source_ids": [
+    "dfs_otan_2026"
+  ],
+  "nature": "fait",
+  "note_methodo": "Définition commune aux pays de l’OTAN : elle compte les pensions et certaines dépenses hors ministère des Armées. Ce chiffre est donc plus large que le budget voté. PIB aux prix de 2021. Les valeurs 2025 et 2026 sont des estimations de juillet 2026. La comparaison montre une sélection de pays de l’Union membres de l’OTAN. Une part du PIB ne dit rien de l’efficacité.",
+  "comparaisons_ue": [
+    {
+      "pays": "LT",
+      "valeur": 5.33,
+      "periode": "2026",
+      "source_id": "dfs_otan_2026"
+    },
+    {
+      "pays": "EE",
+      "valeur": 5.1,
+      "periode": "2026",
+      "source_id": "dfs_otan_2026"
+    },
+    {
+      "pays": "PL",
+      "valeur": 4.68,
+      "periode": "2026",
+      "source_id": "dfs_otan_2026"
+    },
+    {
+      "pays": "GR",
+      "valeur": 3.65,
+      "periode": "2026",
+      "source_id": "dfs_otan_2026"
+    },
+    {
+      "pays": "SE",
+      "valeur": 3.22,
+      "periode": "2026",
+      "source_id": "dfs_otan_2026"
+    },
+    {
+      "pays": "DE",
+      "valeur": 2.69,
+      "periode": "2026",
+      "source_id": "dfs_otan_2026"
+    },
+    {
+      "pays": "NL",
+      "valeur": 2.58,
+      "periode": "2026",
+      "source_id": "dfs_otan_2026"
+    },
+    {
+      "pays": "IT",
+      "valeur": 2.1,
+      "periode": "2026",
+      "source_id": "dfs_otan_2026"
+    },
+    {
+      "pays": "BE",
+      "valeur": 2.0,
+      "periode": "2026",
+      "source_id": "dfs_otan_2026"
+    },
+    {
+      "pays": "ES",
+      "valeur": 2.0,
+      "periode": "2026",
+      "source_id": "dfs_otan_2026"
+    }
+  ]
+}

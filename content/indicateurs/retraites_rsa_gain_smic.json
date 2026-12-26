@@ -1,0 +1,30 @@
+{
+  "id": "retraites_rsa_gain_smic",
+  "titre": "Ce que gagne en plus un foyer quand l'un de ses membres prend un emploi au Smic à temps plein",
+  "unite": "€ par mois",
+  "serie": [
+    {
+      "periode": "Personne seule sans travail",
+      "valeur": 805
+    },
+    {
+      "periode": "Couple avec 2 enfants, sans revenu",
+      "valeur": 845
+    },
+    {
+      "periode": "Couple : second emploi au Smic",
+      "valeur": 911
+    },
+    {
+      "periode": "Couple : conjoint au chômage",
+      "valeur": 1090
+    }
+  ],
+  "source_ids": [
+    "rsa_ofce_gains",
+    "smi_experts_2026"
+  ],
+  "nature": "projection",
+  "note_methodo": "Règles d'avril 2024 ; la prime d'activité a changé en 2026. Calcul sur des foyers types, pas une moyenne observée. Le gain compte la perte du RSA et des aides au logement, et l'arrivée de la prime d'activité. Il laisse dehors les frais de garde et de transport, ainsi que les aides locales. Dans les deux dernières situations, le foyer ne vit pas du RSA au départ.",
+  "hypotheses": "Règles d'avril 2024. Foyer locataire du parc privé dans une ville moyenne, qui demande toutes les aides nationales auxquelles il a droit."
+}

@@ -1,0 +1,24 @@
+{
+  "id": "economie_smic_pauvrete_2011",
+  "titre": "Part de personnes pauvres en 2011, selon le salaire",
+  "unite": "%",
+  "serie": [
+    {
+      "periode": "Salariés au Smic",
+      "valeur": 21
+    },
+    {
+      "periode": "Ensemble de la population",
+      "valeur": 13
+    },
+    {
+      "periode": "Salariés payés plus que le Smic",
+      "valeur": 4
+    }
+  ],
+  "source_ids": [
+    "smi_insee_es448"
+  ],
+  "nature": "fait",
+  "note_methodo": "Étude de la direction générale du Trésor publiée par l'Insee : enquête de 2009, règles de 2011, France métropolitaine. La pauvreté se mesure au niveau du ménage, après aides et impôts : moins de 60 % du niveau de vie médian. Nous n'avons pas trouvé de mesure plus récente pour les seuls salariés au Smic. Depuis, la prime d'activité a remplacé la prime pour l'emploi et le RSA activité."
+}

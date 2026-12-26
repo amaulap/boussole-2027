@@ -1,0 +1,78 @@
+{
+  "id": "immigration_premiers_titres",
+  "titre": "Premiers titres de séjour délivrés en France chaque année",
+  "unite": "milliers de titres",
+  "serie": [
+    {
+      "periode": "2010",
+      "valeur": 204.3
+    },
+    {
+      "periode": "2011",
+      "valeur": 199.6
+    },
+    {
+      "periode": "2012",
+      "valeur": 199.5
+    },
+    {
+      "periode": "2013",
+      "valeur": 214.3
+    },
+    {
+      "periode": "2014",
+      "valeur": 220.6
+    },
+    {
+      "periode": "2015",
+      "valeur": 228.7
+    },
+    {
+      "periode": "2016",
+      "valeur": 237.2
+    },
+    {
+      "periode": "2017",
+      "valeur": 254.6
+    },
+    {
+      "periode": "2018",
+      "valeur": 267.4
+    },
+    {
+      "periode": "2019",
+      "valeur": 287.4
+    },
+    {
+      "periode": "2020",
+      "valeur": 237.1
+    },
+    {
+      "periode": "2021",
+      "valeur": 287.2
+    },
+    {
+      "periode": "2022",
+      "valeur": 326.9
+    },
+    {
+      "periode": "2023",
+      "valeur": 338.9
+    },
+    {
+      "periode": "2024",
+      "valeur": 345.6
+    },
+    {
+      "periode": "2025",
+      "valeur": 377.5
+    }
+  ],
+  "source_ids": [
+    "imm_eurostat_resfirst",
+    "imm_insee_debat",
+    "imm_dgef_rapport_2025"
+  ],
+  "nature": "fait",
+  "note_methodo": "Eurostat (migr_resfirst, mise à jour de novembre 2026), arrondi à la centaine. Ne compte que les personnes de pays hors Union européenne, qui ont besoin d'un titre. Un premier titre n'est pas une arrivée : la personne peut être en France depuis des années, ou n'y rester que quelques mois. La série d'Eurostat ne montre pas le pic français de 2021 (382 700 titres selon le ministère), dû à environ 96 000 titres donnés après le Brexit à des Britanniques déjà installés. Le ministère avait d'abord annoncé 384 230 titres pour 2025, chiffre provisoire."
+}

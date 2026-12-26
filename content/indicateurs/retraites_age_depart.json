@@ -1,0 +1,102 @@
+{
+  "id": "retraites_age_depart",
+  "titre": "Âge moyen auquel on prend sa retraite",
+  "unite": "ans",
+  "serie": [
+    {
+      "periode": "2004",
+      "valeur": 60.6
+    },
+    {
+      "periode": "2005",
+      "valeur": 60.5
+    },
+    {
+      "periode": "2006",
+      "valeur": 60.5
+    },
+    {
+      "periode": "2007",
+      "valeur": 60.5
+    },
+    {
+      "periode": "2008",
+      "valeur": 60.4
+    },
+    {
+      "periode": "2009",
+      "valeur": 60.5
+    },
+    {
+      "periode": "2010",
+      "valeur": 60.5
+    },
+    {
+      "periode": "2011",
+      "valeur": 60.7
+    },
+    {
+      "periode": "2012",
+      "valeur": 61.0
+    },
+    {
+      "periode": "2013",
+      "valeur": 61.2
+    },
+    {
+      "periode": "2014",
+      "valeur": 61.4
+    },
+    {
+      "periode": "2015",
+      "valeur": 61.7
+    },
+    {
+      "periode": "2016",
+      "valeur": 61.9
+    },
+    {
+      "periode": "2017",
+      "valeur": 62.1
+    },
+    {
+      "periode": "2018",
+      "valeur": 62.2
+    },
+    {
+      "periode": "2019",
+      "valeur": 62.3
+    },
+    {
+      "periode": "2020",
+      "valeur": 62.4
+    },
+    {
+      "periode": "2021",
+      "valeur": 62.6
+    },
+    {
+      "periode": "2022",
+      "valeur": 62.7
+    },
+    {
+      "periode": "2023",
+      "valeur": 62.7
+    },
+    {
+      "periode": "2024",
+      "valeur": 63.0
+    },
+    {
+      "periode": "2025",
+      "valeur": 63.1
+    }
+  ],
+  "source_ids": [
+    "ret_cor_2026_donnees_age",
+    "ret_cor_2026",
+    "ret_drees_fiche15"
+  ],
+  "nature": "fait",
+  "note_methodo": "Âge moyen de départ d'une génération fictive qui aurait, à chaque âge entre 50 et 70 ans, la part de retraités observée cette année-là. Retraités de tous les régimes obligatoires, vivant en France ou à l'étranger. La DREES publie aussi un chiffre pour les seuls résidents en France : 62 ans et 11 mois fin 2024. C'est l'âge où l'on touche sa première pension, pas celui où l'on arrête de travailler."
+}

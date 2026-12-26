@@ -1,0 +1,24 @@
+{
+  "id": "economie_mercosur_quotas_production",
+  "titre": "Quotas de viande accordés au Mercosur, rapportés à la production européenne",
+  "unite": "% de la production de l'Union",
+  "serie": [
+    {
+      "periode": "Bœuf",
+      "valeur": 1.5
+    },
+    {
+      "periode": "Volaille",
+      "valeur": 1.3
+    },
+    {
+      "periode": "Porc",
+      "valeur": 0.1
+    }
+  ],
+  "source_ids": [
+    "mer_douane_t3"
+  ],
+  "nature": "fait",
+  "note_methodo": "Quota annuel une fois entièrement ouvert, au bout de six ans pour le bœuf et la volaille, divisé par la production de l'Union (2024 pour le bœuf et la volaille). Une partie des importations existait déjà avant l'accord : le quota ne mesure pas la viande qui arrivera en plus. Pour le bœuf, le quota et la production sont comptés os compris."
+}

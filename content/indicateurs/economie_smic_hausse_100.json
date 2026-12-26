@@ -1,0 +1,29 @@
+{
+  "id": "economie_smic_hausse_100",
+  "titre": "Ce qu'il faut pour qu'un célibataire sans enfant payé au Smic ait 100 € de plus par mois",
+  "unite": "€ par mois",
+  "serie": [
+    {
+      "periode": "Coût pour l'employeur",
+      "valeur": 297
+    },
+    {
+      "periode": "Salaire brut",
+      "valeur": 150
+    },
+    {
+      "periode": "Salaire net",
+      "valeur": 118
+    },
+    {
+      "periode": "Revenu après prime d'activité",
+      "valeur": 100
+    }
+  ],
+  "source_ids": [
+    "smi_experts_2026"
+  ],
+  "nature": "projection",
+  "hypotheses": "Calcul du groupe d'experts pour une personne seule, sans enfant, à temps plein, payée exactement au Smic, qui touche la prime d'activité. Règles de 2026. Une seule personne est augmentée : le Smic lui-même ne change pas.",
+  "note_methodo": "Tableau V.A1 du rapport de novembre 2026, montants arrondis. La prime d'activité baisse de 18 €. En 2025, il fallait 404 € : une réforme de la prime d'activité explique l'essentiel de la différence. Avec des enfants, un conjoint qui travaille ou un temps partiel, le résultat change."
+}

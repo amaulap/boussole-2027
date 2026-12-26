@@ -1,0 +1,238 @@
+{
+  "id": "economie_smic_salaire_median",
+  "titre": "Salaire minimum brut comparé au salaire médian brut à temps plein",
+  "unite": "% du salaire médian",
+  "serie": [
+    {
+      "periode": "2000",
+      "valeur": 61.7
+    },
+    {
+      "periode": "2001",
+      "valeur": 63.1
+    },
+    {
+      "periode": "2002",
+      "valeur": 63.2
+    },
+    {
+      "periode": "2003",
+      "valeur": 63.9
+    },
+    {
+      "periode": "2004",
+      "valeur": 65.8
+    },
+    {
+      "periode": "2005",
+      "valeur": 67.0
+    },
+    {
+      "periode": "2006",
+      "valeur": 63.4
+    },
+    {
+      "periode": "2007",
+      "valeur": 63.3
+    },
+    {
+      "periode": "2008",
+      "valeur": 63.0
+    },
+    {
+      "periode": "2009",
+      "valeur": 62.8
+    },
+    {
+      "periode": "2010",
+      "valeur": 62.1
+    },
+    {
+      "periode": "2011",
+      "valeur": 62.0
+    },
+    {
+      "periode": "2012",
+      "valeur": 63.1
+    },
+    {
+      "periode": "2013",
+      "valeur": 62.8
+    },
+    {
+      "periode": "2014",
+      "valeur": 62.6
+    },
+    {
+      "periode": "2015",
+      "valeur": 62.3
+    },
+    {
+      "periode": "2016",
+      "valeur": 62.0
+    },
+    {
+      "periode": "2017",
+      "valeur": 61.8
+    },
+    {
+      "periode": "2018",
+      "valeur": 61.6
+    },
+    {
+      "periode": "2019",
+      "valeur": 61.5
+    },
+    {
+      "periode": "2020",
+      "valeur": 61.2
+    },
+    {
+      "periode": "2021",
+      "valeur": 61.0
+    },
+    {
+      "periode": "2022",
+      "valeur": 60.9
+    },
+    {
+      "periode": "2023",
+      "valeur": 62.2
+    },
+    {
+      "periode": "2024",
+      "valeur": 62.5
+    },
+    {
+      "periode": "2025",
+      "valeur": 62.5
+    }
+  ],
+  "source_ids": [
+    "smi_ocde_ratio"
+  ],
+  "nature": "fait",
+  "note_methodo": "Données de l'OCDE. Le salaire médian partage les salariés en deux moitiés : l'une gagne plus, l'autre moins. Un ratio élevé peut venir d'un salaire minimum haut ou de salaires médians bas. Les pays de l'Union sans salaire minimum national, ou absents de la base, ne sont pas montrés. Le ratio porte sur le brut : il ne dit rien du coût pour l'employeur, ni du revenu après aides et impôts.",
+  "comparaisons_ue": [
+    {
+      "pays": "FR",
+      "valeur": 62.5,
+      "periode": "2025",
+      "source_id": "smi_ocde_ratio"
+    },
+    {
+      "pays": "RO",
+      "valeur": 60.5,
+      "periode": "2025",
+      "source_id": "smi_ocde_ratio"
+    },
+    {
+      "pays": "PL",
+      "valeur": 59.2,
+      "periode": "2025",
+      "source_id": "smi_ocde_ratio"
+    },
+    {
+      "pays": "PT",
+      "valeur": 58.9,
+      "periode": "2025",
+      "source_id": "smi_ocde_ratio"
+    },
+    {
+      "pays": "SI",
+      "valeur": 58.5,
+      "periode": "2025",
+      "source_id": "smi_ocde_ratio"
+    },
+    {
+      "pays": "LU",
+      "valeur": 56.4,
+      "periode": "2025",
+      "source_id": "smi_ocde_ratio"
+    },
+    {
+      "pays": "ES",
+      "valeur": 55.3,
+      "periode": "2025",
+      "source_id": "smi_ocde_ratio"
+    },
+    {
+      "pays": "HR",
+      "valeur": 53.9,
+      "periode": "2025",
+      "source_id": "smi_ocde_ratio"
+    },
+    {
+      "pays": "BG",
+      "valeur": 53.2,
+      "periode": "2025",
+      "source_id": "smi_ocde_ratio"
+    },
+    {
+      "pays": "SK",
+      "valeur": 51.5,
+      "periode": "2025",
+      "source_id": "smi_ocde_ratio"
+    },
+    {
+      "pays": "IE",
+      "valeur": 51.1,
+      "periode": "2025",
+      "source_id": "smi_ocde_ratio"
+    },
+    {
+      "pays": "GR",
+      "valeur": 50.1,
+      "periode": "2025",
+      "source_id": "smi_ocde_ratio"
+    },
+    {
+      "pays": "LT",
+      "valeur": 50.1,
+      "periode": "2025",
+      "source_id": "smi_ocde_ratio"
+    },
+    {
+      "pays": "DE",
+      "valeur": 49.6,
+      "periode": "2025",
+      "source_id": "smi_ocde_ratio"
+    },
+    {
+      "pays": "NL",
+      "valeur": 48.3,
+      "periode": "2025",
+      "source_id": "smi_ocde_ratio"
+    },
+    {
+      "pays": "HU",
+      "valeur": 47.6,
+      "periode": "2025",
+      "source_id": "smi_ocde_ratio"
+    },
+    {
+      "pays": "BE",
+      "valeur": 47.5,
+      "periode": "2025",
+      "source_id": "smi_ocde_ratio"
+    },
+    {
+      "pays": "CZ",
+      "valeur": 46.9,
+      "periode": "2025",
+      "source_id": "smi_ocde_ratio"
+    },
+    {
+      "pays": "LV",
+      "valeur": 44.8,
+      "periode": "2025",
+      "source_id": "smi_ocde_ratio"
+    },
+    {
+      "pays": "EE",
+      "valeur": 42.7,
+      "periode": "2025",
+      "source_id": "smi_ocde_ratio"
+    }
+  ]
+}

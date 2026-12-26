@@ -1,0 +1,486 @@
+{
+  "id": "immigration_ame",
+  "theme_id": "immigration",
+  "intitule": "Faut-il limiter l'aide médicale d'État (AME) aux urgences, aux maladies graves et à la grossesse ?",
+  "contexte": "L'AME paie les soins de personnes étrangères sans titre de séjour, présentes depuis au moins trois mois et avec peu de ressources. Début décembre 2026, le Sénat a voté une baisse de crédits. Les sénateurs à l'origine du vote veulent garder les urgences, les maladies graves, les douleurs aiguës, la grossesse et la prévention. Le budget 2027, considéré comme adopté par l'article 49.3, ne reprend pas cette baisse. Le Conseil constitutionnel doit encore l'examiner. Fin 2026, les soins couverts restent donc les mêmes.",
+  "indicateurs": [
+    "immigration_ame_part_soins",
+    "immigration_ame_depenses",
+    "immigration_ame_beneficiaires",
+    "immigration_ame_recours",
+    "immigration_ame_postes"
+  ],
+  "question_estimation": {
+    "indicateur_id": "immigration_ame_part_soins",
+    "enonce": "Selon toi, sur 1 000 euros de soins en France en 2025, combien d'euros vont à l'AME ?",
+    "periode": "2025"
+  },
+  "arguments_pour": [
+    {
+      "texte": "La dépense réelle, soins urgents compris, est passée de 991 millions d'euros en 2021 à 1 465 millions en 2025, soit 48 % de plus sans retirer la hausse des prix. En 2025, elle a dépassé de 21 % les crédits votés. Fin 2025, l'État devait 387 millions d'euros à la Sécurité sociale pour l'AME.",
+      "conclusion": "Se concentrer sur les soins indispensables permettrait de reprendre la main sur une dépense qui dépasse les prévisions.",
+      "nature": "fait",
+      "source_ids": [
+        "ame_senat_plf2027",
+        "ame_senat_avis2027"
+      ]
+    },
+    {
+      "texte": "Dans une comparaison officielle de 2023, sept pays européens sur huit ont des règles à part pour les soins jugés essentiels. L'Allemagne couvre les urgences, les maladies et douleurs aiguës, la grossesse et les vaccins, mais exclut la plupart des soins programmés pour maladies chroniques. La Belgique, elle, couvre large.",
+      "conclusion": "La France peut faire comme plusieurs voisins : soigner ce qui est grave, sans couvrir presque tous les soins.",
+      "nature": "fait",
+      "source_ids": [
+        "ame_rapport_2023",
+        "ame_senat_plf2027",
+        "ame_senat_2025"
+      ]
+    },
+    {
+      "texte": "La solidarité repose sur des règles communes. Une personne qui n'a pas le droit de rester en France doit être soignée si sa vie ou sa santé est en danger, mais ne peut pas demander presque la même couverture que ceux qui cotisent.",
+      "conclusion": "Limiter l'AME rend le système plus juste et la règle du séjour plus cohérente.",
+      "nature": "valeur",
+      "source_ids": []
+    }
+  ],
+  "arguments_contre": [
+    {
+      "texte": "Un rapport officiel a étudié en 2023 un projet proche. Il prévoit qu'une partie des consultations basculerait vers l'hôpital, à un stade parfois plus grave, et juge que des économies ne sont pas assurées. L'hôpital pèse déjà 61 % de la dépense d'AME, pour 15 % des bénéficiaires.",
+      "conclusion": "Soigner tard peut coûter plus cher et charger des hôpitaux déjà sous pression.",
+      "nature": "fait",
+      "source_ids": [
+        "ame_rapport_2023",
+        "ame_senat_plf2027"
+      ]
+    },
+    {
+      "texte": "L'Espagne a limité ces soins en 2012, plus durement que ce qui est débattu en France, puis est revenue en arrière en 2018. Une étude estime l'effet à environ 82 décès de plus par an, avec un statut des personnes estimé d'après leur nationalité. Une autre ne détecte pas de baisse de l'immigration, sans exclure une baisse modérée.",
+      "conclusion": "Restreindre les soins peut mettre des vies en danger, sans garantie de réduire les arrivées.",
+      "nature": "fait",
+      "source_ids": [
+        "ame_espagne_mortalite",
+        "ame_espagne_flux",
+        "ame_senat_2025"
+      ]
+    },
+    {
+      "texte": "Être soigné est un droit humain, qui ne dépend pas d'un titre de séjour. Un médecin soigne une personne malade, pas un dossier administratif. Et une maladie contagieuse prise en charge tôt protège aussi tous ceux qui vivent autour.",
+      "conclusion": "Il faut garder un accès large aux soins, pour ces personnes comme pour la santé de tous.",
+      "nature": "valeur",
+      "source_ids": []
+    }
+  ],
+  "consensus_experts": "partiel",
+  "consensus_note": "Les rapports officiels de 2019 et 2023 déconseillent de réduire les soins couverts ou doutent des économies. Un rapport du Sénat de 2025 recommande au contraire de les limiter, sur le modèle allemand. Les études sur l'Espagne suggèrent des effets négatifs sur la santé, mais avec des données imparfaites et une restriction plus dure. Aucune étude trouvée ne mesure l'effet de la réforme envisagée en France.",
+  "consensus_source_ids": [
+    "ame_igf_igas_2019",
+    "ame_rapport_2023",
+    "ame_senat_2025",
+    "ame_espagne_mortalite",
+    "ame_espagne_recours"
+  ],
+  "cout_estime": null,
+  "arbitrage_avec": [
+    "immigration_titres_sejour",
+    "finances_deficit_3pct"
+  ],
+  "date_maj": "2026-12-26",
+  "parcours": {
+    "enjeu": "En France, des personnes sans titre de séjour peuvent être soignées gratuitement grâce à l'aide médicale d'État. Certains veulent la réserver aux soins urgents et aux maladies graves, pour maîtriser la dépense et par souci de justice ; d'autres craignent des malades soignés trop tard et des hôpitaux plus chargés. Et toi, où mettrais-tu la limite ?",
+    "paris": [
+      {
+        "type": "curseur",
+        "id": "part",
+        "indicateur_id": "immigration_ame_part_soins",
+        "periode": "2025",
+        "enonce": "Imagine 1 000 euros dépensés en soins en France en 2025. Combien d'euros sont allés à l'aide médicale d'État ?",
+        "min": 0,
+        "max": 100,
+        "pas": 1,
+        "lecon": "Un peu moins de 6 euros sur 1 000, soit 0,6 %. La part est petite, mais elle représente près d'un milliard et demi d'euros.",
+        "cartes": [
+          "ame_presque_rien",
+          "ame_combien"
+        ]
+      },
+      {
+        "type": "courbe",
+        "id": "depense",
+        "indicateur_id": "immigration_ame_depenses",
+        "enonce": "De 2016 à 2021, la dépense est passée de 860 à 991 millions d'euros. Trace la suite jusqu'en 2025.",
+        "cache_apres": "2021",
+        "min": 0,
+        "max": 2000,
+        "inverser": false,
+        "libelle": "Dépense d'AME",
+        "lecon": "Elle a augmenté de 48 % en quatre ans, sans retirer la hausse des prix. Jusqu'en 2024, c'est surtout parce qu'il y avait plus de bénéficiaires ; en 2025, parce que les soins coûtent plus cher par personne. En 2025, elle a dépassé de 21 % les crédits votés.",
+        "cartes": [
+          "ame_combien"
+        ]
+      },
+      {
+        "type": "curseur",
+        "id": "recours",
+        "indicateur_id": "immigration_ame_recours",
+        "periode": "Ensemble",
+        "enonce": "En 2019, une enquête a interrogé des personnes sans titre dans des lieux d'aide, à Paris et à Bordeaux. Sur 100 qui avaient droit à l'AME, combien l'avaient vraiment ?",
+        "min": 0,
+        "max": 100,
+        "pas": 1,
+        "lecon": "51, soit une sur deux. L'enquête est limitée à deux villes et à des lieux d'aide, mais elle montre qu'avoir un droit ne veut pas dire l'utiliser.",
+        "cartes": [
+          "ame_non_recours",
+          "ame_attire"
+        ]
+      }
+    ],
+    "reperes": [
+      {
+        "texte": "L'AME demande trois conditions : être sans titre de séjour, être en France depuis au moins trois mois et avoir de faibles ressources. Les demandeurs d'asile ont une autre couverture.",
+        "source_ids": [
+          "ame_senat_plf2027",
+          "ame_senat_2025"
+        ],
+        "cartes": [
+          "ame_fonctionnement",
+          "imm_mots"
+        ]
+      },
+      {
+        "texte": "Les soins urgents sont déjà payés pour ceux qui n'ont pas l'AME : vie ou santé gravement menacée, femmes enceintes et nouveau-nés, interruptions de grossesse, maladies contagieuses, mineurs.",
+        "source_ids": [
+          "ame_senat_plf2027",
+          "ame_rapport_2023"
+        ],
+        "cartes": [
+          "ame_soins_urgents"
+        ]
+      },
+      {
+        "texte": "Le nombre de bénéficiaires est passé d'environ 180 000 fin 2003 à 454 000 fin 2025. Il a baissé de 2,4 % en 2025.",
+        "source_ids": [
+          "ame_pap_2026",
+          "ame_senat_plf2027"
+        ],
+        "cartes": [
+          "ame_combien",
+          "ame_beneficiaires"
+        ]
+      },
+      {
+        "texte": "Les sénateurs à l'origine du vote veulent garder les maladies graves, les douleurs aiguës, la grossesse, les vaccins et la prévention. Le vote ne portait que sur les crédits, et le texte final ne l'a pas repris.",
+        "source_ids": [
+          "ame_amendement_senat",
+          "ame_plf2027_texte"
+        ],
+        "cartes": [
+          "ame_pistes",
+          "ame_decision"
+        ]
+      }
+    ],
+    "debat": [
+      {
+        "sujet": "L'argent",
+        "pour": 0,
+        "accroche_pour": "La dépense monte vite et dépasse les crédits votés.",
+        "contre": 0,
+        "accroche_contre": "Des soins retardés peuvent finir à l'hôpital, plus cher.",
+        "cartes": [
+          "ame_economies",
+          "ame_fraude",
+          "ame_moyenne"
+        ]
+      },
+      {
+        "sujet": "L'exemple des autres pays",
+        "pour": 1,
+        "accroche_pour": "L'Allemagne et d'autres voisins couvrent moins de soins.",
+        "contre": 1,
+        "accroche_contre": "L'Espagne a restreint ces soins, puis est revenue en arrière.",
+        "cartes": [
+          "ame_ailleurs",
+          "ame_espagne",
+          "ame_attire"
+        ]
+      },
+      {
+        "sujet": "Le principe",
+        "pour": 2,
+        "accroche_pour": "La solidarité suppose de respecter les règles du séjour.",
+        "contre": 2,
+        "accroche_contre": "Le droit d'être soigné ne dépend pas des papiers.",
+        "cartes": [
+          "ame_desaccords",
+          "ame_soigner"
+        ]
+      }
+    ],
+    "cartes": [
+      "ame_fonctionnement",
+      "ame_panier",
+      "ame_soins_urgents",
+      "ame_histoire",
+      "ame_combien",
+      "ame_moyenne",
+      "ame_beneficiaires",
+      "ame_non_recours",
+      "ame_pistes",
+      "ame_economies",
+      "ame_decision",
+      "ame_ailleurs",
+      "ame_espagne",
+      "ame_attire",
+      "ame_soigner",
+      "ame_fraude",
+      "ame_presque_rien",
+      "ame_desaccords"
+    ]
+  },
+  "positions": [
+    {
+      "candidat_id": "parti_rn",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_renaissance",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lfi",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_ps",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lr",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_ecologistes",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_modem",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_horizons",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_pcf",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_udr",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_place_publique",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_generation_ecologie",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lutte_ouvriere",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_equinoxe",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_nouvelle_energie",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_reconquete",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_marine_le_pen",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_jean_luc_melenchon",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_raphael_glucksmann",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_gabriel_attal",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_edouard_philippe",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_bruno_retailleau",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_fabien_roussel",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_nathalie_arthaud",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_anasse_kazib",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_delphine_batho",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_antoine_mikolajczak",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_clara_egger",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_juan_branco",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_natacha_polony",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_dominique_de_villepin",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_david_lisnard",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_nicolas_dupont_aignan",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_florian_philippot",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_eric_zemmour",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    }
+  ]
+}

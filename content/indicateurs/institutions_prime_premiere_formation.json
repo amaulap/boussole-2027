@@ -1,0 +1,44 @@
+{
+  "id": "institutions_prime_premiere_formation",
+  "titre": "Part des sièges moins part des voix, pour la formation arrivée en tête du premier tour",
+  "unite": "points",
+  "serie": [
+    {
+      "periode": "2002",
+      "valeur": 28.2
+    },
+    {
+      "periode": "2007",
+      "valeur": 14.7
+    },
+    {
+      "periode": "2012",
+      "valeur": 19.2
+    },
+    {
+      "periode": "2017",
+      "valeur": 25.2
+    },
+    {
+      "periode": "2022",
+      "valeur": 16.7
+    },
+    {
+      "periode": "2024",
+      "valeur": -7.6
+    }
+  ],
+  "source_ids": [
+    "pro_int_2002",
+    "pro_int_2007",
+    "pro_int_2012",
+    "pro_int_2017_t1",
+    "pro_int_2017_t2",
+    "pro_int_2022_t1",
+    "pro_int_2022_t2",
+    "pro_int_2024_t1",
+    "pro_int_2024_t2"
+  ],
+  "nature": "fait",
+  "note_methodo": "Calcul de Boussole sur les résultats du ministère de l'Intérieur : part des 577 sièges (deux tours) moins part des suffrages exprimés au premier tour. Au-dessus de zéro, la formation a plus de sièges que de voix ; en dessous, moins. Les étiquettes sont celles du ministère. En 2022, c'est une alliance de plusieurs partis, presque à égalité avec la deuxième (25,8 % et 25,7 % des voix). En 2024, ses alliés classés sous une autre étiquette ne sont pas comptés ; avec eux, l'écart serait d'environ -8,5 points. Les fichiers en ligne de 1993 et 1997 sont incomplets : ils ne sont pas utilisés."
+}

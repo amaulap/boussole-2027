@@ -40,6 +40,8 @@ export default defineConfig({
       manifest: manifeste,
       includeAssets: ['favicon.svg', 'icon.svg', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png'],
       workbox: {
+        // Tout le contenu est dans un seul fichier : il doit rester lisible hors ligne.
+        maximumFileSizeToCacheInBytes: 8 * 1024 * 1024,
         // Precache de tout le build (le contenu JSON est déjà dans le bundle) : aucune requête réseau à l'exécution.
         globPatterns: ['**/*.{js,css,html,svg,png,json,webmanifest,ico}'],
         navigateFallback: 'index.html',

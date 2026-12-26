@@ -1,0 +1,29 @@
+{
+  "id": "institutions_ric_seuils_signatures",
+  "titre": "Signatures exigées pour demander un vote",
+  "unite": "% des électeurs",
+  "serie": [
+    {
+      "periode": "France, initiative partagée",
+      "valeur": 10
+    },
+    {
+      "periode": "Suisse, Constitution",
+      "valeur": 1.9
+    },
+    {
+      "periode": "Italie, supprimer une loi",
+      "valeur": 1.07
+    },
+    {
+      "periode": "Suisse, contre une loi",
+      "valeur": 0.95
+    }
+  ],
+  "source_ids": [
+    "ric_constitution",
+    "ric_senat_lc274"
+  ],
+  "nature": "fait",
+  "note_methodo": "Part des électeurs. Pour la Suisse et l'Italie, chiffres de 2015-2016, d'après une étude du Sénat ; ces parts bougent un peu avec le nombre d'électeurs. En France, il faut en plus un cinquième des parlementaires. Les délais diffèrent aussi : neuf mois en France, dix-huit mois en Suisse pour changer la Constitution."
+}

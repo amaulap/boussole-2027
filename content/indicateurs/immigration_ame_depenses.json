@@ -1,0 +1,52 @@
+{
+  "id": "immigration_ame_depenses",
+  "titre": "Dépense réelle d'AME, soins urgents compris",
+  "unite": "millions d'euros",
+  "serie": [
+    {
+      "periode": "2016",
+      "valeur": 860
+    },
+    {
+      "periode": "2017",
+      "valeur": 867
+    },
+    {
+      "periode": "2018",
+      "valeur": 918
+    },
+    {
+      "periode": "2019",
+      "valeur": 944
+    },
+    {
+      "periode": "2020",
+      "valeur": 890
+    },
+    {
+      "periode": "2021",
+      "valeur": 991
+    },
+    {
+      "periode": "2022",
+      "valeur": 1054
+    },
+    {
+      "periode": "2023",
+      "valeur": 1202
+    },
+    {
+      "periode": "2024",
+      "valeur": 1387
+    },
+    {
+      "periode": "2025",
+      "valeur": 1465
+    }
+  ],
+  "source_ids": [
+    "ame_senat_plf2027"
+  ],
+  "nature": "fait",
+  "note_methodo": "Dépense réelle, pas les crédits votés, qui sont plus bas. Elle additionne l'AME de droit commun et les soins urgents. Euros de chaque année : la hausse des prix n'est pas retirée."
+}

@@ -21,6 +21,12 @@ it('trace une courbe à partir de trois valeurs', () => {
   expect(screen.getByRole('img')).toBeTruthy()
 })
 
+it('accepte des années inégalement espacées', () => {
+  render(<GraphIndicateur indicateur={ind([1921, 1999, 2006, 2025].map((a) => ({ periode: String(a), valeur: a - 1900 })))} />)
+  expect(screen.getByRole('img')).toBeTruthy()
+  expect(screen.getByText('1921')).toBeTruthy()
+})
+
 it('compare des catégories avec des barres, sans courbe', () => {
   render(<GraphIndicateur indicateur={ind([['Gaz', 400], ['Charbon', 900], ['Nucléaire', 6]].map(([periode, valeur]) => ({ periode: String(periode), valeur: Number(valeur) })))} />)
   expect(screen.queryByRole('img')).toBeNull()

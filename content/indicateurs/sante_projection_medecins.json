@@ -1,0 +1,57 @@
+{
+  "id": "sante_projection_medecins",
+  "titre": "Médecins en activité en France, observés jusqu'en 2025 puis projetés",
+  "unite": "médecins",
+  "serie": [
+    {
+      "periode": "1991",
+      "valeur": 176239
+    },
+    {
+      "periode": "1995",
+      "valeur": 188054
+    },
+    {
+      "periode": "2000",
+      "valeur": 195410
+    },
+    {
+      "periode": "2005",
+      "valeur": 207115
+    },
+    {
+      "periode": "2010",
+      "valeur": 209028
+    },
+    {
+      "periode": "2015",
+      "valeur": 215533
+    },
+    {
+      "periode": "2020",
+      "valeur": 214897
+    },
+    {
+      "periode": "2025",
+      "valeur": 218325
+    },
+    {
+      "periode": "2030",
+      "valeur": 231660
+    },
+    {
+      "periode": "2035",
+      "valeur": 257322
+    },
+    {
+      "periode": "2040",
+      "valeur": 292143
+    }
+  ],
+  "source_ids": [
+    "med_drees_projections"
+  ],
+  "nature": "projection",
+  "hypotheses": "Scénario tendanciel de la DREES : les comportements des médecins, le nombre d'étudiants admis (12 200 par an entre 2026 et 2030) et les arrivées de diplômés à l'étranger restent inchangés. Sans nouveaux diplômés à l'étranger, la DREES projette 257 529 médecins en 2040.",
+  "note_methodo": "Toutes spécialités, libéraux et salariés, médecins de 70 ans ou moins. Observé jusqu'en 2025, projeté ensuite. France, hors Mayotte avant 2014. Un nombre de médecins ne dit pas le temps médical disponible."
+}

@@ -1,0 +1,480 @@
+{
+  "id": "sante_aide_a_mourir",
+  "theme_id": "sante",
+  "intitule": "Faut-il garder la loi de 2026 qui permet, sous conditions, une aide à mourir ?",
+  "contexte": "La loi du 18 août 2026 crée un droit à l'aide à mourir pour des adultes atteints d'une maladie grave et incurable, sous cinq conditions. L'Assemblée nationale l'a adoptée le 15 juillet par 291 voix contre 241, après trois rejets du Sénat. Le Conseil constitutionnel l'a validée avec des réserves. Le gouvernement annonce les décrets et l'application pour janvier 2027. Une autre loi, du 26 mai 2026, porte sur les soins palliatifs.",
+  "indicateurs": [
+    "sante_departements_sans_usp",
+    "sante_lits_usp",
+    "sante_aide_mourir_part_deces_pays",
+    "sante_aide_mourir_part_deces_pays_bas"
+  ],
+  "question_estimation": {
+    "indicateur_id": "sante_departements_sans_usp",
+    "enonce": "Selon toi, combien de départements français n'avaient aucune unité de soins palliatifs en 2025 ?",
+    "periode": "2025"
+  },
+  "arguments_pour": [
+    {
+      "texte": "La loi de 2016 permet d'endormir un malade jusqu'à son décès, à condition que la mort soit attendue dans les heures ou les jours qui viennent. L'Académie de médecine et le Comité national d'éthique reconnaissent que des personnes souffrent d'une maladie incurable alors que leur mort n'est pas si proche.",
+      "conclusion": "Pour ce camp, la loi de 2026 répond à des malades que les règles d'avant laissaient sans solution.",
+      "nature": "fait",
+      "source_ids": [
+        "fdv_senat_essentiel",
+        "fdv_academie",
+        "fdv_ccne"
+      ]
+    },
+    {
+      "texte": "La loi fixe cinq conditions à réunir ensemble, prévoit l'avis d'un second médecin et suspend la procédure en cas de pression. Une souffrance psychologique seule ne suffit pas. Élargir ces conditions demanderait un nouveau vote du Parlement.",
+      "conclusion": "Pour ce camp, des règles écrites et contrôlées permettent d'éviter les abus.",
+      "nature": "fait",
+      "source_ids": [
+        "fdv_texte",
+        "fdv_fhf"
+      ]
+    },
+    {
+      "texte": "Chacun a sa propre idée d'une vie digne. Quand une personne lucide, gravement malade, juge sa souffrance insupportable, personne n'est mieux placé qu'elle pour en décider. Ce droit n'oblige aucun malade à s'en servir, et un soignant peut refuser d'y participer.",
+      "conclusion": "Pour ce camp, décider de sa fin de vie fait partie de la liberté de chacun.",
+      "nature": "valeur",
+      "source_ids": [
+        "fdv_texte"
+      ]
+    }
+  ],
+  "arguments_contre": [
+    {
+      "texte": "En 2025, 17 départements n'avaient pas d'unité de soins palliatifs. En 2023, la Cour des comptes estimait que la moitié environ des besoins étaient couverts, en prenant l'estimation la plus haute de ces besoins. En 2022, des membres du Comité national d'éthique craignaient un recours « par défaut d'un accompagnement adapté ».",
+      "conclusion": "Pour ce camp, on ne choisit pas librement de mourir quand on n'a pas accès aux soins qui soulagent.",
+      "nature": "fait",
+      "source_ids": [
+        "fdv_sfap_enquete",
+        "fdv_ccomptes",
+        "fdv_ccne"
+      ]
+    },
+    {
+      "texte": "La loi ne fixe aucune durée de vie restante. À l'étranger, des conditions ont été élargies : aux mineurs en Belgique, aux personnes dont la mort n'est pas raisonnablement prévisible au Canada. Et le recours augmente : aux Pays-Bas, la part des décès concernés est passée de 4,5 % à 6 % entre 2021 et 2025.",
+      "conclusion": "Pour ce camp, des limites posées aujourd'hui risquent de ne pas tenir demain.",
+      "nature": "fait",
+      "source_ids": [
+        "fdv_texte",
+        "fdv_monde",
+        "fdv_senat_essentiel",
+        "fdv_canada_loi",
+        "fdv_knmg"
+      ]
+    },
+    {
+      "texte": "Donner la mort n'est pas un soin, même à la demande du malade. L'interdit protège tout le monde, et d'abord les plus fragiles : une personne âgée, handicapée ou isolée peut finir par se croire de trop. La société doit lui dire que sa vie compte, et l'entourer jusqu'au bout.",
+      "conclusion": "Pour ce camp, cette limite ne doit pas être franchie, même avec des conditions.",
+      "nature": "valeur",
+      "source_ids": []
+    }
+  ],
+  "consensus_experts": "divise",
+  "consensus_note": "C'est d'abord une question de valeurs : aucune étude ne peut la trancher. Le Comité national d'éthique jugeait en 2022 une aide à mourir possible à des conditions strictes, pour des malades dont la mort est attendue à moyen terme, avec une réserve d'une partie de ses membres. L'Académie de médecine admet, quand la mort est attendue à moyen terme, l'aide au suicide avec de strictes garanties, mais pas l'euthanasie. Les Ordres des médecins et des infirmiers, pour qui un soignant ne peut pas « provoquer délibérément la mort », demandaient avant le vote une clause de conscience ; la loi en prévoit une. Beaucoup s'accordent en revanche sur un point : l'accès aux soins palliatifs doit progresser.",
+  "consensus_source_ids": [
+    "fdv_ccne",
+    "fdv_academie",
+    "fdv_academie_2025",
+    "fdv_ordre",
+    "fdv_ccomptes",
+    "fdv_texte"
+  ],
+  "cout_estime": null,
+  "arbitrage_avec": [
+    "sante_regulation_installation"
+  ],
+  "date_maj": "2026-12-26",
+  "parcours": {
+    "enjeu": "Quand une maladie ne peut plus être guérie, comment accompagner la personne qui souffre ? La France a voté en 2026 une loi qui autorise, sous conditions, une aide à mourir, et des citoyens sincères la jugent soit nécessaire, soit dangereuse. Il n'y a pas de bonne réponse à trouver ici, et si le sujet te touche de près, une carte indique où trouver de l'écoute.",
+    "paris": [
+      {
+        "type": "curseur",
+        "id": "departements",
+        "indicateur_id": "sante_departements_sans_usp",
+        "periode": "2025",
+        "enonce": "Une unité de soins palliatifs est un service d'hôpital consacré aux malades qu'on ne peut plus guérir et à leurs proches. Sur la centaine de départements français, combien n'en avaient aucune en 2025 ?",
+        "min": 0,
+        "max": 60,
+        "pas": 1,
+        "lecon": "C'était 22 deux ans plus tôt : l'écart se réduit, mais il reste. Ces départements ont presque tous des lits de soins palliatifs dans d'autres services, ou des équipes qui se déplacent. Pour certains, ce manque rend la loi trop précoce. Pour d'autres, il faut avancer sur les deux.",
+        "cartes": [
+          "fdv_acces",
+          "fdv_loi_palliatifs"
+        ]
+      },
+      {
+        "type": "courbe",
+        "id": "lits",
+        "indicateur_id": "sante_lits_usp",
+        "cache_apres": "2017",
+        "min": 1000,
+        "max": 3000,
+        "libelle": "Lits en unité de soins palliatifs",
+        "enonce": "Voici le nombre de lits dans les unités de soins palliatifs jusqu'en 2017. Dessine la suite, jusqu'en 2025.",
+        "lecon": "Il a continué de monter, avec un léger recul entre 2021 et 2023. Mais la population vieillit : les besoins augmentent aussi. Et un lit déclaré peut rester fermé, faute de médecins.",
+        "cartes": [
+          "fdv_acces",
+          "fdv_loi_palliatifs"
+        ]
+      }
+    ],
+    "reperes": [
+      {
+        "texte": "Une loi du 18 août 2026 autorise une aide à mourir sous cinq conditions. Fin décembre 2026, ses décrets étaient annoncés pour janvier 2027.",
+        "source_ids": [
+          "fdv_texte",
+          "fdv_senat_dossier",
+          "fdv_qdm"
+        ],
+        "cartes": [
+          "fdv_decision",
+          "fdv_conditions"
+        ]
+      },
+      {
+        "texte": "Depuis 2016, un malade dont la mort est proche et la souffrance impossible à soulager peut demander à être endormi jusqu'à son décès.",
+        "source_ids": [
+          "fdv_cnspfv_sedation"
+        ],
+        "cartes": [
+          "fdv_loi_2016",
+          "fdv_mots"
+        ]
+      },
+      {
+        "texte": "L'accès aux soins palliatifs reste inégal. Une loi du 26 mai 2026 prévoit des moyens nouveaux jusqu'en 2034.",
+        "source_ids": [
+          "fdv_sfap_enquete",
+          "fdv_ccomptes",
+          "fdv_loi_palliatifs"
+        ],
+        "cartes": [
+          "fdv_acces",
+          "fdv_loi_palliatifs"
+        ]
+      },
+      {
+        "texte": "Pour en parler : le 3114 en cas d'idées suicidaires, jour et nuit. Le 01 53 72 33 04 pour des questions sur la fin de vie, du lundi au vendredi, de 9 h à 12 h.",
+        "source_ids": [
+          "fdv_3114",
+          "fdv_sp",
+          "fdv_rappel"
+        ],
+        "cartes": [
+          "fdv_ecoute"
+        ]
+      }
+    ],
+    "cartes": [
+      "fdv_mots",
+      "fdv_conditions",
+      "fdv_deroulement",
+      "fdv_origine",
+      "fdv_loi_2016",
+      "fdv_acces",
+      "fdv_vulnerables",
+      "fdv_soignants",
+      "fdv_qui_paie",
+      "fdv_loi_palliatifs",
+      "fdv_options",
+      "fdv_ecoute",
+      "fdv_decision",
+      "fdv_ailleurs",
+      "fdv_elargissement",
+      "fdv_a_l_avance",
+      "fdv_faute_de_soins",
+      "fdv_controle",
+      "fdv_desaccords"
+    ],
+    "debat": [
+      {
+        "sujet": "Les malades et les soins",
+        "pour": 0,
+        "accroche_pour": "Des malades souffrent sans que leur mort soit assez proche pour la loi de 2016.",
+        "contre": 0,
+        "accroche_contre": "Tant que les soins palliatifs manquent, le choix n'est pas vraiment libre.",
+        "cartes": [
+          "fdv_loi_2016",
+          "fdv_acces",
+          "fdv_faute_de_soins"
+        ]
+      },
+      {
+        "sujet": "Les limites",
+        "pour": 1,
+        "accroche_pour": "Cinq conditions, un second médecin, un contrôle : la loi pose un cadre.",
+        "contre": 1,
+        "accroche_contre": "Ailleurs, des conditions ont été élargies après coup.",
+        "cartes": [
+          "fdv_conditions",
+          "fdv_elargissement",
+          "fdv_ailleurs",
+          "fdv_controle"
+        ]
+      },
+      {
+        "sujet": "La liberté et la protection",
+        "pour": 2,
+        "accroche_pour": "C'est à la personne malade de dire ce qu'elle peut supporter.",
+        "contre": 2,
+        "accroche_contre": "L'interdit protège les plus fragiles : donner la mort n'est pas un soin.",
+        "cartes": [
+          "fdv_vulnerables",
+          "fdv_soignants",
+          "fdv_desaccords"
+        ]
+      }
+    ]
+  },
+  "positions": [
+    {
+      "candidat_id": "parti_rn",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_renaissance",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lfi",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_ps",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lr",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_ecologistes",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_modem",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_horizons",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_pcf",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_udr",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_place_publique",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_generation_ecologie",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lutte_ouvriere",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_equinoxe",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_nouvelle_energie",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_reconquete",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_marine_le_pen",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_jean_luc_melenchon",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_raphael_glucksmann",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_gabriel_attal",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_edouard_philippe",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_bruno_retailleau",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_fabien_roussel",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_nathalie_arthaud",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_anasse_kazib",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_delphine_batho",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_antoine_mikolajczak",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_clara_egger",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_juan_branco",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_natacha_polony",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_dominique_de_villepin",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_david_lisnard",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_nicolas_dupont_aignan",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_florian_philippot",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_eric_zemmour",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    }
+  ]
+}

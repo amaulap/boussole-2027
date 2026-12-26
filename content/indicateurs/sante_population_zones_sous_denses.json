@@ -1,0 +1,17 @@
+{
+  "id": "sante_population_zones_sous_denses",
+  "titre": "Part de la population vivant dans une zone où l'offre de médecins généralistes est officiellement jugée insuffisante",
+  "unite": "% de la population",
+  "serie": [
+    {
+      "periode": "2026",
+      "valeur": 75.7
+    }
+  ],
+  "source_ids": [
+    "med_senat_rapport",
+    "med_ars_bretagne"
+  ],
+  "nature": "fait",
+  "note_methodo": "Part citée par la commission des affaires sociales du Sénat en mai 2026, d'après le dernier zonage publié par le Gouvernement. Les zones sont dessinées par les agences régionales de santé, avec une méthode nationale fixée en mai 2025, qui limite la part d'habitants que chaque région peut déclarer en manque de médecins. Ce zonage concerne les généralistes. Ce n'est donc pas une mesure directe du manque. Ce classement ouvre droit à des aides : il réunit des zones très démunies et d'autres qui le sont moins. Les agences révisent leurs cartes, ce chiffre peut donc changer."
+}

@@ -1,0 +1,487 @@
+[
+  {
+    "id": "ukr_senat_ops",
+    "organisme": "Sénat, commission des finances",
+    "titre": "Rapport n° 513 : financement des déploiements des armées françaises à l’étranger",
+    "url": "https://www.senat.fr/rap/r25-513/r25-513_mono.html",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "« la valeur brute du soutien de la France à l'Ukraine […] est évaluée à environ 6,5 milliards d'euros » ; « les coûts directs comptabilisés par le ministère des armées […] se sont établis à 114 millions d'euros en 2022, 397 millions d'euros en 2023, 547 millions d'euros en 2024, et 588 millions d'euros en 2025 » ; « le coût de recomplètement des matériels cédés, initialement estimé à 1,26 milliard d'euros […], atteindrait désormais 2,80 milliards d'euros sur la période 2024-2030 » ; crédits d'équipement ponctionnés : « un total de 1,72 milliard d'euros » entre 2023 et 2025. Notes 66 et 67 : avoirs russes (300 puis 190 millions), valeur du matériel ancien. Rapport d'avril 2026."
+  },
+  {
+    "id": "ukr_kiel",
+    "organisme": "Institut de Kiel (IfW)",
+    "titre": "Ukraine Support Tracker, version 32 : données du 24 janvier 2022 au 31 octobre 2026",
+    "url": "https://www.kielinstitut.de/fileadmin/Dateiverwaltung/IfW-Publications/fis-import/e5f7a02a-009d-4147-9ff5-3b970411aa97-Ukraine_Support_Tracker__Release_32.xlsx",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "Feuille « Country Summary (€) », aide allouée. France : militaire 6,23 ; financière 0,80 ; humanitaire 0,88 ; total 7,91 milliards d'euros ; part des aides de l'UE 21,3 ; PIB 2021 2 500,87. Militaire, autres pays : États-Unis 64,96 ; Allemagne 25,41 ; Royaume-Uni 16,92 ; Danemark 10,75 ; Pays-Bas 10,09 ; Suède 9,22 ; Norvège 7,46 ; Pologne 4,35 ; Italie 3,00 ; Espagne 1,51. Parts du PIB calculées par nous : aide militaire divisée par le PIB 2021 de la même feuille."
+  },
+  {
+    "id": "ukr_kiel_methode",
+    "organisme": "Institut de Kiel (IfW)",
+    "titre": "Ukraine Support Tracker : méthode",
+    "url": "https://www.kielinstitut.de/topics/war-against-ukraine/ukraine-support-tracker/",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "« we draw on a broad range of sources to identify market prices, choosing an upper bound, when possible, e.g., by using the new purchase price even if much of the military equipment is probably used »."
+  },
+  {
+    "id": "ukr_kiel_222",
+    "organisme": "Institut de Kiel (IfW)",
+    "titre": "Kiel Policy Brief n° 222 : le financement de l’Ukraine en 2027",
+    "url": "https://www.kielinstitut.de/fileadmin/Dateiverwaltung/IfW-Publications/fis-import/4ed2a6d5-46bf-4d88-9056-d44045b1cac0-KPB_222.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "P. 10, note 8 : « sanctioned Russian assets on Euroclear Bank's balance sheet amounted to EUR 204 billion » fin septembre 2026 ; « A new loan would have to draw on the frozen assets themselves, which carries greater legal and financial risks. The EU considered this option in 2025 but instead chose joint borrowing ». Besoin non couvert en 2027 : « about EUR 70 billion ». Aide budgétaire de l'UE : « 95%, consists of loans ». P. 13-14, tableau 1 : qui rembourse chaque prêt."
+  },
+  {
+    "id": "ukr_reglement",
+    "organisme": "Union européenne",
+    "titre": "Règlement (UE) 2026/467 créant le prêt de soutien à l’Ukraine",
+    "url": "https://eur-lex.europa.eu/eli/reg/2026/467/2026-02-26/eng",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "Article 1 : « a loan to be repaid by reparations due by Russia (the 'Ukraine Support Loan') », pour 2026 et 2027. Clauses de l'accord de prêt, point n) : « the Union has the right to make use of Russian assets immobilised in the Union to repay the loan, in full accordance with Union and international law ».",
+    "date_publication": "2026-02-26"
+  },
+  {
+    "id": "ukr_pret_page",
+    "organisme": "Commission européenne",
+    "titre": "Prêt de soutien à l’Ukraine : présentation",
+    "url": "https://defence-industry-space.ec.europa.eu/eu-defence-industry/ukraine-support-loan_en",
+    "date_consultation": "2026-12-26",
+    "type": "organisation_internationale",
+    "note": "« The total envelope is indicatively divided into €30 billion for budgetary assistance and €60 billion for defence procurement support »."
+  },
+  {
+    "id": "ukr_pret_versement",
+    "organisme": "Commission européenne",
+    "titre": "Versement du 4 décembre 2026 : drones, munitions, défense aérienne",
+    "url": "https://defence-industry-space.ec.europa.eu/commission-disburses-nearly-eur18-billion-ukraine-drones-ammunition-and-air-and-anti-missile-defence-2026-12-04_en",
+    "date_consultation": "2026-12-26",
+    "type": "organisation_internationale",
+    "note": "« Under the defence leg, the Commission has now disbursed €19.9 billion. » Le 18 novembre 2026, la Commission a proposé jusqu'à 45 milliards d'euros de plus pour 2027.",
+    "date_publication": "2026-12-04"
+  },
+  {
+    "id": "ukr_senat_ue",
+    "organisme": "Sénat",
+    "titre": "Note d’actualité n° 80 : la contribution française au budget européen dans le projet de budget 2027",
+    "url": "https://www.senat.fr/fileadmin/cru-1794931274/Europe_et_international/Europe/Notes/Note_d_actualites_PSR-UEplf2027.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "Le budget européen 2027 prévoit 1,2 milliard d'euros pour les intérêts du prêt de 90 milliards à l'Ukraine."
+  },
+  {
+    "id": "ukr_conseil_ue",
+    "organisme": "Conseil européen",
+    "titre": "Conclusions du 16 décembre 2026 sur l’Ukraine",
+    "url": "https://www.eeas.europa.eu/delegations/ukraine/european-council-conclusions-ukraine-0_en",
+    "date_consultation": "2026-12-26",
+    "type": "organisation_internationale",
+    "note": "Point 4 : « It calls on Member States and partners to urgently increase their bilateral support, in particular for air and missile defence capabilities ». Point 9 : « welcomes the agreement on the 22nd sanctions package ». Point 15 (besoins financiers) : « It will revert to the issue at its next meeting ».",
+    "date_publication": "2026-12-16"
+  },
+  {
+    "id": "ukr_onu_vote",
+    "organisme": "ONU Info",
+    "titre": "L’Assemblée générale demande un cessez-le-feu immédiat en Ukraine",
+    "url": "https://news.un.org/fr/story/2026/02/1158457",
+    "date_consultation": "2026-12-26",
+    "type": "organisation_internationale",
+    "note": "« Adoptée par 107 voix pour, 12 contre et 51 abstentions – dont celles, notables, des États-Unis et de la Chine – la résolution souligne « avec inquiétude que l'invasion totale de l'Ukraine par la Fédération de Russie dure depuis quatre ans » ».",
+    "date_publication": "2026-02-24"
+  },
+  {
+    "id": "ukr_onu_civils",
+    "organisme": "ONU, Haut-Commissariat aux droits de l’homme",
+    "titre": "45e rapport périodique sur l’Ukraine (juin à novembre 2026)",
+    "url": "https://ukraine.ohchr.org/sites/default/files/2026-12/2026-12-09%20OHCHR%2045th%20periodic%20report%20on%20Ukraine%20ENG.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "organisation_internationale",
+    "note": "§ 17 : « Between 1 June and 30 November 2026, conflict-related violence killed at least 2,087 civilians and injured 12,390 […] in Government-controlled territory of Ukraine, a 76 per cent increase compared with the same period in 2025 ». § 18 : « In territory of Ukraine occupied by the Russian Federation, OHCHR verified 108 civilians killed and 274 injured. The actual number is likely significantly higher. » § 18-19 : selon les autorités russes, « at least 599 people were killed » en zone occupée et « 427 civilians were killed » en Russie ; « OHCHR was unable to independently verify ».",
+    "date_publication": "2026-12-09"
+  },
+  {
+    "id": "ukr_treve",
+    "organisme": "La Presse, avec l’AFP",
+    "titre": "Le cessez-le-feu de Noël globalement respecté",
+    "url": "https://www.lapresse.ca/international/europe/2026-12-24/guerre-en-ukraine/le-cessez-le-feu-de-noel-globalement-respecte.php",
+    "date_consultation": "2026-12-26",
+    "type": "presse",
+    "note": "Trêve de 48 heures à Noël ; les suivantes sont prévues « du 31 décembre au 2 janvier pour le Nouvel An et du 6 au 8 janvier pour le Noël orthodoxe ». Article utilisé pour dater l'événement.",
+    "date_publication": "2026-12-24"
+  },
+  {
+    "id": "ukr_fin_treve",
+    "organisme": "Boursorama, avec l’AFP",
+    "titre": "Explosions à Kiev après la fin de la trêve de Noël",
+    "url": "https://boursorama.com/actualite-economique/actualites/explosions-a-kiev-apres-la-fin-de-la-treve-de-noel-1f149a9271ee91521273e0ff7f0e9d66",
+    "date_consultation": "2026-12-26",
+    "type": "presse",
+    "note": "« Des explosions ont été entendues vendredi soir à Kiev […] un peu plus d'une heure après la fin du cessez-le-feu de Noël » ; « des violations rapportées par les deux camps et le refus de Moscou de répondre aux appels à sa prolongation ».",
+    "date_publication": "2026-12-25"
+  },
+  {
+    "id": "ukr_front",
+    "organisme": "Arab News, avec l’AFP",
+    "titre": "Analyse par l’AFP des données de l’Institute for the Study of War, novembre 2026",
+    "url": "https://www.arabnews.pk/world/russian-gains-in-ukraine-restricted-in-november-afp-analysis-of-isw-data-3008803",
+    "date_consultation": "2026-12-26",
+    "type": "presse",
+    "note": "« Russian forces gained just under 20 square kilometers […] of Ukrainian territory in November » ; « Russia has seized about 19 percent of Ukrainian territory. Crimea, which it annexed in 2014, and Donbas, which was under the control of pro-Russian separatists in 2022, make up much of this territory. »",
+    "date_publication": "2026-12-02"
+  },
+  {
+    "id": "ukr_berlin",
+    "organisme": "Ministère de l’Europe et des Affaires étrangères",
+    "titre": "Réunion de la Coalition des volontaires à Berlin, 19 novembre 2026",
+    "url": "https://jp.diplomatie.gouv.fr/fr/reunion-de-la-coalition-des-volontaires-berlin",
+    "date_consultation": "2026-12-26",
+    "type": "declaration",
+    "note": "Force multinationale pour l'Ukraine : premier exercice « Koalicja », « lancé le 9 novembre » ; « La France fournit 1 100 soldats qui sont déployés dans cet exercice » ; négociations « qui ont repris à Abou Dabi ».",
+    "date_publication": "2026-11-19"
+  },
+  {
+    "id": "ukr_accord_2024",
+    "organisme": "Présidence de la République",
+    "titre": "Accord de coopération en matière de sécurité entre la France et l’Ukraine",
+    "url": "https://www.elysee.fr/emmanuel-macron/2024/02/16/accord-de-cooperation-en-matiere-de-securite-entre-la-france-et-lukraine",
+    "date_consultation": "2026-12-26",
+    "type": "declaration",
+    "note": "Aide militaire « d'une valeur totale de 1,7 milliard d'euros en 2022 et de 2,1 milliards d'euros en 2023. En 2024, la France fournira jusqu'à 3 milliards d'euros de soutien supplémentaire » ; soutien « pendant les dix ans que durera le présent accord ».",
+    "date_publication": "2024-02-16"
+  },
+  {
+    "id": "ukr_vote_an",
+    "organisme": "LCP, chaîne parlementaire",
+    "titre": "Débat et vote de l’Assemblée nationale sur l’accord avec l’Ukraine, 12 mars 2024",
+    "url": "https://lcp.fr/actualites/l-assemblee-nationale-soutient-largement-l-accord-avec-l-ukraine-sans-le-rn-qui-s",
+    "date_consultation": "2026-12-26",
+    "type": "presse",
+    "note": "« Les députés ont voté, par 372 voix contre 99 ». Article utilisé pour dater le vote.",
+    "date_publication": "2024-03-12"
+  },
+  {
+    "id": "ukr_declaration_2026",
+    "organisme": "Présidence de la République",
+    "titre": "Déclaration conjointe de la France et de l’Ukraine, juillet 2026",
+    "url": "https://www.elysee.fr/emmanuel-macron/2026/07/14/declaration-conjointe-du-president-de-la-republique-et-du-president-de-lukraine",
+    "date_consultation": "2026-12-26",
+    "type": "declaration",
+    "note": "« L'Ukraine annonce la commande de 16 premiers Rafale et de leur armement […]. Les financements afférents seront sollicités au titre des tranches 2026 et 2027 de l'Ukraine Support Loan. » « la France s'engage à déployer 2 systèmes SAMP-T à l'Ukraine, qui seront retournés après la livraison des nouveaux systèmes ».",
+    "date_publication": "2026-07-14"
+  },
+  {
+    "id": "ukr_senat_debat",
+    "organisme": "Sénat",
+    "titre": "Compte rendu de la séance du 7 décembre 2026 : crédits de la défense",
+    "url": "https://www.senat.fr/cra/s20261207/s20261207_0.html",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "« L'action de soutien aux pays tiers ne reçoit aucune dotation initiale en 2027, contre 57 millions d'euros en 2026. » Amendement de 30 millions d'euros pour l'Ukraine (n° II-2415 rectifié) : non adopté. Sur l'amendement n° II-2826, de 100 millions, le Gouvernement : « les prêts européens permettent de dégager des financements ».",
+    "date_publication": "2026-12-07"
+  },
+  {
+    "id": "ukr_senat_stocks",
+    "organisme": "Sénat, commission des affaires étrangères et de la défense",
+    "titre": "Avis n° 141 sur les crédits d’équipement des armées pour 2026, synthèse",
+    "url": "https://www.senat.fr/rap/a25-141-8/a25-141-8-syn.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "Lance-roquettes LRU : « dont le nombre est devenu résiduel, après la cession de plusieurs exemplaires à l'Ukraine ». Obus de 155 mm : « le recomplètement a commencé et se poursuivra dans les années à venir »."
+  },
+  {
+    "id": "ukr_senat_equip",
+    "organisme": "Sénat, commission des affaires étrangères et de la défense",
+    "titre": "Avis n° 158 sur les crédits d’équipement des armées pour 2027",
+    "url": "https://www.senat.fr/rap/a26-158-7/a26-158-71.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "« il y a 75 CAESAR en service au sein de l'armée de Terre et 109 CAESAR NG ont déjà été commandés » ; « production de radars et de bombes A2SM multipliée par 6, production de missiles multipliée par 4 […] capacité de production d'obus de 155 mm multipliée par 2 ». Chiffres donnés par les industriels."
+  },
+  {
+    "id": "ukr_nupi",
+    "organisme": "NUPI (institut norvégien) et Corisk",
+    "titre": "Europe’s choice : scénarios militaires et économiques pour la guerre en Ukraine",
+    "url": "https://dupuyinstitute.org/wp-content/uploads/2025/12/2025-Europes-choice_FINAL_251125_174147.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "P. 14-15 : après une victoire russe partielle, « Total costs are estimated at 1,205 – 1,633 billion euros over four years » ; pour une victoire ukrainienne partielle, « Total European support will then amount to 522 – 838 billion euros over four years ». Euros constants de 2025. Copie hébergée par le Dupuy Institute."
+  },
+  {
+    "id": "ukr_frs",
+    "organisme": "Fondation pour la recherche stratégique",
+    "titre": "Vingt et une leçons stratégiques de la guerre en Ukraine",
+    "url": "https://www.frstrategie.org/en/publications/notes/twenty-one-strategic-lessons-ukraine-war-2026",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "« no troubling movement of Russian nuclear systems has been reported since February 2022 » ; « Faster and stronger direct military assistance could have pushed Russia to 'strategic defeat'. » À l'automne 2022, le renseignement américain jugeait qu'une défaite russe au sud « would dramatically raise the prospect of nuclear use »."
+  },
+  {
+    "id": "ukr_bm_russie",
+    "organisme": "Banque mondiale",
+    "titre": "Croissance du PIB de la Russie, 2021 à 2025",
+    "url": "https://api.worldbank.org/v2/country/RUS/indicator/NY.GDP.MKTP.KD.ZG?format=json&date=2021:2025",
+    "date_consultation": "2026-12-26",
+    "type": "organisation_internationale",
+    "note": "Croissance annuelle : -1,4 % en 2022 ; 4,1 % en 2023 ; 4,9 % en 2024 ; 1,0 % en 2025. Données mises à jour le 16 décembre 2026.",
+    "date_publication": "2026-12-16"
+  },
+  {
+    "id": "ukr_fmi",
+    "organisme": "Fonds monétaire international",
+    "titre": "Croissance du PIB de la Russie, prévisions",
+    "url": "https://www.imf.org/external/datamapper/api/v1/NGDP_RPCH/RUS",
+    "date_consultation": "2026-12-26",
+    "type": "organisation_internationale",
+    "note": "Prévision : 0,9 % en 2026 et 0,9 % en 2027."
+  },
+  {
+    "id": "ukr_ifop",
+    "organisme": "Ifop pour Vae Solis et Le Figaro",
+    "titre": "Les Français et la défense, novembre 2026",
+    "url": "https://www.ifopgroup.com/wp-content/uploads/2026/12/122931-les-francais-et-la-defense.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "P. 27 : 53 % approuvent la fourniture d'armes de guerre à l'Ukraine par les pays européens. P. 28 : 42 % approuveraient l'envoi de soldats français après un cessez-le-feu, 43 % non, 15 % ne savent pas. 1 820 personnes interrogées en ligne, méthode des quotas, du 27 au 30 novembre 2026."
+  },
+  {
+    "id": "ukr_ifop_fev",
+    "organisme": "Ifop pour La Tribune Dimanche",
+    "titre": "Les Français et le conflit en Ukraine, quatre ans après",
+    "url": "https://www.ifopgroup.com/article/les-francais-et-le-conflit-en-ukraine-4-ans-apres-le-debut-de-linvasion-russe/",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "Total approuve : 65 (mars 2022), 63 (mai 2022), 60 (octobre 2022), 54 (31 janvier-8 février 2023), 58 (juin 2023), 50 (février 2024), 47 (18-19 février 2026). 1 000 personnes en 2026."
+  },
+  {
+    "id": "ukr_kiis",
+    "organisme": "Institut international de sociologie de Kyiv (KIIS)",
+    "titre": "Sondage de septembre 2026 sur la guerre et les négociations",
+    "url": "https://kiis.com.ua/?lang=eng&cat=reports&id=1639&page=1",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "62 % prêts à endurer la guerre aussi longtemps que nécessaire ; 75 % acceptent des négociations avec la Russie ; 69 % prêts à soutenir un arrêt des combats sur la ligne actuelle sans reconnaissance juridique, 22 % non. 1 002 adultes par téléphone, territoire contrôlé par le gouvernement, du 12 au 21 septembre 2026."
+  },
+  {
+    "id": "ukr_onu_treve",
+    "organisme": "ONU Info",
+    "titre": "Ukraine : Guterres appelle à transformer la trêve de Noël en cessez-le-feu",
+    "url": "https://news.un.org/fr/story/2026/12/1160060",
+    "date_consultation": "2026-12-26",
+    "type": "organisation_internationale",
+    "date_publication": "2026-12-23",
+    "note": "« le chef de l'ONU exhorte Kiev et Moscou à mettre à profit les pauses annoncées pour Noël et le Nouvel An afin de négocier un véritable cessez-le-feu ». Les dates exactes des trêves viennent des articles de l'AFP."
+  },
+  {
+    "id": "ukr_odni",
+    "organisme": "Office of the Director of National Intelligence (États-Unis)",
+    "titre": "Évaluation annuelle des menaces, mars 2026",
+    "url": "https://www.dni.gov/files/ODNI/documents/assessments/ATA-2026-Unclassified-Report.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "P. 26-27 : la menace russe la plus dangereuse pour les États-Unis est « an escalatory spiral in an ongoing conflict such as Ukraine or a new conflict » ; « The continuation of the war increases the risk of both inadvertent and deliberate escalation to direct conflict between Russia and NATO forces. » Informations arrêtées au 14 mars 2026."
+  },
+  {
+    "id": "ukr_onu_2022",
+    "organisme": "ONU Info",
+    "titre": "Conseil de sécurité, 23 février 2022",
+    "url": "https://news.un.org/en/story/2022/02/1112592",
+    "date_consultation": "2026-12-26",
+    "type": "organisation_internationale",
+    "note": "L'ambassadeur russe : « the root of today's crisis around Ukraine is Ukraine itself, which has for years been undermining the Minsk Agreements » ; « special military operation » pour protéger les habitants du Donbass.",
+    "date_publication": "2022-02-23"
+  },
+  {
+    "id": "dfs_lpm2026",
+    "organisme": "Assemblée nationale",
+    "titre": "Loi actualisant la programmation militaire pour les années 2024 à 2030, texte adopté n° 325 (texte définitif)",
+    "url": "https://www.assemblee-nationale.fr/dyn/opendata/PRJLANR5L17BTA0325.html",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "Loi n° 2026-791 du 16 août 2026. Article 1er : « l’objectif de porter l’effort national de défense de 2 % du produit intérieur brut en 2025 à 2,5 % au minimum en 2030, avec l’objectif d’atteindre 3,5 % à l’horizon 2035 ». Article 3, tableau en milliards d’euros courants, hors pensions. Trajectoire de 2023 : 47,2 ; 50,5 ; 53,7 ; 56,9 ; 60,4 ; 63,9 ; 67,4 ; total 400. Trajectoire actualisée : 47,2 (2024) ; 50,5 ; 57,1 ; 63,3 (2027) ; 69,5 ; 72,6 ; 75,7 (2030) ; total 436 (435,7). Effectifs : « 275 000 équivalents temps plein en 2030 ». Service national : « Le contrat d’appelé du service national est souscrit pour une durée de dix mois » ; pas avant dix-huit ans, ni après vingt-six ans ; « Les Français et les Françaises peuvent servir avec la qualité de militaire comme volontaires »."
+  },
+  {
+    "id": "dfs_lf2027",
+    "organisme": "Assemblée nationale",
+    "titre": "Loi de finances pour 2027, texte adopté n° 413 (provisoire), crédits de la mission Défense",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-provisoire.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "P. 310, état B : « Défense 88 171 251 581 [autorisations d’engagement] 72 903 440 797 [crédits de paiement] » ; dont personnel (titre 2) 24 194 766 472 ; « Équipement des forces » 26 826 874 852 en crédits de paiement. Texte soumis au Conseil constitutionnel.",
+    "date_publication": "2026-12-18"
+  },
+  {
+    "id": "dfs_senat_2027",
+    "organisme": "Sénat, commission des finances",
+    "titre": "Projet de loi de finances pour 2027 : rapport sur la mission Défense",
+    "url": "https://www.senat.fr/rap/l26-156-39/l26-156-391.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "P. 9 : la loi du 16 août 2026 « porte les crédits de la LPM 2024-2030, hors pensions, de 400 à 436 milliards d’euros » ; effort de défense « 2,4 % du PIB en 2027 et 2,5 % en 2028 ». P. 10-11 : 73,15 milliards avec pensions, 63,4 sans ; 82,6 % des paiements aux fournisseurs en 2025 « auprès de fournisseurs établis en France ». P. 17 : dépenses militaires de 7,6 % du PIB en 1953 à 1,85 % en 2013 ; entre 1991 et 2021, chars « de 1 349 à 222 », avions de chasse « de 686 à 254 », grands bâtiments de surface « de 41 à 19 ». P. 18 : citation de la Revue nationale stratégique 2025. P. 24 : graphique du budget initial hors pensions, 31,3 (2014) ; 31,4 ; 32,1 ; 32,7 ; 34,4 ; 35,9 ; 37,5 ; 39,2 ; 40,9 ; 43,9 ; 47,2 ; 50,5 ; 56,9 (2026) ; puis la loi. P. 26 : capacités inchangées en nombre ; 275 000 agents en 2030. P. 27 : « 29 500 volontaires cumulés entre 2026 et 2030 ». P. 30-32 : la mission est proche derrière « Enseignement scolaire ». P. 36 : crédits par opération stratégique. P. 41 : prêt SAFE, « montant maximal de 15,09 milliards d’euros », « Il ne s’agit pas d’une subvention ». P. 43 : report de charges de 3,88 à 8,08 milliards entre 2022 et 2025, soit 13,7 % (2022), 19,8 % (2023), 23,8 % (2024), 22 % (2025) des crédits hors personnel ; intérêts moratoires 64,2 millions en 2025, 12,7 en 2022. P. 46-47 : restes à payer 63,9 milliards fin 2020, 117,4 fin 2025. P. 65 : indicateurs de disponibilité retirés des documents publics depuis 2024 ; en 2024, efforts sans « amélioration générale suffisamment satisfaisante de la disponibilité des équipements ».",
+    "date_publication": "2026-11-19"
+  },
+  {
+    "id": "dfs_senat_lpm",
+    "organisme": "Sénat, commission des finances",
+    "titre": "Actualisation de la programmation militaire 2024-2030 : rapport pour avis n° 654",
+    "url": "https://www.senat.fr/rap/a25-654/a25-6541.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "P. 70 : l’effort français « atteindrait entre 2,5 % et 2,6 % du PIB en 2030 » ; écart avec une trajectoire vers 3,5 % en 2035 : « environ 0,22 point de PIB, soit plus de 7 milliards d’euros par an » en 2030. P. 71-72 : l’Allemagne « devrait atteindre environ 160 milliards d’euros en 2029, contre 83,5 milliards d’euros pour la France, pensions comprises » ; dépenses comparables en 2018 (environ 42 milliards) ; dette de 63,5 % du PIB en Allemagne et 115,6 % en France en 2025. Partie sur les 36 milliards : « l’effort réel en faveur des capacités peut donc être estimé à un peu plus de 21 milliards d’euros, soit 60 % » ; inflation « environ 2 milliards d’euros ». La France « n’a pas choisi d’activer la clause dérogatoire ».",
+    "date_publication": "2026-05-26"
+  },
+  {
+    "id": "dfs_senat_lpm_syn",
+    "organisme": "Sénat, commission des finances",
+    "titre": "Actualisation de la programmation militaire 2024-2030 : l’essentiel du rapport n° 654",
+    "url": "https://www.senat.fr/rap/a25-654/a25-654-syn.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "P. 4-5 : service national « environ 2,3 milliards d’euros sur la période de 2026 à 2030 » ; provision des opérations 2,3 ; personnel 2,2 ; fonctionnement 3,6 ; inflation environ 2. P. 5-6 : le texte « ne vise pas un renforcement général de l’ensemble du modèle d’armée » ; il améliore « la capacité des armées à encaisser un premier choc majeur ». Une prochaine loi de programmation « pourrait intervenir dès 2028 ».",
+    "date_publication": "2026-05-26"
+  },
+  {
+    "id": "dfs_senat_exec",
+    "organisme": "Sénat, commission des finances",
+    "titre": "Exécution du budget 2025 : rapport sur la mission Défense",
+    "url": "https://www.senat.fr/rap/l25-736-29/l25-736-291.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "P. 5 : « Les crédits consommés en 2025 se sont finalement élevés à […] 62,1 milliards d’euros en CP, contribution au CAS « Pensions » comprise » ; P. 8 : « les CP initiaux de la mission atteignaient 59,95 milliards d’euros ». Coût non financé de 1,23 milliard, pris sur d’autres dépenses de la mission."
+  },
+  {
+    "id": "dfs_senat_178",
+    "organisme": "Sénat, commission des affaires étrangères et de la défense",
+    "titre": "Projet de loi de finances pour 2027 : avis sur la préparation et l’emploi des forces",
+    "url": "https://www.senat.fr/rap/a26-158-5/a26-158-5-syn.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "P. 1 : « la commission avait plaidé pour une nouvelle rallonge de 14 milliards, qui lui parait toujours nécessaire […] cette position n’a pas été retenue »."
+  },
+  {
+    "id": "dfs_hcfp",
+    "organisme": "Haut Conseil des finances publiques",
+    "titre": "Avis n° 2026-1 sur le projet de loi actualisant la programmation militaire",
+    "url": "https://www.hcfp.fr/liste-avis/avis-ndeg-2026-1-loi-de-programmation-militaire-plapm",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "P. 1-2 : « le respect de la trajectoire de dépense primaire nette impliquera un fort ajustement du reste des finances publiques » ; hors lois de programmation et intérêts, la dépense de toutes les administrations « devrait augmenter d’au maximum 11 Md€ en 2027 […] le même agrégat aurait progressé de 36 Md€ en 2025 et augmenterait encore de 25 Md€ en 2026 ». En 2030, le surcroît de 9 Md€ vaut 0,3 point de PIB. Note 12 : « La France n’a pas recouru à la clause dérogatoire proposée par la Commission européenne ».",
+    "date_publication": "2026-03-19"
+  },
+  {
+    "id": "dfs_otan_2026",
+    "organisme": "OTAN",
+    "titre": "Dépenses de défense des pays de l’OTAN, 2014-2026 (en anglais)",
+    "url": "https://www.nato.int/content/dam/nato/webready/documents/finance/def-exp-2026-en.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "organisation_internationale",
+    "note": "Données au 3 juillet 2026 ; 2025 et 2026 sont des estimations. P. 7, tableau 3, part du PIB (prix de 2021). France, 2014 à 2026 : 1,82 ; 1,78 ; 1,79 ; 1,78 ; 1,81 ; 1,82 ; 1,99 ; 1,90 ; 1,87 ; 1,88 ; 2,04 ; 2,04 ; 2,22. En 2026 : Estonie 5,10 ; Pologne 4,68 ; Grèce 3,65 ; Suède 3,22 ; Allemagne 2,69 ; Pays-Bas 2,58 ; Royaume-Uni 2,56 ; Italie 2,10 ; Belgique 2,00 ; Espagne 2,00 ; Europe et Canada 2,53. France 2026 : + 9,07 % hors inflation. P. 8, tableau 4, 2026, en millions de dollars de 2021 : Allemagne 119 159, Royaume-Uni 89 242, France 70 471, Italie 49 334, Pologne 37 515 ; France + 39,43 % depuis 2014.",
+    "date_publication": "2026-07-07"
+  },
+  {
+    "id": "dfs_otan_page",
+    "organisme": "OTAN",
+    "titre": "Dépenses de défense et engagement des 5 %",
+    "url": "https://www.nato.int/fr/what-we-do/introduction-to-nato/defence-expenditures-and-natos-5-commitment",
+    "date_consultation": "2026-12-26",
+    "type": "organisation_internationale",
+    "note": "« La définition OTAN des dépenses de défense couvre aussi les pensions de retraite versées directement par les États aux militaires retraités ». Engagement de 2025 pour 2035 : « au moins 3,5 % du PIB » pour la défense proprement dite et « jusqu’à 1,5 % du PIB » pour la sécurité au sens large (infrastructures critiques, réseaux, préparation du secteur civil). En 2014 : 2 % du PIB."
+  },
+  {
+    "id": "dfs_la_haye",
+    "organisme": "OTAN",
+    "titre": "Déclaration du sommet de La Haye (en anglais)",
+    "url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2025/06/25/the-hague-summit-declaration",
+    "date_consultation": "2026-12-26",
+    "type": "organisation_internationale",
+    "note": "« at least 3.5% of GDP annually […] by 2035 » ; « The trajectory and balance of spending under this plan will be reviewed in 2029 ».",
+    "date_publication": "2025-06-25"
+  },
+  {
+    "id": "dfs_sipri",
+    "organisme": "SIPRI, institut de recherche sur la paix de Stockholm",
+    "titre": "Les dépenses militaires dans le monde en 2025 (en anglais)",
+    "url": "https://www.sipri.org/sites/default/files/2026-04/2604_milex_2025.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "Tableau 1, dollars courants : Russie [190] milliards (estimation), [7,5] % du PIB ; France 68,0 milliards. Tableau 2 : Europe centrale et occidentale 580 milliards. « Russia’s military burden was 7.5 per cent in 2025 ». Méthode différente de celle de l’OTAN."
+  },
+  {
+    "id": "dfs_bdf",
+    "organisme": "Banque de France",
+    "titre": "Document de travail n° 1039 : effets d’une hausse des dépenses militaires selon son financement (en anglais)",
+    "url": "https://www.banque-france.fr/system/files/2026-04/WP1039.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "Modèle réglé sur l’économie française, hausse permanente de 1,37 point de PIB, dette constante en part du PIB. P. 20, tableau 3, effets à long terme sur production, emploi et consommation : impôt sur le travail (niveau) −2,9 ; −2,0 ; −4,3. Progressivité −2,2 ; +1,1 ; −3,4. Capital −1,6 ; +2,1 ; −2,7. Consommation +0,2 ; +1,2 ; −1,9. Âge légal +2 ans (63 à 65) +2,2 ; +2,8 ; +0,1. Pensions +1,5 ; +1,1 ; −1,0. P. 30, figure 12 : écart entre les 10 % qui consomment le moins et les 10 % qui consomment le plus. P. 32 : « no financing scheme delivers both very small aggregate crowding-out and lower consumption inequality ». Les auteurs ne s’expriment pas au nom de la Banque de France.",
+    "date_publication": "2026-04-02"
+  },
+  {
+    "id": "dfs_kiel",
+    "organisme": "Institut de Kiel (Allemagne)",
+    "titre": "Guns and Growth : les conséquences économiques des hausses de dépenses militaires (en anglais)",
+    "url": "https://ifw-kiel.de/fileadmin/Dateiverwaltung/IfW-Publications/fis-import/7afb0d80-68d0-49ae-8cae-1decc74fd972-Kiel_Report_Ethan.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "P. 1-2 : « Europe-wide GDP will grow by 0.9% to 1.5% if defense spending increases from 2% to 3.5% of GDP » ; « GDP growth will be smaller, possibly negative, if the increases are financed with tax increases » ; « Nearly 80% of European defense procurement is imported from non-EU suppliers » ; « Setting percent-of-GDP targets for military spending is counterproductive ». P. 8-9 : des travaux associent courses aux armements et probabilité de guerre, mais « the reverse channel of causation is at least equally likely »."
+  },
+  {
+    "id": "dfs_ofce",
+    "organisme": "OFCE",
+    "titre": "Dépenses de défense : que faut-il attendre des annonces françaises et européennes ?",
+    "url": "https://www.ofce.sciences-po.fr/blog2024/fr/2025/20250430_CBSD/post_defense.fr.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "P. 6 : « Les estimations du multiplicateur budgétaire en général varient entre 0,3 et 2 » ; une grande partie des équipements militaires sert à dissuader, « ce qui limite leur effet d’entraînement sur le reste de l’économie » ; la recherche militaire peut stimuler la croissance, mais « Cet effet n’est cependant pas garanti ».",
+    "date_publication": "2025-04-30"
+  },
+  {
+    "id": "dfs_emploi_etude",
+    "organisme": "Stamegna, Bonaiuti, Maranzano et Pianta",
+    "titre": "L’effet économique des dépenses d’armement en Allemagne, en Italie et en Espagne (en anglais)",
+    "url": "https://mpra.ub.uni-muenchen.de/120608/1/MPRA_paper_120608.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "P. 12 : pour 1 milliard d’euros d’achats d’armes, 3 800 emplois de plus en Allemagne, 2 900 en Italie, 6 000 en Espagne ; en Allemagne, 10 700 dans l’éducation et 13 000 dans la santé. L’article prolonge un rapport produit pour Greenpeace (2023). Méthode entrées-sorties, sans la France.",
+    "date_publication": "2024-04-08"
+  },
+  {
+    "id": "dfs_export",
+    "organisme": "Ministère des Armées",
+    "titre": "Rapport au Parlement 2026 sur les exportations d’armement",
+    "url": "https://www.vie-publique.fr/files/rapport/pdf/304339_0.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "P. 5 : « Avec 21,2 Md€ de prise de commandes » en 2025. Partie sur l’industrie : « environ 240 000 emplois directs et indirects (soit autant que le secteur de la production automobile) »."
+  },
+  {
+    "id": "dfs_elabe",
+    "organisme": "Elabe, pour BFMTV",
+    "titre": "Les Français, la guerre en Iran et ses conséquences (sondage, avril 2026)",
+    "url": "https://elabe.fr/fichier-pdf/13008-les-francais-la-guerre-en-iran-et-ses-consequences-economiques-et-politiques/",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "P. 13 : 43 % continuer d’augmenter « en faisant un effort de réduction des autres dépenses publiques » ; 16 % « en s’endettant davantage » ; 40 % « le stabiliser voire le réduire légèrement » ; 1 % sans réponse. La question rappelait la guerre au Moyen-Orient et la hausse déjà faite."
+  },
+  {
+    "id": "dfs_sipri_faq",
+    "organisme": "SIPRI, institut de recherche sur la paix de Stockholm",
+    "titre": "Questions fréquentes sur la base des dépenses militaires (en anglais)",
+    "url": "https://www.sipri.org/databases/milex/frequently-asked-questions",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "« MERs do not always accurately reflect differences in price levels between countries » : les taux de change du marché ne reflètent pas toujours les écarts de prix entre pays."
+  },
+  {
+    "id": "dfs_cofog_manuel",
+    "organisme": "Eurostat",
+    "titre": "Manuel des dépenses publiques par fonction, édition 2019 (en anglais)",
+    "url": "https://ec.europa.eu/eurostat/documents/3859598/10142242/KS-GQ-19-010-EN-N.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "statistique_officielle",
+    "note": "Défense (02) : « Excludes: […] pension schemes for military personnel (10.2) »."
+  }
+]

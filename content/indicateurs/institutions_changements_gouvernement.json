@@ -1,0 +1,97 @@
+{
+  "id": "institutions_changements_gouvernement",
+  "titre": "Changements de gouvernement de 2000 à 2024",
+  "unite": "changements",
+  "serie": [
+    {
+      "periode": "2000-2024",
+      "valeur": 21
+    }
+  ],
+  "source_ids": [
+    "pro_cpds",
+    "pro_cpds_codebook"
+  ],
+  "nature": "fait",
+  "note_methodo": "Somme sur 25 ans. Un changement est compté après une élection, une démission du Premier ministre, un départ de parti, une perte de soutien au Parlement, une décision du chef de l'État ou l'arrivée d'un nouveau parti dans la coalition. Un remaniement de ministres ne compte pas. En France, le président peut changer de Premier ministre sans que l'Assemblée le renverse : ce chiffre ne mesure donc pas le seul effet du mode de scrutin. Il ne dit pas non plus combien de temps il a fallu pour former chaque gouvernement. Pays affichés : ceux de l'Union européenne de plus de 9 millions d'habitants.",
+  "comparaisons_ue": [
+    {
+      "pays": "RO",
+      "valeur": 24,
+      "periode": "2000-2024",
+      "source_id": "pro_cpds"
+    },
+    {
+      "pays": "PL",
+      "valeur": 17,
+      "periode": "2000-2024",
+      "source_id": "pro_cpds"
+    },
+    {
+      "pays": "GR",
+      "valeur": 14,
+      "periode": "2000-2024",
+      "source_id": "pro_cpds"
+    },
+    {
+      "pays": "BE",
+      "valeur": 14,
+      "periode": "2000-2024",
+      "source_id": "pro_cpds"
+    },
+    {
+      "pays": "AT",
+      "valeur": 14,
+      "periode": "2000-2024",
+      "source_id": "pro_cpds"
+    },
+    {
+      "pays": "IT",
+      "valeur": 13,
+      "periode": "2000-2024",
+      "source_id": "pro_cpds"
+    },
+    {
+      "pays": "CZ",
+      "valeur": 13,
+      "periode": "2000-2024",
+      "source_id": "pro_cpds"
+    },
+    {
+      "pays": "PT",
+      "valeur": 12,
+      "periode": "2000-2024",
+      "source_id": "pro_cpds"
+    },
+    {
+      "pays": "NL",
+      "valeur": 12,
+      "periode": "2000-2024",
+      "source_id": "pro_cpds"
+    },
+    {
+      "pays": "HU",
+      "valeur": 9,
+      "periode": "2000-2024",
+      "source_id": "pro_cpds"
+    },
+    {
+      "pays": "ES",
+      "valeur": 8,
+      "periode": "2000-2024",
+      "source_id": "pro_cpds"
+    },
+    {
+      "pays": "SE",
+      "valeur": 8,
+      "periode": "2000-2024",
+      "source_id": "pro_cpds"
+    },
+    {
+      "pays": "DE",
+      "valeur": 7,
+      "periode": "2000-2024",
+      "source_id": "pro_cpds"
+    }
+  ]
+}

@@ -1,0 +1,481 @@
+{
+  "id": "sante_regulation_installation",
+  "theme_id": "sante",
+  "intitule": "Faut-il réguler l'installation des médecins dans les zones les mieux dotées ?",
+  "contexte": "Un médecin libéral s'installe aujourd'hui où il veut. Deux versions d'une régulation sont en débat. L'Assemblée a voté en mai 2025 un accord préalable : hors des zones qui manquent de médecins, une installation suppose le départ d'un confrère de la même spécialité. Le Sénat a voté en juin 2026 une version plus souple : s'installer dans une zone très dotée contre un temps partiel dans une zone qui manque de médecins. Aucune n'est en vigueur ; le Sénat reprend l'examen le 28 janvier 2027.",
+  "indicateurs": [
+    "sante_acces_generalistes",
+    "sante_population_zones_sous_denses",
+    "sante_densite_generalistes_ue",
+    "sante_projection_medecins"
+  ],
+  "question_estimation": {
+    "indicateur_id": "sante_acces_generalistes",
+    "enonce": "En 2024, chez les 10 % d'habitants les mieux servis, l'offre autour de chez eux représentait 5,7 consultations de généraliste par an et par personne. Et chez les 10 % les moins bien servis ?",
+    "periode": "10 % les moins bien servis"
+  },
+  "arguments_pour": [
+    {
+      "texte": "En 2024, l'offre représentait 5,7 consultations de généraliste par an et par personne chez les 10 % d'habitants les mieux servis, contre 1,3 chez les 10 % les moins bien servis. L'écart se creuse : il était de 3,9 fois en 2022, de 4,3 fois en 2024. Pendant ce temps, l'installation était libre et des aides financières existaient.",
+      "conclusion": "Des primes seules ne suffisent pas : il faut orienter les nouvelles installations.",
+      "nature": "fait",
+      "source_ids": [
+        "med_drees_apl",
+        "med_senat_rapport"
+      ]
+    },
+    {
+      "texte": "Chez les infirmières libérales, la densité a cessé d'augmenter dans les zones où l'installation est encadrée. Entre 2006 et 2016, l'écart avec les zones très sous-dotées a été réduit de moitié, avec aussi des aides dans ces zones et un nombre d'infirmières en forte hausse. À l'étranger, les exemples étudiés par la DREES vont plutôt dans le sens d'une répartition plus équitable entre régions.",
+      "conclusion": "Encadrer l'installation peut réduire les écarts : on peut l'essayer pour les médecins.",
+      "nature": "fait",
+      "source_ids": [
+        "med_irdes_270",
+        "med_drees_dd89"
+      ]
+    },
+    {
+      "texte": "Les soins sont payés en grande partie par les cotisations et les impôts de tous. Chacun devrait donc pouvoir trouver un médecin, où qu'il habite. Infirmiers, kinés, sages-femmes, dentistes et pharmaciens acceptent déjà des règles d'installation.",
+      "conclusion": "Demander un effort comparable aux médecins est une question d'égalité entre les citoyens.",
+      "nature": "valeur",
+      "source_ids": [
+        "med_senat_rapport",
+        "med_ccomptes_pharmacies"
+      ]
+    }
+  ],
+  "arguments_contre": [
+    {
+      "texte": "Les trois quarts des habitants (75,7 %) vivent dans une zone où l'offre de médecins généralistes est jugée insuffisante. Pour la commission des affaires sociales du Sénat, « aucune clé de répartition », même la meilleure, ne peut répondre seule à ce manque. La règle ne toucherait en plus que les nouvelles installations, pas les médecins en place.",
+      "conclusion": "On ne règle pas un manque général en répartissant mieux : il faut d'abord plus de médecins et de temps médical.",
+      "nature": "fait",
+      "source_ids": [
+        "med_senat_rapport"
+      ]
+    },
+    {
+      "texte": "Chez les kinés, l'encadrement a stoppé la hausse dans les zones les plus dotées. Mais les zones voisines, déjà très dotées, ont gagné 11 % de kinés en deux ans : l'Assurance maladie parle d'un « effet de bord ». La DREES note que des pénuries locales persistent dans les pays qui régulent.",
+      "conclusion": "Fermer une zone reporte une partie des arrivées juste à côté : le résultat attendu n'est pas garanti.",
+      "nature": "fait",
+      "source_ids": [
+        "med_cnam_cp2024",
+        "med_drees_dd89"
+      ]
+    },
+    {
+      "texte": "Après de longues études, un médecin doit pouvoir choisir où vivre et travailler, avec son conjoint et ses enfants. Une contrainte peut décourager des jeunes d'ouvrir un cabinet, alors que 47 % des médecins sont déjà salariés, à l'hôpital par exemple. Mieux vaut donner envie que d'interdire.",
+      "conclusion": "Restreindre cette liberté risque d'éloigner des médecins des cabinets de ville, et de nuire aux patients.",
+      "nature": "valeur",
+      "source_ids": [
+        "med_senat_rapport",
+        "med_cnom_atlas"
+      ]
+    }
+  ],
+  "consensus_experts": "partiel",
+  "consensus_note": "Les travaux disponibles s'accordent sur deux points : encadrer l'installation freine les arrivées dans les zones bien dotées et va plutôt vers une répartition plus équitable entre régions ; cela n'évite pas les pénuries locales. Ils divergent sur l'ampleur du gain à attendre en France, où le nombre de généralistes par habitant a baissé. Aucune évaluation n'existe pour les médecins français, puisque la règle ne leur a jamais été appliquée. La DREES juge « difficile de tirer un bilan global » des exemples étrangers.",
+  "consensus_source_ids": [
+    "med_drees_dd89",
+    "med_irdes_270",
+    "med_cnam_cp2024",
+    "med_ccomptes_2024"
+  ],
+  "cout_estime": null,
+  "arbitrage_avec": [
+    "finances_deficit_3pct"
+  ],
+  "parcours": {
+    "enjeu": "Trouver un médecin traitant ou un rendez-vous dépend beaucoup de l'endroit où tu habites. Aujourd'hui, un médecin libéral ouvre son cabinet où il veut. Faut-il limiter ou conditionner les nouvelles installations dans les zones les mieux dotées, ou agir autrement ?",
+    "paris": [
+      {
+        "type": "curseur",
+        "id": "acces",
+        "indicateur_id": "sante_acces_generalistes",
+        "periode": "10 % les moins bien servis",
+        "enonce": "En 2024, chez les 10 % d'habitants les mieux servis, l'offre autour de chez eux représentait 5,7 consultations de généraliste par an et par personne. Et chez les 10 % les moins bien servis ?",
+        "min": 0,
+        "max": 6,
+        "pas": 0.1,
+        "lecon": "Environ quatre fois moins. Ce chiffre ne compte pas les rendez-vous obtenus : il compare les consultations possibles autour de chez soi et les besoins des habitants.",
+        "cartes": [
+          "med_mesure",
+          "med_traitant"
+        ]
+      },
+      {
+        "type": "curseur",
+        "id": "zones",
+        "indicateur_id": "sante_population_zones_sous_denses",
+        "periode": "2026",
+        "enonce": "Selon le dernier classement officiel, quelle part de la population vit dans une zone où l'offre de médecins généralistes est jugée insuffisante ?",
+        "min": 0,
+        "max": 100,
+        "pas": 1,
+        "lecon": "Les trois quarts, pour les généralistes. Pour les uns, cela montre que le problème est d'abord un manque général. Pour les autres, que la règle laisserait le choix entre de très nombreuses zones. À savoir : l'État fixe la part maximale d'habitants que chaque région peut déclarer en manque de médecins.",
+        "cartes": [
+          "med_idee_suffit",
+          "med_qui"
+        ]
+      },
+      {
+        "type": "curseur",
+        "id": "projection",
+        "indicateur_id": "sante_projection_medecins",
+        "periode": "2040",
+        "enonce": "La France compte environ 218 000 médecins de 70 ans ou moins en 2025. Si les tendances actuelles continuent, combien y en aurait-il en 2040 ?",
+        "min": 150000,
+        "max": 350000,
+        "pas": 1000,
+        "lecon": "Environ un tiers de plus, surtout après 2030. C'est une projection, pas une certitude. Et elle ne dit pas où ces médecins iront s'installer.",
+        "cartes": [
+          "med_futur"
+        ]
+      }
+    ],
+    "reperes": [
+      {
+        "texte": "Aucune loi ne limite aujourd'hui l'installation des médecins. Le Sénat reprend le débat le 28 janvier 2027.",
+        "source_ids": [
+          "med_senat_dossier",
+          "med_senat_rapport"
+        ],
+        "cartes": [
+          "med_decision",
+          "med_liberte"
+        ]
+      },
+      {
+        "texte": "En 2025, 6,4 millions d'assurés n'avaient pas de médecin traitant.",
+        "source_ids": [
+          "med_senat_rapport"
+        ],
+        "cartes": [
+          "med_traitant"
+        ]
+      },
+      {
+        "texte": "La France comptait 52 500 généralistes libéraux en 2025, contre 54 800 en 2010. Leur nombre a un peu remonté en 2025. Les médecins à pratique particulière, comme l'homéopathie, ne sont pas comptés.",
+        "source_ids": [
+          "med_cnam_effectifs"
+        ],
+        "cartes": [
+          "med_origine",
+          "med_europe"
+        ]
+      },
+      {
+        "texte": "Si les tendances actuelles continuent, il y aurait 292 000 médecins en 2040, contre 218 000 en 2025, toutes spécialités réunies, sans compter ceux de plus de 70 ans.",
+        "source_ids": [
+          "med_drees_projections"
+        ],
+        "cartes": [
+          "med_futur"
+        ]
+      }
+    ],
+    "debat": [
+      {
+        "sujet": "Mal répartis ou trop peu nombreux ?",
+        "pour": 0,
+        "accroche_pour": "L'écart entre territoires se creuse",
+        "contre": 0,
+        "accroche_contre": "Il en manque presque partout",
+        "cartes": [
+          "med_mesure",
+          "med_idee_suffit",
+          "med_futur"
+        ]
+      },
+      {
+        "sujet": "Est-ce que ça marche ailleurs ?",
+        "pour": 1,
+        "accroche_pour": "Les écarts entre régions se réduisent plutôt",
+        "contre": 1,
+        "accroche_contre": "Des pénuries locales persistent",
+        "cartes": [
+          "med_autres",
+          "med_quebec",
+          "med_allemagne"
+        ]
+      },
+      {
+        "sujet": "Égalité ou liberté ?",
+        "pour": 2,
+        "accroche_pour": "Chacun doit pouvoir être soigné",
+        "contre": 2,
+        "accroche_contre": "On soigne mieux là où on a choisi de vivre",
+        "cartes": [
+          "med_liberte",
+          "med_desaccords"
+        ]
+      }
+    ],
+    "cartes": [
+      "med_liberte",
+      "med_textes",
+      "med_mesure",
+      "med_origine",
+      "med_traitant",
+      "med_specialistes",
+      "med_qui",
+      "med_aides",
+      "med_temps",
+      "med_futur",
+      "med_autres",
+      "med_decision",
+      "med_allemagne",
+      "med_quebec",
+      "med_europe",
+      "med_idee_force",
+      "med_idee_suffit",
+      "med_desaccords"
+    ]
+  },
+  "date_maj": "2026-12-25",
+  "positions": [
+    {
+      "candidat_id": "parti_rn",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_renaissance",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lfi",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_ps",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lr",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_ecologistes",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_modem",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_horizons",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_pcf",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_udr",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_place_publique",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_generation_ecologie",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lutte_ouvriere",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_equinoxe",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_nouvelle_energie",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_reconquete",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_marine_le_pen",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_jean_luc_melenchon",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_raphael_glucksmann",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_gabriel_attal",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_edouard_philippe",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_bruno_retailleau",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_fabien_roussel",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_nathalie_arthaud",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_anasse_kazib",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_delphine_batho",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_antoine_mikolajczak",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_clara_egger",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_juan_branco",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_natacha_polony",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_dominique_de_villepin",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_david_lisnard",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_nicolas_dupont_aignan",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_florian_philippot",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_eric_zemmour",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    }
+  ]
+}

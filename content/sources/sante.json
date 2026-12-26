@@ -1,0 +1,670 @@
+[
+  {
+    "id": "med_senat_dossier",
+    "organisme": "Sénat",
+    "titre": "Dossier législatif : proposition de loi visant à lutter contre les déserts médicaux",
+    "url": "https://www.senat.fr/dossier-legislatif/ppl24-605.html",
+    "date_consultation": "2026-12-25",
+    "type": "texte_juridique",
+    "note": "Page mise à jour le 24 décembre 2026 : « Texte n° 110 adopté par l'Assemblée nationale le 7 mai 2025 » ; « Compte rendu intégral des débats en séance publique (11 juin 2026) ; discussion en séance publique le 28 janvier 2027 »."
+  },
+  {
+    "id": "med_senat_clair",
+    "organisme": "Sénat",
+    "titre": "La loi en clair : proposition de loi visant à lutter contre les déserts médicaux",
+    "url": "https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/proposition-de-loi-visant-a-lutter-contre-les-deserts-medicaux-dinitiative-transpartisane.html",
+    "date_consultation": "2026-12-25",
+    "type": "rapport_institutionnel",
+    "note": "« L'examen du texte n'ayant pas été achevé (…), il a été suspendu. » Texte de l'Assemblée : généralistes et spécialistes, libéraux ou salariés ; en zone sous-dotée « l'autorisation est délivrée de droit » ; « Dans tous les autres cas, l'autorisation ne peut être accordée que (…) [si] elle fait suite à la cessation d'activité d'un praticien pratiquant la même spécialité sur ce territoire ». Il prévoit aussi de supprimer la pénalité des patients sans médecin traitant."
+  },
+  {
+    "id": "med_senat_rapport",
+    "organisme": "Sénat, commission des affaires sociales",
+    "titre": "Rapport n° 668 (2025-2026) sur la proposition de loi visant à lutter contre les déserts médicaux",
+    "url": "https://www.senat.fr/rap/l25-668/l25-668_mono.html",
+    "date_consultation": "2026-12-25",
+    "type": "rapport_institutionnel",
+    "note": "« 75,7 % des Français vivent sur des territoires caractérisés par un accès aux soins médicaux insuffisant » (dernier zonage, méthode fixée par l'arrêté du 9 mai 2025) ; « 6,4 millions d'assurés sont sans médecin traitant en 2025 » ; loi du 3 juillet 1971 « toujours en vigueur » (article L. 162-2 du code de la sécurité sociale) ; numerus clausus créé en 1971, « moins de 5 500 places (…) chaque année entre 1984 et 2004 » ; « 7 500 étudiants (…) en deuxième année de médecine en 2015, (…) 12 000 en 2025 » ; infirmiers 2008, sages-femmes 2012, kinésithérapeutes 2018, dentistes 1er janvier 2025 ; zones régulées : 28,4 %, 12,5 %, 30 % et 5 % de la population ; kinésithérapeutes : « dans les deux années ayant suivi (…) plus de mille unités » en zones très dotées, « moins de 400 » en zones sous-dotées et très sous-dotées ; « aucune clé de répartition territoriale de médecins, même optimale, ne saurait répondre seule » ; « les inégalités territoriales de répartition entre les médecins généralistes libéraux sont plus faibles que celles observées chez l'ensemble des professions (…) régulé[es] » ; aides à l'installation : « 51 millions d'euros en 2023 », « un effet positif modeste mais statistiquement peu significatif » ; aide de 10 000 € en zone prioritaire depuis le 1er janvier 2026 (50 000 € auparavant) ; la Cour des comptes y relève « des effets d'aubaine » ; début des effets de la fin du numerus clausus « à compter du début des années 2030 » ; remboursement de 19 € avec médecin traitant, 7 € sans, pour une consultation à 30 € ; « 65 % » des généralistes libéraux déclarent refuser de nouveaux patients comme médecin traitant (Drees) ; libéraux depuis 2015 : ophtalmologues - 5,6 %, dermatologues - 20,8 %, cardiologues + 10,7 % ; délai médian dermatologue 32 jours, 90 jours dans l'Aisne ; environ 300 médecins dans les cabinets solidaires des 151 zones rouges.",
+    "date_publication": "2026-05-27"
+  },
+  {
+    "id": "med_senat_petite_loi",
+    "organisme": "Sénat",
+    "titre": "Proposition de loi visant à lutter contre les déserts médicaux : articles déjà examinés par le Sénat (document provisoire)",
+    "url": "https://www.senat.fr/petite-loi-ameli/2025-2026/669.html",
+    "date_consultation": "2026-12-25",
+    "type": "texte_juridique",
+    "note": "Articles L. 4131-8 et L. 4131-9 : dans une zone où l'offre de soins est « particulièrement élevé[e] », installation d'un médecin libéral ou recrutement par un centre de santé « préalablement autorisé par le directeur général de l'agence régionale de santé ». Généraliste : autorisation « conditionnée à un engagement (…) à exercer, à temps partiel, dans une zone caractérisée par une offre de soins insuffisante ». Autre spécialiste : départ d'un confrère de la même spécialité, ou engagement à temps partiel, ou décision exceptionnelle. Nombre minimum d'actes fixé par décret. Entrée en vigueur au plus tard un an après la promulgation."
+  },
+  {
+    "id": "med_senat_scrutin_307",
+    "organisme": "Sénat",
+    "titre": "Scrutin n° 307 : article 1er de la proposition de loi visant à lutter contre les déserts médicaux",
+    "url": "https://www.senat.fr/scrutin-public/2025/scr2025-307.html",
+    "date_consultation": "2026-12-25",
+    "type": "vote_parlementaire",
+    "note": "« Le Sénat a adopté » : 342 votants, 215 pour, 118 contre, 9 abstentions.",
+    "date_publication": "2026-06-11"
+  },
+  {
+    "id": "med_senat_scrutin_305",
+    "organisme": "Sénat",
+    "titre": "Scrutin n° 305 : amendements de rétablissement de l'article 1er de la proposition de loi visant à lutter contre les déserts médicaux",
+    "url": "https://www.senat.fr/scrutin-public/2025/scr2025-305.html",
+    "date_consultation": "2026-12-25",
+    "type": "vote_parlementaire",
+    "note": "« Le Sénat n'a pas adopté » : 342 votants, 106 pour, 236 contre.",
+    "date_publication": "2026-06-11"
+  },
+  {
+    "id": "med_senat_dossier_494",
+    "organisme": "Sénat",
+    "titre": "Dossier législatif : proposition de loi visant à améliorer l'accès aux soins dans les territoires",
+    "url": "https://www.senat.fr/dossier-legislatif/ppl24-494.html",
+    "date_consultation": "2026-12-25",
+    "type": "texte_juridique",
+    "note": "« Texte n° 118 (2024-2025) adopté par le Sénat le 13 mai 2025 » ; « Texte n° 1424 transmis à l'Assemblée nationale le 14 mai 2025 ». Aucune étape postérieure au 25 décembre 2026."
+  },
+  {
+    "id": "med_an_scrutin_1607",
+    "organisme": "Assemblée nationale",
+    "titre": "Scrutin public n° 1607 sur l'ensemble de la proposition de loi visant à lutter contre les déserts médicaux (première lecture)",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/1607",
+    "date_consultation": "2026-12-25",
+    "type": "vote_parlementaire",
+    "note": "Pour l'adoption : 99 ; contre : 9 ; abstention : 10.",
+    "date_publication": "2025-05-07"
+  },
+  {
+    "id": "med_lfss_dossier",
+    "organisme": "Sénat",
+    "titre": "Dossier législatif : financement de la sécurité sociale pour 2027",
+    "url": "https://www.senat.fr/dossier-legislatif/plfss2027.html",
+    "date_consultation": "2026-12-25",
+    "type": "texte_juridique",
+    "note": "« Texte n° 412 considéré comme adopté définitivement par l'Assemblée nationale le 18 décembre 2026 » ; « Saisine [du Conseil constitutionnel] en date du 18 décembre 2026 »."
+  },
+  {
+    "id": "med_lfss_texte",
+    "organisme": "Assemblée nationale",
+    "titre": "Projet de loi de financement de la sécurité sociale pour 2027, texte adopté n° 412 (18 décembre 2026, version provisoire)",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0412_texte-adopte-provisoire.pdf",
+    "date_consultation": "2026-12-25",
+    "type": "texte_juridique",
+    "note": "Article 29 : « Au titre d’une mission de solidarité territoriale, des médecins […] peuvent, en dehors de leur lieu d’exercice habituel, dispenser des soins dans les zones définies comme prioritaires ».",
+    "date_publication": "2026-12-18"
+  },
+  {
+    "id": "med_drees_apl",
+    "organisme": "DREES",
+    "titre": "Indicateurs d'accessibilité potentielle localisée (APL) moyens par dixièmes de population, 2022 à 2024",
+    "url": "https://www.data.gouv.fr/datasets/accessibilite-potentielle-localisee-apl-aux-professionnels-de-sante",
+    "date_consultation": "2026-12-25",
+    "type": "statistique_officielle",
+    "note": "Fichier par dixièmes de population, France hors Mayotte. Généralistes de 65 ans ou moins : moyenne 3,34 (2022), 3,29 (2023), 3,26 (2024) ; 1er dixième 1,47 / 1,38 / 1,32 ; 10e dixième 5,67 / 5,63 / 5,65 ; rapport 3,86 / 4,07 / 4,28. Rapports 2024 : sages-femmes 4,88 ; infirmières 6,07 ; kinésithérapeutes 6,77 ; chirurgiens-dentistes 7,95 (« 8,0 fois plus »). Rapports 2022 : infirmières 6,1 ; kinésithérapeutes 6,7 ; sages-femmes 5,1.",
+    "date_publication": "2026-07-22"
+  },
+  {
+    "id": "med_drees_apl_methode",
+    "organisme": "DREES",
+    "titre": "L'indicateur d'accessibilité potentielle localisée (APL) : évolution des paramètres utilisés",
+    "url": "https://data.drees.solidarites-sante.gouv.fr/api/v2/catalog/datasets/530_l-accessibilite-potentielle-localisee-apl/attachments/apl_lisez_moi_pdf",
+    "date_consultation": "2026-12-25",
+    "type": "statistique_officielle",
+    "note": "« L'APL est un indicateur local, disponible au niveau de chaque commune, qui tient compte de l'offre et de la demande issues des communes environnantes (…) du niveau d'activité des professionnels en exercice ainsi que de la structure par âge de la population ». Un indicateur de densité « aurait tendance à masquer » les disparités. Jeux publiés : généralistes, infirmières, sages-femmes, kinésithérapeutes, chirurgiens-dentistes. La méthode ne suit pas le vieillissement global d'une année à l'autre."
+  },
+  {
+    "id": "med_drees_projections",
+    "organisme": "DREES",
+    "titre": "Démographie et projections d'effectifs de médecins de 1991 à 2070",
+    "url": "https://data.drees.solidarites-sante.gouv.fr/explore/dataset/projections-des-effectifs-de-medecins/",
+    "date_consultation": "2026-12-25",
+    "type": "statistique_officielle",
+    "note": "Mise à jour du 6 octobre 2026. Médecins en activité de 70 ans ou moins : 212 625 (2012), 214 897 (2020), 218 325 (2025) ; scénario tendanciel 231 660 (2030), 257 322 (2035), 292 143 (2040). Sans nouvelle arrivée de diplômés à l'étranger (variante 2) : 257 529 en 2040. Généralistes : 100 121 (2012), 91 164 (2024), 91 549 (2025), 116 277 (2040, tendanciel). Densité standardisée (médecins pour 100 000 habitants, corrigée de l'âge) : 340 (2012), 317 (2025), 406 (2040).",
+    "date_publication": "2026-10-06"
+  },
+  {
+    "id": "med_drees_dd89",
+    "organisme": "DREES",
+    "titre": "Remédier aux pénuries de médecins dans certaines zones géographiques : les leçons de la littérature internationale (Dossiers de la DREES n° 89)",
+    "url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2021-12/DD89.pdf",
+    "date_consultation": "2026-12-25",
+    "type": "rapport_institutionnel",
+    "note": "Lu dans une copie intégrale du PDF (caducee.net), le site de la DREES étant inaccessible. P. 9 et 51 du fichier : les exemples « vont plutôt, globalement, dans le sens d'un impact positif d'une politique de régulation des installations sur l'équité de la distribution géographique » au niveau régional ; « la régulation de l'installation n'évite pas les pénuries localisées ». P. 46 : Québec, rémunération « amputée de 30 % » sans accord ; Autriche, « 55 % » des médecins de ville non conventionnés, 38 % en 2000 ; Allemagne, 4 % en 2012. P. 49 : écart entre la densité la plus haute et la plus basse, médecins actifs : France (départements, hors Paris) 1 à 2,9 ; Norvège 1 à 1,4 ; Danemark 1 à 1,5 ; au Québec les besoins des régions éloignées en médecine générale sont « totalement couverts à partir de 2010 ». Écarts mesurés sur des découpages différents (départements en France, régions ailleurs). P. 61 : « Il est difficile de tirer un bilan global » ; « Les résultats allemands sont peu documentés » ; « la régulation ne va, dans aucun pays, jusqu'à contraindre les professionnels à s'installer dans des zones désignées, sauf de façon temporaire ».",
+    "date_publication": "2021-12-15"
+  },
+  {
+    "id": "med_irdes_270",
+    "organisme": "Irdes",
+    "titre": "Inégalités territoriales de répartition des infirmières libérales : quel impact des restrictions à l'installation et des incitations financières ? (Questions d'économie de la santé n° 270)",
+    "url": "https://www.irdes.fr/recherche/questions-d-economie-de-la-sante/270-inegalites-territoriales-de-repartition-des-infirmieres-liberales.pdf",
+    "date_consultation": "2026-12-25",
+    "type": "etude",
+    "note": "P. 4 : « l'écart entre les moyennes des territoires très sous-dotés et sur-dotés s'est réduit de moitié entre 2006 et 2016 ». P. 4-5 : effet estimé des restrictions en zones sur-dotées : - 25,57 infirmières pour 100 000 habitants ; des aides en zones très sous-dotées : + 4,31. Le nombre d'infirmières libérales a augmenté de 54,8 % entre 2006 et 2016.",
+    "date_publication": "2022-07-01"
+  },
+  {
+    "id": "med_cnam_cp2024",
+    "organisme": "Assurance maladie (Cnam)",
+    "titre": "Améliorer la qualité du système de santé et maîtriser les dépenses : propositions pour 2024",
+    "url": "https://www.assurance-maladie.ameli.fr/sites/default/files/2023-07_rapport-propositions-pour-2024_assurance-maladie.pdf",
+    "date_consultation": "2026-12-25",
+    "type": "rapport_institutionnel",
+    "note": "P. 148 du fichier : infirmiers, « une amélioration de la répartition géographique » ; kinésithérapeutes, « stabilisation de l'effectif (légère hausse de 0,2 %) » en zone régulée, contre 3 % par an au total entre 2019 et 2021. P. 150 : « l'effet de bord observé est que les zones « très dotées » (…) souvent périphériques des zones surdotées, ont une très forte dynamique (…) il paraît nécessaire de revoir le mécanisme de régulation ».",
+    "date_publication": "2023-07-01"
+  },
+  {
+    "id": "med_cnam_effectifs",
+    "organisme": "Assurance maladie (Cnam)",
+    "titre": "Data ameli : effectifs et densités des professionnels de santé libéraux",
+    "url": "https://data.ameli.fr/explore/dataset/demographie-effectifs-et-les-densites/",
+    "date_consultation": "2026-12-25",
+    "type": "statistique_officielle",
+    "note": "France entière, tous âges. Généralistes libéraux hors médecins à expertise particulière : 54 813 (2010), 51 775 (2024), 52 452 (2025), soit 84 puis 76 pour 100 000 habitants. Spécialistes libéraux : 55 645 (2010), 57 346 (2025), soit 86 puis 83 pour 100 000 habitants."
+  },
+  {
+    "id": "med_cnam_primo",
+    "organisme": "Assurance maladie (Cnam)",
+    "titre": "Data ameli : médecins généralistes s'installant en libéral pour la première fois",
+    "url": "https://data.ameli.fr/explore/dataset/primo-installes-medgen-annuelle/",
+    "date_consultation": "2026-12-25",
+    "type": "statistique_officielle",
+    "note": "France entière : 2 361 (2023), 2 130 (2024), 2 810 (2025)."
+  },
+  {
+    "id": "med_cnam_patients",
+    "organisme": "Assurance maladie (Cnam)",
+    "titre": "Data ameli : nombre moyen de patients par médecin traitant généraliste",
+    "url": "https://data.ameli.fr/explore/dataset/patientele-medecintraitant-generalistes-annuelle/",
+    "date_consultation": "2026-12-25",
+    "type": "statistique_officielle",
+    "note": "France entière : 849 patients en 2016, 1 033 en 2024 et en 2025."
+  },
+  {
+    "id": "med_cnam_assistants",
+    "organisme": "Assurance maladie (Cnam)",
+    "titre": "Data ameli : contrats d'aide à l'embauche d'assistants médicaux",
+    "url": "https://data.ameli.fr/explore/dataset/contrats-aide-assistantsmed-annuelle/",
+    "date_consultation": "2026-12-25",
+    "type": "statistique_officielle",
+    "note": "France entière, ensemble des médecins : 235 contrats en 2019, 9 304 en 2025."
+  },
+  {
+    "id": "med_ccomptes_2024",
+    "organisme": "Cour des comptes",
+    "titre": "L'organisation territoriale des soins de premier recours",
+    "url": "https://www.ccomptes.fr/sites/default/files/2024-05/20240513-Organisation_territoriale-soins-premier-recours.pdf",
+    "date_consultation": "2026-12-25",
+    "type": "rapport_institutionnel",
+    "note": "P. 95 : « si les déséquilibres entre zones sur-denses et zones sous-denses peuvent s'atténuer, les progrès en zones sous-denses sont souvent limités, les installations se reportant en limite de zones sur-denses ». P. 96 : « lier l'installation en zones sur-denses à des engagements de présence régulière dans des cabinets secondaires en zones sous-denses ». P. 94 : organisation allemande « en général jugée efficace et consensuelle, mais complexe » ; 4,5 médecins pour 1 000 habitants en Allemagne contre 3,2 en France en 2020.",
+    "date_publication": "2024-05-13"
+  },
+  {
+    "id": "med_ccomptes_pharmacies",
+    "organisme": "Cour des comptes",
+    "titre": "Les pharmacies d'officine : un modèle en mutation (rapport Sécurité sociale 2025, chapitre XI)",
+    "url": "https://www.ccomptes.fr/sites/default/files/2025-05/20250526-RALFSS-2025-Pharmacies-d-officine.pdf",
+    "date_consultation": "2026-12-25",
+    "type": "rapport_institutionnel",
+    "note": "P. 6 du fichier : « La répartition territoriale est bien corrélée au nombre d'habitants dans chaque bassin de vie » ; 20 502 officines au 1er janvier 2024, 23 162 en 2006. P. 7 : au moins 2 500 habitants pour une première pharmacie, 4 500 de plus pour chaque suivante ; entre 2015-2019 et 2019-2021 le rythme annuel des fermetures « a presque quintuplé dans les bourgs ruraux ».",
+    "date_publication": "2025-05-26"
+  },
+  {
+    "id": "med_cnom_atlas",
+    "organisme": "Conseil national de l’Ordre des médecins",
+    "titre": "Atlas de la démographie médicale en France, situation au 1er janvier 2026, tome 1",
+    "url": "https://www.conseil-national.medecin.fr/sites/default/files/CNOM-ATLAS-DEMOGRAPHIE-2026-TOME-1.pdf",
+    "date_consultation": "2026-12-25",
+    "type": "rapport_institutionnel",
+    "note": "P. 20 : 245 847 médecins en activité inscrits, + 1,9 % depuis 2025, + 14,0 % depuis 2010. P. 46 : salariés 42,2 % en 2015, 47,0 % en 2026. P. 47 : libéraux exclusifs 54,7 % des généralistes ; salariés 59,9 % des spécialistes médicaux."
+  },
+  {
+    "id": "med_cnom_cp",
+    "organisme": "Conseil national de l’Ordre des médecins",
+    "titre": "L'amélioration de l'accès aux soins ne passera pas par la coercition",
+    "url": "https://www.conseil-national.medecin.fr/publications/communiques-presse/ppl-garot-lamelioration-lacces-soins-passera-coercition",
+    "date_consultation": "2026-12-25",
+    "type": "declaration",
+    "note": "« Elle risque, au contraire, de les aggraver. » « (…) des mesures d'incitation et d'organisation coordonnée des soins. »",
+    "date_publication": "2026-05-21"
+  },
+  {
+    "id": "med_fas",
+    "organisme": "France Assos Santé",
+    "titre": "Régulation de l'installation des médecins : la réponse des représentants des usagers",
+    "url": "https://france-assos-sante.org/actualite/fake-news-et-menaces-de-greve-des-medecins-la-ppl-garot-a-en-perdre-la-raison/",
+    "date_consultation": "2026-12-25",
+    "type": "declaration",
+    "note": "« la régulation n'est pas la coercition, mais une meilleure organisation de la profession » ; « NON, l'article 1 n'est pas la solution miracle » ; les médecins « ne seront pas contraints de s'installer dans certaines communes ». Avril 2025, sur le texte de l'Assemblée."
+  },
+  {
+    "id": "med_eurostat_categories",
+    "organisme": "Eurostat",
+    "titre": "Physicians by category (hlth_rs_physcat)",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_rs_physcat/default/table",
+    "date_consultation": "2026-12-25",
+    "type": "organisation_internationale",
+    "note": "General practitioners (GEN_PRAC), pour 100 000 habitants. France : 105,73 (2011), 95,00 (2023), 95,29 (2024). 2024 : DE 76,37 ; ES 93,38 ; IT 63,05 ; NL 94,36 ; BE 121,79 ; DK 87,95 ; SE 60,36 ; AT 72,91. Mise à jour du 13 juillet 2026.",
+    "date_publication": "2026-07-13"
+  },
+  {
+    "id": "med_eurostat_personnel",
+    "organisme": "Eurostat",
+    "titre": "Health personnel (hlth_rs_prs2)",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_rs_prs2/default/table",
+    "date_consultation": "2026-12-25",
+    "type": "organisation_internationale",
+    "note": "Médecins en exercice (PHYS, PRACT), toutes spécialités, pour 100 000 habitants, 2024 : FR 393,85 ; DE 475,40 ; ES 463,78 ; NL 395,61 ; BE 334,25. Mise à jour du 13 juillet 2026.",
+    "date_publication": "2026-07-13"
+  },
+  {
+    "id": "med_zew",
+    "organisme": "ZEW (Mannheim)",
+    "titre": "Cut Off from New Competition: Threat of Entry and Health Care Quality (Discussion Paper 24-066)",
+    "url": "https://www.zew.de/fileadmin/FTP/dp/dp24066.pdf",
+    "date_consultation": "2026-12-25",
+    "type": "etude",
+    "note": "Résumé, p. 2 du fichier : la probabilité d'arrivée de nouveaux généralistes « reduces by 20 percentage points when primary care coverage exceeds a cut-off » ; satisfaction des patients plus basse chez les généralistes sans concurrent proche ; « no effects on working hours or quality measures at the regional level including hospitalizations and mortality ». Données 2014-2019. Document de travail.",
+    "date_publication": "2024-10-10"
+  },
+  {
+    "id": "med_senat_r137",
+    "organisme": "Sénat, commission de l’aménagement du territoire",
+    "titre": "Rapport d'information n° 137 (2024-2025) : inégalités territoriales d'accès aux soins",
+    "url": "https://www.senat.fr/rap/r24-137/r24-137_mono.html",
+    "date_consultation": "2026-12-25",
+    "type": "rapport_institutionnel",
+    "note": "Allemagne : 395 zones ; « Si le ratio de médecins dépasse 110 % de la cible, aucune nouvelle autorisation n'est délivrée » ; sans autorisation, pas de contrat avec les caisses publiques ; cible d'un généraliste pour 1 617 habitants ; « Malgré les incitations financières, l'installation de médecins dans les zones sous-dotées reste un enjeu » ; étude commandée en 2018 : 99,8 % de la population à moins de dix minutes en voiture d'un généraliste. Kinésithérapeutes : écart entre premier et dernier décile de 6,1 en 2016 à 6,6 en 2019.",
+    "date_publication": "2024-11-13"
+  },
+  {
+    "id": "med_cdhowe",
+    "organisme": "Institut C.D. Howe",
+    "titre": "Le casse-tête des soins primaires au Québec : de bonnes intentions, des problèmes persistants",
+    "url": "https://cdhowe.org/publication/le-casse-tete-des-soins-primaires-au-quebec-de-bonnes-intentions-des-problemes-persistants/",
+    "date_consultation": "2026-12-25",
+    "type": "etude",
+    "note": "Centre de réflexion canadien. « cette politique régionale de dotation s'est avérée efficace pour redistribuer les médecins » ; elle « pourrai[t] contribuer à la pénurie de médecins en milieu urbain » ; « En 2024, le Québec comptait 129 médecins de famille pour 100 000 résidents, comparativement à 107 pour 100 000 en Ontario » ; « le Québec continue de signaler la plus forte proportion de résidents sans médecin de famille régulier parmi les provinces canadiennes ».",
+    "date_publication": "2025-12-16"
+  },
+  {
+    "id": "med_insee_2012",
+    "organisme": "Insee",
+    "titre": "Économie et Statistique n° 455-456 : choix de la région d'exercice des médecins généralistes",
+    "url": "https://www.insee.fr/fr/statistiques/fichier/1377736/ES455G.pdf",
+    "date_consultation": "2026-12-25",
+    "type": "etude",
+    "note": "Simulation d'une prime de 5 000 ou 10 000 € par an : l'effet est « quantitativement d'une faible ampleur : les incitations ne semblent pas suffisantes (…) ». « Les mécanismes financiers incitatifs ne peuvent donc pas être les seuls leviers »."
+  },
+  {
+    "id": "med_ars_bretagne",
+    "organisme": "Agence régionale de santé Bretagne",
+    "titre": "Comprendre le zonage médecin en Bretagne",
+    "url": "https://www.bretagne.paps.sante.fr/media/159414/download",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "« plafonds de population fixés au niveau national (arrêté du 9 mai 2025) » ; « Quels que soient les arbitrages, le zonage doit respecter strictement les plafonds »."
+  },
+  {
+    "id": "fdv_texte",
+    "organisme": "Assemblée nationale",
+    "titre": "Texte adopté n° 332 : proposition de loi relative au droit à l'aide à mourir (texte définitif)",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0332_texte-adopte-provisoire.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "Art. 2 : « afin qu'elle se l'administre ou, lorsqu'elle n'est physiquement pas en mesure de le faire, qu'elle se la fasse administrer par un médecin ou par un infirmier ». Art. 4 : « Être âgée d'au moins dix-huit ans » ; « nationalité française ou résider de façon stable et régulière en France » ; « affection grave et incurable, quelle qu'en soit la cause, qui engage le pronostic vital, en phase avancée, caractérisée par l'entrée dans un processus irréversible (…) ou en phase terminale » ; souffrance « soit réfractaire aux traitements, soit insupportable selon la personne lorsque celle-ci a choisi de ne pas recevoir ou d'arrêter de recevoir un traitement. Une souffrance psychologique seule ne peut en aucun cas permettre de bénéficier de l'aide à mourir » ; « apte à manifester sa volonté de façon libre et éclairée ». Art. 6 : « délai de quinze jours », « délai de réflexion d'au moins deux jours ». Art. 14 : le professionnel qui refuse « doit, sans délai, informer de son refus ». Art. 17 : pas de dépassement d'honoraires.",
+    "date_publication": "2026-07-15"
+  },
+  {
+    "id": "fdv_cc",
+    "organisme": "Conseil constitutionnel",
+    "titre": "Décision n° 2026-910 DC du 14 août 2026, loi relative au droit à l'aide à mourir",
+    "url": "https://www.conseil-constitutionnel.fr/decision/2026/2026910DC.htm",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "« Sous les réserves énoncées ci-dessous, sont conformes à la Constitution ». § 26 : « Il n'appartient pas au Conseil constitutionnel (…) de substituer son appréciation à celle du législateur ». § 32 : phase avancée, « différentes situations dans lesquelles ne peut être établi le moment précis auquel interviendra le décès ». § 38 : « l'aide à mourir n'est accessible qu'aux personnes aptes à manifester leur volonté de façon libre et éclairée » (directives anticipées non prises en compte). § 39 : le médecin doit informer sur les soins palliatifs et « s'assurer qu'elle puisse y avoir accès, si elle le souhaite ». § 121 : observations du protecteur légal prises en compte. § 166 : les pharmaciens « ne sauraient être tenus de participer ». § 188 : un établissement privé peut refuser si la procédure est « manifestement contraire » à ses missions ou à son projet et si « d'autres établissements sont en mesure de répondre aux besoins locaux ». § 286-290 : frais pris en charge par l'assurance maladie.",
+    "date_publication": "2026-08-14"
+  },
+  {
+    "id": "fdv_fhf",
+    "organisme": "Fédération hospitalière de France",
+    "titre": "Loi n° 2026-794 du 18 août 2026 relative au droit à l'aide à mourir : note",
+    "url": "https://www.fhf.fr/sites/default/files/2026-08/Loi%20du%2018%20aout%202026%20relative%20au%20droit%20%C3%A0%20l%27aide%20%C3%A0%20mourir%20-%20Note%20FHF.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "declaration",
+    "note": "« publiée au journal officiel du 19 août 2026 ». Deuxième médecin « spécialiste de la pathologie », « qui n'intervient pas dans le traitement » ; auxiliaire médical ou aide-soignant. « dans un délai de quinze jours ». Pressions : signalement « sans délai » au procureur. Art. 15 : contrôle « a posteriori » par une commission. Art. 18 : « l'assurance en cas de décès couvre le décès résultant de la mise en œuvre de l'aide à mourir ». « ne sera applicable dans les faits qu'après publication des textes réglementaires d'application »."
+  },
+  {
+    "id": "fdv_scrutin",
+    "organisme": "Assemblée nationale",
+    "titre": "Scrutin public n° 8280 sur l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive)",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/8280",
+    "date_consultation": "2026-12-26",
+    "type": "vote_parlementaire",
+    "note": "15 juillet 2026 : 561 votants, 532 suffrages exprimés, pour 291, contre 241, abstention 29. « L'Assemblée nationale a adopté ».",
+    "date_publication": "2026-07-15"
+  },
+  {
+    "id": "fdv_senat_dossier",
+    "organisme": "Sénat",
+    "titre": "Dossier législatif : proposition de loi relative au droit à l'aide à mourir",
+    "url": "https://www.senat.fr/dossier-legislatif/ppl24-661.html",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "« rejeté par le Sénat le 28 janvier 2026 » ; « rejeté par le Sénat le 12 mai 2026 » ; « rejeté par l'adoption d'une question préalable le 7 juillet 2026 » ; lecture définitive à l'Assemblée ; « Conseil constitutionnel 14 août 2026 » ; « Loi - Promulgation 18 août 2026 »."
+  },
+  {
+    "id": "fdv_senat_essentiel",
+    "organisme": "Sénat, commission des affaires sociales",
+    "titre": "L'essentiel sur la proposition de loi droit à l'aide à mourir, deuxième lecture",
+    "url": "https://www.senat.fr/lessentiel/ppl24-661.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "29 avril 2026. Sédation : « pronostic vital est engagé à court terme lorsque le décès est attendu sous quelques heures ou quelques jours ». Élargissements : « aux mineurs (en 2014 en Belgique, aux moins de 12 ans en 2023 aux Pays-Bas) ». Canada : la Cour supérieure du Québec a jugé en 2019 le critère de « mort naturelle raisonnablement prévisible » discriminatoire. Oregon : « seules les personnes dont l'espérance de vie n'excède pas six mois ». Version de la commission : « Seules les personnes dont le pronostic vital est engagé à court terme ». La commission est défavorable au texte de l'Assemblée.",
+    "date_publication": "2026-04-29"
+  },
+  {
+    "id": "fdv_qdm",
+    "organisme": "Le Quotidien du médecin",
+    "titre": "Aide à mourir : une entrée en vigueur confirmée pour janvier 2027",
+    "url": "https://www.lequotidiendumedecin.fr/sante-societe/aide-mourir-stephanie-rist-confirme-une-entree-en-vigueur-en-janvier-2027",
+    "date_consultation": "2026-12-26",
+    "type": "presse",
+    "note": "Ministère de la Santé, 3 novembre 2026 : « Ils sortiront en janvier, avec une application de la loi en janvier 2027, comme prévu ».",
+    "date_publication": "2026-11-03"
+  },
+  {
+    "id": "fdv_cnspfv_aam",
+    "organisme": "Centre national des soins palliatifs et de la fin de vie",
+    "titre": "Le droit à l'aide à mourir",
+    "url": "https://www.parlons-fin-de-vie.fr/je-minteresse-a-la-fin-de-vie/le-droit-a-laide-a-mourir/",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "« La loi du 18 août 2026 ne contient ni les termes de suicide assisté ni celui d'euthanasie. » Suicide assisté : « l'acte est pratiqué par la personne elle-même ». Euthanasie : substance « administrée à la personne qui le demande par un tiers ». Rappel « de la possibilité de renoncer à tout moment ». Le médecin décide « d'accepter » ou « de refuser »."
+  },
+  {
+    "id": "fdv_cnspfv_sedation",
+    "organisme": "Centre national des soins palliatifs et de la fin de vie",
+    "titre": "La sédation profonde et continue jusqu'au décès",
+    "url": "https://www.parlons-fin-de-vie.fr/je-minteresse-a-la-fin-de-vie/la-sedation-profonde-et-continue-jusquau-deces/",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "« un soin qui consiste à endormir profondément une personne atteinte d'une maladie grave et incurable lorsque sa souffrance ne peut plus être soulagée » ; « ce droit a été reconnu par la loi (…) du 2 février 2016 » ; « son décès est attendu à court terme » ; possible à domicile et en Ehpad."
+  },
+  {
+    "id": "fdv_cnspfv_refus",
+    "organisme": "Centre national des soins palliatifs et de la fin de vie",
+    "titre": "Refus de traitement et d'acte médical",
+    "url": "https://www.parlons-fin-de-vie.fr/je-minteresse-a-la-fin-de-vie/refus-de-traitement-ou-dacte-medical/",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "« Tous les traitements ou actes médicaux proposés au patient peuvent être refusés ». Le médecin informe des conséquences et doit assurer la qualité de la fin de vie « en proposant notamment des soins palliatifs »."
+  },
+  {
+    "id": "fdv_atlas",
+    "organisme": "Centre national des soins palliatifs et de la fin de vie",
+    "titre": "Atlas 2026 des soins palliatifs et de la fin de vie en France",
+    "url": "https://www.parlons-fin-de-vie.fr/wp-content/uploads/2026/06/atlas-2026-bat.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "statistique_officielle",
+    "note": "P. 12-13 : frise des lois (9 juin 1999, 22 avril 2005, 2 février 2016, 26 mai 2026). P. 33 : 48 % en 2017, calcul qui ne compte que l'hôpital ; « Ces estimations majorent néanmoins les besoins ». P. 44 : « 8 666 lits hospitaliers en soins palliatifs. Un quart d'entre eux sont dans des USP » ; « Mayotte est le seul département qui ne dispose pas de lits de soins palliatifs, mais une équipe mobile existe ». P. 45, lits d'USP : 1 412 (2013), 1 552 (2015), 1 765 (2017), 1 880 (2019), 1 980 (2021), 1 960 (2023). P. 46 : la plupart des départements sans USP ont plus de lits identifiés que la moyenne. P. 61 : « 30 % des séjours en USP se concluent par un retour à domicile » (50 564 séjours en 2024).",
+    "date_publication": "2026-07-28"
+  },
+  {
+    "id": "fdv_sfap_enquete",
+    "organisme": "Société française d'accompagnement et de soins palliatifs (SFAP)",
+    "titre": "2ème enquête annuelle sur l'offre de soins palliatifs",
+    "url": "https://www.sfap.org/app/uploads/2026/12/sfap-enquete-v12.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "Novembre 2026, calculs sur l'enquête officielle SAE de la DREES. « Le nombre de départements sans USP est passé de 22 à 17 dans les déclarations des établissements, et à 18 selon l'Atlas 2026, qui tient compte de la fermeture d'une unité en Vendée » (p. 4). Lits d'USP : 1 960 en 2023, 2 147 en 2025. « Aucune des six mesures réglementaires attendues de la loi du 26 mai 2026 n'est publiée à ce jour » ; « des unités créées qui n'ouvrent pas, des lits fermés (…) toujours faute de médecins » (p. 1). La SFAP est une société savante qui défend les soins palliatifs."
+  },
+  {
+    "id": "fdv_ccomptes",
+    "organisme": "Cour des comptes",
+    "titre": "Les soins palliatifs, une offre de soins à renforcer",
+    "url": "https://www.ccomptes.fr/sites/default/files/2023-10/20230705-soins-palliatifs.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "P. 8 : « Les besoins estimés de soins palliatifs ne seraient couverts qu'à hauteur de 50 % de leur estimation maximale ». P. 24 : « 22 départements n'en disposent pas (dont 3 départements et régions d'outre-mer) » (données 2021). P. 7 : « La dépense publique de soins palliatifs est de 1,453 milliard d'euros en 2021 ».",
+    "date_publication": "2023-07-05"
+  },
+  {
+    "id": "fdv_loi_palliatifs",
+    "organisme": "Journal officiel",
+    "titre": "Loi n° 2026-404 du 26 mai 2026 visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs",
+    "url": "https://www.sfap.org/app/uploads/2026/07/Loi-Soins-palliatifs_n-2026_404_26052026.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "Mesures nouvelles : 194 M€ en 2026, 192 M€ en 2027, 222 M€ en 2034 ; « Ces crédits peuvent être réévalués ». Créations d'unités « notamment dans les départements qui n'en sont pas dotés », objectif de deux unités au moins par région avant le 31 décembre 2030. Création des « maisons d'accompagnement et de soins palliatifs ». Copie du Journal officiel du 27 mai 2026.",
+    "date_publication": "2026-05-27"
+  },
+  {
+    "id": "fdv_sp",
+    "organisme": "Service-Public",
+    "titre": "Accompagnement et soins palliatifs",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F39676",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "« Centre national des soins palliatifs et de la fin de vie. Par mail contact@spfv.fr. Par téléphone 01 53 72 33 04 ». Formulaire « pour demander à être rappelé (…) du lundi au vendredi »."
+  },
+  {
+    "id": "fdv_sp_loi",
+    "organisme": "Service-Public",
+    "titre": "Loi sur les soins palliatifs : quelles évolutions pour les malades et leurs proches ?",
+    "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18930",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "« Les soins palliatifs s'adressent à toute personne, quel que soit son âge, atteinte d'une maladie grave » ; ils « sont délivrés de façon précoce, active et continue tout au long du parcours » ; soutien des proches « notamment après le décès » ; annuaire géolocalisé des structures.",
+    "date_publication": "2026-05-29"
+  },
+  {
+    "id": "fdv_3114",
+    "organisme": "3114, numéro national de prévention du suicide",
+    "titre": "Le 3114",
+    "url": "https://3114.fr/",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "« Le 3114 est accessible 24h/24 et 7j/7, gratuitement, en France entière. Un professionnel du soin, spécifiquement formé à la prévention du suicide, sera à votre écoute. » Pour soi ou « si vous voulez aider une personne en souffrance ». Piloté par le ministère chargé de la santé."
+  },
+  {
+    "id": "fdv_monde",
+    "organisme": "Centre national des soins palliatifs et de la fin de vie",
+    "titre": "Euthanasie, suicide assisté : données sur les différentes formes d'assistance à mourir dans le monde",
+    "url": "https://www.parlons-fin-de-vie.fr/wp-content/uploads/2026/07/Chiffres-aide-a-mourir-dans-le-monde-20072026.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "statistique_officielle",
+    "note": "20 juillet 2026. Il reprend les rapports des commissions de contrôle. Totaux : Canada 16 499 (2024), Pays-Bas 10 341 (2025), Belgique 4 486 (2025), Espagne 426 (2024). Belgique : « 4 % des décès en Belgique (3,6 % en 2024) » ; « 110 patients français » en 2025 (106 en 2024) ; loi étendue aux mineurs en 2014. Espagne 2024 : « 929 demandes d'aide à mourir ont été déposées dont 426 ont abouti » ; 0,1 % des décès. Canada 2024 : 5,1 % des décès. Pays-Bas 2025 : 5,97 %. Refus : Slovénie (référendum, novembre 2025), Écosse (mars 2026), Chambre des Lords (avril 2026). Europe : sept États ont une loi, celle du Portugal n'est pas encore appliquée.",
+    "date_publication": "2026-07-20"
+  },
+  {
+    "id": "fdv_nl_lettre",
+    "organisme": "Gouvernement des Pays-Bas",
+    "titre": "Lettre au Parlement accompagnant le rapport annuel 2025 des commissions de contrôle de l'euthanasie",
+    "url": "https://zoek.officielebekendmakingen.nl/dossier/kst-32647-112.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "26 mars 2026 : « 5,97% van het totaal aantal mensen dat in Nederland in 2025 is overleden (…) 2024 (5,79%) ». Sept déclarations jugées non conformes (« onzorgvuldig »).",
+    "date_publication": "2026-03-26"
+  },
+  {
+    "id": "fdv_knmg",
+    "organisme": "KNMG (fédération des médecins néerlandais)",
+    "titre": "Euthanasie in cijfers 2025",
+    "url": "https://knmg.nl/download/knmg-infographic-euthanasie-in-cijfers",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "P. 3, part de tous les décès : 4,5 % (2021), 5,1 % (2022), 5,4 % (2023), 5,8 % (2024), 6,0 % (2025). Sources : rapports annuels des commissions de contrôle et CBS."
+  },
+  {
+    "id": "fdv_cbs",
+    "organisme": "CBS (statistique publique des Pays-Bas)",
+    "titre": "Décès selon la décision médicale en fin de vie, table 71438NED",
+    "url": "https://opendata.cbs.nl/ODataApi/odata/71438NED/TypedDataSet",
+    "date_consultation": "2026-12-26",
+    "type": "statistique_officielle",
+    "note": "Enquête auprès des médecins. Euthanasie + aide au suicide / total des décès : 2001 : 3 444 + 283 / 140 377 = 2,7 % ; 2005 : 2 297 + 113 / 136 402 = 1,8 % ; 2010 : 3,0 % ; 2015 : 4,6 % ; 2021 : 9 038 + 245 / 170 972 = 5,4 %. Pourcentages calculés par nous."
+  },
+  {
+    "id": "fdv_canada",
+    "organisme": "Santé Canada",
+    "titre": "Septième rapport annuel sur l'aide médicale à mourir au Canada (2025)",
+    "url": "https://www.canada.ca/en/health-canada/services/publications/health-system-services/seventh-annual-report-medical-assistance-dying.html",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "« In 2025, an estimated 5.5% of people in Canada who died received MAID » ; 17 953 personnes ; 1 137 demandes jugées inadmissibles, 746 retirées ; soins palliatifs reçus par 74,5 % (26,8 % quand la mort n'était pas raisonnablement prévisible) ; 1,6 % en avaient besoin sans en recevoir."
+  },
+  {
+    "id": "fdv_canada_loi",
+    "organisme": "Ministère de la Justice du Canada",
+    "titre": "History of MAID in Canada",
+    "url": "https://justice.gc.ca/eng/cj-jp/ad-am/history-historique.html",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "« On March 17, 2021, Parliament passed former Bill C-7 to revise eligibility criteria ». Maladie mentale comme seule affection : exclue « until March 17, 2027 ». « On October 27, 2026, the Government of Canada introduced a bill to not move ahead » avec cet élargissement. Projet de loi d'octobre 2026 : « allow advance requests and not move ahead with the scheduled expansion »."
+  },
+  {
+    "id": "fdv_oregon",
+    "organisme": "Oregon Health Authority",
+    "titre": "Oregon Death with Dignity Act, 2025 Data Summary",
+    "url": "https://www.oregon.gov/oha/ph/providerpartnerresources/evaluationresearch/deathwithdignityact/Documents/year28.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "P. 5 : « terminal illness that will lead to death within six months ». P. 7 : « an estimated 1.0% of total deaths in Oregon » en 2025 ; loi votée en 1997 ; condition de résidence supprimée en 2023. P. 9 : « most were enrolled in hospice care (92%) ». P. 10 : depuis 2020, dispense de délai pour les personnes à qui il reste moins de 15 jours à vivre.",
+    "date_publication": "2026-06-17"
+  },
+  {
+    "id": "fdv_ccne",
+    "organisme": "Comité consultatif national d'éthique (CCNE)",
+    "titre": "Avis n° 139 : questions éthiques relatives aux situations de fin de vie",
+    "url": "https://www.ccne-ethique.fr/sites/default/files/2022-09/Avis%20139%20Enjeux%20%C3%A9thiques%20relatifs%20aux%20situations%20de%20fin%20de%20vie%20-%20autonomie%20et%20solidarit%C3%A9.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "« il existe une voie pour une application éthique d'une aide active à mourir, à certaines conditions strictes » ; « il ne serait pas éthique d'envisager une évolution de la législation si les mesures de santé publique recommandées dans le domaine des soins palliatifs ne sont pas prises en compte ». Réserve de certains membres : crainte d'un « recours à cette aide par défaut d'un accompagnement adapté » (p. 37-38).",
+    "date_publication": "2022-09-13"
+  },
+  {
+    "id": "fdv_academie",
+    "organisme": "Académie nationale de médecine",
+    "titre": "La proposition de loi relative à l'aide à mourir (communiqué)",
+    "url": "https://www.academie-medecine.fr/la-proposition-de-loi-relative-a-laide-a-mourir/",
+    "date_consultation": "2026-12-26",
+    "type": "declaration",
+    "note": "18 février 2026. Avis de 2023 : aider à mourir « le moins mal possible » les personnes dont le pronostic vital est engagé « à moyen terme, est une tâche difficile mais raisonnable » ; distingue assistance au suicide et euthanasie ; demande « strictes garanties ».",
+    "date_publication": "2026-02-18"
+  },
+  {
+    "id": "fdv_academie_2025",
+    "organisme": "Académie nationale de médecine",
+    "titre": "Communiqué sur la proposition de loi relative à la fin de vie",
+    "url": "https://www.academie-medecine.fr/communique-sur-la-proposition-de-loi-n-1100-relative-a-la-fin-de-vie-examinee-par-lassemblee-nationale/",
+    "date_consultation": "2026-12-26",
+    "type": "declaration",
+    "note": "6 mai 2025, rappel de l'avis de juin 2023 : l'Académie recommandait « d'écarter l'euthanasie au regard de sa forte portée morale et symbolique » ; elle demande d'encadrer l'assistance au suicide par une évaluation « rigoureuse, collégiale ».",
+    "date_publication": "2025-05-06"
+  },
+  {
+    "id": "fdv_ordre",
+    "organisme": "Conseil national de l'Ordre des médecins",
+    "titre": "Lettre d'information de juin 2026",
+    "url": "https://www.conseil-national.medecin.fr/publications/newsletter/newsletter-juin-2026",
+    "date_consultation": "2026-12-26",
+    "type": "declaration",
+    "note": "Ordres des médecins et des infirmiers : « le médecin comme l'infirmier ne peuvent « provoquer délibérément la mort », principe fondamental de la déontologie de ces deux professions ». Ils demandent « une clause de conscience explicite et spécifique »."
+  },
+  {
+    "id": "fdv_sfap_consult",
+    "organisme": "SFAP",
+    "titre": "Consultation nationale 2026",
+    "url": "https://www.sfap.org/app/uploads/2026/06/20260422-Consultation-SFAP-2026-VF.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "4 373 personnes ont ouvert le questionnaire, 3 415 y ont répondu en entier. P. 11 : 57,9 % choisissent le scénario « préférence pour les soins palliatifs », qui juge l'aide à mourir « en contradiction avec les valeurs du soin » ; 17,5 % l'intégration ; 17,4 % le « combat ». Répondants volontaires, pas un échantillon représentatif.",
+    "date_publication": "2026-06-10"
+  },
+  {
+    "id": "fdv_convention",
+    "organisme": "Conseil économique, social et environnemental",
+    "titre": "Synthèse de la Convention citoyenne sur la fin de vie",
+    "url": "https://www.lecese.fr/sites/default/files/documents/CCFV/Conventioncitoyenne_findevie_Synth%C3%A8se.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "184 citoyens tirés au sort. « 75,6% des votants » en faveur ; « Environ un quart des citoyens (23,2 %) s'est prononcé contre ».",
+    "date_publication": "2023-04-02"
+  },
+  {
+    "id": "fdv_admd",
+    "organisme": "Association pour le droit de mourir dans la dignité (ADMD)",
+    "titre": "Communiqué du 25 février 2026",
+    "url": "https://www.admd.org/sites/default/files/2026-02/CP%20-%20Vote%202nd%20Lecture%20-%2025%2003%2026.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "declaration",
+    "note": "L'ADMD « déplore l'absence du libre choix entre l'auto-administration (suicide assisté) et l'administration par un tiers-soignant (euthanasie) ».",
+    "date_publication": "2026-02-25"
+  },
+  {
+    "id": "fdv_assos_sante",
+    "organisme": "France Assos Santé",
+    "titre": "L'ouverture d'un droit à l'aide à mourir relève-t-elle d'une démarche validiste ?",
+    "url": "https://france-assos-sante.org/wp-content/uploads/2026/04/Fiche-debunkage-1.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "declaration",
+    "note": "Fédération d'associations de patients. Exclure les personnes handicapées « au titre d'une supposée vulnérabilité (…) serait discriminatoire »."
+  },
+  {
+    "id": "fdv_handicap",
+    "organisme": "Handicap.fr / AFP",
+    "titre": "« Aide à mourir » : des personnes handicapées alertent",
+    "url": "https://informations.handicap.fr/a-aide-a-mourir-des-personnes-handicapees-alertent-38083.php",
+    "date_consultation": "2026-12-26",
+    "type": "presse",
+    "note": "Lettre ouverte et rassemblement de collectifs : l'aide à mourir « pourrait devenir une issue par défaut plutôt qu'un libre choix de mourir, faute de pouvoir vivre dignement »."
+  },
+  {
+    "id": "fdv_communes",
+    "organisme": "Parlement britannique",
+    "titre": "Vote n° 75 du 11 septembre 2026, Terminally Ill Adults (End of Life) Bill, deuxième lecture",
+    "url": "https://votes.parliament.uk/votes/commons/division/2428",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "Chambre des communes : 270 voix pour, 286 contre. Le texte précédent n'avait pas abouti avant la fin de la session.",
+    "date_publication": "2026-09-11"
+  },
+  {
+    "id": "fdv_espagne",
+    "organisme": "Ministère espagnol de la Santé",
+    "titre": "Rapport annuel 2025 sur l'aide à mourir (communiqué)",
+    "url": "https://www.sanidad.gob.es/en/gabinete/notasPrensa.do?id=7006",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "574 personnes en 2025, contre 423 en 2024 ; 1 284 nouvelles demandes. 1 219 procédures terminées dans l'année, dont 47,1 % par une aide à mourir et 165 par un refus.",
+    "date_publication": "2026-11-18"
+  },
+  {
+    "id": "fdv_rappel",
+    "organisme": "Centre national des soins palliatifs et de la fin de vie",
+    "titre": "Contacter le Centre",
+    "url": "https://www.parlons-fin-de-vie.fr/je-minteresse-a-la-fin-de-vie/formulaire-de-rappel/",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "« du lundi au vendredi de 9h00 à 12h00 au 01 53 72 33 04 »."
+  },
+  {
+    "id": "fdv_nl_enfants",
+    "organisme": "Gouvernement néerlandais",
+    "titre": "Règlement sur la fin de vie d'enfants de 1 à 12 ans, Staatscourant 2024 n° 99",
+    "url": "https://zoek.officielebekendmakingen.nl/stcrt-2024-99.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "Règlement distinct de la loi sur l'euthanasie, enfants de 1 à 12 ans, « treedt in werking met ingang van 1 februari 2024 »."
+  },
+  {
+    "id": "fdv_be_loi",
+    "organisme": "Service public fédéral Justice (Belgique)",
+    "titre": "Loi du 28 mai 2002 relative à l'euthanasie",
+    "url": "https://www.ejustice.just.fgov.be/eli/loi/2002/05/28/2002009590/justel",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "Article 4 : la déclaration anticipée vaut si le médecin constate que le patient « est inconscient » et que « cette situation est irréversible selon l'état actuel de la science »."
+  }
+]

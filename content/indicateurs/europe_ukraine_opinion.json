@@ -1,0 +1,45 @@
+{
+  "id": "europe_ukraine_opinion",
+  "titre": "Français qui approuvent la fourniture d’armes à l’Ukraine par les pays européens",
+  "unite": "% des personnes interrogées",
+  "serie": [
+    {
+      "periode": "2022-03",
+      "valeur": 65
+    },
+    {
+      "periode": "2022-05",
+      "valeur": 63
+    },
+    {
+      "periode": "2022-10",
+      "valeur": 60
+    },
+    {
+      "periode": "2023-02",
+      "valeur": 54
+    },
+    {
+      "periode": "2023-06",
+      "valeur": 58
+    },
+    {
+      "periode": "2024-02",
+      "valeur": 50
+    },
+    {
+      "periode": "2026-02",
+      "valeur": 47
+    },
+    {
+      "periode": "2026-11",
+      "valeur": 53
+    }
+  ],
+  "source_ids": [
+    "ukr_ifop",
+    "ukr_ifop_fev"
+  ],
+  "nature": "fait",
+  "note_methodo": "Sondages Ifop, même question à chaque fois, personnes choisies par quotas. La question porte sur les armes fournies par les pays européens, pas sur le niveau de l’aide française. Aucune mesure entre février 2024 et février 2026. Un écart de deux ou trois points peut venir du hasard."
+}

@@ -1,0 +1,484 @@
+{
+  "id": "agriculture_pesticides",
+  "theme_id": "agriculture",
+  "intitule": "Faut-il permettre des exceptions à l'interdiction de certains insecticides, comme les néonicotinoïdes ?",
+  "contexte": "Depuis 2018, la France interdit une famille d'insecticides, les néonicotinoïdes, et les substances qui agissent de la même façon. Deux d'entre elles, encore approuvées dans l'Union européenne, sont au centre du débat : l'acétamipride et la flupyradifurone. Une loi d'août 2026 garde l'interdiction, mais permet jusqu'en août 2029 des exceptions d'un an, renouvelables deux fois, pour la betterave à sucre, la pomme, la cerise et la noisette. Au 26 décembre 2026, aucune n'était encore accordée : un projet pour la betterave est soumis à l'avis du public.",
+  "indicateurs": [
+    "agriculture_jaunisse_annees",
+    "agriculture_betterave_rendement",
+    "agriculture_risque_pesticides",
+    "agriculture_noisette_defauts",
+    "agriculture_noisette_production"
+  ],
+  "question_estimation": {
+    "indicateur_id": "agriculture_jaunisse_annees",
+    "enonce": "De 2018 à 2026, combien de saisons sur neuf ont été à faible risque de jaunisse pour la betterave ?",
+    "periode": "Risque faible"
+  },
+  "arguments_pour": [
+    {
+      "texte": "L'acétamipride est approuvé dans l'Union européenne jusqu'en 2033, et la flupyradifurone jusqu'en 2029. Selon le Conseil d'État, la plupart des pays membres les permettent pour certaines cultures. Et des noisettes traitées à l'acétamipride à l'étranger peuvent être vendues en France, si les traces restent sous la limite européenne.",
+      "conclusion": "Interdire ici ce qui est permis chez nos voisins pénalise nos agriculteurs, sans retirer ces produits de nos assiettes.",
+      "nature": "fait",
+      "source_ids": [
+        "pes_ce_avis_2026",
+        "pes_lmr_2025"
+      ]
+    },
+    {
+      "texte": "Des moyens de remplacement validés manquent. Pour la betterave, la jaunisse, peut-être aggravée par la sécheresse, a coûté 30 % de la récolte en 2020. Et il faut choisir les semences avant de savoir si l'année sera mauvaise. Pour la noisette, INRAE écrit que la chimie reste « pour le moment » le seul moyen réellement efficace. Mais elle repose sur un usage « déraisonnable » d'autres insecticides.",
+      "conclusion": "Il faut une solution de transition, le temps que la recherche aboutisse.",
+      "nature": "fait",
+      "source_ids": [
+        "pes_inrae_2025",
+        "pes_inrae_2026",
+        "pes_conseil_surveillance"
+      ]
+    },
+    {
+      "texte": "La loi de 2026 limite les exceptions à quatre cultures et à un an, renouvelable deux fois, et s'éteint en août 2029. L'Anses peut refuser. Pour la betterave, elle a calculé que l'exposition des consommateurs à la flupyradifurone ne dépasse pas 71 % de la dose jugée acceptable chaque jour.",
+      "conclusion": "On peut encadrer ces produits au cas par cas, plutôt que de tout interdire d'avance.",
+      "nature": "fait",
+      "source_ids": [
+        "pes_loi_2026",
+        "pes_anses_avis_2026",
+        "pes_cc_2026"
+      ]
+    }
+  ],
+  "arguments_contre": [
+    {
+      "texte": "En 2024, l'agence européenne EFSA a divisé par cinq la dose d'acétamipride jugée acceptable, à cause d'« incertitudes majeures » sur le cerveau en développement. En 2025, elle a écrit qu'on ne pouvait pas pleinement établir que la substance remplit encore les critères d'approbation.",
+      "conclusion": "Tant que le doute n'est pas levé, la prudence commande de ne pas rouvrir la porte à ce produit.",
+      "nature": "fait",
+      "source_ids": [
+        "pes_efsa_2024",
+        "pes_efsa_2025"
+      ]
+    },
+    {
+      "texte": "Pour la flupyradifurone sur la betterave, l'Anses n'a pas pu chiffrer le risque pour les bourdons, faute de données fiables, dans les cultures semées ensuite. Au champ, il a fallu jusqu'à 462 jours pour que sa quantité dans le sol baisse de moitié. Elle se dégrade en un composé de la famille des PFAS, très lent à disparaître. Le Conseil d'État y voit un risque pour les eaux souterraines ; l'Anses le juge acceptable pour la betterave.",
+      "conclusion": "Une exception d'un an peut laisser des traces bien plus longues : mieux vaut ne pas prendre ce risque.",
+      "nature": "fait",
+      "source_ids": [
+        "pes_anses_avis_2026",
+        "pes_cc_2026",
+        "pes_ce_avis_2026"
+      ]
+    },
+    {
+      "texte": "Pour la betterave, INRAE classe cinq saisons sur neuf à faible risque de jaunisse, de 2018 à 2026, même si 2020 a été très dure. Des moyens d'agir existent, sans former encore un ensemble validé. INRAE juge une exception possible sous conditions, mais avertit que le produit pourrait freiner l'adoption des autres moyens.",
+      "conclusion": "L'effort doit aller aux autres solutions et à l'aide aux agriculteurs touchés, pas au retour de ces produits.",
+      "nature": "fait",
+      "source_ids": [
+        "pes_inrae_2026"
+      ]
+    }
+  ],
+  "consensus_experts": "partiel",
+  "consensus_note": "Les effets de ces insecticides sur des pollinisateurs sont largement reconnus. En revanche, l'effet de l'acétamipride sur le cerveau en développement reste incertain, selon l'EFSA. Et le besoin d'une exception dépend de la culture : pour INRAE, la noisette manque de solution efficace prête ; pour la betterave, le risque est fort certaines années seulement, mais les autres moyens ne forment pas encore un ensemble validé.",
+  "consensus_source_ids": [
+    "pes_ce_avis_2026",
+    "pes_efsa_2024",
+    "pes_efsa_2025",
+    "pes_inrae_2025",
+    "pes_inrae_2026"
+  ],
+  "cout_estime": null,
+  "arbitrage_avec": [],
+  "date_maj": "2026-12-26",
+  "parcours": {
+    "enjeu": "Des insectes abîment certaines récoltes, et des insecticides efficaces sont interdits en France alors que des pays voisins les utilisent. Les permettre pourrait aider des agriculteurs, mais aussi toucher les abeilles, l'eau ou ta santé. Que faire quand les deux risques existent ?",
+    "paris": [
+      {
+        "type": "curseur",
+        "id": "jaunisse",
+        "indicateur_id": "agriculture_jaunisse_annees",
+        "periode": "Risque faible",
+        "enonce": "La jaunisse est une maladie de la betterave, transmise par des pucerons. De 2018 à 2026, combien de saisons sur neuf ont été à faible risque, selon INRAE ?",
+        "min": 0,
+        "max": 9,
+        "pas": 1,
+        "lecon": "Cinq saisons sur neuf, dont deux avec des semences traitées. 2020 a été très dure, et trois autres avaient un risque possible ou élevé par endroits. La difficulté : on choisit les semences avant de savoir si l'année sera mauvaise.",
+        "cartes": [
+          "pes_betterave",
+          "pes_alternatives"
+        ]
+      },
+      {
+        "type": "curseur",
+        "id": "noisette",
+        "indicateur_id": "agriculture_noisette_defauts",
+        "periode": "2024",
+        "enonce": "Pour la noisette, l'acétamipride a servi jusqu'en 2020. En 2016-2020, environ 4 noisettes françaises sur 100 avaient un défaut interne. Combien en 2024, la pire année ?",
+        "min": 0,
+        "max": 50,
+        "pas": 1,
+        "lecon": "Près de 17 sur 100, et 9 en moyenne depuis 2021. Mais une punaise venue d'ailleurs est arrivée au même moment : l'interdiction n'est pas la seule cause. Ces chiffres viennent de la coopérative qui demande l'exception.",
+        "cartes": [
+          "pes_noisette",
+          "pes_alternatives"
+        ]
+      },
+      {
+        "type": "courbe",
+        "id": "rendement",
+        "indicateur_id": "agriculture_betterave_rendement",
+        "enonce": "Jusqu'en 2018, les semences de betterave étaient traitées aux néonicotinoïdes. À ton avis, qu'est devenu le rendement ensuite ?",
+        "lecon": "Il chute en 2020, année de forte jaunisse, puis remonte. Mais INRAE calcule que, hors 2020 et avant la récolte 2026, il est resté en moyenne environ 5 tonnes sous son niveau d'avant 2018. Il y voit plusieurs causes, pas seulement la jaunisse. La chute de 2026 suit une sécheresse exceptionnelle.",
+        "cartes": [
+          "pes_betterave",
+          "pes_angleterre"
+        ],
+        "cache_apres": "2018",
+        "min": 40,
+        "max": 110,
+        "libelle": "Rendement de la betterave à sucre"
+      }
+    ],
+    "reperes": [
+      {
+        "texte": "Depuis août 2026, la loi permet des exceptions d'un an, renouvelables deux fois, pour quatre cultures et deux substances. Ce régime disparaît en août 2029.",
+        "source_ids": [
+          "pes_loi_2026",
+          "pes_cc_2026"
+        ],
+        "cartes": [
+          "pes_decision"
+        ]
+      },
+      {
+        "texte": "L'acétamipride est approuvé dans l'Union européenne jusqu'en 2033. La flupyradifurone l'est jusqu'en 2029.",
+        "source_ids": [
+          "pes_ce_avis_2026"
+        ],
+        "cartes": [
+          "pes_qui_autorise",
+          "pes_ailleurs"
+        ]
+      },
+      {
+        "texte": "En 2024, l'agence européenne EFSA a divisé par cinq la dose d'acétamipride jugée acceptable.",
+        "source_ids": [
+          "pes_efsa_2024"
+        ],
+        "cartes": [
+          "pes_sante"
+        ]
+      },
+      {
+        "texte": "En 2020, sans semences traitées, les pertes de betteraves dues à la jaunisse ont atteint 30 % en moyenne. La sécheresse a pu les aggraver.",
+        "source_ids": [
+          "pes_inrae_2026"
+        ],
+        "cartes": [
+          "pes_betterave"
+        ]
+      }
+    ],
+    "debat": [
+      {
+        "sujet": "La règle commune et le doute",
+        "pour": 0,
+        "accroche_pour": "Nos voisins utilisent ces produits, et leurs récoltes arrivent chez nous.",
+        "contre": 0,
+        "accroche_contre": "L'agence européenne elle-même doute de l'un de ces produits.",
+        "cartes": [
+          "pes_ailleurs",
+          "pes_importations",
+          "pes_sante"
+        ]
+      },
+      {
+        "sujet": "Les récoltes et les autres solutions",
+        "pour": 1,
+        "accroche_pour": "Ni la noisette ni la betterave n'ont encore de remplaçant validé.",
+        "contre": 2,
+        "accroche_contre": "Pour la betterave, le risque ne frappe pas chaque année, et d'autres moyens progressent.",
+        "cartes": [
+          "pes_noisette",
+          "pes_betterave",
+          "pes_alternatives"
+        ]
+      },
+      {
+        "sujet": "Encadrer ou interdire",
+        "pour": 2,
+        "accroche_pour": "Quatre cultures, un an renouvelable deux fois, et une agence qui peut dire non.",
+        "contre": 1,
+        "accroche_contre": "Le produit peut rester dans le sol plus longtemps que l'exception.",
+        "cartes": [
+          "pes_constitution",
+          "pes_abeilles"
+        ]
+      }
+    ],
+    "cartes": [
+      "pes_qui_autorise",
+      "pes_danger_risque",
+      "pes_histoire",
+      "pes_decision",
+      "pes_constitution",
+      "pes_sante",
+      "pes_abeilles",
+      "pes_betterave",
+      "pes_noisette",
+      "pes_pomme_cerise",
+      "pes_alternatives",
+      "pes_mesurer",
+      "pes_importations",
+      "pes_ailleurs",
+      "pes_angleterre",
+      "pes_idee_seule",
+      "pes_idee_cancer",
+      "pes_desaccord"
+    ]
+  },
+  "positions": [
+    {
+      "candidat_id": "parti_rn",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_renaissance",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lfi",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_ps",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lr",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_ecologistes",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_modem",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_horizons",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_pcf",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_udr",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_place_publique",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_generation_ecologie",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lutte_ouvriere",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_equinoxe",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_nouvelle_energie",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_reconquete",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_marine_le_pen",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_jean_luc_melenchon",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_raphael_glucksmann",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_gabriel_attal",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_edouard_philippe",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_bruno_retailleau",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_fabien_roussel",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_nathalie_arthaud",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_anasse_kazib",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_delphine_batho",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_antoine_mikolajczak",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_clara_egger",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_juan_branco",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_natacha_polony",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_dominique_de_villepin",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_david_lisnard",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_nicolas_dupont_aignan",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_florian_philippot",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_eric_zemmour",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    }
+  ]
+}

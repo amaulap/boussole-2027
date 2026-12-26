@@ -1,0 +1,24 @@
+{
+  "id": "agriculture_noisette_defauts",
+  "titre": "Noisettes françaises avec un défaut interne",
+  "unite": "% des noisettes",
+  "serie": [
+    {
+      "periode": "Moyenne 2016-2020",
+      "valeur": 4.24
+    },
+    {
+      "periode": "Moyenne 2021-2024",
+      "valeur": 9.32
+    },
+    {
+      "periode": "2024",
+      "valeur": 16.82
+    }
+  ],
+  "source_ids": [
+    "pes_inrae_2025"
+  ],
+  "nature": "fait",
+  "note_methodo": "Données de la coopérative Unicoque, qui demande l'exception, publiées par INRAE. L'acétamipride a été utilisé jusqu'en 2020. La même période a vu l'arrivée d'une punaise venue d'ailleurs : la hausse n'est pas due à la seule interdiction. 2024 est l'année la plus dure."
+}

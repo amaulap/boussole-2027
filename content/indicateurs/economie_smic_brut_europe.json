@@ -1,0 +1,152 @@
+{
+  "id": "economie_smic_brut_europe",
+  "titre": "Salaire minimum brut par mois (au second semestre)",
+  "unite": "€ brut par mois",
+  "serie": [
+    {
+      "periode": "2015",
+      "valeur": 1458
+    },
+    {
+      "periode": "2016",
+      "valeur": 1467
+    },
+    {
+      "periode": "2017",
+      "valeur": 1480
+    },
+    {
+      "periode": "2018",
+      "valeur": 1498
+    },
+    {
+      "periode": "2019",
+      "valeur": 1521
+    },
+    {
+      "periode": "2020",
+      "valeur": 1539
+    },
+    {
+      "periode": "2021",
+      "valeur": 1555
+    },
+    {
+      "periode": "2022",
+      "valeur": 1646
+    },
+    {
+      "periode": "2023",
+      "valeur": 1747
+    },
+    {
+      "periode": "2024",
+      "valeur": 1767
+    },
+    {
+      "periode": "2025",
+      "valeur": 1802
+    },
+    {
+      "periode": "2026",
+      "valeur": 1867
+    }
+  ],
+  "source_ids": [
+    "smi_eurostat"
+  ],
+  "nature": "fait",
+  "note_methodo": "Montants bruts d'Eurostat, sans corriger l'inflation, valables au 1er juillet de chaque année. La hausse française du 1er décembre 2026 (1 897 €) n'y est pas. Le mois ne correspond pas au même nombre d'heures partout : la durée légale est de 35 heures en France. Les prix aussi diffèrent. À pouvoir d'achat égal, la France est également sixième de l'Union au second semestre 2026.",
+  "comparaisons_ue": [
+    {
+      "pays": "LU",
+      "valeur": 2771,
+      "periode": "2026",
+      "source_id": "smi_eurostat"
+    },
+    {
+      "pays": "IE",
+      "valeur": 2391,
+      "periode": "2026",
+      "source_id": "smi_eurostat"
+    },
+    {
+      "pays": "DE",
+      "valeur": 2343,
+      "periode": "2026",
+      "source_id": "smi_eurostat"
+    },
+    {
+      "pays": "NL",
+      "valeur": 2338,
+      "periode": "2026",
+      "source_id": "smi_eurostat"
+    },
+    {
+      "pays": "BE",
+      "valeur": 2234,
+      "periode": "2026",
+      "source_id": "smi_eurostat"
+    },
+    {
+      "pays": "FR",
+      "valeur": 1867,
+      "periode": "2026",
+      "source_id": "smi_eurostat"
+    },
+    {
+      "pays": "SI",
+      "valeur": 1482,
+      "periode": "2026",
+      "source_id": "smi_eurostat"
+    },
+    {
+      "pays": "ES",
+      "valeur": 1425,
+      "periode": "2026",
+      "source_id": "smi_eurostat"
+    },
+    {
+      "pays": "LT",
+      "valeur": 1153,
+      "periode": "2026",
+      "source_id": "smi_eurostat"
+    },
+    {
+      "pays": "PL",
+      "valeur": 1119,
+      "periode": "2026",
+      "source_id": "smi_eurostat"
+    },
+    {
+      "pays": "PT",
+      "valeur": 1073,
+      "periode": "2026",
+      "source_id": "smi_eurostat"
+    },
+    {
+      "pays": "GR",
+      "valeur": 1073,
+      "periode": "2026",
+      "source_id": "smi_eurostat"
+    },
+    {
+      "pays": "HU",
+      "valeur": 906,
+      "periode": "2026",
+      "source_id": "smi_eurostat"
+    },
+    {
+      "pays": "RO",
+      "valeur": 825,
+      "periode": "2026",
+      "source_id": "smi_eurostat"
+    },
+    {
+      "pays": "BG",
+      "valeur": 620,
+      "periode": "2026",
+      "source_id": "smi_eurostat"
+    }
+  ]
+}

@@ -1,0 +1,531 @@
+[
+  {
+    "id": "smi_decret_2026",
+    "organisme": "Journal officiel (copie : Fédération hospitalière de France)",
+    "titre": "Décret n° 2026-1082 du 25 novembre 2026 portant relèvement du salaire minimum de croissance",
+    "url": "https://www.fhf.fr/sites/default/files/2026-12/D%C3%A9cret%20n%C2%B02026-1082%20du%2025%20novembre%202026.pdf",
+    "date_consultation": "2026-12-25",
+    "type": "texte_juridique",
+    "note": "« le montant du SMIC brut horaire à 12,51 euros (augmentation de 1,6 %), soit 1 897,35 euros mensuels » ; « Ce relèvement de 1,6 % résulte de l’application anticipée de la formule du calcul de la revalorisation annuelle du SMIC sur le fondement de l’inflation anticipée pour la fin d’année et l’application d’un coup de pouce. » Mayotte : 9,71 euros.",
+    "date_publication": "2026-11-26"
+  },
+  {
+    "id": "smi_sp_decembre_2026",
+    "organisme": "Service Public",
+    "titre": "Quelle revalorisation pour le Smic à compter du 1er décembre ?",
+    "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17008",
+    "date_consultation": "2026-12-25",
+    "type": "statistique_officielle",
+    "note": "« Smic mensuel net : 1 501,94 € (contre 1 477,93 € actuellement), soit une hausse de 24,01 € net par mois » ; « Le 1er décembre, soit un mois avant sa revalorisation annuelle automatique » ; annonce du 9 novembre 2026 ; 1er juin 2026 : + 2,41 %."
+  },
+  {
+    "id": "smi_sp_f2300",
+    "organisme": "Service Public",
+    "titre": "Smic (salaire minimum interprofessionnel de croissance)",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2300",
+    "date_consultation": "2026-12-25",
+    "type": "statistique_officielle",
+    "note": "« Le Smic est revalorisé chaque année au 1er janvier » ; « sur la base de la moitié du gain de pouvoir d'achat du salaire horaire moyen des ouvriers et des employés » ; hausse automatique si les prix augmentent « d'au moins 2 % » ; « À tout moment, le gouvernement peut procéder à l'augmentation du Smic. » ; moins de 18 ans avec moins de 6 mois de pratique : 11,26 € ou 10,01 € brut de l'heure."
+  },
+  {
+    "id": "smi_afp_decembre_2026",
+    "organisme": "AFP, repris par Connaissance des énergies",
+    "titre": "Les experts du Smic maintiennent leur opposition au coup de pouce",
+    "url": "https://www.connaissancedesenergies.org/afp/salaires-le-groupe-dexperts-oppose-au-coup-de-pouce-sur-le-smic-261127",
+    "date_consultation": "2026-12-25",
+    "type": "presse",
+    "note": "« Le Smic augmentera de 1,6 % le 1er décembre, avec 0,6 % de revalorisation discrétionnaire et 1 % destiné à compenser l'inflation. Aucune hausse discrétionnaire du salaire minimum n'avait été décidée depuis juillet 2012. » Citation du rapport : les analyses « ne permettent pas d'en recommander un à cette fin ». Le rapport de novembre 2026 lui-même n'a pas pu être ouvert.",
+    "date_publication": "2026-11-27"
+  },
+  {
+    "id": "smi_experts_2025",
+    "organisme": "Groupe d'experts sur le Smic",
+    "titre": "Salaire minimum interprofessionnel de croissance, rapport du 25 novembre 2025",
+    "url": "https://www.vie-publique.fr/files/rapport/pdf/301429_0.pdf",
+    "date_consultation": "2026-12-25",
+    "type": "rapport_institutionnel",
+    "note": "Tableau IV.2 (p. 153), célibataire sans enfant au Smic, règles d'avril 2025 : + 100 € net = + 127 € brut, + 242 € de coût pour l'employeur, + 60 € de revenu disponible, - 40 € de prime d'activité ; au départ : coût 1 895 €, brut 1 801 €, net 1 424 €, revenu disponible 1 670 €. P. 6 : salaires négociés et de base « environ 15 % entre 2021 et 2025 », Smic « 17 % » ; « 5 % des salaires les plus élevés » : 12,6 % ; p. 20 : inflation 14,2 %. P. 17 : 12,4 % au 1er novembre 2024, 2,2 millions de personnes, dont 59,2 % de femmes. P. 21 : du 1er trimestre 2012 au 2e trimestre 2025, Smic + 28,8 %, salaire mensuel de base + 29,4 %. P. 24 : « le coût pour l’employeur est inférieur d’environ 700 € par mois à ce qu’il serait sans exonérations » ; supprimer tous les allègements « détruirait entre 1,3 et 1,9 million d’emplois ». P. 27-28 : France et Slovénie seules au-dessus des deux seuils ; effets des hausses à l'étranger. P. 67 : coût du travail au salaire minimum, en % du coût au salaire médian : France 3e plus bas du graphique. P. 68 : 75,4 milliards d’euros en 2024. P. 203-204 : Allemagne ; p. 205 et 209 : Espagne ; p. 209 : États-Unis et pauvreté.",
+    "date_publication": "2025-11-25"
+  },
+  {
+    "id": "smi_experts_2017",
+    "organisme": "Groupe d'experts sur le Smic",
+    "titre": "Salaire minimum interprofessionnel de croissance, rapport du 1er décembre 2017",
+    "url": "https://www.vie-publique.fr/files/rapport/pdf/174000842.pdf",
+    "date_consultation": "2026-12-25",
+    "type": "rapport_institutionnel",
+    "note": "P. 80 à 90, simulations de la direction générale du Trésor (modèle Saphir 2017), sans effet sur l'emploi. + 1 % de Smic : + 1 110 M€ de revenu brut, + 690 M€ de revenu disponible (tableau 8), - 240 M€ pour les finances publiques, dont - 400 M€ d'allègements nets et - 260 M€ de salaires publics (tableau 9). Tableau 11 : 9,7 millions de ménages gagnants et 6 € par mois ; prime d'activité + 2,6 % : 2,9 millions et 20 € ; + 0,9 % : 2,8 millions et 7 €. P. 85 à 87 : gain du premier décile 30 M€ (Smic), 140 M€ (+ 2,6 %), 60 M€ (+ 0,9 %) ; ménages gagnants : 22 % du premier décile, environ 40 % au milieu. Tableau 12 : personnes pauvres en moins 20 000 ; 110 000 à 150 000 ; 40 000 à 60 000. P. 90 : les premiers déciles « se distinguent davantage par la faiblesse de leur durée du travail que par la faiblesse de leur salaire horaire ».",
+    "date_publication": "2017-12-01"
+  },
+  {
+    "id": "smi_insee_smic",
+    "organisme": "Insee et Dares",
+    "titre": "Salaire minimum de croissance, Emploi, chômage, revenus du travail, édition 2026",
+    "url": "https://www.insee.fr/fr/statistiques/8733087?sommaire=8733125",
+    "date_consultation": "2026-12-25",
+    "type": "statistique_officielle",
+    "note": "Figure 2 : part des salariés ayant bénéficié du relèvement du Smic, 8,2 % en 1994, 17,3 % en 2023, 14,6 % en 2024, 12,4 % au 1er novembre 2024 (point « 2025 »). Figure 3, 1er novembre 2024 : 24,5 % des salariés à temps partiel ; hébergement et restauration 30,6 % ; industrie 4,8 % ; entreprises de 1 à 9 salariés 19,4 %, de 10 ou plus 10,8 %. Champ : privé non agricole, hors apprentis, stagiaires, intérimaires et particuliers-employeurs. Source : Dares, enquêtes Acemo.",
+    "date_publication": "2026-07-02"
+  },
+  {
+    "id": "smi_insee_es448",
+    "organisme": "Insee, Économie et Statistique (auteurs de la DG Trésor)",
+    "titre": "Du Smic au niveau de vie : composantes et évolutions",
+    "url": "https://www.insee.fr/fr/statistiques/fichier/1377688/ES448B.pdf",
+    "date_consultation": "2026-12-25",
+    "type": "etude",
+    "note": "P. 33-34 : « en 2011, 21 % d’entre eux sont pauvres, contre seulement 4 % des salariés rémunérés au-delà du Smic » ; ensemble des individus : 13 % (tableau 2) ; avant prestations et prélèvements : 36 %. P. 29 : « 28 % d’entre eux ont un niveau de vie supérieur au niveau médian ». P. 34 : « Seuls 43 % des salariés au Smic travaillent à temps plein toute l’année contre 74 % ». Enquête de 2009, règles de 2011, France métropolitaine."
+  },
+  {
+    "id": "smi_insee_pauvrete_2024",
+    "organisme": "Insee",
+    "titre": "Niveau de vie et pauvreté en 2024, Insee Première n° 2117",
+    "url": "https://www.insee.fr/fr/statistiques/fichier/9019316/ip2117.pdf",
+    "date_consultation": "2026-12-25",
+    "type": "statistique_officielle",
+    "note": "« 1 337 euros par mois » (seuil de pauvreté, personne seule) ; « En 2024, le taux de pauvreté des salariés s'élève à 6,9 % » ; familles monoparentales : 34,0 % ; ensemble : 15,4 %."
+  },
+  {
+    "id": "smi_cae_91",
+    "organisme": "Conseil d'analyse économique",
+    "titre": "Quelles stratégies pour l’emploi et les salaires ?, note n° 91",
+    "url": "https://cae-eco.fr/static/pdf/CAE091_Strategie-emploi-salaires_260623.pdf",
+    "date_consultation": "2026-12-25",
+    "type": "etude",
+    "note": "« Une méta-analyse sur 78 études publiées […] donne une médiane de l’élasticité emploi par rapport à la variation de salaire de -0,13 avec des différences substantielles entre études : 27 % donnent des effets emploi très négatifs, 33 % des effets faibles et 40 % des effets emploi positifs » ; « la situation du marché du travail français diffère de nos voisins européens » ; coût du travail au Smic passé de « près de 60 % » à 44 % du salaire médian ; destructions d'emplois à bas salaire et créations à plus hauts salaires.",
+    "date_publication": "2026-06-23"
+  },
+  {
+    "id": "smi_nber_cengiz",
+    "organisme": "National Bureau of Economic Research (Cengiz, Dube, Lindner, Zipperer)",
+    "titre": "The Effect of Minimum Wages on Low-Wage Jobs (document de travail n° 25434)",
+    "url": "https://www.nber.org/papers/w25434",
+    "date_consultation": "2026-12-25",
+    "type": "etude",
+    "note": "Résumé : « 138 prominent state-level minimum wage changes between 1979 and 2016 » ; « the overall number of low-wage jobs remained essentially unchanged over five years following the increase » ; « we do find some evidence of reduced employment in tradable sectors »."
+  },
+  {
+    "id": "smi_fedea_2025",
+    "organisme": "Fedea (Casanova, Catalán, Felgueroso, Jansen)",
+    "titre": "Firm-Level Employment Dynamics and Minimum Wages: Evidence from Spain",
+    "url": "https://documentos.fedea.net/pubs/eee/2025/eee2025-10.pdf",
+    "date_consultation": "2026-12-25",
+    "type": "etude",
+    "note": "Résumé non technique : là où tous les salariés étaient concernés, salaires + 11,4 points et croissance de l'emploi - 4,5 points en 12 mois ; effet global « moderado », baisse de la croissance de l'emploi « de entre 0.5 y 1.0 puntos porcentuales - de un crecimiento medio observado de 3% - debido al bajo nivel inicial del SMI » ; effets concentrés dans les établissements de cinq salariés au plus."
+  },
+  {
+    "id": "smi_ofce_2012",
+    "organisme": "OFCE (Heyer et Plane)",
+    "titre": "Quelles conséquences économiques d’un coup de pouce au Smic ?, note n° 22",
+    "url": "https://ife.eco/ofce/pdf/notes/2012/note22.pdf",
+    "date_consultation": "2026-12-25",
+    "type": "etude",
+    "note": "P. 4 : une hausse de 1 % « détruit 2 100 emplois et dégrade de 0,02 point de PIB les finances publiques » à un an (2 300 emplois dans le tableau 2) ; sans la hausse des allègements : 14 500 emplois détruits ; autre évaluation citée : « entre 15 000 et 25 000 postes ». P. 6 : coup de pouce de 0,6 % : 1 400 postes. P. 2 : hausse maximale pour le 1er décile de salaire, 0,2 % du 2e au 5e, nulle au-delà du 6e.",
+    "date_publication": "2012-07-17"
+  },
+  {
+    "id": "smi_ofce_prime_2024",
+    "organisme": "OFCE",
+    "titre": "Près de la moitié des travailleurs proches du smic ne touchent pas la prime d’activité",
+    "url": "https://ife.eco/ofce/blog2024/fr/2024/20240220_MuP/index.html",
+    "date_consultation": "2026-12-25",
+    "type": "etude",
+    "note": "« 45% des travailleurs dont le revenu professionnel mensuel moyen est proche du smic ne perçoivent pas la prime d’activité. Cela s’explique en partie par le non recours mais la principale explication repose sur son mode de calcul familialisé » (simulation, règles de 2019). En 2023, une personne sans enfant au Smic a droit à 218 € si elle vit seule.",
+    "date_publication": "2024-02-20"
+  },
+  {
+    "id": "smi_an_3350",
+    "organisme": "Assemblée nationale, commission des affaires sociales",
+    "titre": "Rapport n° 3350 sur la proposition de loi visant l'augmentation des salaires et des pensions",
+    "url": "https://www.assemblee-nationale.fr/dyn/docs/RAPPANR5L17B3350.raw",
+    "date_consultation": "2026-12-25",
+    "type": "rapport_institutionnel",
+    "note": "Article 1er « Adopté par la commission sans modification » : plancher de « 2 176 euros brut mensuels, soit une hausse de 16,55 % par rapport au Smic en vigueur depuis le 1er juin 2026 », « environ 1 722 euros nets ». Smig : loi du 11 février 1950 ; Smic : loi du 2 janvier 1970 ; hausse de 10 % en 1981 ; coup de pouce de 0,6 % en juillet 2012. Smic horaire : 10,15 € au 1er janvier 2020, 12,02 € au 1er janvier 2026 (+ 18,4 %), prix + 18,6 % (moyenne 2019 à moyenne 2025, indice harmonisé). Allemagne : + 14,8 % le 1er octobre 2022, 13,90 euros au 1er janvier 2026 et 14,60 euros prévus au 1er janvier 2027. Royaume-Uni : objectif de deux tiers du salaire médian. 82 branches sur 179 avec un premier niveau sous le Smic au 30 septembre 2026. Rapport rédigé par un député favorable au texte.",
+    "date_publication": "2026-10-19"
+  },
+  {
+    "id": "smi_an_dossier",
+    "organisme": "Assemblée nationale",
+    "titre": "Dossier législatif : proposition de loi visant l'augmentation des salaires et des pensions",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/augmenter_salaires_pensions_17e",
+    "date_consultation": "2026-12-25",
+    "type": "vote_parlementaire",
+    "note": "Dernière étape affichée au 25 décembre 2026 : texte de la commission n° 3350-A0, déposé le 19 octobre 2026. Aucun débat ni vote en séance publique n'est indiqué."
+  },
+  {
+    "id": "smi_decret_rgdu",
+    "organisme": "Journal officiel (copie : Fédération hospitalière de France)",
+    "titre": "Décret n° 2026-509 du 12 juin 2026 relatif à la réduction générale dégressive unique",
+    "url": "https://www.fhf.fr/sites/default/files/2026-06/D%C3%A9cret%202026-509%20RGDU.pdf",
+    "date_consultation": "2026-12-25",
+    "type": "texte_juridique",
+    "note": "« le présent décret fixe pour 2026 la valeur du SMIC à retenir » ; « les mots : “en vigueur” sont remplacés par les mots : “applicable au 1er janvier 2026” ».",
+    "date_publication": "2026-06-14"
+  },
+  {
+    "id": "smi_ccomptes_2026",
+    "organisme": "Cour des comptes",
+    "titre": "Contribution au rétablissement des finances publiques (novembre 2026)",
+    "url": "https://www.vie-publique.fr/files/rapport/pdf/305301.pdf",
+    "date_consultation": "2026-12-25",
+    "type": "rapport_institutionnel",
+    "note": "P. 42 du fichier et tableau 19 : la hausse du Smic de 2,41 % au 1er juin 2026 « aurait ainsi mécaniquement induit une nouvelle augmentation du coût des allègements généraux de 2,2 Md€ en 2026 (net des effets de retours fiscaux) » ; gel jusqu'à fin 2027 : 2,5 Md€ ; coût des allègements : 77,5 Md€ en 2026 (prévision) ; « Le Gouvernement a […] retenu dans le PLFSS pour 2027 la poursuite du gel du barème ».",
+    "date_publication": "2026-11-09"
+  },
+  {
+    "id": "smi_eurostat",
+    "organisme": "Eurostat",
+    "titre": "Salaires minimaux mensuels, données semestrielles (earn_mw_cur)",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/earn_mw_cur/default/table",
+    "date_consultation": "2026-12-25",
+    "type": "organisation_internationale",
+    "note": "Données du 31 juillet 2026, second semestre 2026, en euros par mois, brut : Luxembourg 2 771, Irlande 2 391, Allemagne 2 343, Pays-Bas 2 338, Belgique 2 234, France 1 867, Slovénie 1 482, Espagne 1 425. À pouvoir d'achat égal (SPA) : Allemagne 2 164, Luxembourg 2 108, Pays-Bas 2 023, Belgique 1 922, Irlande 1 756, France 1 692, Slovénie 1 660."
+  },
+  {
+    "id": "smi_ocde_ratio",
+    "organisme": "OCDE",
+    "titre": "Salaire minimum par rapport au salaire moyen et médian des salariés à temps plein (MIN2AVE)",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SAE,DSD_EARNINGS@MIN2AVE,1.0/all?startPeriod=2000&format=csvfilewithlabels",
+    "date_consultation": "2026-12-25",
+    "type": "organisation_internationale",
+    "note": "Part du salaire médian brut à temps plein. France : 61,7 % en 2000, 67,0 % en 2005, 60,9 % en 2022, 62,5 % en 2025. En 2025 : Roumanie 60,5, Pologne 59,2, Portugal 58,9, Slovénie 58,5, Luxembourg 56,4, Espagne 55,3, Allemagne 49,6, Pays-Bas 48,3, Belgique 47,5 ; Royaume-Uni 61,9."
+  },
+  {
+    "id": "smi_lpc_2025",
+    "organisme": "Low Pay Commission (Royaume-Uni)",
+    "titre": "Low Pay Commission Report 2025",
+    "url": "https://www.gov.uk/government/publications/low-pay-commission-report-2025/low-pay-commission-report-2025-html",
+    "date_consultation": "2026-12-25",
+    "type": "rapport_institutionnel",
+    "note": "« This grouping analysis showed mildly negative employment effects between 2015 and 2025 » ; « we still have concerns over data quality and do not consider the results reliable enough to draw causal conclusions ». Hausse de 4,1 % à 12,71 livres en avril 2026."
+  },
+  {
+    "id": "smi_experts_2026",
+    "organisme": "Groupe d'experts sur le Smic",
+    "titre": "Salaire minimum interprofessionnel de croissance, rapport du 27 novembre 2026",
+    "url": "https://www.strategie-plan.gouv.fr/files/files/Publications/2026/2026-12-11%20-%20Rapport%20SMIC/Rapport_Smic_2026_11_12_26_final_0.pdf",
+    "date_consultation": "2026-12-26",
+    "date_publication": "2026-12-11",
+    "type": "rapport_institutionnel",
+    "note": "P. 5 : coup de pouce « en réalité un peu au-dessus de 1,1 % » ; environ 130 des 179 branches sous le Smic après décembre ; Smic + 20,1 %, prix + 16,6 %, salaire de base + 15,8 % de 2021 à mi-2026. P. 16 : janvier 2026, 2,1 millions de salariés, 11,8 % ; 21,9 % dans les entreprises de 1 à 9 salariés contre 9,5 % ; décembre 2026 entre 14 et 15 %. P. 24-25 : gel, environ 110 000 emplois à temps plein en moins, 125 000 avec les hausses de 2026 ; coût du travail au Smic + 7,82 % avec gel contre + 4,08 %. P. 219 : coup de pouce de 0,6 point, pertes simulées de 13 300 à 19 500 (groupe d'experts) et de 15 000 à 20 000 (Dares). P. 230, tableau V.A1 : + 100 € de revenu disponible = + 297 € de coût, + 150 € brut, + 118 € net, - 18 € de prime d'activité. P. 281-282 : réexamen de l'étude américaine."
+  },
+  {
+    "id": "mer_cjue_135",
+    "organisme": "Cour de justice de l’Union européenne",
+    "titre": "Communiqué de presse n° 135/26, affaire C-460/26 R, Pologne/Conseil",
+    "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2026-09/cp260135fr.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "Décision (UE) 2026/183 adoptée le 9 janvier 2026 ; accord intérimaire (ITA) appliqué à titre provisoire depuis le 1er mai 2026, remplacé par l'accord de partenariat (EMPA) à l'entrée en vigueur de celui-ci. Recours de la Pologne du 10 mai 2026 ; demande de suspension rejetée, le préjudice grave et irréparable n'étant pas démontré ; jugement au fond à venir. Note 3 : le Parlement européen a demandé un avis (avis 1/26). Note 5 : « l'absence de clauses dites “miroirs” dans l'ITA ne signifie pas que les produits importés des pays du Mercosur sont exemptés des règles de l'Union en matière de sécurité alimentaire, de santé, de protection des plantes et d'environnement ».",
+    "date_publication": "2026-09-29"
+  },
+  {
+    "id": "mer_decision_183",
+    "organisme": "Conseil de l’Union européenne",
+    "titre": "Décision (UE) 2026/183 : signature et application provisoire de l’accord intérimaire",
+    "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=OJ:L_202600183",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "Négociations autorisées le 13 septembre 1999, conclues le 6 décembre 2024. Article 2 : mesures de sauvegarde, que peuvent demander un ou plusieurs États membres.",
+    "date_publication": "2026-02-27"
+  },
+  {
+    "id": "mer_pe_avis",
+    "organisme": "Parlement européen",
+    "titre": "Résolution demandant l’avis de la Cour de justice sur les accords UE-Mercosur, P10_TA(2026)0008",
+    "url": "https://data.europarl.europa.eu/distribution/doc/TA-10-2026-0008_en.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "vote_parlementaire",
+    "note": "Texte adopté le 21 janvier 2026 : demande d'avis à la Cour sur la compatibilité avec les traités.",
+    "date_publication": "2026-01-21"
+  },
+  {
+    "id": "mer_oeil",
+    "organisme": "Parlement européen (Observatoire législatif)",
+    "titre": "Résumé de la demande d’avis à la Cour de justice sur l’accord UE-Mercosur",
+    "url": "https://oeil.europarl.europa.eu/oeil/fr/document-summary?id=1884180",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "« par 334 voix pour, 324 contre et 11 abstentions ». L'accord de partenariat est « mixte » et requiert « la ratification par les 27 États membres ». L'accord intérimaire « ne requiert qu'une majorité qualifiée au Conseil et le consentement du Parlement ». Doutes soulevés : scission de l'accord, mécanisme de rééquilibrage, principe de précaution.",
+    "date_publication": "2026-01-21"
+  },
+  {
+    "id": "mer_juristes",
+    "organisme": "Le Club des juristes",
+    "titre": "Mercosur : le Parlement européen saisit la Cour de justice",
+    "url": "https://www.leclubdesjuristes.com/international/mercosur-le-parlement-europeen-saisit-la-cour-de-justice-14073/",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "Articles 207 et 218 du traité sur le fonctionnement de l'Union : le Parlement européen doit consentir, à la majorité simple. Article 218, paragraphe 11 : en cas d'avis négatif, l'accord ne peut entrer en vigueur, sauf modification de celui-ci ou révision des traités ; un État membre peut aussi demander l'avis. La saisine ne suspend pas l'application provisoire."
+  },
+  {
+    "id": "mer_toute_europe",
+    "organisme": "Toute l’Europe",
+    "titre": "UE-Mercosur : la France peut-elle bloquer l’accord de libre-échange ?",
+    "url": "https://www.touteleurope.eu/fonctionnement-de-l-ue/ue-mercosur-la-france-peut-elle-bloquer-l-accord-de-libre-echange/",
+    "date_consultation": "2026-12-26",
+    "type": "presse",
+    "note": "Signature le 17 janvier 2026 à Asunción. Minorité de blocage : au moins quatre États représentant plus de 35 % de la population de l'Union.",
+    "date_publication": "2026-01-21"
+  },
+  {
+    "id": "mer_senat_147",
+    "organisme": "Sénat",
+    "titre": "L’essentiel sur la proposition de résolution visant à saisir la Cour de justice, rapport n° 147",
+    "url": "https://www.senat.fr/rap/l25-147/l25-147-syn.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "P. 2 : coûts de production de viande bovine « en moyenne inférieurs de 40 % ». P. 3 : engagement « à mettre fin à la déforestation à compter de 2030. L'accord ne prévoit néanmoins aucune sanction en cas de violation » ; accord de Paris, élément essentiel ; mécanisme de rééquilibrage. P. 4 : accord de partenariat « mixte », « ratification des 27 États membres » ; l'accord intérimaire ne requiert « qu'une majorité qualifiée au Conseil et l'approbation du Parlement européen ». Contingents : miel 45 000 t, sucre 190 000 t, éthanol 650 000 t. Pas de disposition sur l'alimentation animale, les médicaments vétérinaires, le bien-être animal et les pesticides."
+  },
+  {
+    "id": "mer_an_182",
+    "organisme": "Assemblée nationale",
+    "titre": "Résolution invitant le Gouvernement à s’opposer à l’adoption de l’accord, texte adopté n° 182",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0182_texte-adopte-seance.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "vote_parlementaire",
+    "note": "« 1. Invite le Gouvernement […] à s'opposer à l'adoption de l'accord de libre-échange entre l'Union européenne et les pays du Mercosur, en œuvrant à la constitution d'une minorité de blocage » ; « 2. Invite le Gouvernement […] à saisir la Cour » (p. 3).",
+    "date_publication": "2025-11-27"
+  },
+  {
+    "id": "mer_ita_23",
+    "organisme": "Accord intérimaire UE-Mercosur (copie du gouvernement brésilien)",
+    "titre": "Chapitre 23, dispositions générales et finales",
+    "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:22026A00184",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "« Either Party may give written notice to the other Party of its intention to denounce this Agreement. […] Denunciation shall take effect nine months after the notification ». Suspension possible en cas de violation d'un élément essentiel."
+  },
+  {
+    "id": "mer_ita_6",
+    "organisme": "Accord intérimaire UE-Mercosur (copie du gouvernement brésilien)",
+    "titre": "Chapitre 6, mesures sanitaires et phytosanitaires",
+    "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:22026A00184",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "Agrément des établissements « without prior inspection of individual establishments » si le système de contrôle du pays exportateur est reconnu et si les garanties sont suffisantes ; l'importateur « may refuse the approval of establishments that are not compliant with its sanitary requirements » et peut vérifier sur place ; « reduce the frequency of the SPS import checks » selon les risques (p. 8-9)."
+  },
+  {
+    "id": "mer_reg_687",
+    "organisme": "Parlement européen et Conseil de l’Union européenne",
+    "titre": "Règlement (UE) 2026/687 sur la clause de sauvegarde bilatérale (texte PE-CONS 56/1/25)",
+    "url": "https://data.consilium.europa.eu/doc/document/PE-56-2025-REV-1/fr/pdf",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "P. 19 : hausse des importations « supérieure à 5 % par rapport à la moyenne sur trois ans » et prix à l'importation inférieur d'au moins 5 % au prix intérieur : élément de preuve, à première vue, d'un préjudice grave. P. 25 : mesures provisoires « dans un délai maximal de vingt et un jours à compter de l'ouverture de l'enquête » ; 200 jours au plus. Mesures définitives : deux ans, prorogeables de deux ans. Enquête possible à la demande d'un État membre.",
+    "date_publication": "2026-03-11"
+  },
+  {
+    "id": "mer_com_667",
+    "organisme": "Commission européenne",
+    "titre": "Rapport COM(2026) 667 sur les importations de produits sensibles",
+    "url": "https://data.consilium.europa.eu/doc/document/ST-17282-2026-INIT/fr/pdf",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "P. 4 : les importations « n'apparaissent pas, à ce stade, avoir causé ou menacer de causer un préjudice grave aux producteurs de l'Union ». Riz : 6 666 tonnes, quota de l'année atteint, volume global des importations « similaire à celui des années précédentes ». Seuls les quotas de riz et de dérivés de l'amidon sont épuisés.",
+    "date_publication": "2026-12-14"
+  },
+  {
+    "id": "mer_swd_365",
+    "organisme": "Commission européenne",
+    "titre": "Document de travail SWD(2026) 365 accompagnant le rapport COM(2026) 667",
+    "url": "https://data.consilium.europa.eu/doc/document/ST-17282-2026-ADD-1/en/pdf",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "Du 1er mai au 26 octobre 2026 : bœuf frais 3 038 t sur 6 050, bœuf congelé 2 323 t sur 4 950 ; volaille désossée 4 896 t sur 10 000, non désossée 2 265 t sur 10 000. Importations influencées par le retrait du Brésil, avec un stockage anticipé. Contingent existant de bœuf « Hilton » : droit de 20 % ramené à 0, volume inchangé.",
+    "date_publication": "2026-12-14"
+  },
+  {
+    "id": "mer_reg_1189",
+    "organisme": "Commission européenne",
+    "titre": "Règlement d’exécution (UE) 2026/1189 : pays autorisés, antimicrobiens",
+    "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=OJ:L_202601189",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "« la Commission n'a pas reçu d'informations garantissant que le Brésil appliquait les mesures nécessaires […] au plus tard le 3 septembre 2026 » : retrait pour les bovins, les équidés, les volailles, l'aquaculture, le miel et les boyaux."
+  },
+  {
+    "id": "mer_lfa_1209",
+    "organisme": "La France agricole (avec AFP)",
+    "titre": "Les importations européennes de volailles brésiliennes restent suspendues",
+    "url": "https://www.lafranceagricole.fr/libre-echange/article/907178/les-importations-europeennes-de-volailles-bresiliennes-restent-suspendues",
+    "date_consultation": "2026-12-26",
+    "type": "presse",
+    "note": "9 décembre 2026 : pas de majorité qualifiée pour réautoriser la volaille et le miel, « en raison de l'abstention de plusieurs pays, dont la France », malgré un audit favorable. Nouvelle réunion prévue en janvier 2027. Bœuf brésilien également suspendu.",
+    "date_publication": "2026-12-09"
+  },
+  {
+    "id": "mer_audit_2025",
+    "organisme": "Commission européenne, direction générale de la santé",
+    "titre": "Audit au Brésil sur les résidus et l’œstradiol, octobre 2025 (copie Maldita.es)",
+    "url": "https://files.maldita.es/maldita/uploads/2026/02/699ec49214be5.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "P. 2 : les mesures « have not been fully effective in excluding from export to the EU the meat of female animals treated with oestradiol 17β » ; recommandation « considered to have not been addressed ». Une ferme avait envoyé par erreur des femelles traitées vers l'abattage destiné à l'Union.",
+    "date_publication": "2026-02-24"
+  },
+  {
+    "id": "mer_douane_t3",
+    "organisme": "Douanes françaises",
+    "titre": "Les échanges entre la France et les pays du Mercosur après l’entrée en vigueur de l’accord (3e trimestre 2026)",
+    "url": "https://www.douane.gouv.fr/sites/default/files/2026-11/09/T32026_focus2.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "statistique_officielle",
+    "note": "P. 1 : 2025, importations 4,5 Md€, exportations 5,4 Md€ ; aéronautique 0,9 Md€, chimie 0,8, pharmacie 0,6, machines 0,6, automobile 0,4 ; note 1 : France, Pologne, Autriche, Irlande et Hongrie ont voté contre. P. 2-3 : voitures thermiques de 35 % à 17,5 % ; 91 % des produits sans droit, 10 ans en général et 15 pour quelques-uns ; vins et spiritueux de 20 à 35 %, droits supprimés entre 2030 et 2036 ; bœuf 99 000 t à 7,5 %, 1,5 % de la production de l'Union (6,6 Mt en 2024) ; volaille 180 000 t sans droit, 1,3 % (14,1 Mt en 2024) ; porc 25 000 t, 0,1 % ; riz 60 000 t ; bœuf importé du Mercosur en 2025 : près de 197 000 t. P. 4-5 : mai-septembre 2026, exportations +8 %, hausse portée par l'aéronautique, non directement liée à l'accord ; construction automobile −27 % ; tourteaux de soja déjà sans droit ; viande importée par la France : 11 M€ de bœuf, 3,7 M€ de poulet.",
+    "date_publication": "2026-11-06"
+  },
+  {
+    "id": "mer_douane_2025",
+    "organisme": "Douanes françaises",
+    "titre": "Focus sur les échanges commerciaux entre la France et les pays du Mercosur, analyse annuelle 2025",
+    "url": "https://lekiosque.finances.gouv.fr/fichiers/Etudes/Thematiques/A2025_focus2.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "statistique_officielle",
+    "note": "Moins de 1 % des exportations françaises. Excédent depuis 2010, « un pic en 2015 à près de 3,0 Md€ » (p. 3), 0,9 Md€ en 2025."
+  },
+  {
+    "id": "mer_comext",
+    "organisme": "Eurostat (Comext)",
+    "titre": "Importations de viande bovine de l’Union depuis l’Argentine, le Brésil, le Paraguay et l’Uruguay (ds-045409)",
+    "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/ds-045409?freq=A&flow=1&indicators=QUANTITY_IN_100KG&sinceTimePeriod=2002&reporter=EU27_2020&partner=AR&partner=BR&partner=PY&partner=UY&product=0201&product=0202",
+    "date_consultation": "2026-12-26",
+    "type": "statistique_officielle",
+    "note": "Somme des codes 0201 (frais ou réfrigéré) et 0202 (congelé), quatre pays, Union à 27, convertie en milliers de tonnes : 308,7 en 2006 ; 127,2 en 2008 ; 149,5 en 2024 ; 197,3 en 2025 (Brésil 83,3 ; Argentine 63,0 ; Uruguay 46,2 ; Paraguay 4,8). Même requête avec la France comme déclarant : 2 664 t en 2025."
+  },
+  {
+    "id": "mer_comext_exp",
+    "organisme": "Eurostat (Comext)",
+    "titre": "Exportations de biens vers les quatre pays du Mercosur, par pays de l’Union (ds-045409)",
+    "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/ds-045409?freq=A&flow=2&indicators=VALUE_IN_EUROS&sinceTimePeriod=2024&reporter=FR&reporter=DE&reporter=IT&reporter=ES&reporter=NL&reporter=BE&reporter=PL&reporter=IE&reporter=AT&reporter=EU27_2020&partner=AR&partner=BR&partner=PY&partner=UY&product=TOTAL",
+    "date_consultation": "2026-12-26",
+    "type": "statistique_officielle",
+    "note": "Exportations de biens en 2025, en milliards d'euros : Allemagne 16,20 ; Italie 7,47 ; Pays-Bas 6,35 ; France 4,94 ; Espagne 4,72 ; Belgique 4,37 ; Autriche 1,29 ; Irlande 1,11 ; Pologne 1,04 ; Union à 27 55,38. Divisées par la population au 1er janvier 2025 (source mer_population)."
+  },
+  {
+    "id": "mer_population",
+    "organisme": "Eurostat",
+    "titre": "Population au 1er janvier (demo_pjan)",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr",
+    "date_consultation": "2026-12-26",
+    "type": "statistique_officielle",
+    "note": "1er janvier 2025 : Allemagne 83 577 140 ; Italie 58 943 464 ; France 68 882 600 ; Espagne 49 128 297 ; Irlande 5 440 278 ; Autriche 9 197 213 ; Pologne 36 497 495 ; Union à 27 451 284 558."
+  },
+  {
+    "id": "mer_ambec",
+    "organisme": "Commission d’experts indépendante, rapport au Premier ministre",
+    "titre": "Dispositions et effets potentiels de la partie commerciale de l’accord d’association entre l’Union européenne et le Mercosur",
+    "url": "https://www.vie-publique.fr/files/rapport/pdf/276279_0.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "P. 6 : « accélération de la déforestation annuelle de l'ordre de 5 % pendant la période de six ans ». P. 7 : émissions de 4,7 à 6,8 Mt équivalent CO2 ; le bilan s'inverse si le risque de déforestation est avéré. P. 55 : quota de bœuf ouvert en six ans, 55 % réfrigéré, 45 % congelé, en tonnes équivalent carcasse. P. 71-74 : part des aloyaux du Mercosur « d'environ 12 % aujourd'hui à 21 % » au minimum, 24 % dans l'autre scénario. P. 73 : recettes douanières de l'Union, −362 M€ par an. P. 72 : recul des importations dès 2008 avec la traçabilité exigée du Brésil. P. 116 : occasion manquée d'introduire des exigences sur les modes de production. Prix non simulés. Porte sur le texte de 2019. Quota existant « Hilton » : « 44 657 tonnes de produits ou 58 054 téc », droit de 20 % ramené à zéro. Aloyaux : 12 % en 2018 (Union à 28) ; 21 à 24 % en 2030 (Union à 27, production européenne en baisse de 8 % hors accord). Note 44 : 1,3 tonne équivalent carcasse par tonne désossée."
+  },
+  {
+    "id": "mer_ce_etude",
+    "organisme": "Commission européenne, direction générale du commerce",
+    "titre": "Economic analysis of the negotiated outcome of the EU-Mercosur Partnership Agreement",
+    "url": "https://op.europa.eu/en/publication-detail/-/publication/6f1a741f-677e-11f0-bf4e-01aa75ed71a1/language-en",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "P. 3 : PIB de l'Union +77,6 Md€ (0,05 %) en 2040, Mercosur +9,4 Md€ (0,25 %). Exportations de l'Union vers le Mercosur +48,7 Md€ (+39 %), importations +8,9 Md€ (+16,9 %). P. 37-38 : bœuf importé en plus, 0,3 % de la consommation de l'Union. P. 40 : production automobile +18,1 Md€ (1,6 %), boissons +275 M€, « beef (-€342 million or -0.4%) », autres viandes −565 M€ (−0,3 %), produits transformés −2,1 Md€ (−0,3 %). P. 45 : déforestation −2 813 ha par an avec gains de productivité ; +670 ha par an sans ces gains ni règlement européen. Marchés publics et investissements non modélisés. Pas de résultat pour la France seule."
+  },
+  {
+    "id": "mer_oenb",
+    "organisme": "Banque nationale d’Autriche (OeNB)",
+    "titre": "EU-Mercosur deal: a subtle tradeoff in growth, emissions and global cooperation, Bulletin Q4/25",
+    "url": "https://www.oenb.at/dam/jcr%3Af4994520-891f-405c-a00e-7d2ba9dd5199/oenb-bulletin-q4-25-eu-mercosur-deal.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "P. 2 : gains annuels de PIB « modest in the EU (0.02%) and slightly stronger in Mercosur (0.06%) » ; gaz à effet de serre en 2040 : +0,1 % dans l'Union, +0,8 % dans le Mercosur. Quotas agricoles non pris en compte."
+  },
+  {
+    "id": "mer_gohin",
+    "organisme": "Alexandre Gohin et Alan Matthews, Journal of Agricultural Economics",
+    "titre": "The European Union-Mercosur Association Agreement: Implications for the EU Livestock Sector",
+    "url": "https://ideas.repec.org/p/hal/journl/hal-05319827.html",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "Résumé : « because the beef offer is limited to additional import quotas, the negative impacts on livestock income are heavily muted » ; l'élevage et l'agroalimentaire « benefit from the income growth induced by the other components of the agreement » ; « we do not find stronger negative effects in countries currently opposed to ratification, in particular France, because their consumers prefer domestic foods ». Simulation d'une ouverture totale et d'une ouverture limitée par des quotas."
+  },
+  {
+    "id": "mer_capreform",
+    "organisme": "Alan Matthews, capreform.eu",
+    "titre": "Présentation de l’étude Gohin-Matthews sur le bœuf",
+    "url": "https://capreform.eu/tag/imports/",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "« if the EU had fully liberalised its beef tariffs with Mercosur countries in 2017 […], beef farmers would have suffered a significant negative impact on their income of more than -5% »."
+  },
+  {
+    "id": "mer_delors",
+    "organisme": "Institut Jacques Delors",
+    "titre": "Décrypter l’accord UE-Mercosur : ambitions, résistances et nouvelle géopolitique commerciale",
+    "url": "https://institutdelors.eu/content/uploads/2026/07/MERCOSUR.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "Compte rendu d'un débat entre un ancien directeur général du commerce de la Commission et le directeur du CEPII. P. 2 : Gohin et Matthews « estiment la perte de revenus pour les éleveurs bovins européens à 0,6 % ». P. 3 : « Entre 1999 et 2024, la part de l'Union européenne dans le commerce extérieur du Mercosur a été divisée par deux » ; la Chine est devenue le premier partenaire commercial du Brésil. Les opposants invités n'ont pas participé."
+  },
+  {
+    "id": "mer_fam_conso",
+    "organisme": "FranceAgriMer et Agreste",
+    "titre": "La consommation de viande en France en 2025",
+    "url": "https://www.franceagrimer.fr/sites/default/files/2026-07/SYN-VIA-Conso%20viande%20Fce2025_0.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "statistique_officielle",
+    "note": "Part des importations dans la consommation de 2025 : 26 % pour la viande bovine, 52 % pour le poulet (p. 3), toutes origines."
+  },
+  {
+    "id": "mer_fam_bovin",
+    "organisme": "FranceAgriMer",
+    "titre": "Fiche filière viande bovine 2026",
+    "url": "https://www.franceagrimer.fr/sites/default/files/2026-02/27_FICHE_FILIERE_BOVINE_2026.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "statistique_officielle",
+    "note": "« En 2024, la filière française bovine compte environ 119 000 élevages possédant au moins cinq vaches ». « La France demeure le 1er producteur européen de viande bovine »."
+  },
+  {
+    "id": "mer_eudr",
+    "organisme": "Parlement européen et Conseil de l’Union européenne",
+    "titre": "Règlement (UE) 2025/2650 modifiant le règlement sur la déforestation",
+    "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=OJ:L_202502650",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "Application le 30 décembre 2026 pour les grandes et moyennes entreprises, le 30 juin 2027 pour les micro et petites. Produits concernés : « les bovins, le cacao, le café, le palmier à huile, le caoutchouc, le soja et le bois », « uniquement s'ils sont “zéro déforestation” »."
+  },
+  {
+    "id": "mer_inpe_2025",
+    "organisme": "INPE, institut brésilien de recherches spatiales",
+    "titre": "Estimation du déboisement en Amazonie légale pour 2026",
+    "url": "https://data.inpe.br/biomasbr/wp-content/uploads/sites/3/2026/10/Nota_tecnica_EstimativaPRODES_AMZ_2026.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "statistique_officielle",
+    "note": "Tableau 2 et figure 3 : surface déboisée par an depuis 1988, en km² : 27 772 en 2004, 4 571 en 2012, 13 038 en 2021, 6 518 en 2024, 5 731 en 2025 (consolidé), 3 335 en 2026 (estimation), plus bas depuis 1988.",
+    "date_publication": "2026-10-16"
+  },
+  {
+    "id": "mer_chatellier",
+    "organisme": "INRAE, Vincent Chatellier",
+    "titre": "Les échanges de l’Union européenne en produits animaux et les effets de trois accords commerciaux, WP SMART 26-02",
+    "url": "https://ageconsearch.umn.edu/record/388971/files/WP%20SMART%202026-02.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "P. 28-30 : accord avec le Canada appliqué à titre provisoire depuis le 21 septembre 2017 ; dix États ne l'ont pas ratifié, dont la France ; le Sénat l'a rejeté le 21 mars 2024 (211 voix contre, 44 pour). P. 31 : quotas de bœuf de 48 440 tec. P. 32 : viande d'animaux traités aux anabolisants interdite dans l'Union depuis 1989. P. 34 : fromages, de 14 300 t en 2017 à 29 600 t en 2024. P. 35 : bœuf canadien, 1 000 tec en 2024, 2 % du contingent ; bœuf européen vers le Canada, de 500 à 16 500 tec entre 2017 et 2024."
+  },
+  {
+    "id": "mer_ita_annexe",
+    "organisme": "Union européenne",
+    "titre": "Accord commercial intérimaire Union européenne-Mercosur, annexe 2-A (droits de douane et quotas)",
+    "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:22026A00184",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "Quota de bœuf : « Quantité annuelle agrégée [TM – poids équivalent carcasse] », 54 450 (frais) + 44 550 (congelé) = 99 000. Voitures : droit réduit de 50 % jusqu'à la fin de l'année 8 « dans le cadre d'un contingent annuel de 50 000 (cinquante mille) unités » ; exemption totale en année 15."
+  },
+  {
+    "id": "mer_ce_partenaire",
+    "organisme": "Commission européenne",
+    "titre": "Relations commerciales de l'Union avec le Mercosur",
+    "url": "https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/mercosur_en",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "« The EU is Mercosur's second-biggest trade in goods partner, after China »."
+  }
+]

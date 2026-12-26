@@ -1,0 +1,118 @@
+{
+  "id": "sante_densite_generalistes_ue",
+  "titre": "Médecins généralistes en exercice pour 100 000 habitants",
+  "unite": "pour 100 000 habitants",
+  "serie": [
+    {
+      "periode": "2011",
+      "valeur": 105.7
+    },
+    {
+      "periode": "2012",
+      "valeur": 104.8
+    },
+    {
+      "periode": "2013",
+      "valeur": 104.3
+    },
+    {
+      "periode": "2014",
+      "valeur": 103.2
+    },
+    {
+      "periode": "2015",
+      "valeur": 102.0
+    },
+    {
+      "periode": "2016",
+      "valeur": 101.1
+    },
+    {
+      "periode": "2017",
+      "valeur": 100.8
+    },
+    {
+      "periode": "2018",
+      "valeur": 99.4
+    },
+    {
+      "periode": "2019",
+      "valeur": 98.9
+    },
+    {
+      "periode": "2020",
+      "valeur": 97.5
+    },
+    {
+      "periode": "2021",
+      "valeur": 96.4
+    },
+    {
+      "periode": "2022",
+      "valeur": 95.8
+    },
+    {
+      "periode": "2023",
+      "valeur": 95.0
+    },
+    {
+      "periode": "2024",
+      "valeur": 95.3
+    }
+  ],
+  "source_ids": [
+    "med_eurostat_categories"
+  ],
+  "nature": "fait",
+  "note_methodo": "Eurostat, généralistes (catégorie « general practitioners »), libéraux et salariés. Les pays ne classent pas tous leurs médecins de la même façon : l'ordre de grandeur compte plus que le rang exact. Une densité ne dit ni le temps de travail, ni la répartition dans le pays.",
+  "comparaisons_ue": [
+    {
+      "pays": "DE",
+      "valeur": 76.4,
+      "periode": "2024",
+      "source_id": "med_eurostat_categories"
+    },
+    {
+      "pays": "ES",
+      "valeur": 93.4,
+      "periode": "2024",
+      "source_id": "med_eurostat_categories"
+    },
+    {
+      "pays": "IT",
+      "valeur": 63.1,
+      "periode": "2024",
+      "source_id": "med_eurostat_categories"
+    },
+    {
+      "pays": "NL",
+      "valeur": 94.4,
+      "periode": "2024",
+      "source_id": "med_eurostat_categories"
+    },
+    {
+      "pays": "BE",
+      "valeur": 121.8,
+      "periode": "2024",
+      "source_id": "med_eurostat_categories"
+    },
+    {
+      "pays": "DK",
+      "valeur": 88.0,
+      "periode": "2024",
+      "source_id": "med_eurostat_categories"
+    },
+    {
+      "pays": "SE",
+      "valeur": 60.4,
+      "periode": "2024",
+      "source_id": "med_eurostat_categories"
+    },
+    {
+      "pays": "AT",
+      "valeur": 72.9,
+      "periode": "2024",
+      "source_id": "med_eurostat_categories"
+    }
+  ]
+}

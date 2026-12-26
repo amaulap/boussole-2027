@@ -1,0 +1,25 @@
+{
+  "id": "economie_mercosur_aloyau",
+  "titre": "Part du Mercosur dans les aloyaux vendus dans l'Union",
+  "unite": "% du marché des aloyaux",
+  "serie": [
+    {
+      "periode": "2018",
+      "valeur": 12
+    },
+    {
+      "periode": "2030, scénario bas",
+      "valeur": 21
+    },
+    {
+      "periode": "2030, scénario haut",
+      "valeur": 24
+    }
+  ],
+  "source_ids": [
+    "mer_ambec"
+  ],
+  "nature": "projection",
+  "hypotheses": "Rapport de 2020 sur le texte de 2019, à l'horizon 2030. Il suppose que les exportateurs remplissent les quotas surtout avec des aloyaux, les morceaux les plus chers. Il ne calcule pas l'effet sur les prix.",
+  "note_methodo": "L'aloyau est la partie du bœuf qui donne le filet, le faux-filet et le rumsteck. Première barre : 2018, Union à 28. Prévisions : 2030, Union à 27, sur le texte de 2019. La hausse ne vient pas seulement de l'accord : le rapport suppose aussi que l'Union produira 8 % de bœuf en moins."
+}

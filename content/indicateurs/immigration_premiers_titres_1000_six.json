@@ -1,0 +1,37 @@
+{
+  "id": "immigration_premiers_titres_1000_six",
+  "titre": "Les mêmes six pays, pour 1 000 habitants, 2025",
+  "unite": "titres pour 1 000 habitants",
+  "serie": [
+    {
+      "periode": "Espagne",
+      "valeur": 12.9
+    },
+    {
+      "periode": "Allemagne",
+      "valeur": 7.2
+    },
+    {
+      "periode": "Pologne",
+      "valeur": 12.8
+    },
+    {
+      "periode": "Italie",
+      "valeur": 7.3
+    },
+    {
+      "periode": "France",
+      "valeur": 5.5
+    },
+    {
+      "periode": "Portugal",
+      "valeur": 27.3
+    }
+  ],
+  "source_ids": [
+    "imm_eurostat_resfirst",
+    "imm_eurostat_pop"
+  ],
+  "nature": "fait",
+  "note_methodo": "Calcul : premiers titres de 2025 divisés par la population au 1er janvier (Eurostat). La moyenne de l'Union est de 8,6. Le Portugal a changé sa façon de compter en 2025 : son chiffre est à prendre avec prudence."
+}

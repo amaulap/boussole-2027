@@ -632,5 +632,939 @@
     "source_ids": [
       "dep_jaune_operateurs_2027"
     ]
+  },
+  {
+    "id": "smi_smic",
+    "terme": "Smic",
+    "variantes": [
+      "SMIC"
+    ],
+    "definition": "Le salaire horaire minimum que tout employeur doit payer en France. Il est fixé en brut, à l'heure.",
+    "pourquoi": "Il sert de plancher à tous les salaires et de base au calcul des réductions de cotisations.",
+    "theme_ids": [
+      "economie"
+    ],
+    "source_ids": [
+      "smi_sp_f2300"
+    ]
+  },
+  {
+    "id": "smi_coup_de_pouce",
+    "terme": "Coup de pouce",
+    "variantes": [
+      "coups de pouce"
+    ],
+    "definition": "Une hausse du Smic décidée par le gouvernement, en plus de la hausse automatique.",
+    "pourquoi": "C'est l'objet de la question : la hausse automatique, elle, est prévue par la loi.",
+    "theme_ids": [
+      "economie"
+    ],
+    "source_ids": [
+      "smi_an_3350",
+      "smi_decret_2026"
+    ]
+  },
+  {
+    "id": "smi_allegement",
+    "terme": "Allègements de cotisations",
+    "variantes": [
+      "allègement de cotisations",
+      "réductions de cotisations",
+      "réduction de cotisations"
+    ],
+    "definition": "Une baisse des cotisations payées par l'employeur. Elle est maximale au niveau du Smic, puis diminue quand le salaire monte.",
+    "pourquoi": "Elle réduit le coût d'un salarié, mais aussi les recettes publiques.",
+    "theme_ids": [
+      "economie",
+      "finances"
+    ],
+    "source_ids": [
+      "smi_experts_2025"
+    ]
+  },
+  {
+    "id": "smi_prime_activite",
+    "terme": "Prime d'activité",
+    "variantes": [
+      "prime d’activité"
+    ],
+    "definition": "Une aide de l'État qui complète les revenus des travailleurs modestes. Elle dépend des revenus de tout le foyer.",
+    "pourquoi": "Quand le salaire augmente, elle diminue : le gain final est plus petit que la hausse de salaire.",
+    "theme_ids": [
+      "economie"
+    ],
+    "source_ids": [
+      "smi_ofce_prime_2024",
+      "smi_experts_2025"
+    ]
+  },
+  {
+    "id": "smi_salaire_median",
+    "terme": "Salaire médian",
+    "variantes": [
+      "salaires médians"
+    ],
+    "definition": "Le salaire qui partage les salariés en deux moitiés : l'une gagne plus, l'autre gagne moins.",
+    "pourquoi": "Il sert à dire si un salaire minimum est haut ou bas par rapport aux autres salaires du pays.",
+    "theme_ids": [
+      "economie"
+    ],
+    "source_ids": [
+      "smi_ocde_ratio",
+      "smi_experts_2025"
+    ]
+  },
+  {
+    "id": "cla_ecart_type",
+    "terme": "Écart-type",
+    "variantes": [
+      "écarts-types"
+    ],
+    "definition": "Une mesure de la dispersion des notes entre élèves. Elle sert à comparer des tests différents : gagner 10 % d’un écart-type, c’est passer du 50e au 54e rang sur 100.",
+    "pourquoi": "C’est l’unité des études sur l’école : elle dit si un effet est petit ou grand.",
+    "theme_ids": [
+      "education"
+    ],
+    "source_ids": [
+      "cla_cae113"
+    ]
+  },
+  {
+    "id": "cla_education_prioritaire",
+    "terme": "Éducation prioritaire",
+    "variantes": [
+      "REP+",
+      "REP"
+    ],
+    "definition": "Des écoles et collèges qui reçoivent plus de moyens, car leurs élèves cumulent des difficultés sociales et scolaires. Les REP+ sont ceux où elles sont les plus fortes.",
+    "pourquoi": "Un écolier et un collégien sur cinq y sont scolarisés, et c’est là que les classes ont le plus rétréci.",
+    "theme_ids": [
+      "education"
+    ],
+    "source_ids": [
+      "cla_depp_ep2026",
+      "cla_an1600"
+    ]
+  },
+  {
+    "id": "cla_dedoublement",
+    "terme": "Dédoublement",
+    "variantes": [
+      "classes dédoublées",
+      "classe dédoublée",
+      "dédoubler"
+    ],
+    "definition": "Couper une classe en deux, avec un enseignant pour chaque moitié et un objectif d’environ 12 élèves.",
+    "pourquoi": "C’est la plus grande baisse du nombre d’élèves par classe menée en France, et la plus étudiée.",
+    "theme_ids": [
+      "education"
+    ],
+    "source_ids": [
+      "cla_an1600",
+      "cla_depp_synthese8"
+    ]
+  },
+  {
+    "id": "cla_cae",
+    "terme": "Conseil d'analyse économique",
+    "variantes": [
+      "Conseil d’analyse économique",
+      "CAE"
+    ],
+    "definition": "Un groupe d’économistes placé auprès du Premier ministre. Il éclaire les choix économiques du gouvernement.",
+    "pourquoi": "Il a comparé ce que rapportent plusieurs façons de dépenser l’argent de l’école.",
+    "theme_ids": [
+      "education"
+    ],
+    "source_ids": [
+      "cla_cae84"
+    ]
+  },
+  {
+    "id": "loy_zone_tendue",
+    "terme": "Zone tendue",
+    "variantes": [
+      "zone tendue",
+      "zones tendues"
+    ],
+    "definition": "Territoire où l'on cherche beaucoup plus de logements qu'il n'y en a. La liste est fixée par l'État : 1 434 communes, dans 47 agglomérations.",
+    "pourquoi": "Dans ces communes, la hausse du loyer entre deux locataires est limitée. Mais il n'y a un plafond de loyer que dans une petite partie d'entre elles.",
+    "theme_ids": [
+      "logement"
+    ],
+    "source_ids": [
+      "loy_ccomptes_2026"
+    ]
+  },
+  {
+    "id": "loy_irl",
+    "terme": "Indice de référence des loyers (IRL)",
+    "variantes": [
+      "IRL",
+      "indice de référence des loyers"
+    ],
+    "definition": "Indice publié par l'Insee tous les trois mois. Il fixe la hausse maximale du loyer pendant un bail.",
+    "pourquoi": "L'IRL limite la hausse d'un loyer, pas son niveau de départ.",
+    "theme_ids": [
+      "logement"
+    ],
+    "source_ids": [
+      "loy_insee_irl",
+      "loy_ccomptes_2026"
+    ]
+  },
+  {
+    "id": "loy_loyer_reference",
+    "terme": "Loyer de référence",
+    "variantes": [
+      "loyer de référence",
+      "loyers de référence"
+    ],
+    "definition": "Loyer médian au m² des logements comparables d'un quartier. Le plafond est ce loyer augmenté de 20 %.",
+    "pourquoi": "C'est lui qui détermine le loyer maximal dans les villes où les loyers sont encadrés.",
+    "theme_ids": [
+      "logement"
+    ],
+    "source_ids": [
+      "loy_senat_47"
+    ]
+  },
+  {
+    "id": "loy_complement_loyer",
+    "terme": "Complément de loyer",
+    "variantes": [
+      "complément de loyer"
+    ],
+    "definition": "Somme qu'un propriétaire peut ajouter au-dessus du plafond si le logement a un atout rare, de confort ou d'emplacement.",
+    "pourquoi": "Un loyer au-dessus du plafond n'est donc pas toujours illégal.",
+    "theme_ids": [
+      "logement"
+    ],
+    "source_ids": [
+      "loy_service_public",
+      "loy_senat_47"
+    ]
+  },
+  {
+    "id": "ret_age_legal",
+    "terme": "Âge légal",
+    "variantes": [
+      "âge d'ouverture des droits",
+      "âges légaux"
+    ],
+    "definition": "L'âge à partir duquel on a le droit de prendre sa retraite, sauf départ anticipé. Il ne garantit pas une pension complète.",
+    "pourquoi": "C'est lui que la loi de 2023 fait passer peu à peu de 62 à 64 ans.",
+    "theme_ids": [
+      "retraites"
+    ],
+    "source_ids": [
+      "ret_cor_2026",
+      "ret_ccomptes_2025"
+    ]
+  },
+  {
+    "id": "ret_duree_cotisation",
+    "terme": "Durée de cotisation",
+    "variantes": [
+      "durées de cotisation",
+      "durée d'assurance"
+    ],
+    "definition": "Le temps de carrière demandé pour une pension complète. Il se compte en trimestres : 172 trimestres font 43 ans. Certaines périodes sans emploi comptent aussi, comme le chômage indemnisé ou la maladie.",
+    "pourquoi": "Sans cette durée, partir à l'âge légal fait baisser la pension.",
+    "theme_ids": [
+      "retraites"
+    ],
+    "source_ids": [
+      "ret_cor_2026",
+      "ret_drees_decote"
+    ]
+  },
+  {
+    "id": "ret_taux_plein",
+    "terme": "Taux plein",
+    "variantes": [],
+    "definition": "La pension est calculée sans décote. On y a droit avec la durée de cotisation demandée, ou à 67 ans dans tous les cas.",
+    "pourquoi": "À 67 ans, une carrière courte donne quand même une pension plus petite, car elle est calculée selon la durée cotisée.",
+    "theme_ids": [
+      "retraites"
+    ],
+    "source_ids": [
+      "ret_drees_decote",
+      "ret_ccomptes_2025"
+    ]
+  },
+  {
+    "id": "ret_decote",
+    "terme": "Décote",
+    "variantes": [],
+    "definition": "Une baisse définitive de la pension quand on part avant d'avoir assez cotisé et avant 67 ans : 1,25 % par trimestre manquant au régime général, dans la limite de 12 trimestres pour les personnes nées à partir de 1969.",
+    "pourquoi": "Elle pousse beaucoup de gens à partir après l'âge légal.",
+    "theme_ids": [
+      "retraites"
+    ],
+    "source_ids": [
+      "ret_drees_decote"
+    ]
+  },
+  {
+    "id": "ret_cor",
+    "terme": "Conseil d'orientation des retraites",
+    "variantes": [
+      "COR"
+    ],
+    "definition": "Un organisme public d'expertise et de concertation, chargé de suivre l'avenir du système de retraite. Il publie un rapport chaque année.",
+    "pourquoi": "Ses chiffres servent de base au débat, mais ils dépendent d'hypothèses sur l'emploi, les naissances et la croissance.",
+    "theme_ids": [
+      "retraites"
+    ],
+    "source_ids": [
+      "ret_cor_2026",
+      "ret_ccomptes_2026"
+    ]
+  },
+  {
+    "id": "med_ars",
+    "terme": "Agence régionale de santé",
+    "variantes": [
+      "agences régionales de santé",
+      "ARS"
+    ],
+    "definition": "Le service de l'État qui organise les soins dans chaque région : hôpitaux, cabinets, prévention.",
+    "pourquoi": "C'est elle qui dessine les zones qui manquent de médecins, et qui donnerait l'autorisation de s'installer.",
+    "theme_ids": [
+      "sante"
+    ],
+    "source_ids": [
+      "med_senat_rapport",
+      "med_senat_petite_loi"
+    ]
+  },
+  {
+    "id": "med_liberal",
+    "terme": "Médecin libéral",
+    "variantes": [
+      "médecins libéraux",
+      "généralistes libéraux",
+      "spécialistes libéraux"
+    ],
+    "definition": "Un médecin à son compte, payé pour ses consultations. Il n'a pas d'employeur, contrairement à un médecin salarié.",
+    "pourquoi": "C'est surtout son choix de lieu d'installation qui est en débat.",
+    "theme_ids": [
+      "sante"
+    ],
+    "source_ids": [
+      "med_senat_rapport",
+      "med_cnom_atlas"
+    ]
+  },
+  {
+    "id": "med_traitant_def",
+    "terme": "Médecin traitant",
+    "variantes": [
+      "médecins traitants"
+    ],
+    "definition": "Le médecin que tu as déclaré à la Sécurité sociale. Il te suit et t'oriente vers les spécialistes.",
+    "pourquoi": "Sans lui, les consultations sont moins bien remboursées.",
+    "theme_ids": [
+      "sante"
+    ],
+    "source_ids": [
+      "med_senat_rapport"
+    ]
+  },
+  {
+    "id": "med_numerus",
+    "terme": "Numerus clausus",
+    "variantes": [],
+    "definition": "La limite nationale du nombre d'étudiants admis en médecine. Créée en 1971, elle a été supprimée en 2020.",
+    "pourquoi": "Elle explique une partie du manque de médecins d'aujourd'hui.",
+    "theme_ids": [
+      "sante"
+    ],
+    "source_ids": [
+      "med_senat_rapport"
+    ]
+  },
+  {
+    "id": "ukr_avoirs_russes",
+    "terme": "avoirs russes immobilisés",
+    "variantes": [
+      "avoirs russes gelés",
+      "avoirs russes"
+    ],
+    "definition": "Argent et titres de l’État russe, placés à l’étranger et bloqués depuis 2022. La Russie en reste propriétaire, mais elle ne peut pas les utiliser.",
+    "pourquoi": "On distingue l’argent lui-même et les revenus qu’il rapporte : seuls ces revenus servent aujourd’hui à aider l’Ukraine.",
+    "theme_ids": [
+      "europe"
+    ],
+    "source_ids": [
+      "ukr_kiel_222"
+    ]
+  },
+  {
+    "id": "ukr_garanties",
+    "terme": "garanties de sécurité",
+    "variantes": [
+      "garantie de sécurité"
+    ],
+    "definition": "Promesses faites à un pays pour éviter une nouvelle attaque : armes, formation, présence de soldats ou engagement à réagir.",
+    "pourquoi": "Leur contenu est au cœur des discussions sur la fin de la guerre en Ukraine.",
+    "theme_ids": [
+      "europe"
+    ],
+    "source_ids": [
+      "ukr_berlin",
+      "ukr_conseil_ue"
+    ]
+  },
+  {
+    "id": "pes_neonicotinoide",
+    "terme": "Néonicotinoïde",
+    "variantes": [
+      "néonicotinoïdes"
+    ],
+    "definition": "Famille d'insecticides qui agissent sur le système nerveux des insectes. Exemple : l'acétamipride.",
+    "pourquoi": "La France interdit toute la famille ; l'Union européenne en approuve encore un.",
+    "theme_ids": [
+      "agriculture"
+    ],
+    "source_ids": [
+      "pes_ce_avis_2026"
+    ]
+  },
+  {
+    "id": "pes_substance_active",
+    "terme": "Substance active",
+    "variantes": [
+      "substances actives"
+    ],
+    "definition": "La molécule qui agit dans un pesticide. Le produit vendu la mélange à d'autres ingrédients.",
+    "pourquoi": "L'Union approuve la substance ; chaque pays autorise le produit.",
+    "theme_ids": [
+      "agriculture"
+    ],
+    "source_ids": [
+      "pes_ce_avis_2026"
+    ]
+  },
+  {
+    "id": "pes_anses",
+    "terme": "Anses",
+    "variantes": [],
+    "definition": "Agence publique française qui évalue les risques pour la santé et l'environnement. Elle autorise les produits pesticides en France.",
+    "pourquoi": "C'est elle qui accorde ou refuse les exceptions prévues par la loi de 2026.",
+    "theme_ids": [
+      "agriculture"
+    ],
+    "source_ids": [
+      "pes_ce_avis_2026",
+      "pes_loi_2026"
+    ]
+  },
+  {
+    "id": "pes_efsa",
+    "terme": "EFSA",
+    "variantes": [],
+    "definition": "Autorité européenne de sécurité des aliments. Elle évalue les substances ; la Commission européenne décide ensuite avec les États.",
+    "pourquoi": "Ses avis servent d'appui aux deux camps du débat.",
+    "theme_ids": [
+      "agriculture"
+    ],
+    "source_ids": [
+      "pes_ce_avis_2026",
+      "pes_efsa_2025"
+    ]
+  },
+  {
+    "id": "pes_jaunisse",
+    "terme": "Jaunisse de la betterave",
+    "variantes": [
+      "jaunisse"
+    ],
+    "definition": "Maladie de la betterave transmise par des pucerons. Elle peut faire baisser fortement la récolte.",
+    "pourquoi": "C'est la menace invoquée pour demander une exception pour la betterave.",
+    "theme_ids": [
+      "agriculture"
+    ],
+    "source_ids": [
+      "pes_inrae_2026"
+    ]
+  },
+  {
+    "id": "dfs_lpm",
+    "terme": "Loi de programmation militaire",
+    "variantes": [
+      "LPM",
+      "loi militaire"
+    ],
+    "definition": "Une loi qui prévoit, sur plusieurs années, l'argent et les moyens des armées.",
+    "pourquoi": "Elle fixe une direction, mais chaque budget annuel doit la confirmer.",
+    "theme_ids": [
+      "europe"
+    ],
+    "source_ids": [
+      "dfs_lpm2026",
+      "dfs_senat_2027"
+    ]
+  },
+  {
+    "id": "dfs_otan",
+    "terme": "OTAN",
+    "variantes": [],
+    "definition": "Une alliance militaire de pays d'Europe et d'Amérique du Nord. La France en fait partie.",
+    "pourquoi": "Ses membres se fixent des objectifs communs de dépenses de défense.",
+    "theme_ids": [
+      "europe"
+    ],
+    "source_ids": [
+      "dfs_sipri",
+      "dfs_otan_page"
+    ]
+  },
+  {
+    "id": "dfs_dissuasion",
+    "terme": "Dissuasion nucléaire",
+    "variantes": [
+      "dissuasion"
+    ],
+    "definition": "Le fait de posséder l'arme nucléaire pour décourager un autre pays d'attaquer.",
+    "pourquoi": "Elle représente 7,9 milliards d'euros dans le projet de budget 2027, sans la solde des militaires.",
+    "theme_ids": [
+      "europe"
+    ],
+    "source_ids": [
+      "dfs_senat_2027"
+    ]
+  },
+  {
+    "id": "dfs_report",
+    "terme": "Report de charges",
+    "variantes": [
+      "dépenses reportées"
+    ],
+    "definition": "Des dépenses dont le travail est déjà fait, mais qui seront payées l'année suivante.",
+    "pourquoi": "Plus il est élevé, moins il reste de marge au début de l'année suivante.",
+    "theme_ids": [
+      "europe"
+    ],
+    "source_ids": [
+      "dfs_senat_2027"
+    ]
+  },
+  {
+    "id": "pro_circonscription",
+    "terme": "Circonscription",
+    "variantes": [
+      "circonscriptions"
+    ],
+    "definition": "Un morceau du territoire où l'on vote pour élire un ou plusieurs députés. Aujourd'hui, la France en compte 577, et chacune élit un seul député.",
+    "pourquoi": "Plus une circonscription élit de députés, plus les sièges peuvent suivre les voix.",
+    "theme_ids": [
+      "institutions"
+    ],
+    "source_ids": [
+      "pro_an_fiche3",
+      "pro_british_academy"
+    ]
+  },
+  {
+    "id": "pro_scrutin_majoritaire",
+    "terme": "Scrutin majoritaire",
+    "variantes": [],
+    "definition": "Une règle où la personne ou la liste qui a le plus de voix gagne, et où les autres n'ont pas de siège. En France, les députés sont élus ainsi, en deux tours au plus.",
+    "pourquoi": "C'est la règle actuelle, celle que la proportionnelle remplacerait ou compléterait.",
+    "theme_ids": [
+      "institutions"
+    ],
+    "source_ids": [
+      "pro_an_fiche3",
+      "pro_an_rapport_615"
+    ]
+  },
+  {
+    "id": "pro_majorite_absolue",
+    "terme": "Majorité absolue",
+    "variantes": [],
+    "definition": "Plus de la moitié. À l'Assemblée nationale, qui a 577 sièges, c'est 289 députés.",
+    "pourquoi": "Un parti qui l'a peut faire voter ses lois sans alliés.",
+    "theme_ids": [
+      "institutions"
+    ],
+    "source_ids": [
+      "pro_an_fiche3"
+    ]
+  },
+  {
+    "id": "pro_coalition",
+    "terme": "Coalition",
+    "variantes": [
+      "coalitions"
+    ],
+    "definition": "Un accord entre plusieurs partis pour gouverner ensemble, quand aucun n'a assez de sièges tout seul.",
+    "pourquoi": "Avec la proportionnelle, les partis ont plus souvent besoin de s'allier pour gouverner.",
+    "theme_ids": [
+      "institutions"
+    ],
+    "source_ids": [
+      "pro_terranova",
+      "pro_carey_hix"
+    ]
+  },
+  {
+    "id": "imm_premier_titre_sejour",
+    "terme": "premier titre de séjour",
+    "variantes": [
+      "premiers titres de séjour",
+      "premier titre",
+      "premiers titres"
+    ],
+    "definition": "Document donné pour la première fois à une personne d'un pays hors Union européenne pour l'autoriser à vivre en France. On compte aussi une personne dont l'ancien titre a expiré depuis plus d'un an.",
+    "pourquoi": "Ce n'est ni une arrivée, ni un visa, ni un renouvellement : les quatre nombres sont très différents.",
+    "theme_ids": [
+      "immigration"
+    ],
+    "source_ids": [
+      "imm_insee_debat"
+    ]
+  },
+  {
+    "id": "imm_immigre",
+    "terme": "immigré",
+    "variantes": [
+      "immigrés",
+      "immigrée",
+      "immigrées"
+    ],
+    "definition": "Personne née étrangère à l'étranger et qui vit en France. Elle reste immigrée même si elle devient française.",
+    "pourquoi": "Un étranger n'est pas toujours immigré, et un immigré n'est pas toujours étranger.",
+    "theme_ids": [
+      "immigration"
+    ],
+    "source_ids": [
+      "imm_insee_debat"
+    ]
+  },
+  {
+    "id": "imm_protection_subsidiaire",
+    "terme": "protection subsidiaire",
+    "variantes": [],
+    "definition": "Protection donnée à une personne qui n'a pas le statut de réfugié, mais qui risque dans son pays une menace grave, comme la torture, la peine de mort ou les violences d'une guerre.",
+    "pourquoi": "Selon les chiffres provisoires, ces titres ont plus que doublé entre 2024 et 2025.",
+    "theme_ids": [
+      "immigration"
+    ],
+    "source_ids": [
+      "imm_ccomptes_2020",
+      "imm_dgef_rapport_2025"
+    ]
+  },
+  {
+    "id": "imm_solde_migratoire",
+    "terme": "solde migratoire",
+    "variantes": [],
+    "definition": "Nombre de personnes arrivées dans un pays moins nombre de personnes parties, sur une période.",
+    "pourquoi": "Il compte aussi les Français qui partent et qui reviennent : il ne mesure pas seulement l'immigration.",
+    "theme_ids": [
+      "immigration"
+    ],
+    "source_ids": [
+      "imm_insee_ip2107"
+    ]
+  },
+  {
+    "id": "ame_aide_medicale",
+    "terme": "aide médicale d'État",
+    "variantes": [
+      "aide médicale de l'État",
+      "AME"
+    ],
+    "definition": "Aide qui paie les soins de personnes étrangères sans titre de séjour, présentes en France depuis au moins trois mois et avec peu de ressources.",
+    "pourquoi": "Elle ne concerne ni les demandeurs d'asile, ni les immigrés avec un titre de séjour.",
+    "theme_ids": [
+      "immigration"
+    ],
+    "source_ids": [
+      "ame_senat_plf2027"
+    ]
+  },
+  {
+    "id": "ame_soins_urgents_def",
+    "terme": "soins urgents",
+    "variantes": [],
+    "definition": "Pour une personne sans titre qui n'a pas l'AME : soins sans lesquels sa vie ou sa santé serait gravement menacée. Ils comprennent aussi la grossesse, les soins des mineurs et ceux qui évitent une contagion.",
+    "pourquoi": "Ils sont déjà payés, sans durée de présence exigée. Tout le débat porte sur les autres soins.",
+    "theme_ids": [
+      "immigration"
+    ],
+    "source_ids": [
+      "ame_senat_plf2027",
+      "ame_rapport_2023"
+    ]
+  },
+  {
+    "id": "ame_accord_prealable",
+    "terme": "accord préalable",
+    "variantes": [
+      "accords préalables"
+    ],
+    "definition": "Accord que l'assurance maladie doit donner avant un soin pour qu'il soit pris en charge.",
+    "pourquoi": "Il permet de filtrer certains soins sans les supprimer de la liste.",
+    "theme_ids": [
+      "immigration"
+    ],
+    "source_ids": [
+      "ame_rapport_2023"
+    ]
+  },
+  {
+    "id": "rsa_mot_rsa",
+    "terme": "RSA",
+    "variantes": [
+      "revenu de solidarité active"
+    ],
+    "definition": "Un revenu minimum versé aux foyers qui ont très peu de ressources, en général à partir de 25 ans.",
+    "pourquoi": "C'est l'aide dont on discute ici. Elle ne dépend pas d'un travail passé, contrairement à l'allocation chômage.",
+    "theme_ids": [
+      "retraites"
+    ],
+    "source_ids": [
+      "rsa_sp_dossier"
+    ]
+  },
+  {
+    "id": "rsa_mot_contrat",
+    "terme": "Contrat d'engagement",
+    "variantes": [
+      "contrat d’engagement"
+    ],
+    "definition": "Un document signé par la personne et l'organisme qui la suit. Il fixe leurs engagements et un plan d'action.",
+    "pourquoi": "C'est lui qui prévoit les heures d'activité. Ne pas le respecter peut entraîner une sanction.",
+    "theme_ids": [
+      "retraites"
+    ],
+    "source_ids": [
+      "rsa_code_travail"
+    ]
+  },
+  {
+    "id": "rsa_mot_non_recours",
+    "terme": "Non-recours",
+    "variantes": [],
+    "definition": "Le fait de ne pas toucher une aide à laquelle on a droit.",
+    "pourquoi": "Une aide peut exister sans atteindre toutes les personnes qu'elle vise.",
+    "theme_ids": [
+      "retraites"
+    ],
+    "source_ids": [
+      "rsa_drees_nonrecours"
+    ]
+  },
+  {
+    "id": "rsa_mot_contrat_aide",
+    "terme": "Contrat aidé",
+    "variantes": [
+      "contrats aidés"
+    ],
+    "definition": "Un emploi dont l'État ou une collectivité paie une partie du coût.",
+    "pourquoi": "Dans l'essai français, une grande part des emplois durables gagnés vient de ces contrats.",
+    "theme_ids": [
+      "retraites"
+    ],
+    "source_ids": [
+      "rsa_ipp_dares"
+    ]
+  },
+  {
+    "id": "fdv_soins_palliatifs",
+    "terme": "soins palliatifs",
+    "variantes": [
+      "soin palliatif"
+    ],
+    "definition": "Soins qui soulagent la douleur et accompagnent une personne gravement malade et ses proches, sans chercher à guérir la maladie.",
+    "pourquoi": "Ils peuvent commencer tôt dans la maladie : ils ne sont pas réservés aux derniers jours.",
+    "theme_ids": [
+      "sante"
+    ],
+    "source_ids": [
+      "fdv_sp_loi"
+    ]
+  },
+  {
+    "id": "fdv_unite_palliatifs",
+    "terme": "unité de soins palliatifs",
+    "variantes": [
+      "unités de soins palliatifs"
+    ],
+    "definition": "Service d'hôpital entièrement consacré aux soins palliatifs.",
+    "pourquoi": "Un département sans unité peut avoir des lits de soins palliatifs dans d'autres services, ou des équipes mobiles.",
+    "theme_ids": [
+      "sante"
+    ],
+    "source_ids": [
+      "fdv_atlas"
+    ]
+  },
+  {
+    "id": "fdv_sedation",
+    "terme": "sédation profonde et continue",
+    "variantes": [
+      "sédation profonde"
+    ],
+    "definition": "Endormir profondément, jusqu'à son décès, une personne gravement malade dont la souffrance ne peut plus être soulagée.",
+    "pourquoi": "Elle est permise depuis 2016, quand la mort est attendue à court terme. Son but est de soulager.",
+    "theme_ids": [
+      "sante"
+    ],
+    "source_ids": [
+      "fdv_cnspfv_sedation"
+    ]
+  },
+  {
+    "id": "fdv_directives",
+    "terme": "directives anticipées",
+    "variantes": [
+      "directive anticipée"
+    ],
+    "definition": "Écrit où un adulte dit ce qu'il veut pour sa fin de vie, au cas où il ne pourrait plus s'exprimer.",
+    "pourquoi": "Elles comptent pour refuser un traitement. Elles ne permettent pas de demander une aide à mourir.",
+    "theme_ids": [
+      "sante"
+    ],
+    "source_ids": [
+      "fdv_cc",
+      "fdv_cnspfv_refus"
+    ]
+  },
+  {
+    "id": "fdv_clause",
+    "terme": "clause de conscience",
+    "variantes": [],
+    "definition": "Droit d'un professionnel de refuser un acte contraire à ses convictions.",
+    "pourquoi": "Ici, le soignant qui refuse doit le dire tout de suite et orienter vers d'autres professionnels.",
+    "theme_ids": [
+      "sante"
+    ],
+    "source_ids": [
+      "fdv_texte",
+      "fdv_cc"
+    ]
+  },
+  {
+    "id": "mer_mercosur",
+    "terme": "Mercosur",
+    "variantes": [],
+    "definition": "Marché commun créé en 1991 en Amérique du Sud. L'accord avec l'Union concerne l'Argentine, le Brésil, le Paraguay et l'Uruguay. La Bolivie l'a rejoint en 2024, sans être dans l'accord.",
+    "pourquoi": "C'est l'autre partie de l'accord : ces pays négocient ensemble, comme ceux de l'Union.",
+    "theme_ids": [
+      "economie"
+    ],
+    "source_ids": [
+      "mer_douane_t3"
+    ]
+  },
+  {
+    "id": "mer_droit_douane",
+    "terme": "Droit de douane",
+    "variantes": [
+      "Droits de douane"
+    ],
+    "definition": "Taxe payée quand un produit entre dans un pays. Un droit de 35 % ajoute 35 euros à un produit de 100 euros.",
+    "pourquoi": "C'est ce que l'accord baisse ou supprime, des deux côtés.",
+    "theme_ids": [
+      "economie"
+    ],
+    "source_ids": [
+      "mer_douane_t3"
+    ]
+  },
+  {
+    "id": "mer_clause_sauvegarde",
+    "terme": "Clause de sauvegarde",
+    "variantes": [
+      "Enquête de sauvegarde"
+    ],
+    "definition": "Règle qui permet de rétablir pour un temps des droits de douane quand des importations causent un préjudice grave à un secteur.",
+    "pourquoi": "C'est le frein de secours prévu pour les agriculteurs européens.",
+    "theme_ids": [
+      "economie"
+    ],
+    "source_ids": [
+      "mer_reg_687"
+    ]
+  },
+  {
+    "id": "mer_application_provisoire",
+    "terme": "Application provisoire",
+    "variantes": [
+      "Appliqué à titre provisoire"
+    ],
+    "definition": "Un accord signé commence à s'appliquer avant la fin de toutes les étapes d'adoption.",
+    "pourquoi": "C'est la situation de l'accord commercial depuis le 1er mai 2026.",
+    "theme_ids": [
+      "economie"
+    ],
+    "source_ids": [
+      "mer_cjue_135"
+    ]
+  },
+  {
+    "id": "mer_aloyau",
+    "terme": "Aloyau",
+    "variantes": [
+      "Aloyaux"
+    ],
+    "definition": "Partie du bœuf qui donne les morceaux les plus chers, comme le filet et le faux-filet.",
+    "pourquoi": "C'est là que la concurrence du Mercosur serait la plus forte selon le rapport français de 2020.",
+    "theme_ids": [
+      "economie"
+    ],
+    "source_ids": [
+      "mer_ambec"
+    ]
+  },
+  {
+    "id": "ric_quorum",
+    "terme": "Quorum",
+    "variantes": [
+      "participation minimale"
+    ],
+    "definition": "Nombre minimum de votants, ou de oui, pour qu'un vote compte. En Italie, un référendum pour supprimer une loi ne vaut que si plus de la moitié des inscrits votent.",
+    "pourquoi": "Un quorum évite qu'une petite partie du pays décide. Mais il permet aussi de faire échouer un vote en restant chez soi.",
+    "theme_ids": [
+      "institutions"
+    ],
+    "source_ids": [
+      "ric_senat_lc274"
+    ]
+  },
+  {
+    "id": "ric_conseil_constitutionnel",
+    "terme": "Conseil constitutionnel",
+    "variantes": [],
+    "definition": "L'institution qui vérifie que les lois respectent la Constitution. Une loi jugée contraire à la Constitution ne peut pas s'appliquer.",
+    "pourquoi": "Avant un référendum d'initiative partagée, il vérifie le sujet et le contenu du texte.",
+    "theme_ids": [
+      "institutions"
+    ],
+    "source_ids": [
+      "ric_constitution"
+    ]
+  },
+  {
+    "id": "ric_rip",
+    "terme": "Référendum d'initiative partagée",
+    "variantes": [
+      "référendums d'initiative partagée",
+      "initiative partagée"
+    ],
+    "definition": "Une procédure lancée par un cinquième des parlementaires, puis soutenue par un dixième des électeurs. Si les deux assemblées examinent le texte, il n'y a pas de référendum.",
+    "pourquoi": "C'est ce qui existe aujourd'hui en France. Les citoyens peuvent soutenir un texte, mais pas le lancer seuls.",
+    "theme_ids": [
+      "institutions"
+    ],
+    "source_ids": [
+      "ric_constitution",
+      "ric_rip19"
+    ]
   }
 ]

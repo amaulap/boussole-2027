@@ -1,0 +1,40 @@
+{
+  "id": "logement_annonces_au_dessus_plafond_paris",
+  "titre": "Annonces de location au-dessus du plafond de loyer, à Paris",
+  "unite": "% des annonces",
+  "serie": [
+    {
+      "periode": "Juil. 2018 – juin 2019",
+      "valeur": 46.2
+    },
+    {
+      "periode": "Juil. 2019 – juin 2020",
+      "valeur": 44.7
+    },
+    {
+      "periode": "Juil. 2020 – juin 2021",
+      "valeur": 40.3
+    },
+    {
+      "periode": "Juil. 2021 – juin 2022",
+      "valeur": 36.2
+    },
+    {
+      "periode": "Juil. 2022 – juin 2023",
+      "valeur": 38.0
+    },
+    {
+      "periode": "Juil. 2023 – juin 2024",
+      "valeur": 43.2
+    },
+    {
+      "periode": "Juil. 2024 – juin 2025",
+      "valeur": 48.6
+    }
+  ],
+  "source_ids": [
+    "loy_apur_2026"
+  ],
+  "nature": "fait",
+  "note_methodo": "Annonces du groupe SeLoger, logements vides et meublés. Le plafond s'applique depuis juillet 2019 ; pour l'année d'avant, l'étude a pris les seuils de juillet 2019. Dépasser le plafond n'est pas toujours illégal : un complément de loyer est permis pour un logement hors du commun. L'étude y voit donc un maximum du non-respect. Elle porte sur les loyers demandés, pas sur les baux signés."
+}

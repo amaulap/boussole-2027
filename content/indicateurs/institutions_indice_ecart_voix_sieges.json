@@ -1,0 +1,77 @@
+{
+  "id": "institutions_indice_ecart_voix_sieges",
+  "titre": "Écart d'ensemble entre les voix et les sièges aux législatives françaises",
+  "unite": "indice",
+  "serie": [
+    {
+      "periode": "1962",
+      "valeur": 15.0
+    },
+    {
+      "periode": "1967",
+      "valeur": 10.0
+    },
+    {
+      "periode": "1968",
+      "valeur": 19.2
+    },
+    {
+      "periode": "1973",
+      "valeur": 11.0
+    },
+    {
+      "periode": "1978",
+      "valeur": 6.4
+    },
+    {
+      "periode": "1981",
+      "valeur": 15.9
+    },
+    {
+      "periode": "1986",
+      "valeur": 7.0
+    },
+    {
+      "periode": "1988",
+      "valeur": 11.8
+    },
+    {
+      "periode": "1993",
+      "valeur": 24.6
+    },
+    {
+      "periode": "1997",
+      "valeur": 17.7
+    },
+    {
+      "periode": "2002",
+      "valeur": 22.9
+    },
+    {
+      "periode": "2007",
+      "valeur": 13.7
+    },
+    {
+      "periode": "2012",
+      "valeur": 17.8
+    },
+    {
+      "periode": "2017",
+      "valeur": 20.8
+    },
+    {
+      "periode": "2022",
+      "valeur": 12.7
+    },
+    {
+      "periode": "2024",
+      "valeur": 7.2
+    }
+  ],
+  "source_ids": [
+    "pro_cpds",
+    "pro_cpds_codebook"
+  ],
+  "nature": "fait",
+  "note_methodo": "Indice de Gallagher, calculé par des universitaires. À zéro, chaque parti a exactement la part de sièges correspondant à sa part de voix. Plus il monte, plus les deux s'éloignent. Il compte tous les partis, pas seulement le premier. 1986 est la seule élection à la proportionnelle de la série ; toutes les autres sont au scrutin majoritaire à deux tours. L'indice change un peu selon la façon de regrouper les partis alliés."
+}

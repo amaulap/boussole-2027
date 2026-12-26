@@ -1,0 +1,57 @@
+{
+  "id": "europe_ukraine_aide_pays",
+  "titre": "Aide militaire directe à l’Ukraine, par pays, de janvier 2022 à octobre 2026",
+  "unite": "milliards d’euros",
+  "serie": [
+    {
+      "periode": "États-Unis",
+      "valeur": 65.0
+    },
+    {
+      "periode": "Allemagne",
+      "valeur": 25.4
+    },
+    {
+      "periode": "Royaume-Uni",
+      "valeur": 16.9
+    },
+    {
+      "periode": "Danemark",
+      "valeur": 10.7
+    },
+    {
+      "periode": "Pays-Bas",
+      "valeur": 10.1
+    },
+    {
+      "periode": "Suède",
+      "valeur": 9.2
+    },
+    {
+      "periode": "Norvège",
+      "valeur": 7.5
+    },
+    {
+      "periode": "France",
+      "valeur": 6.2
+    },
+    {
+      "periode": "Pologne",
+      "valeur": 4.4
+    },
+    {
+      "periode": "Italie",
+      "valeur": 3.0
+    },
+    {
+      "periode": "Espagne",
+      "valeur": 1.5
+    }
+  ],
+  "source_ids": [
+    "ukr_kiel",
+    "ukr_kiel_methode"
+  ],
+  "nature": "fait",
+  "note_methodo": "Aide allouée d’État à État : promise pour un usage précis, mais pas toujours livrée. Le matériel ancien est compté au prix fort, souvent celui du neuf. Les prêts et fonds européens ne sont pas répartis entre les pays. Sélection de pays."
+}

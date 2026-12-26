@@ -1,0 +1,84 @@
+{
+  "id": "immigration_part_immigres",
+  "titre": "Part des immigrés dans la population de la France",
+  "unite": "% de la population",
+  "serie": [
+    {
+      "periode": "1921",
+      "valeur": 3.7
+    },
+    {
+      "periode": "1926",
+      "valeur": 5.7
+    },
+    {
+      "periode": "1931",
+      "valeur": 6.6
+    },
+    {
+      "periode": "1936",
+      "valeur": 5.6
+    },
+    {
+      "periode": "1946",
+      "valeur": 5.0
+    },
+    {
+      "periode": "1954",
+      "valeur": 5.4
+    },
+    {
+      "periode": "1962",
+      "valeur": 6.2
+    },
+    {
+      "periode": "1968",
+      "valeur": 6.5
+    },
+    {
+      "periode": "1975",
+      "valeur": 7.4
+    },
+    {
+      "periode": "1982",
+      "valeur": 7.4
+    },
+    {
+      "periode": "1990",
+      "valeur": 7.3
+    },
+    {
+      "periode": "1999",
+      "valeur": 7.3
+    },
+    {
+      "periode": "2006",
+      "valeur": 8.1
+    },
+    {
+      "periode": "2010",
+      "valeur": 8.5
+    },
+    {
+      "periode": "2015",
+      "valeur": 9.3
+    },
+    {
+      "periode": "2020",
+      "valeur": 10.2
+    },
+    {
+      "periode": "2023",
+      "valeur": 10.7
+    },
+    {
+      "periode": "2025",
+      "valeur": 11.6
+    }
+  ],
+  "source_ids": [
+    "imm_insee_serie"
+  ],
+  "nature": "fait",
+  "note_methodo": "Insee, recensements et estimations. Un immigré est une personne née étrangère à l'étranger et qui vit en France : elle le reste si elle devient française. 2025 est provisoire. L'Insee a amélioré sa collecte en 2024 : les chiffres d'avant ne sont pas directement comparables, et une partie de la hausse entre 2023 et 2025 vient de là. Le territoire change aussi : France métropolitaine jusqu'en 1982, France hors Mayotte jusqu'en 2013, France entière ensuite."
+}

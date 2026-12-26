@@ -145,5 +145,226 @@
         ]
       }
     ]
+  },
+  {
+    "id": "economie",
+    "titre": "Économie & travail",
+    "description": "Salaires, chômage, aides aux entreprises et commerce avec le reste du monde.",
+    "icone": "🛠️",
+    "ordre": 4,
+    "chapitres": [
+      {
+        "titre": "Les salaires",
+        "questions": [
+          {
+            "id": "economie_smic",
+            "court": "Le Smic",
+            "icone": "💶"
+          }
+        ]
+      },
+      {
+        "titre": "Le commerce",
+        "questions": [
+          {
+            "id": "economie_mercosur",
+            "court": "L'accord Mercosur",
+            "icone": "🚢"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sante",
+    "titre": "Santé",
+    "description": "Accès aux médecins, hôpital, remboursements et fin de vie.",
+    "icone": "🩺",
+    "ordre": 5,
+    "chapitres": [
+      {
+        "titre": "Trouver un médecin",
+        "questions": [
+          {
+            "id": "sante_regulation_installation",
+            "court": "L'installation des médecins",
+            "icone": "📍"
+          }
+        ]
+      },
+      {
+        "titre": "La fin de vie",
+        "questions": [
+          {
+            "id": "sante_aide_a_mourir",
+            "court": "L'aide à mourir",
+            "icone": "🕊️"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "immigration",
+    "titre": "Immigration",
+    "description": "Titres de séjour, nationalité, travail et droits sociaux des étrangers.",
+    "icone": "🛂",
+    "ordre": 6,
+    "chapitres": [
+      {
+        "titre": "Entrer et rester",
+        "questions": [
+          {
+            "id": "immigration_titres_sejour",
+            "court": "Les titres de séjour",
+            "icone": "🪪"
+          }
+        ]
+      },
+      {
+        "titre": "Soins et droits sociaux",
+        "questions": [
+          {
+            "id": "immigration_ame",
+            "court": "L'aide médicale d'État",
+            "icone": "💊"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "retraites",
+    "titre": "Retraites & protection sociale",
+    "description": "Âge de départ, niveau des pensions et aides sociales : qui cotise, qui reçoit.",
+    "icone": "🪑",
+    "ordre": 7,
+    "chapitres": [
+      {
+        "titre": "La retraite",
+        "questions": [
+          {
+            "id": "retraites_age_legal",
+            "court": "L'âge de départ",
+            "icone": "🎂"
+          }
+        ]
+      },
+      {
+        "titre": "Les aides",
+        "questions": [
+          {
+            "id": "retraites_rsa_activite",
+            "court": "Le RSA",
+            "icone": "🤲"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "education",
+    "titre": "Éducation",
+    "description": "École, collège, université : moyens, organisation et égalité des chances.",
+    "icone": "🎒",
+    "ordre": 8,
+    "chapitres": [
+      {
+        "titre": "L'école",
+        "questions": [
+          {
+            "id": "education_effectifs_classe",
+            "court": "La taille des classes",
+            "icone": "🏫"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "europe",
+    "titre": "Europe, défense & monde",
+    "description": "Armée, Ukraine, alliances et place de la France dans l'Union européenne.",
+    "icone": "🌍",
+    "ordre": 9,
+    "chapitres": [
+      {
+        "titre": "La défense",
+        "questions": [
+          {
+            "id": "europe_defense_budget",
+            "court": "Le budget de la défense",
+            "icone": "🛡️"
+          },
+          {
+            "id": "europe_aide_ukraine",
+            "court": "L'aide à l'Ukraine",
+            "icone": "🤝"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "logement",
+    "titre": "Logement",
+    "description": "Loyers, construction, logement social et rénovation.",
+    "icone": "🏠",
+    "ordre": 10,
+    "chapitres": [
+      {
+        "titre": "Se loger",
+        "questions": [
+          {
+            "id": "logement_encadrement_loyers",
+            "court": "Le plafond des loyers",
+            "icone": "🔑"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "institutions",
+    "titre": "Institutions & démocratie",
+    "description": "Élections, référendums et pouvoirs du Parlement et du Président.",
+    "icone": "🗳️",
+    "ordre": 11,
+    "chapitres": [
+      {
+        "titre": "Voter",
+        "questions": [
+          {
+            "id": "institutions_proportionnelle",
+            "court": "La proportionnelle",
+            "icone": "🗳️"
+          },
+          {
+            "id": "institutions_ric",
+            "court": "Le référendum citoyen",
+            "icone": "✍️"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "agriculture",
+    "titre": "Agriculture & alimentation",
+    "description": "Pesticides, revenus des agriculteurs, eau et contenu de l'assiette.",
+    "icone": "🌾",
+    "ordre": 12,
+    "chapitres": [
+      {
+        "titre": "Cultiver",
+        "questions": [
+          {
+            "id": "agriculture_pesticides",
+            "court": "Les pesticides",
+            "icone": "🌾"
+          }
+        ]
+      }
+    ]
   }
 ]

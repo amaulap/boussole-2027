@@ -1,0 +1,180 @@
+{
+  "id": "education_classe_college",
+  "titre": "Élèves par classe au collège",
+  "unite": "élèves par classe",
+  "serie": [
+    {
+      "periode": "2015",
+      "valeur": 25.3
+    },
+    {
+      "periode": "2016",
+      "valeur": 25.1
+    },
+    {
+      "periode": "2017",
+      "valeur": 25.2
+    },
+    {
+      "periode": "2018",
+      "valeur": 25.3
+    },
+    {
+      "periode": "2019",
+      "valeur": 25.4
+    },
+    {
+      "periode": "2020",
+      "valeur": 25.6
+    },
+    {
+      "periode": "2021",
+      "valeur": 25.6
+    },
+    {
+      "periode": "2022",
+      "valeur": 25.6
+    },
+    {
+      "periode": "2023",
+      "valeur": 25.9
+    },
+    {
+      "periode": "2024",
+      "valeur": 25.8
+    }
+  ],
+  "source_ids": [
+    "cla_ocde_classes"
+  ],
+  "nature": "fait",
+  "note_methodo": "OCDE, public et privé. L’année est celle de la fin de l’année scolaire : 2024 veut dire 2023-2024. La moyenne de 25 pays de l’Union européenne est de 20,7 en 2024. La Belgique, l’Irlande et les Pays-Bas manquent. Les cours en petits groupes ne sont pas pris en compte, et leur place varie selon les pays.",
+  "comparaisons_ue": [
+    {
+      "pays": "ES",
+      "valeur": 25.0,
+      "periode": "2024",
+      "source_id": "cla_ocde_classes"
+    },
+    {
+      "pays": "DE",
+      "valeur": 23.4,
+      "periode": "2024",
+      "source_id": "cla_ocde_classes"
+    },
+    {
+      "pays": "CZ",
+      "valeur": 21.7,
+      "periode": "2024",
+      "source_id": "cla_ocde_classes"
+    },
+    {
+      "pays": "LT",
+      "valeur": 21.7,
+      "periode": "2024",
+      "source_id": "cla_ocde_classes"
+    },
+    {
+      "pays": "PT",
+      "valeur": 21.6,
+      "periode": "2024",
+      "source_id": "cla_ocde_classes"
+    },
+    {
+      "pays": "SE",
+      "valeur": 21.6,
+      "periode": "2024",
+      "source_id": "cla_ocde_classes"
+    },
+    {
+      "pays": "GR",
+      "valeur": 21.5,
+      "periode": "2024",
+      "source_id": "cla_ocde_classes"
+    },
+    {
+      "pays": "AT",
+      "valeur": 21.3,
+      "periode": "2024",
+      "source_id": "cla_ocde_classes"
+    },
+    {
+      "pays": "SI",
+      "valeur": 20.8,
+      "periode": "2024",
+      "source_id": "cla_ocde_classes"
+    },
+    {
+      "pays": "SK",
+      "valeur": 20.5,
+      "periode": "2024",
+      "source_id": "cla_ocde_classes"
+    },
+    {
+      "pays": "BG",
+      "valeur": 20.5,
+      "periode": "2024",
+      "source_id": "cla_ocde_classes"
+    },
+    {
+      "pays": "HU",
+      "valeur": 20.3,
+      "periode": "2024",
+      "source_id": "cla_ocde_classes"
+    },
+    {
+      "pays": "RO",
+      "valeur": 20.0,
+      "periode": "2024",
+      "source_id": "cla_ocde_classes"
+    },
+    {
+      "pays": "IT",
+      "valeur": 19.9,
+      "periode": "2024",
+      "source_id": "cla_ocde_classes"
+    },
+    {
+      "pays": "EE",
+      "valeur": 19.5,
+      "periode": "2024",
+      "source_id": "cla_ocde_classes"
+    },
+    {
+      "pays": "FI",
+      "valeur": 19.4,
+      "periode": "2024",
+      "source_id": "cla_ocde_classes"
+    },
+    {
+      "pays": "DK",
+      "valeur": 19.3,
+      "periode": "2024",
+      "source_id": "cla_ocde_classes"
+    },
+    {
+      "pays": "LU",
+      "valeur": 18.7,
+      "periode": "2024",
+      "source_id": "cla_ocde_classes"
+    },
+    {
+      "pays": "HR",
+      "valeur": 18.2,
+      "periode": "2024",
+      "source_id": "cla_ocde_classes"
+    },
+    {
+      "pays": "PL",
+      "valeur": 17.8,
+      "periode": "2024",
+      "source_id": "cla_ocde_classes"
+    },
+    {
+      "pays": "LV",
+      "valeur": 17.5,
+      "periode": "2024",
+      "source_id": "cla_ocde_classes"
+    }
+  ]
+}

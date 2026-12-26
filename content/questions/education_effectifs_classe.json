@@ -1,0 +1,578 @@
+{
+  "id": "education_effectifs_classe",
+  "theme_id": "education",
+  "intitule": "Faut-il faire de la baisse du nombre d’élèves par classe la priorité du budget de l’Éducation nationale ?",
+  "contexte": "À la rentrée 2025, une classe compte en moyenne 21,1 élèves à l’école élémentaire, 25,7 au collège et 30,2 au lycée général et technologique. En éducation prioritaire, les classes de CP et de CE1 ont été coupées en deux à partir de 2017. Le nombre d’élèves baisserait de 13 % entre 2025 et 2035 : garder les postes suffit alors à réduire les classes, les supprimer dégage de l’argent pour autre chose. Le budget 2027, adopté le 18 décembre 2026 avec l’article 49.3, attend la décision du Conseil constitutionnel.",
+  "indicateurs": [
+    "education_classe_niveau",
+    "education_classe_college",
+    "education_classe_elementaire",
+    "education_eleves_par_enseignant"
+  ],
+  "question_estimation": {
+    "indicateur_id": "education_classe_niveau",
+    "enonce": "Selon toi, combien d’élèves compte en moyenne une classe d’école élémentaire en France, à la rentrée 2025 ?",
+    "periode": "École élémentaire"
+  },
+  "arguments_pour": [
+    {
+      "texte": "À l’école primaire, les études les plus solides trouvent le plus souvent un progrès, plus fort pour les élèves de milieux défavorisés. En France, couper en deux les CP et CE1 des écoles REP+ a fait progresser les élèves plus que dans des écoles comparables. En fin de CE1, ce gain équivaut à 38 % de leur retard de départ en maths et à 16 % en français. À l’entrée en sixième, l’effet avait disparu pour la première génération. Il existe en maths, plus faible, pour les deux suivantes.",
+      "conclusion": "Pour ce camp, peu de mesures ont un effet aussi bien établi sur les élèves : il faut l’étendre.",
+      "nature": "fait",
+      "source_ids": [
+        "cla_cae113",
+        "cla_depp_synthese8",
+        "cla_depp_ep2026"
+      ]
+    },
+    {
+      "texte": "La France a 25,8 élèves par classe au collège, contre 20,7 en moyenne dans 25 pays de l’Union européenne (2024). Or elle compterait 1,5 million d’élèves de moins en 2035 qu’en 2025. Avec autant d’enseignants, la taille des classes baisserait sans créer de postes.",
+      "conclusion": "Pour ce camp, c’est une occasion rare de rattraper les voisins : il faut garder les postes.",
+      "nature": "projection",
+      "source_ids": [
+        "cla_ocde_classes",
+        "eff_senat_ecole"
+      ]
+    },
+    {
+      "texte": "Le Conseil d’analyse économique estime que couper en deux les classes du primaire se rembourse à long terme : de meilleurs acquis, puis de meilleurs salaires et plus de recettes publiques. Il faudrait environ 45 ans. C’est fragile : le calcul suppose que l’effet du CP se retrouve dans les salaires, alors qu’il s’affaiblit ensuite. Avec une estimation plus basse de l’effet, la dépense n’est plus remboursée, même si le gain pour la société reste élevé, selon les auteurs.",
+      "conclusion": "Pour ce camp, c’est un investissement, pas une simple dépense.",
+      "nature": "projection",
+      "source_ids": [
+        "cla_cae113",
+        "cla_cae114",
+        "cla_depp_ep2026"
+      ]
+    }
+  ],
+  "arguments_contre": [
+    {
+      "texte": "Dans une comparaison du Conseil d’analyse économique, 60 heures de soutien par un étudiant ou un assistant coûtent 874 € par élève aidé et par an. Couper une classe de primaire en deux coûte 2 856 € par élève. Le gain moyen aux tests est environ deux fois plus élevé avec le soutien. Mais il ne vise que des élèves en difficulté, alors que la petite classe profite à tous. Les auteurs jugent les deux dépenses utiles.",
+      "conclusion": "Pour ce camp, aider directement les élèves en difficulté fait plus avec moins d’argent.",
+      "nature": "projection",
+      "source_ids": [
+        "cla_cae114",
+        "cla_cae84"
+      ]
+    },
+    {
+      "texte": "Après 15 ans de métier, le salaire prévu pour un enseignant du primaire est inférieur de près de 13 000 dollars par an à la moyenne de l’Union européenne, à prix comparables. Le salaire moyen vraiment versé, primes comprises et toutes anciennetés confondues, est inférieur d’environ 3 700 dollars (France : 2023). Et dans les collèges et lycées publics, 9,8 % des heures de cours n’ont pas eu lieu en 2024-2025, surtout faute de remplaçants.",
+      "conclusion": "Pour ce camp, il faut d’abord un professeur bien payé devant chaque classe : les postes libérés doivent servir à cela.",
+      "nature": "fait",
+      "source_ids": [
+        "eff_senat_ecole",
+        "cla_senat_730"
+      ]
+    },
+    {
+      "texte": "Couper en deux les classes de l’éducation prioritaire, de la grande section au CE1, mobilise près de 16 000 postes et 800 millions d’euros par an. À l’entrée en sixième, aucun effet durable n’est trouvé en français, et l’effet en maths est faible. Au collège, l’effet d’une classe plus petite est moins sûr : certaines études n’en trouvent aucun.",
+      "conclusion": "Pour ce camp, le prix est trop élevé et le résultat trop incertain pour en faire la priorité à tous les niveaux.",
+      "nature": "fait",
+      "source_ids": [
+        "cla_ccomptes_ep",
+        "cla_depp_ep2026",
+        "cla_cae113"
+      ]
+    }
+  ],
+  "consensus_experts": "partiel",
+  "consensus_note": "Les synthèses citées, dont plusieurs ont un auteur commun, s’accordent sur un effet positif au primaire, plus fort pour les élèves défavorisés et pour les fortes baisses, même si quelques études sérieuses n’en trouvent pas. L’effet au collège est moins sûr. Les économistes ne s’accordent pas sur le rang à donner à cette dépense : le Conseil d’analyse économique la recommande au primaire, d’autres chercheurs préfèrent le soutien individuel ou la qualité des enseignants.",
+  "consensus_source_ids": [
+    "cla_cae113",
+    "cla_cae84",
+    "cla_ipp28",
+    "cla_iza_jepsen",
+    "cla_depp_synthese8"
+  ],
+  "cout_estime": null,
+  "arbitrage_avec": [
+    "finances_effectifs_fp",
+    "finances_depense_publique"
+  ],
+  "date_maj": "2026-12-25",
+  "parcours": {
+    "enjeu": "La France a de moins en moins d’enfants à l’école. Si on garde autant de professeurs, les classes deviennent plus petites ; si on en garde moins, l’argent peut servir à autre chose. Alors, faut-il d’abord réduire les classes, ou d’abord mieux payer, mieux remplacer et mieux aider ?",
+    "paris": [
+      {
+        "type": "curseur",
+        "id": "elementaire",
+        "indicateur_id": "education_classe_niveau",
+        "periode": "École élémentaire",
+        "enonce": "À la rentrée 2025, combien d’élèves y a-t-il en moyenne dans une classe d’école élémentaire, du CP au CM2 ?",
+        "min": 10,
+        "max": 40,
+        "pas": 0.1,
+        "lecon": "Une classe de 30, c’est la moyenne du lycée général et technologique, pas celle de l’école. Et une moyenne cache de gros écarts : environ 13 élèves dans un CP d’éducation prioritaire, 23 en CM2.",
+        "cartes": [
+          "cla_qui",
+          "cla_idee_surchargees"
+        ]
+      },
+      {
+        "type": "classement",
+        "id": "college",
+        "indicateur_id": "education_classe_college",
+        "periode": "2024",
+        "enonce": "Au collège, où se place la France en Europe pour le nombre d’élèves par classe ?",
+        "lecon": "La France a les classes de collège les plus remplies des pays de l’Union européenne qui ont des données. Une partie des cours s’y fait en groupes plus petits, ce que ce chiffre ne montre pas.",
+        "cartes": [
+          "cla_ailleurs",
+          "cla_deux_chiffres"
+        ]
+      },
+      {
+        "type": "curseur",
+        "id": "par_enseignant",
+        "indicateur_id": "education_eleves_par_enseignant",
+        "periode": "2024",
+        "enonce": "Autre mesure : on divise tous les élèves de l’école élémentaire par tous ses enseignants. Combien d’élèves par enseignant en France, en 2024 ?",
+        "min": 5,
+        "max": 30,
+        "pas": 0.1,
+        "lecon": "C’est moins que dans une classe, car tous les enseignants n’ont pas une classe à eux toute la semaine. La moyenne de l’Union européenne est de 13,3. Quand on te donne un chiffre, demande toujours lequel des deux c’est.",
+        "cartes": [
+          "cla_deux_chiffres"
+        ]
+      }
+    ],
+    "reperes": [
+      {
+        "texte": "À la rentrée 2025, une classe compte en moyenne 21,1 élèves à l’école élémentaire, 25,7 au collège et 30,2 au lycée général et technologique.",
+        "source_ids": [
+          "cla_rers2026"
+        ],
+        "cartes": [
+          "cla_qui"
+        ]
+      },
+      {
+        "texte": "Le nombre d’élèves baisserait de 1,5 million entre 2025 et 2035, soit 13 %. C’est une prévision.",
+        "source_ids": [
+          "eff_senat_ecole"
+        ],
+        "cartes": [
+          "cla_demographie"
+        ]
+      },
+      {
+        "texte": "Dans les écoles les plus défavorisées (REP+), les CP et CE1 coupés en deux ont fait progresser les élèves. À l’entrée en sixième, il reste un effet en maths pour les générations récentes, rien de durable en français.",
+        "source_ids": [
+          "cla_depp_synthese8",
+          "cla_depp_ep2026"
+        ],
+        "cartes": [
+          "cla_dedoublement"
+        ]
+      },
+      {
+        "texte": "Avec la grande section, cette mesure mobilise près de 16 000 postes et coûte environ 800 millions d’euros par an.",
+        "source_ids": [
+          "cla_ccomptes_ep"
+        ],
+        "cartes": [
+          "cla_cout"
+        ]
+      }
+    ],
+    "voies": {
+      "titre": "À toi de choisir : où mettre l’argent ?",
+      "intro": "Le Conseil d’analyse économique a comparé plusieurs façons d’aider les élèves. Ces calculs viennent d’une seule équipe. Choisis une option et regarde ce qu’elle coûte et ce qu’elle rapporte. Le gain se lit en pourcentage d’un écart-type : 10 %, c’est passer du 50e au 54e rang sur 100.",
+      "criteres": [
+        {
+          "libelle": "Coût par élève aidé",
+          "unite": "euros",
+          "precision": "Par an ; pour la formation, par élève et par formation suivie."
+        },
+        {
+          "libelle": "Gain moyen aux tests",
+          "unite": "% d’un écart-type",
+          "precision": "À court terme. Une seule étude pour chaque petite classe, plusieurs pour le reste."
+        }
+      ],
+      "options": [
+        {
+          "id": "primaire",
+          "titre": "Couper en deux les classes du primaire",
+          "cadre": "Une classe passe de 22 à 11 élèves pendant un an, avec un enseignant de plus.",
+          "valeurs": [
+            2856,
+            17.8
+          ],
+          "revers": "ce gain est extrapolé : en CP très défavorisé, on a mesuré 9 à 14 % pour environ 7 élèves de moins. Et l’effet s’affaiblit avec le temps. Il faut aussi des enseignants et des salles.",
+          "interet": "toute la classe en profite, sans avoir à choisir des élèves.",
+          "cartes": [
+            "cla_dedoublement",
+            "cla_effet"
+          ]
+        },
+        {
+          "id": "college",
+          "titre": "Couper en deux les classes du collège",
+          "cadre": "Une classe passe de 26 à 13 élèves pendant un an, avec les enseignants en plus.",
+          "valeurs": [
+            2723,
+            12.6
+          ],
+          "revers": "ce gain est calculé, pas mesuré, et incertain : l’estimation basse est zéro.",
+          "interet": "c’est au collège que les classes françaises sont les plus remplies par rapport à l’Europe.",
+          "cartes": [
+            "cla_effet",
+            "cla_ailleurs"
+          ]
+        },
+        {
+          "id": "tutorat_prof",
+          "titre": "Du soutien par un enseignant",
+          "cadre": "60 heures dans l’année, en plus des cours. Le coût est compté pour un élève à la fois ; le gain vient d’études de soutien seul ou en petit groupe.",
+          "valeurs": [
+            2981,
+            50
+          ],
+          "revers": "il faut trouver des enseignants disponibles, et seuls les élèves choisis en profitent.",
+          "interet": "c’est le plus fort gain moyen de cette comparaison.",
+          "cartes": [
+            "cla_autres_usages"
+          ]
+        },
+        {
+          "id": "tutorat_etudiant",
+          "titre": "Du soutien par un étudiant ou un assistant",
+          "cadre": "60 heures dans l’année, payées sur la base du salaire minimum. Le coût est compté pour un élève à la fois ; le gain vient d’études de soutien seul ou en petit groupe.",
+          "valeurs": [
+            874,
+            40
+          ],
+          "revers": "il faut recruter et encadrer beaucoup de monde, et l’effet à grande échelle en France n’est pas connu.",
+          "interet": "un gain élevé pour un coût bas.",
+          "cartes": [
+            "cla_autres_usages"
+          ]
+        },
+        {
+          "id": "formation",
+          "titre": "Former longuement les enseignants",
+          "cadre": "Une formation de 80 heures, soit 14 jours, pour l’enseignant de la classe.",
+          "valeurs": [
+            619,
+            12.4
+          ],
+          "revers": "la durée compte : les formations de 3 jours n’ont pas d’effet mesuré.",
+          "interet": "un coût bas par élève.",
+          "cartes": [
+            "cla_autres_usages",
+            "cla_remplacements"
+          ]
+        }
+      ],
+      "limites": "ce sont des ordres de grandeur. Pour les petites classes, le gain vient à chaque fois d’une seule étude française : des CP très défavorisés, et des classes de troisième. Les élèves aidés ne sont pas les mêmes : le soutien vise des élèves en difficulté, une petite classe concerne tout le monde. Au primaire, une forte baisse a été étudiée. Au collège, non : le gain est calculé à partir de petits écarts entre classes. La comparaison ne chiffre ni une hausse générale des salaires, ni de meilleurs remplacements.",
+      "source_ids": [
+        "cla_cae114",
+        "cla_cae113"
+      ]
+    },
+    "cartes": [
+      "cla_deux_chiffres",
+      "cla_plafond",
+      "cla_origine",
+      "cla_demographie",
+      "cla_effet",
+      "cla_dedoublement",
+      "cla_qui",
+      "cla_territoires",
+      "cla_cout",
+      "cla_autres_usages",
+      "cla_salaires",
+      "cla_remplacements",
+      "cla_decision",
+      "cla_ailleurs",
+      "cla_ailleurs_essais",
+      "cla_idee_surchargees",
+      "cla_idee_moins_profs",
+      "cla_desaccords"
+    ],
+    "debat": [
+      {
+        "sujet": "Est-ce que ça marche ?",
+        "pour": 0,
+        "accroche_pour": "Au primaire, les élèves progressent, surtout les plus défavorisés.",
+        "contre": 2,
+        "accroche_contre": "C’est cher, et l’effet est incertain au collège et absent en français en sixième.",
+        "cartes": [
+          "cla_effet",
+          "cla_dedoublement",
+          "cla_ailleurs_essais"
+        ]
+      },
+      {
+        "sujet": "Que faire des postes libérés ?",
+        "pour": 1,
+        "accroche_pour": "Garder les postes suffit à réduire les classes.",
+        "contre": 1,
+        "accroche_contre": "Ils peuvent financer de meilleurs salaires et des remplaçants.",
+        "cartes": [
+          "cla_demographie",
+          "cla_salaires",
+          "cla_remplacements"
+        ]
+      },
+      {
+        "sujet": "Le meilleur usage de l’argent",
+        "pour": 2,
+        "accroche_pour": "De petites classes au primaire pourraient se rembourser à très long terme.",
+        "contre": 0,
+        "accroche_contre": "Le soutien aux élèves en difficulté coûte moins et rapporte plus aux tests.",
+        "cartes": [
+          "cla_autres_usages",
+          "cla_cout"
+        ]
+      }
+    ]
+  },
+  "positions": [
+    {
+      "candidat_id": "parti_rn",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_renaissance",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lfi",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_ps",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lr",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_ecologistes",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_modem",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_horizons",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_pcf",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_udr",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_place_publique",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_generation_ecologie",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lutte_ouvriere",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_equinoxe",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_nouvelle_energie",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_reconquete",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_marine_le_pen",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_jean_luc_melenchon",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_raphael_glucksmann",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_gabriel_attal",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_edouard_philippe",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_bruno_retailleau",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_fabien_roussel",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_nathalie_arthaud",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_anasse_kazib",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_delphine_batho",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_antoine_mikolajczak",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_clara_egger",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_juan_branco",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_natacha_polony",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_dominique_de_villepin",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_david_lisnard",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_nicolas_dupont_aignan",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_florian_philippot",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_eric_zemmour",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    }
+  ]
+}

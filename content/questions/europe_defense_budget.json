@@ -1,0 +1,614 @@
+{
+  "id": "europe_defense_budget",
+  "theme_id": "europe",
+  "intitule": "Faut-il augmenter le budget de la défense plus que ce que la loi prévoit déjà jusqu'en 2030 ?",
+  "contexte": "La loi de programmation militaire de 2023 prévoyait 400 milliards d'euros pour 2024-2030, sans les pensions. La loi du 16 août 2026 a porté ce total à 436 milliards : 63,3 milliards en 2027, puis 75,7 milliards en 2030. Le budget 2027, adopté par l'article 49.3 et soumis au Conseil constitutionnel, suit à peu près cette hausse. La loi vise aussi 3,5 % du PIB en 2035, comme l'OTAN, mais ne prévoit pas les crédits après 2030. La question porte sur une hausse plus forte que cette trajectoire.",
+  "indicateurs": [
+    "europe_budget_defense",
+    "europe_depenses_otan_pib",
+    "europe_defense_usages",
+    "europe_defense_factures_reportees",
+    "finances_depense_1000"
+  ],
+  "question_estimation": {
+    "indicateur_id": "europe_budget_defense",
+    "enonce": "Selon toi, combien de milliards d'euros la loi prévoit-elle pour la défense en 2030, sans les pensions ?",
+    "periode": "2030"
+  },
+  "arguments_pour": [
+    {
+      "texte": "En 2025, les pays de l'OTAN se sont engagés à consacrer au moins 3,5 % de leur PIB à la défense en 2035. La trajectoire française mène à 2,5 ou 2,6 % en 2030. Selon un rapport du Sénat, pour avancer à un rythme régulier, il manquerait plus de 7 milliards d'euros par an en 2030. Le reste du chemin devrait alors être fait en cinq ans.",
+      "conclusion": "Pour ce camp, mieux vaut accélérer maintenant que promettre un effort plus brutal après 2030.",
+      "nature": "projection",
+      "source_ids": [
+        "dfs_otan_page",
+        "dfs_senat_lpm"
+      ]
+    },
+    {
+      "texte": "L'État juge « particulièrement élevé » le risque d'une guerre majeure en Europe d'ici 2030. Or l'armée est passée de 686 à 254 avions de chasse et de 1 349 à 222 chars entre 1991 et 2021. La loi de 2026 renforce les munitions et les drones, mais elle ne change presque pas le nombre de grands équipements prévus.",
+      "conclusion": "Pour ce camp, la hausse prévue répare des manques, sans donner une armée capable de tenir longtemps.",
+      "nature": "fait",
+      "source_ids": [
+        "dfs_senat_2027",
+        "dfs_senat_lpm_syn"
+      ]
+    },
+    {
+      "texte": "Pouvoir se défendre est la condition de toutes les autres libertés. Un pays qui dépend d'un allié lointain pour sa sécurité ne décide pas vraiment seul de son avenir. Et une armée solide sert d'abord à ne pas avoir à combattre.",
+      "conclusion": "Pour ce camp, la sécurité passe avant d'autres dépenses, même utiles.",
+      "nature": "valeur",
+      "source_ids": []
+    }
+  ],
+  "arguments_contre": [
+    {
+      "texte": "La hausse déjà prévue pèse sur le reste. Selon un avis de mars 2026 du Haut Conseil des finances publiques, pour tenir les engagements européens, les dépenses hors lois de programmation et intérêts pourraient augmenter d'au plus 11 milliards d'euros en 2027, sans impôt nouveau. Elles avaient augmenté de 36 milliards en 2025. Et le déficit public est prévu à 5,0 % du PIB en 2027.",
+      "conclusion": "Pour ce camp, aller plus loin se paierait par moins de services publics, plus d'impôts ou plus de dette.",
+      "nature": "projection",
+      "source_ids": [
+        "dfs_hcfp",
+        "bud_lf_2027"
+      ]
+    },
+    {
+      "texte": "Plus d'argent ne donne pas automatiquement une meilleure armée. En 2024, un rapport du Sénat jugeait que l'effort d'entretien n'avait pas assez amélioré la disponibilité du matériel, et ces chiffres ne sont plus publics. Les dépenses reportées sur l'année suivante ont doublé entre 2022 et 2025, à 8,08 milliards d'euros, même si leur part du budget a un peu baissé en 2025.",
+      "conclusion": "Pour ce camp, il faut d'abord bien utiliser la hausse déjà votée, et montrer ses résultats.",
+      "nature": "fait",
+      "source_ids": [
+        "dfs_senat_2027",
+        "dfs_senat_exec"
+      ]
+    },
+    {
+      "texte": "La sécurité d'un pays tient aussi à ses hôpitaux, à ses écoles, à la lutte contre le changement climatique et à la diplomatie. Et quand chacun s'arme parce que l'autre s'arme, la méfiance peut grandir des deux côtés.",
+      "conclusion": "Pour ce camp, un effort plus grand encore donnerait trop de place à la réponse militaire.",
+      "nature": "valeur",
+      "source_ids": []
+    }
+  ],
+  "consensus_experts": "partiel",
+  "consensus_note": "Les études s'accordent sur un point : une hausse des dépenses militaires soutient en général l'activité à court terme, et le résultat dépend beaucoup du financement et de la part achetée à l'étranger. À long terme, une étude trouve que la production baisse si on la finance par des impôts sur le travail ou le capital. Les études divergent sur l'ampleur. Pour les dépenses publiques en général, l'OFCE cite des estimations de 0,3 à 2 euros de PIB pour un euro dépensé. Le Haut Conseil des finances publiques souligne que la hausse déjà prévue impose un fort effort au reste des dépenses. Aucune étude ne peut dire quel niveau de défense est le bon : cela dépend du danger estimé et des priorités de chacun.",
+  "consensus_source_ids": [
+    "dfs_kiel",
+    "dfs_ofce",
+    "dfs_bdf",
+    "dfs_hcfp"
+  ],
+  "cout_estime": {
+    "min": 7,
+    "max": 7,
+    "unite": "Md€/an",
+    "source_ids": [
+      "dfs_senat_lpm"
+    ],
+    "note": "Montant en 2030 : ce qu'il faudrait ajouter à la loi pour avancer à un rythme régulier vers 3,5 % du PIB en 2035. Le rapport du Sénat écrit « plus de 7 milliards » : c'est donc un minimum pour ce scénario. Calcul de mai 2026. Une hausse plus petite ou plus grande est possible. C'est l'écart de la seule année 2030 : il est plus petit avant."
+  },
+  "arbitrage_avec": [
+    "finances_deficit_3pct",
+    "finances_depense_publique"
+  ],
+  "date_maj": "2026-12-26",
+  "parcours": {
+    "enjeu": "La France dépense de plus en plus pour son armée, surtout depuis la guerre en Ukraine, et une loi prévoit déjà de continuer jusqu'en 2030. Certains veulent aller encore plus loin, d'autres trouvent que cet argent manquerait ailleurs. Et toi, ferais-tu plus que ce qui est prévu ?",
+    "paris": [
+      {
+        "type": "curseur",
+        "id": "mille",
+        "indicateur_id": "finances_depense_1000",
+        "periode": "Défense",
+        "enonce": "Imagine 1 000 euros de dépense publique en 2024, tout compris : retraites, santé, école, armée… Combien vont à la défense ?",
+        "min": 0,
+        "max": 300,
+        "pas": 1,
+        "lecon": "32 euros sur 1 000. L'enseignement en reçoit 89 et la santé 156. Les pensions des militaires sont comptées à part, avec les retraites.",
+        "cartes": [
+          "dfs_usages",
+          "dfs_compter"
+        ]
+      },
+      {
+        "type": "curseur",
+        "id": "budget2030",
+        "indicateur_id": "europe_budget_defense",
+        "periode": "2030",
+        "enonce": "En 2017, le budget de la défense était de 32,7 milliards d'euros, sans les pensions. Combien la loi prévoit-elle pour 2030 ?",
+        "min": 20,
+        "max": 150,
+        "pas": 1,
+        "lecon": "Plus du double de 2017, avant même d'aller plus loin. Une partie de cette hausse vient des prix. Et chaque budget annuel doit encore la confirmer.",
+        "cartes": [
+          "dfs_plus_36",
+          "dfs_decision"
+        ]
+      },
+      {
+        "type": "classement",
+        "id": "europe",
+        "indicateur_id": "europe_depenses_otan_pib",
+        "periode": "2026",
+        "enonce": "Parmi ces onze pays de l'Union européenne, où se place la France en 2026 pour la part de sa richesse consacrée à la défense ?",
+        "lecon": "Huitième sur onze ici, avec 2,22 % du PIB. Sur les 23 pays de l'Union membres de l'OTAN, elle est au milieu. En montant, elle est deuxième de l'Union, derrière l'Allemagne. Et dépenser plus ne veut pas toujours dire être mieux défendu.",
+        "cartes": [
+          "dfs_voisins",
+          "dfs_ir_traine"
+        ]
+      }
+    ],
+    "reperes": [
+      {
+        "texte": "La loi du 16 août 2026 prévoit 436 milliards d'euros pour la défense de 2024 à 2030, sans les pensions. C'est 36 milliards de plus que la loi de 2023.",
+        "source_ids": [
+          "dfs_lpm2026",
+          "dfs_senat_2027"
+        ],
+        "cartes": [
+          "dfs_plus_36",
+          "dfs_decision"
+        ]
+      },
+      {
+        "texte": "Le budget 2027 donne 72,9 milliards à la défense, avec les pensions. Il attend la décision du Conseil constitutionnel (état au 26 décembre 2026).",
+        "source_ids": [
+          "dfs_lf2027",
+          "dep_dossier_eff",
+          "dfs_senat_2027"
+        ],
+        "cartes": [
+          "dfs_usages",
+          "dfs_compter"
+        ]
+      },
+      {
+        "texte": "La France s'est engagée, avec l'OTAN, à consacrer au moins 3,5 % de son PIB à la défense en 2035. Elle en est à 2,22 % en 2026, selon une estimation.",
+        "source_ids": [
+          "dfs_otan_page",
+          "dfs_otan_2026"
+        ],
+        "cartes": [
+          "dfs_otan",
+          "dfs_voisins"
+        ]
+      },
+      {
+        "texte": "Selon un rapport du Sénat de mai 2026, avancer à un rythme régulier vers ces 3,5 % demanderait plus de 7 milliards par an en 2030, en plus de ce que la loi prévoit.",
+        "source_ids": [
+          "dfs_senat_lpm"
+        ],
+        "cartes": [
+          "dfs_financer",
+          "dfs_otan"
+        ]
+      },
+      {
+        "texte": "La hausse déjà prévue oblige à freiner le reste. Selon le Haut Conseil des finances publiques (mars 2026), pour tenir les engagements européens sans impôt nouveau, les autres dépenses publiques, hors intérêts, pourraient augmenter de 11 milliards au plus en 2027, contre 36 milliards en 2025.",
+        "source_ids": [
+          "dfs_hcfp"
+        ],
+        "cartes": [
+          "dfs_financer"
+        ]
+      }
+    ],
+    "voies": {
+      "titre": "À toi de choisir : qui paierait une hausse durable ?",
+      "intro": "Des économistes ont simulé une hausse permanente des dépenses militaires de 1,37 point de PIB. C'est à peu près le passage de 2 à 3,5 %, donc bien plus que les 7 milliards cités plus haut. Voici les six façons de la payer avec un seul levier. Les chiffres montrent l'effet à long terme, par rapport à la situation de départ.",
+      "criteres": [
+        {
+          "libelle": "Production du pays (PIB)",
+          "unite": "%"
+        },
+        {
+          "libelle": "Emploi",
+          "unite": "%"
+        },
+        {
+          "libelle": "Consommation des ménages",
+          "unite": "%"
+        }
+      ],
+      "options": [
+        {
+          "id": "travail",
+          "titre": "Taxer davantage tous les revenus du travail",
+          "cadre": "L'impôt sur le travail monte pour tous ceux qui travaillent.",
+          "valeurs": [
+            -2.9,
+            -2.0,
+            -4.3
+          ],
+          "revers": "c'est le chemin où la consommation, l'emploi et la production baissent le plus. L'écart entre les plus modestes et les plus aisés augmente.",
+          "interet": "l'effort est réparti sur tous ceux qui travaillent, sans modifier les règles de la retraite.",
+          "cartes": [
+            "dfs_financer",
+            "dfs_moi"
+          ]
+        },
+        {
+          "id": "progressif",
+          "titre": "Taxer davantage les hauts salaires",
+          "cadre": "L'impôt sur le travail devient plus progressif : l'effort porte surtout sur les salaires élevés.",
+          "valeurs": [
+            -2.2,
+            1.1,
+            -3.4
+          ],
+          "revers": "les plus aisés épargnent moins, donc l'économie investit moins. La production et la consommation baissent nettement.",
+          "interet": "c'est le chemin qui réduit le plus l'écart de consommation entre les plus modestes et les plus aisés.",
+          "cartes": [
+            "dfs_financer",
+            "dfs_moi"
+          ]
+        },
+        {
+          "id": "capital",
+          "titre": "Taxer davantage le capital",
+          "cadre": "L'impôt monte sur les revenus tirés du capital.",
+          "valeurs": [
+            -1.6,
+            2.1,
+            -2.7
+          ],
+          "revers": "l'investissement recule, et la production avec lui.",
+          "interet": "l'emploi augmente dans ce calcul, et l'écart entre les plus modestes et les plus aisés se réduit un peu.",
+          "cartes": [
+            "dfs_financer"
+          ]
+        },
+        {
+          "id": "consommation",
+          "titre": "Taxer davantage les achats",
+          "cadre": "Une taxe sur la consommation, comme la TVA, augmente.",
+          "valeurs": [
+            0.2,
+            1.2,
+            -1.9
+          ],
+          "revers": "tout le monde paie, même les personnes sans emploi, et la consommation baisse.",
+          "interet": "parmi les impôts testés, c'est celui qui réduit le moins la consommation totale. L'écart entre modestes et aisés change très peu.",
+          "cartes": [
+            "dfs_financer",
+            "dfs_moi"
+          ]
+        },
+        {
+          "id": "pensions",
+          "titre": "Baisser les pensions de retraite",
+          "cadre": "Les pensions versées sont réduites, sans changer l'âge légal.",
+          "valeurs": [
+            1.5,
+            1.1,
+            -1.0
+          ],
+          "revers": "les retraités actuels et futurs perdent du revenu. Après 70 ans, il est difficile de compenser en travaillant.",
+          "interet": "pas d'impôt nouveau, et une baisse de la consommation totale plus faible qu'avec les impôts. L'écart entre modestes et aisés change peu.",
+          "cartes": [
+            "dfs_financer"
+          ]
+        },
+        {
+          "id": "age",
+          "titre": "Reculer l'âge légal de deux ans",
+          "cadre": "Le calcul part d'un âge légal de 63 ans et le porte à 65. La loi actuelle prévoit déjà 64 ans à terme.",
+          "valeurs": [
+            2.2,
+            2.8,
+            0.1
+          ],
+          "revers": "les gens travaillent plus longtemps et perdent du temps de retraite, ce que ces trois chiffres ne montrent pas. L'écart entre modestes et aisés augmente un peu.",
+          "interet": "la consommation totale ne baisse presque pas, car plus de personnes travaillent.",
+          "cartes": [
+            "dfs_financer"
+          ]
+        }
+      ],
+      "limites": "c'est un modèle, pas une prévision, et une seule étude. Elle teste aussi des mélanges, plus réalistes selon les auteurs, que nous ne montrons pas. Le modèle suppose que ceux qui veulent travailler plus trouvent un emploi. L'étude ne teste ni l'emprunt, ni la baisse d'autres dépenses que les pensions. Elle ne mesure pas non plus la sécurité gagnée, le temps libre perdu ou les emplois propres à l'industrie de défense. Selon ses auteurs, aucun chemin ne protège la consommation totale tout en réduisant les écarts.",
+      "source_ids": [
+        "dfs_bdf",
+        "ret_lfss_2026"
+      ]
+    },
+    "debat": [
+      {
+        "sujet": "L'argent",
+        "pour": 0,
+        "accroche_pour": "La promesse faite à l'OTAN demande plus : attendre rendra l'effort plus brutal.",
+        "contre": 0,
+        "accroche_contre": "La hausse prévue oblige déjà à freiner les autres dépenses.",
+        "cartes": [
+          "dfs_otan",
+          "dfs_financer"
+        ]
+      },
+      {
+        "sujet": "La force de l'armée",
+        "pour": 1,
+        "accroche_pour": "Le risque monte, et la loi n'agrandit presque pas l'armée.",
+        "contre": 1,
+        "accroche_contre": "Plus d'argent ne garantit pas une armée plus efficace.",
+        "cartes": [
+          "dfs_plus_36",
+          "dfs_mieux"
+        ]
+      },
+      {
+        "sujet": "Le choix de société",
+        "pour": 2,
+        "accroche_pour": "Sans défense solide, pas de liberté ni d'indépendance.",
+        "contre": 2,
+        "accroche_contre": "La sécurité, c'est aussi l'école, la santé, le climat et la diplomatie.",
+        "cartes": [
+          "dfs_menace",
+          "dfs_desaccords"
+        ]
+      }
+    ],
+    "cartes": [
+      "dfs_usages",
+      "dfs_compter",
+      "dfs_vote_paye",
+      "dfs_histoire",
+      "dfs_menace",
+      "dfs_plus_36",
+      "dfs_moi",
+      "dfs_emplois",
+      "dfs_croissance",
+      "dfs_financer",
+      "dfs_europe_paie",
+      "dfs_mieux",
+      "dfs_decision",
+      "dfs_otan",
+      "dfs_voisins",
+      "dfs_ir_russie",
+      "dfs_ir_traine",
+      "dfs_desaccords"
+    ]
+  },
+  "positions": [
+    {
+      "candidat_id": "parti_rn",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_renaissance",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lfi",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_ps",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lr",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_ecologistes",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_modem",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_horizons",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_pcf",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_udr",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_place_publique",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_generation_ecologie",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lutte_ouvriere",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_equinoxe",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_nouvelle_energie",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_reconquete",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_marine_le_pen",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_jean_luc_melenchon",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_raphael_glucksmann",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_gabriel_attal",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_edouard_philippe",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_bruno_retailleau",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_fabien_roussel",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_nathalie_arthaud",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_anasse_kazib",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_delphine_batho",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_antoine_mikolajczak",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_clara_egger",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_juan_branco",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_natacha_polony",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_dominique_de_villepin",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_david_lisnard",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_nicolas_dupont_aignan",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_florian_philippot",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_eric_zemmour",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    }
+  ]
+}

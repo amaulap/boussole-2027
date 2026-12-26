@@ -1,0 +1,36 @@
+{
+  "id": "logement_locataires_revenus",
+  "titre": "Locataires du privé très modestes et très aisés dans les villes encadrées",
+  "unite": "% des locataires",
+  "serie": [
+    {
+      "periode": "Paris : 10 % les plus modestes",
+      "valeur": 10.1
+    },
+    {
+      "periode": "Paris : 10 % les plus aisés",
+      "valeur": 19.2
+    },
+    {
+      "periode": "Seine-Saint-Denis : 10 % les plus modestes",
+      "valeur": 22.7
+    },
+    {
+      "periode": "Seine-Saint-Denis : 10 % les plus aisés",
+      "valeur": 3.4
+    },
+    {
+      "periode": "Autres villes : 10 % les plus modestes",
+      "valeur": 12.0
+    },
+    {
+      "periode": "Autres villes : 10 % les plus aisés",
+      "valeur": 4.8
+    }
+  ],
+  "source_ids": [
+    "loy_mission_2026"
+  ],
+  "nature": "fait",
+  "note_methodo": "Part des ménages locataires qui font partie des 10 % les plus modestes ou des 10 % les plus aisés du pays. Le revenu manque pour 23 % des locataires à Paris, 16 % en Seine-Saint-Denis encadrée et 31 % dans les autres villes, surtout des jeunes. Ces parts sont donc des minimums : on ne peut pas les comparer directement à 10 %. Grenoble et le Pays basque ne sont pas comptés."
+}

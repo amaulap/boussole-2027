@@ -1,0 +1,70 @@
+{
+  "id": "retraites_solde",
+  "titre": "Solde du système de retraite, observé puis prévu",
+  "unite": "% du PIB",
+  "serie": [
+    {
+      "periode": "2005",
+      "valeur": 0.1
+    },
+    {
+      "periode": "2010",
+      "valeur": -0.8
+    },
+    {
+      "periode": "2015",
+      "valeur": -0.3
+    },
+    {
+      "periode": "2020",
+      "valeur": -0.6
+    },
+    {
+      "periode": "2025",
+      "valeur": -0.2
+    },
+    {
+      "periode": "2030",
+      "valeur": -0.2
+    },
+    {
+      "periode": "2035",
+      "valeur": -0.4
+    },
+    {
+      "periode": "2040",
+      "valeur": -0.6
+    },
+    {
+      "periode": "2045",
+      "valeur": -0.9
+    },
+    {
+      "periode": "2050",
+      "valeur": -1.2
+    },
+    {
+      "periode": "2055",
+      "valeur": -1.5
+    },
+    {
+      "periode": "2060",
+      "valeur": -1.8
+    },
+    {
+      "periode": "2065",
+      "valeur": -2.1
+    },
+    {
+      "periode": "2070",
+      "valeur": -2.4
+    }
+  ],
+  "source_ids": [
+    "ret_cor_2026_donnees_solde",
+    "ret_cor_2026"
+  ],
+  "nature": "projection",
+  "hypotheses": "Valeurs observées jusqu'en 2025 (estimation pour 2025), prévues ensuite. Lois inchangées, donc 64 ans à partir de la génération 1969. Productivité : + 0,7 % par an. Chômage : 7 % à partir de 2040. Naissances : 1,45 enfant par femme à partir de 2028. Migrations : 150 000 arrivées nettes par an. Les prévisions deviennent très incertaines après une vingtaine d'années.",
+  "note_methodo": "Un chiffre négatif est un déficit. Un point tous les cinq ans. Tous les régimes obligatoires, base et complémentaires, hors intérêts et produits financiers. L'année 2020 est marquée par la crise sanitaire. Convention du Conseil d'orientation des retraites : la contribution de l'État aux retraites de ses fonctionnaires équilibre ce régime."
+}

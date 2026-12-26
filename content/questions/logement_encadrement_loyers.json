@@ -1,0 +1,550 @@
+{
+  "id": "logement_encadrement_loyers",
+  "theme_id": "logement",
+  "intitule": "Faut-il permettre à davantage de villes de plafonner les loyers ?",
+  "contexte": "Dans 70 communes de métropole, dont Paris, Lille, Lyon et Bordeaux, le loyer d'un logement privé ne doit pas, en principe, dépasser un plafond : c'est l'encadrement des loyers. Cet essai devait finir en novembre 2026. La loi du 21 novembre 2026 le prolonge jusqu'en novembre 2028, mais sans l'ouvrir à de nouvelles villes. Pour l'étendre, il faudrait une nouvelle loi.",
+  "indicateurs": [
+    "logement_annonces_au_dessus_plafond_paris",
+    "logement_loyer_emmenagement_paris",
+    "logement_locataires_surcharge",
+    "logement_locataires_revenus",
+    "logement_bailleurs_plus_aises"
+  ],
+  "question_estimation": {
+    "indicateur_id": "logement_annonces_au_dessus_plafond_paris",
+    "enonce": "À Paris, entre juillet 2024 et juin 2025, quelle part des annonces de location (sites du groupe SeLoger) dépassait le plafond de loyer ?",
+    "periode": "Juil. 2024 – juin 2025"
+  },
+  "arguments_pour": [
+    {
+      "texte": "La mission d'évaluation remise au Parlement en 2026 a comparé des villes encadrées à des villes semblables qui ne le sont pas. Hors Île-de-France, elle trouve des loyers plus bas de 2 à 3 % en moyenne, et d'environ 5 % après deux ans. Avec une baisse de 5 %, le gain moyen serait de 500 à 800 euros par an et par ménage, selon les villes.",
+      "conclusion": "Des locataires d'autres villes chères devraient pouvoir en profiter aussi.",
+      "nature": "fait",
+      "source_ids": [
+        "loy_mission_2026"
+      ]
+    },
+    {
+      "texte": "Dans les villes encadrées, les bailleurs sont en général plus aisés que leurs locataires. À Paris, 52 % des ménages bailleurs font partie des 10 % aux plus hauts revenus du pays. En France, le quart le plus modeste des locataires du privé consacre 40 % de son revenu au logement.",
+      "conclusion": "Il est juste de demander un effort à des ménages souvent aisés pour soulager des locataires qui, en général, le sont moins.",
+      "nature": "fait",
+      "source_ids": [
+        "loy_mission_2026",
+        "loy_ccomptes_2026"
+      ]
+    },
+    {
+      "texte": "Le plafond ne s'applique que là où des élus le demandent. Or aucune nouvelle ville ne peut plus se porter candidate. Les demandes de Marseille ou de communes de la métropole de Nantes sont restées sans suite, alors que 70 communes gardent cet outil.",
+      "conclusion": "Les villes connaissent leur marché du logement. C'est à elles de choisir, et les règles doivent être les mêmes pour toutes.",
+      "nature": "valeur",
+      "source_ids": [
+        "loy_senat_47",
+        "loy_anil_2026"
+      ]
+    }
+  ],
+  "arguments_contre": [
+    {
+      "texte": "Hors Île-de-France, la mission d'évaluation trouve environ 8 % d'annonces en moins dans les villes encadrées, sans pouvoir en établir la cause. Dans le monde, surtout en Amérique du Nord, 12 études sur 16 trouvent une baisse du nombre de logements à louer. À Paris, une étude faite pour la Ville n'en trouve pas. Les effets à long terme en France ne sont pas connus.",
+      "conclusion": "Il serait risqué d'étendre une mesure qui peut rendre la recherche d'un logement encore plus difficile.",
+      "nature": "fait",
+      "source_ids": [
+        "loy_mission_2026",
+        "loy_ccomptes_2026",
+        "loy_apur_2026"
+      ]
+    },
+    {
+      "texte": "Le plafond s'applique à tous les locataires, sans condition de revenu. À Paris, près de 30 % d'entre eux font partie des 20 % les plus aisés du pays. Et l'État perd des impôts : étendre la mesure à toutes les zones tendues coûterait environ 320 millions d'euros par an, si les loyers y baissaient de 5 %.",
+      "conclusion": "Mieux vaut dépenser cet argent pour ceux qui en ont vraiment besoin.",
+      "nature": "projection",
+      "source_ids": [
+        "loy_mission_2026"
+      ]
+    },
+    {
+      "texte": "Un plafond ne crée aucun logement. Or les chantiers lancés ont baissé de 31 % entre 2022 et 2024. Louer un bien demande aussi de la confiance : un propriétaire doit pouvoir fixer un prix avec son locataire et couvrir ses frais.",
+      "conclusion": "La priorité est de construire et de donner envie de louer, pas d'ajouter une contrainte dans de nouvelles villes.",
+      "nature": "valeur",
+      "source_ids": [
+        "loy_ccomptes_2026"
+      ]
+    }
+  ],
+  "consensus_experts": "partiel",
+  "consensus_note": "La plupart des études françaises trouvent des loyers un peu plus bas à court terme là où ils sont plafonnés. Un observatoire privé, Clameur, trouve un effet d'environ 1 %, voire nul. Les effets sur le nombre de logements loués et sur le long terme ne sont pas établis en France. La Cour des comptes appelle à la prudence sur les données. Une étude faite pour la Ville de Paris ne voit pas d'effet durable sur l'offre ; ailleurs, la mission d'évaluation compte environ 8 % d'annonces en moins, sans cause établie. Elle voit dans l'encadrement un outil temporaire, à compléter par des mesures sur l'offre.",
+  "consensus_source_ids": [
+    "loy_mission_2026",
+    "loy_ccomptes_2026",
+    "loy_apur_2026"
+  ],
+  "cout_estime": {
+    "min": 0.32,
+    "max": 0.32,
+    "unite": "Md€/an",
+    "source_ids": [
+      "loy_mission_2026"
+    ],
+    "note": "Impôts en moins pour l'État si le plafond était étendu à toutes les zones tendues hors des villes étudiées (Grenoble et le Pays basque, déjà plafonnés, sont sans doute comptés), si les loyers y baissaient de 5 %. C'est l'effet mesuré en fin de période ; la moyenne est plus faible, de 2 à 4 %. Ce serait moins si quelques villes seulement s'ajoutaient. Le coût des contrôles n'est pas compté."
+  },
+  "arbitrage_avec": [
+    "finances_deficit_3pct",
+    "logement_construction"
+  ],
+  "date_maj": "2026-12-25",
+  "parcours": {
+    "enjeu": "Tu cherches un appartement dans une grande ville : les loyers sont élevés et tu hésites sur ton budget. Dans certaines villes, la loi fixe un loyer à ne pas dépasser. Faut-il permettre à d'autres villes de faire pareil, ou chercher ailleurs la solution ?",
+    "paris": [
+      {
+        "type": "curseur",
+        "id": "depassement",
+        "indicateur_id": "logement_annonces_au_dessus_plafond_paris",
+        "periode": "Juil. 2024 – juin 2025",
+        "enonce": "À Paris, les loyers sont plafonnés depuis 2019. Entre juillet 2024 et juin 2025, quelle part des annonces de location affichait un loyer au-dessus du plafond ?",
+        "min": 0,
+        "max": 100,
+        "pas": 1,
+        "lecon": "Près d'une annonce sur deux. Ce n'est pas toujours illégal : un supplément est permis pour un logement hors du commun. Mais une règle ne suffit pas, il faut aussi la faire respecter.",
+        "cartes": [
+          "loy_respect",
+          "loy_plafond"
+        ]
+      },
+      {
+        "type": "courbe",
+        "id": "loyer_paris",
+        "indicateur_id": "logement_loyer_emmenagement_paris",
+        "enonce": "Voici le loyer moyen au m² des logements loués dans l'année à Paris. Que s'est-il passé après 2013 ? Le plafond actuel arrive en juillet 2019.",
+        "cache_apres": "2013",
+        "min": 10,
+        "max": 40,
+        "libelle": "Loyer au m² à Paris",
+        "lecon": "Les loyers ont continué de monter, même avec le plafond. Pour connaître son effet, il faut comparer avec ce qui se serait passé sans lui. À Paris, deux études estiment l'écart à environ 5 %, mais l'une prévient que le Covid a pu jouer aussi.",
+        "cartes": [
+          "loy_effet_loyers",
+          "loy_histoire"
+        ]
+      },
+      {
+        "type": "classement",
+        "id": "europe",
+        "indicateur_id": "logement_locataires_surcharge",
+        "periode": "2025",
+        "enonce": "Dans quels pays les locataires du privé sont-ils les plus nombreux à consacrer plus de 40 % de leur revenu au logement ?",
+        "lecon": "La France est proche de la moyenne européenne. Les écarts entre pays tiennent à beaucoup de choses : revenus, aides, place du logement social. Ils ne disent pas si un plafond marche.",
+        "cartes": [
+          "loy_poids",
+          "loy_pays_bas"
+        ]
+      }
+    ],
+    "reperes": [
+      {
+        "texte": "Environ 1,2 million de locataires vivent dans une commune où les loyers sont plafonnés. C'est près d'un locataire du privé sur six.",
+        "source_ids": [
+          "loy_an_3432"
+        ],
+        "cartes": [
+          "loy_qui_concerne",
+          "loy_quelles_villes"
+        ]
+      },
+      {
+        "texte": "L'encadrement est prolongé jusqu'en novembre 2028. Aucune nouvelle ville ne peut y entrer.",
+        "source_ids": [
+          "loy_loi_2026",
+          "loy_anil_2026"
+        ],
+        "cartes": [
+          "loy_decision"
+        ]
+      },
+      {
+        "texte": "Le plafond est fixé 20 % au-dessus du loyer médian des logements comparables du quartier.",
+        "source_ids": [
+          "loy_senat_47"
+        ],
+        "cartes": [
+          "loy_plafond",
+          "loy_respect"
+        ]
+      },
+      {
+        "texte": "Dans les villes encadrées hors Île-de-France, la mission d'évaluation trouve des loyers plus bas de 2 à 3 % et environ 8 % d'annonces en moins, par rapport à des villes comparables. La cause de la baisse des annonces n'est pas connue.",
+        "source_ids": [
+          "loy_mission_2026"
+        ],
+        "cartes": [
+          "loy_effet_loyers",
+          "loy_effet_offre"
+        ]
+      }
+    ],
+    "voies": {
+      "titre": "À toi de comparer : garder ou étendre ?",
+      "intro": "La mission d'évaluation a calculé qui gagne et qui perd de l'argent chaque année, par rapport à une situation sans plafond. Compare les villes qu'elle a étudiées avec une extension à toutes les zones tendues.",
+      "criteres": [
+        {
+          "libelle": "Logements concernés",
+          "unite": "millions"
+        },
+        {
+          "libelle": "Gain des locataires",
+          "unite": "milliards d'euros par an"
+        },
+        {
+          "libelle": "Perte des propriétaires, après impôt",
+          "unite": "milliards d'euros par an"
+        },
+        {
+          "libelle": "Perte d'impôts pour l'État",
+          "unite": "milliards d'euros par an"
+        }
+      ],
+      "options": [
+        {
+          "id": "garder",
+          "titre": "Garder les villes étudiées",
+          "cadre": "Paris, 17 communes de Seine-Saint-Denis, Lille, Lyon, Villeurbanne, Montpellier et Bordeaux. Grenoble et le Pays basque, plafonnés plus tard, ne sont pas comptés.",
+          "valeurs": [
+            0.91,
+            0.61,
+            0.43,
+            0.18
+          ],
+          "revers": "les locataires des autres villes chères n'ont pas de plafond, même si leur maire en veut un.",
+          "interet": "on peut mesurer les effets sur plus de temps avant de décider d'aller plus loin.",
+          "cartes": [
+            "loy_quelles_villes",
+            "loy_gagnants"
+          ]
+        },
+        {
+          "id": "etendre",
+          "titre": "Étendre à toutes les zones tendues",
+          "cadre": "Toutes les communes où le logement est rare et cher ont un plafond. C'est le cas le plus large : une extension aux villes volontaires serait plus petite.",
+          "valeurs": [
+            3.03,
+            1.72,
+            1.22,
+            0.5
+          ],
+          "revers": "la perte des propriétaires et de l'État augmente, et l'effet sur le nombre de logements à louer n'est pas connu.",
+          "interet": "environ 2,1 millions de logements s'ajouteraient aux villes étudiées. Une partie, à Grenoble et au Pays basque, est sans doute déjà plafonnée.",
+          "cartes": [
+            "loy_proprietaires",
+            "loy_effet_offre"
+          ]
+        }
+      ],
+      "limites": "Le total de l'extension est notre addition de deux lignes du même tableau. Les montants sont calculés avec une baisse de 5 %, l'effet mesuré en fin de période : la moyenne est plus faible, de 2 à 4 %. Le calcul suppose aussi que les effets seraient partout les mêmes et que le nombre de logements loués ne change pas. Le texte du rapport parle d'environ 700 millions d'euros de gains aujourd'hui, mais les lignes de son tableau donnent 612 millions. La mission n'a pas chiffré l'arrêt de la mesure.",
+      "source_ids": [
+        "loy_mission_2026"
+      ]
+    },
+    "debat": [
+      {
+        "sujet": "Les loyers et le nombre de logements",
+        "pour": 0,
+        "accroche_pour": "Le plafond fait baisser les loyers.",
+        "contre": 0,
+        "accroche_contre": "Il risque de réduire les logements à louer.",
+        "cartes": [
+          "loy_effet_loyers",
+          "loy_effet_offre",
+          "loy_berlin"
+        ]
+      },
+      {
+        "sujet": "Qui gagne, qui paie",
+        "pour": 1,
+        "accroche_pour": "Il protège les locataires face à des bailleurs aisés.",
+        "contre": 1,
+        "accroche_contre": "Il s'applique aussi à des locataires aisés, et l'État paie.",
+        "cartes": [
+          "loy_gagnants",
+          "loy_proprietaires"
+        ]
+      },
+      {
+        "sujet": "Le rôle des villes",
+        "pour": 2,
+        "accroche_pour": "Chaque ville doit pouvoir choisir.",
+        "contre": 2,
+        "accroche_contre": "Il faut d'abord construire et donner envie de louer.",
+        "cartes": [
+          "loy_quelles_villes",
+          "loy_autres_solutions",
+          "loy_penurie"
+        ]
+      }
+    ],
+    "cartes": [
+      "loy_plafond",
+      "loy_quatre_regles",
+      "loy_histoire",
+      "loy_poids",
+      "loy_penurie",
+      "loy_qui_concerne",
+      "loy_gagnants",
+      "loy_proprietaires",
+      "loy_effet_loyers",
+      "loy_effet_offre",
+      "loy_respect",
+      "loy_autres_solutions",
+      "loy_decision",
+      "loy_quelles_villes",
+      "loy_berlin",
+      "loy_catalogne",
+      "loy_pays_bas",
+      "loy_desaccords"
+    ]
+  },
+  "positions": [
+    {
+      "candidat_id": "parti_rn",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_renaissance",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lfi",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_ps",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lr",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_ecologistes",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_modem",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_horizons",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_pcf",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_udr",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_place_publique",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_generation_ecologie",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lutte_ouvriere",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_equinoxe",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_nouvelle_energie",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_reconquete",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_marine_le_pen",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_jean_luc_melenchon",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_raphael_glucksmann",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_gabriel_attal",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_edouard_philippe",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_bruno_retailleau",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_fabien_roussel",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_nathalie_arthaud",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_anasse_kazib",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_delphine_batho",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_antoine_mikolajczak",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_clara_egger",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_juan_branco",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_natacha_polony",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_dominique_de_villepin",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_david_lisnard",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_nicolas_dupont_aignan",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_florian_philippot",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_eric_zemmour",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "id": "retraites_rsa_minimum_europe",
+  "titre": "Revenu d'une personne seule sans travail au minimum social, aides au logement comprises",
+  "unite": "% du revenu médian du pays",
+  "serie": [
+    {
+      "periode": "2021",
+      "valeur": 37
+    },
+    {
+      "periode": "2022",
+      "valeur": 36
+    },
+    {
+      "periode": "2023",
+      "valeur": 36
+    },
+    {
+      "periode": "2024",
+      "valeur": 35
+    },
+    {
+      "periode": "2025",
+      "valeur": 37
+    }
+  ],
+  "source_ids": [
+    "rsa_ocde_minimum"
+  ],
+  "nature": "fait",
+  "note_methodo": "Calcul de l'OCDE pour une personne seule sans enfant qui demande toutes ses aides. Le revenu médian partage la population en deux moitiés. C'est un niveau relatif : il ne dit pas combien d'euros la personne reçoit, ni quelles obligations elle doit remplir. Le Danemark et les Pays-Bas manquent en 2025. En Italie, le régime de 2024 ne donne rien à une personne seule sans enfant dans ce cas type.",
+  "comparaisons_ue": [
+    {
+      "pays": "MT",
+      "valeur": 53,
+      "periode": "2025",
+      "source_id": "rsa_ocde_minimum"
+    },
+    {
+      "pays": "FI",
+      "valeur": 50,
+      "periode": "2025",
+      "source_id": "rsa_ocde_minimum"
+    },
+    {
+      "pays": "IE",
+      "valeur": 50,
+      "periode": "2025",
+      "source_id": "rsa_ocde_minimum"
+    },
+    {
+      "pays": "ES",
+      "valeur": 50,
+      "periode": "2025",
+      "source_id": "rsa_ocde_minimum"
+    },
+    {
+      "pays": "LU",
+      "valeur": 47,
+      "periode": "2025",
+      "source_id": "rsa_ocde_minimum"
+    },
+    {
+      "pays": "LT",
+      "valeur": 46,
+      "periode": "2025",
+      "source_id": "rsa_ocde_minimum"
+    },
+    {
+      "pays": "SE",
+      "valeur": 46,
+      "periode": "2025",
+      "source_id": "rsa_ocde_minimum"
+    },
+    {
+      "pays": "BE",
+      "valeur": 44,
+      "periode": "2025",
+      "source_id": "rsa_ocde_minimum"
+    },
+    {
+      "pays": "LV",
+      "valeur": 43,
+      "periode": "2025",
+      "source_id": "rsa_ocde_minimum"
+    },
+    {
+      "pays": "AT",
+      "valeur": 39,
+      "periode": "2025",
+      "source_id": "rsa_ocde_minimum"
+    },
+    {
+      "pays": "CZ",
+      "valeur": 39,
+      "periode": "2025",
+      "source_id": "rsa_ocde_minimum"
+    },
+    {
+      "pays": "FR",
+      "valeur": 37,
+      "periode": "2025",
+      "source_id": "rsa_ocde_minimum"
+    },
+    {
+      "pays": "DE",
+      "valeur": 37,
+      "periode": "2025",
+      "source_id": "rsa_ocde_minimum"
+    },
+    {
+      "pays": "CY",
+      "valeur": 36,
+      "periode": "2025",
+      "source_id": "rsa_ocde_minimum"
+    },
+    {
+      "pays": "PT",
+      "valeur": 35,
+      "periode": "2025",
+      "source_id": "rsa_ocde_minimum"
+    },
+    {
+      "pays": "SI",
+      "valeur": 30,
+      "periode": "2025",
+      "source_id": "rsa_ocde_minimum"
+    },
+    {
+      "pays": "GR",
+      "valeur": 28,
+      "periode": "2025",
+      "source_id": "rsa_ocde_minimum"
+    },
+    {
+      "pays": "EE",
+      "valeur": 27,
+      "periode": "2025",
+      "source_id": "rsa_ocde_minimum"
+    },
+    {
+      "pays": "BG",
+      "valeur": 26,
+      "periode": "2025",
+      "source_id": "rsa_ocde_minimum"
+    },
+    {
+      "pays": "PL",
+      "valeur": 24,
+      "periode": "2025",
+      "source_id": "rsa_ocde_minimum"
+    },
+    {
+      "pays": "HR",
+      "valeur": 19,
+      "periode": "2025",
+      "source_id": "rsa_ocde_minimum"
+    },
+    {
+      "pays": "SK",
+      "valeur": 16,
+      "periode": "2025",
+      "source_id": "rsa_ocde_minimum"
+    },
+    {
+      "pays": "RO",
+      "valeur": 9,
+      "periode": "2025",
+      "source_id": "rsa_ocde_minimum"
+    },
+    {
+      "pays": "HU",
+      "valeur": 7,
+      "periode": "2025",
+      "source_id": "rsa_ocde_minimum"
+    },
+    {
+      "pays": "IT",
+      "valeur": 0,
+      "periode": "2025",
+      "source_id": "rsa_ocde_minimum"
+    }
+  ]
+}

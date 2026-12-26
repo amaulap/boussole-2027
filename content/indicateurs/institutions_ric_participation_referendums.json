@@ -1,0 +1,52 @@
+{
+  "id": "institutions_ric_participation_referendums",
+  "titre": "Participation aux référendums nationaux français depuis 1958",
+  "unite": "% des inscrits",
+  "serie": [
+    {
+      "periode": "1958",
+      "valeur": 80.6
+    },
+    {
+      "periode": "1961",
+      "valeur": 73.8
+    },
+    {
+      "periode": "avril 1962",
+      "valeur": 75.3
+    },
+    {
+      "periode": "octobre 1962",
+      "valeur": 77.0
+    },
+    {
+      "periode": "1969",
+      "valeur": 80.1
+    },
+    {
+      "periode": "1972",
+      "valeur": 60.2
+    },
+    {
+      "periode": "1988",
+      "valeur": 36.9
+    },
+    {
+      "periode": "1992",
+      "valeur": 69.7
+    },
+    {
+      "periode": "2000",
+      "valeur": 30.2
+    },
+    {
+      "periode": "2005",
+      "valeur": 69.4
+    }
+  ],
+  "source_ids": [
+    "ric_tableau_ref"
+  ],
+  "nature": "fait",
+  "note_methodo": "100 moins l'abstention publiée par le Conseil constitutionnel, arrondi. Les bulletins blancs et nuls comptent comme des votes. Les dates ne sont pas régulières. Tous ces référendums ont été décidés par le pouvoir en place ; aucun ne vient d'une demande de citoyens."
+}

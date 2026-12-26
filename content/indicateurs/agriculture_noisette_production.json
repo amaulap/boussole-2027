@@ -1,0 +1,28 @@
+{
+  "id": "agriculture_noisette_production",
+  "titre": "Production annuelle de noisettes, ordres de grandeur",
+  "unite": "milliers de tonnes",
+  "serie": [
+    {
+      "periode": "France",
+      "valeur": 10
+    },
+    {
+      "periode": "États-Unis",
+      "valeur": 80
+    },
+    {
+      "periode": "Italie",
+      "valeur": 100
+    },
+    {
+      "periode": "Turquie",
+      "valeur": 800
+    }
+  ],
+  "source_ids": [
+    "pes_inrae_2025"
+  ],
+  "nature": "fait",
+  "note_methodo": "INRAE, rapport d'octobre 2025, p. 44. Valeurs arrondies, sans année précise : la récolte varie beaucoup d'une année à l'autre. D'autres documents donnent des chiffres français différents selon l'année, et selon que les noisettes sont comptées avec ou sans coque."
+}

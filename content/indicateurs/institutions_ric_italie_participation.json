@@ -1,0 +1,90 @@
+{
+  "id": "institutions_ric_italie_participation",
+  "titre": "Italie : participation aux référendums pour supprimer une loi",
+  "unite": "% des inscrits",
+  "serie": [
+    {
+      "periode": "1974",
+      "valeur": 87.7
+    },
+    {
+      "periode": "1978",
+      "valeur": 81.2
+    },
+    {
+      "periode": "1981",
+      "valeur": 79.4
+    },
+    {
+      "periode": "1985",
+      "valeur": 77.9
+    },
+    {
+      "periode": "1987",
+      "valeur": 65.1
+    },
+    {
+      "periode": "1990",
+      "valeur": 43.1
+    },
+    {
+      "periode": "1991",
+      "valeur": 62.5
+    },
+    {
+      "periode": "1993",
+      "valeur": 76.9
+    },
+    {
+      "periode": "1995",
+      "valeur": 57.5
+    },
+    {
+      "periode": "1997",
+      "valeur": 30.2
+    },
+    {
+      "periode": "1999",
+      "valeur": 49.6
+    },
+    {
+      "periode": "2000",
+      "valeur": 32.2
+    },
+    {
+      "periode": "2003",
+      "valeur": 25.7
+    },
+    {
+      "periode": "2005",
+      "valeur": 25.7
+    },
+    {
+      "periode": "2009",
+      "valeur": 23.7
+    },
+    {
+      "periode": "2011",
+      "valeur": 54.8
+    },
+    {
+      "periode": "2016",
+      "valeur": 31.2
+    },
+    {
+      "periode": "2022",
+      "valeur": 20.9
+    },
+    {
+      "periode": "2025",
+      "valeur": 30.6
+    }
+  ],
+  "source_ids": [
+    "ric_senat_lc274",
+    "ric_italie_2025",
+    "ric_italie_2022"
+  ],
+  "nature": "fait",
+  "note_methodo": "Moyenne des questions posées le même jour, calculée par Boussole. Le vote ne compte que si plus de 50 % des inscrits votent. En 2022 et 2025, les Italiens de l'étranger ne sont pas compris, alors qu'ils le sont de 2003 à 2016 : l'écart est d'environ un point. Les référendums sur la Constitution, sans minimum de participation, ne sont pas dans la courbe."
+}

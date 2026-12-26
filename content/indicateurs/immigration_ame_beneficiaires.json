@@ -1,0 +1,105 @@
+{
+  "id": "immigration_ame_beneficiaires",
+  "titre": "Bénéficiaires de l'AME au 31 décembre",
+  "unite": "milliers de personnes",
+  "serie": [
+    {
+      "periode": "2003",
+      "valeur": 180
+    },
+    {
+      "periode": "2004",
+      "valeur": 155
+    },
+    {
+      "periode": "2005",
+      "valeur": 189
+    },
+    {
+      "periode": "2006",
+      "valeur": 202
+    },
+    {
+      "periode": "2007",
+      "valeur": 195
+    },
+    {
+      "periode": "2008",
+      "valeur": 203
+    },
+    {
+      "periode": "2009",
+      "valeur": 216
+    },
+    {
+      "periode": "2010",
+      "valeur": 228
+    },
+    {
+      "periode": "2011",
+      "valeur": 209
+    },
+    {
+      "periode": "2012",
+      "valeur": 252
+    },
+    {
+      "periode": "2013",
+      "valeur": 282
+    },
+    {
+      "periode": "2014",
+      "valeur": 294
+    },
+    {
+      "periode": "2015",
+      "valeur": 316
+    },
+    {
+      "periode": "2016",
+      "valeur": 311
+    },
+    {
+      "periode": "2017",
+      "valeur": 316
+    },
+    {
+      "periode": "2018",
+      "valeur": 318
+    },
+    {
+      "periode": "2019",
+      "valeur": 335
+    },
+    {
+      "periode": "2020",
+      "valeur": 383
+    },
+    {
+      "periode": "2021",
+      "valeur": 381
+    },
+    {
+      "periode": "2022",
+      "valeur": 411
+    },
+    {
+      "periode": "2023",
+      "valeur": 457
+    },
+    {
+      "periode": "2024",
+      "valeur": 465
+    },
+    {
+      "periode": "2025",
+      "valeur": 454
+    }
+  ],
+  "source_ids": [
+    "ame_pap_2026",
+    "ame_senat_plf2027"
+  ],
+  "nature": "fait",
+  "note_methodo": "AME de droit commun, arrondie au millier ; les personnes prises en charge pour les seuls soins urgents n'y sont pas. Ce n'est pas le nombre de personnes sans titre de séjour : une partie n'a pas l'AME. L'AME n'existe pas à Mayotte."
+}

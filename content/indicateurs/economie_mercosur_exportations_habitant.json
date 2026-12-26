@@ -1,0 +1,61 @@
+{
+  "id": "economie_mercosur_exportations_habitant",
+  "titre": "Exportations de biens vers le Mercosur, par habitant",
+  "unite": "€ par habitant",
+  "serie": [
+    {
+      "periode": "2025",
+      "valeur": 72
+    }
+  ],
+  "source_ids": [
+    "mer_comext_exp",
+    "mer_population"
+  ],
+  "nature": "fait",
+  "note_methodo": "Exportations de 2025 vers l'Argentine, le Brésil, le Paraguay et l'Uruguay, divisées par la population au 1er janvier 2025. Services non compris. Les Pays-Bas et la Belgique ne sont pas montrés : leurs ports expédient aussi des marchandises venues d'autres pays. La douane française, avec une autre méthode, compte 5,4 milliards d'euros pour la France au lieu de 4,9.",
+  "comparaisons_ue": [
+    {
+      "pays": "DE",
+      "valeur": 194,
+      "periode": "2025",
+      "source_id": "mer_comext_exp"
+    },
+    {
+      "pays": "IT",
+      "valeur": 127,
+      "periode": "2025",
+      "source_id": "mer_comext_exp"
+    },
+    {
+      "pays": "ES",
+      "valeur": 96,
+      "periode": "2025",
+      "source_id": "mer_comext_exp"
+    },
+    {
+      "pays": "AT",
+      "valeur": 140,
+      "periode": "2025",
+      "source_id": "mer_comext_exp"
+    },
+    {
+      "pays": "IE",
+      "valeur": 204,
+      "periode": "2025",
+      "source_id": "mer_comext_exp"
+    },
+    {
+      "pays": "PL",
+      "valeur": 29,
+      "periode": "2025",
+      "source_id": "mer_comext_exp"
+    },
+    {
+      "pays": "UE27",
+      "valeur": 123,
+      "periode": "2025",
+      "source_id": "mer_comext_exp"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "sante_lits_usp",
+  "titre": "Lits en unité de soins palliatifs",
+  "unite": "lits",
+  "serie": [
+    {
+      "periode": "2013",
+      "valeur": 1412
+    },
+    {
+      "periode": "2015",
+      "valeur": 1552
+    },
+    {
+      "periode": "2017",
+      "valeur": 1765
+    },
+    {
+      "periode": "2019",
+      "valeur": 1880
+    },
+    {
+      "periode": "2021",
+      "valeur": 1980
+    },
+    {
+      "periode": "2023",
+      "valeur": 1960
+    },
+    {
+      "periode": "2025",
+      "valeur": 2147
+    }
+  ],
+  "source_ids": [
+    "fdv_atlas",
+    "fdv_sfap_enquete"
+  ],
+  "nature": "fait",
+  "note_methodo": "Enquête annuelle du ministère de la Santé auprès des hôpitaux (SAE), une année sur deux. La Cour des comptes retient 1 968 lits pour 2021. Les agences régionales de santé comptent 2 128 lits fin 2025. Ce sont des lits déclarés : certains peuvent être fermés faute de médecins. Les lits de soins palliatifs situés dans d'autres services, plus nombreux, ne sont pas comptés ici."
+}

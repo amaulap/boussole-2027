@@ -1,0 +1,25 @@
+{
+  "id": "sante_departements_sans_usp",
+  "titre": "Départements français sans unité de soins palliatifs",
+  "unite": "départements",
+  "serie": [
+    {
+      "periode": "2021",
+      "valeur": 22
+    },
+    {
+      "periode": "2023",
+      "valeur": 22
+    },
+    {
+      "periode": "2025",
+      "valeur": 17
+    }
+  ],
+  "source_ids": [
+    "fdv_ccomptes",
+    "fdv_sfap_enquete"
+  ],
+  "nature": "fait",
+  "note_methodo": "Une unité de soins palliatifs est un service d'hôpital entièrement consacré à ces soins. Déclarations des hôpitaux à l'enquête annuelle du ministère de la Santé, France et outre-mer, exploitées par la Cour des comptes (2021) et par la SFAP (2023 et 2025). L'Atlas 2026, établi avec les agences régionales de santé, en compte 18, car il tient compte de la fermeture d'une unité en Vendée. Ne dit rien des autres formes de soins palliatifs : lits dans d'autres services, équipes mobiles, soins à domicile."
+}

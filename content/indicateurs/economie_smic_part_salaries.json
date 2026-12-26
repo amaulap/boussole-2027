@@ -1,0 +1,145 @@
+{
+  "id": "economie_smic_part_salaries",
+  "titre": "Part des salariés du privé dont le salaire a été relevé par la hausse du Smic",
+  "unite": "% des salariés",
+  "serie": [
+    {
+      "periode": "1994",
+      "valeur": 8.2
+    },
+    {
+      "periode": "1995",
+      "valeur": 11.2
+    },
+    {
+      "periode": "1996",
+      "valeur": 10.7
+    },
+    {
+      "periode": "1997",
+      "valeur": 14.1
+    },
+    {
+      "periode": "1998",
+      "valeur": 12.6
+    },
+    {
+      "periode": "1999",
+      "valeur": 12.8
+    },
+    {
+      "periode": "2000",
+      "valeur": 13.6
+    },
+    {
+      "periode": "2001",
+      "valeur": 13.9
+    },
+    {
+      "periode": "2002",
+      "valeur": 14.0
+    },
+    {
+      "periode": "2003",
+      "valeur": 14.1
+    },
+    {
+      "periode": "2004",
+      "valeur": 15.3
+    },
+    {
+      "periode": "2005",
+      "valeur": 16.3
+    },
+    {
+      "periode": "2006",
+      "valeur": 15.1
+    },
+    {
+      "periode": "2007",
+      "valeur": 12.9
+    },
+    {
+      "periode": "2008",
+      "valeur": 13.9
+    },
+    {
+      "periode": "2009",
+      "valeur": 10.6
+    },
+    {
+      "periode": "2010",
+      "valeur": 9.8
+    },
+    {
+      "periode": "2011",
+      "valeur": 10.6
+    },
+    {
+      "periode": "2012",
+      "valeur": 11.1
+    },
+    {
+      "periode": "2013",
+      "valeur": 12.3
+    },
+    {
+      "periode": "2014",
+      "valeur": 10.8
+    },
+    {
+      "periode": "2015",
+      "valeur": 11.1
+    },
+    {
+      "periode": "2016",
+      "valeur": 10.5
+    },
+    {
+      "periode": "2017",
+      "valeur": 10.6
+    },
+    {
+      "periode": "2018",
+      "valeur": 11.5
+    },
+    {
+      "periode": "2019",
+      "valeur": 13.4
+    },
+    {
+      "periode": "2020",
+      "valeur": 13.0
+    },
+    {
+      "periode": "2021",
+      "valeur": 12.0
+    },
+    {
+      "periode": "2022",
+      "valeur": 14.5
+    },
+    {
+      "periode": "2023",
+      "valeur": 17.3
+    },
+    {
+      "periode": "2024",
+      "valeur": 14.6
+    },
+    {
+      "periode": "2025",
+      "valeur": 12.4
+    },
+    {
+      "periode": "2026",
+      "valeur": 11.8
+    }
+  ],
+  "source_ids": [
+    "smi_insee_smic",
+    "smi_experts_2026"
+  ],
+  "nature": "fait",
+  "note_methodo": "Enquêtes Acemo de la Dares, publiées par l'Insee. Champ : privé non agricole, sans les apprentis, stagiaires, intérimaires, salariés de particuliers et agents publics. Le point « 2025 » est mesuré au 1er novembre 2024, date de la hausse anticipée ; le point « 2012 » au 1er décembre 2011. La mesure a changé plusieurs fois, surtout entre 2003 et 2005. Avant 2017 inclus : France métropolitaine. Le point « 2026 » est mesuré en janvier ; pour la hausse de décembre 2026, le groupe d'experts attend entre 14 et 15 %."
+}

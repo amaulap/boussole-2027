@@ -1,0 +1,33 @@
+{
+  "id": "sante_aide_mourir_part_deces_pays_bas",
+  "titre": "Pays-Bas : part des décès survenus après une euthanasie ou un suicide assisté",
+  "unite": "% des décès",
+  "serie": [
+    {
+      "periode": "2021",
+      "valeur": 4.5
+    },
+    {
+      "periode": "2022",
+      "valeur": 5.1
+    },
+    {
+      "periode": "2023",
+      "valeur": 5.4
+    },
+    {
+      "periode": "2024",
+      "valeur": 5.8
+    },
+    {
+      "periode": "2025",
+      "valeur": 6.0
+    }
+  ],
+  "source_ids": [
+    "fdv_knmg",
+    "fdv_nl_lettre"
+  ],
+  "nature": "fait",
+  "note_methodo": "Cas déclarés aux commissions de contrôle, rapportés à tous les décès du pays. Une autre mesure, une enquête auprès des médecins, donne 5,4 % en 2021 : les deux ne se mélangent pas. La hausse peut venir de plusieurs causes, comme le vieillissement ou l'évolution des demandes : ce graphique ne les départage pas."
+}

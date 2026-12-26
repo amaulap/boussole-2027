@@ -1,0 +1,52 @@
+{
+  "id": "retraites_rsa_foyers",
+  "titre": "Foyers qui touchent le RSA, au 31 décembre",
+  "unite": "millions de foyers",
+  "serie": [
+    {
+      "periode": "2016",
+      "valeur": 1.89
+    },
+    {
+      "periode": "2017",
+      "valeur": 1.88
+    },
+    {
+      "periode": "2018",
+      "valeur": 1.9
+    },
+    {
+      "periode": "2019",
+      "valeur": 1.92
+    },
+    {
+      "periode": "2020",
+      "valeur": 2.06
+    },
+    {
+      "periode": "2021",
+      "valeur": 1.93
+    },
+    {
+      "periode": "2022",
+      "valeur": 1.89
+    },
+    {
+      "periode": "2023",
+      "valeur": 1.85
+    },
+    {
+      "periode": "2024",
+      "valeur": 1.84
+    },
+    {
+      "periode": "2025",
+      "valeur": 1.86
+    }
+  ],
+  "source_ids": [
+    "rsa_drees_effectifs"
+  ],
+  "nature": "fait",
+  "note_methodo": "Un foyer peut compter plusieurs personnes : conjoint et enfants. La série commence en 2016, car la méthode a changé cette année-là. Elle ne compte pas les foyers qui ont droit au RSA sans le demander. Une variation ne dit pas sa cause : emploi, règles et inscriptions jouent ensemble."
+}
