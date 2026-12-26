@@ -1,0 +1,32 @@
+{
+  "id": "immigration_prestations_pauvrete",
+  "titre": "Taux de pauvreté selon le lieu de naissance, 2021",
+  "unite": "% des personnes",
+  "serie": [
+    {
+      "periode": "Non-immigrés",
+      "valeur": 12.7
+    },
+    {
+      "periode": "Ensemble des immigrés",
+      "valeur": 30.6
+    },
+    {
+      "periode": "Immigrés nés en Europe",
+      "valeur": 22.7
+    },
+    {
+      "periode": "Immigrés nés en Afrique",
+      "valeur": 35.9
+    },
+    {
+      "periode": "Immigrés nés ailleurs",
+      "valeur": 30.7
+    }
+  ],
+  "source_ids": [
+    "prs_insee_pauvrete"
+  ],
+  "nature": "fait",
+  "note_methodo": "Part des personnes sous 60 % du niveau de vie médian, après impôts et aides. France métropolitaine, logements ordinaires, hors ménages étudiants. « Immigrés » compte aussi des personnes arrivées il y a longtemps ou devenues françaises : ce ne sont pas les seules personnes visées par un délai."
+}

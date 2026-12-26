@@ -1,0 +1,22 @@
+{
+  "id": "institutions_49_3_issue",
+  "titre": "Usages du 49.3 depuis 1958, et gouvernements renversés à la suite",
+  "unite": "cas",
+  "serie": [
+    {
+      "periode": "Usages du 49.3",
+      "valeur": 127
+    },
+    {
+      "periode": "Gouvernements renversés à la suite",
+      "valeur": 1
+    }
+  ],
+  "source_ids": [
+    "art_an_rapport_3542",
+    "art_plf2027",
+    "art_plfss2027"
+  ],
+  "nature": "fait",
+  "note_methodo": "120 usages comptés par la commission des lois au 1er décembre 2026, plus 7 en décembre 2026 sur les budgets 2027 (3 pour l'État, 4 pour la Sécurité sociale). Addition faite par Boussole. Un même texte peut compter plusieurs fois : à chaque lecture, et pour chaque partie d'un budget. Le gouvernement renversé l'a été le 4 décembre 2024."
+}

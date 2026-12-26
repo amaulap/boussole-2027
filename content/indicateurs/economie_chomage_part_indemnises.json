@@ -1,0 +1,25 @@
+{
+  "id": "economie_chomage_part_indemnises",
+  "titre": "Pour 100 personnes inscrites à France Travail, fin septembre 2024",
+  "unite": "personnes",
+  "serie": [
+    {
+      "periode": "Inscrites à France Travail",
+      "valeur": 100
+    },
+    {
+      "periode": "Avec un droit ouvert",
+      "valeur": 61
+    },
+    {
+      "periode": "Indemnisées à cette date",
+      "valeur": 42
+    }
+  ],
+  "source_ids": [
+    "cho_unedic_eval",
+    "cho_insee_t3"
+  ],
+  "nature": "fait",
+  "note_methodo": "Notre calcul, à partir de 6,2 millions d'inscrits, 3,8 millions de personnes avec un droit ouvert et 2,6 millions d'indemnisées. Depuis 2025, les personnes au RSA sont inscrites automatiquement : la part a pu baisser depuis."
+}

@@ -11805,5 +11805,2611 @@
       "ric_confiance",
       "pro_desaccords"
     ]
+  },
+  {
+    "id": "sol_fonctionnement",
+    "angle": "fonctionnement",
+    "question": "Naître en France, est-ce que ça rend français ?",
+    "en_bref": "Pas à la naissance, si les deux parents sont étrangers et nés à l'étranger. Il faut aussi avoir grandi en France.",
+    "points": [
+      "De 13 à 15 ans : les parents peuvent demander la nationalité, si l'enfant est d'accord et s'il a vécu en France au moins 5 ans depuis ses 8 ans.",
+      "À 16 ou 17 ans : le jeune peut la demander seul, s'il a vécu en France au moins 5 ans depuis ses 11 ans.",
+      "À 18 ans : il devient français sans rien demander, s'il vit en France et y a vécu au moins 5 ans depuis ses 11 ans.",
+      "Hors de Mayotte, la loi ne demande pas que les parents aient eu un titre de séjour à la naissance.",
+      "Un enfant qui a au moins un parent français est français dès la naissance. C'est le droit du sang, une autre règle."
+    ],
+    "source_ids": [
+      "sol_sp_enfant",
+      "sol_an_864",
+      "sol_cc_2025"
+    ],
+    "suite": [
+      "sol_double",
+      "sol_combien",
+      "sol_mayotte"
+    ]
+  },
+  {
+    "id": "sol_double",
+    "angle": "fonctionnement",
+    "question": "Le « double droit du sol », c'est quoi ?",
+    "en_bref": "Un enfant né en France est français dès la naissance si l'un de ses parents y est né aussi, même si ce parent est étranger.",
+    "points": [
+      "Cette règle existe depuis 1851. Elle ne demande aucune démarche.",
+      "Un enfant né en France de parents inconnus ou sans nationalité est aussi français dès la naissance.",
+      "Supprimer le droit du sol peut donc vouloir dire deux choses : supprimer l'accès entre 13 et 18 ans, ou supprimer aussi ce double droit du sol.",
+      "Nous n'avons pas trouvé de chiffre officiel sur le nombre d'enfants français chaque année par cette seule règle."
+    ],
+    "source_ids": [
+      "sol_sp_enfant",
+      "sol_an_864",
+      "sol_senat_174"
+    ],
+    "suite": [
+      "sol_options",
+      "sol_suppression"
+    ]
+  },
+  {
+    "id": "sol_histoire",
+    "angle": "origine",
+    "question": "D'où vient cette règle ?",
+    "en_bref": "Des lois du XIXe siècle, votées en partie pour avoir des soldats. Les conditions ont ensuite changé plusieurs fois.",
+    "points": [
+      "1804 : le code civil ne donne au droit du sol qu'une place secondaire.",
+      "1851 puis 1889 : la loi élargit l'accès des enfants d'étrangers nés en France, notamment pour le service militaire.",
+      "1994 : les jeunes doivent faire une démarche entre 16 et 21 ans pour devenir français.",
+      "1998 : la nationalité redevient automatique à 18 ans, et la demande est possible dès 13 ans.",
+      "2019 et 2025 : des conditions en plus s'appliquent aux enfants nés à Mayotte."
+    ],
+    "source_ids": [
+      "sol_senat_174",
+      "sol_cc_2025",
+      "sol_justice_2001",
+      "sol_an_864",
+      "sol_an_1374",
+      "sol_senat_97_162"
+    ],
+    "suite": [
+      "sol_demarche",
+      "sol_mayotte"
+    ]
+  },
+  {
+    "id": "sol_demarche",
+    "angle": "origine",
+    "question": "A-t-on déjà demandé aux jeunes de faire une démarche ?",
+    "en_bref": "Oui, de 1994 à 1998. Environ 30 000 jeunes par an l'ont faite, mais on ne sait pas combien y ont renoncé.",
+    "points": [
+      "33 255 jeunes ont fait la démarche en 1994 et 29 845 en 1996.",
+      "En 2000, après le retour de l'automaticité, 44 453 personnes sont devenues françaises par le droit du sol. Ce pic vient en partie de l'ouverture aux 13-15 ans : des jeunes ont demandé plus tôt.",
+      "Le nombre est ensuite redescendu à 36 988 en 2001. Ces chiffres ne permettent donc pas de dire combien de jeunes la démarche avait écartés.",
+      "En 1993, le Conseil constitutionnel a jugé que la loi pouvait exiger cette démarche.",
+      "En décembre 2023, le Parlement a voté le retour d'une démarche : à 18 ans, le jeune aurait dû dire qu'il voulait être français. Le Conseil constitutionnel l'a annulée en janvier 2024 pour une raison de procédure, sans juger le fond. Elle ne s'est donc jamais appliquée."
+    ],
+    "source_ids": [
+      "sol_justice_2001",
+      "sol_cc_1993",
+      "sol_cc_2024",
+      "sol_ta_220"
+    ],
+    "suite": [
+      "sol_options",
+      "sol_constitution"
+    ],
+    "indicateur_ids": [
+      "immigration_nationalite_droit_du_sol"
+    ]
+  },
+  {
+    "id": "sol_combien",
+    "angle": "enjeu",
+    "question": "Combien de personnes deviennent françaises ainsi ?",
+    "en_bref": "Environ 35 000 en 2025, soit un peu plus d'un tiers des nouveaux Français de l'année.",
+    "points": [
+      "En 2025, 98 139 personnes ont obtenu la nationalité française. Parmi elles, 32 923 l'ont demandée entre 13 et 17 ans, et 1 981 sont comptées à 18 ans.",
+      "Les autres voies : 42 246 par décret, surtout des naturalisations, et 17 579 par mariage.",
+      "En 2024, huit déclarations sur dix concernaient des jeunes de 13 à 15 ans.",
+      "Le nombre a baissé après 2000, puis remonté : 44 453 en 2000, 25 523 en 2010, 34 904 en 2025.",
+      "Ce qui manque : les jeunes devenus français à 18 ans sans demander de certificat, et les enfants français dès la naissance."
+    ],
+    "source_ids": [
+      "sol_insee_acq",
+      "sol_justice_2025",
+      "sol_justice_2001"
+    ],
+    "suite": [
+      "sol_suppression",
+      "sol_naissances"
+    ],
+    "indicateur_ids": [
+      "immigration_nationalite_droit_du_sol"
+    ]
+  },
+  {
+    "id": "sol_naissances",
+    "angle": "enjeu",
+    "question": "Combien d'enfants naissent de deux parents étrangers ?",
+    "en_bref": "87 936 en 2025, soit 13,7 % des naissances. C'était 6,6 % en 1998.",
+    "points": [
+      "La part monte pour deux raisons : ces naissances augmentent, et les naissances de deux parents français baissent.",
+      "En 2025, près de 8 000 de ces bébés ont deux parents d'un pays de l'Union européenne.",
+      "Ces bébés ne sont pas tous étrangers : si l'un des parents est né en France, ils sont français dès la naissance.",
+      "Deux parents étrangers ne veut pas dire deux parents sans titre de séjour. La statistique des naissances ne le précise pas."
+    ],
+    "source_ids": [
+      "sol_insee_naiss",
+      "sol_sp_enfant"
+    ],
+    "suite": [
+      "sol_combien",
+      "sol_suppression"
+    ],
+    "indicateur_ids": [
+      "immigration_naissances_parents_etrangers"
+    ]
+  },
+  {
+    "id": "sol_integration",
+    "angle": "enjeu",
+    "question": "Être français plus tôt aide-t-il à s'intégrer ?",
+    "en_bref": "En Allemagne, les études trouvent surtout des effets positifs, mais négatifs pour des filles de familles musulmanes.",
+    "points": [
+      "En 2000, l'Allemagne a donné la nationalité dès la naissance à des enfants d'étrangers installés depuis longtemps. Des chercheurs ont comparé les enfants nés juste avant et juste après.",
+      "École : plus d'enfants à la maternelle, un parcours plus rapide en primaire, et plus d'élèves dans la filière qui mène aux études longues.",
+      "Bien-être : baisse de la satisfaction et de l'estime de soi chez les filles d'immigrés, surtout musulmanes. Elles se sentaient aussi moins allemandes. Pour les garçons, l'effet était plutôt positif. L'enquête porte sur 598 enfants d'immigrés.",
+      "Délinquance : un document de travail trouve une forte baisse, due aux garçons, dans trois régions. Ce résultat est récent.",
+      "Santé et natalité : une autre étude trouve des enfants en meilleure santé, et moins de naissances chez les immigrés.",
+      "Attention : ces études mesurent l'effet d'une ouverture, dès la naissance. Elles ne mesurent pas une suppression, ni une nationalité obtenue à 13 ou 18 ans comme en France."
+    ],
+    "source_ids": [
+      "sol_felfe_2020",
+      "sol_dahl_2022",
+      "sol_crime",
+      "sol_avitabile_2014"
+    ],
+    "suite": [
+      "sol_jeune",
+      "sol_desaccords"
+    ]
+  },
+  {
+    "id": "sol_jeune",
+    "angle": "qui",
+    "question": "Pour un jeune né ici, qu'est-ce que ça change d'être français ?",
+    "en_bref": "Le vote, les voyages et la stabilité : un adulte étranger non européen a besoin d'un titre de séjour, même s'il est né en France.",
+    "points": [
+      "Un Français est inscrit d'office sur les listes électorales à 18 ans, sous certaines conditions.",
+      "Un mineur étranger non européen a besoin d'un document spécial pour revenir en France après un voyage hors du pays.",
+      "S'il n'est pas devenu français, un jeune majeur étranger né en France peut demander une carte de séjour. Il doit par exemple y avoir vécu 8 ans de suite et suivi 5 ans d'école après ses 10 ans.",
+      "Cette carte permet de vivre et de travailler en France, mais il faut la demander, et la préfecture peut la refuser dans certains cas."
+    ],
+    "source_ids": [
+      "sol_sp_vote",
+      "sol_sp_dcem",
+      "sol_sp_jeune"
+    ],
+    "suite": [
+      "sol_fonctionnement",
+      "sol_suppression"
+    ]
+  },
+  {
+    "id": "sol_parents",
+    "angle": "qui",
+    "question": "Les parents obtiennent-ils des papiers grâce à l'enfant ?",
+    "en_bref": "Oui, c'est possible : le parent d'un enfant français mineur a droit à une carte de séjour, sous conditions.",
+    "points": [
+      "L'enfant doit vivre en France, et le parent doit participer vraiment à son entretien et à son éducation.",
+      "Avec le droit du sol simple, l'enfant n'est français qu'à 13 ans au plus tôt. Le parent sans titre doit donc attendre longtemps.",
+      "À Mayotte, la moitié des titres de séjour délivrés en 2024 concernaient des parents d'enfants français : 9 952 sur 19 621. Ces enfants peuvent aussi être français par l'autre parent.",
+      "Depuis août 2025, un parent doit en plus avoir un visa de long séjour pour obtenir une première carte à Mayotte."
+    ],
+    "source_ids": [
+      "sol_cc_titres",
+      "sol_senat_466",
+      "sol_sp_enfant"
+    ],
+    "suite": [
+      "sol_mayotte_effet",
+      "sol_mayotte"
+    ]
+  },
+  {
+    "id": "sol_suppression",
+    "angle": "solutions",
+    "question": "Si on supprimait le droit du sol, que se passerait-il ?",
+    "en_bref": "Environ 35 000 personnes par an seraient concernées. L'effet sur l'immigration, lui, n'est pas chiffré.",
+    "points": [
+      "Ce qu'on peut chiffrer : en 2025, 34 904 personnes sont devenues françaises par cette voie. Sans elle, elles seraient restées étrangères, au moins un temps.",
+      "Une partie deviendrait française autrement : en demandant sa naturalisation à l'âge adulte, ou avec ses parents. En 2025, 9 196 mineurs sont devenus français en même temps qu'un parent naturalisé.",
+      "Ce qu'on ne sait pas : combien feraient cette demande, combien l'obtiendraient, et combien de familles renonceraient à venir ou à rester.",
+      "Le nombre d'étrangers augmenterait sur le papier, sans qu'une personne de plus soit arrivée.",
+      "Supprimer aussi le double droit du sol toucherait d'autres enfants, dont nous n'avons pas trouvé le nombre."
+    ],
+    "source_ids": [
+      "sol_insee_acq",
+      "sol_dgef_2025",
+      "sol_an_864"
+    ],
+    "suite": [
+      "sol_options",
+      "sol_integration"
+    ]
+  },
+  {
+    "id": "sol_options",
+    "angle": "solutions",
+    "question": "Quelles sont les façons de restreindre ?",
+    "en_bref": "Il y en a plusieurs, de la simple démarche à la suppression complète. Elles n'ont pas du tout le même effet.",
+    "points": [
+      "Demander une démarche : plus rien d'automatique à 18 ans. C'était la règle de 1994 à 1998.",
+      "Exiger que les parents aient été en règle à la naissance : c'est la règle à Mayotte.",
+      "Supprimer l'accès entre 13 et 18 ans : il resterait la naturalisation, que l'État peut refuser.",
+      "Supprimer aussi le double droit du sol : seuls les enfants d'au moins un Français seraient français à la naissance.",
+      "Dans tous les cas, les juristes rappellent qu'il faudrait protéger les enfants qui n'auraient sinon aucune nationalité."
+    ],
+    "source_ids": [
+      "sol_justice_2001",
+      "sol_cc_2025",
+      "sol_an_864",
+      "sol_club_juristes"
+    ],
+    "suite": [
+      "sol_constitution",
+      "sol_ailleurs"
+    ]
+  },
+  {
+    "id": "sol_mayotte",
+    "angle": "fonctionnement",
+    "question": "Pourquoi la règle est-elle différente à Mayotte ?",
+    "en_bref": "Le Conseil constitutionnel y admet des règles plus strictes, à cause d'une immigration très forte.",
+    "points": [
+      "Depuis mars 2019, un parent devait être en règle depuis plus de trois mois à la naissance de l'enfant.",
+      "La loi du 12 mai 2025 demande désormais que les deux parents soient en règle depuis plus d'un an. Si un seul parent est reconnu, la condition ne vise que lui.",
+      "Les textes d'application sont parus en mai 2026.",
+      "En 2025, trois quarts des bébés de Mayotte ont une mère étrangère, et 47 % ont deux parents étrangers. Pour toute la France, c'est 13,7 %.",
+      "L'enfant doit aussi remplir les conditions de résidence valables partout."
+    ],
+    "source_ids": [
+      "sol_cc_2025",
+      "sol_an_864",
+      "sol_maire_info",
+      "sol_insee_mayotte",
+      "sol_insee_naiss"
+    ],
+    "suite": [
+      "sol_mayotte_effet",
+      "sol_constitution"
+    ]
+  },
+  {
+    "id": "sol_mayotte_effet",
+    "angle": "solutions",
+    "question": "À Mayotte, le durcissement a-t-il fait baisser l'immigration ?",
+    "en_bref": "Le nombre de nouveaux Français a d'abord chuté, puis est en partie remonté. L'effet sur les arrivées n'a pas été mesuré.",
+    "points": [
+      "Selon le ministère de la Justice, les demandes acceptées à Mayotte sont passées de 2 829 en 2018 à 446 en 2020.",
+      "Le nombre est ensuite remonté, à 799 en 2022 et 1 637 en 2023, avant de redescendre à 1 297 en 2024 : moins de la moitié du niveau de 2018.",
+      "Les naissances de mères étrangères ont continué à monter jusqu'à 8 110 en 2022, puis baissé à 6 520 en 2024. Elles étaient 6 740 en 2025.",
+      "D'autres causes ont pu jouer. En 2025, le préfet parlait encore d'une « persistance de la dynamique migratoire ».",
+      "Des parlementaires ont demandé un bilan de la loi de 2018. Selon l'une d'elles, il n'avait jamais été dressé au printemps 2025. Les enfants nés sous cette règle n'auront 13 ans qu'à partir de 2032."
+    ],
+    "source_ids": [
+      "sol_senat_466",
+      "sol_justice_2025",
+      "sol_insee_mayotte",
+      "sol_senat_499",
+      "sol_an_5551",
+      "sol_an_864"
+    ],
+    "suite": [
+      "sol_mayotte",
+      "sol_parents"
+    ],
+    "indicateur_ids": [
+      "immigration_mayotte_naissances"
+    ]
+  },
+  {
+    "id": "sol_decision",
+    "angle": "decision",
+    "question": "Où en est-on fin décembre 2026 ?",
+    "en_bref": "Hors de Mayotte, la règle générale reste celle de 1998. Des textes vont dans les deux sens.",
+    "points": [
+      "À Mayotte, la règle plus stricte de 2025 est en vigueur.",
+      "Un texte déposé en septembre 2024 veut supprimer le droit du sol à Mayotte, double droit du sol compris, en changeant la Constitution.",
+      "Un autre, déposé en mai 2025, veut au contraire inscrire le droit du sol dans la Constitution.",
+      "Nous n'avons trouvé aucun vote de l'Assemblée sur ces deux textes.",
+      "En 1998, la nationalité est redevenue automatique à 18 ans. C'est toujours la règle dans le reste de la France."
+    ],
+    "source_ids": [
+      "sol_cc_2025",
+      "sol_maire_info",
+      "sol_an_297",
+      "sol_an_1374",
+      "sol_justice_2001"
+    ],
+    "suite": [
+      "sol_constitution",
+      "sol_options"
+    ]
+  },
+  {
+    "id": "sol_ailleurs",
+    "angle": "ailleurs",
+    "question": "Que font les autres pays ?",
+    "en_bref": "Aucun pays de l'Union européenne n'a de droit du sol sans condition. Une trentaine de pays l'ont, surtout en Amérique.",
+    "points": [
+      "Allemagne : allemand dès la naissance si un parent vit légalement dans le pays depuis 5 ans, avec un droit de séjour illimité.",
+      "Irlande : un parent doit avoir vécu sur l'île 3 des 4 années avant la naissance, avec des exceptions.",
+      "Royaume-Uni : britannique dès la naissance si un parent est installé. Sinon, la demande est possible après 10 ans de vie dans le pays.",
+      "La France fait autrement : elle regarde surtout la vie de l'enfant, pas le titre des parents, mais elle attend ses 13 ans.",
+      "Toutes voies confondues, la France a donné sa nationalité à 103 661 personnes en 2024, l'Allemagne à 288 670. Pour 1 000 habitants, c'est 1,5 contre 3,5, et 2,6 en moyenne dans l'Union. Ces chiffres ne comptent pas les enfants qui ont la nationalité dès la naissance. Cet écart ne mesure pas l'effet du droit du sol : toutes les façons de devenir français ou allemand sont mêlées."
+    ],
+    "source_ids": [
+      "sol_pew_2026",
+      "sol_de_stag",
+      "sol_ie_2004",
+      "sol_uk",
+      "sol_an_864",
+      "sol_dgef_2025",
+      "imm_eurostat_pop"
+    ],
+    "suite": [
+      "sol_changements",
+      "sol_integration"
+    ],
+    "indicateur_ids": [
+      "immigration_acquisitions_nationalite_1000"
+    ]
+  },
+  {
+    "id": "sol_changements",
+    "angle": "ailleurs",
+    "question": "Des pays ont-ils changé leur règle récemment ?",
+    "en_bref": "Oui, dans les deux sens. L'Irlande et le Portugal ont durci, l'Allemagne a ouvert.",
+    "points": [
+      "Irlande : depuis une loi de 2004, naître sur l'île ne suffit plus.",
+      "Portugal : la loi avait abaissé à 2 ans, en 2018, le séjour légal demandé à un parent. Depuis mai 2026, il faut de nouveau 5 ans.",
+      "Allemagne : la nationalité dès la naissance existe depuis 2000. La durée demandée à un parent est passée de 8 à 5 ans.",
+      "États-Unis : le 30 juin 2026, la Cour suprême a annulé le décret qui voulait limiter le droit du sol.",
+      "Nous n'avons pas trouvé d'étude qui mesure l'effet de la réforme irlandaise sur les arrivées."
+    ],
+    "source_ids": [
+      "sol_ie_2004",
+      "sol_pt_2026",
+      "sol_ue_2020",
+      "sol_de_stag",
+      "sol_dahl_2022",
+      "sol_club_juristes"
+    ],
+    "suite": [
+      "sol_ailleurs",
+      "sol_integration"
+    ]
+  },
+  {
+    "id": "sol_idee_bebe",
+    "angle": "idees_recues",
+    "question": "J'ai entendu qu'il suffit d'accoucher en France pour avoir un enfant français. C'est vrai ?",
+    "en_bref": "Non, pas quand les deux parents sont étrangers et nés à l'étranger. L'enfant doit d'abord grandir en France.",
+    "points": [
+      "Début 2024, 734 000 enfants de moins de 13 ans étaient nés en France et étrangers.",
+      "Entre 13 et 17 ans, ils étaient 29 000. Cela fait environ 6 000 par année d'âge, contre 56 000 avant 13 ans. L'Insee y voit l'effet des demandes faites dès 13 ans.",
+      "Un enfant né en France qui repart vivre ailleurs ne remplit pas la condition de résidence.",
+      "Ce qui est vrai : hors de Mayotte, un enfant dont les parents sont sans titre peut devenir français à partir de 13 ans, et cela peut ensuite aider ses parents à obtenir une carte de séjour."
+    ],
+    "source_ids": [
+      "sol_insee_ip2076",
+      "sol_sp_enfant",
+      "sol_an_864",
+      "sol_cc_titres"
+    ],
+    "suite": [
+      "sol_fonctionnement",
+      "sol_parents"
+    ],
+    "indicateur_ids": [
+      "immigration_etrangers_nes_en_france"
+    ]
+  },
+  {
+    "id": "sol_constitution",
+    "angle": "idees_recues",
+    "question": "J'ai entendu que la Constitution protège le droit du sol. C'est vrai ?",
+    "en_bref": "Pas dans son texte. Une simple loi peut le restreindre ; pour le supprimer entièrement, les juristes hésitent.",
+    "points": [
+      "En 2025, le Conseil constitutionnel a refusé de reconnaître un droit d'accès à la nationalité « sans restriction » pour toute personne née en France.",
+      "En 1993, il avait accepté qu'une loi exige une démarche du jeune, partout en France.",
+      "Il n'a jamais eu à juger une suppression totale. Selon une analyse du Club des juristes, elle pourrait encore être déclarée contraire à la Constitution.",
+      "Une règle plus stricte dans un seul territoire n'est possible que là où la Constitution le permet, comme outre-mer. Elle doit être justifiée par sa situation particulière.",
+      "Un texte déposé en 2024 propose de changer la Constitution elle-même pour supprimer le droit du sol à Mayotte."
+    ],
+    "source_ids": [
+      "sol_cc_2025",
+      "sol_cc_1993",
+      "sol_club_juristes",
+      "sol_an_297"
+    ],
+    "suite": [
+      "sol_decision",
+      "sol_histoire"
+    ]
+  },
+  {
+    "id": "sol_desaccords",
+    "angle": "desaccords",
+    "question": "Sur quoi porte vraiment le désaccord ?",
+    "en_bref": "Sur ce qui fait un Français : la vie menée ici, la volonté, ou les parents.",
+    "points": [
+      "Le nombre de personnes concernées est à peu près connu : environ 35 000 par an, qui ont vécu au moins cinq ans en France.",
+      "L'effet sur l'immigration est affirmé par les uns et contesté par les autres. Nous n'avons pas trouvé d'étude qui le mesure en France.",
+      "Le reste est un choix de société."
+    ],
+    "camps": [
+      {
+        "titre": "Pour restreindre",
+        "texte": "La nationalité est un engagement : elle doit se demander, ou reposer sur des liens déjà solides avec la France. Et elle ne doit pas ouvrir un droit au séjour à des parents entrés sans autorisation."
+      },
+      {
+        "titre": "Contre la restriction",
+        "texte": "Un jeune qui a grandi en France est déjà d'ici. Le garder étranger ne le ferait pas partir : cela rendrait sa vie plus fragile et abîmerait son sentiment d'appartenance."
+      }
+    ],
+    "source_ids": [
+      "sol_insee_acq",
+      "sol_senat_499",
+      "sol_cc_2025"
+    ],
+    "suite": [
+      "sol_integration",
+      "sol_suppression"
+    ]
+  },
+  {
+    "id": "prs_regles",
+    "angle": "fonctionnement",
+    "question": "Combien de temps un étranger doit-il attendre pour chaque aide ?",
+    "en_bref": "Cela dépend de l'aide : de zéro à dix ans. Fin 2026, aucune durée minimale n'est appliquée pour les allocations familiales ni pour les aides au logement.",
+    "points": [
+      "Dans tous les cas, il faut un titre de séjour valable et vivre en France de façon stable.",
+      "RSA et prime d'activité : cinq ans avec un titre qui permet de travailler. Minimum vieillesse : dix ans.",
+      "Il existe des exceptions. Les réfugiés n'ont pas ce délai. Pour le RSA et la prime d'activité, un parent seul avec un enfant de moins de 3 ans non plus.",
+      "Allocation aux adultes handicapés : plus de trois mois de résidence, sauf si la personne travaille.",
+      "Une loi votée en décembre 2026 prévoit un an pour la plupart des prestations familiales et les aides au logement. Le Conseil constitutionnel doit encore l'examiner."
+    ],
+    "source_ids": [
+      "prs_senat_plfss",
+      "prs_sp_rsa",
+      "prs_sp_prime",
+      "prs_sp_aspa",
+      "prs_sp_aah",
+      "prs_sp_apl",
+      "prs_lfss_texte"
+    ],
+    "suite": [
+      "prs_qui_a_droit",
+      "prs_contributif",
+      "prs_decision"
+    ],
+    "indicateur_ids": [
+      "immigration_prestations_durees"
+    ]
+  },
+  {
+    "id": "prs_qui_a_droit",
+    "angle": "fonctionnement",
+    "question": "Européen, réfugié, sans papiers : les règles sont-elles les mêmes ?",
+    "en_bref": "Non. Le débat porte surtout sur les étrangers non européens qui ont un titre de séjour et sont arrivés récemment.",
+    "points": [
+      "Citoyens de l'Union européenne, de Norvège, d'Islande, du Liechtenstein et de Suisse : la loi votée ne leur impose pas ce délai. Ils doivent remplir leurs propres conditions de séjour.",
+      "Titre qui permet de travailler : la loi exempte ces personnes du délai pour les prestations familiales. C'est l'exception qui concerne le plus de monde.",
+      "Réfugiés et personnes sous protection proche : la loi les exempte du délai pour les prestations familiales.",
+      "Pour le logement, le document du Gouvernement est moins clair : il écrit que ces exceptions ne s'appliquent pas, mais il retire les réfugiés de son calcul.",
+      "Pays liés par un accord : la France a 39 accords de sécurité sociale avec d'autres pays. Selon l'accord, leurs citoyens peuvent être exemptés.",
+      "Personnes sans titre de séjour : elles n'ont droit ni aux prestations familiales, ni aux aides au logement. Un délai ne change rien pour elles."
+    ],
+    "source_ids": [
+      "prs_lfss_texte",
+      "prs_annexe9",
+      "prs_senat_plfss",
+      "prs_sp_apl"
+    ],
+    "suite": [
+      "prs_regles",
+      "prs_travailleurs",
+      "imm_mots"
+    ]
+  },
+  {
+    "id": "prs_contributif",
+    "angle": "fonctionnement",
+    "question": "Faut-il avoir cotisé pour toucher ces aides ?",
+    "en_bref": "Non, pas pour celles dont on parle ici. La retraite et le chômage, eux, dépendent des cotisations : ils ne sont pas dans ce débat.",
+    "points": [
+      "Une aide « contributive » est versée parce qu'on a cotisé avant. C'est le cas de la retraite.",
+      "Les prestations familiales sont considérées comme non contributives pour l'essentiel. Depuis une loi de 1975, il n'est plus nécessaire de travailler pour les recevoir.",
+      "Les aides au logement sont payées par l'État.",
+      "La frontière est discutée. En 2024, le Conseil constitutionnel a noté que certaines aides visées par un texte pouvaient avoir un caractère contributif. Et la branche famille de la Sécurité sociale est en partie financée par des cotisations."
+    ],
+    "source_ids": [
+      "prs_senat_plfss",
+      "prs_cc_rip",
+      "prs_ccss_2026"
+    ],
+    "suite": [
+      "prs_regles",
+      "prs_desaccords"
+    ]
+  },
+  {
+    "id": "prs_histoire",
+    "angle": "origine",
+    "question": "D'où vient cette idée de délai ?",
+    "en_bref": "Des délais existent déjà pour d'autres aides. Depuis 2023, plusieurs textes ont voulu en créer un pour les familles et le logement.",
+    "points": [
+      "1948 : la loi ouvre les prestations familiales aux étrangers installés en France.",
+      "Décembre 2023 : le Parlement vote cinq ans de résidence, ou deux ans et demi de travail. En janvier 2024, le Conseil constitutionnel annule cet article, car il n'avait pas assez de lien avec le projet de loi de départ.",
+      "Avril 2024 : une proposition de référendum reprend ces durées. Le Conseil la bloque, cette fois sur le fond : la durée est disproportionnée.",
+      "Mars 2025 : le Sénat vote deux ans, sauf pour ceux qui ont le droit de travailler. Ce texte n'est pas devenu une loi.",
+      "Octobre 2026 : le Gouvernement propose un an, dans le budget de la Sécurité sociale."
+    ],
+    "source_ids": [
+      "prs_senat_plfss",
+      "prs_cc_2023_863",
+      "prs_senat_ppl",
+      "prs_senat_ta83",
+      "prs_cc_rip",
+      "prs_annexe9"
+    ],
+    "suite": [
+      "prs_constitution",
+      "prs_decision"
+    ]
+  },
+  {
+    "id": "prs_combien",
+    "angle": "enjeu",
+    "question": "Combien de personnes, et combien d'argent ?",
+    "en_bref": "Pour un délai d'un an, le Gouvernement estime environ 25 000 ménages pour le logement et 400 personnes pour les prestations familiales. Économie : environ 62 millions d'euros par an.",
+    "points": [
+      "Logement : en 2025, 820 000 ménages non européens touchaient une aide. Environ 82 000 la demandaient pour la première fois, dont 32 000 avec un titre de moins d'un an. En retirant les exemptés, il en reste environ 25 000. Économie : 60 millions d'euros par an.",
+      "Famille : 22 500 personnes ont reçu en 2025 un premier titre qui ne permet pas de travailler. En retirant celles protégées par un accord et celles sans enfant, notamment, il en reste environ 400. Économie : 1,8 million d'euros par an.",
+      "Ce sont des estimations, avec des hypothèses fortes. Les caisses n'ont pas toutes les données sur les titres de séjour.",
+      "Le calcul ne compte pas les dépenses en plus : adapter les logiciels des caisses, ou aider autrement une famille qui ne peut plus payer son loyer. Nous n'avons pas trouvé de chiffrage.",
+      "Ces nombres pourraient augmenter si la France rediscute ses accords avec d'autres pays. Avec 10 000 personnes de plus, le Gouvernement compte 50 millions d'euros de plus par an."
+    ],
+    "source_ids": [
+      "prs_annexe9",
+      "prs_senat_plfss"
+    ],
+    "suite": [
+      "prs_donnees",
+      "prs_perte",
+      "prs_desaccords"
+    ],
+    "indicateur_ids": [
+      "immigration_prestations_menages_apl",
+      "immigration_prestations_economies"
+    ]
+  },
+  {
+    "id": "prs_donnees",
+    "angle": "enjeu",
+    "question": "Sait-on combien d'étrangers touchent des aides sociales ?",
+    "en_bref": "En partie. Il existe quelques chiffres officiels, mais pas de tableau complet et à jour.",
+    "points": [
+      "RSA : mi-2022, un peu moins de 300 000 foyers avaient un responsable de dossier non européen, soit 15,6 % des foyers au RSA.",
+      "Aides au logement : 820 000 ménages non européens en 2025.",
+      "Allocations familiales : fin 2013, environ 6 % des bénéficiaires étaient non européens et 2 % européens hors France. Nous n'avons pas trouvé de chiffre plus récent.",
+      "Toutes aides des caisses d'allocations familiales confondues : en 2025, un rapport du Sénat parlait de près de 10 % des foyers dont le responsable a un titre de séjour. C'est une estimation, jugée trop haute pour mesurer les personnes visées.",
+      "Ces chiffres n'ont ni la même année, ni la même façon de compter : on ne peut pas les comparer entre eux.",
+      "On ne sait pas combien d'euros reçoivent, au total, les étrangers arrivés depuis peu."
+    ],
+    "source_ids": [
+      "prs_qe_rsa",
+      "prs_qe_af",
+      "prs_annexe9",
+      "prs_senat_ppl"
+    ],
+    "suite": [
+      "prs_combien",
+      "prs_pauvrete",
+      "imm_comptes"
+    ]
+  },
+  {
+    "id": "prs_perte",
+    "angle": "qui",
+    "question": "Qu'est-ce qu'une famille perdrait ?",
+    "en_bref": "En moyenne, environ 200 euros par mois pour le logement, pendant un an au plus. Ce serait davantage si elle perd aussi des prestations familiales.",
+    "points": [
+      "Logement : 60 millions d'euros pour 25 000 ménages, cela fait environ 200 euros par mois et par ménage. C'est notre calcul, à partir des chiffres du Gouvernement.",
+      "Famille : le Gouvernement compte 404 euros par mois et par foyer aidé. C'est une moyenne de 2022 pour toutes les familles aidées, pas pour les seuls étrangers.",
+      "Très peu de foyers perdraient les deux, d'après ces estimations.",
+      "Trois aides sont épargnées : pour un enfant handicapé, pour un enfant gravement malade et en cas de décès d'un enfant.",
+      "Le Gouvernement reconnaît que la mesure peut faire baisser le revenu des familles concernées."
+    ],
+    "source_ids": [
+      "prs_annexe9",
+      "prs_lfss_texte"
+    ],
+    "suite": [
+      "prs_travailleurs",
+      "prs_pauvrete",
+      "prs_combien"
+    ]
+  },
+  {
+    "id": "prs_travailleurs",
+    "angle": "qui",
+    "question": "Un étranger qui travaille serait-il concerné ?",
+    "en_bref": "Pour les prestations familiales, non. Pour les aides au logement, oui, d'après le Gouvernement.",
+    "points": [
+      "Le droit européen impose de traiter de la même façon les étrangers autorisés à travailler et les citoyens du pays pour la sécurité sociale. Cela comprend les prestations familiales.",
+      "Pour les prestations familiales, la loi votée exempte de ce délai tous ceux dont le titre permet de travailler, qu'ils aient un emploi ou non.",
+      "Les aides au logement suivent une autre règle. Selon le Gouvernement, cette exemption ne s'y applique pas. Un salarié non européen arrivé depuis moins d'un an pourrait donc attendre.",
+      "Les étudiants non européens ont déjà une règle plus stricte : depuis le 1er juillet 2026, ils doivent en général avoir une bourse sur critères sociaux pour toucher une aide au logement."
+    ],
+    "source_ids": [
+      "prs_annexe9",
+      "prs_lfss_texte",
+      "prs_saisine_dep",
+      "prs_sp_apl",
+      "prs_cc_2026_901"
+    ],
+    "suite": [
+      "prs_europe",
+      "prs_qui_a_droit"
+    ]
+  },
+  {
+    "id": "prs_pauvrete",
+    "angle": "qui",
+    "question": "Les immigrés sont-ils plus souvent pauvres ?",
+    "en_bref": "Oui. En 2021, 30,6 % des immigrés vivaient sous le seuil de pauvreté, contre 12,7 % des autres habitants.",
+    "points": [
+      "Ces chiffres comptent tous les immigrés, même arrivés il y a longtemps ou devenus français. Il n'existe pas de chiffre pour les seules personnes visées par un délai d'un an.",
+      "Les aides (hors retraites et chômage) font 11 % du niveau de vie des immigrés, contre 6 % pour les autres. Le travail en fait les trois quarts, dans les deux cas.",
+      "Quatre économistes ont simulé la règle de cinq ans votée en 2023. Dans la population étudiée, la pauvreté passait de 58 % à près de 66 %, et de 72 % à 81 % chez les enfants.",
+      "Cette simulation vise une règle bien plus dure que le délai d'un an. Ses auteurs l'ont envoyée au Conseil constitutionnel pour montrer que la règle touchait des principes fondamentaux. Nous n'avons pas trouvé l'équivalent pour un an."
+    ],
+    "source_ids": [
+      "prs_insee_pauvrete",
+      "prs_zemmour"
+    ],
+    "suite": [
+      "prs_danemark",
+      "prs_perte",
+      "imm_emploi"
+    ],
+    "indicateur_ids": [
+      "immigration_prestations_pauvrete"
+    ]
+  },
+  {
+    "id": "prs_constitution",
+    "angle": "solutions",
+    "question": "Quelle durée la Constitution permet-elle ?",
+    "en_bref": "Un délai est possible, mais pas trop long. Cinq ans pour les familles et le logement, c'est non. Un an, on ne sait pas encore.",
+    "points": [
+      "En 2011, le Conseil constitutionnel a accepté cinq ans pour le RSA. Il l'a relié au but de cette aide : aider à retrouver un emploi.",
+      "En avril 2024, il a dit qu'un délai peut exister pour certaines aides. Mais la Constitution protège les familles et les plus fragiles : la durée ne doit pas vider cette protection de son sens.",
+      "Il a jugé trop longs cinq ans de résidence, ou deux ans et demi de travail. Il n'a pas dit quelle durée serait acceptable.",
+      "Le Gouvernement a choisi un an, et non deux, pour réduire le risque d'une annulation."
+    ],
+    "source_ids": [
+      "prs_cc_rsa_2011",
+      "prs_cc_rip",
+      "prs_annexe9"
+    ],
+    "suite": [
+      "prs_decision",
+      "prs_europe",
+      "prs_histoire"
+    ]
+  },
+  {
+    "id": "prs_decision",
+    "angle": "decision",
+    "question": "Où en est-on fin décembre 2026 ?",
+    "en_bref": "Un délai d'un an figure dans une loi adoptée, mais il n'est pas appliqué. Le Conseil constitutionnel doit se prononcer.",
+    "points": [
+      "En octobre 2026, les députés l'ont rejetée en commission, une étape avant le débat de toute l'Assemblée.",
+      "Le Sénat a adopté la mesure le 17 novembre 2026, à mains levées. Il a refusé de la porter à trois ou cinq ans.",
+      "À l'Assemblée, le texte final est considéré comme adopté depuis le 18 décembre, par l'article 49.3. Il n'y a donc pas eu de vote des députés sur ce texte final.",
+      "Des députés et des sénateurs ont saisi le Conseil constitutionnel. Ils contestent l'atteinte à l'égalité et à la protection des familles.",
+      "Si la mesure est validée, un décret fixera sa date de départ, au plus tard le 1er juillet 2027. Elle viserait les nouveaux droits ouverts après cette date."
+    ],
+    "source_ids": [
+      "prs_moneyvox",
+      "prs_publicsenat",
+      "prs_lfss_dossier",
+      "prs_lfss_texte",
+      "prs_saisine_dep",
+      "prs_saisine_sen"
+    ],
+    "suite": [
+      "prs_constitution",
+      "prs_histoire",
+      "prs_regles"
+    ]
+  },
+  {
+    "id": "prs_voisins",
+    "angle": "ailleurs",
+    "question": "Que font les autres pays européens ?",
+    "en_bref": "Les choix sont opposés : la Suède crée un délai de cinq ans, l'Italie a supprimé le sien en 2026.",
+    "points": [
+      "Suède : à partir du 1er janvier 2027, il faut cinq ans de résidence sur quinze, ou un revenu de travail suffisant, pour l'allocation pour enfant et l'aide au logement. Ceux qui vivent déjà dans le pays ne sont pas touchés.",
+      "Danemark : l'allocation pour enfant demande au moins six ans de résidence ou de travail dans le pays sur les dix dernières années. Des règles particulières existent, notamment pour les Européens et les réfugiés.",
+      "Italie : en avril 2026, le pays a supprimé une condition de deux ans de résidence pour son allocation pour enfant, qu'un contrat de travail d'au moins six mois pouvait remplacer. La Commission européenne l'avait attaquée en justice, au nom des travailleurs européens qui changent de pays.",
+      "Allemagne : pas de durée générale pour l'allocation pour enfant. Il faut souvent un titre qui permet de travailler. Avec certains titres humanitaires, une personne qui ne travaille pas attend quinze mois.",
+      "Ces pays n'ont ni les mêmes aides, ni les mêmes exceptions. Une même durée peut donc toucher beaucoup ou peu de monde. En Suède ou au Danemark, la règle ne vise pas seulement les étrangers."
+    ],
+    "source_ids": [
+      "prs_suede_parlement",
+      "prs_suede_fk",
+      "prs_danemark_borger",
+      "prs_italie_fatto",
+      "prs_italie_inps",
+      "prs_allemagne_estg"
+    ],
+    "suite": [
+      "prs_danemark",
+      "prs_europe"
+    ],
+    "indicateur_ids": [
+      "immigration_prestations_pays"
+    ]
+  },
+  {
+    "id": "prs_europe",
+    "angle": "ailleurs",
+    "question": "L'Europe interdit-elle ces délais ?",
+    "en_bref": "Pas tous. Elle protège surtout les étrangers qui ont le droit de travailler et ceux installés depuis longtemps.",
+    "points": [
+      "Décembre 2024, une affaire française : la Cour de justice de l'Union européenne rappelle qu'un étranger autorisé à travailler a droit aux prestations familiales comme un citoyen du pays.",
+      "Juillet 2024, Italie : un pays ne peut pas demander dix ans de résidence, pour une aide sociale, à un étranger qui a déjà le statut européen de résident de longue durée. Ce statut s'obtient après cinq ans.",
+      "Mars 2026, Italie : pour une aide sociale payée sans cotisation aux personnes pauvres, un pays peut exiger un titre de long séjour, même si la personne a le droit de travailler. Les prestations familiales, elles, relèvent de la sécurité sociale en droit européen : la règle n'est pas la même.",
+      "Pour les aides au logement, nous n'avons pas trouvé de jugement européen qui dise si un délai est permis en France."
+    ],
+    "source_ids": [
+      "prs_cjue_2024_caf",
+      "prs_cjue_2024_italie",
+      "prs_cjue_2026",
+      "prs_directive_2024"
+    ],
+    "suite": [
+      "prs_travailleurs",
+      "prs_constitution"
+    ]
+  },
+  {
+    "id": "prs_danemark",
+    "angle": "ailleurs",
+    "question": "Baisser les aides des nouveaux arrivants : qu'a-t-on vu au Danemark ?",
+    "en_bref": "Plus d'emploi au début, mais plus de pauvreté, et des effets négatifs durables sur les enfants.",
+    "points": [
+      "En 2002, le Danemark a réduit d'environ 40 % en moyenne, et jusqu'à la moitié, les aides versées aux nouveaux réfugiés.",
+      "Chez les adultes, l'emploi a augmenté, mais seulement à court terme. La pauvreté a augmenté, ainsi que les vols pour subsister.",
+      "Les enfants concernés ont fait en moyenne plus de six mois d'études en moins. Adultes, ils gagnaient environ 25 % de moins que ceux arrivés juste avant la réforme.",
+      "Pour les auteurs, le tort fait aux enfants dépasse le gain d'emploi des parents.",
+      "Attention : c'est une forte baisse du revenu minimum, pendant plusieurs années, pour des réfugiés. En France, la loi votée exempte les réfugiés pour les prestations familiales. Un délai d'un an n'a pas été mesuré."
+    ],
+    "source_ids": [
+      "prs_dk_emploi",
+      "prs_dk_enfants",
+      "prs_dk_critique",
+      "prs_lfss_texte"
+    ],
+    "suite": [
+      "prs_attirent",
+      "prs_pauvrete",
+      "prs_voisins"
+    ]
+  },
+  {
+    "id": "prs_attirent",
+    "angle": "idees_recues",
+    "question": "J'ai entendu que les étrangers viennent pour les aides. Que sait-on ?",
+    "en_bref": "Les aides peuvent jouer un rôle, mais les études ne sont pas d'accord sur son importance.",
+    "points": [
+      "Au Danemark, une étude de 2020 trouve un effet net. Quand les aides ont baissé de moitié environ, il y a eu 5 000 arrivées nettes de moins par an. Quand elles sont remontées, l'effet s'est inversé.",
+      "Une analyse critique de 2026 reprend ces données. Après la baisse de 2002, elle voit aussi moins d'arrivées. Mais elles ne remontent pas nettement après le retour des aides en 2012. En moyenne, l'effet sur les arrivées est faible et incertain. Il paraît plus fort sur les demandes d'asile.",
+      "Ce même travail rappelle que le Danemark a durci d'autres règles au même moment. Il est donc difficile d'isoler le rôle des aides.",
+      "Ces études portent sur le montant du revenu minimum. Nous n'en avons pas trouvé sur un délai d'un an pour les aides françaises aux familles ou au logement."
+    ],
+    "source_ids": [
+      "prs_dk_flux",
+      "prs_dk_critique"
+    ],
+    "suite": [
+      "prs_danemark",
+      "imm_effets",
+      "imm_motifs"
+    ]
+  },
+  {
+    "id": "prs_tout_de_suite",
+    "angle": "idees_recues",
+    "question": "J'ai entendu qu'un étranger touche toutes les aides dès son arrivée. C'est vrai ?",
+    "en_bref": "Non. Certaines aides sont ouvertes sans durée minimale, d'autres après cinq ou dix ans.",
+    "points": [
+      "Sans titre de séjour, une personne n'a ni prestations familiales, ni aides au logement, ni RSA.",
+      "Avec un titre, un étranger non européen peut demander les prestations familiales et les aides au logement sans durée minimale, fin 2026. Il doit remplir les mêmes conditions de revenus et de logement que les autres. Les étudiants non européens ont une règle plus stricte pour le logement depuis juillet 2026.",
+      "Pour le RSA ou la prime d'activité, la règle générale est de cinq ans avec un titre de travail. Pour le minimum vieillesse, c'est dix ans.",
+      "Les réfugiés sont un cas à part : ils peuvent demander ces aides dès qu'ils ont leur statut."
+    ],
+    "source_ids": [
+      "prs_senat_plfss",
+      "prs_sp_apl",
+      "prs_sp_rsa",
+      "prs_sp_prime",
+      "prs_sp_aspa",
+      "prs_cc_2026_901"
+    ],
+    "suite": [
+      "prs_regles",
+      "ame_fonctionnement"
+    ],
+    "indicateur_ids": [
+      "immigration_prestations_durees"
+    ]
+  },
+  {
+    "id": "prs_prive",
+    "angle": "idees_recues",
+    "question": "J'ai entendu que la loi de fin 2026 priverait tous les étrangers d'aides. C'est vrai ?",
+    "en_bref": "Non. Elle retarde certaines aides d'un an au plus, pour une partie des nouveaux arrivants.",
+    "points": [
+      "Les Européens ne sont pas concernés. Pour les prestations familiales, ceux qui ont le droit de travailler et les réfugiés non plus.",
+      "Selon le Gouvernement, elle toucherait environ 25 000 ménages pour le logement, sur 820 000 ménages non européens aidés. C'est environ 3 %.",
+      "Pour ces ménages, l'effet n'est pas petit : environ 200 euros par mois en moyenne.",
+      "L'école, l'assurance maladie, la retraite et le chômage ne sont pas dans cet article.",
+      "D'autres propositions vont plus loin, avec deux, trois ou cinq ans. Plus la durée est longue, plus il y a de personnes concernées."
+    ],
+    "source_ids": [
+      "prs_lfss_texte",
+      "prs_annexe9",
+      "prs_publicsenat",
+      "prs_senat_ppl"
+    ],
+    "suite": [
+      "prs_combien",
+      "prs_perte",
+      "prs_decision"
+    ]
+  },
+  {
+    "id": "prs_desaccords",
+    "angle": "desaccords",
+    "question": "Sur quoi porte vraiment le désaccord ?",
+    "en_bref": "Sur l'idée de solidarité : est-elle liée au fait de vivre ici, ou au temps passé et à la contribution ?",
+    "points": [
+      "L'argent pèse peu au début : le Sénat, qui soutient la mesure, juge l'effet financier limité à court terme, mais pense qu'il grandira si la France rediscute ses accords avec d'autres pays.",
+      "Le désaccord sur les faits porte sur l'effet d'attraction des aides et sur ce que deviennent les familles.",
+      "Le reste est un choix de valeurs."
+    ],
+    "source_ids": [
+      "prs_senat_plfss",
+      "prs_annexe9",
+      "prs_saisine_sen"
+    ],
+    "suite": [
+      "prs_combien",
+      "prs_attirent",
+      "prs_contributif"
+    ],
+    "camps": [
+      {
+        "titre": "Pour un délai",
+        "texte": "La solidarité nationale est d'abord destinée à ceux qui sont installés durablement. Attendre un peu avant de recevoir une aide payée par tous est une règle juste, et elle existe déjà pour le RSA."
+      },
+      {
+        "titre": "Contre un délai",
+        "texte": "Une famille en règle a les mêmes besoins le premier mois que la deuxième année. La priver d'aide à cause de sa nationalité rompt l'égalité, et ce sont les enfants qui en souffrent."
+      }
+    ]
+  },
+  {
+    "id": "cho_fonctionnement",
+    "angle": "fonctionnement",
+    "question": "Qui a droit à l'allocation chômage ?",
+    "en_bref": "Il faut avoir perdu son emploi sans l'avoir quitté de soi-même, et avoir assez travaillé avant.",
+    "points": [
+      "Il faut en général 6 mois de travail dans les 24 derniers mois, ou dans les 36 derniers à partir de 55 ans.",
+      "Pour une première demande, 5 mois suffisent depuis avril 2026.",
+      "La rupture conventionnelle, décidée avec l'employeur, ouvre aussi des droits. Une démission n'en ouvre que dans certains cas.",
+      "L'argent vient des entreprises et d'une part de la CSG. Le RSA est autre chose : c'est une aide de dernier recours, sans condition de travail passé."
+    ],
+    "source_ids": [
+      "cho_sp_are",
+      "cho_senat_rupture",
+      "cho_unedic_cp"
+    ],
+    "suite": [
+      "cho_montant",
+      "cho_duree",
+      "cho_inscrits"
+    ]
+  },
+  {
+    "id": "cho_montant",
+    "angle": "fonctionnement",
+    "question": "Combien touche-t-on au chômage ?",
+    "en_bref": "En moyenne 1 055 € net par mois début 2026, et plus de la moitié des personnes reçoivent moins de 1 000 €.",
+    "points": [
+      "L'allocation dépend de l'ancien salaire. Elle en remplace entre 57 et 75 % en brut, la part la plus haute allant aux plus bas salaires.",
+      "Ceux qui travaillent un peu en même temps reçoivent 820 € en moyenne, les autres 1 152 €.",
+      "Les femmes reçoivent 971 € en moyenne, les hommes 1 135 €.",
+      "6 % des personnes indemnisées reçoivent 2 000 € ou plus.",
+      "Avant 55 ans, si l'ancien salaire dépassait environ 4 858 € brut par mois, l'allocation baisse à partir du 7e mois, de 30 % au plus.",
+      "Le budget 2027 prévoit de relever un prélèvement sur les allocations (la CSG), de 6,2 à 9,2 %, pour ceux qui le paient au taux normal. Les montants nets donnés ici datent d'avant cette hausse. Le Conseil constitutionnel doit encore se prononcer."
+    ],
+    "indicateur_ids": [
+      "economie_chomage_montants"
+    ],
+    "source_ids": [
+      "cho_unedic_montant",
+      "cho_sp_are",
+      "cho_europinfo",
+      "cho_ft_montant",
+      "cho_te_budget",
+      "cho_weka_csg"
+    ],
+    "suite": [
+      "cho_ir_preferent",
+      "cho_taux_ailleurs"
+    ]
+  },
+  {
+    "id": "cho_duree",
+    "angle": "fonctionnement",
+    "question": "Combien de temps est-on vraiment indemnisé ?",
+    "en_bref": "Souvent moins longtemps que le maximum : le droit moyen est de 16 mois, et on en utilise environ 60 %.",
+    "points": [
+      "Le plafond est de 18 mois avant 55 ans, 15 après une rupture conventionnelle. Mais chacun a une durée liée à son travail passé.",
+      "Début 2026, les nouveaux droits duraient 16 mois en moyenne.",
+      "Une partie des gens retrouve un emploi avant la fin. Environ 3 personnes sur 10 vont jusqu'au bout de leur droit.",
+      "Si le chômage atteint 9 %, ou monte d'au moins 0,8 point en un trimestre, la durée peut être rallongée. Au 3e trimestre 2026, il est à 8,2 %."
+    ],
+    "source_ids": [
+      "cho_code_rupture",
+      "cho_unedic_entrees",
+      "cho_unedic_2023",
+      "cho_insee_t3"
+    ],
+    "suite": [
+      "cho_fin_droits",
+      "cho_seniors",
+      "cho_histoire"
+    ]
+  },
+  {
+    "id": "cho_inscrits",
+    "angle": "qui",
+    "question": "Tous les chômeurs touchent-ils une allocation ?",
+    "en_bref": "Non : fin septembre 2024, environ 42 inscrits sur 100 étaient indemnisés par l'assurance chômage.",
+    "points": [
+      "Il y avait 6,2 millions d'inscrits à France Travail. 3,8 millions avaient un droit ouvert, et 2,6 millions étaient indemnisés.",
+      "Les autres n'ont pas assez travaillé, ont épuisé leur droit, ou ne sont pas indemnisés à ce moment-là, par exemple parce qu'ils travaillent ou sont en arrêt maladie.",
+      "Certains inscrits ont un emploi : l'inscription ne veut pas dire « sans travail ».",
+      "L'Insee compte autrement. Pour lui, est au chômage une personne sans emploi, qui en cherche un et qui est disponible : 2,6 millions de personnes au 3e trimestre 2026. Il y avait aussi 2,6 millions d'indemnisés début 2026, mais ce ne sont pas toutes les mêmes personnes."
+    ],
+    "indicateur_ids": [
+      "economie_chomage_part_indemnises"
+    ],
+    "source_ids": [
+      "cho_unedic_eval",
+      "cho_insee_t3",
+      "cho_unedic_montant"
+    ],
+    "suite": [
+      "cho_fonctionnement",
+      "cho_fin_droits"
+    ]
+  },
+  {
+    "id": "cho_fin_droits",
+    "angle": "qui",
+    "question": "Que devient-on quand l'allocation s'arrête ?",
+    "en_bref": "Trois mois après, environ 3 personnes sur 10 ont un emploi salarié ; d'autres passent aux aides de l'État.",
+    "points": [
+      "Au second semestre 2022, trois mois après la fin de leur droit, 31 % des moins de 59 ans avaient un emploi salarié. 18 % touchaient le RSA et 11 % l'allocation de solidarité spécifique (ASS).",
+      "L'ASS demande d'avoir travaillé cinq ans sur les dix dernières années, et de faibles revenus.",
+      "En mars 2025, 71 000 personnes sont arrivées au bout de leur droit dans le mois, contre 43 000 en mars 2023, un point bas. La baisse des durées y a contribué. La part de ceux qui vont au bout revient près de son niveau d'avant 2019, environ 30 %.",
+      "En 2024, 36 % des chômeurs vivaient sous le seuil de pauvreté, indemnisés ou non, contre 15 % de la population."
+    ],
+    "source_ids": [
+      "cho_unedic_2023",
+      "cho_insee_pauvrete"
+    ],
+    "suite": [
+      "cho_duree",
+      "cho_retour_emploi",
+      "cho_desaccords"
+    ]
+  },
+  {
+    "id": "cho_seniors",
+    "angle": "qui",
+    "question": "Les seniors ont-ils des règles à part ?",
+    "en_bref": "Oui : jusqu'à 22,5 mois à 55 et 56 ans, et 27 mois à partir de 57 ans.",
+    "points": [
+      "La raison donnée est qu'ils retrouvent moins facilement un emploi.",
+      "Après une rupture conventionnelle, c'est 20,5 mois depuis septembre 2026. France Travail peut prolonger après examen des recherches d'emploi.",
+      "Le Conseil d'analyse économique propose de supprimer l'étape de 55 à 57 ans. Il chiffre l'économie entre 112 et 165 millions d'euros par an.",
+      "En Allemagne, les plus de 58 ans ont jusqu'à 24 mois."
+    ],
+    "source_ids": [
+      "cho_code_rupture",
+      "cho_sp_rupture",
+      "cho_cae_90",
+      "cho_europinfo"
+    ],
+    "suite": [
+      "cho_ailleurs",
+      "cho_rupture"
+    ]
+  },
+  {
+    "id": "cho_histoire",
+    "angle": "origine",
+    "question": "Comment les règles ont-elles changé depuis 2019 ?",
+    "en_bref": "Accès, montant puis durée : les principales réformes ont réduit les droits, avec quelques assouplissements.",
+    "points": [
+      "2019-2021 : il faut 6 mois de travail au lieu de 4. L'allocation est calculée autrement, ce qui la baisse surtout pour ceux qui enchaînent les petits contrats, et l'allocation des anciens hauts salaires diminue avec le temps. En contrepartie, la durée s'allonge pour les parcours hachés.",
+      "2023 : la durée des nouveaux droits baisse de 25 % quand le chômage est jugé bas. Le maximum passe de 24 à 18 mois avant 53 ans.",
+      "2024 : un projet à 15 mois maximum, avec 8 mois de travail exigés, est abandonné.",
+      "2026 : 5 mois suffisent pour une première demande, mais la durée maximale tombe à 15 mois après une rupture conventionnelle."
+    ],
+    "source_ids": [
+      "cho_comite",
+      "cho_unedic_2023",
+      "cho_cae_90",
+      "cho_sp_are",
+      "cho_sp_rupture"
+    ],
+    "suite": [
+      "cho_decision",
+      "cho_contrats_courts"
+    ]
+  },
+  {
+    "id": "cho_comptes",
+    "angle": "enjeu",
+    "question": "L'assurance chômage est-elle en déficit ?",
+    "en_bref": "Elle était à l'équilibre ou en excédent de 2022 à 2025. Un déficit de 2,3 milliards d'euros est prévu pour 2026.",
+    "points": [
+      "De 2009 à 2021, elle a dépensé plus qu'elle n'a encaissé chaque année. La dette atteignait 59,2 milliards fin 2025.",
+      "L'État lui a pris 12 milliards d'euros de 2023 à 2026, dont 4,1 en 2026. Sans cela, l'Unédic prévoit un excédent de 1,8 milliard en 2026.",
+      "Le budget 2027, adopté le 18 décembre par le 49.3, prévoit un nouveau prélèvement de 2 milliards. Le Conseil constitutionnel doit encore se prononcer.",
+      "Selon l'Unédic, ce prélèvement ferait passer l'année 2027 d'un excédent de 1,4 milliard à un déficit de 0,6 milliard."
+    ],
+    "indicateur_ids": [
+      "economie_chomage_solde"
+    ],
+    "source_ids": [
+      "cho_unedic_prev",
+      "cho_unedic_cp",
+      "cho_senat_plf27",
+      "cho_te_budget"
+    ],
+    "suite": [
+      "cho_leviers",
+      "cho_desaccords"
+    ]
+  },
+  {
+    "id": "cho_retour_emploi",
+    "angle": "enjeu",
+    "question": "Une durée plus courte fait-elle retrouver un emploi plus vite ?",
+    "en_bref": "En moyenne oui, selon la plupart des études, mais de combien dépend du pays et du moment.",
+    "points": [
+      "Le Conseil d'analyse économique retient ceci : 10 % de durée d'indemnisation en moins, c'est 2,7 % de temps de chômage en moins. C'est une hypothèse tirée d'autres études.",
+      "En Allemagne, après la baisse de 2006 pour les travailleurs âgés, ceux-ci ont, comparés à des plus jeunes, moins souvent perdu leur emploi et en ont retrouvé un plus souvent.",
+      "Une analyse de nombreuses études montre que celles qui trouvent un effet net sont plus souvent publiées. Une fois cela corrigé, l'effet moyen baisse d'un tiers, mais il reste.",
+      "En France, l'effet de la réforme de 2023 sur la reprise d'emploi restait à évaluer fin 2025, écrit l'Unédic. Le comité d'évaluation n'a étudié que celle de 2019-2021."
+    ],
+    "source_ids": [
+      "cho_cae_90",
+      "cho_riphahn",
+      "cho_cohen",
+      "cho_unedic_2023",
+      "cho_comite"
+    ],
+    "suite": [
+      "cho_ir_rien",
+      "cho_fin_droits",
+      "cho_desaccords"
+    ]
+  },
+  {
+    "id": "cho_rupture",
+    "angle": "solutions",
+    "question": "Pourquoi une durée plus courte après une rupture conventionnelle ?",
+    "en_bref": "Ces départs négociés pèsent un quart des allocations, et leur coût a été visé pour faire des économies.",
+    "points": [
+      "En 2024, ils représentaient 19 % des nouveaux allocataires et 26 % des dépenses d'allocation, soit 9,4 milliards d'euros.",
+      "Depuis septembre 2026, la durée maximale est de 15 mois au lieu de 18 avant 55 ans.",
+      "Le Sénat cite une économie attendue de 940 millions d'euros par an, une fois la règle pleinement appliquée.",
+      "Ce départ ne demande pas de motif, et il limite les conflits, note le Sénat.",
+      "Les personnes concernées sont un peu plus favorisées que les autres : 25 % sont cadres, contre 10 %, et leur allocation moyenne est de 1 590 € contre 1 170 €. Ces montants ne se comparent pas au net versé donné ailleurs."
+    ],
+    "source_ids": [
+      "cho_senat_rupture",
+      "cho_senat_rap",
+      "cho_sp_rupture",
+      "cho_cae_90"
+    ],
+    "suite": [
+      "cho_decision",
+      "cho_leviers"
+    ]
+  },
+  {
+    "id": "cho_leviers",
+    "angle": "solutions",
+    "question": "Durée, montant ou accès : qu'est-ce que chaque choix change ?",
+    "en_bref": "La durée rapporte le plus dans ces calculs ; durcir l'accès touche des personnes plus jeunes et moins payées.",
+    "points": [
+      "Ces chiffres viennent du Conseil d'analyse économique. Ce sont des ordres de grandeur, par an.",
+      "Durée : passer de 18 à 15 mois économiserait environ 2,2 milliards d'euros, dont 1,5 milliard sans aucun changement de comportement. Le reste viendrait d'entrées au chômage moins nombreuses et de retours au travail plus rapides.",
+      "Accès : exiger 8 mois de travail au lieu de 6 économiserait environ 450 à 510 millions. L'âge médian des personnes touchées est de 33 ans, et leur ancien salaire médian d'environ 1 200 €.",
+      "Montant : limiter l'allocation à 2 500 € économiserait 1,1 à 1,5 milliard. Cela touche les anciens hauts salaires.",
+      "Les auteurs déconseillent de durcir l'accès : ils en attendent très peu d'effet sur l'emploi, pour un coût élevé pour des personnes souvent précaires."
+    ],
+    "source_ids": [
+      "cho_cae_90",
+      "cho_cae_131"
+    ],
+    "suite": [
+      "cho_contrats_courts",
+      "cho_retour_emploi",
+      "cho_comptes"
+    ]
+  },
+  {
+    "id": "cho_contrats_courts",
+    "angle": "solutions",
+    "question": "Les réformes ont-elles réduit les contrats courts ?",
+    "en_bref": "Côté chômeurs, non ; côté entreprises, la pénalité a eu un petit effet.",
+    "points": [
+      "Le nouveau calcul de 2021 a baissé l'allocation journalière de 18 % en moyenne pour les personnes touchées, surtout celles qui alternent emploi et chômage, tout en allongeant leur durée d'indemnisation.",
+      "Elles ont retrouvé un emploi plus vite, mais surtout en contrat de moins de six mois.",
+      "Le comité d'évaluation conclut que ces mesures n'ont pas allongé les contrats, et ont « vraisemblablement renforcé la précarité » de ces personnes.",
+      "Des entreprises qui utilisent beaucoup de contrats courts paient plus de cotisations. Leurs contrats se sont allongés d'environ un jour, sans effet mesurable sur l'emploi."
+    ],
+    "source_ids": [
+      "cho_comite",
+      "cho_es550"
+    ],
+    "suite": [
+      "cho_ir_rien",
+      "cho_histoire"
+    ]
+  },
+  {
+    "id": "cho_decision",
+    "angle": "decision",
+    "question": "Qui décide, et qu'est-ce qui est prévu ?",
+    "en_bref": "Syndicats et patronat négocient, l'État peut valider ou reprendre la main. Aucune nouvelle baisse générale n'est votée.",
+    "points": [
+      "Début 2026, le patronat et une partie des syndicats ont signé l'accord sur les ruptures conventionnelles. La CGT et la CFE-CGC ne l'ont pas signé.",
+      "L'Assemblée a d'abord rejeté la loi nécessaire, puis l'a votée le 2 juin 2026. Les règles s'appliquent depuis le 1er septembre.",
+      "Une proposition de loi de 2025 veut 15 mois maximum pour tous avant 55 ans, et 8 mois de travail sur 20. Nous n'avons trouvé aucun vote dessus au 26 décembre 2026.",
+      "Si le chômage passe à 9 %, la durée doit s'allonger. L'Unédic prévoit 8,8 % fin 2028."
+    ],
+    "source_ids": [
+      "cho_senat_rupture",
+      "cho_tissot_vote",
+      "cho_sp_rupture",
+      "cho_ppl",
+      "cho_unedic_prev",
+      "cho_unedic_2023"
+    ],
+    "suite": [
+      "cho_rupture",
+      "cho_histoire"
+    ]
+  },
+  {
+    "id": "cho_ailleurs",
+    "angle": "ailleurs",
+    "question": "La France indemnise-t-elle plus longtemps que ses voisins ?",
+    "en_bref": "Elle est au milieu : 18 mois au plus, contre 12 en Allemagne et 24 en Espagne ou en Italie.",
+    "points": [
+      "La Belgique avait une durée en principe sans limite. Elle est passée à 24 mois en 2026.",
+      "Un maximum plus long ne veut pas dire que tout le monde en profite. En Italie, le droit va de 1,5 à 24 mois selon le temps travaillé.",
+      "La France demande 6 mois de travail sur 24. L'Allemagne en demande 12 sur 30, l'Espagne 12 sur 72, l'Italie 3 sur 48.",
+      "Après l'assurance, les aides changent d'un pays à l'autre : ce graphique ne dit pas tout."
+    ],
+    "indicateur_ids": [
+      "economie_chomage_duree_europe"
+    ],
+    "source_ids": [
+      "cho_europinfo"
+    ],
+    "suite": [
+      "cho_taux_ailleurs",
+      "cho_seniors"
+    ]
+  },
+  {
+    "id": "cho_taux_ailleurs",
+    "angle": "ailleurs",
+    "question": "L'allocation française est-elle plus généreuse qu'ailleurs ?",
+    "en_bref": "Pour un ancien salaire moyen, plutôt oui ; pour un salaire plus modeste, elle est un peu au-dessus de la moyenne des pays riches.",
+    "points": [
+      "Au deuxième mois, une personne seule qui gagnait le salaire moyen garde 68 % de son revenu en France, contre 60 % en Allemagne et 54 % en moyenne dans l'OCDE.",
+      "Avec un ancien salaire d'un tiers plus bas, elle garde 66 % en France. C'est 77 % en Espagne et 79 % en Belgique, pour 62 % en moyenne dans l'OCDE.",
+      "Ce sont des cas types calculés avec les règles. Ils ne disent pas combien de personnes ont droit à l'allocation.",
+      "Le Conseil d'analyse économique juge que, depuis les réformes, la France n'est pas plus généreuse que ses voisins, sauf pour l'allocation maximale."
+    ],
+    "indicateur_ids": [
+      "economie_chomage_taux_europe"
+    ],
+    "source_ids": [
+      "cho_ocde_taux",
+      "cho_cae_90"
+    ],
+    "suite": [
+      "cho_ailleurs",
+      "cho_montant"
+    ]
+  },
+  {
+    "id": "cho_ir_preferent",
+    "angle": "idees_recues",
+    "question": "« J’ai entendu qu’on gagne plus au chômage qu’en travaillant. »",
+    "en_bref": "Pas plus qu'avec son ancien salaire. Mais un nouvel emploi bien moins payé peut rapporter à peu près autant.",
+    "points": [
+      "L'allocation remplace de 57 à 75 % de l'ancien salaire brut. Quelqu'un qui était au Smic à temps plein aurait environ 1 150 € brut pour 30 jours, contre 1 897 € brut de salaire.",
+      "Le cas existe pour des salaires plus hauts. Avec un ancien salaire de 3 500 € brut, l'allocation est d'environ 1 970 € brut, un peu plus que le Smic. Ces deux montants sont nos calculs.",
+      "On peut aussi reprendre un petit emploi et garder une partie de l'allocation.",
+      "Début 2026, 54 % des personnes indemnisées recevaient moins de 1 000 € net par mois."
+    ],
+    "source_ids": [
+      "cho_sp_are",
+      "cho_unedic_montant",
+      "smi_decret_2026",
+      "cho_ft_montant"
+    ],
+    "suite": [
+      "cho_montant",
+      "cho_retour_emploi"
+    ]
+  },
+  {
+    "id": "cho_ir_rien",
+    "angle": "idees_recues",
+    "question": "« J’ai entendu que durcir les règles ne change rien à l’emploi. »",
+    "en_bref": "Les études trouvent un retour au travail plus rapide, mais pas de meilleurs emplois.",
+    "points": [
+      "Pour les personnes touchées par le calcul de 2021, la part qui retrouve un emploi en six mois est passée d'environ 55 à 60 %.",
+      "Ce sont surtout des contrats de moins de six mois.",
+      "Pour les anciens hauts salaires, l'allocation qui baisse avec le temps a aussi accéléré le retour au travail, sans dégrader les emplois retrouvés.",
+      "Le comité d'évaluation précise que ces travaux ne permettent pas de dire si l'emploi a augmenté dans tout le pays.",
+      "Ils portent sur le montant et l'accès, pas sur la durée."
+    ],
+    "source_ids": [
+      "cho_es550",
+      "cho_comite"
+    ],
+    "suite": [
+      "cho_contrats_courts",
+      "cho_retour_emploi"
+    ]
+  },
+  {
+    "id": "cho_desaccords",
+    "angle": "desaccords",
+    "question": "Sur quoi les économistes ne sont-ils pas d’accord ?",
+    "en_bref": "Surtout sur ce que vaut le retour plus rapide au travail, comparé à la perte de revenu.",
+    "points": [
+      "Sur le salaire retrouvé : le Conseil d'analyse économique juge l'effet de la durée faible, dans un sens ou dans l'autre. En Autriche, une étude trouve qu'allonger la durée a mené à de meilleurs salaires.",
+      "Sur les autres chômeurs : ceux qui se pressent prennent-ils la place des autres ? Au Missouri, aux États-Unis, une étude d'une forte baisse de durée n'en trouve pas de signe.",
+      "Sur le moment : une baisse n'a pas forcément le même effet quand les emplois manquent.",
+      "Sur la perte : la consommation chute d'environ 25 % quand l'allocation s'arrête, contre 10 % quand on perd son emploi. Le poids à lui donner est un choix, pas un calcul."
+    ],
+    "source_ids": [
+      "cho_cae_90",
+      "cho_nekoei",
+      "cho_missouri"
+    ],
+    "suite": [
+      "cho_retour_emploi",
+      "cho_leviers"
+    ]
+  },
+  {
+    "id": "art_definition",
+    "angle": "fonctionnement",
+    "question": "Le 49.3, c'est quoi exactement ?",
+    "en_bref": "Le gouvernement met son poste en jeu pour faire passer un texte sans vote des députés sur ce texte.",
+    "points": [
+      "Le Premier ministre annonce qu'il engage la responsabilité du gouvernement. Le débat à l'Assemblée s'arrête aussitôt.",
+      "Les députés ont 24 heures pour déposer une motion de censure, c'est-à-dire une demande de renverser le gouvernement. Il faut 58 signatures.",
+      "Si la motion n'obtient pas la majorité absolue, ou s'il n'y en a pas, le texte passe.",
+      "Si elle l'obtient, le texte est rejeté et le gouvernement doit démissionner.",
+      "Cela ne joue qu'à l'Assemblée. Le Sénat, lui, vote normalement."
+    ],
+    "source_ids": [
+      "art_constitution",
+      "art_an_fiche64",
+      "art_venise_2025"
+    ],
+    "suite": [
+      "art_adopte",
+      "art_autres_outils",
+      "art_censure"
+    ]
+  },
+  {
+    "id": "art_adopte",
+    "angle": "fonctionnement",
+    "question": "« Considéré comme adopté », ça veut dire voté ?",
+    "en_bref": "Non. Le texte passe parce que le gouvernement n'a pas été renversé, pas parce que les députés ont voté pour.",
+    "points": [
+      "Seuls les députés qui veulent renverser le gouvernement votent. Une abstention ou une absence compte donc comme un soutien.",
+      "Exemple : le 18 décembre 2026, la motion la plus soutenue contre le budget de l'État a eu 142 voix, sur 288 nécessaires. Le budget est donc passé.",
+      "On ne sait pas combien de députés auraient voté pour ce budget : la question ne leur a pas été posée sous cette forme.",
+      "Le texte continue ensuite son parcours : Sénat, dernière lecture, Conseil constitutionnel s'il est saisi. Une fois publié, il a la même force qu'une loi votée."
+    ],
+    "source_ids": [
+      "art_an_fiche64",
+      "art_an_18dec",
+      "art_an_rapport_2407",
+      "art_plf2027",
+      "art_constitution"
+    ],
+    "suite": [
+      "art_censure",
+      "art_moi",
+      "art_definition"
+    ]
+  },
+  {
+    "id": "art_1958",
+    "angle": "origine",
+    "question": "Pourquoi avoir inventé une règle pareille ?",
+    "en_bref": "Pour éviter que des gouvernements tombent sans cesse, comme avant 1958.",
+    "points": [
+      "Sous la IVe République, un gouvernement pouvait voir son texte refusé par une majorité simple, puis se sentir obligé de partir.",
+      "En 1958, on inverse la charge : c'est aux opposants de réunir une majorité absolue.",
+      "L'un des rédacteurs de la Constitution y voyait un outil exceptionnel. Répété chaque mois, disait-il, il détruirait le système.",
+      "La Constitution de 1958 a changé beaucoup de choses en même temps. On ne peut pas mesurer ce que la stabilité doit au 49.3 seul."
+    ],
+    "source_ids": [
+      "art_an_rapport_2407",
+      "art_an_rapport_3542",
+      "pro_grossman"
+    ],
+    "suite": [
+      "pro_histoire",
+      "art_2008",
+      "art_majorite"
+    ]
+  },
+  {
+    "id": "art_2008",
+    "angle": "origine",
+    "question": "N'avait-on pas déjà limité le 49.3 ?",
+    "en_bref": "Si, en 2008. Mais les budgets sont restés sans limite, et c'est là qu'il sert le plus.",
+    "points": [
+      "Avant, il pouvait servir sur n'importe quel texte, sans limite. Depuis la révision de 2008 : budgets sans limite, plus un seul autre texte par session.",
+      "Un comité d'experts avait proposé de le réserver aux budgets. Le Parlement a ajouté cet autre texte.",
+      "Depuis 2009, 36 usages sur 45 portent sur des budgets.",
+      "Les autres concernent quatre textes en près de 18 ans. Mais on ne sait pas combien il y en aurait eu sans cette limite.",
+      "Dans la limite d'un autre texte par session, chaque texte ne compte qu'une fois, même si le 49.3 sert à chaque lecture. Et la réforme des retraites de 2023 est passée dans un texte budgétaire, ce que le Conseil constitutionnel a accepté."
+    ],
+    "indicateur_ids": [
+      "institutions_49_3_budget"
+    ],
+    "source_ids": [
+      "art_constitution",
+      "art_an_rapport_2407",
+      "art_an_rapport_3542",
+      "art_plf2027",
+      "art_plfss2027"
+    ],
+    "suite": [
+      "art_usages",
+      "art_limiter",
+      "art_decision"
+    ]
+  },
+  {
+    "id": "art_usages",
+    "angle": "enjeu",
+    "question": "Il sert souvent ?",
+    "en_bref": "127 fois depuis 1958, mais par vagues : 39 fois de 1988 à 1993, 38 fois depuis 2022, et 50 fois sur tout le reste.",
+    "points": [
+      "Quatre législatures sur dix-sept ne l'ont jamais utilisé.",
+      "Attention : on compte des usages, pas des lois. Un budget se vote en plusieurs parties et plusieurs lectures, donc le même texte peut compter cinq fois.",
+      "Jusqu'au début de 2024, il y avait eu 112 usages pour 57 textes environ.",
+      "Depuis 2009, 45 usages pour 14 textes. L'année 2023 en compte 13, l'année 2026 en compte 10."
+    ],
+    "indicateur_ids": [
+      "institutions_49_3_par_legislature",
+      "institutions_49_3_par_an"
+    ],
+    "source_ids": [
+      "art_an_rapport_3542",
+      "art_an_rapport_2407",
+      "art_plf2026",
+      "art_plf2027",
+      "art_plfss2027"
+    ],
+    "suite": [
+      "art_majorite",
+      "art_2008",
+      "art_sans_49_3"
+    ]
+  },
+  {
+    "id": "art_majorite",
+    "angle": "enjeu",
+    "question": "C'est l'arme des gouvernements sans majorité ?",
+    "en_bref": "Le plus souvent, mais pas seulement.",
+    "points": [
+      "Environ six usages sur dix (77 sur 127) datent de trois périodes sans majorité absolue à l'Assemblée : 1988-1993, 2022-2024 et depuis 2024.",
+      "Il a aussi servi à des gouvernements qui avaient une large majorité, quand une partie de leur propre camp refusait un texte. C'est arrivé en 1982 et en 1984.",
+      "Troisième usage : couper court à des milliers d'amendements. Un texte des années 2000 en avait reçu près de 13 000.",
+      "Des juristes distinguent ces cas : faire rentrer sa majorité dans le rang, ou gouverner sans en avoir une."
+    ],
+    "indicateur_ids": [
+      "institutions_49_3_par_legislature"
+    ],
+    "source_ids": [
+      "art_an_rapport_3542",
+      "art_an_rapport_2407",
+      "art_an_fiche64",
+      "art_plf2027",
+      "art_plfss2027"
+    ],
+    "suite": [
+      "art_usages",
+      "pro_stabilite",
+      "art_autres_outils"
+    ]
+  },
+  {
+    "id": "art_confiance",
+    "angle": "enjeu",
+    "question": "Le 49.3 abîme-t-il la confiance ?",
+    "en_bref": "Il coûte de la popularité au Premier ministre. Son effet sur la confiance dans la démocratie n'est pas mesuré.",
+    "points": [
+      "Une étude sur la France de 1979 à 2008 trouve une nette baisse de popularité du Premier ministre après un usage, proche de l'effet d'un point de croissance en moins.",
+      "Des expériences par sondage des mêmes chercheurs nuancent : les gens n'aiment ni le passage en force, ni l'échec d'une réforme. En moyenne, passer par le 49.3 rapporte un peu plus que renoncer, mais pas toujours.",
+      "En octobre 2025, 82 % des personnes interrogées approuvaient l'annonce d'y renoncer. Il a de nouveau servi dès janvier 2026."
+    ],
+    "indicateur_ids": [],
+    "source_ids": [
+      "art_becher_2017",
+      "art_becher_2022",
+      "art_elabe_2025",
+      "art_plf2026"
+    ],
+    "suite": [
+      "ric_confiance",
+      "art_desaccords",
+      "art_voisins"
+    ]
+  },
+  {
+    "id": "art_moi",
+    "angle": "qui",
+    "question": "Et pour moi, ça change quoi ?",
+    "en_bref": "Des impôts, des budgets et une réforme des retraites sont passés ainsi. Le gouvernement choisit la version finale devant l'Assemblée.",
+    "points": [
+      "Les budgets de l'État de 2023 à 2027 sont tous passés par le 49.3. Ils fixent des impôts et des moyens pour les services publics.",
+      "La réforme des retraites de 2023 aussi : l'Assemblée n'a pas voté sur le texte final. Fin 2025, une loi a suspendu cette réforme.",
+      "Le gouvernement peut garder les changements votés par les députés, ou les écarter. Ton député peut donc avoir gagné un vote qui ne compte plus.",
+      "À l'inverse, il peut reprendre des changements négociés avec d'autres groupes. Le Sénat peut aussi modifier le texte."
+    ],
+    "source_ids": [
+      "art_an_rapport_2407",
+      "art_cj_plf2025",
+      "art_plf2026",
+      "art_plf2027",
+      "art_venise_2025",
+      "art_an_rapport_3542",
+      "ret_lfss_2027"
+    ],
+    "suite": [
+      "art_adopte",
+      "art_sans_budget",
+      "art_debat"
+    ]
+  },
+  {
+    "id": "art_autres_outils",
+    "angle": "solutions",
+    "question": "Sans 49.3, le gouvernement serait-il désarmé ?",
+    "en_bref": "Non, il garderait d'autres outils. Mais presque tous demandent un vote à un moment.",
+    "points": [
+      "Le vote bloqué : les députés votent une seule fois sur le texte, avec les seuls changements acceptés par le gouvernement. Ils peuvent dire non.",
+      "Les ordonnances : le gouvernement écrit lui-même des règles, si le Parlement l'y autorise d'abord.",
+      "La procédure accélérée : une seule lecture dans chaque chambre avant la recherche d'un accord.",
+      "Pour le budget : si le Parlement ne s'est pas prononcé en 70 jours (50 pour la Sécurité sociale), le gouvernement peut l'appliquer par ordonnance, sans vote. Cette voie resterait ouverte si l'on ne supprimait que le 49.3."
+    ],
+    "source_ids": [
+      "art_constitution",
+      "art_senat_ls",
+      "art_venise_2025"
+    ],
+    "suite": [
+      "art_sans_budget",
+      "art_limiter",
+      "art_definition"
+    ]
+  },
+  {
+    "id": "art_sans_budget",
+    "angle": "solutions",
+    "question": "Que se passe-t-il si aucun budget n'est voté ?",
+    "en_bref": "L'État continue avec une loi spéciale. C'est arrivé pour quelques semaines. Sur une année entière, le déficit se creuserait, selon les estimations.",
+    "points": [
+      "Une loi spéciale permet de lever les impôts existants et d'emprunter. Les dépenses sont limitées au minimum jugé indispensable, sans dépasser le budget précédent.",
+      "Le Parlement en a voté une fin 2024, puis une fin 2025. Le budget 2026 a été publié le 19 février 2026.",
+      "Pour une année entière, l'Inspection générale des finances estime que le déficit se creuserait d'au moins 0,5 point de PIB par rapport à 2026. L'impôt sur le revenu rapporterait 3,7 milliards d'euros de plus, car son barème ne suivrait plus les prix.",
+      "Ce rapport cite la défense, le bâtiment, l'agriculture et la recherche parmi les secteurs très touchés.",
+      "Fin 2024, l'OFCE, un centre de recherche, a comparé une année 2025 sous loi spéciale avec le budget alors proposé. Sous loi spéciale, le déficit serait plus élevé, mais la croissance pourrait être plus forte, car il y aurait moins d'économies. À condition que l'incertitude n'annule pas ce gain."
+    ],
+    "source_ids": [
+      "art_senat_ls",
+      "art_senat_ls_dossier",
+      "art_plf2026",
+      "art_igf_2026",
+      "art_ofce_ls"
+    ],
+    "suite": [
+      "art_sans_49_3",
+      "art_voisins",
+      "art_autres_outils"
+    ]
+  },
+  {
+    "id": "art_limiter",
+    "angle": "solutions",
+    "question": "Peut-on le garder, mais mieux l'encadrer ?",
+    "en_bref": "Oui. Plusieurs pistes existent entre le garder tel quel et le supprimer.",
+    "points": [
+      "Le réserver aux budgets, comme le proposait un comité d'experts avant la révision de 2008.",
+      "Obliger à un vrai débat avant. La Commission de Venise, un organe du Conseil de l'Europe composé de juristes, le recommande. Elle conseille aussi de limiter le nombre d'usages.",
+      "Obliger les députés qui renversent un gouvernement à proposer un remplaçant. Cette piste protège plutôt le gouvernement. Une commission de l'Assemblée l'a rejetée le 1er décembre 2026.",
+      "Rendre obligatoire un vote de confiance quand un gouvernement arrive, pour vérifier qu'il a une majorité."
+    ],
+    "source_ids": [
+      "art_an_rapport_2407",
+      "art_venise_2025",
+      "art_an_rapport_3542"
+    ],
+    "suite": [
+      "art_decision",
+      "art_2008",
+      "pro_compromis"
+    ]
+  },
+  {
+    "id": "art_decision",
+    "angle": "decision",
+    "question": "Où en est-on fin 2026 ?",
+    "en_bref": "La règle n'a pas changé depuis 2008, et elle vient de servir sept fois pour les budgets 2027.",
+    "points": [
+      "Les deux budgets 2027 sont passés le 18 décembre 2026. Le 26 décembre, nous n'avons pas trouvé la décision du Conseil constitutionnel, qui a été saisi.",
+      "En avril 2024, des députés ont débattu d'un texte qui supprimait le 49.3. La commission l'avait rejeté, et la séance s'est arrêtée à minuit sans vote.",
+      "Le 1er décembre 2026, un amendement pour le supprimer a été rejeté en commission. Quelques jours plus tard, la fin du 49.3 a été proposée dans le débat public, avec un vote obligatoire sur un programme de gouvernement.",
+      "Il faut changer la Constitution : l'Assemblée et le Sénat doivent voter le même texte. Ensuite vient un référendum ou, pour un projet du président, un vote des trois cinquièmes du Parlement réuni."
+    ],
+    "source_ids": [
+      "art_plf2027",
+      "art_plfss2027",
+      "art_seance_avril2024",
+      "art_an_rapport_2407",
+      "art_an_rapport_3542",
+      "pro_nosparlementaires",
+      "art_constitution"
+    ],
+    "suite": [
+      "ric_qui_decide",
+      "art_limiter",
+      "pro_decision"
+    ]
+  },
+  {
+    "id": "art_memes_pays",
+    "angle": "ailleurs",
+    "question": "D'autres pays ont-ils un 49.3 ?",
+    "en_bref": "En Europe, deux : la Roumanie et la Moldavie. Plusieurs pays d'Afrique ont une règle proche.",
+    "points": [
+      "C'est le constat de la Commission de Venise, qui compare les Constitutions de ses pays membres.",
+      "En Roumanie, le gouvernement peut l'utiliser aussi souvent qu'il le juge nécessaire. Mais le président peut demander que le texte revienne devant le Parlement, qui peut alors le modifier.",
+      "Un décompte de presse de 2023 y compte 24 usages, et un gouvernement renversé à la suite, en 2020.",
+      "Le Cameroun, le Sénégal ou le Mali ont une procédure inspirée du modèle français."
+    ],
+    "source_ids": [
+      "art_venise_2025",
+      "art_venise_2024",
+      "art_rferl"
+    ],
+    "suite": [
+      "art_voisins",
+      "art_confiance"
+    ]
+  },
+  {
+    "id": "art_voisins",
+    "angle": "ailleurs",
+    "question": "Comment font l'Allemagne, l'Italie et l'Espagne ?",
+    "en_bref": "Un gouvernement peut y mettre la pression, mais une loi n'y passe pas de cette façon sans vote.",
+    "points": [
+      "Italie : le gouvernement lie souvent sa survie à une loi, pour aller vite et bloquer les changements. Il l'a fait sur plus de 170 lois de 2008 à 2024. Mais les parlementaires votent, et peuvent dire non.",
+      "Allemagne : le chancelier peut lier une loi à un vote de confiance. Il existe aussi une procédure de secours sans l'accord des députés, avec celui de l'autre chambre. Elle n'a jamais servi.",
+      "Espagne : la confiance ne peut pas porter sur une loi. Sans nouveau budget, l'ancien continue automatiquement. Fin 2026, il a encore été prolongé pour 2027.",
+      "Allemagne et Espagne : pour renverser le gouvernement, il faut élire un remplaçant. C'est arrivé une fois dans chaque pays, en 1982 et en 2018."
+    ],
+    "source_ids": [
+      "art_venise_2024",
+      "art_loi_fondamentale",
+      "art_espagne",
+      "art_an_rapport_3542"
+    ],
+    "suite": [
+      "pro_ailleurs_bilan",
+      "art_memes_pays",
+      "art_sans_budget"
+    ]
+  },
+  {
+    "id": "art_censure",
+    "angle": "idees_recues",
+    "question": "« Les députés ne peuvent rien y faire » : vrai ou faux ?",
+    "en_bref": "Faux en droit : ils peuvent renverser le gouvernement. En pratique, c'est arrivé une seule fois après un 49.3.",
+    "points": [
+      "Le 4 décembre 2024, une motion a été adoptée après un 49.3 sur le budget de la Sécurité sociale. Le texte a été rejeté et le gouvernement est parti.",
+      "En mars 2023, sur les retraites, il a manqué 9 voix.",
+      "Il existe aussi des motions sans 49.3 : 77 ont été déposées depuis 1958, une seule a abouti, en 1962.",
+      "Pourquoi si peu ? Il faut une majorité absolue, et des opposants qui s'entendent. Et refuser une loi n'est pas la même chose que faire tomber un gouvernement, avec le risque de nouvelles élections."
+    ],
+    "indicateur_ids": [
+      "institutions_49_3_issue"
+    ],
+    "source_ids": [
+      "art_an_rapport_3542",
+      "art_venise_2025",
+      "art_an_fiche64"
+    ],
+    "suite": [
+      "art_adopte",
+      "art_majorite",
+      "art_limiter"
+    ]
+  },
+  {
+    "id": "art_debat",
+    "angle": "idees_recues",
+    "question": "« Avec le 49.3, il n'y a plus de débat » : vrai ou faux ?",
+    "en_bref": "Cela dépend du moment où il est utilisé. Il peut arriver après des semaines de débat, ou presque tout de suite.",
+    "points": [
+      "En 2015, une loi sur l'économie avait été discutée pendant 28 séances avant le premier usage.",
+      "Pour le budget de l'État, il y a eu 15 séances à l'automne 2022, puis 2 à l'automne 2023, avant l'usage sur la première partie.",
+      "Lors des lectures suivantes, il est souvent annoncé dès l'ouverture.",
+      "Dans tous les cas, une commission de députés examine le texte avant, et le Sénat le débat. Mais l'ensemble des députés perd le vote final."
+    ],
+    "source_ids": [
+      "art_an_rapport_2407",
+      "art_venise_2025"
+    ],
+    "suite": [
+      "art_limiter",
+      "art_moi"
+    ]
+  },
+  {
+    "id": "art_sans_49_3",
+    "angle": "idees_recues",
+    "question": "« Sans 49.3, la France n'aurait plus de budget » : vrai ou faux ?",
+    "en_bref": "Pas forcément. Mais depuis 2022, un seul budget sur dix est passé par un vote.",
+    "points": [
+      "De 2009 à 2021, aucun budget n'est passé par le 49.3.",
+      "Depuis que l'Assemblée n'a plus de majorité absolue, l'État et la Sécurité sociale ont eu dix budgets annuels, de 2023 à 2027. Neuf sont passés par le 49.3.",
+      "L'exception : le budget 2026 de la Sécurité sociale, voté le 16 décembre 2025 par 247 voix contre 232, après des compromis.",
+      "Un mois plus tard, le budget 2026 de l'État passait par trois 49.3. On ne sait pas si un vote aurait été gagné, ni si les députés auraient négocié autrement sans cet outil."
+    ],
+    "indicateur_ids": [
+      "institutions_49_3_budget"
+    ],
+    "source_ids": [
+      "art_an_rapport_2407",
+      "art_cj_plf2025",
+      "art_an_fev2025",
+      "art_plfss2026",
+      "art_lcp_plfss2026",
+      "art_plf2026",
+      "art_plf2027",
+      "art_plfss2027"
+    ],
+    "suite": [
+      "art_sans_budget",
+      "art_usages",
+      "pro_stabilite"
+    ]
+  },
+  {
+    "id": "art_desaccords",
+    "angle": "desaccords",
+    "question": "Sur quoi les gens ne sont-ils pas d'accord ?",
+    "en_bref": "Sur ce qui est le plus grave : une loi sans vote, ou un pays bloqué.",
+    "points": [
+      "Pour la Commission de Venise, le 49.3 n'est pas contraire en soi à la démocratie, à condition d'être bien limité. Elle juge que les limites actuelles ne suffisent pas toutes.",
+      "Sans majorité absolue, 49 % des Français souhaitaient début 2026 revenir à une majorité nette, et 26 % aller plus loin dans la recherche de compromis.",
+      "Nous n'avons trouvé aucune étude qui mesure ce que donnerait sa suppression."
+    ],
+    "camps": [
+      {
+        "titre": "Supprimer",
+        "texte": "Une loi doit être votée. Sans ce raccourci, le gouvernement devrait bâtir une majorité avant de présenter un texte."
+      },
+      {
+        "titre": "Garder",
+        "texte": "Sans majorité, il faut quand même un budget. Et les députés gardent le dernier mot, puisqu'ils peuvent renverser le gouvernement."
+      },
+      {
+        "titre": "Encadrer",
+        "texte": "Le garder pour les budgets seulement, après un vrai débat, ou un nombre de fois limité."
+      }
+    ],
+    "source_ids": [
+      "art_venise_2025",
+      "art_cevipof_2026",
+      "art_an_rapport_2407",
+      "art_an_rapport_3542"
+    ],
+    "suite": [
+      "pro_desaccords",
+      "ric_desaccords",
+      "art_limiter"
+    ]
+  },
+  {
+    "id": "fra_mots",
+    "angle": "fonctionnement",
+    "question": "Franchise, participation, ticket modérateur : c'est quoi la différence ?",
+    "en_bref": "Ce sont des sommes différentes. La complémentaire santé en rembourse certaines, mais presque jamais la franchise ni la participation.",
+    "points": [
+      "Franchise médicale : 1 € par boîte de médicaments ou par acte d'infirmier ou de kiné, 4 € par transport sanitaire. Maximum : 70 € par an.",
+      "Participation forfaitaire : 2 € par consultation de médecin, radio ou analyse. Maximum : 70 € par an aussi.",
+      "Ticket modérateur : la part du tarif que la Sécurité sociale ne rembourse pas. La complémentaire le paie souvent.",
+      "Forfait hospitalier : 23 € par jour à l'hôpital, 17 € en psychiatrie.",
+      "Dépassement d'honoraires : ce qu'un soignant demande en plus du tarif de la Sécurité sociale. Le remboursement dépend du contrat de complémentaire.",
+      "La question posée ici porte sur les deux premières sommes."
+    ],
+    "source_ids": [
+      "fra_ameli_franchise",
+      "fra_ameli_participation",
+      "fra_ameli_ticket",
+      "fra_ameli_forfait",
+      "fra_ccomptes_2026"
+    ],
+    "suite": [
+      "fra_moi",
+      "fra_exoneres"
+    ]
+  },
+  {
+    "id": "fra_moi",
+    "angle": "fonctionnement",
+    "question": "Concrètement, combien je paie ?",
+    "en_bref": "2 € par consultation et 1 € par boîte, retirés de tes remboursements. Au plus 140 € par an.",
+    "points": [
+      "Pour une consultation à 30 €, la Sécurité sociale prend en charge 21 €, moins 2 € de participation. La complémentaire peut payer les 9 € restants.",
+      "Pour une boîte à 10 € remboursée à 65 %, elle verse 5,50 € au lieu de 6,50 €.",
+      "Si tu n'avances pas l'argent, la somme est retirée d'un remboursement suivant, ou réclamée plus tard.",
+      "Après le doublement de 2024, un assuré payait en moyenne 27 € de franchises et 25 € de participations par an."
+    ],
+    "source_ids": [
+      "fra_ameli_taux",
+      "fra_ameli_franchise",
+      "fra_ameli_participation",
+      "fra_service_public",
+      "fra_ccomptes_2026"
+    ],
+    "suite": [
+      "fra_mots",
+      "fra_malades"
+    ]
+  },
+  {
+    "id": "fra_exoneres",
+    "angle": "fonctionnement",
+    "question": "Qui ne paie rien ?",
+    "en_bref": "Environ 18 millions d'assurés, dont les moins de 18 ans et les bénéficiaires de la Complémentaire santé solidaire.",
+    "points": [
+      "Les femmes enceintes sont aussi exonérées, du sixième mois jusqu'à 12 jours après l'accouchement.",
+      "La Complémentaire santé solidaire est une aide pour les personnes aux revenus modestes. Elle est gratuite, ou coûte au plus 1 € par jour.",
+      "Beaucoup de personnes qui y ont droit ne la demandent pas : 31 % pour la version gratuite, 66 % pour la version payante (estimation de 2021).",
+      "Avoir une maladie de longue durée n'exonère pas.",
+      "Environ 48 millions d'assurés paient ces sommes."
+    ],
+    "source_ids": [
+      "fra_ameli_franchise",
+      "fra_ccomptes_2026"
+    ],
+    "suite": [
+      "fra_malades",
+      "fra_revenus"
+    ]
+  },
+  {
+    "id": "fra_histoire",
+    "angle": "origine",
+    "question": "Depuis quand paie-t-on ces sommes ?",
+    "en_bref": "La participation a été créée par une loi de 2004, la franchise en 2008. Les montants ont doublé en 2024.",
+    "points": [
+      "Le but affiché en 2004 était de « responsabiliser l'assuré dans son comportement de soins ».",
+      "En 2008, il s'agissait de financer des priorités de santé, comme la recherche sur la maladie d'Alzheimer.",
+      "Printemps 2024 : 1 € au lieu de 0,50 € par boîte, 2 € au lieu de 1 € par consultation. Le maximum par an ne change pas.",
+      "1er octobre 2026 : c'est l'inverse. Les montants ne changent pas, mais chaque maximum annuel passe de 50 à 70 €.",
+      "Pour la Cour des comptes, le doublement de 2024 est « une forme de rattrapage » de l'inflation, après quinze ans sans évolution."
+    ],
+    "source_ids": [
+      "fra_ccomptes_2026",
+      "fra_drees_comptes_2026",
+      "fra_service_public"
+    ],
+    "suite": [
+      "fra_decision",
+      "fra_rendement"
+    ],
+    "indicateur_ids": [
+      "sante_franchises_rendement"
+    ]
+  },
+  {
+    "id": "fra_rendement",
+    "angle": "enjeu",
+    "question": "Combien ça rapporte, face au déficit ?",
+    "en_bref": "Environ 2,5 milliards d'euros en 2025. La même année, l'assurance maladie était en déficit de 15,9 milliards.",
+    "points": [
+      "Le doublement de 2024 a rapporté environ 820 millions d'euros de plus par an au régime général, qui couvre la plupart des assurés.",
+      "Doubler encore les montants et les maximums aurait rapporté 2,3 milliards de plus par an, selon le projet du gouvernement en 2025. Il n'a pas été adopté.",
+      "Le déficit de l'assurance maladie est prévu à 13,3 milliards en 2026 et 8,2 milliards en 2027. Ce sont des prévisions.",
+      "Une partie des sommes dues n'est jamais payée : 78 % ont été récupérées sur 2020-2024, contre 90 % sur 2010-2014.",
+      "La hausse du maximum à 140 € par an ferait économiser environ 300 millions d'euros dès la fin 2026, selon la Cour des comptes. Ce gain se retrouverait en 2027, avec seulement 50 millions de plus."
+    ],
+    "source_ids": [
+      "fra_ccomptes_2026",
+      "fra_lfss_2027",
+      "fra_ccomptes_oct_2026"
+    ],
+    "suite": [
+      "fra_autres",
+      "fra_effet"
+    ],
+    "indicateur_ids": [
+      "sante_franchises_rendement"
+    ]
+  },
+  {
+    "id": "fra_renoncement",
+    "angle": "enjeu",
+    "question": "Des gens renoncent-ils à se soigner à cause du prix ?",
+    "en_bref": "Oui, surtout parmi les plus modestes. Mais on ne sait pas quelle part vient des franchises.",
+    "points": [
+      "En 2025, 1,9 % des personnes de 16 ans et plus disent n'avoir pas eu un soin médical dont elles avaient besoin, car trop cher. Les soins dentaires ne sont pas comptés.",
+      "Chez les 20 % les plus modestes, c'est 3,9 %. Chez les 20 % les plus aisés, 0,4 %.",
+      "La moyenne de l'Union européenne est plus basse : 1,0 %. Pourtant, la part payée par les ménages y est plus élevée qu'en France.",
+      "Ce chiffre couvre tous les frais, par exemple les dépassements d'honoraires. Il repose sur ce que les gens déclarent."
+    ],
+    "source_ids": [
+      "fra_eurostat_renoncement",
+      "fra_eurostat_part"
+    ],
+    "suite": [
+      "fra_effet",
+      "fra_idee_renonce"
+    ],
+    "indicateur_ids": [
+      "sante_renoncement_prix_revenu"
+    ]
+  },
+  {
+    "id": "fra_malades",
+    "angle": "qui",
+    "question": "Les malades chroniques paient-ils plus ?",
+    "en_bref": "Oui : 78 € par an en moyenne, contre 41 € pour les autres, après le doublement de 2024.",
+    "points": [
+      "Il s'agit des personnes en affection de longue durée, comme un diabète ou un cancer.",
+      "Elles sont dispensées de ticket modérateur pour cette maladie, mais pas de franchise ni de participation.",
+      "L'assurance maladie couvre 91 % de leurs dépenses de soins, contre 66 % pour les autres assurés. C'est pourquoi la Cour des comptes veut qu'elles continuent à payer.",
+      "Augmenter le maximum annuel touche surtout ceux qui l'atteignent déjà. Près d'un tiers d'entre eux ont plus de 68 ans.",
+      "Le ministère de la Santé estimait la hausse d'octobre 2026 à environ 2 € par mois en moyenne pour ces malades, et à moins de 1 € pour l'ensemble des assurés qui paient."
+    ],
+    "source_ids": [
+      "fra_ccomptes_2026",
+      "fra_vidal_decret"
+    ],
+    "suite": [
+      "fra_revenus",
+      "fra_plafond"
+    ],
+    "indicateur_ids": [
+      "sante_franchises_ald"
+    ]
+  },
+  {
+    "id": "fra_revenus",
+    "angle": "qui",
+    "question": "Riches ou pauvres : qui serait le plus touché ?",
+    "en_bref": "En euros, les plus aisés. En part du revenu, les plus modestes.",
+    "points": [
+      "La DREES, le service statistique du ministère de la Santé, a simulé des hausses qui rapportent chacune 1 milliard d'euros : franchises, participations ou ticket modérateur.",
+      "Coût moyen : environ 20 € par an pour les 20 % de ménages les plus modestes, et 40 € pour les 20 % les plus aisés.",
+      "Rapporté au revenu, l'effort est en moyenne deux fois plus lourd pour les modestes.",
+      "La Complémentaire santé solidaire protège une partie des ménages modestes, mais pas tous.",
+      "Le calcul suppose que personne ne renonce à des soins. Il utilise des données de 2019."
+    ],
+    "source_ids": [
+      "fra_drees_dd135"
+    ],
+    "suite": [
+      "fra_exoneres",
+      "fra_autres"
+    ]
+  },
+  {
+    "id": "fra_effet",
+    "angle": "solutions",
+    "question": "Payer plus fait-il consommer moins de soins ?",
+    "en_bref": "Dans les études, oui, un peu en moyenne. En France, l'effet des franchises n'est pas démontré.",
+    "points": [
+      "Ordre de grandeur souvent retenu : si le prix payé augmente de 10 %, la consommation de soins baisse d'environ 2 %.",
+      "En 2008, après la création des franchises, 12 % des personnes interrogées disaient avoir changé leurs achats de médicaments. C'était plus fréquent chez les plus modestes.",
+      "En 2024, le nombre de boîtes vendues a augmenté malgré le doublement. On ne sait pas ce qu'il aurait été sans cette hausse.",
+      "La somme est souvent retirée plus tard, sans que le patient la remarque. Cela peut limiter l'effet.",
+      "La Cour des comptes juge l'effet sur les comportements « non démontré ».",
+      "Faire payer plus chez le médecin ou le pharmacien peut aussi entraîner plus d'hospitalisations."
+    ],
+    "source_ids": [
+      "fra_drees_dd135",
+      "fra_irdes_2010",
+      "fra_ccomptes_2026",
+      "fra_hcaam_2026"
+    ],
+    "suite": [
+      "fra_rand",
+      "fra_renoncement"
+    ]
+  },
+  {
+    "id": "fra_rand",
+    "angle": "solutions",
+    "question": "Quelle est la meilleure expérience sur le sujet ?",
+    "en_bref": "Une expérience américaine des années 1970, avec tirage au sort. Elle donne des arguments aux deux camps.",
+    "points": [
+      "La RAND, un institut de recherche, a réparti des milliers de personnes de moins de 65 ans entre plusieurs assurances, dans les années 1970. Certaines étaient soignées gratuitement, d'autres payaient une part.",
+      "Ceux qui payaient 25 % des frais ont dépensé 20 % de moins. En moyenne, leur santé n'en a pas souffert.",
+      "Mais les plus pauvres et les plus malades allaient mieux avec les soins gratuits, pour 4 des 30 problèmes de santé mesurés.",
+      "Les patients ont réduit les soins utiles à peu près autant que les soins peu utiles.",
+      "Limites : la médecine a changé, l'expérience excluait les personnes âgées, et faire payer 25 % des frais n'a rien à voir avec 1 € par boîte. Ceux qui devaient payer ont aussi plus souvent refusé ou quitté l'expérience : l'ampleur de la baisse est discutée."
+    ],
+    "source_ids": [
+      "fra_rand",
+      "fra_rand_revue"
+    ],
+    "suite": [
+      "fra_effet",
+      "fra_idee_abus"
+    ]
+  },
+  {
+    "id": "fra_autres",
+    "angle": "solutions",
+    "question": "Et si on trouvait l'argent autrement ?",
+    "en_bref": "C'est possible, mais chaque solution fait payer quelqu'un.",
+    "points": [
+      "Augmenter le ticket modérateur : la complémentaire paie souvent, puis ses tarifs montent pour tous ses clients, malades ou non.",
+      "Augmenter cotisations et impôts : selon la DREES, cela pèserait moins sur les modestes, les malades et les personnes âgées. Mais davantage sur les actifs, avec un effet possible sur l'emploi.",
+      "Mieux récupérer les sommes déjà dues : 0,5 à 1 milliard d'euros, selon la Cour des comptes.",
+      "Faire payer aussi chez le dentiste et la sage-femme, ou pour les pansements et appareils : plus de 600 millions.",
+      "Réduire les actes inutiles et investir dans la prévention : c'est la demande de France Assos Santé, qui ne donne pas de chiffre."
+    ],
+    "source_ids": [
+      "fra_drees_dd135",
+      "fra_ccomptes_2026",
+      "fra_fas_2026"
+    ],
+    "suite": [
+      "fra_plafond",
+      "fra_rendement"
+    ]
+  },
+  {
+    "id": "fra_plafond",
+    "angle": "solutions",
+    "question": "Pourrait-on faire payer selon les revenus ?",
+    "en_bref": "Oui, d'autres pays le font. La Cour des comptes propose de l'étudier pour la France.",
+    "points": [
+      "L'Autriche limite son forfait sur les médicaments à 2 % du revenu net. L'Allemagne limite l'ensemble à 2 % du revenu brut, et à 1 % pour les malades chroniques.",
+      "En France, le maximum est le même pour tous ceux qui paient, quel que soit leur revenu.",
+      "Il faudrait que l'Assurance maladie connaisse les revenus de chacun, ce qui prend du temps et coûte de l'argent.",
+      "Relever le maximum annuel ou le prix par boîte ne touche pas les mêmes gens. Pour un même gain de 500 millions d'euros, miser surtout sur le maximum coûterait 39 € par an aux ménages de 75 ans ou plus, contre 28 € en misant davantage sur le prix par boîte."
+    ],
+    "source_ids": [
+      "fra_ccomptes_2026",
+      "fra_drees_dd135",
+      "fra_abda_2027"
+    ],
+    "suite": [
+      "fra_malades",
+      "fra_allemagne"
+    ]
+  },
+  {
+    "id": "fra_decision",
+    "angle": "decision",
+    "question": "Où en est-on fin 2026 ?",
+    "en_bref": "Le maximum annuel vient d'augmenter par décret. Le budget 2027 de la Sécurité sociale ne change pas ces montants.",
+    "points": [
+      "Fin 2025, un projet de doublement des montants et des maximums n'est pas adopté par le Parlement.",
+      "Juillet 2026 : le gouvernement annonce un maximum total de 200 € par an. Il y renonce ensuite.",
+      "11 septembre 2026 : un décret le fixe à 140 €, soit deux fois 70 €, dès le 1er octobre. Il suivra l'inflation à partir de 2028.",
+      "18 décembre 2026 : le budget 2027 de la Sécurité sociale est adopté sans vote (article 49.3). Le Conseil constitutionnel a été saisi. Nous n'avons pas trouvé sa décision au 26 décembre.",
+      "À part : en 2027, la Sécurité sociale rembourse moins les soins dentaires (50 % au lieu de 60 % au 1er janvier), certains médicaments, des appareils médicaux et les transports sanitaires. Cela concerne le ticket modérateur.",
+      "Le montant et le maximum peuvent changer sans vote du Parlement, comme en 2024 et en 2026."
+    ],
+    "source_ids": [
+      "fra_ccomptes_2026",
+      "fra_service_public",
+      "fra_vidal_decret",
+      "med_lfss_dossier",
+      "fra_lfss_2027",
+      "fra_vidal_2027",
+      "fra_legifrance_809"
+    ],
+    "suite": [
+      "fra_histoire",
+      "fra_mots"
+    ]
+  },
+  {
+    "id": "fra_europe",
+    "angle": "ailleurs",
+    "question": "Paie-t-on plus ou moins qu'ailleurs en Europe ?",
+    "en_bref": "Moins que la moyenne, en part comme en euros. Mais la moyenne cache les gros restes à charge.",
+    "points": [
+      "En part : les ménages paient directement environ 10 % des dépenses de santé en France en 2024, contre 15 % en moyenne dans l'Union européenne. Seuls la Croatie et le Luxembourg sont plus bas.",
+      "En euros par habitant, corrigés des prix : 457 € en France, 614 € en moyenne, 643 € en Allemagne, 1 065 € en Belgique. Quelques pays, comme la Pologne ou la Croatie, sont plus bas.",
+      "La part dit comment la facture est partagée. Le montant dit ce que paie un habitant moyen.",
+      "Aucun des deux ne compte les cotisations, les impôts ni le prix de la complémentaire. Aucun ne dit qui paie beaucoup.",
+      "Un montant faible peut aussi venir de soins moins nombreux ou moins chers."
+    ],
+    "source_ids": [
+      "fra_eurostat_part",
+      "fra_eurostat_habitant",
+      "fra_drees_comptes_2026"
+    ],
+    "suite": [
+      "fra_allemagne",
+      "fra_idee_gratuit"
+    ],
+    "indicateur_ids": [
+      "sante_reste_a_charge_part_ue",
+      "sante_reste_a_charge_habitant_ue"
+    ]
+  },
+  {
+    "id": "fra_allemagne",
+    "angle": "ailleurs",
+    "question": "Qu'a fait l'Allemagne ?",
+    "en_bref": "Elle a supprimé un forfait chez le médecin en 2012, mais fait payer les médicaments plus cher en 2027.",
+    "points": [
+      "De 2004 à 2012, un patient payait 10 € par trimestre pour consulter.",
+      "Une étude n'a trouvé ni baisse nette du nombre de visites, ni effet dissuasif chez les plus modestes ou les malades chroniques.",
+      "Le forfait a été supprimé : il coûtait cher à gérer pour peu d'effet.",
+      "Pour un médicament, un Allemand paie 10 % du prix, entre 5 et 10 €. À partir de janvier 2027, ce sera entre 7,50 et 15 €.",
+      "Le total est limité à 2 % du revenu brut, et à 1 % pour les malades chroniques."
+    ],
+    "source_ids": [
+      "fra_hcaam_2026",
+      "fra_diw_2010",
+      "fra_abda_2027"
+    ],
+    "suite": [
+      "fra_europe",
+      "fra_plafond"
+    ]
+  },
+  {
+    "id": "fra_idee_gratuit",
+    "angle": "idees_recues",
+    "question": "J'ai entendu qu'en France, se soigner est gratuit. C'est vrai ?",
+    "en_bref": "Non. Les ménages paient directement peu, mais ils paient aussi par d'autres voies.",
+    "points": [
+      "En 2025, il reste en moyenne 495 € par habitant et par an à payer, tous soins compris. Les soins de longue durée, comme ceux des personnes âgées dépendantes, en font 207 €.",
+      "Avec les cotisations, les impôts et la complémentaire, un ménage consacrait en moyenne 15 % de son revenu à la santé en 2019.",
+      "3,4 % de la population n'avait pas de complémentaire en 2023, et 7 % parmi les 20 % de ménages les moins aisés.",
+      "Il reste vrai que la part payée directement est l'une des plus faibles d'Europe."
+    ],
+    "source_ids": [
+      "fra_drees_comptes_2026",
+      "fra_drees_er1345",
+      "fra_hcaam_2026"
+    ],
+    "suite": [
+      "fra_europe",
+      "fra_mots"
+    ]
+  },
+  {
+    "id": "fra_idee_abus",
+    "angle": "idees_recues",
+    "question": "J'ai entendu que faire payer évite les abus. C'est vrai ?",
+    "en_bref": "En partie : les gens consomment moins, mais sans bien trier entre l'utile et l'inutile.",
+    "points": [
+      "Dans la grande expérience de la RAND, ceux qui payaient ont dépensé moins, sans que leur santé en souffre en moyenne.",
+      "Mais la part d'hospitalisations injustifiées était la même, 23 %, que les gens paient ou non.",
+      "Une étude américaine de 2021 suggère que des personnes de 65 ans qui doivent payer plus arrêtent parfois des médicaments importants, et que la mortalité augmente. Les sommes en jeu étaient bien plus élevées qu'en France.",
+      "En France, c'est le médecin qui prescrit. Selon la Cour des comptes, les soins décidés par le patient seul pèsent peu dans la hausse des dépenses, sauf pour les transports.",
+      "Les partisans d'une hausse répondent qu'elle sert aussi à financer le système, et à rappeler que les soins ont un coût."
+    ],
+    "source_ids": [
+      "fra_rand",
+      "fra_chandra",
+      "fra_ccomptes_2026"
+    ],
+    "suite": [
+      "fra_rand",
+      "fra_effet"
+    ]
+  },
+  {
+    "id": "fra_idee_renonce",
+    "angle": "idees_recues",
+    "question": "J'ai entendu qu'à cause des franchises, les Français ne se soignent plus. C'est vrai ?",
+    "en_bref": "Non, pas en général. Le risque existe surtout pour les personnes modestes ou malades.",
+    "points": [
+      "Après la création des franchises en 2008, 12 % des personnes interrogées disaient avoir changé leurs achats de médicaments. C'est une minorité.",
+      "En 2024, année du doublement, le nombre de boîtes délivrées a augmenté de 200 millions. Ce total ne dit pas si certaines personnes ont renoncé à des médicaments.",
+      "18 millions d'assurés ne paient rien, et le total est limité à 140 € par an pour les autres.",
+      "Mais en 2008, les personnes à bas revenu déclaraient plus souvent avoir réduit leurs achats, et les malades chroniques un peu plus souvent.",
+      "Nous n'avons trouvé aucune étude qui mesure l'effet du doublement de 2024 sur le renoncement aux soins."
+    ],
+    "source_ids": [
+      "fra_irdes_2010",
+      "fra_ccomptes_2026",
+      "fra_service_public"
+    ],
+    "suite": [
+      "fra_renoncement",
+      "fra_effet"
+    ]
+  },
+  {
+    "id": "fra_desaccords",
+    "angle": "desaccords",
+    "question": "Qui est pour, qui est contre ?",
+    "en_bref": "Le ministère de la Santé défend une hausse « mesurée ». Les associations de patients s'y opposent.",
+    "points": [
+      "La Cour des comptes est entre les deux : elle juge ces sommes « nécessaires » pour les comptes, mais leur effet sur les comportements incertain, avec un risque de renoncement.",
+      "Une note du secrétariat du Haut Conseil pour l'avenir de l'assurance maladie conclut que faire payer plus n'améliore pas la pertinence des soins. Elle ajoute que le bon niveau reste un choix politique.",
+      "Fin 2025, 48 % des personnes interrogées jugeaient plus important de réduire le déficit de la Sécurité sociale que de maintenir les prestations et remboursements, contre 40 % en 2023. La question ne parlait pas des franchises."
+    ],
+    "camps": [
+      {
+        "titre": "Pour la hausse",
+        "texte": "Le ministère de la Santé, en septembre 2026 : l'évolution « reste mesurée et protège ceux qui en ont le plus besoin », et aide à préserver le modèle social."
+      },
+      {
+        "titre": "Contre",
+        "texte": "France Assos Santé, qui réunit des associations de patients : « ce ne sont pas les patients qui décident des soins et des médicaments qui leur sont prescrits »."
+      }
+    ],
+    "source_ids": [
+      "fra_ccomptes_2026",
+      "fra_hcaam_2026",
+      "fra_drees_barometre_2025",
+      "fra_vidal_decret",
+      "fra_fas_2026"
+    ],
+    "suite": [
+      "fra_autres",
+      "fra_decision"
+    ]
+  },
+  {
+    "id": "dpe_etiquette",
+    "angle": "fonctionnement",
+    "question": "Comment un logement reçoit-il sa lettre ?",
+    "en_bref": "Un professionnel décrit le logement, puis un calcul estime sa consommation et lui donne une lettre de A à G.",
+    "points": [
+      "Le calcul ne lit pas les factures : il suppose une façon standard d'habiter le logement.",
+      "Il compte le chauffage, l'eau chaude, la climatisation, l'éclairage et les ventilateurs ou pompes.",
+      "Il estime aussi les gaz à effet de serre émis.",
+      "Un diagnostic coûte en général de 100 à 500 €."
+    ],
+    "source_ids": [
+      "dpe_ccomptes_2025",
+      "dpe_cae_103"
+    ],
+    "suite": [
+      "dpe_idee_fiable",
+      "dpe_economies"
+    ]
+  },
+  {
+    "id": "dpe_interdiction",
+    "angle": "fonctionnement",
+    "question": "Que se passe-t-il si on loue quand même un logement interdit ?",
+    "en_bref": "Il n'y a pas d'amende automatique. Le locataire peut saisir un juge, et l'aide au logement peut être retenue.",
+    "points": [
+      "La règle vaut pour les nouveaux baux et pour ceux qui sont renouvelés, dans le parc privé et social. Les locations touristiques suivent d'autres règles.",
+      "Le juge peut ordonner des travaux, baisser le loyer ou le suspendre. En attendant sa décision, le locataire doit continuer à payer.",
+      "Si le logement est signalé, la CAF ou la MSA peut garder l'aide au logement au lieu de la verser au propriétaire. Elle la lui rend s'il fait les travaux à temps.",
+      "Le bail reste valable : le locataire n'a pas à partir.",
+      "En 2025, la justice a été saisie 313 fois sur ce sujet."
+    ],
+    "source_ids": [
+      "loy_ecologie_dpe",
+      "dpe_ccomptes_2025",
+      "dpe_etude_impact"
+    ],
+    "suite": [
+      "dpe_decision",
+      "dpe_copropriete"
+    ]
+  },
+  {
+    "id": "dpe_histoire",
+    "angle": "origine",
+    "question": "D'où vient cette interdiction ?",
+    "en_bref": "Elle vient d'une loi d'août 2021 sur le climat, avec un calendrier étalé jusqu'en 2034 en métropole.",
+    "points": [
+      "2022 : les loyers des logements classés F et G sont gelés.",
+      "2023 : les logements les plus gourmands de la classe G ne peuvent plus être loués.",
+      "2025 : toute la classe G est concernée.",
+      "2028 : ce sera le tour de la classe F, puis de la classe E en 2034."
+    ],
+    "source_ids": [
+      "loy_ecologie_dpe",
+      "dpe_etude_impact"
+    ],
+    "suite": [
+      "dpe_decision",
+      "dpe_combien"
+    ]
+  },
+  {
+    "id": "dpe_combien",
+    "angle": "enjeu",
+    "question": "Combien de logements loués sont concernés ?",
+    "en_bref": "Début 2026, 841 000 logements loués par des propriétaires privés étaient classés F ou G.",
+    "points": [
+      "295 000 sont classés G : ils sont déjà visés. 546 000 sont classés F : ils le seront en 2028.",
+      "1 278 000 autres sont classés E, avec une échéance en 2034.",
+      "Le parc social compte aussi 274 000 logements classés F ou G.",
+      "Ce sont des estimations. Avec le calcul de 2027, le total du privé descendrait à 719 000."
+    ],
+    "indicateur_ids": [
+      "logement_dpe_locatif_classes",
+      "logement_dpe_taux_statut"
+    ],
+    "source_ids": [
+      "dpe_sdes_2026",
+      "loy_ecologie_dpe"
+    ],
+    "suite": [
+      "dpe_occupants",
+      "dpe_idee_baisse"
+    ]
+  },
+  {
+    "id": "dpe_froid",
+    "angle": "enjeu",
+    "question": "Vivre dans un logement mal isolé, est-ce dangereux ?",
+    "en_bref": "Le froid augmente le risque de tomber malade, surtout chez les ménages pauvres.",
+    "points": [
+      "Un modèle du ministère, publié en 2022, porte sur les logements les plus gourmands : environ un G sur trois et un F sur cinq, avec l'ancien diagnostic. Leur occupant aurait 1 risque sur 18 d'avoir un problème de santé dû au froid dans l'année.",
+      "Sous le seuil de pauvreté, cette probabilité serait de 1 sur 4.",
+      "En 2025, 11,5 % des habitants disaient ne pas pouvoir chauffer assez leur logement. Ce chiffre dépend aussi du revenu et du prix de l'énergie."
+    ],
+    "indicateur_ids": [
+      "logement_dpe_froid"
+    ],
+    "source_ids": [
+      "dpe_cgdd_sante",
+      "dpe_eurostat_froid"
+    ],
+    "suite": [
+      "dpe_occupants",
+      "dpe_climat"
+    ]
+  },
+  {
+    "id": "dpe_climat",
+    "angle": "enjeu",
+    "question": "Est-ce que cela compte pour le climat ?",
+    "en_bref": "Oui, mais personne n'a isolé la part due à l'interdiction de louer.",
+    "points": [
+      "Les bâtiments, logements et bureaux compris, représentaient 15 % des émissions de la France en 2024.",
+      "Le chauffage, l'eau chaude et la cuisson des logements ont émis 31,9 millions de tonnes en 2024, surtout à cause du gaz et du fioul. L'électricité et les réseaux de chaleur ne sont pas comptés ici.",
+      "Les émissions des logements ont baissé depuis 2019. Des hivers doux, des prix élevés, la sobriété et les rénovations ont joué, sans qu'on sache bien répartir leur rôle."
+    ],
+    "source_ids": [
+      "dpe_citepa_2026",
+      "dpe_ofce_2026"
+    ],
+    "suite": [
+      "dpe_economies",
+      "tc_alternatives"
+    ]
+  },
+  {
+    "id": "dpe_cout",
+    "angle": "solutions",
+    "question": "Combien coûtent les travaux, et qui paie ?",
+    "en_bref": "Une rénovation d'ampleur aidée a coûté 41 500 € en moyenne en 2024, aides comprises.",
+    "points": [
+      "Les aides ont couvert 63 % de ce coût en moyenne. Le reste est à la charge du propriétaire.",
+      "Cette moyenne mélange tous les logements aidés, pas seulement ceux qui sont loués. Changer d'une seule classe peut demander moins de travaux.",
+      "En 2025, l'Agence nationale de l'habitat a aidé 7 178 rénovations d'ampleur de propriétaires bailleurs, contre 3 756 en 2024. Les copropriétés et une aide commune aux bailleurs et aux occupants sont comptées à part.",
+      "Pour 2027, le projet de budget prévoyait 1,2 milliard d'euros de l'État pour cette agence, soit 217 millions de moins qu'en 2026. Une part croissante des aides est payée par les fournisseurs d'énergie, ce qui pèse sur les factures."
+    ],
+    "source_ids": [
+      "dpe_ampleur_2024",
+      "dpe_anah_2025",
+      "dpe_senat_plf2027"
+    ],
+    "suite": [
+      "dpe_economies",
+      "dpe_copropriete"
+    ]
+  },
+  {
+    "id": "dpe_economies",
+    "angle": "solutions",
+    "question": "Isoler fait-il vraiment baisser la facture ?",
+    "en_bref": "Oui, mais environ deux fois moins que ce que prévoit le calcul.",
+    "points": [
+      "Une étude de l'Insee a suivi les compteurs de maisons isolées : - 5,0 % d'électricité ou - 6,6 % de gaz.",
+      "Cela fait environ 100 € par an de moins sur la facture.",
+      "Les gains réels atteignent 42 % des gains théoriques.",
+      "L'étude porte sur des propriétaires qui habitent leur maison. Elle ne dit rien des logements loués, des rénovations complètes ni du confort gagné."
+    ],
+    "indicateur_ids": [
+      "logement_dpe_gain_isolation"
+    ],
+    "source_ids": [
+      "dpe_insee_isolation"
+    ],
+    "suite": [
+      "dpe_idee_facture",
+      "dpe_cout"
+    ]
+  },
+  {
+    "id": "dpe_copropriete",
+    "angle": "solutions",
+    "question": "Et si les autres copropriétaires refusent les travaux ?",
+    "en_bref": "C'est un blocage fréquent, que le projet de loi en discussion veut mieux prendre en compte.",
+    "points": [
+      "Isoler une façade ou un toit se vote en assemblée générale : un propriétaire ne peut pas le décider seul.",
+      "Dans une enquête de 2023 auprès de 3 700 ménages, deux tiers des copropriétaires interrogés disent qu'aucune action n'est vraiment lancée. 8 % en sont au vote des travaux.",
+      "Le texte voté par les députés en décembre 2026 protège le bailleur si la copropriété refuse, à condition qu'il fasse chez lui les travaux possibles dans les 18 mois."
+    ],
+    "source_ids": [
+      "dpe_ccomptes_2025",
+      "dpe_an_ta411"
+    ],
+    "suite": [
+      "dpe_decision",
+      "dpe_cout"
+    ]
+  },
+  {
+    "id": "dpe_decision",
+    "angle": "decision",
+    "question": "Où en est la loi fin 2026 ?",
+    "en_bref": "L'interdiction s'applique toujours, et le Parlement discute de ses exceptions.",
+    "points": [
+      "En novembre 2026, les députés ont d'abord retiré de la loi les classes et les dates, pour les renvoyer à un décret. Des députés y ont vu la fin de l'interdiction. La rapporteure, opposée à ce retrait, a précisé que l'obligation de louer un logement « décent » sur l'énergie n'était pas supprimée.",
+      "Le 16 décembre 2026, ils ont voté un autre texte, qui garde le calendrier. L'article a été adopté par 127 voix contre 99, et l'ensemble du projet par 239 voix contre 54, avec 122 abstentions.",
+      "Ce texte ajoute des dates pour les baux en cours : 2028 pour les G, 2031 pour les F, 2037 pour les E.",
+      "Il ajoute aussi des exceptions : travaux impossibles, refus de la copropriété, ou coût, aides déduites, supérieur à la moitié de la valeur du logement. Le propriétaire doit alors faire les travaux possibles. Le texte donne aussi un délai si un contrat de travaux est signé avant 2030. Enfin, pour un logement dans un immeuble, il suffit que l'immeuble entier atteigne la classe exigée.",
+      "Le Sénat doit l'examiner à partir du 13 janvier 2027. Rien de tout cela n'est encore en vigueur."
+    ],
+    "source_ids": [
+      "dpe_an_ta411",
+      "dpe_an_3604",
+      "dpe_scrutin_10478",
+      "dpe_scrutin_10502",
+      "dpe_senat_dossier"
+    ],
+    "suite": [
+      "dpe_interdiction",
+      "dpe_histoire",
+      "dpe_desaccords"
+    ]
+  },
+  {
+    "id": "dpe_royaume_uni",
+    "angle": "ailleurs",
+    "question": "Que s'est-il passé en Angleterre ?",
+    "en_bref": "Une règle proche s'y applique depuis 2018, avec une dépense plafonnée pour le propriétaire.",
+    "points": [
+      "En Angleterre et au pays de Galles, un logement loué doit être au moins classé E. Le propriétaire n'a pas à dépenser plus de 3 500 livres.",
+      "En août 2023, environ 95 % des logements loués ayant un diagnostic étaient en règle. Ce chiffre compte ceux qui n'ont pas eu besoin de travaux et ceux qui ont obtenu une exemption.",
+      "Moins d'un bailleur sur dix dit avoir vendu un logement F ou G plutôt que de le rénover. L'évaluation officielle n'a pas étudié le marché en détail.",
+      "En Angleterre, le nombre de logements loués par des particuliers est resté stable, à 4,6 millions, après la règle.",
+      "Un projet plus strict a été abandonné en 2023, puis relancé : la classe C serait exigée en octobre 2030, avec un plafond de 10 000 livres. Le Parlement doit encore se prononcer."
+    ],
+    "source_ids": [
+      "dpe_uk_evaluation",
+      "dpe_uk_reponse",
+      "dpe_uk_2023"
+    ],
+    "suite": [
+      "dpe_pays_bas",
+      "dpe_idee_offre"
+    ]
+  },
+  {
+    "id": "dpe_pays_bas",
+    "angle": "ailleurs",
+    "question": "Et aux Pays-Bas ?",
+    "en_bref": "Le gouvernement a renoncé à interdire de louer, mais il veut obliger à rénover.",
+    "points": [
+      "En 2022, un ministre annonçait la fin de la location des logements classés E, F ou G à partir de 2030.",
+      "En 2025, le gouvernement a précisé qu'il n'y aurait pas d'interdiction de louer. Les communes pourraient sanctionner les propriétaires.",
+      "Le projet de 2026 demande au moins la classe D au 1er janvier 2029. Les bailleurs privés peuvent demander jusqu'à 15 000 € par logement, dans la limite d'une enveloppe.",
+      "Selon la Cour des comptes, la France a fait un choix plus exigeant que les autres pays de l'Union européenne en interdisant de louer."
+    ],
+    "source_ids": [
+      "dpe_nos_2022",
+      "dpe_nl_2025",
+      "dpe_nl_2026",
+      "dpe_ccomptes_2025"
+    ],
+    "suite": [
+      "dpe_royaume_uni",
+      "loy_pays_bas"
+    ]
+  },
+  {
+    "id": "dpe_idee_offre",
+    "angle": "idees_recues",
+    "question": "J'ai entendu que l'interdiction vide le marché de la location. C'est vrai ?",
+    "en_bref": "Ce n'est ni établi ni écarté : aucune étude française n'a mesuré son effet propre.",
+    "points": [
+      "Selon SeLoger, un site d'annonces, le nombre de biens à louer a baissé de 33 % pour les F et G entre mi-2021 et mi-2023. Il a aussi baissé de 22 % pour les A à D, que la règle ne vise pas.",
+      "Parmi les bailleurs qui ont vendu en 2023, un tiers citait le diagnostic, selon le même site. Il concluait pourtant que la loi « n'assèche pas l'offre locative ».",
+      "Il estimait aussi que près d'un quart des logements F ou G n'étaient plus proposés à la location. Selon lui, cela pouvait venir de travaux ou de ventes.",
+      "Un logement vendu ne disparaît pas : il peut être habité par son acheteur, ou rénové puis reloué.",
+      "La Cour des comptes juge que les conséquences n'ont pas été clairement mesurées."
+    ],
+    "source_ids": [
+      "dpe_ccomptes_2025",
+      "dpe_seloger_2024",
+      "dpe_cae_81"
+    ],
+    "suite": [
+      "dpe_royaume_uni",
+      "loy_penurie"
+    ]
+  },
+  {
+    "id": "dpe_occupants",
+    "angle": "qui",
+    "question": "Qui habite ces logements, et à qui sont-ils ?",
+    "en_bref": "Des locataires de tous les revenus, un peu plus souvent modestes. La moitié de ces logements appartient à des ménages aisés, mais les bailleurs modestes en ont plus souvent.",
+    "points": [
+      "Chez les 10 % de locataires du privé les plus modestes, 12 % vivent dans un logement classé F ou G. C'est 9 % chez ceux qui se situent juste avant les 10 % les plus aisés.",
+      "Près de la moitié (49 %) des logements loués classés F ou G appartiennent aux 20 % de ménages les plus aisés, et 7 % aux 20 % les plus modestes.",
+      "Les bailleurs modestes ont plus souvent des F ou des G : c'est le cas de 12,4 % des logements loués par les 10 % les plus modestes, contre 8,5 % pour les 10 % les plus aisés.",
+      "Ces chiffres sur les propriétaires portent sur les logements dont on connaît le revenu du propriétaire. Un revenu élevé ne dit pas si l'argent des travaux est disponible."
+    ],
+    "source_ids": [
+      "dpe_sdes_2026"
+    ],
+    "suite": [
+      "dpe_cout",
+      "dpe_froid"
+    ]
+  },
+  {
+    "id": "dpe_idee_baisse",
+    "angle": "idees_recues",
+    "question": "J'ai entendu que les passoires reculent grâce à la loi. C'est vrai ?",
+    "en_bref": "En partie peut-être, mais la forte baisse de 2026 vient surtout d'un changement de calcul.",
+    "points": [
+      "Dans le locatif privé, les logements classés F ou G sont passés de 1 147 000 début 2025 à 841 000 début 2026.",
+      "Le diagnostic applique un coefficient à l'électricité consommée. L'État l'a abaissé de 2,3 à 1,9 au 1er janvier 2026 : des logements chauffés à l'électricité ont changé de lettre sans travaux.",
+      "Pour l'ensemble des résidences principales, 88 % de la baisse de l'année vient de là, soit environ 700 000 logements.",
+      "Le coefficient descend à 1,7 au 1er janvier 2027 : 294 000 autres résidences principales devraient sortir des classes F et G.",
+      "Le reste de la baisse mélange les travaux, les logements neufs ou détruits et la façon de faire les diagnostics. La part de la loi n'est pas connue."
+    ],
+    "indicateur_ids": [
+      "logement_dpe_passoires_louees"
+    ],
+    "source_ids": [
+      "dpe_sdes_2026"
+    ],
+    "suite": [
+      "dpe_combien",
+      "dpe_idee_fiable"
+    ]
+  },
+  {
+    "id": "dpe_idee_facture",
+    "angle": "idees_recues",
+    "question": "J'ai entendu qu'un logement G consomme six fois plus qu'un logement bien classé. C'est vrai ?",
+    "en_bref": "Sur le papier, oui. Dans la réalité, l'écart est plus proche du double.",
+    "points": [
+      "Selon le calcul du diagnostic, un logement G consomme 6,6 fois plus au m² qu'un logement A ou B.",
+      "D'après les dépenses de clients d'une banque, l'écart réel est de 2,3 fois.",
+      "La raison principale : les habitants s'adaptent. Dans un logement mal isolé, on se chauffe moins. Le calcul se trompe aussi, mais cela joue moins."
+    ],
+    "source_ids": [
+      "dpe_cae_103"
+    ],
+    "suite": [
+      "dpe_economies",
+      "dpe_froid"
+    ]
+  },
+  {
+    "id": "dpe_idee_fiable",
+    "angle": "idees_recues",
+    "question": "J'ai entendu que le diagnostic, c'est n'importe quoi. C'est vrai ?",
+    "en_bref": "Non, mais il reste imprécis, et une lettre peut changer beaucoup de choses.",
+    "points": [
+      "Une étude du Conseil d'analyse économique soupçonne 1,7 % des diagnostics d'être arrangés pour passer un seuil. C'était 3,9 % avant la réforme de 2021.",
+      "En 2023, l'État a contrôlé 457 entreprises de diagnostic immobilier : près de 70 % avaient au moins une anomalie. Il s'agissait surtout de règles de protection des clients, et pas forcément du diagnostic énergétique. La Cour des comptes relève que la vraie fraude serait marginale.",
+      "Le même logement peut changer de lettre quand l'État change le calcul."
+    ],
+    "source_ids": [
+      "dpe_cae_105",
+      "dpe_ccomptes_2025",
+      "dpe_sdes_2026"
+    ],
+    "suite": [
+      "dpe_etiquette",
+      "dpe_idee_baisse"
+    ]
+  },
+  {
+    "id": "dpe_desaccords",
+    "angle": "desaccords",
+    "question": "Sur quoi porte vraiment le désaccord ?",
+    "en_bref": "Sur ce qu'on accepte de risquer : des logements froids, ou des logements retirés de la location.",
+    "points": [
+      "Les deux camps peuvent vouloir moins de logements mal isolés. Le débat porte sur le moyen d'y arriver.",
+      "Des positions intermédiaires existent : garder l'interdiction avec plus d'exceptions, repousser les dates, ou plafonner la dépense du propriétaire."
+    ],
+    "camps": [
+      {
+        "titre": "Garder l'interdiction",
+        "texte": "Le locataire ne peut pas faire les travaux lui-même. Sans obligation, trop de propriétaires attendront."
+      },
+      {
+        "titre": "Lever l'interdiction",
+        "texte": "Un logement imparfait vaut mieux que pas de logement. Il faut aider à rénover, pas empêcher de louer."
+      }
+    ],
+    "source_ids": [
+      "dpe_etude_impact",
+      "dpe_cae_81",
+      "dpe_an_ta411",
+      "dpe_an_3604"
+    ],
+    "suite": [
+      "dpe_decision",
+      "dpe_idee_offre"
+    ]
   }
 ]

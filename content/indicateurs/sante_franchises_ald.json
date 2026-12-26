@@ -1,0 +1,20 @@
+{
+  "id": "sante_franchises_ald",
+  "titre": "Franchises et participations forfaitaires payées en moyenne par an",
+  "unite": "euros",
+  "serie": [
+    {
+      "periode": "Assurés en affection de longue durée",
+      "valeur": 78
+    },
+    {
+      "periode": "Autres assurés",
+      "valeur": 41
+    }
+  ],
+  "source_ids": [
+    "fra_ccomptes_2026"
+  ],
+  "nature": "fait",
+  "note_methodo": "Moyennes par assuré après le doublement des montants de 2024, avant la hausse des plafonds d’octobre 2026. La Cour des comptes ne précise pas l’année. Ne compte ni le ticket modérateur, ni les dépassements, ni les primes de complémentaire."
+}

@@ -1566,5 +1566,366 @@
       "ric_constitution",
       "ric_rip19"
     ]
+  },
+  {
+    "id": "sol_droit_du_sol",
+    "terme": "droit du sol",
+    "variantes": [
+      "droit du sol simple"
+    ],
+    "definition": "Règle qui permet de devenir français parce qu'on est né en France. Si les parents sont étrangers et nés à l'étranger, il faut aussi avoir vécu en France plusieurs années.",
+    "pourquoi": "Beaucoup pensent qu'il donne la nationalité dès la naissance : ce n'est pas le cas en France, sauf si un parent y est né.",
+    "theme_ids": [
+      "immigration"
+    ],
+    "source_ids": [
+      "sol_sp_enfant",
+      "sol_an_864"
+    ]
+  },
+  {
+    "id": "sol_double_droit_du_sol",
+    "terme": "double droit du sol",
+    "variantes": [],
+    "definition": "Règle qui rend français dès la naissance un enfant né en France quand l'un de ses parents y est né aussi, même étranger.",
+    "pourquoi": "Supprimer le droit du sol n'a pas le même effet selon qu'on touche ou non à cette règle.",
+    "theme_ids": [
+      "immigration"
+    ],
+    "source_ids": [
+      "sol_sp_enfant",
+      "sol_an_864"
+    ]
+  },
+  {
+    "id": "sol_naturalisation",
+    "terme": "naturalisation",
+    "variantes": [
+      "naturalisations",
+      "naturalisé",
+      "naturalisés"
+    ],
+    "definition": "Décision de l'État qui donne la nationalité française à un étranger qui la demande. L'État peut refuser.",
+    "pourquoi": "C'est l'autre grande voie pour devenir français : contrairement au droit du sol, ce n'est pas un droit.",
+    "theme_ids": [
+      "immigration"
+    ],
+    "source_ids": [
+      "sol_insee_f16"
+    ]
+  },
+  {
+    "id": "sol_declaration_anticipee",
+    "terme": "déclaration anticipée",
+    "variantes": [
+      "déclarations anticipées"
+    ],
+    "definition": "Demande faite entre 13 et 17 ans pour devenir français sans attendre 18 ans, quand on est né en France de parents étrangers.",
+    "pourquoi": "C'est par elle que passent presque tous les jeunes comptés dans le droit du sol.",
+    "theme_ids": [
+      "immigration"
+    ],
+    "source_ids": [
+      "sol_insee_acq",
+      "sol_sp_enfant"
+    ]
+  },
+  {
+    "id": "prs_prestation_non_contributive",
+    "terme": "prestation non contributive",
+    "variantes": [
+      "prestations non contributives",
+      "non contributive",
+      "non contributives"
+    ],
+    "definition": "Aide que l'on peut recevoir sans avoir cotisé avant. Une retraite ou une allocation chômage est au contraire contributive : elle dépend des cotisations versées.",
+    "pourquoi": "Le débat sur la durée de résidence porte surtout sur ces aides-là.",
+    "theme_ids": [
+      "immigration"
+    ],
+    "source_ids": [
+      "prs_senat_plfss"
+    ]
+  },
+  {
+    "id": "prs_prestations_familiales",
+    "terme": "prestations familiales",
+    "variantes": [
+      "prestation familiale"
+    ],
+    "definition": "Aides versées aux familles : allocations familiales, aide à l'accueil du jeune enfant, allocation de rentrée scolaire, soutien aux parents seuls, etc.",
+    "pourquoi": "Fin 2026, aucune durée de résidence n'est encore demandée pour les toucher.",
+    "theme_ids": [
+      "immigration"
+    ],
+    "source_ids": [
+      "prs_senat_plfss"
+    ]
+  },
+  {
+    "id": "prs_delai_carence",
+    "terme": "délai de carence",
+    "variantes": [
+      "délais de carence"
+    ],
+    "definition": "Temps d'attente avant de pouvoir toucher une aide.",
+    "pourquoi": "C'est le nom souvent donné à la durée de résidence demandée aux étrangers.",
+    "theme_ids": [
+      "immigration"
+    ],
+    "source_ids": [
+      "prs_senat_plfss"
+    ]
+  },
+  {
+    "id": "cho_unedic",
+    "terme": "Unédic",
+    "variantes": [],
+    "definition": "L'organisme qui gère l'argent de l'assurance chômage. Il est dirigé par les syndicats et le patronat.",
+    "pourquoi": "Il publie les comptes et les prévisions. C'est France Travail qui verse les allocations.",
+    "theme_ids": [
+      "economie"
+    ],
+    "source_ids": [
+      "cho_unedic_cp"
+    ]
+  },
+  {
+    "id": "cho_rupture_conv",
+    "terme": "Rupture conventionnelle",
+    "variantes": [
+      "ruptures conventionnelles"
+    ],
+    "definition": "Une fin de CDI décidée d'un commun accord entre le salarié et l'employeur. Elle ouvre droit au chômage.",
+    "pourquoi": "Depuis septembre 2026, elle donne une durée d'indemnisation plus courte que les autres fins de contrat.",
+    "theme_ids": [
+      "economie"
+    ],
+    "source_ids": [
+      "cho_senat_rupture",
+      "cho_sp_rupture"
+    ]
+  },
+  {
+    "id": "cho_ass",
+    "terme": "Allocation de solidarité spécifique",
+    "variantes": [
+      "ASS"
+    ],
+    "definition": "Une aide de l'État pour des chômeurs qui ont épuisé leur droit, s'ils ont travaillé cinq ans sur les dix dernières années et ont de faibles revenus.",
+    "pourquoi": "Une partie des personnes en fin de droit y passe. Ce n'est plus l'assurance chômage qui paie.",
+    "theme_ids": [
+      "economie"
+    ],
+    "source_ids": [
+      "cho_unedic_2023"
+    ]
+  },
+  {
+    "id": "cho_fin_de_droit",
+    "terme": "Fin de droit",
+    "variantes": [
+      "fins de droit"
+    ],
+    "definition": "Le moment où une personne a utilisé toute sa durée d'indemnisation et ne peut pas ouvrir un nouveau droit.",
+    "pourquoi": "Réduire la durée maximale fait arriver ce moment plus tôt.",
+    "theme_ids": [
+      "economie"
+    ],
+    "source_ids": [
+      "cho_unedic_2023"
+    ]
+  },
+  {
+    "id": "art_motion_censure",
+    "terme": "Motion de censure",
+    "variantes": [
+      "motions de censure"
+    ],
+    "definition": "Un texte déposé par au moins un dixième des députés pour renverser le gouvernement. Il faut la majorité absolue des députés pour l'adopter.",
+    "pourquoi": "Après un 49.3, c'est le seul moyen pour les députés d'empêcher le texte de passer.",
+    "theme_ids": [
+      "institutions"
+    ],
+    "source_ids": [
+      "art_an_fiche64"
+    ]
+  },
+  {
+    "id": "art_loi_speciale",
+    "terme": "Loi spéciale",
+    "variantes": [
+      "lois spéciales"
+    ],
+    "definition": "Une loi courte, votée quand le budget n'est pas prêt à la fin de l'année. Elle permet à l'État de continuer à lever les impôts existants et à emprunter.",
+    "pourquoi": "Elle évite l'arrêt de l'État, mais ne permet pas de nouveaux choix.",
+    "theme_ids": [
+      "institutions",
+      "finances"
+    ],
+    "source_ids": [
+      "art_senat_ls"
+    ]
+  },
+  {
+    "id": "art_legislature",
+    "terme": "Législature",
+    "variantes": [
+      "législatures"
+    ],
+    "definition": "La période pendant laquelle une même Assemblée nationale est en place, entre deux élections législatives. Elle dure cinq ans au plus.",
+    "pourquoi": "On compte souvent les usages du 49.3 par législature. Elles n'ont pas toutes la même durée.",
+    "theme_ids": [
+      "institutions"
+    ],
+    "source_ids": [
+      "art_an_rapport_3542"
+    ]
+  },
+  {
+    "id": "art_commission_venise",
+    "terme": "Commission de Venise",
+    "variantes": [],
+    "definition": "Un groupe de juristes du Conseil de l'Europe, qui donne des avis sur les Constitutions et les lois électorales. Ses avis n'obligent pas les pays.",
+    "pourquoi": "Elle a rendu un avis sur l'article 49.3 en juin 2025.",
+    "theme_ids": [
+      "institutions"
+    ],
+    "source_ids": [
+      "art_venise_2025"
+    ]
+  },
+  {
+    "id": "fra_franchise",
+    "terme": "franchise médicale",
+    "variantes": [
+      "franchises médicales"
+    ],
+    "definition": "Somme retirée de tes remboursements : 1 € par boîte de médicaments ou acte d’infirmier ou de kiné, 4 € par transport sanitaire. Maximum : 70 € par an.",
+    "pourquoi": "Les complémentaires ne la remboursent presque jamais : elle reste vraiment à la charge du patient.",
+    "theme_ids": [
+      "sante"
+    ],
+    "source_ids": [
+      "fra_ameli_franchise"
+    ]
+  },
+  {
+    "id": "fra_participation",
+    "terme": "participation forfaitaire",
+    "variantes": [
+      "participations forfaitaires"
+    ],
+    "definition": "Somme de 2 € retirée de tes remboursements pour chaque consultation de médecin, radio ou analyse de laboratoire. Maximum : 70 € par an.",
+    "pourquoi": "C’est la « cousine » de la franchise médicale : les deux ont été doublées en 2024.",
+    "theme_ids": [
+      "sante"
+    ],
+    "source_ids": [
+      "fra_ameli_participation",
+      "fra_ccomptes_2026"
+    ]
+  },
+  {
+    "id": "fra_ticket",
+    "terme": "ticket modérateur",
+    "variantes": [
+      "tickets modérateurs"
+    ],
+    "definition": "Part du tarif d’un soin que la Sécurité sociale ne rembourse pas. Pour une consultation à 30 €, c’est 9 €.",
+    "pourquoi": "La complémentaire santé le rembourse souvent : l’augmenter ne touche pas les mêmes personnes qu’augmenter les franchises.",
+    "theme_ids": [
+      "sante"
+    ],
+    "source_ids": [
+      "fra_ameli_ticket",
+      "fra_ameli_taux"
+    ]
+  },
+  {
+    "id": "fra_reste",
+    "terme": "reste à charge",
+    "variantes": [
+      "restes à charge"
+    ],
+    "definition": "Ce que le patient paie lui-même, une fois passées la Sécurité sociale et la complémentaire santé.",
+    "pourquoi": "C’est l’outil pour comparer les pays. Il ne compte pas les cotisations ni le prix de la complémentaire.",
+    "theme_ids": [
+      "sante"
+    ],
+    "source_ids": [
+      "fra_drees_comptes_2026"
+    ]
+  },
+  {
+    "id": "fra_ald",
+    "terme": "affection de longue durée",
+    "variantes": [
+      "affections de longue durée",
+      "ALD"
+    ],
+    "definition": "Maladie longue et coûteuse, comme un diabète ou un cancer. La Sécurité sociale prend alors en charge les soins liés à cette maladie sans ticket modérateur.",
+    "pourquoi": "Ces malades paient quand même les franchises et les participations forfaitaires.",
+    "theme_ids": [
+      "sante"
+    ],
+    "source_ids": [
+      "fra_drees_comptes_2026",
+      "fra_ccomptes_2026"
+    ]
+  },
+  {
+    "id": "dpe_diagnostic",
+    "terme": "Diagnostic de performance énergétique (DPE)",
+    "variantes": [
+      "DPE",
+      "diagnostic de performance énergétique"
+    ],
+    "definition": "Document qui classe un logement de A à G selon l'énergie qu'il devrait consommer et les gaz à effet de serre qu'il émet. Le calcul suppose un usage standard, pas celui des occupants.",
+    "pourquoi": "C'est cette lettre qui décide si un logement peut être loué.",
+    "theme_ids": [
+      "logement"
+    ],
+    "source_ids": [
+      "dpe_ccomptes_2025",
+      "dpe_cae_103"
+    ]
+  },
+  {
+    "id": "dpe_passoire",
+    "terme": "Passoire énergétique",
+    "variantes": [
+      "passoire énergétique",
+      "passoires énergétiques",
+      "passoire thermique",
+      "passoires thermiques",
+      "passoires"
+    ],
+    "definition": "Nom courant d'un logement classé F ou G, les deux dernières classes du diagnostic.",
+    "pourquoi": "Les G sont visés par l'interdiction depuis 2025, les F le seront en 2028.",
+    "theme_ids": [
+      "logement"
+    ],
+    "source_ids": [
+      "dpe_sdes_2026",
+      "loy_ecologie_dpe"
+    ]
+  },
+  {
+    "id": "dpe_renovation_ampleur",
+    "terme": "Rénovation d'ampleur",
+    "variantes": [
+      "rénovation d'ampleur",
+      "rénovations d'ampleur"
+    ],
+    "definition": "Travaux qui combinent plusieurs gestes, comme isoler les murs et changer le chauffage, au lieu d'un seul.",
+    "pourquoi": "Les aides publiques se concentrent de plus en plus sur ces rénovations, plus chères.",
+    "theme_ids": [
+      "logement"
+    ],
+    "source_ids": [
+      "dpe_ampleur_2024",
+      "dpe_senat_plf2027"
+    ]
   }
 ]

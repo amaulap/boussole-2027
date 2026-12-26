@@ -1,0 +1,24 @@
+{
+  "id": "immigration_etrangers_nes_en_france",
+  "titre": "Personnes nées en France et étrangères, selon l'âge, 2024",
+  "unite": "personnes",
+  "serie": [
+    {
+      "periode": "Moins de 13 ans",
+      "valeur": 734000
+    },
+    {
+      "periode": "De 13 à 17 ans",
+      "valeur": 29000
+    },
+    {
+      "periode": "18 ans et plus",
+      "valeur": 127000
+    }
+  ],
+  "source_ids": [
+    "sol_insee_ip2076"
+  ],
+  "nature": "fait",
+  "note_methodo": "Estimations provisoires de l'Insee au 1er janvier 2024, France. Les tranches d'âge n'ont pas la même largeur : 13 ans d'un côté, 5 de l'autre. Les adultes sont probablement des personnes qui n'ont pas vécu assez longtemps en France ; les Européens y sont plus nombreux qu'ailleurs."
+}

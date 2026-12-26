@@ -1,0 +1,84 @@
+{
+  "id": "economie_chomage_duree_europe",
+  "titre": "Durée maximale d'indemnisation du chômage, avant les règles pour les seniors",
+  "unite": "mois",
+  "serie": [
+    {
+      "periode": "2026",
+      "valeur": 18
+    }
+  ],
+  "source_ids": [
+    "cho_europinfo"
+  ],
+  "nature": "fait",
+  "note_methodo": "Règles au 1er juillet 2026. C'est un plafond : la durée réelle dépend souvent du temps travaillé avant. En France, 15 mois depuis septembre 2026 après une rupture conventionnelle, et 24 mois si le chômage atteint 9 %. Une fois l'assurance finie, chaque pays a d'autres aides, non comptées ici.",
+  "comparaisons_ue": [
+    {
+      "pays": "BE",
+      "valeur": 24,
+      "periode": "2026",
+      "source_id": "cho_europinfo"
+    },
+    {
+      "pays": "DK",
+      "valeur": 24,
+      "periode": "2026",
+      "source_id": "cho_europinfo"
+    },
+    {
+      "pays": "ES",
+      "valeur": 24,
+      "periode": "2026",
+      "source_id": "cho_europinfo"
+    },
+    {
+      "pays": "IT",
+      "valeur": 24,
+      "periode": "2026",
+      "source_id": "cho_europinfo"
+    },
+    {
+      "pays": "NL",
+      "valeur": 24,
+      "periode": "2026",
+      "source_id": "cho_europinfo"
+    },
+    {
+      "pays": "PT",
+      "valeur": 18,
+      "periode": "2026",
+      "source_id": "cho_europinfo"
+    },
+    {
+      "pays": "FI",
+      "valeur": 18,
+      "periode": "2026",
+      "source_id": "cho_europinfo"
+    },
+    {
+      "pays": "SE",
+      "valeur": 14,
+      "periode": "2026",
+      "source_id": "cho_europinfo"
+    },
+    {
+      "pays": "DE",
+      "valeur": 12,
+      "periode": "2026",
+      "source_id": "cho_europinfo"
+    },
+    {
+      "pays": "LU",
+      "valeur": 12,
+      "periode": "2026",
+      "source_id": "cho_europinfo"
+    },
+    {
+      "pays": "IE",
+      "valeur": 9,
+      "periode": "2026",
+      "source_id": "cho_europinfo"
+    }
+  ]
+}

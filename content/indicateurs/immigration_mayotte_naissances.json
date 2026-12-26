@@ -1,0 +1,60 @@
+{
+  "id": "immigration_mayotte_naissances",
+  "titre": "Naissances à Mayotte de mères étrangères",
+  "unite": "naissances",
+  "serie": [
+    {
+      "periode": "2014",
+      "valeur": 4590
+    },
+    {
+      "periode": "2015",
+      "valeur": 6570
+    },
+    {
+      "periode": "2016",
+      "valeur": 7080
+    },
+    {
+      "periode": "2017",
+      "valeur": 7200
+    },
+    {
+      "periode": "2018",
+      "valeur": 7130
+    },
+    {
+      "periode": "2019",
+      "valeur": 7320
+    },
+    {
+      "periode": "2020",
+      "valeur": 6820
+    },
+    {
+      "periode": "2021",
+      "valeur": 8030
+    },
+    {
+      "periode": "2022",
+      "valeur": 8110
+    },
+    {
+      "periode": "2023",
+      "valeur": 7700
+    },
+    {
+      "periode": "2024",
+      "valeur": 6520
+    },
+    {
+      "periode": "2025",
+      "valeur": 6740
+    }
+  ],
+  "source_ids": [
+    "sol_insee_mayotte"
+  ],
+  "nature": "fait",
+  "note_methodo": "Naissances de mères domiciliées à Mayotte, de nationalité comorienne, malgache ou autre, additionnées. Chiffres arrondis à la dizaine. Une mère étrangère peut avoir un titre de séjour, et le père peut être français : l'enfant est alors français dès la naissance. Le premier durcissement s'applique depuis le 1er mars 2019."
+}

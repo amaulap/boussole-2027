@@ -1,0 +1,21 @@
+{
+  "id": "immigration_prestations_economies",
+  "titre": "Économies attendues d'un délai d'un an, par an une fois la règle en place",
+  "unite": "millions d'euros",
+  "serie": [
+    {
+      "periode": "Aides au logement",
+      "valeur": 60
+    },
+    {
+      "periode": "Prestations familiales",
+      "valeur": 1.8
+    }
+  ],
+  "source_ids": [
+    "prs_annexe9"
+  ],
+  "nature": "projection",
+  "note_methodo": "Prévision du Gouvernement dans l'évaluation de sa propre mesure. Elle ne compte ni l'adaptation des logiciels des caisses, ni d'éventuelles dépenses d'hébergement ou d'aide sociale.",
+  "hypotheses": "25 000 ménages concernés pour le logement. Environ 400 personnes pour les prestations familiales, avec 404 euros par mois et par foyer aidé. Accords internationaux inchangés."
+}

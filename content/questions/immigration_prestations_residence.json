@@ -1,0 +1,476 @@
+{
+  "id": "immigration_prestations_residence",
+  "theme_id": "immigration",
+  "intitule": "Faut-il exiger une durée minimale de résidence des étrangers non européens en situation régulière pour toucher les prestations familiales et les aides au logement ?",
+  "contexte": "Fin 2026, un étranger non européen qui a un titre de séjour peut demander ces aides sans durée minimale de résidence. Pour le RSA, la règle générale est de cinq ans, et de dix ans pour le minimum vieillesse. La loi de financement de la Sécurité sociale pour 2027, considérée comme adoptée le 18 décembre 2026 par l'article 49.3, prévoit un an. Pour les prestations familiales, elle exempte notamment les personnes qui ont le droit de travailler et les réfugiés. Le Conseil constitutionnel doit encore l'examiner : en 2024, il avait jugé une durée de cinq ans disproportionnée.",
+  "indicateurs": [
+    "immigration_prestations_menages_apl",
+    "immigration_prestations_durees",
+    "immigration_prestations_economies",
+    "immigration_prestations_pauvrete",
+    "immigration_prestations_pays"
+  ],
+  "question_estimation": {
+    "indicateur_id": "immigration_prestations_menages_apl",
+    "enonce": "En 2025, 820 000 ménages non européens touchaient une aide au logement. Selon le Gouvernement, combien de milliers seraient concernés par un délai d'un an ?",
+    "periode": "Concernés par le délai"
+  },
+  "arguments_pour": [
+    {
+      "texte": "Des délais existent déjà pour d'autres aides : en règle générale cinq ans pour le RSA et la prime d'activité, dix ans pour le minimum vieillesse. En 2024, le Conseil constitutionnel a admis qu'une durée de résidence peut être demandée pour certaines aides, si elle n'est pas trop longue. Il a refusé cinq ans pour les familles et le logement.",
+      "conclusion": "Demander une durée courte pour ces aides serait cohérent avec des règles déjà acceptées.",
+      "nature": "fait",
+      "source_ids": [
+        "prs_sp_rsa",
+        "prs_sp_prime",
+        "prs_sp_aspa",
+        "prs_cc_rip"
+      ]
+    },
+    {
+      "texte": "Au Danemark, une étude de 2020 estime qu'une baisse d'environ moitié des aides aux nouveaux arrivants a réduit les arrivées nettes d'environ 5 000 personnes par an. Une analyse critique de 2026 trouve un effet plus faible et incertain sur les arrivées, et un effet plus marqué, mais incertain aussi, sur les demandes d'asile.",
+      "conclusion": "Les aides peuvent compter dans le choix d'un pays : un accès moins rapide peut aider à maîtriser les arrivées.",
+      "nature": "fait",
+      "source_ids": [
+        "prs_dk_flux",
+        "prs_dk_critique"
+      ]
+    },
+    {
+      "texte": "La solidarité nationale est une aide que se donnent des gens qui vivent durablement ensemble. Il est normal de s'installer et de participer à la vie du pays avant de recevoir une aide payée par tous. Un délai ne ferme pas la porte : il fixe un moment à partir duquel on a les mêmes droits.",
+      "conclusion": "Un temps de résidence rend le système plus juste, et mieux accepté par ceux qui le financent.",
+      "nature": "valeur",
+      "source_ids": []
+    }
+  ],
+  "arguments_contre": [
+    {
+      "texte": "Le Gouvernement attend d'un délai d'un an environ 62 millions d'euros d'économies par an, presque toutes sur le logement. Environ 25 000 ménages perdraient en moyenne 200 euros par mois. Un salarié pourrait aussi être concerné pour son aide au logement. Le calcul ne compte pas les dépenses que ces difficultés peuvent créer ailleurs.",
+      "conclusion": "Le gain attendu est modeste au départ, alors que la perte est lourde pour des familles modestes en règle.",
+      "nature": "projection",
+      "source_ids": [
+        "prs_annexe9",
+        "prs_saisine_dep",
+        "prs_senat_plfss"
+      ]
+    },
+    {
+      "texte": "Au Danemark, une forte baisse des aides aux nouveaux réfugiés a augmenté l'emploi des adultes, mais à court terme. Elle a aussi augmenté la pauvreté. Les enfants concernés ont étudié moins longtemps et gagnaient ensuite environ 25 % de moins. La mesure danoise était différente et durait bien plus qu'un an. De plus, le texte français exempte les réfugiés du délai sur les prestations familiales.",
+      "conclusion": "Priver des familles de ressources à leur arrivée peut nuire longtemps à leurs enfants et à leur intégration.",
+      "nature": "fait",
+      "source_ids": [
+        "prs_dk_emploi",
+        "prs_dk_enfants",
+        "prs_dk_critique",
+        "prs_lfss_texte"
+      ]
+    },
+    {
+      "texte": "Une famille qui vit légalement en France suit les mêmes règles d'impôt et paie son loyer comme ses voisins. Ses enfants ont les mêmes besoins, dès le premier mois. Une aide aux familles ou au logement répond à un besoin, pas à une ancienneté. Les enfants n'ont choisi ni leur nationalité, ni leur date d'arrivée.",
+      "conclusion": "À situation égale, les droits doivent être égaux, sans attendre et sans distinction de nationalité.",
+      "nature": "valeur",
+      "source_ids": []
+    }
+  ],
+  "consensus_experts": "partiel",
+  "consensus_note": "Les juristes s'appuient sur un point établi en 2024 : une durée est possible, mais pas trop longue ; personne ne sait encore si un an sera admis. Les économistes sont divisés sur l'effet des aides sur les arrivées. Les études danoises trouvent plus de pauvreté et des effets négatifs sur les enfants, avec un gain d'emploi court pour les adultes, après une mesure plus dure. Aucune étude trouvée ne mesure un délai d'un an en France.",
+  "consensus_source_ids": [
+    "prs_cc_rip",
+    "prs_dk_flux",
+    "prs_dk_critique",
+    "prs_dk_emploi",
+    "prs_dk_enfants"
+  ],
+  "cout_estime": null,
+  "arbitrage_avec": [
+    "immigration_titres_sejour",
+    "immigration_ame",
+    "retraites_rsa_activite"
+  ],
+  "date_maj": "2026-12-26",
+  "parcours": {
+    "enjeu": "Une famille étrangère s'installe en France avec des papiers en règle : a-t-elle droit tout de suite aux aides pour ses enfants et son loyer ? Certains veulent qu'elle attende, pour réserver la solidarité à ceux qui sont installés durablement ; d'autres refusent que des familles en règle aient moins de droits que leurs voisins. Et toi, que déciderais-tu ?",
+    "paris": [
+      {
+        "type": "curseur",
+        "id": "menages",
+        "indicateur_id": "immigration_prestations_menages_apl",
+        "periode": "Concernés par le délai",
+        "enonce": "En 2025, environ 820 000 ménages non européens touchaient une aide au logement. Avec un délai d'un an de résidence, combien de milliers de ménages seraient concernés, selon le Gouvernement ?",
+        "min": 0,
+        "max": 820,
+        "pas": 5,
+        "lecon": "Environ 25 000 ménages, soit 3 %. La plupart des ménages aidés sont là depuis plus d'un an ou seraient exemptés. Pour ceux qui sont concernés, la perte serait d'environ 200 euros par mois en moyenne. C'est une estimation, pas un décompte.",
+        "cartes": [
+          "prs_combien",
+          "prs_perte",
+          "prs_prive"
+        ]
+      },
+      {
+        "type": "curseur",
+        "id": "rsa",
+        "indicateur_id": "immigration_prestations_durees",
+        "periode": "RSA",
+        "enonce": "Pour toucher le RSA, pendant combien d'années un étranger non européen doit-il, en règle générale, avoir eu un titre qui permet de travailler ?",
+        "min": 0,
+        "max": 15,
+        "pas": 1,
+        "lecon": "Cinq ans, avec des exceptions, par exemple pour les réfugiés. C'est dix ans pour le minimum vieillesse. Pour les prestations familiales et les aides au logement, aucune durée n'est encore appliquée fin 2026.",
+        "cartes": [
+          "prs_regles",
+          "prs_tout_de_suite"
+        ]
+      }
+    ],
+    "reperes": [
+      {
+        "texte": "Le débat porte sur les étrangers non européens qui ont un titre de séjour. Les personnes sans titre n'ont déjà pas droit à ces aides, et les Européens ne sont pas visés.",
+        "source_ids": [
+          "prs_senat_plfss",
+          "prs_lfss_texte",
+          "prs_sp_apl"
+        ],
+        "cartes": [
+          "prs_qui_a_droit",
+          "prs_travailleurs"
+        ]
+      },
+      {
+        "texte": "Un délai d'un an est inscrit dans une loi adoptée le 18 décembre 2026 par l'article 49.3. Il n'est pas appliqué : le Conseil constitutionnel doit l'examiner.",
+        "source_ids": [
+          "prs_lfss_dossier",
+          "prs_lfss_texte",
+          "prs_saisine_dep"
+        ],
+        "cartes": [
+          "prs_decision",
+          "prs_constitution"
+        ]
+      },
+      {
+        "texte": "Le Gouvernement attend environ 62 millions d'euros d'économies par an : 60 pour le logement, 1,8 pour les prestations familiales.",
+        "source_ids": [
+          "prs_annexe9"
+        ],
+        "cartes": [
+          "prs_combien"
+        ]
+      },
+      {
+        "texte": "La Suède demandera cinq ans de résidence, ou un revenu suffisant, à partir de 2027. L'Italie a supprimé sa condition de deux ans en 2026.",
+        "source_ids": [
+          "prs_suede_fk",
+          "prs_italie_fatto",
+          "prs_italie_inps"
+        ],
+        "cartes": [
+          "prs_voisins",
+          "prs_europe"
+        ]
+      }
+    ],
+    "debat": [
+      {
+        "sujet": "Une règle utile ?",
+        "pour": 0,
+        "accroche_pour": "Des délais existent déjà pour le RSA et le minimum vieillesse.",
+        "contre": 0,
+        "accroche_contre": "Une économie modeste au départ, mais une perte lourde pour les familles touchées.",
+        "cartes": [
+          "prs_combien",
+          "prs_contributif"
+        ]
+      },
+      {
+        "sujet": "Ce que montre le Danemark",
+        "pour": 1,
+        "accroche_pour": "Des aides plus basses ont pu réduire les arrivées.",
+        "contre": 1,
+        "accroche_contre": "La pauvreté a augmenté et les enfants en ont souffert.",
+        "cartes": [
+          "prs_danemark",
+          "prs_attirent"
+        ]
+      },
+      {
+        "sujet": "Le principe",
+        "pour": 2,
+        "accroche_pour": "La solidarité se construit avec le temps passé dans le pays.",
+        "contre": 2,
+        "accroche_contre": "À situation égale, les droits doivent être égaux.",
+        "cartes": [
+          "prs_desaccords",
+          "prs_pauvrete"
+        ]
+      }
+    ],
+    "cartes": [
+      "prs_regles",
+      "prs_qui_a_droit",
+      "prs_contributif",
+      "prs_histoire",
+      "prs_combien",
+      "prs_donnees",
+      "prs_perte",
+      "prs_travailleurs",
+      "prs_pauvrete",
+      "prs_constitution",
+      "prs_decision",
+      "prs_voisins",
+      "prs_europe",
+      "prs_danemark",
+      "prs_attirent",
+      "prs_tout_de_suite",
+      "prs_prive",
+      "prs_desaccords"
+    ]
+  },
+  "positions": [
+    {
+      "candidat_id": "parti_rn",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_renaissance",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lfi",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_ps",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lr",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_ecologistes",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_modem",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_horizons",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_pcf",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_udr",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_place_publique",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_generation_ecologie",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lutte_ouvriere",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_equinoxe",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_nouvelle_energie",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_reconquete",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_marine_le_pen",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_jean_luc_melenchon",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_raphael_glucksmann",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_gabriel_attal",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_edouard_philippe",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_bruno_retailleau",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_fabien_roussel",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_nathalie_arthaud",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_anasse_kazib",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_delphine_batho",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_antoine_mikolajczak",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_clara_egger",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_juan_branco",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_natacha_polony",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_dominique_de_villepin",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_david_lisnard",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_nicolas_dupont_aignan",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_florian_philippot",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_eric_zemmour",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    }
+  ]
+}

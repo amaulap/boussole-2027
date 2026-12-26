@@ -455,5 +455,729 @@
     "date_consultation": "2026-12-26",
     "type": "vote_parlementaire",
     "note": "Adopté au Sénat : accord préalable du contrôle médical étendu à tous les bénéficiaires de l'AME pour les soins programmés non urgents (article L. 251-2). Absent du texte final (T.A. n° 413)."
+  },
+  {
+    "id": "sol_insee_acq",
+    "organisme": "Insee",
+    "titre": "Acquisitions de la nationalité française, données annuelles de 2008 à 2025",
+    "url": "https://www.insee.fr/fr/statistiques/2381644",
+    "date_consultation": "2026-12-26",
+    "type": "statistique_officielle",
+    "note": "Tableau (fichier xlsx joint à la page). 2025 : ensemble 98 139 ; par décret 42 246 ; par déclaration anticipée 32 923 (33,5 %) ; par mariage 17 579 ; ascendants et fratries 2 410 ; autres déclarations 1 000 ; sans formalité 1 981. 2008 : déclaration anticipée 25 639, sans formalité 2 335. 2020 : 20 826 et 1 703. 2024 : 33 727 et 2 152. Sources : ministère de l'Intérieur, ministère de la Justice.",
+    "date_publication": "2026-07-09"
+  },
+  {
+    "id": "sol_insee_ip2076",
+    "organisme": "Insee",
+    "titre": "En 2024, 6,0 millions d'étrangers vivent en France, 0,9 million y sont nés, Insee Première n° 2076",
+    "url": "https://www.insee.fr/fr/statistiques/fichier/version-html/8651304/ip2076.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "statistique_officielle",
+    "note": "Figure 2, en milliers : étrangers nés en France 890, dont moins de 13 ans 734, de 13 à 17 ans 29, de 18 ans et plus 127 ; ensemble des étrangers 6 028 (données provisoires). « Les personnes étrangères représentent 10,0 % de la population âgée de moins de 13 ans, contre 5,6 % de l'ensemble des personnes âgées de 13 à 17 ans. Cette diminution […] reflète les acquisitions de nationalité par déclaration anticipée. » Majeurs étrangers nés en France : « vraisemblablement des personnes qui ne remplissaient pas les conditions de résidence […] et les Européens sont surreprésentés dans cette population »."
+  },
+  {
+    "id": "sol_insee_naiss",
+    "organisme": "Insee",
+    "titre": "Naissances selon la nationalité et le pays de naissance des parents, données annuelles de 1998 à 2025",
+    "url": "https://www.insee.fr/fr/statistiques/2381382",
+    "date_consultation": "2026-12-26",
+    "type": "statistique_officielle",
+    "note": "Tableau (xlsx). Deux parents étrangers : 50 755 sur 767 906 naissances en 1998 ; 54 324 sur 832 799 en 2010 ; 87 936 sur 643 905 en 2025, dont 7 963 de deux parents de l'UE. Un parent français et un étranger en 2025 : 94 547. Deux parents français : 461 422. « Les séries présentent de légères ruptures » en 2010 et 2011."
+  },
+  {
+    "id": "sol_insee_mayotte",
+    "organisme": "Insee",
+    "titre": "Les naissances repartent légèrement à la hausse. Bilan démographique 2025 à Mayotte, Insee Flash Mayotte n° 204",
+    "url": "https://www.insee.fr/fr/statistiques/8743599",
+    "date_consultation": "2026-12-26",
+    "type": "statistique_officielle",
+    "note": "Figure 1 (xlsx, arrondis à la dizaine), naissances selon la nationalité de la mère : 2014 ensemble 7 310, française 2 730 ; 2018 ensemble 9 590, comorienne 6 690, malgache 390, autres 50 ; 2022 ensemble 10 770, comorienne 7 320, malgache 690, autres 100 ; 2025 ensemble 9 070, française 2 330, comorienne 6 090, malgache 520, autres 130. « les naissances repartent légèrement à la hausse (+3 %), après une nette baisse en 2024 (-15 %) » chez les mères étrangères. Deux parents étrangers : « de 28 % des naissances en 2014 à 47 % en 2025 ».",
+    "date_publication": "2026-02-26"
+  },
+  {
+    "id": "sol_justice_2001",
+    "organisme": "Ministère de la Justice",
+    "titre": "Les acquisitions de la nationalité française en 2001, Infostat Justice n° 65",
+    "url": "https://www.justice.gouv.fr/sites/default/files/migrations/portail/art_pix/infostat65.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "statistique_officielle",
+    "note": "P. 1, tableau 1, ligne « Par naissance et résidence » : 33 255 en 1994, 29 845 en 1996, 41 849 en 1998, 44 453 en 2000, 36 988 en 2001 ; dont « par manifestation de volonté » 33 255, 29 845 et 25 549 (1998). P. 2 : les acquisitions sans formalité ne peuvent « être qu'estimé[es] » ; depuis la loi du 16 mars 1998, les jeunes de 13 à 15 ans peuvent aussi déclarer (17 593 en 2000), « la manifestation de volonté n'étant ouverte auparavant qu'à partir de 16 ans ».",
+    "date_publication": "2003-05-01"
+  },
+  {
+    "id": "sol_justice_2025",
+    "organisme": "Ministère de la Justice (réponse à une question écrite, Sénat)",
+    "titre": "Bilans relatifs à l'acquisition de la nationalité française à Mayotte, question n° 3821",
+    "url": "https://www.senat.fr/questions/base/2025/qSEQ250303821.html",
+    "date_consultation": "2026-12-26",
+    "type": "statistique_officielle",
+    "note": "En 2024, « 35 900 étrangers ont acquis la nationalité française en application du droit du sol », dont 33 700 par déclaration anticipée entre 13 et 18 ans et 2 200 à la majorité sans formalité (estimé « via les certificats de nationalité française »). Mineurs de 13 à 15 ans : 27 022 ; de 16 et 17 ans : 6 703. Mayotte, en application du droit du sol : 1 713 en 2023, 1 355 en 2024 (- 20,9 %). Total droit du sol : 44 453 en 2000. « baisse importante entre 2000 et 2010 (- 43 %) », puis hausse « depuis une dizaine d'années (+ 39 %) ». Dont déclarations anticipées à Mayotte : 1 637 en 2023, 1 297 en 2024.",
+    "date_publication": "2025-08-21"
+  },
+  {
+    "id": "sol_dgef_2025",
+    "organisme": "Ministère de l'Intérieur (DGEF)",
+    "titre": "Les étrangers en France 2025, rapport au Parlement : partie sur l'accès à la nationalité",
+    "url": "https://www.immigration.interieur.gouv.fr/sites/dgef/files/medias/documents/2026-10/INTV2623196X_Rapport%20au_Parlement_2025_28sept2026.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "statistique_officielle",
+    "note": "P. 105, « Acquisition de la nationalité du pays de résidence » en 2024 (source Eurostat) : Allemagne 288 670, Belgique 60 108, Espagne 252 476, France 103 661, Italie 217 418, Pays-Bas 58 999, Suède 62 989, UE à 27 1 177 232. Même page : 9 196 mineurs devenus français avec leurs parents par décret (« effets collectifs ») en 2025, chiffre provisoire.",
+    "date_publication": "2026-09-28"
+  },
+  {
+    "id": "sol_cc_2025",
+    "organisme": "Conseil constitutionnel",
+    "titre": "Décision n° 2025-881 DC du 7 mai 2025, loi visant à renforcer les conditions d'accès à la nationalité française à Mayotte",
+    "url": "https://www.conseil-constitutionnel.fr/decision/2025/2025881DC.htm",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "§ 9 : les lois de 1889 et 1927 « ont été adoptées, à l'époque, pour répondre notamment aux exigences de la conscription. Ainsi, ces lois ne sauraient avoir donné naissance à un principe fondamental […] en vertu duquel toute personne née sur le territoire français a le droit d'accéder à la nationalité française sans restriction ». § 12 : l'indivisibilité s'oppose à des règles de nationalité différentes selon le territoire, sauf dispositions particulières de la Constitution. § 15 : acquisition « de plein droit à partir de ses dix-huit ans, soit sur réclamation à partir de treize ou seize ans », avec cinq ans de résidence. § 17 : les deux parents doivent résider de manière régulière depuis plus d'un an. § 19 : l'immigration irrégulière à Mayotte « pouvait être favorisée par la perspective d'obtention de la nationalité française par un enfant né en France et par les conséquences qui en découlent sur le droit au séjour de sa famille ». § 20 : si un seul parent est connu, la condition ne vise que lui. § 22 : réserve sur le passeport biométrique.",
+    "date_publication": "2025-05-07"
+  },
+  {
+    "id": "sol_cc_1993",
+    "organisme": "Conseil constitutionnel",
+    "titre": "Décision n° 93-321 DC du 20 juillet 1993, loi réformant le code de la nationalité",
+    "url": "https://www.conseil-constitutionnel.fr/decision/1993/93321DC.htm",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "Cons. 8 : « l'acquisition de la nationalité française doit faire l'objet d'une manifestation de volonté de la part de l'intéressé ; […] il était loisible au législateur de l'édicter sans porter atteinte à un principe de valeur constitutionnelle ».",
+    "date_publication": "1993-07-20"
+  },
+  {
+    "id": "sol_cc_2024",
+    "organisme": "Conseil constitutionnel",
+    "titre": "Décision n° 2023-863 DC du 25 janvier 2024 : articles sur la nationalité",
+    "url": "https://www.conseil-constitutionnel.fr/decision/2024/2023863DC.htm",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "§ 97 à 100 : l'article 25 modifiait l'article 21-7 du code civil sur l'acquisition de la nationalité à raison de la naissance et de la résidence. Disposition censurée car sans lien avec le projet de loi déposé, « sans que le Conseil constitutionnel ne préjuge de la conformité du contenu ».",
+    "date_publication": "2024-01-25"
+  },
+  {
+    "id": "sol_cc_titres",
+    "organisme": "Conseil constitutionnel",
+    "titre": "Décision n° 2025-894 DC du 7 août 2025, loi de programmation pour la refondation de Mayotte",
+    "url": "https://www.conseil-constitutionnel.fr/decision/2025/2025894DC.htm",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "§ 6 : l'article L. 423-7 prévoit une carte d'un an pour « l'étranger qui est père ou mère d'un enfant français mineur résidant en France et qui établit contribuer effectivement à l'entretien et à l'éducation de l'enfant ». § 11 : à Mayotte, la première carte est désormais subordonnée à un visa de long séjour. § 18 : conforme, sous réserves.",
+    "date_publication": "2025-08-07"
+  },
+  {
+    "id": "sol_an_864",
+    "organisme": "Assemblée nationale",
+    "titre": "Rapport n° 864 sur la proposition de loi visant à renforcer les conditions d'accès à la nationalité française à Mayotte",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/rapports/cion_lois/l17b0864_rapport-fond.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "P. 5 : le droit du sol simple s'applique à un enfant « de deux parents étrangers, même en situation irrégulière ». P. 8 : enfant français dès la naissance si un parent est français, si un parent est né en France (double droit du sol, art. 19-3), ou né de parents inconnus ou apatrides. P. 8-9 : conditions à 13, 16 et 18 ans. P. 11 : selon une mission d'inspection de 2022, 1 577 mineurs par an deviennent français à Mayotte par déclaration ; loi du 22 juillet 1993 en vigueur le 1er janvier 1994. P. 13 : loi de 2018 en vigueur le 1er mars 2019."
+  },
+  {
+    "id": "sol_senat_466",
+    "organisme": "Sénat",
+    "titre": "Rapport n° 466 (2024-2025) sur l'accès à la nationalité française à Mayotte",
+    "url": "https://www.senat.fr/rap/l24-466/l24-4661.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "P. 8 : la loi de 2018 a permis « de diminuer de 72 % le nombre d'acquisitions », de 2 929 en 2018 à 799 en 2022 selon la préfecture ; « on observe encore « une persistance de la dynamique migratoire » » selon le préfet. P. 25 : en 2024, « 19 621 titres de séjour, dont 9 952 concernaient des parents d'enfants français, soit 51 % ». Débats : « On ne peut pas attendre 2032, date à laquelle la loi de 2018 connaîtra son plein effet ». La Justice compte 2 829 ; 2 929 est sans doute une coquille, car le recul de 72 % correspond à 2 829."
+  },
+  {
+    "id": "sol_senat_499",
+    "organisme": "Sénat et Assemblée nationale",
+    "titre": "Rapport n° 499 (2024-2025) de la commission mixte paritaire, accès à la nationalité à Mayotte",
+    "url": "https://www.senat.fr/rap/l24-499/l24-4991.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "P. 5, rapporteur : le droit du sol « constitue l'un des facteurs d'attractivité […] même s'il ne s'agit évidemment pas du seul ». P. 6, une députée, à propos de la loi de 2018 : « Ce bilan n'a jamais été dressé. »"
+  },
+  {
+    "id": "sol_senat_174",
+    "organisme": "Sénat",
+    "titre": "Rapport n° 174 (2023-2024) sur la proposition de loi constitutionnelle relative à la souveraineté, à la nationalité, à l'immigration et à l'asile",
+    "url": "https://www.senat.fr/rap/l23-174/l23-174_mono.html",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "Commentaire de l'article 5 : le droit du sol « ne figurait pourtant qu'à titre subsidiaire et discrétionnaire dans le code civil établi en 1804 » ; réintroduit « avec la loi du 7 février 1851, qui consacre le principe du « double droit du sol », et, surtout, la loi du 26 juin 1889, à chaque fois essentiellement pour des préoccupations relatives à la défense nationale »."
+  },
+  {
+    "id": "sol_sp_enfant",
+    "organisme": "Service Public (DILA)",
+    "titre": "Nationalité française d'un enfant né en France de parents étrangers",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F295",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "13 à 15 ans : être né en France, y avoir résidé au moins 5 ans depuis l'âge de 8 ans, y résider le jour de la déclaration ; « Votre enfant doit indiquer s'il est d'accord ». 16-17 ans : 5 ans depuis l'âge de 11 ans, demande par le jeune. « Si l'un des 2 parents est étranger mais est né en France, l'enfant né en France est français de naissance. Par ailleurs, un enfant est français si l'un au moins de ses 2 parents est français ».",
+    "date_publication": "2025-08-19"
+  },
+  {
+    "id": "sol_sp_jeune",
+    "organisme": "Service Public (DILA)",
+    "titre": "Carte de séjour « vie privée et familiale » d'un étranger en France",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2209",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "Jeune majeur : « Vous êtes né en France et y avez résidé au moins 8 ans de façon continue et avez suivi, après l'âge de 10 ans, une scolarité minimum de 5 ans dans une école française ». La carte « vous autorise à séjourner en France et à y travailler »."
+  },
+  {
+    "id": "sol_sp_dcem",
+    "organisme": "Service Public (DILA)",
+    "titre": "Document de circulation pour étranger mineur (DCEM)",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2718",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "« Vous êtes parents d'un mineur étranger qui doit voyager hors de France […] ? Vous devez demander un document de circulation pour étranger mineur (DCEM). Le DCEM permet au mineur le retour en France »."
+  },
+  {
+    "id": "sol_sp_vote",
+    "organisme": "Service Public (DILA)",
+    "titre": "Liste électorale : inscription d'office à 18 ans",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1961",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "« Chaque Français qui devient majeur est inscrit automatiquement sur une liste électorale, sous certaines conditions. »"
+  },
+  {
+    "id": "sol_club_juristes",
+    "organisme": "Le Club des juristes",
+    "titre": "Un président français pourrait-il mettre fin au droit du sol ?",
+    "url": "https://www.leclubdesjuristes.com/societe/droit-et-justice/le-president-peut-il-mettre-fin-au-droit-du-sol-17542/",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "La nationalité « relève du domaine de la loi (art. 34) ». « Des restrictions valables pour l'ensemble du territoire français pourraient donc passer le crible du contrôle de constitutionnalité. » « Une suppression totale du droit du sol pourrait encore être jugée contraire à la Constitution ». La suppression ne pourrait viser les enfants qui seraient sinon apatrides. États-Unis : la Cour suprême a annulé le décret présidentiel dans l'arrêt Trump v. Barbara du 30 juin 2026."
+  },
+  {
+    "id": "sol_verfassungsblog",
+    "organisme": "Verfassungsblog",
+    "titre": "Dismantling Jus Soli, analyse de la décision n° 2025-881 DC",
+    "url": "https://verfassungsblog.de/dismantling-jus-soli/",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "Une abolition étendue à toute la France « would avoid violating the principle of the indivisibility of the Republic, it would remain highly questionable. The Conseil constitutionnel has never recognized jus soli as a constitutional principle ».",
+    "date_publication": "2025-05-27"
+  },
+  {
+    "id": "sol_an_297",
+    "organisme": "Assemblée nationale",
+    "titre": "Proposition de loi constitutionnelle n° 297 visant à abroger le droit du sol et le double droit du sol à Mayotte",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/abroger_droit_sol_mayotte",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "Déposée le 27 septembre 2024, renvoyée à la commission des lois. Aucune séance publique indiquée dans le dossier au 26 décembre 2026.",
+    "date_publication": "2024-09-27"
+  },
+  {
+    "id": "sol_an_1374",
+    "organisme": "Assemblée nationale",
+    "titre": "Proposition de loi constitutionnelle n° 1374 visant à garantir le droit du sol comme fondement de l'acquisition de la nationalité française",
+    "url": "https://www.assemblee-nationale.fr/dyn/opendata/PIONANR5L17B1374.html",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "Enregistrée le 7 mai 2025.",
+    "date_publication": "2025-05-07"
+  },
+  {
+    "id": "sol_maire_info",
+    "organisme": "Maire-info",
+    "titre": "Durcissement du droit du sol à Mayotte : le dispositif réglementaire est à présent complet",
+    "url": "https://www.maire-info.com/imprimer2.php?param=30760",
+    "date_consultation": "2026-12-26",
+    "type": "presse",
+    "note": "5 mai 2026 : « un décret et un arrêté ont été publiés ce matin au Journal officiel » pour appliquer la loi du 12 mai 2025 ; un autre justificatif d'identité suffit pour les pays sans passeport biométrique.",
+    "date_publication": "2026-05-05"
+  },
+  {
+    "id": "sol_de_stag",
+    "organisme": "Ministère fédéral allemand de la Justice",
+    "titre": "Loi allemande sur la nationalité (StAG), article 4",
+    "url": "https://www.gesetze-im-internet.de/stag/__4.html",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "§ 4 (3) : l'enfant de parents étrangers né en Allemagne est allemand dès la naissance si un parent « seit fünf Jahren rechtmäßig seinen gewöhnlichen Aufenthalt im Inland hat » et possède un droit de séjour illimité."
+  },
+  {
+    "id": "sol_ie_2004",
+    "organisme": "Irlande, Irish Statute Book",
+    "titre": "Irish Nationality and Citizenship Act 2004, section 6A",
+    "url": "https://www.irishstatutebook.ie/eli/2004/act/38/enacted/en/print",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "Section 6A : une personne née sur l'île d'Irlande n'a pas droit à la nationalité « unless a parent of that person has, during the period of 4 years immediately preceding the person's birth, been resident in the island of Ireland for a period of not less than 3 years ». Exceptions pour les parents britanniques ou au séjour illimité."
+  },
+  {
+    "id": "sol_pt_2026",
+    "organisme": "Portugal, Diário da República",
+    "titre": "Lei Orgânica n.º 1/2026, loi sur la nationalité",
+    "url": "https://www.madeira.gov.pt//Portals/25/Documentos/Legislacao/Lei_Organica_1_2026.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "Article 1, 1, f) : sont portugais les enfants d'étrangers nés au Portugal « se declararem que querem ser portugueses, desde que, no momento do nascimento, um dos progenitores resida legalmente no território português há pelo menos cinco anos ». Publiée le 18 mai 2026.",
+    "date_publication": "2026-05-18"
+  },
+  {
+    "id": "sol_uk",
+    "organisme": "Royaume-Uni, GOV.UK",
+    "titre": "Apply for citizenship if you were born in the UK",
+    "url": "https://www.gov.uk/apply-citizenship-born-uk",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "Né à partir de 1983 : britannique si un parent était britannique ou « settled » (installé). Enregistrement possible pour qui a vécu au Royaume-Uni « until you were 10 or older »."
+  },
+  {
+    "id": "sol_ue_2020",
+    "organisme": "Commission européenne (étude EU-CITZEN)",
+    "titre": "Study on acquisition and loss of citizenship",
+    "url": "https://commission.europa.eu/system/files/2022-01/eu-citzen_-_type_a_report_-_study_on_acquisition_and_loss_of_citizenship.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "P. 16 : le Portugal a abaissé en 2018 la durée de séjour des parents de cinq à deux ans. « Seven Member States (Belgium, France, Greece, Luxembourg, the Netherlands, Portugal and Spain) grant citizenship ex lege to children born in a country to a parent who was also born in that country. »"
+  },
+  {
+    "id": "sol_pew_2026",
+    "organisme": "Pew Research Center",
+    "titre": "U.S.-style birthright citizenship is uncommon around the world",
+    "url": "https://www.pewresearch.org/short-reads/2026/03/31/us-style-birthright-citizenship-is-uncommon-around-the-world/",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "À partir des données GLOBALCIT sur 191 pays : « Thirty-two other countries around the world, most of them in the Western Hemisphere, have birthright citizenship laws that are substantially similar to the U.S. […] Another 50 or so countries have more limited variations ». Aucun pays de l'Union européenne dans la première liste.",
+    "date_publication": "2026-03-31"
+  },
+  {
+    "id": "sol_felfe_2020",
+    "organisme": "Felfe, Rainer et Saurer, Journal of Labor Economics",
+    "titre": "Why Birthright Citizenship Matters for Immigrant Children: Short- and Long-Run Impacts on Educational Integration",
+    "url": "https://ideas.repec.org/a/ucp/jlabec/doi10.1086-704570.html",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "Résumé : la réforme allemande « (i) increased immigrant children's participation in noncompulsory preschool education, […] (iii) caused immigrant children to progress faster through primary school, and (iv) increased the likelihood of them attending the academic track of secondary school ».",
+    "date_publication": "2020-01-01"
+  },
+  {
+    "id": "sol_dahl_2022",
+    "organisme": "Dahl, Felfe, Frijters et Rainer, Review of Economic Studies",
+    "titre": "Caught between Cultures: Unintended Consequences of Improving Opportunity for Immigrant Girls",
+    "url": "https://researchonline.lse.ac.uk/id/eprint/124064/1/Caught_between_Cultures_Unintended_Consequences.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "Résumé : la réforme « lowers measures of life satisfaction and self-esteem for immigrant girls by 0.32 and 0.25 standard deviations […]. This is especially true for Muslims » ; ces filles sont « both more socially isolated and less likely to self-identify as German ». « In contrast, immigrant boys experience, if anything, an improvement in well-being, integration, and schooling outcomes. » 57 écoles ; 598 enfants d'immigrés dans l'échantillon."
+  },
+  {
+    "id": "sol_crime",
+    "organisme": "Andres, Bauernschuster, Dahl, Rainer et Schüller",
+    "titre": "Birthright Citizenship and Youth Crime",
+    "url": "https://econweb.ucsd.edu/~gdahl/papers/birthright-citizenship-youth-crime.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "Document de travail, trois Länder : « immigrant youth who acquired citizenship at birth are substantially less likely to engage in criminal activity, with estimates indicating a 70% reduction in crime ». « The reduction in crime due to birthright citizenship is exclusively driven by boys ». Limite : l'origine des suspects allemands n'est pas connue directement."
+  },
+  {
+    "id": "sol_avitabile_2014",
+    "organisme": "Avitabile, Clots-Figueras et Masella, American Economic Journal: Applied Economics",
+    "titre": "Citizenship, Fertility, and Parental Investments",
+    "url": "https://econpapers.repec.org/RePEc:aea:aejapp:v:6:y:2014:i:4:p:35-65",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "Résumé : « birthright citizenship leads to a reduction in immigrant fertility and an improvement in health and socio-emotional outcomes for the children affected by the reform »."
+  },
+  {
+    "id": "sol_insee_f16",
+    "organisme": "Insee",
+    "titre": "Acquisition de la nationalité française, Immigrés et descendants d'immigrés, édition 2023, fiche 2.6",
+    "url": "https://www.insee.fr/fr/statistiques/fichier/6793254/IMMFRA23-F16.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "statistique_officielle",
+    "note": "P. 106 : « La naturalisation n'est pas un droit ; de ce fait, elle est soumise à la décision discrétionnaire de l'administration, qui peut la refuser par décision motivée »."
+  },
+  {
+    "id": "sol_an_5551",
+    "organisme": "Assemblée nationale (réponse du ministère de la Justice)",
+    "titre": "Statistiques sur les acquisitions de nationalité à Mayotte, question écrite n° 5551",
+    "url": "https://www.assemblee-nationale.fr/dyn/16/questions/QANR5L16QE5551.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "Décisions favorables aux déclarations traitées par le tribunal judiciaire de Mamoudzou : 2018 : 2 829 ; 2019 : 1 467 ; 2020 : 446 ; 2021 : 649 ; 2022 : 799.",
+    "date_publication": "2023-10-03"
+  },
+  {
+    "id": "sol_senat_97_162",
+    "organisme": "Sénat",
+    "titre": "Rapport n° 162 (1997-1998), projet de loi relatif à la nationalité, tableau comparatif",
+    "url": "https://www.senat.fr/rap/l97-162/l97-162.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "Ancien article 21-7 : « à partir de l'âge de seize ans et jusqu'à l'âge de vingt et un ans, acquérir la nationalité française à condition qu'il en manifeste la volonté »."
+  },
+  {
+    "id": "sol_ta_220",
+    "organisme": "Assemblée nationale",
+    "titre": "Loi pour contrôler l'immigration, améliorer l'intégration, texte adopté n° 220, article 25",
+    "url": "https://www.assemblee-nationale.fr/dyn/16/textes/l16t0220_texte-adopte-seance.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "Article 25 : à l'article 21-7 du code civil sont ajoutés les mots « à la condition qu'il en manifeste la volonté ».",
+    "date_publication": "2023-12-19"
+  },
+  {
+    "id": "prs_annexe9",
+    "organisme": "Gouvernement (Sécurité sociale)",
+    "titre": "PLFSS 2027, annexe 9 : évaluations préalables, article 37 « Restreindre l'accès aux prestations familiales pour les étrangers extra-UE »",
+    "url": "https://www.securite-sociale.fr/files/live/sites/SSFR/files/medias/PLFSS/2027/annexe-9.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "P. 299 : RSA « subordonné, pour les ressortissants de pays tiers, à la détention depuis cinq ans d'un titre de séjour autorisant à travailler » ; Aspa « condition d'antériorité de dix ans » ; présomption d'installation, pas de vérification à l'ouverture du droit. P. 300 : sont exclues du délai l'AEEH, l'AJPP et l'allocation en cas de décès d'un enfant ; « la mesure cible principalement les ressortissants de pays tiers nouvellement admis au séjour, qui ne disposent pas d'un titre les autorisant à travailler » ; aides au logement : « Les exceptions prévues pour les prestations familiales ne sont pas applicables aux aides personnelles au logement » ; option de deux ans ou plus écartée ; option de l'exercice effectif d'un travail écartée (risque au regard de la directive 2011/98) ; note : six titres n'autorisent pas à travailler. P. 301 : 39 conventions bilatérales, accords UE avec le Maroc, l'Algérie, la Tunisie et la Turquie. P. 303 : 22 476 premiers titres sans droit au travail en 2025, dont 65 % « visiteur » ; environ 15 000 pourraient être concernés, puis 7 500, puis « environ 400 personnes » avec enfants ; « 404€ par mois et par foyer aidé en 2022 » ; économie de 1,8 M€ en année pleine ; + 10 000 personnes après renégociation des conventions = 50 M€ en année pleine ; « Sur les 820 259 ménages extracommunautaires bénéficiaires d'APL en 2025 », environ 82 000 premières demandes, dont environ 32 000 avec un document de séjour depuis moins d'un an ; exclusions 25 % « en particulier les réfugiés » ; « pourrait donc potentiellement porter sur 25 000 ménages » ; 60 M€ en année pleine, 30 M€ en 2027. P. 304 : « susceptible de diminuer le revenu disponible des familles concernées » ; évolution nécessaire des systèmes d'information de la Cnaf.",
+    "date_publication": "2026-10-01"
+  },
+  {
+    "id": "prs_lfss_texte",
+    "organisme": "Assemblée nationale",
+    "titre": "Loi de financement de la sécurité sociale pour 2027, texte adopté n° 412 (provisoire), article 64",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0412_texte-adopte-provisoire.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "Article 64 (ex-37), p. 108-109 : ajout à l'article L. 512-2 du code de la sécurité sociale des mots « et qui y résident depuis au moins un an » ; condition « pas applicable pour le bénéfice des prestations familiales mentionnées aux 5°, 8° et 9° de l'article L. 511-1 et ne s'applique pas aux réfugiés, aux bénéficiaires de la protection subsidiaire, aux apatrides ni aux ressortissants étrangers qui, en application du droit de l'Union européenne ou d'un accord international […], bénéficient d'un droit à l'égalité de traitement » ; droits ouverts « à compter d'une date fixée par décret, et au plus tard du 1er juillet 2027 ».",
+    "date_publication": "2026-12-18"
+  },
+  {
+    "id": "prs_lfss_dossier",
+    "organisme": "Sénat",
+    "titre": "Dossier législatif : financement de la sécurité sociale pour 2027",
+    "url": "https://www.senat.fr/dossier-legislatif/plfss2027.html",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "« Texte n° 409 considéré comme adopté par l'Assemblée nationale en application de l'article 49, alinéa 3, de la Constitution le 16 décembre 2026 » ; « Texte n° 412 considéré comme adopté définitivement par l'Assemblée nationale le 18 décembre 2026 »."
+  },
+  {
+    "id": "prs_senat_plfss",
+    "organisme": "Sénat, commission des affaires sociales",
+    "titre": "PLFSS 2027, rapport n° 144, tome II, commentaire de l'article 37",
+    "url": "https://www.senat.fr/rap/l26-144-2/l26-144-26.html",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "« Les prestations familiales sont aujourd'hui considérées comme essentiellement non contributives » ; loi du 30 juin 1948 ouvrant les prestations familiales aux étrangers ; loi du 4 juillet 1975 : « rupture du lien entre l'activité professionnelle et le versement des prestations familiales » ; droit actuel : pas de « délai de carence spécifique » ; « les personnes étrangères en situation irrégulière ne peuvent prétendre aux prestations familiales » ; RSA cinq ans, exceptions pour les personnes isolées avec enfant ou enceintes, quinze ans à Mayotte ; Aspa dix ans ; Chypre cinq ans, Croatie trois ans ; aides au logement payées par le budget de l'État ; la Cnaf ne dispose pas « des données relatives à la nationalité ou aux documents de séjour permettant de savoir si l'allocataire est couvert par une convention internationale et s'il est autorisé à travailler » ; publics « qui n'ont pas encore contribué au financement d'une protection d'abord destinée aux personnes durablement établies sur le territoire » ; « l'accès immédiat aux prestations sociales constitue de fait un élément d'attractivité ».",
+    "date_publication": "2026-11-04"
+  },
+  {
+    "id": "prs_senat_ppl",
+    "organisme": "Sénat",
+    "titre": "Proposition de loi créant une condition de durée de résidence pour le versement de certaines prestations sociales, rapport n° 426",
+    "url": "https://www.senat.fr/rap/l24-426/l24-426_mono.html",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "Condition de deux années de résidence ; travailleurs, réfugiés et titulaires de la carte de résident non concernés ; « près de 10 % des foyers connus par la Cnaf auraient un allocataire principal possédant un titre de séjour » ; « Nous n'avons pu obtenir aucun chiffre » ; loi immigration de 2023 : cinq ans de résidence ou 30 mois d'activité.",
+    "date_publication": "2025-03-12"
+  },
+  {
+    "id": "prs_senat_ta83",
+    "organisme": "Sénat",
+    "titre": "Texte n° 83 (2024-2025) adopté le 18 mars 2025, condition de durée de résidence pour certaines prestations sociales",
+    "url": "https://www.senat.fr/leg/tas24-083.html",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "« Texte n° 83 (2024-2025) adopté par le Sénat le 18 mars 2025 » ; « Délibéré en séance publique, à Paris, le 18 mars 2025 ».",
+    "date_publication": "2025-03-18"
+  },
+  {
+    "id": "prs_cc_rip",
+    "organisme": "Conseil constitutionnel",
+    "titre": "Décision n° 2024-6 RIP du 11 avril 2024, accès aux prestations sociales des étrangers",
+    "url": "https://www.conseil-constitutionnel.fr/sites/default/files/as/root/bank_mm/decisions/20246rip/20246rip.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "P. 4 : « Si les exigences constitutionnelles précitées ne s'opposent pas à ce que le bénéfice de certaines prestations sociales dont jouissent les étrangers en situation régulière […] soit soumis à une condition de durée de résidence ou d'activité, cette durée ne saurait être telle qu'elle prive de garanties légales ces exigences ». P. 5 : cinq ans de résidence ou trente mois d'activité portent « une atteinte disproportionnée à ces exigences ». Certaines prestations « sont au demeurant susceptibles de présenter un caractère contributif ».",
+    "date_publication": "2024-04-11"
+  },
+  {
+    "id": "prs_cc_rsa_2011",
+    "organisme": "Conseil constitutionnel",
+    "titre": "Décision n° 2011-137 QPC du 17 juin 2011, conditions d'attribution du RSA aux étrangers",
+    "url": "https://www.conseil-constitutionnel.fr/decision/2011/2011137QPC.htm",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "Cons. 5 : le RSA « a pour principal objet d'inciter à l'exercice ou à la reprise d'une activité professionnelle » ; « la stabilité de la présence sur le territoire national était une des conditions essentielles à l'insertion professionnelle » ; cinq ans de titre autorisant à travailler : critère « pas manifestement inapproprié au but poursuivi ».",
+    "date_publication": "2011-06-17"
+  },
+  {
+    "id": "prs_cc_2023_863",
+    "organisme": "Conseil constitutionnel",
+    "titre": "Décision n° 2023-863 DC du 25 janvier 2024, loi immigration : article 19 sur les prestations sociales",
+    "url": "https://www.conseil-constitutionnel.fr/decision/2024/2023863DC.htm",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "§ 94 : cinq ans de résidence ou trente mois d'activité pour le droit au logement, l'aide au logement, l'allocation personnalisée d'autonomie et les prestations familiales. § 95-96 : pas « de lien, même indirect » avec le projet de loi déposé ; censure « sans que le Conseil constitutionnel ne préjuge de la conformité du contenu de ces dispositions ».",
+    "date_publication": "2024-01-25"
+  },
+  {
+    "id": "prs_cc_2026_901",
+    "organisme": "Conseil constitutionnel",
+    "titre": "Décision n° 2026-901 DC du 19 février 2026, loi de finances pour 2026 (aides au logement des étudiants étrangers)",
+    "url": "https://www.conseil-constitutionnel.fr/decision/2026/2026901DC.htm",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "§ 212 à 228 : les étudiants étrangers hors UE, EEE et Suisse n'ont d'aide au logement que s'ils remplissent les conditions d'une bourse sur critères sociaux ; objectif de maîtrise des dépenses ; ces étudiants « sont dans une situation différente » des étudiants français et européens (§ 227).",
+    "date_publication": "2026-02-19"
+  },
+  {
+    "id": "prs_saisine_dep",
+    "organisme": "Conseil constitutionnel",
+    "titre": "Affaire n° 2026-918 DC : saisine de députés contre la loi de financement de la sécurité sociale pour 2027",
+    "url": "https://www.conseil-constitutionnel.fr/sites/default/files/2026-12/2026918dc_saisinedep-1_0.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "Enregistrée le 21 décembre 2026. Délai opposable, pour les prestations familiales, aux étrangers « qui ne disposent pas d'une autorisation de travail » ; pour le logement, « pour tous les ressortissants extracommunautaires ». Perte moyenne de 404 € par mois (prestations familiales) et 200 € par mois (logement), selon l'étude d'impact. Rappelle que le RSA après cinq ans a été admis (décision n° 2011-137 QPC du 17 juin 2011). Texte d'une partie au litige : ses arguments sont ceux des requérants.",
+    "date_publication": "2026-12-21"
+  },
+  {
+    "id": "prs_saisine_sen",
+    "organisme": "Conseil constitutionnel",
+    "titre": "Affaire n° 2026-918 DC : saisine de sénateurs contre la loi de financement de la sécurité sociale pour 2027",
+    "url": "https://www.conseil-constitutionnel.fr/sites/default/files/2026-12/2026918dc_saisinesen.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "Reçue le 21 décembre 2026, contre les articles 34, 53 et 64. « Si la durée retenue par l'article 64 est plus courte, l'atteinte aux droits précités demeure la même ». Cite la décision n° 2011-137 QPC (RSA, cinq ans) : « un critère qui n'est pas manifestement inapproprié au but poursuivi ».",
+    "date_publication": "2026-12-21"
+  },
+  {
+    "id": "prs_publicsenat",
+    "organisme": "Public Sénat",
+    "titre": "Budget 2027 de la Sécu : le Sénat adopte le délai de carence d'un an pour l'accès aux prestations familiales des étrangers",
+    "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-de-la-secu-apres-des-debats-houleux-le-senat-adopte-le-delai-de-carence-dun-an-pour-lacces-aux-prestations-familiales-des-etrangers",
+    "date_consultation": "2026-12-26",
+    "type": "presse",
+    "note": "Article 37 adopté par le Sénat le 17 novembre 2026 « à mains levées » ; amendements à trois et cinq ans rejetés.",
+    "date_publication": "2026-11-17"
+  },
+  {
+    "id": "prs_moneyvox",
+    "organisme": "MoneyVox avec AFP",
+    "titre": "Budget de la Sécu : en commission, les députés rejettent la carence d'un an pour les allocations aux étrangers",
+    "url": "https://www.moneyvox.fr/votre-argent/actualites/110868/budget-de-la-secu-en-commission-les-deputes-rejettent-la-carence-un-an-pour-les-allocations-aux-etrangers",
+    "date_consultation": "2026-12-26",
+    "type": "presse",
+    "note": "« Les députés examinant le projet de budget de la Sécurité sociale ont rejeté vendredi en commission l'instauration d'un délai de carence d'un an » (16 octobre 2026).",
+    "date_publication": "2026-10-16"
+  },
+  {
+    "id": "prs_sp_rsa",
+    "organisme": "Service-public.gouv.fr",
+    "titre": "Revenu de solidarité active (RSA)",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F15553",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "Étranger d'un pays hors Europe : « Avoir depuis au moins 5 ans un titre de séjour permettant de travailler en France (cette condition n'est pas applicable aux personnes de nationalité algérienne) », ou enfant de moins de 3 ans à charge et titre de séjour, ou carte de résident, ou réfugié, apatride, protection subsidiaire. Citoyen européen : droit de séjour et vivre en France « depuis au moins 3 mois », sauf travail."
+  },
+  {
+    "id": "prs_sp_prime",
+    "organisme": "Service-public.gouv.fr",
+    "titre": "Prime d'activité",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2882",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "Étranger d'un autre pays : « Avoir depuis au moins 5 ans un titre de séjour permettant de travailler en France », ou parent isolé avec un enfant de moins de 3 ans, carte de résident, réfugié, apatride, protection subsidiaire."
+  },
+  {
+    "id": "prs_sp_aspa",
+    "organisme": "Service-public.gouv.fr",
+    "titre": "Allocation de solidarité aux personnes âgées (Aspa)",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16871",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "« Avoir de façon continue depuis au moins 10 ans un titre de séjour autorisant à travailler », ou être réfugié, apatride, protégé subsidiaire, européen, ou ressortissant de certains pays (dont Algérie, Maroc, Tunisie, Turquie, Mali, Sénégal) « sous certaines conditions »."
+  },
+  {
+    "id": "prs_sp_aah",
+    "organisme": "Service-public.gouv.fr",
+    "titre": "Allocation aux adultes handicapés (AAH)",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12242",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "Résider en France « depuis plus de 3 mois. Le respect de cette durée n'est pas exigé si vous exercez une activité professionnelle » ; « être en situation régulière »."
+  },
+  {
+    "id": "prs_sp_apl",
+    "organisme": "Service-public.gouv.fr",
+    "titre": "Aide personnalisée au logement (APL)",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12006",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "« Vous pouvez bénéficier de l'APL même si vous êtes étranger à conditions d'avoir un titre de séjour en cours de validité. » Depuis le 1er juillet 2026, règle plus stricte pour les étudiants hors UE, EEE et Suisse : bourse sur critères sociaux ou deux autres cas."
+  },
+  {
+    "id": "prs_qe_rsa",
+    "organisme": "Assemblée nationale",
+    "titre": "Question écrite n° 5157 : bénéficiaires étrangers du RSA, réponse du ministère des Solidarités",
+    "url": "https://questions.assemblee-nationale.fr/dyn/16/questions/QANR5L16QE5157.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "statistique_officielle",
+    "note": "« Au 30 juin 2022, […] moins de 300 000 foyers bénéficiaires du RSA sont représentés par un responsable de dossier issu d'un pays hors Union européenne / Espace économique européen. Ils représentent 15,6 % des foyers bénéficiaires du RSA ».",
+    "date_publication": "2023-06-20"
+  },
+  {
+    "id": "prs_qe_af",
+    "organisme": "Assemblée nationale",
+    "titre": "Question écrite n° 29143 : montant des allocations familiales par nationalité, réponse du ministère de la Famille",
+    "url": "https://questions.assemblee-nationale.fr/dyn/14/questions/QANR5L14QE29143.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "statistique_officielle",
+    "note": "Au 31 décembre 2013, 5 millions de bénéficiaires des allocations familiales, dont « 2 % environ » de citoyens de l'EEE et de Suisse et « 6 % environ » d'étrangers hors EEE ; pas de données sur les montants selon la durée du titre."
+  },
+  {
+    "id": "prs_insee_pauvrete",
+    "organisme": "Insee",
+    "titre": "Niveau de vie et pauvreté des immigrés (Les revenus et le patrimoine des ménages, édition 2024)",
+    "url": "https://www.insee.fr/fr/statistiques/7941405",
+    "date_consultation": "2026-12-26",
+    "type": "statistique_officielle",
+    "note": "Données 2021, France métropolitaine, logements ordinaires, hors ménages étudiants : taux de pauvreté 30,6 % pour les immigrés, 12,7 % pour les non-immigrés, 35,9 % pour les personnes nées en Afrique, 22,7 % en Europe, 30,7 % ailleurs. Prestations sociales (hors retraites et chômage) : 11 % du niveau de vie des immigrés, 6 % pour les non-immigrés ; revenus d'activité : 75 % et 76 %.",
+    "date_publication": "2024-10-17"
+  },
+  {
+    "id": "prs_zemmour",
+    "organisme": "E. Guillaud, A. Math, M. Pucci et M. Zemmour",
+    "titre": "Contribution extérieure au Conseil constitutionnel sur la loi immigration (saisine 2023-863 DC)",
+    "url": "https://www.gisti.org/IMG/pdf/observations_au_cc_v2.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "Simulation d'économistes de la règle de cinq ans (ou trente mois de travail) votée fin 2023, données 2019. Population concernée : de 110 000 à 700 000 personnes, sans doute plus près du bas. Sur le champ le plus large, « le taux de pauvreté passerait de 58 % à près de 66 % » et, pour les enfants, « de 72% à 81% ». Contribution déposée pour éclairer le Conseil avant sa décision du 25 janvier 2024."
+  },
+  {
+    "id": "prs_cjue_2024_italie",
+    "organisme": "Cour de justice de l'Union européenne",
+    "titre": "Arrêt C-112/22 et C-223/22 du 29 juillet 2024, communiqué n° 115/24",
+    "url": "https://curia.europa.eu/jcms/upload/docs/application/pdf/2024-07/cp240115fr.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "L'accès des résidents de longue durée à une aide sociale « ne peut pas être subordonné à la condition d'avoir résidé au moins dix ans » ; la directive prévoit cinq ans pour ce statut, une durée jugée suffisante pour l'égalité de traitement.",
+    "date_publication": "2024-07-29"
+  },
+  {
+    "id": "prs_cjue_2024_caf",
+    "organisme": "Cour de justice de l'Union européenne",
+    "titre": "Arrêt C-664/23 du 19 décembre 2024, CAF des Hauts-de-Seine, communiqué n° 205/24",
+    "url": "https://curia.europa.eu/jcms/upload/docs/application/pdf/2024-12/cp240205fr.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "« Un État membre ne peut exclure du bénéfice d'allocations familiales le travailleur étranger dont les enfants, nés dans un pays tiers, ne justifient pas être entrés régulièrement sur son territoire ».",
+    "date_publication": "2024-12-19"
+  },
+  {
+    "id": "prs_cjue_2026",
+    "organisme": "Cour de justice de l'Union européenne",
+    "titre": "Arrêt C-151/24 (Luevi) du 5 mars 2026, communiqué n° 27/26 (en italien)",
+    "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2026-03/cp260027it.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "Pour une aide d'assistance sociale non contributive, les États membres « restano liberi di subordinare detta concessione a una condizione che attesti un certo grado di integrazione dei cittadini di paesi terzi […], quale il possesso di un permesso di soggiorno di lungo periodo ». La requérante, albanaise, avait un titre de deux ans permettant de travailler.",
+    "date_publication": "2026-03-05"
+  },
+  {
+    "id": "prs_directive_2024",
+    "organisme": "Parlement européen et Conseil",
+    "titre": "Directive (UE) 2024/1233 sur le permis unique (texte PE-CONS 93/1/23)",
+    "url": "https://data.consilium.europa.eu/doc/document/PE-93-2023-REV-1/en/pdf",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "Article 12 : égalité de traitement pour les branches de la sécurité sociale (§ 1, e) ; les États peuvent la restreindre en matière de logement : « restricting access to housing, except for the rental of a private residence » (§ 2, d, ii)."
+  },
+  {
+    "id": "prs_suede_parlement",
+    "organisme": "Parlement suédois (Riksdag)",
+    "titre": "Qualification requirements to be introduced for certain social insurance benefits",
+    "url": "https://www.riksdagen.se/en/news/articles/2026/may/20/qualification-requirements-to-be-introduced-for_cms09a11a8f-b920-4a6f-8a94-5b9edabc0f3fen/",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "Vote du 20 mai 2026. « Today, people who move to Sweden can gain immediate access to residence-based benefits, without any previous connection or employment. Now a qualification requirement will be introduced ».",
+    "date_publication": "2026-05-20"
+  },
+  {
+    "id": "prs_suede_fk",
+    "organisme": "Caisse d'assurance sociale suédoise (Försäkringskassan)",
+    "titre": "Qualification requirements for social insurance",
+    "url": "https://www.forsakringskassan.se/english/qualification-requirements-for-social-insurance",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "« you have to have lived in Sweden for 5 years in total during the past 15 years », ou un revenu de travail suffisant ; allocation pour enfant et aide au logement concernées ; à partir du 1er janvier 2027 ; personnes déjà résidentes non concernées ; la résidence dans un autre pays de l'UE/EEE compte."
+  },
+  {
+    "id": "prs_danemark_borger",
+    "organisme": "Portail public danois (borger.dk)",
+    "titre": "Børne- og ungeydelse (allocation pour enfant et jeune)",
+    "url": "https://www.borger.dk/familie-og-boern/familieydelser-oversigt/boerne-ungeydelse",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "Versement automatique si « du har boet eller arbejdet i Danmark i mindst 6 år inden for de sidste 10 år » (2 ans si l'aide était déjà perçue avant 2018). Règles particulières pour les citoyens de l'UE/EEE, les réfugiés et les étrangers hors UE/EEE."
+  },
+  {
+    "id": "prs_allemagne_estg",
+    "organisme": "Allemagne, ministère de la Justice",
+    "titre": "Einkommensteuergesetz, § 62 (ayants droit au Kindergeld)",
+    "url": "https://www.gesetze-im-internet.de/estg/__62.html",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "§ 62 (2) : un étranger non européen a droit au Kindergeld avec un titre d'établissement ou un titre permettant de travailler au moins six mois, avec des exceptions ; certains titres humanitaires : s'il travaille ou après « mindestens 15 Monaten » de présence."
+  },
+  {
+    "id": "prs_italie_fatto",
+    "organisme": "Il Fatto Quotidiano",
+    "titre": "Assegno unico per i figli, il governo corre ai ripari sul requisito della residenza",
+    "url": "https://www.ilfattoquotidiano.it/2026/04/08/assegno-unico-figli-requisito-residenza-notizie/8348445/",
+    "date_consultation": "2026-12-26",
+    "type": "presse",
+    "note": "Un amendement au décret-loi n° 19/2026 supprime la condition de deux ans de résidence, à laquelle un contrat de travail d'au moins six mois pouvait se substituer ; la Commission européenne avait saisi la Cour de justice en 2024.",
+    "date_publication": "2026-04-08"
+  },
+  {
+    "id": "prs_italie_inps",
+    "organisme": "INPS (sécurité sociale italienne)",
+    "titre": "Circulaire n° 81 du 24 juillet 2026, allocation unique pour enfants (copie)",
+    "url": "https://www.informazionefiscale.it/IMG/pdf/16902_circolare-numero-81-del-24-07-2026.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "Applique l'article 7-bis du décret-loi du 19 février 2026 n° 19, « convertito, con modificazioni, dalla legge 20 aprile 2026, n. 50 » : à l'article 3, « la lettera d) è abrogata » (la lettre d portait la condition de deux ans). Il faut encore résider et avoir son domicile en Italie, ou y travailler, au moment de la demande.",
+    "date_publication": "2026-07-24"
+  },
+  {
+    "id": "prs_dk_flux",
+    "organisme": "American Economic Review: Insights (Agersnap, Jensen et Kleven)",
+    "titre": "The Welfare Magnet Hypothesis: Evidence from an Immigrant Welfare Scheme in Denmark (2020)",
+    "url": "https://www.aeaweb.org/articles?id=10.1257/aeri.20190510",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "« lowered benefits for non-EU immigrants by about 50 percent » ; « the benefit reduction reduced the net flow of immigrants by about 5,000 people per year, and the subsequent repeal of the policy reversed the effect almost exactly ». Résumé lu, article complet non consulté."
+  },
+  {
+    "id": "prs_dk_critique",
+    "organisme": "Institute for Replication (Joop Adema)",
+    "titre": "The Welfare Magnet Hypothesis: Comment, document de travail n° 302 (2026)",
+    "url": "https://jopieadema.github.io/replication/comment_AJK.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "« the impact of benefits on non-EU migration to Denmark is limited ». Après la baisse de 2002 : arrivées - 34 %, demandes d'asile - 62 % par rapport à la situation estimée sans réforme ; pas de hausse significative après le retour des aides en 2012 ; après 2015, moins de demandes d'asile et plus de départs. Effet moyen sur les arrivées non significatif ; sur les demandes d'asile, « marginally significant ». Autres règles durcies en 2002 : l'estimation est plutôt un maximum. Aides plus basses pendant les sept premières années de résidence."
+  },
+  {
+    "id": "prs_dk_emploi",
+    "organisme": "American Economic Journal: Economic Policy (Dustmann, Landersø et Andersen)",
+    "titre": "Refugee Benefit Cuts (2024)",
+    "url": "https://www.aeaweb.org/articles?id=10.1257/pol.20220062",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "« large transfer cuts led to an increase in employment rates, but only in the short run. Overall, the reform increased poverty rates and led to a rise in subsistence crime ». Résumé lu, article complet non consulté."
+  },
+  {
+    "id": "prs_dk_enfants",
+    "organisme": "American Economic Association",
+    "titre": "Welfare cuts, children and adolescents : présentation de l'étude de Dustmann, Landersø et Andersen (2024)",
+    "url": "https://www.aeaweb.org/research/charts/welfare-cuts-children-adolescents",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "Aides réduites « by 40 percent on average, with reductions of up to 50 percent for families with children » ; durée des études réduite de « more than half a year » ; revenus à l'âge adulte « roughly 25 percent lower » ; taux de condamnation presque doublé ; « some short-run gains, in the form of adult refugees working more. However, the long-term harm to refugee children outweighed these benefits »."
+  },
+  {
+    "id": "prs_ccss_2026",
+    "organisme": "Commission des comptes de la Sécurité sociale",
+    "titre": "Les comptes de la Sécurité sociale, mai 2026",
+    "url": "https://www.securite-sociale.fr/files/live/sites/SSFR/files/medias/CCSS/2026/CCSS%20mai%202026_assembl%C3%A9_V2.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "Tableau 12, branche famille 2025 : cotisations sociales brutes 37 238 M€ sur 58 427 M€ de cotisations, contributions, impôts et taxes."
   }
 ]

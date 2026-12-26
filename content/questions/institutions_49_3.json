@@ -1,0 +1,494 @@
+{
+  "id": "institutions_49_3",
+  "theme_id": "institutions",
+  "intitule": "Faut-il supprimer l'article 49.3 de la Constitution ?",
+  "contexte": "L'article 49, alinéa 3, permet au gouvernement de faire passer un texte sans vote des députés sur ce texte, sauf s'ils renversent le gouvernement. Depuis 2008, il est sans limite pour les budgets et réservé à un seul autre texte par session. Il a servi 127 fois depuis 1958, dont sept fois en décembre 2026 pour les budgets 2027. Le supprimer demande de changer la Constitution. Entre le garder et le supprimer, on peut aussi le limiter davantage.",
+  "indicateurs": [
+    "institutions_49_3_issue",
+    "institutions_49_3_par_legislature",
+    "institutions_49_3_par_an",
+    "institutions_49_3_budget"
+  ],
+  "question_estimation": {
+    "indicateur_id": "institutions_49_3_issue",
+    "enonce": "Depuis 1958, le 49.3 a servi 127 fois. Combien de fois le gouvernement a-t-il été renversé à la suite ?",
+    "periode": "Gouvernements renversés à la suite"
+  },
+  "arguments_pour": [
+    {
+      "texte": "Avec le 49.3, un texte passe sans que les députés aient voté pour. Depuis 2022, alors qu'aucun camp n'a la majorité absolue à l'Assemblée, il a servi 38 fois, et le texte est passé 37 fois. Un même texte peut compter plusieurs fois. En Europe, la Commission de Venise ne trouve cette procédure que dans deux autres pays : la Roumanie et la Moldavie.",
+      "conclusion": "Une loi qui s'impose à tous doit être votée par les élus du peuple, comme chez nos voisins.",
+      "nature": "fait",
+      "source_ids": [
+        "art_an_rapport_3542",
+        "art_venise_2025",
+        "art_an_fiche64",
+        "art_plf2027",
+        "art_plfss2027"
+      ]
+    },
+    {
+      "texte": "Le budget 2026 de la Sécurité sociale a été voté sans 49.3, par 247 voix contre 232, dans une Assemblée sans majorité absolue. Et quand le budget de l'État n'était pas prêt, fin 2024 et fin 2025, une loi spéciale a permis, pendant quelques semaines, de continuer à lever l'impôt et à payer les services publics.",
+      "conclusion": "Sans ce raccourci, le gouvernement négocie, et le pays ne s'arrête pas pour autant.",
+      "nature": "fait",
+      "source_ids": [
+        "art_plfss2026",
+        "art_lcp_plfss2026",
+        "art_senat_ls",
+        "art_senat_ls_dossier",
+        "art_plf2026",
+        "art_cj_plf2025",
+        "art_igf_2026"
+      ]
+    },
+    {
+      "texte": "Le 49.3 change la question posée aux députés. On ne leur demande plus « êtes-vous pour cette loi ? », mais « voulez-vous faire tomber le gouvernement ? ». Un député peut refuser la loi sans vouloir une crise politique ou de nouvelles élections.",
+      "conclusion": "Un élu doit pouvoir dire non à une loi sans avoir à renverser un gouvernement.",
+      "nature": "valeur",
+      "source_ids": [
+        "art_venise_2025"
+      ]
+    }
+  ],
+  "arguments_contre": [
+    {
+      "texte": "Depuis 2022, neuf budgets annuels sur dix de l'État et de la Sécurité sociale sont passés par le 49.3. Or une année entière sans budget creuserait le déficit d'au moins 0,5 point de PIB par rapport à 2026, estime l'Inspection générale des finances. Elle prévoit aussi des retards pour la défense, le bâtiment ou la recherche.",
+      "conclusion": "Quand personne n'a de majorité, il faut un moyen de donner quand même un budget au pays.",
+      "nature": "projection",
+      "source_ids": [
+        "art_igf_2026",
+        "art_an_rapport_2407",
+        "art_cj_plf2025",
+        "art_an_fev2025",
+        "art_plf2026",
+        "art_plf2027",
+        "art_plfss2027"
+      ]
+    },
+    {
+      "texte": "Les députés peuvent toujours bloquer le texte en renversant le gouvernement. Ils l'ont fait le 4 décembre 2024 : le budget de la Sécurité sociale a été rejeté et le gouvernement est parti. En mars 2023, sur la réforme des retraites, il n'a manqué que 9 voix.",
+      "conclusion": "L'Assemblée garde le dernier mot : si un texte passe, c'est qu'aucune majorité n'a voulu l'arrêter à ce prix.",
+      "nature": "fait",
+      "source_ids": [
+        "art_an_rapport_3542",
+        "art_an_fiche64",
+        "art_venise_2025"
+      ]
+    },
+    {
+      "texte": "La règle date de 1958. Sous la IVe République, un texte refusé à la majorité simple pouvait suffire à faire partir le gouvernement. Le 49.3 oblige les opposants à être assez nombreux et d'accord pour renverser. Il sert aussi contre l'obstruction : un texte avait reçu près de 13 000 amendements.",
+      "conclusion": "Sans cet outil, des opposants qui ne sont d'accord sur rien d'autre pourraient tout bloquer.",
+      "nature": "fait",
+      "source_ids": [
+        "art_an_rapport_2407",
+        "art_an_fiche64",
+        "art_venise_2025"
+      ]
+    }
+  ],
+  "consensus_experts": "divise",
+  "consensus_note": "Les juristes s'accordent sur le fonctionnement de la règle, pas sur ce qu'il faut en faire. La Commission de Venise ne la juge pas contraire en soi à la démocratie, mais demande de mieux la limiter. Des politologues trouvent qu'elle fait baisser la popularité du Premier ministre ; leurs expériences montrent aussi que renoncer à une réforme déplaît. Nous n'avons trouvé aucune étude qui mesure l'effet d'une suppression.",
+  "consensus_source_ids": [
+    "art_venise_2025",
+    "art_an_rapport_2407",
+    "art_becher_2017",
+    "art_becher_2022"
+  ],
+  "cout_estime": null,
+  "arbitrage_avec": [
+    "institutions_proportionnelle"
+  ],
+  "date_maj": "2026-12-26",
+  "parcours": {
+    "enjeu": "Imagine qu'une loi s'applique à toi sans que les députés aient voté pour elle. C'est ce que permet l'article 49.3, sauf s'ils font tomber le gouvernement. Est-ce un passage en force à supprimer, ou un outil utile quand personne n'a de majorité ?",
+    "paris": [
+      {
+        "type": "curseur",
+        "id": "censure",
+        "indicateur_id": "institutions_49_3_issue",
+        "periode": "Gouvernements renversés à la suite",
+        "enonce": "Après un 49.3, les députés peuvent bloquer le texte, mais ils doivent pour cela renverser le gouvernement. Le 49.3 a servi 127 fois depuis 1958. Combien de fois le gouvernement est-il tombé à la suite ?",
+        "min": 0,
+        "max": 60,
+        "pas": 1,
+        "lecon": "Une seule fois, le 4 décembre 2024. Pour les uns, cela montre que le contrôle des députés est surtout théorique. Pour les autres, que les députés ont préféré, à chaque fois sauf une, garder le gouvernement.",
+        "cartes": [
+          "art_censure",
+          "art_adopte"
+        ]
+      },
+      {
+        "type": "courbe",
+        "id": "par_an",
+        "indicateur_id": "institutions_49_3_par_an",
+        "cache_apres": "2021",
+        "min": 0,
+        "max": 20,
+        "inverser": false,
+        "libelle": "Recours au 49.3 par an",
+        "enonce": "Depuis 2009, la règle est plus stricte. De 2009 à 2021, le 49.3 a servi 7 fois en tout. En 2022, l'Assemblée n'a plus de majorité absolue. Dessine la suite, jusqu'en 2026.",
+        "lecon": "10 usages en 2022, 13 en 2023, puis 1, 4 et 10. Presque tous portent sur des budgets, que la limite de 2008 ne concerne pas. Un même budget peut compter plusieurs fois.",
+        "cartes": [
+          "art_usages",
+          "art_2008",
+          "art_majorite"
+        ]
+      }
+    ],
+    "reperes": [
+      {
+        "texte": "Avec le 49.3, un texte passe sans vote des députés sur ce texte. S'ils veulent l'arrêter, ils doivent renverser le gouvernement, à la majorité absolue.",
+        "source_ids": [
+          "art_constitution",
+          "art_an_fiche64"
+        ],
+        "cartes": [
+          "art_definition",
+          "art_adopte"
+        ]
+      },
+      {
+        "texte": "Depuis 2008, il est sans limite pour les budgets, mais réservé à un seul autre texte par session. Depuis 2009, 36 usages sur 45 portent sur des budgets.",
+        "source_ids": [
+          "art_constitution",
+          "art_an_rapport_2407",
+          "art_an_rapport_3542",
+          "art_plf2026",
+          "art_plf2027",
+          "art_plfss2027"
+        ],
+        "cartes": [
+          "art_2008",
+          "art_limiter"
+        ]
+      },
+      {
+        "texte": "Si aucun budget n'est adopté à temps, une loi spéciale permet de lever les impôts et de faire tourner l'État. C'est arrivé fin 2024 et fin 2025, en attendant le budget.",
+        "source_ids": [
+          "art_senat_ls",
+          "art_senat_ls_dossier",
+          "art_plf2026"
+        ],
+        "cartes": [
+          "art_sans_budget",
+          "art_sans_49_3"
+        ]
+      },
+      {
+        "texte": "Pour le supprimer, il faut changer la Constitution, avec l'accord de l'Assemblée et du Sénat. Fin 2026, nous n'avons trouvé aucune proposition de suppression votée par l'Assemblée.",
+        "source_ids": [
+          "art_constitution",
+          "art_seance_avril2024",
+          "art_an_rapport_3542"
+        ],
+        "cartes": [
+          "art_decision"
+        ]
+      }
+    ],
+    "debat": [
+      {
+        "sujet": "Qui a le dernier mot ?",
+        "pour": 0,
+        "accroche_pour": "Des lois passent sans qu'une majorité ait voté pour.",
+        "contre": 1,
+        "accroche_contre": "Les députés peuvent arrêter le texte en renversant le gouvernement.",
+        "cartes": [
+          "art_censure",
+          "art_adopte",
+          "art_voisins"
+        ]
+      },
+      {
+        "sujet": "Avoir un budget",
+        "pour": 1,
+        "accroche_pour": "Un budget a été voté sans 49.3, et une loi spéciale évite l'arrêt.",
+        "contre": 0,
+        "accroche_contre": "Une année sans budget creuserait le déficit.",
+        "cartes": [
+          "art_sans_49_3",
+          "art_sans_budget"
+        ]
+      },
+      {
+        "sujet": "Compromis ou blocage",
+        "pour": 2,
+        "accroche_pour": "Refuser une loi ne devrait pas obliger à renverser un gouvernement.",
+        "contre": 2,
+        "accroche_contre": "Des opposants sans projet commun pourraient tout bloquer.",
+        "cartes": [
+          "art_1958",
+          "art_majorite",
+          "art_desaccords"
+        ]
+      }
+    ],
+    "cartes": [
+      "art_definition",
+      "art_adopte",
+      "art_1958",
+      "art_2008",
+      "art_usages",
+      "art_majorite",
+      "art_confiance",
+      "art_moi",
+      "art_autres_outils",
+      "art_sans_budget",
+      "art_limiter",
+      "art_decision",
+      "art_memes_pays",
+      "art_voisins",
+      "art_censure",
+      "art_debat",
+      "art_sans_49_3",
+      "art_desaccords"
+    ]
+  },
+  "positions": [
+    {
+      "candidat_id": "parti_rn",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_renaissance",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lfi",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_ps",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lr",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_ecologistes",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_modem",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_horizons",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_pcf",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_udr",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_place_publique",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_generation_ecologie",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lutte_ouvriere",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_equinoxe",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_nouvelle_energie",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_reconquete",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_marine_le_pen",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_jean_luc_melenchon",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_raphael_glucksmann",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_gabriel_attal",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_edouard_philippe",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_bruno_retailleau",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_fabien_roussel",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_nathalie_arthaud",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_anasse_kazib",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_delphine_batho",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_antoine_mikolajczak",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_clara_egger",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_juan_branco",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_natacha_polony",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_dominique_de_villepin",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_david_lisnard",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_nicolas_dupont_aignan",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_florian_philippot",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_eric_zemmour",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    }
+  ]
+}

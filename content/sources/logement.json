@@ -191,5 +191,251 @@
     "date_consultation": "2026-12-25",
     "type": "statistique_officielle",
     "note": "Les investisseurs vendent plus de logements qu'ils n'en achètent ; cela « komt onder andere door veranderingen in het beleid en in de markt » (vient entre autres de changements dans les politiques et dans le marché)."
+  },
+  {
+    "id": "dpe_sdes_2026",
+    "organisme": "SDES (service statistique du ministère de la Transition écologique)",
+    "titre": "Le parc de logements par classe de performance énergétique au 1er janvier 2026",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/le-parc-de-logements-par-classe-de-performance-energetique-au-1er-janvier-2026",
+    "date_consultation": "2026-12-26",
+    "date_publication": "2026-12-09",
+    "type": "statistique_officielle",
+    "note": "France hors DROM, estimation par modèle. Résidences principales : 31,1 M, dont 3 112 000 en F ou G (10,0 %) au 1er janvier 2026 ; 3 915 000 en 2025 ; 4 242 000 en 2024. Baisse de 803 000 en un an, dont environ 700 000 (88 %) dus au passage du coefficient de l'électricité de 2,3 à 1,9 au 1er janvier 2026, sans travaux. Coefficient 1,7 au 1er janvier 2027 : 294 000 de moins, soit 2,8 M (9,1 %). Locatif privé (8,41 M) : F-G 1 303 000 (2024, 15,9 %), 1 147 000 (2025, 13,8 %), 841 000 (2026, 10,0 %), 719 000 (8,6 %) avec un coefficient de 1,7. Classes 2026 du locatif privé : A-B 11,3 % ; C 33,7 ; D 29,8 ; E 15,2 (1 278 000) ; F 6,5 (546 000) ; G 3,5 (295 000). F-G par statut : propriétaires occupants 11,2 % ; locatif social 5,6 % (274 000) ; résidences secondaires 21,6 % ; vacants 14,0 %. Maisons louées par des privés 14,3 %. Moins de 30 m² : 14,0 %. Fioul 40,9 % ; électricité 5,6 %. Locataires : 12 % chez les 10 % les plus modestes, 9 % dans le neuvième dixième. 49,1 % des passoires louées dont le revenu du propriétaire est connu appartiennent aux 20 % les plus aisés, 6,8 % aux 20 % les plus modestes."
+  },
+  {
+    "id": "dpe_an_ta411",
+    "organisme": "Assemblée nationale",
+    "titre": "Projet de loi visant la relance et la décentralisation du logement, texte adopté n° 411 en nouvelle lecture (version provisoire), article 6",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0411_texte-adopte-provisoire",
+    "date_consultation": "2026-12-26",
+    "date_publication": "2026-12-16",
+    "type": "texte_juridique",
+    "note": "Article 6, p. 22-25. Garde les échéances G 2025, F 2028, E 2034 « Pour les contrats conclus, renouvelés ou tacitement reconduits » ; ajoute, « pour tous les contrats en cours », le 1er janvier 2028 (G), 2031 (F) et 2037 (E). Obligation « réputée satisfaite » notamment si : travaux impossibles (technique, architecture, patrimoine, refus administratif) ; coût, aides déduites, supérieur à 50 % de la valeur du bien, une fois faits les travaux possibles dans cette limite ; refus de l'assemblée générale des copropriétaires, les travaux privatifs possibles étant faits au plus tard 18 mois après ; contrat de travaux de la copropriété conclu avant le 1er janvier 2030 (5 ans au plus) ; contrat de travaux du propriétaire avant la même date (3 ans au plus). La baisse de loyer « n'excède pas le coût supporté par le locataire du fait de la moindre performance énergétique »."
+  },
+  {
+    "id": "dpe_scrutin_10502",
+    "organisme": "Assemblée nationale",
+    "titre": "Scrutin public n° 10502 sur l'ensemble du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture)",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10502",
+    "date_consultation": "2026-12-26",
+    "date_publication": "2026-12-16",
+    "type": "vote_parlementaire",
+    "note": "16 décembre 2026. Pour l'adoption : 239. Contre : 54. Abstention : 122."
+  },
+  {
+    "id": "dpe_scrutin_10478",
+    "organisme": "Assemblée nationale",
+    "titre": "Scrutin public n° 10478 sur l'article 6 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture)",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10478",
+    "date_consultation": "2026-12-26",
+    "date_publication": "2026-12-16",
+    "type": "vote_parlementaire",
+    "note": "16 décembre 2026. Pour l'adoption : 127. Contre : 99. Abstention : 1."
+  },
+  {
+    "id": "dpe_an_3604",
+    "organisme": "Assemblée nationale, commission des affaires économiques",
+    "titre": "Rapport n° 3604 sur le projet de loi visant la relance et la décentralisation du logement (nouvelle lecture)",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/rapports/cion-eco/l17b3604_rapport-fond.pdf",
+    "date_consultation": "2026-12-26",
+    "date_publication": "2026-12-09",
+    "type": "rapport_institutionnel",
+    "note": "Article 6. La rapporteure décrit l'amendement adopté en première lecture : il renvoie « à un décret la détermination des critères de performance » fixés aujourd'hui dans la loi, « sans supprimer pour autant ces obligations ni la notion de « décence énergétique » ». Des députés y voient au contraire la suppression du calendrier. La rapporteure juge qu'un retour au droit d'avant 2021 « pénaliserait les propriétaires ayant déjà réalisé les travaux »."
+  },
+  {
+    "id": "dpe_senat_dossier",
+    "organisme": "Sénat",
+    "titre": "Dossier législatif : relance et décentralisation du logement",
+    "url": "https://www.senat.fr/dossier-legislatif/pjl25-801.html",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "« Texte n° 287 (2026-2027) transmis au Sénat le 17 décembre 2026 ». « Discussion en séance publique les 13 et (éventuellement) 14 janvier 2027 »."
+  },
+  {
+    "id": "dpe_etude_impact",
+    "organisme": "Gouvernement (étude d’impact publiée par le Sénat)",
+    "titre": "Étude d'impact du projet de loi visant la relance et la décentralisation du logement, article 6",
+    "url": "https://www.senat.fr/leg/etudes-impact/pjl25-801-ei/pjl25-801-ei.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "P. 126-127 : loi du 22 août 2021 ; parc privé et parc social ; le juge peut ordonner des travaux, réduire ou suspendre le loyer ; calendrier 2023, 2025, 2028, 2034. P. 130 : 313 saisines de la justice en 2025 sur la décence énergétique. P. 133 : « L'administration ne dispose pas des données nécessaires à chiffrer économiquement cette mesure ». P. 136 : des locataires « conserveront leur logement, mais avec des factures d'énergies qui pourront rester élevées »."
+  },
+  {
+    "id": "dpe_ccomptes_2025",
+    "organisme": "Cour des comptes",
+    "titre": "La mise en œuvre du diagnostic de performance énergétique",
+    "url": "https://www.vie-publique.fr/files/rapport/pdf/298859.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "P. 11 et 58 : contrôles de 2023, 457 établissements, « près de 70 % étaient en anomalie », surtout sur le droit de la consommation ; fraude caractérisée « marginale ». P. 24 : pas « d'une impossibilité administrative de louer assortie d'un mode de sanction spécifique ». P. 25 : conséquences pas « clairement mesurées, notamment en termes de risque d'éviction, même temporaire, de logements du parc locatif ». P. 26 : « Le législateur français a fait le choix, plus exigeant que dans les autres pays de l'Union européenne », d'une « interdiction de louer ». P. 28 : enquête de l'Anil auprès de 3 700 ménages (mai à juillet 2023), deux tiers des copropriétaires interrogés disent qu'aucune action n'est réellement enclenchée, 8 % en sont au vote des travaux. P. 33 : selon une étude du site SeLoger, « le stock de biens à louer aurait chuté de 22 % pour les logements classés A à D entre mi-2021 et mi-2023, et de 33 % pour les logements classés F et G ». P. 44 : un diagnostic coûte 100 à 500 €."
+  },
+  {
+    "id": "dpe_cae_105",
+    "organisme": "Conseil d'analyse économique",
+    "titre": "Focus n° 105 : Les effets des réformes du diagnostic de performance énergétique sur sa fiabilité",
+    "url": "https://cae-eco.fr/static/pdf/focus-105-fiabilite-dpe-240626.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "P. 1 : diagnostics soupçonnés d'être manipulés autour des seuils : 3,9 % avant les réformes de 2021, 1,7 % après."
+  },
+  {
+    "id": "dpe_cae_81",
+    "organisme": "Conseil d'analyse économique",
+    "titre": "Note n° 81 : Efficacité énergétique des logements, rénover l'action publique",
+    "url": "https://cae-eco.fr/static/pdf/cae081-renovation-230625.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "P. 10 : l'interdiction « répond ainsi à l'incapacité des programmes d'aide à lever les barrières spécifiques au parc locatif ». « L'efficacité d'une telle mesure dépend néanmoins de la dynamique des marchés immobiliers, les propriétaires bailleurs pouvant préférer mettre en vente leur bien plutôt que le rénover, contribuant ainsi à réduire l'offre locative. Ces effets méritent d'être évalués rigoureusement ». P. 10 : « Si la rénovation de 55 % du parc apparaît socialement rentable, seule 5 % l'est du point de vue privé »."
+  },
+  {
+    "id": "dpe_cae_103",
+    "organisme": "Conseil d'analyse économique et Crédit Mutuel Alliance Fédérale",
+    "titre": "Performance énergétique du logement et consommation d'énergie : analyses complémentaires au Focus n° 103",
+    "url": "https://cae-eco.fr/static/pdf/addendum-focus-103-dpe-240530.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "Tableau d et graphique 2, p. 6-7, énergie primaire par m² et par an pour les usages du diagnostic. Consommation estimée à partir des prélèvements bancaires : 68 kWh en A-B, 155 en G (+ 127 %). Consommation théorique du diagnostic : 83 kWh en A-B, 548 en G (+ 560 %). L'écart « est largement dû aux ajustements comportementaux et, dans une moindre mesure, à l'erreur de prédiction du DPE »."
+  },
+  {
+    "id": "dpe_insee_isolation",
+    "organisme": "Insee et SDES",
+    "titre": "Effets de l'isolation thermique des logements sur la consommation réelle d'énergie résidentielle (document de travail 2025-16)",
+    "url": "https://insee.fr/fr/statistiques/8607754",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "Version révisée en septembre 2026. Maisons individuelles occupées par leur propriétaire, relevés de compteurs. Après des travaux d'isolation : - 5,0 % d'électricité (chauffage électrique), - 6,6 % de gaz (chauffage au gaz). Gains réels d'environ 42 % des gains théoriques (p. 8, 32, 44). Facture : - 106 € par an (électricité), - 95 € (gaz) (p. 32-33, 38). Aides cumulées (certificats d'économies d'énergie et MaPrimeRénov') : - 8 % et - 12 %. P. 33 : « l'isolation des logements peut améliorer le confort du ménage »."
+  },
+  {
+    "id": "dpe_ampleur_2024",
+    "organisme": "SDES et Anah",
+    "titre": "Les rénovations énergétiques d'ampleur aidées par l'Anah en 2024",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/les-renovations-energetiques-dampleur-aidees-par-lanah-en-2024",
+    "date_consultation": "2026-12-26",
+    "date_publication": "2026-07-24",
+    "type": "statistique_officielle",
+    "note": "« Coût moyen des travaux : 41 500 euros ». « Taux moyen de prise en charge : 63 % ». 91 900 logements, dont 3 100 Loc'Avantages (propriétaires bailleurs) et 38 000 MaPrimeRénov' Copropriété."
+  },
+  {
+    "id": "dpe_anah_2025",
+    "organisme": "Anah (Agence nationale de l’habitat)",
+    "titre": "Rapport d'activité 2025",
+    "url": "https://www.vie-publique.fr/files/rapport/pdf/304191.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "120 306 rénovations d'ampleur en 2025. Propriétaires bailleurs : 7 178 logements, 27 612 € d'aide moyenne (3 756 en 2024). Copropriétés : 58 101 logements, comptés à part. Guichet fermé de juin à septembre 2025 (p. 17-19 et 71-72)."
+  },
+  {
+    "id": "dpe_senat_plf2027",
+    "organisme": "Sénat, commission des affaires économiques",
+    "titre": "Avis sur le projet de loi de finances pour 2027 : logement (synthèse)",
+    "url": "https://www.senat.fr/rap/a26-157-6/a26-157-6-syn.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "La dotation de l'État à l'Anah « s'élèverait à 1,2 milliard d'euros de crédits de paiement en 2027, en baisse de 217 millions d'euros par rapport à 2026 ». Le recours aux certificats d'économies d'énergie augmente (33 % du budget de l'Anah en 2026, 12,5 % en 2025) et « fait peser le coût du soutien à la rénovation énergétique sur la facture d'énergie des ménages ». Délai moyen d'environ 280 jours pour MaPrimeRénov' parcours accompagné et 260 jours pour les copropriétés."
+  },
+  {
+    "id": "dpe_seloger_2024",
+    "organisme": "SeLoger",
+    "titre": "La loi Climat et Résilience porte déjà ses fruits (communiqué)",
+    "url": "https://prnewswire.com/fr/communiques-de-presse/seloger-la-loi-climat-et-resilience-porte-deja-ses-fruits-302099966.html",
+    "date_consultation": "2026-12-26",
+    "date_publication": "2024-03-27",
+    "type": "etude",
+    "note": "Communiqué d'un groupe d'annonces immobilières, mars 2024 : annonces et sondage auprès de 5 200 personnes. Près d'un quart des passoires n'étaient plus mises en location ; un quart des bailleurs ont fait des travaux en 2023 ; parmi les bailleurs ayant vendu en 2023, un tiers cite le diagnostic ; la loi « n'assèche pas l'offre locative »."
+  },
+  {
+    "id": "dpe_cgdd_sante",
+    "organisme": "Ministère de la Transition écologique (CGDD)",
+    "titre": "Rénovation énergétique des logements : des bénéfices de santé significatifs",
+    "url": "https://www.precarite-energie.org/wp-content/uploads/2022/03/thema-essentiel-19-renovation-energetique-des-logements-des-benefices-de-sante-significatifs-mars2022.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "Modèle, mars 2022, données de 2018 et ancien diagnostic. Dans les logements très énergivores, « la probabilité moyenne qu'un occupant souffre d'un problème de santé dans les douze prochains mois est d'1/18 » ; 1/4 sous le seuil de pauvreté. Bénéfice moyen de 7 500 € par an et par logement rénové : 400 € de soins, 1 400 € de bien-être, 5 700 € de mortalité évitée."
+  },
+  {
+    "id": "dpe_eurostat_froid",
+    "organisme": "Eurostat",
+    "titre": "Part de la population qui ne peut pas chauffer suffisamment son logement (ilc_mdes01)",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_mdes01/",
+    "date_consultation": "2026-12-26",
+    "date_publication": "2026-12-16",
+    "type": "statistique_officielle",
+    "note": "Ensemble de la population, en %. France : 10,7 (2022, rupture de série), 12,1 (2023), 11,8 (2024), 11,5 (2025). 2025 : UE 8,8 ; EL 18,1 ; ES 15,9 ; PT 15,6 ; IT 8,6 ; NL 6,6 ; DE 5,7 ; SE 4,7 ; BE 4,2 ; PL 3,2 ; FI 2,6."
+  },
+  {
+    "id": "dpe_citepa_2026",
+    "organisme": "Citepa",
+    "titre": "Analyse de l'évolution des émissions de gaz à effet de serre du secteur résidentiel",
+    "url": "https://www.citepa.org/wp-content/uploads/2026/06/Analyse_Evolution_Emission_GES_Residentiel_VF.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "Bâtiments (logements et tertiaire) : 15 % des émissions en 2024. Chauffage, eau chaude et cuisson des logements : 32,4 Mt CO2e en 2023, 31,9 Mt en 2024 ; fioul 7,9 Mt, gaz 19,6 Mt en 2024. L'électricité et la chaleur des réseaux sont comptées dans un autre secteur."
+  },
+  {
+    "id": "dpe_ofce_2026",
+    "organisme": "OFCE",
+    "titre": "Décarbonation du logement : enseignements récents et incertitudes autour de la trajectoire de la SNBC 3",
+    "url": "https://www.ofce.sciences-po.fr/blog2024/fr/2026/20260219_AEEHVL/",
+    "date_consultation": "2026-12-26",
+    "date_publication": "2026-02-19",
+    "type": "etude",
+    "note": "CO2 du résidentiel : 48,5 Mt en 2019, 35,5 Mt en 2024. Les causes sont difficiles à répartir : hivers doux, prix, sobriété, rénovations."
+  },
+  {
+    "id": "dpe_uk_evaluation",
+    "organisme": "Gouvernement britannique",
+    "titre": "Evaluation of Domestic PRS Minimum Energy Efficiency Standard Regulations: Final report",
+    "url": "https://assets.publishing.service.gov.uk/media/696b6c69749cbde8ccd36563/prs-mees-evaluation-final-report.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "Angleterre et pays de Galles, classe E au minimum : nouveaux baux en avril 2018, tous les baux en avril 2020 ; plafond de dépense de 3 500 £. « 95.3% of domestic PRS properties with an EPC [...] were compliant » en août 2023, chiffre « indicative rather than definitive ». 13 486 exemptions. Facture : - 67 £ par an. P. 46-48 : moins d'un bailleur sur dix dit avoir vendu ou cessé de louer plutôt que de rénover ; « little evidence that the regulations were leading to this occurring on a large scale » ; pas d'analyse poussée du marché."
+  },
+  {
+    "id": "dpe_uk_reponse",
+    "organisme": "Gouvernement britannique",
+    "titre": "Improving the energy performance of privately rented homes: government response",
+    "url": "https://assets.publishing.service.gov.uk/media/69722b193f2908a349040547/prs-homes-energy-performance-government-response.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "Janvier 2026. Classe C exigée au 1er octobre 2030 pour tous les baux, dépense plafonnée à 10 000 £ par logement, sous réserve du Parlement. L'étape de 2028 pour les nouveaux baux est abandonnée. Sondage de 631 bailleurs : 23 % disent qu'ils retireraient leur bien ; « The same percentage of landlords said they would leave the market even if no changes were made »."
+  },
+  {
+    "id": "dpe_uk_2023",
+    "organisme": "Gouvernement britannique",
+    "titre": "PM speech on Net Zero: 20 September 2023",
+    "url": "https://www.gov.uk/government/speeches/pm-speech-on-net-zero-20-september-2023",
+    "date_consultation": "2026-12-26",
+    "date_publication": "2023-09-20",
+    "type": "declaration",
+    "note": "À propos des travaux qui auraient été imposés à des propriétaires deux ans plus tard : « So those plans will be scrapped ». Sur les locataires : « you'll more than likely see some of that passed on in higher rents »."
+  },
+  {
+    "id": "dpe_nl_2026",
+    "organisme": "Gouvernement des Pays-Bas",
+    "titre": "Einde in zicht voor huurwoningen met energielabels E, F en G: regeling naar beide Kamers",
+    "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/07/10/einde-in-zicht-voor-huurwoningen-met-energielabels-e-f-en-g-regeling-naar-beide-kamers",
+    "date_consultation": "2026-12-26",
+    "date_publication": "2026-07-10",
+    "type": "rapport_institutionnel",
+    "note": "10 juillet 2026. Projet de décret : classe D au moins au 1er janvier 2029 pour les logements loués. Subvention « per woning maximaal € 15.000 »."
+  },
+  {
+    "id": "dpe_nl_2025",
+    "organisme": "Volkshuisvesting Nederland (ministère néerlandais du logement)",
+    "titre": "Uitwerking eisen energieprestatie huurwoningen en utiliteitsgebouwen",
+    "url": "https://www.volkshuisvestingnederland.nl/actueel/nieuws/2025/03/07/uitwerking-eisen-energieprestatie-huurwoningen-utiliteitsgebouwen",
+    "date_consultation": "2026-12-26",
+    "date_publication": "2025-03-07",
+    "type": "rapport_institutionnel",
+    "note": "7 mars 2025. « géén verhuurverbod » : pas d'interdiction de louer. Les communes peuvent faire respecter l'obligation."
+  },
+  {
+    "id": "dpe_nos_2022",
+    "organisme": "NOS",
+    "titre": "De Jonge: vanaf 2030 geen woningen meer verhuren met slecht energielabel",
+    "url": "https://nos.nl/l/2431054",
+    "date_consultation": "2026-12-26",
+    "type": "presse",
+    "note": "Annonce de 2022 : à partir de 2030, plus de location de logements classés E, F ou G ; 580 000 logements loués concernés."
   }
 ]

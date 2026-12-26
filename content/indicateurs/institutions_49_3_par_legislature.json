@@ -1,0 +1,82 @@
+{
+  "id": "institutions_49_3_par_legislature",
+  "titre": "Usages du 49.3 par législature",
+  "unite": "usages",
+  "serie": [
+    {
+      "periode": "1re (58-62)",
+      "valeur": 7
+    },
+    {
+      "periode": "2e (62-67)",
+      "valeur": 0
+    },
+    {
+      "periode": "3e (67-68)",
+      "valeur": 3
+    },
+    {
+      "periode": "4e (68-73)",
+      "valeur": 0
+    },
+    {
+      "periode": "5e (73-78)",
+      "valeur": 2
+    },
+    {
+      "periode": "6e (78-81)",
+      "valeur": 6
+    },
+    {
+      "periode": "7e (81-86)",
+      "valeur": 11
+    },
+    {
+      "periode": "8e (86-88)",
+      "valeur": 8
+    },
+    {
+      "periode": "9e (88-93)",
+      "valeur": 39
+    },
+    {
+      "periode": "10e (93-97)",
+      "valeur": 3
+    },
+    {
+      "periode": "11e (97-02)",
+      "valeur": 0
+    },
+    {
+      "periode": "12e (02-07)",
+      "valeur": 3
+    },
+    {
+      "periode": "13e (07-12)",
+      "valeur": 0
+    },
+    {
+      "periode": "14e (12-17)",
+      "valeur": 6
+    },
+    {
+      "periode": "15e (17-22)",
+      "valeur": 1
+    },
+    {
+      "periode": "16e (22-24)",
+      "valeur": 23
+    },
+    {
+      "periode": "17e (depuis 24)",
+      "valeur": 15
+    }
+  ],
+  "source_ids": [
+    "art_an_rapport_3542",
+    "art_plf2027",
+    "art_plfss2027"
+  ],
+  "nature": "fait",
+  "note_methodo": "Une législature est la période entre deux élections de l'Assemblée. Elles n'ont pas la même durée : de un à cinq ans. Comptage de la commission des lois au 1er décembre 2026 ; pour la 17e, Boussole ajoute 7 usages de décembre 2026. Ce sont des usages, pas des textes : un même texte peut compter plusieurs fois."
+}

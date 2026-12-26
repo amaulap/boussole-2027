@@ -1,0 +1,90 @@
+{
+  "id": "logement_dpe_froid",
+  "titre": "Habitants qui disent ne pas pouvoir chauffer assez leur logement",
+  "unite": "% de la population",
+  "serie": [
+    {
+      "periode": "2022",
+      "valeur": 10.7
+    },
+    {
+      "periode": "2023",
+      "valeur": 12.1
+    },
+    {
+      "periode": "2024",
+      "valeur": 11.8
+    },
+    {
+      "periode": "2025",
+      "valeur": 11.5
+    }
+  ],
+  "source_ids": [
+    "dpe_eurostat_froid"
+  ],
+  "nature": "fait",
+  "note_methodo": "Réponse à une enquête sur les moyens financiers du ménage, propriétaires et locataires ensemble. La méthode a changé en France en 2022 : les années d'avant ne figurent pas. La réponse dépend aussi du revenu et du prix de l'énergie, pas seulement de l'isolation.",
+  "comparaisons_ue": [
+    {
+      "pays": "FR",
+      "valeur": 11.5,
+      "periode": "2025",
+      "source_id": "dpe_eurostat_froid"
+    },
+    {
+      "pays": "UE27",
+      "valeur": 8.8,
+      "periode": "2025",
+      "source_id": "dpe_eurostat_froid"
+    },
+    {
+      "pays": "ES",
+      "valeur": 15.9,
+      "periode": "2025",
+      "source_id": "dpe_eurostat_froid"
+    },
+    {
+      "pays": "PT",
+      "valeur": 15.6,
+      "periode": "2025",
+      "source_id": "dpe_eurostat_froid"
+    },
+    {
+      "pays": "IT",
+      "valeur": 8.6,
+      "periode": "2025",
+      "source_id": "dpe_eurostat_froid"
+    },
+    {
+      "pays": "NL",
+      "valeur": 6.6,
+      "periode": "2025",
+      "source_id": "dpe_eurostat_froid"
+    },
+    {
+      "pays": "DE",
+      "valeur": 5.7,
+      "periode": "2025",
+      "source_id": "dpe_eurostat_froid"
+    },
+    {
+      "pays": "SE",
+      "valeur": 4.7,
+      "periode": "2025",
+      "source_id": "dpe_eurostat_froid"
+    },
+    {
+      "pays": "BE",
+      "valeur": 4.2,
+      "periode": "2025",
+      "source_id": "dpe_eurostat_froid"
+    },
+    {
+      "pays": "PL",
+      "valeur": 3.2,
+      "periode": "2025",
+      "source_id": "dpe_eurostat_froid"
+    }
+  ]
+}

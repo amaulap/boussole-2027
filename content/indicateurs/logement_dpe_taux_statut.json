@@ -1,0 +1,32 @@
+{
+  "id": "logement_dpe_taux_statut",
+  "titre": "Part des logements classés F ou G, selon qui les occupe",
+  "unite": "% des logements de chaque groupe",
+  "serie": [
+    {
+      "periode": "Résidences secondaires",
+      "valeur": 21.6
+    },
+    {
+      "periode": "Logements vacants",
+      "valeur": 14.0
+    },
+    {
+      "periode": "Propriétaires occupants",
+      "valeur": 11.2
+    },
+    {
+      "periode": "Locatif privé",
+      "valeur": 10.0
+    },
+    {
+      "periode": "Locatif social",
+      "valeur": 5.6
+    }
+  ],
+  "source_ids": [
+    "dpe_sdes_2026"
+  ],
+  "nature": "fait",
+  "note_methodo": "Au 1er janvier 2026, France hors outre-mer. Estimation par modèle à partir des diagnostics réalisés : tous les logements n'en ont pas. L'interdiction de louer ne vise que le locatif, privé et social."
+}

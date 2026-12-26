@@ -1,0 +1,24 @@
+{
+  "id": "logement_dpe_passoires_louees",
+  "titre": "Logements classés F ou G dans le locatif privé, selon le calcul en vigueur chaque année",
+  "unite": "milliers de logements",
+  "serie": [
+    {
+      "periode": "2024",
+      "valeur": 1303
+    },
+    {
+      "periode": "2025",
+      "valeur": 1147
+    },
+    {
+      "periode": "2026",
+      "valeur": 841
+    }
+  ],
+  "source_ids": [
+    "dpe_sdes_2026"
+  ],
+  "nature": "fait",
+  "note_methodo": "Au 1er janvier, France hors outre-mer. Attention : le calcul a changé entre ces dates, pour les petites surfaces en juillet 2024 et pour l'électricité au 1er janvier 2026. La courbe ne mesure donc pas les travaux. Sur l'ensemble des résidences principales, 88 % de la baisse de 2025 à 2026 viennent du calcul."
+}

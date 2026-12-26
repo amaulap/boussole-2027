@@ -1,0 +1,36 @@
+{
+  "id": "logement_dpe_locatif_classes",
+  "titre": "Les logements loués par des propriétaires privés, par étiquette",
+  "unite": "% des logements du locatif privé",
+  "serie": [
+    {
+      "periode": "A ou B",
+      "valeur": 11.3
+    },
+    {
+      "periode": "C",
+      "valeur": 33.7
+    },
+    {
+      "periode": "D",
+      "valeur": 29.8
+    },
+    {
+      "periode": "E",
+      "valeur": 15.2
+    },
+    {
+      "periode": "F",
+      "valeur": 6.5
+    },
+    {
+      "periode": "G",
+      "valeur": 3.5
+    }
+  ],
+  "source_ids": [
+    "dpe_sdes_2026"
+  ],
+  "nature": "fait",
+  "note_methodo": "Au 1er janvier 2026, sur 8,4 millions de logements, France hors outre-mer. Estimation par modèle. Le calcul de l'étiquette change encore au 1er janvier 2027 pour les logements chauffés à l'électricité."
+}

@@ -1,0 +1,32 @@
+{
+  "id": "sante_renoncement_prix_revenu",
+  "titre": "Personnes qui n’ont pas eu un soin médical car trop cher, selon le revenu, en France en 2025",
+  "unite": "%",
+  "serie": [
+    {
+      "periode": "Les 20 % les plus modestes",
+      "valeur": 3.9
+    },
+    {
+      "periode": "2e cinquième",
+      "valeur": 3.0
+    },
+    {
+      "periode": "3e cinquième",
+      "valeur": 1.7
+    },
+    {
+      "periode": "4e cinquième",
+      "valeur": 0.9
+    },
+    {
+      "periode": "Les 20 % les plus aisés",
+      "valeur": 0.4
+    }
+  ],
+  "source_ids": [
+    "fra_eurostat_renoncement"
+  ],
+  "nature": "fait",
+  "note_methodo": "Personnes de 16 ans et plus qui disent avoir eu besoin d’un examen ou d’un traitement médical dans l’année et ne pas l’avoir eu car c’était trop cher. Soins dentaires non compris. C’est déclaré par les personnes. Cela couvre tous les frais (avance, dépassements, etc.) : la part due aux franchises n’est pas connue."
+}

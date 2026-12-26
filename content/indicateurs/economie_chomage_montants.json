@@ -1,0 +1,25 @@
+{
+  "id": "economie_chomage_montants",
+  "titre": "Allocation nette reçue par les personnes indemnisées, début 2026",
+  "unite": "% des personnes indemnisées",
+  "serie": [
+    {
+      "periode": "Moins de 1 000 €",
+      "valeur": 54
+    },
+    {
+      "periode": "De 1 000 à 2 000 €",
+      "valeur": 39
+    },
+    {
+      "periode": "2 000 € ou plus",
+      "valeur": 6
+    }
+  ],
+  "source_ids": [
+    "cho_unedic_montant",
+    "cho_te_budget"
+  ],
+  "nature": "fait",
+  "note_methodo": "Montant net versé par mois, 1er trimestre 2026. Il compte les personnes indemnisées une partie du mois, par exemple parce qu'elles ont aussi travaillé. La tranche du milieu additionne deux tranches publiées. Le total fait 99 % à cause des arrondis. Ces montants datent d'avant la hausse de la CSG prévue par le budget 2027, encore soumis au Conseil constitutionnel."
+}

@@ -1,0 +1,40 @@
+{
+  "id": "sante_franchises_rendement",
+  "titre": "Franchises et participations forfaitaires retenues par l’Assurance maladie",
+  "unite": "Md€",
+  "serie": [
+    {
+      "periode": "2019",
+      "valeur": 1.39
+    },
+    {
+      "periode": "2020",
+      "valeur": 1.37
+    },
+    {
+      "periode": "2021",
+      "valeur": 1.5
+    },
+    {
+      "periode": "2022",
+      "valeur": 1.5
+    },
+    {
+      "periode": "2023",
+      "valeur": 1.47
+    },
+    {
+      "periode": "2024",
+      "valeur": 2.05
+    },
+    {
+      "periode": "2025",
+      "valeur": 2.29
+    }
+  ],
+  "source_ids": [
+    "fra_ccomptes_2026"
+  ],
+  "nature": "fait",
+  "note_methodo": "Régime général, qui représente plus de 90 % des montants remboursés. Tous régimes : 2,5 Md€ en 2025 selon la Cour des comptes ; la DREES compte 2,8 Md€. 2025 est provisoire. Ce sont des remboursements en moins, pas une taxe. Les montants par boîte et par consultation ont doublé en mars et mai 2024 ; la hausse des plafonds d’octobre 2026 n’apparaît pas encore."
+}

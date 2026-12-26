@@ -1,0 +1,485 @@
+{
+  "id": "sante_franchises",
+  "theme_id": "sante",
+  "intitule": "Faut-il augmenter encore les franchises médicales et les participations forfaitaires payées par les patients ?",
+  "contexte": "Un assuré paie 1 € par boîte de médicaments ou acte paramédical, 4 € par transport sanitaire (franchises) et 2 € par consultation, radio ou analyse (participations forfaitaires). Ces montants ont doublé au printemps 2024. Un décret du 11 septembre 2026 a porté chaque maximum annuel de 50 à 70 €, soit 140 € au total, depuis le 1er octobre. Le budget 2027 de la Sécurité sociale, adopté le 18 décembre 2026 (article 49.3) et soumis au Conseil constitutionnel, ne modifie pas ces montants. Les moins de 18 ans et les bénéficiaires de la Complémentaire santé solidaire, notamment, sont exonérés.",
+  "indicateurs": [
+    "sante_reste_a_charge_part_ue",
+    "sante_franchises_ald",
+    "sante_franchises_rendement",
+    "sante_reste_a_charge_habitant_ue",
+    "sante_renoncement_prix_revenu"
+  ],
+  "question_estimation": {
+    "indicateur_id": "sante_reste_a_charge_part_ue",
+    "enonce": "Selon toi, quelle part des dépenses de santé les ménages payaient-ils directement en France en 2024 ?",
+    "periode": "2024"
+  },
+  "arguments_pour": [
+    {
+      "texte": "En 2025, les franchises et participations forfaitaires ont réduit les dépenses de l'Assurance maladie d'environ 2,5 milliards d'euros. Le doublement de 2024 a rapporté 820 millions par an au régime général. L'assurance maladie était en déficit de 15,9 milliards en 2025, et devrait l'être encore de 13,3 milliards en 2026.",
+      "conclusion": "Augmenter ces sommes apporte vite de l'argent à un système en déficit, sans attendre une grande réforme.",
+      "nature": "fait",
+      "source_ids": [
+        "fra_ccomptes_2026",
+        "fra_lfss_2027"
+      ]
+    },
+    {
+      "texte": "En 2024, les ménages payaient directement environ 10 % des dépenses de santé en France, contre 15 % en moyenne dans l'Union européenne. Les franchises et participations ne dépassent pas 140 € par an, et environ 18 millions d'assurés n'en paient pas, dont les mineurs et les bénéficiaires de la Complémentaire santé solidaire.",
+      "conclusion": "Il est juste que chacun paie une petite part de ses soins, et la France peut demander un peu plus tout en exonérant les mineurs et les bénéficiaires de l'aide.",
+      "nature": "fait",
+      "source_ids": [
+        "fra_eurostat_part",
+        "fra_service_public",
+        "fra_ccomptes_2026"
+      ]
+    },
+    {
+      "texte": "Dans une grande expérience américaine des années 1970, les personnes qui payaient 25 % de leurs soins ont dépensé 20 % de moins que celles soignées gratuitement. En moyenne, leur santé n'en a pas souffert. Les plus pauvres et les plus malades, eux, se portaient mieux avec la gratuité pour 4 problèmes de santé sur 30.",
+      "conclusion": "Une participation modérée, avec des exonérations, incite à faire attention aux dépenses sans nuire à la santé de la plupart des gens.",
+      "nature": "fait",
+      "source_ids": [
+        "fra_rand",
+        "fra_rand_revue"
+      ]
+    }
+  ],
+  "arguments_contre": [
+    {
+      "texte": "Après le doublement de 2024, les assurés en affection de longue durée payaient en moyenne 78 € par an de franchises et participations, contre 41 € pour les autres. Près d'un tiers de ceux qui atteignent le maximum annuel ont plus de 68 ans. Les complémentaires ne remboursent presque jamais ces sommes. En revanche, sur l'ensemble de leurs soins, l'assurance maladie paie une plus grande part aux malades de longue durée : 91 %, contre 66 % pour les autres.",
+      "conclusion": "Une hausse revient à faire payer davantage ceux qui sont déjà malades, au lieu de partager l'effort entre tous.",
+      "nature": "fait",
+      "source_ids": [
+        "fra_ccomptes_2026",
+        "fra_ameli_franchise"
+      ]
+    },
+    {
+      "texte": "En France, 12 % des personnes interrogées en 2008 disaient avoir changé leurs achats de médicaments à cause des franchises, plus souvent parmi les plus modestes. Dans l'expérience américaine de la RAND, les patients qui payaient ont réduit les soins utiles à peu près autant que les soins peu utiles.",
+      "conclusion": "Payer plus n'aide pas à trier les soins, et peut faire renoncer les plus modestes à des traitements dont ils ont besoin.",
+      "nature": "fait",
+      "source_ids": [
+        "fra_irdes_2010",
+        "fra_rand"
+      ]
+    },
+    {
+      "texte": "La DREES a comparé plusieurs façons de trouver 1 milliard d'euros. Rapportée au revenu, une hausse des franchises pèse environ deux fois plus sur les ménages modestes que sur les aisés. Une hausse des impôts et cotisations pèserait moins sur les modestes et les malades, mais plus sur les actifs, avec un effet possible sur l'emploi.",
+      "conclusion": "D'autres solutions existent pour financer la santé, et elles respectent mieux l'idée que chacun paie selon ses moyens.",
+      "nature": "projection",
+      "source_ids": [
+        "fra_drees_dd135"
+      ]
+    }
+  ],
+  "consensus_experts": "partiel",
+  "consensus_note": "Les études vont surtout dans le même sens sur un point : payer plus réduit un peu le recours aux soins, davantage chez les plus modestes, et sans bien distinguer les soins utiles des autres. L'étude du forfait allemand, elle, ne trouve pas d'effet. L'effet propre des franchises françaises est mal mesuré : la Cour des comptes le juge « non démontré ». Sur la décision, les avis divergent : la Cour juge ces sommes nécessaires aux comptes, à condition de préserver l'accès aux soins. Le niveau à fixer est un choix politique.",
+  "consensus_source_ids": [
+    "fra_ccomptes_2026",
+    "fra_hcaam_2026",
+    "fra_rand",
+    "fra_diw_2010"
+  ],
+  "cout_estime": null,
+  "arbitrage_avec": [
+    "finances_deficit_3pct",
+    "finances_depense_publique"
+  ],
+  "date_maj": "2026-12-26",
+  "parcours": {
+    "enjeu": "Quand tu vois un médecin ou que tu achètes un médicament remboursé, une petite somme reste à ta charge. Certains veulent l'augmenter pour aider à financer la Sécurité sociale, en déficit. D'autres craignent que les malades et les plus modestes en paient le prix.",
+    "paris": [
+      {
+        "type": "curseur",
+        "id": "part",
+        "indicateur_id": "sante_reste_a_charge_part_ue",
+        "periode": "2024",
+        "enonce": "En France, quand on dépense 100 € pour la santé, combien les ménages paient-ils directement, après la Sécurité sociale et la complémentaire ? (année 2024)",
+        "min": 0,
+        "max": 60,
+        "pas": 1,
+        "lecon": "Environ 10 €, contre 15 € en moyenne dans l'Union européenne. Mais c'est une moyenne : certaines personnes paient beaucoup plus. Et ce chiffre ne compte ni les cotisations, ni le prix de la complémentaire.",
+        "cartes": [
+          "fra_europe",
+          "fra_idee_gratuit"
+        ]
+      },
+      {
+        "type": "curseur",
+        "id": "ald",
+        "indicateur_id": "sante_franchises_ald",
+        "periode": "Assurés en affection de longue durée",
+        "enonce": "Un assuré sans maladie de longue durée paie en moyenne 41 € par an de franchises et de participations forfaitaires. Et une personne en affection de longue durée, comme un diabète ou un cancer ?",
+        "min": 0,
+        "max": 200,
+        "pas": 1,
+        "lecon": "Presque deux fois plus. Ces malades sont dispensés d'autres frais, mais pas de ceux-là. Le maximum était alors de 100 € par an ; il est de 140 € depuis octobre 2026.",
+        "cartes": [
+          "fra_malades",
+          "fra_exoneres"
+        ]
+      },
+      {
+        "type": "courbe",
+        "id": "rendement",
+        "indicateur_id": "sante_franchises_rendement",
+        "cache_apres": "2023",
+        "min": 0,
+        "max": 4,
+        "inverser": false,
+        "libelle": "Franchises et participations",
+        "enonce": "Au printemps 2024, les montants par boîte et par consultation ont doublé, sans changer le maximum par an. Dessine la suite de la courbe.",
+        "lecon": "Le total a augmenté de 56 % en deux ans, pas de 100 %. Une raison : le maximum annuel n'avait pas bougé, et beaucoup d'assurés l'atteignaient déjà.",
+        "cartes": [
+          "fra_rendement",
+          "fra_histoire"
+        ]
+      }
+    ],
+    "reperes": [
+      {
+        "texte": "On paie 1 € par boîte de médicaments et 2 € par consultation. Depuis octobre 2026, le maximum est de 140 € par an, contre 100 € avant.",
+        "source_ids": [
+          "fra_service_public"
+        ],
+        "cartes": [
+          "fra_mots",
+          "fra_moi"
+        ]
+      },
+      {
+        "texte": "Environ 48 millions d'assurés paient ces sommes. Environ 18 millions en sont dispensés.",
+        "source_ids": [
+          "fra_ccomptes_2026"
+        ],
+        "cartes": [
+          "fra_exoneres"
+        ]
+      },
+      {
+        "texte": "Elles ont rapporté environ 2,5 milliards d'euros en 2025. Le déficit de l'assurance maladie était de 15,9 milliards.",
+        "source_ids": [
+          "fra_ccomptes_2026",
+          "fra_lfss_2027"
+        ],
+        "cartes": [
+          "fra_rendement"
+        ]
+      },
+      {
+        "texte": "En 2025, 3,9 % des 16 ans et plus parmi les 20 % les plus modestes disent n'avoir pas eu un soin médical car trop cher, contre 0,4 % parmi les 20 % les plus aisés. Tous les frais sont en cause, pas seulement les franchises.",
+        "source_ids": [
+          "fra_eurostat_renoncement"
+        ],
+        "cartes": [
+          "fra_renoncement"
+        ]
+      }
+    ],
+    "debat": [
+      {
+        "sujet": "L'argent",
+        "pour": 0,
+        "accroche_pour": "Une recette rapide face au déficit.",
+        "contre": 2,
+        "accroche_contre": "D'autres solutions pèsent moins sur les plus modestes.",
+        "cartes": [
+          "fra_rendement",
+          "fra_autres"
+        ]
+      },
+      {
+        "sujet": "La justice",
+        "pour": 1,
+        "accroche_pour": "La part payée est faible en Europe. Les mineurs et les bénéficiaires d'une aide pour les revenus modestes ne paient rien.",
+        "contre": 0,
+        "accroche_contre": "Ce sont les malades qui paient le plus.",
+        "cartes": [
+          "fra_malades",
+          "fra_revenus",
+          "fra_europe"
+        ]
+      },
+      {
+        "sujet": "Les comportements",
+        "pour": 2,
+        "accroche_pour": "Payer un peu fait dépenser moins, sans nuire à la santé de la plupart.",
+        "contre": 1,
+        "accroche_contre": "Payer plus fait aussi renoncer à des soins utiles.",
+        "cartes": [
+          "fra_effet",
+          "fra_rand"
+        ]
+      }
+    ],
+    "cartes": [
+      "fra_mots",
+      "fra_moi",
+      "fra_exoneres",
+      "fra_histoire",
+      "fra_rendement",
+      "fra_renoncement",
+      "fra_malades",
+      "fra_revenus",
+      "fra_effet",
+      "fra_rand",
+      "fra_autres",
+      "fra_plafond",
+      "fra_decision",
+      "fra_europe",
+      "fra_allemagne",
+      "fra_idee_gratuit",
+      "fra_idee_abus",
+      "fra_idee_renonce",
+      "fra_desaccords"
+    ]
+  },
+  "positions": [
+    {
+      "candidat_id": "parti_rn",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_renaissance",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lfi",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_ps",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lr",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_ecologistes",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_modem",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_horizons",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_pcf",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_udr",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_place_publique",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_generation_ecologie",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lutte_ouvriere",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_equinoxe",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_nouvelle_energie",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_reconquete",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_marine_le_pen",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_jean_luc_melenchon",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_raphael_glucksmann",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_gabriel_attal",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_edouard_philippe",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_bruno_retailleau",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_fabien_roussel",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_nathalie_arthaud",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_anasse_kazib",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_delphine_batho",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_antoine_mikolajczak",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_clara_egger",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_juan_branco",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_natacha_polony",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_dominique_de_villepin",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_david_lisnard",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_nicolas_dupont_aignan",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_florian_philippot",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_eric_zemmour",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    }
+  ]
+}

@@ -1,0 +1,490 @@
+{
+  "id": "immigration_droit_du_sol",
+  "theme_id": "immigration",
+  "intitule": "Faut-il restreindre le droit du sol dans toute la France ?",
+  "contexte": "Un enfant né en France de deux parents étrangers nés à l'étranger n'est pas français à la naissance. Il peut le devenir entre 13 et 17 ans sur demande, puis automatiquement à 18 ans, s'il vit en France et y a vécu au moins cinq ans. En 2025, environ 35 000 personnes sont devenues françaises ainsi. À Mayotte, depuis la loi du 12 mai 2025, les deux parents doivent aussi avoir été en séjour régulier depuis plus d'un an à la naissance. Restreindre peut aller d'une démarche obligatoire à la suppression complète.",
+  "indicateurs": [
+    "immigration_etrangers_nes_en_france",
+    "immigration_nationalite_droit_du_sol",
+    "immigration_naissances_parents_etrangers",
+    "immigration_mayotte_naissances",
+    "immigration_acquisitions_nationalite_1000"
+  ],
+  "question_estimation": {
+    "indicateur_id": "immigration_etrangers_nes_en_france",
+    "enonce": "Début 2024, combien d'enfants de moins de 13 ans nés en France et y vivant étaient étrangers ?",
+    "periode": "Moins de 13 ans"
+  },
+  "arguments_pour": [
+    {
+      "texte": "À 18 ans, un jeune né en France de parents étrangers devient français sans rien demander, s'il y a vécu cinq ans depuis ses 11 ans. De 1994 à 1998, il devait en faire la demande : 29 845 jeunes l'ont faite en 1996. Le Conseil constitutionnel avait jugé cette règle conforme.",
+      "conclusion": "Devenir français devrait être un choix exprimé, pas un effet automatique du lieu de naissance et du temps passé.",
+      "nature": "fait",
+      "source_ids": [
+        "sol_sp_enfant",
+        "sol_cc_2025",
+        "sol_justice_2001",
+        "sol_cc_1993"
+      ]
+    },
+    {
+      "texte": "Le parent d'un enfant français mineur peut obtenir une carte de séjour. À Mayotte, cela concernait 51 % des titres délivrés en 2024, que l'enfant soit français par le droit du sol ou par un parent. En 2025, le Parlement a durci la règle à Mayotte, estimant que la perspective de la nationalité pouvait y favoriser l'immigration irrégulière. Le Conseil constitutionnel a validé cette loi, avec une réserve.",
+      "conclusion": "Tant que la naissance ouvre cette perspective, elle peut encourager des entrées sans autorisation. La restreindre partout pourrait retirer cette raison de venir.",
+      "nature": "fait",
+      "source_ids": [
+        "sol_cc_titres",
+        "sol_senat_466",
+        "sol_cc_2025"
+      ]
+    },
+    {
+      "texte": "L'Allemagne, l'Irlande et le Portugal demandent qu'un parent ait déjà vécu plusieurs années dans le pays avant la naissance. Le Portugal est repassé de deux à cinq ans de séjour légal en mai 2026. Hors de Mayotte, la France, elle, ne demande rien sur le séjour des parents : elle regarde la vie de l'enfant, à partir de ses 13 ans.",
+      "conclusion": "La France pourrait elle aussi tenir compte de l'installation légale de la famille avant d'ouvrir l'accès à la nationalité.",
+      "nature": "fait",
+      "source_ids": [
+        "sol_de_stag",
+        "sol_ie_2004",
+        "sol_pt_2026",
+        "sol_ue_2020",
+        "sol_an_864",
+        "sol_sp_enfant"
+      ]
+    }
+  ],
+  "arguments_contre": [
+    {
+      "texte": "Entre 13 et 18 ans, le droit du sol concerne des jeunes qui ont vécu au moins cinq ans en France. En Allemagne, une étude suggère que la nationalité dès la naissance, ouverte en 2000, a amélioré le parcours scolaire. Une autre trouve une baisse du bien-être chez les filles d'immigrés. Ces études portent sur une nationalité donnée à la naissance ; l'effet d'une suppression n'a pas été mesuré.",
+      "conclusion": "La nationalité aide plutôt à réussir et à prendre sa place. La retarder ou la refuser ferait perdre cet appui à des jeunes qui ont leur vie ici.",
+      "nature": "fait",
+      "source_ids": [
+        "sol_sp_enfant",
+        "sol_felfe_2020",
+        "sol_dahl_2022"
+      ]
+    },
+    {
+      "texte": "À Mayotte, la règle est plus stricte depuis mars 2019. Les naissances de mères étrangères sont pourtant passées de 7 130 en 2018 à 8 110 en 2022, avant de redescendre à 6 740 en 2025, un peu moins qu'en 2018. Le préfet y constatait encore en 2025 une « persistance de la dynamique migratoire ». Selon une députée, la loi n'a jamais eu de bilan.",
+      "conclusion": "Rien n'établit que restreindre le droit du sol fait baisser l'immigration, même là où elle est la plus forte. On toucherait des enfants sans résultat prouvé.",
+      "nature": "fait",
+      "source_ids": [
+        "sol_insee_mayotte",
+        "sol_senat_466",
+        "sol_senat_499",
+        "sol_an_864"
+      ]
+    },
+    {
+      "texte": "Un enfant ne choisit ni son lieu de naissance, ni la situation de ses parents. Celui qui est né en France, y va à l'école et y a ses amis partage la vie des autres enfants du pays. En faire un étranger à 18 ans créerait deux catégories parmi des jeunes qui ont grandi ensemble.",
+      "conclusion": "Ce qui fait un Français, c'est aussi la vie menée ici. La loi doit le reconnaître à égalité, quels que soient les papiers des parents.",
+      "nature": "valeur",
+      "source_ids": []
+    }
+  ],
+  "consensus_experts": "partiel",
+  "consensus_note": "Droit : le Conseil constitutionnel a admis des restrictions en 1993 (démarche obligatoire, partout) et en 2025 (Mayotte). Il n'a jamais jugé une suppression totale, et les deux analyses de juristes consultées la disent incertaine ou très discutable. Intégration : les études sur l'Allemagne trouvent surtout des effets positifs de l'ouverture, avec un effet négatif sur le bien-être des filles, surtout musulmanes. Immigration : nous n'avons pas trouvé d'étude qui mesure l'effet d'une restriction sur les arrivées, ni en France, ni en Irlande.",
+  "consensus_source_ids": [
+    "sol_cc_1993",
+    "sol_cc_2025",
+    "sol_club_juristes",
+    "sol_verfassungsblog",
+    "sol_felfe_2020",
+    "sol_dahl_2022"
+  ],
+  "cout_estime": null,
+  "arbitrage_avec": [
+    "immigration_titres_sejour"
+  ],
+  "date_maj": "2026-12-26",
+  "parcours": {
+    "enjeu": "Chaque année, des enfants naissent en France de parents étrangers. La loi fixe quand, et à quelles conditions, ils peuvent devenir français : c'est le droit du sol. Faut-il garder cette règle, la durcir ou la supprimer ? À toi de te faire ton avis.",
+    "paris": [
+      {
+        "type": "curseur",
+        "id": "nes_ici",
+        "indicateur_id": "immigration_etrangers_nes_en_france",
+        "periode": "Moins de 13 ans",
+        "enonce": "Début 2024, combien d'enfants de moins de 13 ans, vivant en France et nés en France, n'avaient pas la nationalité française ?",
+        "min": 0,
+        "max": 1500000,
+        "pas": 10000,
+        "lecon": "Naître en France ne suffit pas. Avec deux parents étrangers nés à l'étranger, il faut attendre au moins 13 ans et avoir vécu ici. Entre 13 et 17 ans, il reste 29 000 étrangers nés en France.",
+        "cartes": [
+          "sol_fonctionnement",
+          "sol_idee_bebe"
+        ]
+      },
+      {
+        "type": "curseur",
+        "id": "combien",
+        "indicateur_id": "immigration_nationalite_droit_du_sol",
+        "periode": "2025",
+        "enonce": "En 2025, environ 98 000 personnes sont devenues françaises, par tous les moyens. Combien l'ont été grâce au droit du sol ?",
+        "min": 0,
+        "max": 98000,
+        "pas": 1000,
+        "lecon": "Un peu plus d'un tiers. Presque toutes ont fait la demande entre 13 et 17 ans. Ce chiffre oublie les jeunes devenus français à 18 ans qui n'ont pas demandé de certificat.",
+        "cartes": [
+          "sol_combien",
+          "sol_suppression"
+        ]
+      },
+      {
+        "type": "courbe",
+        "id": "naissances",
+        "indicateur_id": "immigration_naissances_parents_etrangers",
+        "cache_apres": "2010",
+        "min": 0,
+        "max": 30,
+        "libelle": "Part des bébés nés de deux parents étrangers",
+        "enonce": "En 1998, 6,6 % des bébés nés en France avaient deux parents étrangers. Dessine la suite après 2010.",
+        "lecon": "La part a presque doublé : environ 7 % vers 2010, 13,7 % en 2025. Il y a plus de ces naissances, et moins de naissances au total. Certains de ces bébés sont français dès la naissance, si un parent est né en France.",
+        "cartes": [
+          "sol_naissances"
+        ]
+      }
+    ],
+    "reperes": [
+      {
+        "texte": "En 2025, 32 923 jeunes de 13 à 17 ans sont devenus français sur demande, et 1 981 personnes sont comptées à 18 ans.",
+        "source_ids": [
+          "sol_insee_acq"
+        ],
+        "cartes": [
+          "sol_combien"
+        ]
+      },
+      {
+        "texte": "Pour devenir français par le droit du sol, il faut avoir vécu en France au moins cinq ans pendant l'enfance ou l'adolescence.",
+        "source_ids": [
+          "sol_sp_enfant",
+          "sol_cc_2025"
+        ],
+        "cartes": [
+          "sol_fonctionnement"
+        ]
+      },
+      {
+        "texte": "À Mayotte, les deux parents doivent en plus avoir été en règle depuis plus d'un an à la naissance. Cette loi date de mai 2025.",
+        "source_ids": [
+          "sol_cc_2025"
+        ],
+        "cartes": [
+          "sol_mayotte",
+          "sol_mayotte_effet"
+        ]
+      },
+      {
+        "texte": "En 2025, le Conseil constitutionnel a jugé qu'il n'existe pas de droit à devenir français « sans restriction » parce qu'on est né en France.",
+        "source_ids": [
+          "sol_cc_2025"
+        ],
+        "cartes": [
+          "sol_constitution"
+        ]
+      }
+    ],
+    "debat": [
+      {
+        "sujet": "Ce qui fait un Français",
+        "pour": 0,
+        "accroche_pour": "Devenir français doit être un choix, pas un automatisme.",
+        "contre": 2,
+        "accroche_contre": "Un jeune qui a grandi ici est déjà d'ici.",
+        "cartes": [
+          "sol_demarche",
+          "sol_jeune"
+        ]
+      },
+      {
+        "sujet": "L'effet sur l'immigration",
+        "pour": 1,
+        "accroche_pour": "La perspective de la nationalité peut encourager à venir sans autorisation.",
+        "contre": 1,
+        "accroche_contre": "À Mayotte, l'effet d'une règle plus stricte n'est pas démontré.",
+        "cartes": [
+          "sol_mayotte_effet",
+          "sol_parents"
+        ]
+      },
+      {
+        "sujet": "Voisins et intégration",
+        "pour": 2,
+        "accroche_pour": "Des voisins vérifient d'abord l'installation des parents.",
+        "contre": 0,
+        "accroche_contre": "La nationalité aide plutôt les jeunes à réussir.",
+        "cartes": [
+          "sol_ailleurs",
+          "sol_integration"
+        ]
+      }
+    ],
+    "cartes": [
+      "sol_fonctionnement",
+      "sol_double",
+      "sol_histoire",
+      "sol_demarche",
+      "sol_combien",
+      "sol_naissances",
+      "sol_integration",
+      "sol_jeune",
+      "sol_parents",
+      "sol_suppression",
+      "sol_options",
+      "sol_mayotte",
+      "sol_mayotte_effet",
+      "sol_decision",
+      "sol_ailleurs",
+      "sol_changements",
+      "sol_idee_bebe",
+      "sol_constitution",
+      "sol_desaccords"
+    ]
+  },
+  "positions": [
+    {
+      "candidat_id": "parti_rn",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_renaissance",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lfi",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_ps",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lr",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_ecologistes",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_modem",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_horizons",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_pcf",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_udr",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_place_publique",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_generation_ecologie",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lutte_ouvriere",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_equinoxe",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_nouvelle_energie",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_reconquete",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_marine_le_pen",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_jean_luc_melenchon",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_raphael_glucksmann",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_gabriel_attal",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_edouard_philippe",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_bruno_retailleau",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_fabien_roussel",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_nathalie_arthaud",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_anasse_kazib",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_delphine_batho",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_antoine_mikolajczak",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_clara_egger",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_juan_branco",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_natacha_polony",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_dominique_de_villepin",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_david_lisnard",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_nicolas_dupont_aignan",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_florian_philippot",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_eric_zemmour",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    }
+  ]
+}

@@ -769,5 +769,259 @@
     "date_consultation": "2026-12-26",
     "type": "rapport_institutionnel",
     "note": "P. 20-23 : « fourteen EU Member States have incorporated some of these elements at the national level » ; la liste comprend des pays où les citoyens peuvent seulement adresser une proposition au Parlement (Autriche, Pologne, Roumanie, Espagne…) et la France avec l'initiative partagée."
+  },
+  {
+    "id": "art_constitution",
+    "organisme": "Conseil constitutionnel",
+    "titre": "Texte intégral de la Constitution du 4 octobre 1958 en vigueur",
+    "url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "Article 49, alinéa 3 : « Le Premier ministre peut, après délibération du conseil des ministres, engager la responsabilité du Gouvernement devant l'Assemblée nationale sur le vote d'un projet de loi de finances ou de financement de la sécurité sociale. Dans ce cas, ce projet est considéré comme adopté, sauf si une motion de censure, déposée dans les vingt-quatre heures qui suivent, est votée […]. Le Premier ministre peut, en outre, recourir à cette procédure pour un autre projet ou une proposition de loi par session. » Article 44 : « Si le Gouvernement le demande, l'assemblée saisie se prononce par un seul vote sur tout ou partie du texte en discussion en ne retenant que les amendements proposés ou acceptés par le Gouvernement. » Article 38 : autorisation donnée par le Parlement « de prendre par ordonnances, pendant un délai limité, des mesures qui sont normalement du domaine de la loi ». Article 45 : procédure accélérée, une lecture par chambre. Article 47 : « Si le Parlement ne s'est pas prononcé dans un délai de soixante-dix jours, les dispositions du projet peuvent être mises en vigueur par ordonnance. » Article 89 : révision votée par les deux assemblées en termes identiques, puis référendum ; un projet peut passer par le Congrès, aux trois cinquièmes."
+  },
+  {
+    "id": "art_an_fiche64",
+    "organisme": "Assemblée nationale",
+    "titre": "Fiche n° 64 : La mise en cause de la responsabilité du Gouvernement",
+    "url": "https://www.assemblee-nationale.fr/dyn/contenu/telechargement/629167/file/Fiche%2064%20-%20Responsabilit%C3%A9%20du%20Gouvernement.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "« si aucune motion de censure n'est déposée, le projet ou la proposition est considéré comme adopté » ; « En cas de rejet de la motion, le projet ou la proposition est considéré comme adopté. Dans l'hypothèse inverse, le texte est rejeté et le Gouvernement est renversé. » Motion signée par un dixième des députés (58), votée à la majorité absolue des membres ; « seuls les députés favorables à la motion de censure participent au scrutin ». « la procédure a été utilisée pour permettre d'achever l'examen d'un texte sur lequel un trop grand nombre d'amendements étaient déposés ». Décembre 2024 : première motion adoptée, démission du Gouvernement."
+  },
+  {
+    "id": "art_an_rapport_3542",
+    "organisme": "Assemblée nationale, commission des lois",
+    "titre": "Rapport n° 3542 sur la proposition de loi constitutionnelle visant à instaurer une motion de censure constructive",
+    "url": "https://www.assemblee-nationale.fr/dyn/docs/RAPPANR5L17B3542.pdf",
+    "date_consultation": "2026-12-26",
+    "date_publication": "2026-12-01",
+    "type": "rapport_institutionnel",
+    "note": "p. 23, nombre de recours à l'article 49, alinéa 3, par législature : 1re 7, 2e 0, 3e 3, 4e 0, 5e 2, 6e 6, 7e 11, 8e 8, 9e 39, 10e 3, 11e 0, 12e 3, 13e 0, 14e 6, 15e 1, 16e 23, 17e 8 ; total 120 (rapport enregistré le 1er décembre 2026, avant les recours sur les budgets 2027). « Une seule utilisation du « 49.3 » a abouti à la censure d'un gouvernement », le 4 décembre 2024. p. 21 : « 77 motions ont été déposées sur le fondement de l'article 49, alinéa 2, depuis 1958, mais la majorité requise n'a été atteinte qu'une seule fois, en 1962 » ; 16 octobre 2025 : 271 voix, dix-huit de moins que la majorité requise. p. 5-6 : depuis 2022, plus de majorité absolue ; de 1988 à 1993, majorité relative ; confiance refusée le 8 septembre 2025. p. 22-23 : le Gouvernement choisit la version du texte et le moment ; un texte engagé peut l'être à chaque lecture. p. 7-10 : motion constructive en Allemagne (mise aux voix deux fois au niveau fédéral, 1972 et 1982) et en Espagne (six motions, une adoptée, en 2018). p. 47-48 : amendement CL3 « de supprimer le 49.3 », rejeté le 1er décembre 2026 ; la commission a aussi rejeté les articles de la proposition."
+  },
+  {
+    "id": "art_an_rapport_2407",
+    "organisme": "Assemblée nationale, commission des lois",
+    "titre": "Rapport n° 2407 sur la proposition de loi constitutionnelle pour un article 49 respectueux de la représentation nationale",
+    "url": "https://www.assemblee-nationale.fr/dyn/16/rapports/cion_lois/l16b2407_rapport-fond.pdf",
+    "date_consultation": "2026-12-26",
+    "date_publication": "2024-03-27",
+    "type": "rapport_institutionnel",
+    "note": "p. 24-25 : la règle vient de l'été 1958 ; sous la IVe République, un texte pouvait être rejeté à la majorité simple et le gouvernement tomber ; un rédacteur de 1958 juge la procédure exceptionnelle : si elle était « le droit commun », « la loi passerait sans majorité ». p. 26 : usages malgré « une majorité présidentielle de 329 sièges » (1982, 1984). p. 28 : 112 recours pour 57 textes (somme du tableau par Premier ministre), 84 motions déposées en réponse ; un texte passé par le 49.3 « après le dépôt d'un peu moins de 13 000 amendements ». p. 29 : le comité de 2008 proposait de limiter l'usage aux textes budgétaires ; le constituant a ajouté un autre texte par session ; « un usage modéré » jusqu'en 2022. p. 30 : réforme des retraites de 2023 placée dans une loi de financement rectificative de la sécurité sociale, procédure validée par le Conseil constitutionnel (n° 2023-849 DC) ; le Premier ministre « n'est pas tenu de reprendre les articles et amendements adoptés ». p. 33-35 : tableau daté des 30 recours de 2015 à 2023, avec le nombre de séances (28 en première lecture en février 2015 ; 15 en octobre 2022 ; 2 en octobre 2023). Rejet des articles par la commission."
+  },
+  {
+    "id": "art_seance_avril2024",
+    "organisme": "Assemblée nationale",
+    "titre": "Compte rendu intégral, troisième séance du jeudi 4 avril 2024",
+    "url": "https://www.assemblee-nationale.fr/dyn/16/comptes-rendus/seance/session-ordinaire-de-2023-2024/troisieme-seance-du-jeudi-04-avril-2024",
+    "date_consultation": "2026-12-26",
+    "date_publication": "2024-04-04",
+    "type": "vote_parlementaire",
+    "note": "Discussion de la proposition n° 940 supprimant l'article 49, alinéa 3. « La suite de la discussion est renvoyée à une prochaine séance. […] (La séance est levée à minuit.) » Pas de vote sur le texte ce jour-là."
+  },
+  {
+    "id": "art_plf2027",
+    "organisme": "Assemblée nationale",
+    "titre": "Projet de loi de finances pour 2027 : dossier législatif",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLF_2027",
+    "date_consultation": "2026-12-26",
+    "date_publication": "2026-12-18",
+    "type": "vote_parlementaire",
+    "note": "Trois engagements de responsabilité (art. 49.3) : première partie (motions déposées le 11 décembre 2026, rejetées le 14), seconde partie (motions déposées le 14, rejetées le 16), lecture définitive (motions déposées le 16, rejetées le 18). Texte « considéré comme adopté par l'Assemblée nationale en application de l'article 49, alinéa 3 » le 18 décembre 2026. Saisines du Conseil constitutionnel le 21 décembre 2026."
+  },
+  {
+    "id": "art_plfss2027",
+    "organisme": "Assemblée nationale",
+    "titre": "Projet de loi de financement de la sécurité sociale pour 2027 : dossier législatif",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLFSS_2027",
+    "date_consultation": "2026-12-26",
+    "date_publication": "2026-12-18",
+    "type": "vote_parlementaire",
+    "note": "Quatre engagements de responsabilité (art. 49.3) en décembre 2026 : première partie ; deuxième partie et article liminaire ; troisième partie et ensemble (nouvelle lecture) ; lecture définitive. Motions rejetées, les dernières le 18 décembre 2026. Saisines du Conseil constitutionnel."
+  },
+  {
+    "id": "art_an_18dec",
+    "organisme": "Assemblée nationale",
+    "titre": "Adoption du PLF 2027 après le rejet de deux motions de censure (49, al. 3), en lecture définitive",
+    "url": "https://www.assemblee-nationale.fr/dyn/actualites-accueil-hub/adoption-du-plf-2027-apres-le-rejet-de-deux-motions-de-censure-deposees-suite-a-l-engagement-de-la-responsabilite-du-gouvernement-49-al.3-en-lec",
+    "date_consultation": "2026-12-26",
+    "date_publication": "2026-12-18",
+    "type": "vote_parlementaire",
+    "note": "18 décembre 2026. Majorité requise : 288. Première motion : 120 pour. Seconde motion : 142 pour. « Le projet de loi est considéré comme adopté en lecture définitive. »"
+  },
+  {
+    "id": "art_plf2026",
+    "organisme": "Assemblée nationale",
+    "titre": "Projet de loi de finances pour 2026 : dossier législatif",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLF_2026",
+    "date_consultation": "2026-12-26",
+    "date_publication": "2026-02-19",
+    "type": "vote_parlementaire",
+    "note": "Trois engagements de responsabilité (art. 49.3) : 20 janvier, 23 janvier et 30 janvier 2026. Six motions rejetées (23 et 27 janvier, 2 février). Loi n° 2026-103 du 19 février 2026."
+  },
+  {
+    "id": "art_plfss2026",
+    "organisme": "Assemblée nationale",
+    "titre": "Projet de loi de financement de la sécurité sociale pour 2026 : dossier législatif",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLFSS_2026",
+    "date_consultation": "2026-12-26",
+    "date_publication": "2025-12-30",
+    "type": "vote_parlementaire",
+    "note": "« adopté par l'Assemblée nationale » en nouvelle lecture le 9 décembre 2025 et en lecture définitive le 16 décembre 2025, sans engagement de responsabilité. Loi n° 2025-1403 du 30 décembre 2025."
+  },
+  {
+    "id": "art_lcp_plfss2026",
+    "organisme": "LCP",
+    "titre": "Adoption définitive du budget de la Sécu : qui a voté quoi à l'Assemblée ?",
+    "url": "https://lcp.fr/actualites/adoption-definitive-du-budget-de-la-secu-qui-a-vote-quoi-a-l-assemblee-424736",
+    "date_consultation": "2026-12-26",
+    "date_publication": "2025-12-16",
+    "type": "presse",
+    "note": "16 décembre 2025 : « 247 voix \"pour\", 232 voix \"contre\", et 90 abstentions ». « C'est une première depuis qu'il n'y [a] plus de majorité absolue à l'Assemblée nationale, c'est-à-dire en 2022. Le projet de loi de financement de la Sécurité sociale a été adopté sans recours au 49.3. »"
+  },
+  {
+    "id": "art_an_fev2025",
+    "organisme": "Assemblée nationale",
+    "titre": "PLFSS pour 2025 (3e partie et ensemble) : rejet d'une motion de censure (art. 49.3 C)",
+    "url": "https://www.assemblee-nationale.fr/dyn/actualites-accueil-hub/projet-de-loi-de-financement-de-la-securite-sociale-pour-2025-depot-d-une-motion-de-censure-art.-49.3-c-sur-la-deuxieme-partie",
+    "date_consultation": "2026-12-26",
+    "date_publication": "2025-02-12",
+    "type": "vote_parlementaire",
+    "note": "Engagement de responsabilité le lundi 10 février 2025 sur la troisième partie et l'ensemble du PLFSS pour 2025 ; motion rejetée le mercredi 12 février 2025."
+  },
+  {
+    "id": "art_cj_plf2025",
+    "organisme": "Le Club des juristes",
+    "titre": "Projet de loi de finances 2025 : la motion de censure rejetée par l'Assemblée nationale",
+    "url": "https://www.leclubdesjuristes.com/en-bref/projet-de-loi-de-finances-2025-la-motion-de-censure-rejetee-par-lassemblee-nationale-9113/",
+    "date_consultation": "2026-12-26",
+    "date_publication": "2025-02-05",
+    "type": "presse",
+    "note": "5 février 2025 : motions déposées après le recours au 49.3 « sur le projet de loi de finances pour 2025 et le projet de loi de financement de la sécurité sociale pour 2025 » ; 128 députés ont voté la motion sur le budget de l'État."
+  },
+  {
+    "id": "art_venise_2025",
+    "organisme": "Commission de Venise (Conseil de l'Europe)",
+    "titre": "France : avis sur l'article 49.3 de la Constitution, CDL-AD(2025)025",
+    "url": "https://www.venice.coe.int/webforms/documents/default.aspx?pdffile=CDL-AD(2025)025-e",
+    "date_consultation": "2026-12-26",
+    "date_publication": "2025-06-16",
+    "type": "organisation_internationale",
+    "note": "Par. 54 : « This form of motion of confidence only exists in three Venice Commission members: France, the Republic of Moldova and Romania. » Par. 55 : « the use of Article 49.3 is not per se contrary to the principles of a democratic state […] provided that it is only exercised in defined areas and is supported by effective safeguards ». Par. 56, recommandations : seulement « after a thorough discussion in the National Assembly », pas pour les lois organiques, limiter la fréquence, exclure la combinaison avec l'article 47. Par. 48 : le 49.3 « removes the final vote of one chamber of parliament – the one with the decisive vote » ; nécessité pour un gouvernement minoritaire de disposer d'outils efficaces. Par. 40-41 : discussion en commission et vote du Sénat conservés. Par. 44 : outil contre l'obstruction. Par. 47 : en mars 2023, il a manqué 9 voix à la motion. Par. 50 : la clause « un autre texte par session » est « excessively broad »."
+  },
+  {
+    "id": "art_venise_2024",
+    "organisme": "Commission de Venise (Conseil de l'Europe)",
+    "titre": "Rapport sur les relations entre le Parlement et le Gouvernement : confiance et responsabilité, CDL-AD(2024)016",
+    "url": "https://www.venice.coe.int/webforms/documents/default.aspx?pdffile=CDL-AD(2024)016-e",
+    "date_consultation": "2026-12-26",
+    "date_publication": "2024-06-24",
+    "type": "organisation_internationale",
+    "note": "Par. 22 : en Allemagne, le Bundestag se prononce par un vote sur la loi et la confiance ; en Italie, le texte ne peut plus être modifié. Par. 27 : en Allemagne, une loi n'est « never considered \"adopted\" without a formal vote » ; l'état de nécessité législative « has never happened in practice ». Par. 39 : Italie, question de confiance posée sur « more than 170 laws » depuis 2008, « to accelerate the legislative process and avoid any parliamentary amendments », suivie d'un vote. Note 66 : en Espagne et au Portugal, la confiance ne peut pas porter sur une loi. Par. 45-48 : Roumanie et Moldavie ; en Roumanie, autant de fois par session que nécessaire."
+  },
+  {
+    "id": "art_loi_fondamentale",
+    "organisme": "Ministère fédéral allemand de la Justice",
+    "titre": "Basic Law for the Federal Republic of Germany",
+    "url": "https://www.gesetze-im-internet.de/englisch_gg/englisch_gg.html",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "Article 67 : le Bundestag ne renverse le chancelier « only by electing a successor ». Article 81 : état de nécessité législative ; un texte refusé par le Bundestag peut devenir loi avec l'accord du Bundesrat, pendant six mois au plus. Article 111 : sans budget voté, le gouvernement peut faire les dépenses nécessaires."
+  },
+  {
+    "id": "art_rferl",
+    "organisme": "Radio Free Europe Romania",
+    "titre": "Asumări, moțiuni, guverne demise",
+    "url": "https://romania.rferl.org/a/scurta-istorie-asumari-motiuni-in-imagini/32607798.html",
+    "date_consultation": "2026-12-26",
+    "date_publication": "2023-09-26",
+    "type": "presse",
+    "note": "« 24 de asumări ale răspunderii Guvernului » ; « Există un singur guvern al României de după 1989 care a fost demis prin moțiune depusă după asumarea răspunderii […] în 2020 »."
+  },
+  {
+    "id": "art_espagne",
+    "organisme": "Ministère espagnol des Finances",
+    "titre": "Acuerdo por el que se establecen los criterios de aplicación para 2027 de la prórroga de los PGE vigentes en 2026",
+    "url": "https://www.hacienda.gob.es/es-ES/Prensa/Noticias/Paginas/2026/20261221-NP-PRORROGA-PGE-2027.aspx",
+    "date_consultation": "2026-12-26",
+    "date_publication": "2026-12-21",
+    "type": "declaration",
+    "note": "Article 134 de la Constitution espagnole : « si al llegar el 1 de enero no hay una nueva Ley de Presupuestos, se considerarán automáticamente prorrogadas las cuentas públicas del ejercicio anterior ». Accord sur la prolongation, pour 2027, du budget en vigueur en 2026."
+  },
+  {
+    "id": "art_igf_2026",
+    "organisme": "Inspection générale des finances",
+    "titre": "Effets d'une application prolongée de la loi spéciale en 2027",
+    "url": "https://www.vie-publique.fr/files/rapport/pdf/304381.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "« en supposant une année complète sous l'empire de la loi spéciale, le solde public se dégraderait au minimum de 0,5 point de PIB par rapport à 2026 » (p. 19). Le gel du barème de l'impôt sur le revenu « représenterait une hausse de recettes estimée à 3,7 Md€ pour l'État » (p. 33). Synthèse, p. 1-2 : secteurs touchés (défense, bâtiment, agriculture, recherche) ; « là où un rattrapage a été possible les années précédentes en raison de la courte période d'application de la loi spéciale ». « S'il n'appartient pas à ce rapport de se prononcer sur le recours à tel outil politique et juridique pour adopter le projet de loi de finances […] »."
+  },
+  {
+    "id": "art_senat_ls",
+    "organisme": "Sénat, commission des finances",
+    "titre": "L'essentiel sur le projet de loi spéciale pour 2026",
+    "url": "https://www.senat.fr/rap/l25-249/l25-249-syn.pdf",
+    "date_consultation": "2026-12-26",
+    "date_publication": "2025-12-23",
+    "type": "rapport_institutionnel",
+    "note": "« Pour la deuxième année consécutive, le Gouvernement présente un projet de loi spéciale permettant d'autoriser la perception des impôts et le recours à l'emprunt dans l'attente de l'adoption de la loi de finances ». Dépenses par décret, limitées aux « services votés », le « minimum de crédits que le Gouvernement juge indispensable ». Budget non promulgué avant le 31 décembre à trois reprises avant 2025 : 1962, 1979, 2024."
+  },
+  {
+    "id": "art_senat_ls_dossier",
+    "organisme": "Sénat",
+    "titre": "Projet de loi spéciale prévue par l'article 45 de la LOLF : dossier législatif",
+    "url": "https://www.senat.fr/dossier-legislatif/pjl25-248.html",
+    "date_consultation": "2026-12-26",
+    "date_publication": "2025-12-26",
+    "type": "vote_parlementaire",
+    "note": "« adopté définitivement par le Sénat le 23 décembre 2025 » ; loi n° 2025-1316 du 26 décembre 2025."
+  },
+  {
+    "id": "art_ofce_ls",
+    "organisme": "OFCE",
+    "titre": "Après la censure : impact de la loi spéciale pour 2025",
+    "url": "https://www.ofce.sciences-po.fr/blog2024/fr/2024/20241222_LS/index.html",
+    "date_consultation": "2026-12-26",
+    "date_publication": "2024-12-22",
+    "type": "etude",
+    "note": "« En supposant que la motion de censure et la Loi spéciale n'aient pas d'effets négatifs induits sur la croissance […], le déficit public que nous attendions à -5,3 % du PIB en 2025 avec le PLF 2025 passerait à -6,1 % du PIB malgré une croissance du PIB plus élevée (de 0,8 % à 1,4 %) en raison de la moindre consolidation budgétaire. » Si ces effets négatifs annulent le gain : déficit de 6,4 % et croissance de 0,8 %."
+  },
+  {
+    "id": "art_becher_2017",
+    "organisme": "West European Politics (Becher, Brouard, Guinaudeau)",
+    "titre": "Prime ministers and the electoral cost of using the confidence vote in legislative bargaining: evidence from France",
+    "url": "https://www.iast.fr/node/99120",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "Résumé : « Analysing time series data from France 1979–2008, it is found that prime ministers experience a considerable drop in approval after their use of the confidence vote that is not accounted for by standard economic and political covariates. The effect size is similar to a 1 per cent decline in economic growth. »"
+  },
+  {
+    "id": "art_becher_2022",
+    "organisme": "American Journal of Political Science (Becher, Brouard)",
+    "titre": "Executive Accountability Beyond Outcomes: Experimental Evidence on Public Evaluations of Powerful Prime Ministers",
+    "url": "https://publications.ut-capitole.fr/id/eprint/32347/",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "Expériences par sondage en France. Résumé : « the average popularity gain of using the confidence procedure over not delivering the policy is modest. Moreover, in some contexts executives are strictly better off not legislating rather than applying force. »"
+  },
+  {
+    "id": "art_elabe_2025",
+    "organisme": "Elabe pour BFMTV",
+    "titre": "Les Français et la déclaration de politique générale",
+    "url": "https://elabe.fr/wp-content/uploads/2025/10/14102025_elabe_bfmtv_les-francais-et-la-declaration-de-politique-generale-1.pdf",
+    "date_consultation": "2026-12-26",
+    "date_publication": "2025-10-15",
+    "type": "etude",
+    "note": "p. 7 : « Le renoncement à l'utilisation de l'article 49.3 de la Constitution » : 82 % favorables, 18 % opposés. Annonce faite par le Premier ministre à l'Assemblée le 14 octobre 2025."
+  },
+  {
+    "id": "art_cevipof_2026",
+    "organisme": "Sciences Po, CEVIPOF (OpinionWay)",
+    "titre": "Baromètre de la confiance politique, vague 17",
+    "url": "https://www.sciencespo.fr/cevipof/sites/sciencespo.fr.cevipof/files/Barometre_confiance_CEVIPOFVague17_fev2026_vd1.pdf",
+    "date_consultation": "2026-12-26",
+    "date_publication": "2026-02-09",
+    "type": "etude",
+    "note": "Q22, « la démocratie fonctionne » très bien ou assez bien : France 23 %, Allemagne 52 %, Italie 40 %, Royaume-Uni 54 %, Roumanie 24 %. Confiance dans la chambre des députés : France 20 %, Allemagne 43 %, Italie 32 %, Royaume-Uni 39 %, Roumanie 22 %. q4v17 : sans majorité absolue, le rôle du Parlement est « affaibli » pour 52 %, « renforcé » pour 31 %. q6v17 : 49 % veulent revenir à une majorité nette, 26 % aller plus loin dans la recherche de compromis. Enquêtes en ligne, 12 janvier - 23 février 2026 ; 3 166 personnes en France."
   }
 ]

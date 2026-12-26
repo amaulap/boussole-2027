@@ -1,0 +1,20 @@
+{
+  "id": "logement_dpe_gain_isolation",
+  "titre": "Baisse de consommation mesurée après des travaux d'isolation",
+  "unite": "% de consommation en moins",
+  "serie": [
+    {
+      "periode": "Maison chauffée à l'électricité",
+      "valeur": 5.0
+    },
+    {
+      "periode": "Maison chauffée au gaz",
+      "valeur": 6.6
+    }
+  ],
+  "source_ids": [
+    "dpe_insee_isolation"
+  ],
+  "nature": "fait",
+  "note_methodo": "Relevés de compteurs de maisons occupées par leur propriétaire. L'étude ne porte ni sur les logements loués, ni sur les rénovations complètes, et ne mesure pas le gain de confort."
+}

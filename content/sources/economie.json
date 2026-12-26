@@ -527,5 +527,275 @@
     "date_consultation": "2026-12-26",
     "type": "texte_juridique",
     "note": "« The EU is Mercosur's second-biggest trade in goods partner, after China »."
+  },
+  {
+    "id": "cho_sp_are",
+    "organisme": "Service-public.gouv.fr",
+    "titre": "Allocation d'aide au retour à l'emploi (ARE), fiche F38881",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F38881",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "6 mois travaillés (130 jours ou 910 heures) dans les 24 derniers mois, 36 à partir de 55 ans ; 5 mois pour une première demande depuis le 1er avril 2026. « une partie fixe égale à 13,18 € et une partie variable, égale à 40,4 % du salaire journalier de référence » ; « ne peut pas être inférieure à 57 % et ne peut pas être supérieure à 70 % du SJR » ; montant net minimal 32,13 € par jour. Baisse de 30 % à partir du 7e mois si l'ancien salaire dépasse 4 857,81 € brut par mois. Durée maximale : 548 jours avant 55 ans. France Travail et l'Unédic indiquent 75 %."
+  },
+  {
+    "id": "cho_sp_rupture",
+    "organisme": "Service-public.gouv.fr",
+    "titre": "Rupture conventionnelle : les nouvelles durées d'indemnisation au 1er septembre 2026",
+    "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18945",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "Cite la loi n° 2026-470 du 11 juin 2026 et l'arrêté du 19 juin 2026 qui agrée l'avenant. Après une rupture conventionnelle : 15 mois avant 55 ans, 20,5 mois à partir de 55 ans ; 20 et 30 mois outre-mer."
+  },
+  {
+    "id": "cho_code_rupture",
+    "organisme": "Code du travail numérique",
+    "titre": "Rupture conventionnelle et chômage : les nouvelles durées d'indemnisation à partir du 1er septembre 2026",
+    "url": "https://code.travail.gouv.fr/actualite/rupture-conventionnelle-et-chomage-les-nouvelles-durees-dindemnisation-a-partir-du-1er-septembre-2026",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "Durées maximales : 18 mois avant 55 ans, 22,5 mois à 55 et 56 ans, 27 mois à partir de 57 ans ; après une rupture conventionnelle, 15 mois, puis 20,5 mois. Les plus de 55 ans peuvent demander une prolongation à France Travail."
+  },
+  {
+    "id": "cho_senat_rupture",
+    "organisme": "Sénat",
+    "titre": "L'essentiel sur le projet de loi relatif à l'assurance chômage (ruptures conventionnelles)",
+    "url": "https://www.senat.fr/lessentiel/pjl25-470.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "Avenant du 25 février 2026, signé par toutes les organisations d'employeurs et tous les syndicats sauf la CGT et la CFE-CGC. Article unique rejeté par l'Assemblée en première lecture, rétabli par la commission du Sénat. 514 000 ruptures conventionnelles en 2024 ; 19 % des nouveaux allocataires et 26 % des dépenses d'allocation (9,4 Md€). Économie attendue : 940 M€ par an en régime de croisière."
+  },
+  {
+    "id": "cho_senat_rap",
+    "organisme": "Sénat, commission des affaires sociales",
+    "titre": "Rapport n° 488 sur le projet de loi relatif à l'assurance chômage",
+    "url": "https://www.senat.fr/rap/l25-488/l25-4881.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "« contrairement au licenciement, la rupture conventionnelle ne nécessite pas de motif ou de justification. Elle permettrait également de limiter les conflits au sein de l'entreprise »."
+  },
+  {
+    "id": "cho_tissot_vote",
+    "organisme": "Éditions Tissot",
+    "titre": "Rupture conventionnelle : la loi réduisant la durée d'indemnisation chômage est publiée",
+    "url": "https://www.editions-tissot.fr/actualite/droit-du-travail/rupture-conventionnelle-reduction-de-la-duree-dindemnisation-chomage-adoptee",
+    "date_consultation": "2026-12-26",
+    "type": "presse",
+    "note": "« après le vote du projet de loi en seconde lecture devant l'Assemblée nationale le 2 juin 2026, sa publication au Journal officiel est intervenue vendredi 12 juin »"
+  },
+  {
+    "id": "cho_unedic_montant",
+    "organisme": "Unédic",
+    "titre": "Le montant d'indemnisation chômage au 1er trimestre 2026",
+    "url": "https://www.unedic.org/publications/le-montant-dindemnisation-chomage-au-1er-trimestre-2026",
+    "date_consultation": "2026-12-26",
+    "date_publication": "2026-09-23",
+    "type": "statistique_officielle",
+    "note": "PDF, p. 1 : allocation nette moyenne de 1 055 € par mois ; 820 € pour ceux qui travaillent en même temps, 1 152 € pour les autres ; 2,6 millions d'indemnisés sur 3,8 millions pris en charge. « 54 % touchent une indemnisation inférieure à 1 000 € nets mensuels ». Répartition : 17 % sous 500 €, 37 % de 500 à 1 000 €, 30 % de 1 000 à 1 500 €, 9 % de 1 500 à 2 000 €, 3 %, 1 % et 2 % au-delà. Le total est inférieur à 100 % en raison des arrondis. Notre calcul : 30 + 9 = 39 % entre 1 000 et 2 000 €. Femmes 971 €, hommes 1 135 €."
+  },
+  {
+    "id": "cho_unedic_eval",
+    "organisme": "Unédic",
+    "titre": "Réforme 2019-2021 : principaux enseignements de l'évaluation",
+    "url": "https://unedic.org/storage/uploads/2025/04/03/Synthese-Principaux-enseignements-de-l-evaluation_uid_67ee965e4dfb9.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "p. 5 : « À la fin du 3e trimestre 2024, la France comptait 6,2 millions de demandeurs d'emploi inscrits à France Travail. Parmi eux, 3,8 millions étaient « allocataires » [...] 2,6 millions étaient « indemnisés » (c'est-à-dire ont effectivement reçu une allocation) au titre du dernier jour du trimestre ». Notre calcul : 3,8 / 6,2 = 61 % ; 2,6 / 6,2 = 42 %. Emploi dans les six mois : de 52 % à 56-58 % avec le nouveau calcul. Effets attendus : 190 000 personnes par an sans droit dans l'année à cause des 6 mois exigés, 285 000 indemnisées plus tard."
+  },
+  {
+    "id": "cho_unedic_entrees",
+    "organisme": "Unédic",
+    "titre": "Les entrées à l'Assurance chômage au 1er trimestre 2026",
+    "url": "https://www.unedic.org/publications/les-entrees-a-lassurance-chomage-au-1er-trimestre-2026",
+    "date_consultation": "2026-12-26",
+    "type": "statistique_officielle",
+    "note": "426 100 entrées ; durée potentielle moyenne de 493 jours, soit 16 mois ; les allocataires consomment en moyenne 60 % de leur droit ; origine : fin de CDD 27 %, licenciement pour motif personnel 23 %, rupture conventionnelle 20 %, fin de mission d'intérim 11 %, licenciement économique 9 %."
+  },
+  {
+    "id": "cho_unedic_prev",
+    "organisme": "Unédic",
+    "titre": "Situation financière de l'assurance chômage à horizon 2028, prévisions d'octobre 2026",
+    "url": "https://www.unedic.org/publications/previsions-financieres-de-lunedic-octobre-2026",
+    "date_consultation": "2026-12-26",
+    "date_publication": "2026-10-21",
+    "type": "rapport_institutionnel",
+    "note": "p. 12, graphique 10 : solde de 2008 à 2028 ; « en 2026, le solde prévu est de -2,3 Md€. Sans les prélèvements État de 4,1 Md€, le solde serait de +1,8 Md€ ». p. 13 : dette de 63,6 Md€ en 2021, 59,2 Md€ fin 2025, 61,5 Md€ prévus fin 2026 ; tableau 4 : allocations et aides 38,1 Md€ sur 46,6 Md€ de dépenses en 2026, France Travail 5,2 Md€, caisses de retraite 2,4 Md€, intérêts 0,7 Md€. Chômage prévu à 8,6 % fin 2026, 8,8 % fin 2027 et fin 2028."
+  },
+  {
+    "id": "cho_unedic_cp",
+    "organisme": "Unédic",
+    "titre": "Prévisions financières de l'Assurance chômage, communiqué d'octobre 2026",
+    "url": "https://www.unedic.org/actualites/previsions-financieres-de-lassurance-chomage-lunedic-confirme-quun-prelevement-de-2-mdeur-maintiendrait-lassurance-chomage-dans-le-rouge-en-2027",
+    "date_consultation": "2026-12-26",
+    "date_publication": "2026-10-21",
+    "type": "rapport_institutionnel",
+    "note": "« réformes successives qui représenteront 9 Md€ d'économies par an dès 2028 » ; 12 Md€ prélevés par l'État de 2023 à 2026 ; un prélèvement de 2 Md€ en 2027 ferait passer le solde de +1,4 à -0,6 Md€ ; recettes : contributions des entreprises et part de la CSG."
+  },
+  {
+    "id": "cho_senat_plf27",
+    "organisme": "Sénat, commission des finances",
+    "titre": "Rapport n° 284 sur le projet de loi de finances pour 2027, nouvelle lecture",
+    "url": "https://www.senat.fr/rap/r26-284/r26-2841.pdf",
+    "date_consultation": "2026-12-26",
+    "date_publication": "2026-12-16",
+    "type": "rapport_institutionnel",
+    "note": "Texte considéré comme adopté par l'Assemblée (article 49.3) : « rétablir un prélèvement de 2 milliards d'euros sur les excédents de l'Unédic, augmentant ainsi ce prélèvement de 600 millions d'euros malgré les votes du Sénat »."
+  },
+  {
+    "id": "cho_te_budget",
+    "organisme": "Toute l’Europe",
+    "titre": "Les budgets 2027 de l'État et de la Sécurité sociale définitivement adoptés",
+    "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/les-budgets-2027-de-l-etat-et-de-la-securite-sociale-definitivement-adoptes/",
+    "date_consultation": "2026-12-26",
+    "type": "presse",
+    "note": "Budgets définitivement adoptés le vendredi 18 décembre 2026, après le rejet des dernières motions de censure. Le Conseil constitutionnel doit encore se prononcer. La CSG « sera relevée de 6,2 % à 9,2 %. Les allocations chômage […] subiront la même augmentation »."
+  },
+  {
+    "id": "cho_unedic_2023",
+    "organisme": "Unédic",
+    "titre": "Premiers effets de la réforme 2023 de contracyclicité",
+    "url": "https://www.unedic.org/publications/reforme-2023-premiers-effets-de-la-reforme-de-contracyclicite",
+    "date_consultation": "2026-12-26",
+    "date_publication": "2025-12-18",
+    "type": "rapport_institutionnel",
+    "note": "p. 1 : 4,5 Md€ de moindres dépenses par an à l'horizon 2027. p. 2 et 7 : durée réellement indemnisée -14 %, durée potentielle -20 % (moins de 53 ans) ; « indemnisés en moyenne 10 mois, pour une durée potentielle moyenne de 15 mois ». p. 9 : fins de droit de 43 000 (mars 2023) à 71 000 (mars 2025), +65 % ; le résumé p. 2 écrit 41 000 et 70 000. Autour de 30 % des entrants atteignent la fin de leur droit. p. 11 : au second semestre 2022, trois mois après la fin de droit (moins de 59 ans), 31 % ont un emploi salarié, 18 % le RSA, 11 % l'ASS ; 267 000 allocataires de l'ASS fin 2024 ; l'ASS demande cinq ans de travail sur dix ans. La durée est allongée si le chômage atteint 9 % ou monte d'au moins 0,8 point en un trimestre. « Des travaux plus approfondis sont en cours pour évaluer les effets de la réforme sur les parcours des allocataires (reprise d'emploi [...]), qui nécessitent plus de recul »."
+  },
+  {
+    "id": "cho_cae_90",
+    "organisme": "Conseil d'analyse économique",
+    "titre": "Mesurer l'efficacité de l'assurance chômage, note n° 90",
+    "url": "https://cae-eco.fr/static/pdf/CAE090_Assurance-chomage_260414.pdf",
+    "date_consultation": "2026-12-26",
+    "date_publication": "2026-04-14",
+    "type": "etude",
+    "note": "p. 8 : « nous faisons l'hypothèse que, lorsque la durée d'indemnisation diminue de 10 %, la durée de chômage diminue de 2,7 % » ; « pour un euro économisé [...] 50 centimes d'économies supplémentaires » ; effets sur les salaires retrouvés « faibles, parfois faiblement négatifs et parfois faiblement positifs ». p. 6 : la consommation chute d'environ 10 % à la perte d'emploi et de 25 % quand les indemnités arrivent à échéance. p. 7 : public touché par les conditions d'accès, 33 ans d'âge médian, salaire médian d'environ 1 200 €. p. 8, recommandation 3 : en cas de réforme, ne pas durcir les conditions d'éligibilité. p. 10 : la réforme combinant 8 mois sur 20 a été abandonnée en juillet 2024 ; la durée maximale passait de 18 à 15 mois. Tableau 1, p. 12 : passer de 6 à 8 mois, 446 à 511 M€ ; baisser le plafond à 2 500 €, 1 144 à 1 495 M€ ; durée des 55-57 ans, 112 à 165 M€. Taux de remplacement net moyen : 70 %. p. 13 : après une rupture conventionnelle, 25 % de cadres contre 10 %, allocation moyenne de 1 590 € contre 1 170 €. Introduction : la France « ne se montre pas plus généreuse que ses voisins sur les paramètres clé du système (montant, durée, conditions d'accès) », sauf pour le plafond."
+  },
+  {
+    "id": "cho_cae_131",
+    "organisme": "Conseil d'analyse économique",
+    "titre": "Conditions d'affiliation à l'assurance chômage : effets budgétaires de trois scénarios, Focus n° 131",
+    "url": "https://cae-eco.fr/static/pdf/Focus_131_Eligibilite_260414.pdf",
+    "date_consultation": "2026-12-26",
+    "date_publication": "2026-04-14",
+    "type": "etude",
+    "note": "Tableau 5 : réduire la période de référence de 24 à 20 mois économise 2 226 M€ par l'effet sur la durée des droits (plafond de 18 à 15 mois) et 85 M€ par l'effet sur l'accès. « ordres de grandeur, reposant sur des hypothèses simplificatrices ». « 1,46 milliards d'euros d'économies mécaniques, 367 millions […] liés à une baisse des entrées au chômage et 404 millions […] liées à la hausse du retour à l'emploi »."
+  },
+  {
+    "id": "cho_comite",
+    "organisme": "Comité d’évaluation de la réforme de l’assurance chômage",
+    "titre": "Rapport final d'évaluation de la réforme 2019-2021",
+    "url": "https://www.vie-publique.fr/files/rapport/pdf/298088.pdf",
+    "date_consultation": "2026-12-26",
+    "date_publication": "2025-04-03",
+    "type": "rapport_institutionnel",
+    "note": "Synthèse, p. 2 : allocation journalière -18 % en moyenne pour les personnes touchées par le nouveau calcul. Conclusions, p. 74-76 : la réforme de 2023, « non évaluée ici » ; les mesures « ont accéléré le retour à l'emploi » ; elles « n'ont pas provoqué d'allongement de la durée des emplois repris, et ont donc vraisemblablement renforcé la précarité des allocataires concernés » ; la dégressivité accélère le retour à l'emploi « sans pour autant dégrader la qualité de l'emploi salarié retrouvé » ; les travaux ne permettent pas de conclure sur l'emploi et le chômage de tout le pays. Bonus-malus : environ 18 000 entreprises, taux de séparation en baisse de 2,5 points, contrats plus longs d'un jour, pas d'effet mesurable sur l'emploi."
+  },
+  {
+    "id": "cho_es550",
+    "organisme": "Insee, Économie et Statistique n° 550",
+    "titre": "Étaler le versement des allocations chômage : quels effets sur le retour à l'emploi ? (Le Bihan et Fabre)",
+    "url": "https://www.insee.fr/fr/statistiques/fichier/9066566/01_ES550_LeBihan-Fabre_FR.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "Accès à l'emploi dans les six mois : de 55 % à environ 60 %. « Cet effet est porté par les contrats courts (de moins de six mois), la réforme n'ayant pas entraîné d'accès plus rapide à un contrat temporaire de plus de six mois ou vers un CDI. » Les auteurs travaillent à l'Unédic."
+  },
+  {
+    "id": "cho_ppl",
+    "organisme": "Assemblée nationale",
+    "titre": "Proposition de loi n° 1791 portant réforme de l'assurance chômage",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b1791_proposition-loi.pdf",
+    "date_consultation": "2026-12-26",
+    "date_publication": "2025-09-16",
+    "type": "texte_juridique",
+    "note": "Déposée le 16 septembre 2025 : 8 mois travaillés sur les 20 derniers avant 55 ans, durée maximale ramenée de 18 à 15 mois."
+  },
+  {
+    "id": "cho_europinfo",
+    "organisme": "Unédic",
+    "titre": "Europ'Info 2026 : l'assurance chômage en Europe",
+    "url": "https://www.unedic.org/publications/europ-info-2026-l-assurance-chomage-en-europe",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "Règles au 1er juillet 2026. p. 6-7, durées maximales hors mesures d'âge : Royaume-Uni 6 mois, Irlande 9, Allemagne et Luxembourg 12, Suède 14, France, Portugal et Finlande 18, Suisse 18,5, Belgique, Danemark, Espagne, Italie, Norvège et Pays-Bas 24. La Belgique avait une durée en principe illimitée avant 2026. p. 5, travail minimal : Italie 3 mois sur 48, France 6 sur 24, Allemagne 12 sur 30, Espagne 12 sur 72. p. 9, à partir de 58 ans : Allemagne 24 mois, France 27."
+  },
+  {
+    "id": "cho_ocde_taux",
+    "organisme": "OCDE",
+    "titre": "Taux de remplacement net du revenu au chômage (base impôts et prestations)",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.JAI,DSD_TAXBEN_NRR@DF_NRR,/.NHIDU..S_C0..AW67+AW100..M2.NO.NO.A?startPeriod=2024",
+    "date_consultation": "2026-12-26",
+    "type": "organisation_internationale",
+    "note": "Personne seule sans enfant, 2e mois de chômage, sans aide sociale ni aide au logement, 2025. Ancien salaire égal au salaire moyen : Portugal 87, Luxembourg 86, France 68, Belgique 61, Italie 61, Allemagne 60, Autriche 55, Suède 52, Espagne 52, Finlande 43, Pologne 29, Irlande 28 ; OCDE 54. Ancien salaire égal à 67 % du salaire moyen : Luxembourg 85, Portugal 82, Belgique 79, Espagne 77, Suède 71, France 66, Italie 66, Allemagne 60 ; OCDE 62."
+  },
+  {
+    "id": "cho_insee_t3",
+    "organisme": "Insee",
+    "titre": "Le chômage au troisième trimestre 2026, Informations rapides n° 270",
+    "url": "https://www.insee.fr/fr/statistiques/fichier/version-html/9118603/IR270_Chomage_3T2026.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "statistique_officielle",
+    "note": "« Le taux de chômage est quasi stable (-0,1 point) au troisième trimestre 2026, à 8,2 % » ; 2,6 millions de personnes. Les bénéficiaires du RSA et les jeunes inscrits à France Travail « contribuent pour un peu moins de la moitié de la hausse du taux de chômage » sur sept trimestres."
+  },
+  {
+    "id": "cho_insee_pauvrete",
+    "organisme": "Insee",
+    "titre": "Niveau de vie et pauvreté en 2024, Insee Première n° 2117",
+    "url": "https://www.insee.fr/fr/statistiques/fichier/9019316/ip2117.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "statistique_officielle",
+    "note": "Taux de pauvreté des chômeurs : 36,1 % en 2024, comme en 2023 ; ensemble de la population : 15,4 %. Chômeurs au sens de l'enquête, indemnisés ou non."
+  },
+  {
+    "id": "cho_riphahn",
+    "organisme": "Riphahn et Schrader, ILR Review",
+    "titre": "Institutional Reforms of 2006 and the Dramatic Rise in Old-Age Employment in Germany",
+    "url": "https://cris.fau.de/publications/224625373",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "Résumé : après la baisse des durées d'indemnisation des travailleurs âgés en Allemagne en 2006, les groupes touchés ont « lower job exit rates, higher rates of finding a job, higher propensity to remain employed », comparés aux 40-44 ans."
+  },
+  {
+    "id": "cho_missouri",
+    "organisme": "Johnston et Mas, Journal of Political Economy",
+    "titre": "Potential Unemployment Insurance Duration and Labor Supply: The Individual and Market-Level Response to a Benefit Cut",
+    "url": "https://ideas.repec.org/a/ucp/jpolec/doi10.1086-699973.html",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "Résumé : baisse de 16 semaines de la durée maximale au Missouri ; un mois de durée maximale en moins réduit de 0,45 mois l'indemnisation et de 0,25 mois la période sans emploi ; baisse du taux de chômage, sans évincer les autres chômeurs."
+  },
+  {
+    "id": "cho_nekoei",
+    "organisme": "Nekoei et Weber, American Economic Review",
+    "titre": "Does Extending Unemployment Benefits Improve Job Quality?",
+    "url": "https://ideas.repec.org/a/aea/aecrev/v107y2017i2p527-61.html",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "Résumé : en Autriche, allonger la durée d'indemnisation a augmenté le salaire du nouvel emploi. L'étude mesure un allongement, pas une réduction."
+  },
+  {
+    "id": "cho_cohen",
+    "organisme": "Cohen et Ganong, AER: Insights",
+    "titre": "Disemployment Effects of Unemployment Insurance: A Meta-Analysis",
+    "url": "https://www.aeaweb.org/doi/10.1257/aeri.20240441",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "Les résultats statistiquement significatifs sont huit fois plus souvent publiés ; une fois ce biais corrigé, l'effet moyen des allocations sur la durée du chômage est réduit d'un tiers, mais il reste."
+  },
+  {
+    "id": "cho_ft_montant",
+    "organisme": "France Travail",
+    "titre": "Comment est calculé le montant de mon allocation ?",
+    "url": "https://www.francetravail.fr/faq/candidat/mes-allocations---mes-aides/lallocation-chomage-lessentiel-a/comment-est-calcule-le-montant-d.html",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "« France Travail vous verse le montant le plus favorable, dans la limite de 75 % du salaire journalier de référence. »"
+  },
+  {
+    "id": "cho_weka_csg",
+    "organisme": "Weka",
+    "titre": "Le PLFSS 2027 définitivement adopté",
+    "url": "https://www.weka.fr/actualite/sanitaire-et-social/article/le-plfss-2027-definitivement-adopte-232344/",
+    "date_consultation": "2026-12-26",
+    "type": "presse",
+    "note": "« À compter du 1er janvier 2027, le taux normal de CSG applicable aux allocations chômage (6,2 % jusqu’à présent) est aligné sur celui des revenus d’activité (9,2 %). Les allocataires exonérés ou relevant d’un taux réduit ne sont pas concernés. »"
   }
 ]

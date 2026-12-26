@@ -1,0 +1,152 @@
+{
+  "id": "sante_reste_a_charge_habitant_ue",
+  "titre": "Dépenses de santé payées directement par les ménages, par habitant et par an",
+  "unite": "euros corrigés des prix",
+  "serie": [
+    {
+      "periode": "2010",
+      "valeur": 362
+    },
+    {
+      "periode": "2011",
+      "valeur": 371
+    },
+    {
+      "periode": "2012",
+      "valeur": 375
+    },
+    {
+      "periode": "2013",
+      "valeur": 388
+    },
+    {
+      "periode": "2014",
+      "valeur": 392
+    },
+    {
+      "periode": "2015",
+      "valeur": 396
+    },
+    {
+      "periode": "2016",
+      "valeur": 399
+    },
+    {
+      "periode": "2017",
+      "valeur": 405
+    },
+    {
+      "periode": "2018",
+      "valeur": 404
+    },
+    {
+      "periode": "2019",
+      "valeur": 418
+    },
+    {
+      "periode": "2020",
+      "valeur": 401
+    },
+    {
+      "periode": "2021",
+      "valeur": 416
+    },
+    {
+      "periode": "2022",
+      "valeur": 432
+    },
+    {
+      "periode": "2023",
+      "valeur": 441
+    },
+    {
+      "periode": "2024",
+      "valeur": 457
+    }
+  ],
+  "source_ids": [
+    "fra_eurostat_habitant"
+  ],
+  "nature": "fait",
+  "note_methodo": "Moyenne sur tous les habitants, malades ou non. Les montants sont corrigés des écarts de prix entre pays (standard de pouvoir d’achat), pas de l’inflation dans le temps. Un montant faible peut venir d’un bon remboursement, mais aussi de soins moins chers ou moins nombreux. En corrigeant avec les prix de la santé, la DREES trouve 490 euros en France et 590 en moyenne dans l’Union européenne.",
+  "comparaisons_ue": [
+    {
+      "pays": "UE27",
+      "valeur": 614,
+      "periode": "2024",
+      "source_id": "fra_eurostat_habitant"
+    },
+    {
+      "pays": "HR",
+      "valeur": 195,
+      "periode": "2024",
+      "source_id": "fra_eurostat_habitant"
+    },
+    {
+      "pays": "LU",
+      "valeur": 433,
+      "periode": "2024",
+      "source_id": "fra_eurostat_habitant"
+    },
+    {
+      "pays": "PL",
+      "valeur": 433,
+      "periode": "2024",
+      "source_id": "fra_eurostat_habitant"
+    },
+    {
+      "pays": "SE",
+      "valeur": 613,
+      "periode": "2024",
+      "source_id": "fra_eurostat_habitant"
+    },
+    {
+      "pays": "NL",
+      "valeur": 623,
+      "periode": "2024",
+      "source_id": "fra_eurostat_habitant"
+    },
+    {
+      "pays": "DE",
+      "valeur": 643,
+      "periode": "2024",
+      "source_id": "fra_eurostat_habitant"
+    },
+    {
+      "pays": "ES",
+      "valeur": 712,
+      "periode": "2024",
+      "source_id": "fra_eurostat_habitant"
+    },
+    {
+      "pays": "IT",
+      "valeur": 741,
+      "periode": "2024",
+      "source_id": "fra_eurostat_habitant"
+    },
+    {
+      "pays": "EL",
+      "valeur": 784,
+      "periode": "2024",
+      "source_id": "fra_eurostat_habitant"
+    },
+    {
+      "pays": "BG",
+      "valeur": 822,
+      "periode": "2024",
+      "source_id": "fra_eurostat_habitant"
+    },
+    {
+      "pays": "PT",
+      "valeur": 931,
+      "periode": "2024",
+      "source_id": "fra_eurostat_habitant"
+    },
+    {
+      "pays": "BE",
+      "valeur": 1065,
+      "periode": "2024",
+      "source_id": "fra_eurostat_habitant"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "economie_chomage_taux_europe",
+  "titre": "Part de l'ancien revenu net gardée au deuxième mois de chômage",
+  "unite": "%",
+  "serie": [
+    {
+      "periode": "2025",
+      "valeur": 68
+    }
+  ],
+  "source_ids": [
+    "cho_ocde_taux"
+  ],
+  "nature": "fait",
+  "note_methodo": "Calcul de l'OCDE sur un cas type : personne seule sans enfant, qui gagnait le salaire moyen de son pays, sans aide sociale ni aide au logement. Le classement change avec le salaire. Pays-Bas et Danemark : pas de donnée 2025.",
+  "comparaisons_ue": [
+    {
+      "pays": "PT",
+      "valeur": 87,
+      "periode": "2025",
+      "source_id": "cho_ocde_taux"
+    },
+    {
+      "pays": "LU",
+      "valeur": 86,
+      "periode": "2025",
+      "source_id": "cho_ocde_taux"
+    },
+    {
+      "pays": "BE",
+      "valeur": 61,
+      "periode": "2025",
+      "source_id": "cho_ocde_taux"
+    },
+    {
+      "pays": "IT",
+      "valeur": 61,
+      "periode": "2025",
+      "source_id": "cho_ocde_taux"
+    },
+    {
+      "pays": "DE",
+      "valeur": 60,
+      "periode": "2025",
+      "source_id": "cho_ocde_taux"
+    },
+    {
+      "pays": "AT",
+      "valeur": 55,
+      "periode": "2025",
+      "source_id": "cho_ocde_taux"
+    },
+    {
+      "pays": "SE",
+      "valeur": 52,
+      "periode": "2025",
+      "source_id": "cho_ocde_taux"
+    },
+    {
+      "pays": "ES",
+      "valeur": 52,
+      "periode": "2025",
+      "source_id": "cho_ocde_taux"
+    },
+    {
+      "pays": "FI",
+      "valeur": 43,
+      "periode": "2025",
+      "source_id": "cho_ocde_taux"
+    },
+    {
+      "pays": "PL",
+      "valeur": 29,
+      "periode": "2025",
+      "source_id": "cho_ocde_taux"
+    },
+    {
+      "pays": "IE",
+      "valeur": 28,
+      "periode": "2025",
+      "source_id": "cho_ocde_taux"
+    }
+  ]
+}

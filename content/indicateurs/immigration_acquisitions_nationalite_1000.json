@@ -1,0 +1,45 @@
+{
+  "id": "immigration_acquisitions_nationalite_1000",
+  "titre": "Personnes ayant obtenu la nationalité de leur pays de résidence, 2024",
+  "unite": "pour 1 000 habitants",
+  "serie": [
+    {
+      "periode": "Suède",
+      "valeur": 6.0
+    },
+    {
+      "periode": "Espagne",
+      "valeur": 5.2
+    },
+    {
+      "periode": "Belgique",
+      "valeur": 5.1
+    },
+    {
+      "periode": "Italie",
+      "valeur": 3.7
+    },
+    {
+      "periode": "Allemagne",
+      "valeur": 3.5
+    },
+    {
+      "periode": "Pays-Bas",
+      "valeur": 3.3
+    },
+    {
+      "periode": "Moyenne UE",
+      "valeur": 2.6
+    },
+    {
+      "periode": "France",
+      "valeur": 1.5
+    }
+  ],
+  "source_ids": [
+    "sol_dgef_2025",
+    "imm_eurostat_pop"
+  ],
+  "nature": "fait",
+  "note_methodo": "Calcul : acquisitions de 2024 (Eurostat) divisées par la population au 1er janvier 2024. Toutes les voies sont comptées : décret, mariage, droit du sol après la naissance. Les enfants qui ont la nationalité dès la naissance ne sont pas comptés, dans aucun pays."
+}

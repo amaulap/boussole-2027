@@ -1,0 +1,37 @@
+{
+  "id": "immigration_prestations_durees",
+  "titre": "Ancienneté de titre de séjour demandée aux étrangers non européens, règles appliquées fin 2026",
+  "unite": "années",
+  "serie": [
+    {
+      "periode": "Allocations familiales",
+      "valeur": 0
+    },
+    {
+      "periode": "Aides au logement",
+      "valeur": 0
+    },
+    {
+      "periode": "RSA",
+      "valeur": 5
+    },
+    {
+      "periode": "Prime d'activité",
+      "valeur": 5
+    },
+    {
+      "periode": "Minimum vieillesse",
+      "valeur": 10
+    }
+  ],
+  "source_ids": [
+    "prs_senat_plfss",
+    "prs_sp_apl",
+    "prs_sp_rsa",
+    "prs_sp_prime",
+    "prs_sp_aspa",
+    "prs_cc_2026_901"
+  ],
+  "nature": "fait",
+  "note_methodo": "Règle générale. Zéro veut dire : pas de durée minimale, mais il faut un titre de séjour et vivre en France de façon stable. Il y a des exceptions, notamment pour les réfugiés et certains pays. Le délai d'un an prévu par la loi de financement de la Sécurité sociale pour 2027 n'est pas appliqué fin 2026. Les étudiants non européens ont une règle plus stricte pour le logement depuis juillet 2026."
+}

@@ -172,6 +172,16 @@
             "icone": "🚢"
           }
         ]
+      },
+      {
+        "titre": "Le chômage",
+        "questions": [
+          {
+            "id": "economie_assurance_chomage",
+            "court": "La durée d'indemnisation",
+            "icone": "⏳"
+          }
+        ]
       }
     ]
   },
@@ -201,6 +211,16 @@
             "icone": "🕊️"
           }
         ]
+      },
+      {
+        "titre": "Payer ses soins",
+        "questions": [
+          {
+            "id": "sante_franchises",
+            "court": "Les franchises médicales",
+            "icone": "🧾"
+          }
+        ]
       }
     ]
   },
@@ -228,6 +248,21 @@
             "id": "immigration_ame",
             "court": "L'aide médicale d'État",
             "icone": "💊"
+          },
+          {
+            "id": "immigration_prestations_residence",
+            "court": "Les aides et la durée de séjour",
+            "icone": "📅"
+          }
+        ]
+      },
+      {
+        "titre": "Devenir français",
+        "questions": [
+          {
+            "id": "immigration_droit_du_sol",
+            "court": "Le droit du sol",
+            "icone": "👶"
           }
         ]
       }
@@ -319,6 +354,11 @@
             "id": "logement_encadrement_loyers",
             "court": "Le plafond des loyers",
             "icone": "🔑"
+          },
+          {
+            "id": "logement_dpe_location",
+            "court": "Les passoires énergétiques",
+            "icone": "🌡️"
           }
         ]
       }
@@ -343,6 +383,16 @@
             "id": "institutions_ric",
             "court": "Le référendum citoyen",
             "icone": "✍️"
+          }
+        ]
+      },
+      {
+        "titre": "Le Parlement",
+        "questions": [
+          {
+            "id": "institutions_49_3",
+            "court": "L'article 49.3",
+            "icone": "⚖️"
           }
         ]
       }

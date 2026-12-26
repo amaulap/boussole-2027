@@ -666,5 +666,260 @@
     "date_consultation": "2026-12-26",
     "type": "rapport_institutionnel",
     "note": "Article 4 : la déclaration anticipée vaut si le médecin constate que le patient « est inconscient » et que « cette situation est irréversible selon l'état actuel de la science »."
+  },
+  {
+    "id": "fra_ccomptes_2026",
+    "organisme": "Cour des comptes",
+    "titre": "La sécurité sociale 2026, chapitre V : les franchises et participations forfaitaires (mai 2026)",
+    "url": "https://www.vie-publique.fr/files/rapport/pdf/303409.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "Pages du rapport. P. 175 : « ne peuvent pas être remboursées par les complémentaires santé ». P. 176 : « 48 millions d’assurés concernés » ; « La tranche entre 46 € et 50 € dus au titre des franchises est atteinte par 33 % des assurés ; pour les participations forfaitaires, le ratio est de 21 % ». P. 177 : participation créée par la loi du 13 août 2004, franchise par la loi de financement pour 2008. P. 178 : les patients en ALD « n’en sont pas exemptés et représentent un quart des assurés payant ces dispositifs ». P. 179 : « 18 millions d’assurés ne paient ni franchises ni participations forfaitaires ». P. 181, tableau 24 (régime général, M€) : 1 387 (2019), 1 374, 1 501, 1 496, 1 470 (2023), 2 054 (2024), 2 290 (2025, provisoire) ; « l’augmentation par rapport à 2023 atteint 820 M€ (+ 56 %) » ; coût moyen de 25 € et 27 €, contre 16 et 18 €. P. 184 : recouvrement de 90 % à 78 %. P. 186-187 : « la consommation des biens et actes concernés n’a pas diminué avec la hausse » ; 200 millions de boîtes en plus, 2,4 milliards. P. 189-190 : projets de 2025, 2,3 Md€, non adoptés. P. 190 : « les assurés en affection de longue durée paient désormais 78 € en moyenne de franchises et participations par an, contre 41 € pour les autres ; près d’un tiers des assurés qui saturent les plafonds sont âgés de plus de 68 ans ». P. 191 : non-recours à la C2S de 31 % (gratuite) et 66 % (participative). P. 193 : recouvrement « entre 0,5 Md€ et 1 Md€ » ; élargissement « plus de 600 M€ » ; l’assurance maladie couvre 91 % des dépenses des patients en ALD, 66 % pour les autres. P. 194-196 : fusion, revenus, pays étrangers."
+  },
+  {
+    "id": "fra_service_public",
+    "organisme": "Service Public (Premier ministre)",
+    "titre": "Les plafonds annuels des franchises médicales et participations forfaitaires augmentent dès le 1er octobre 2026",
+    "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17166?lang=fr",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "Décret n° 2026-858 du 11 septembre 2026, au Journal officiel du 12 septembre. « pourra désormais atteindre 140 € par an, contre 100 € auparavant ». Franchise : 1 € par boîte, 1 € par acte paramédical, 4 € par transport. Participation : 2 €. Chaque plafond passe de 50 à 70 €. « À compter du 1er janvier 2028, les plafonds annuels […] seront revalorisés chaque année en fonction de l'inflation. »",
+    "date_publication": "2026-09-16"
+  },
+  {
+    "id": "fra_ameli_franchise",
+    "organisme": "Assurance maladie (ameli.fr)",
+    "titre": "La franchise médicale",
+    "url": "https://www.ameli.fr/assure/remboursements/reste-charge/franchise-medicale",
+    "date_consultation": "2026-12-26",
+    "type": "statistique_officielle",
+    "note": "« elle est plafonnée à 70 euros par an et par personne ». Exonérés : moins de 18 ans, bénéficiaires de la Complémentaire santé solidaire ou de l’AME, femmes enceintes à partir du 6e mois et jusqu’au 12e jour après l’accouchement. « Dans la quasi-totalité des cas, les complémentaires ne prévoient pas la prise en charge des franchises. » Exemple : boîte à 10 € remboursée à 65 % : 5,50 € versés.",
+    "date_publication": "2026-12-22"
+  },
+  {
+    "id": "fra_ameli_participation",
+    "organisme": "Assurance maladie (ameli.fr)",
+    "titre": "La participation forfaitaire de 2 €",
+    "url": "https://www.ameli.fr/assure/remboursements/reste-charge/participation-forfaitaire-2-euros",
+    "date_consultation": "2026-12-26",
+    "type": "statistique_officielle",
+    "note": "« une participation forfaitaire de 2 € est déduite des remboursements […] pour les consultations et actes réalisés par un médecin, les examens radiologiques et les analyses de biologie médicale » ; « plafonné à 8 € par jour et à 70 € par an et par personne »."
+  },
+  {
+    "id": "fra_ameli_ticket",
+    "organisme": "Assurance maladie (ameli.fr)",
+    "titre": "Qu’est-ce que le ticket modérateur ?",
+    "url": "https://www.ameli.fr/assure/remboursements/reste-charge/ticket-moderateur",
+    "date_consultation": "2026-12-26",
+    "type": "statistique_officielle",
+    "note": "« la partie de vos dépenses de santé qui reste à votre charge une fois que l'Assurance Maladie a remboursé sa part. Il existe depuis la création de la Sécurité sociale » ; « Votre complémentaire santé peut le prendre en charge en partie ou en totalité »."
+  },
+  {
+    "id": "fra_ameli_forfait",
+    "organisme": "Assurance maladie (ameli.fr)",
+    "titre": "Le forfait hospitalier",
+    "url": "https://www.ameli.fr/assure/remboursements/reste-charge/forfait-hospitalier",
+    "date_consultation": "2026-12-26",
+    "type": "statistique_officielle",
+    "note": "« 23 € par jour en hôpital ou en clinique ; 17 € par jour dans le service psychiatrique »."
+  },
+  {
+    "id": "fra_ameli_taux",
+    "organisme": "Assurance maladie (ameli.fr)",
+    "titre": "Tableaux récapitulatifs des taux de remboursement",
+    "url": "https://www.ameli.fr/assure/remboursements/rembourse/tableau-recapitulatif-taux-remboursement",
+    "date_consultation": "2026-12-26",
+    "type": "statistique_officielle",
+    "note": "Consultation à 30 € : « L’Assurance Maladie prend en charge 21 €, soit 70 % remboursés. Sur cette part, une participation forfaitaire de 2 € est retenue […] La somme de 9 € restante peut être prise en charge par votre mutuelle »."
+  },
+  {
+    "id": "fra_drees_comptes_2026",
+    "organisme": "DREES",
+    "titre": "Les dépenses de santé en 2025, résultats des comptes de la santé, édition 2026",
+    "url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2026-09/Les%20d%C3%A9penses%20de%20sant%C3%A9%20en%202025_0.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "statistique_officielle",
+    "note": "P. 59 et 61 : « 9,7 % de la DCSi en 2025 (après 9,8 % en 2024), soit 495 euros par habitant en moyenne » ; 34,1 Md€ ; soins de longue durée 207 € (42 %) ; soins et biens médicaux 288 €. « Entre 2010 et 2019, le taux de RAC a diminué de 11,7 % à 11,2 % ». P. 92 : participation doublée au 15 mai 2024 ; p. 119 : franchise doublée en mars 2024. P. 40 : participations et franchises, 2,8 Md€ en 2025 ; dépassements des médecins spécialistes 3,9 Md€. P. 194-196 : 9,8 % en France en 2024 contre 14,8 % en moyenne dans l’UE ; « 490 euros en France en 2024, contre 590 euros en moyenne » (prix de santé corrigés). P. 200 : 1,8 % du revenu disponible contre 2,6 % ; dépenses « catastrophiques » : moins de 3 % des ménages en France. Le reste à charge ne compte ni les primes d’assurance ni les cotisations."
+  },
+  {
+    "id": "fra_drees_dd135",
+    "organisme": "DREES",
+    "titre": "Dérembourser des soins pour maîtriser la dépense de santé : qui paie ? (Dossiers de la DREES n° 135)",
+    "url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2026-02/DD135_Mesures_d%C3%A9remboursements.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "Synthèse : pour 1 Md€ d’économie, 35 € par ménage et par an en moyenne ; 20 € pour les 20 % les plus modestes et 40 € pour les 20 % les plus aisés, mais « rapportée au revenu, […] en moyenne deux fois supérieure » pour les modestes ; « hypothèse d’un maintien de la consommation de soins » ; une hausse des prélèvements « pèserait moins sur les ménages modestes, malades et âgés » mais « affecterait davantage les actifs que les retraités et serait susceptible d’avoir un effet sur l’emploi ». P. 24 : pour 500 M€, 28 € contre 39 € pour les 75 ans ou plus selon que l’on relève surtout le montant (1,56 €, plafond 75 €) ou le plafond (1,10 €, plafond 100 €). P. 26 : « la consommation de soins diminuerait de 2 % en cas de hausse de 10 % de leur prix », valeur tirée notamment de l’expérience RAND. Données de 2019.",
+    "date_publication": "2026-02-18"
+  },
+  {
+    "id": "fra_drees_er1345",
+    "organisme": "DREES",
+    "titre": "Dépenses de santé : un taux d’effort progressif chez les actifs (Études et Résultats n° 1345)",
+    "url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2025-08/ER1345-MEL_0.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "En 2019, la santé représente 15 % du revenu des ménages, en comptant restes à charge, primes et prélèvements, soit « environ 6 800 euros par an ». « 4 % des personnes ne sont pas couvertes par une complémentaire santé […] 12 % parmi les 10 % de personnes les plus modestes ». Après l’assurance maladie obligatoire et avant la complémentaire : 2 200 € par an pour les 10 % les plus exposés, 5 400 € pour les 1 % (étude de 2020)."
+  },
+  {
+    "id": "fra_eurostat_part",
+    "organisme": "Eurostat",
+    "titre": "Dépenses de santé payées directement par les ménages, en % (hlth_sha11_hf, HF3, PC_CHE)",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_sha11_hf/default/table",
+    "date_consultation": "2026-12-26",
+    "type": "organisation_internationale",
+    "note": "France : 11,96 (2010, rupture de série) ; 11,55 (2019) ; 10,68 (2020) ; 10,30 (2021) ; 10,38 ; 10,21 ; 10,17 (2024) ; 10,32 (2025, provisoire). 2024 : UE 15,06 ; HR 8,60 ; LU 8,75 ; DE 11,10 ; NL 11,85 ; SE 12,83 ; PL 16,57 ; ES 21,47 ; BE 21,78 ; IT 22,98 ; PT 28,67 ; BG 34,11 ; EL 34,24.",
+    "date_publication": "2026-11-04"
+  },
+  {
+    "id": "fra_eurostat_habitant",
+    "organisme": "Eurostat",
+    "titre": "Dépenses de santé payées directement par les ménages, par habitant, en standard de pouvoir d’achat (hlth_sha11_hf, HF3, PPS_HAB)",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_sha11_hf/default/table",
+    "date_consultation": "2026-12-26",
+    "type": "organisation_internationale",
+    "note": "France : 362,12 (2010) ; 417,67 (2019) ; 441,11 (2023) ; 456,88 (2024). 2024 : UE 613,58 ; HR 194,81 ; LU 432,68 ; PL 433,20 ; SE 612,77 ; NL 622,73 ; DE 642,98 ; ES 712,44 ; IT 740,99 ; EL 784,36 ; BG 821,50 ; PT 930,97 ; BE 1 065,41.",
+    "date_publication": "2026-11-04"
+  },
+  {
+    "id": "fra_eurostat_renoncement",
+    "organisme": "Eurostat",
+    "titre": "Besoins d’examen ou de traitement médical non satisfaits car trop chers, selon le revenu (hlth_silc_08, TXP)",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_silc_08/default/table",
+    "date_consultation": "2026-12-26",
+    "type": "organisation_internationale",
+    "note": "16 ans et plus, 2025. France : total 1,9 ; du 1er au 5e cinquième de revenu : 3,9 ; 3,0 ; 1,7 ; 0,9 ; 0,4. UE : total 1,0 ; 1er cinquième 2,0. Belgique 0,8 ; Allemagne 0,2 ; Italie 1,6 ; Grèce 8,8.",
+    "date_publication": "2026-12-16"
+  },
+  {
+    "id": "fra_irdes_2010",
+    "organisme": "Irdes",
+    "titre": "Les franchises ont-elles modifié les comportements d’achats de médicaments ? (Questions d’économie de la santé n° 158)",
+    "url": "https://www.irdes.fr/Publications/2010/Qes158.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "« 12 % des enquêtés déclarent avoir modifié leurs achats de médicaments suite à la mise en place des franchises » ; « 7 points plus élevée chez les individus gagnant moins de 870 € par mois, comparés à ceux gagnant plus de 1 167 € » ; « plus élevée de 2 points chez les individus souffrant d’une pathologie chronique ». Données déclaratives, 6 456 personnes, 2008. « 64 % ont décidé de n’acheter qu’une partie des médicaments prescrits ». Il est possible que les malades « aient renoncé aux médicaments les moins utiles »."
+  },
+  {
+    "id": "fra_rand",
+    "organisme": "RAND Corporation",
+    "titre": "The Health Insurance Experiment (Research Brief RB-9174)",
+    "url": "https://www.rand.org/pubs/research_briefs/RB9174.html",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "« 2,750 families encompassing more than 7,700 individuals », moins de 65 ans, 1971-1982. Avec 25 % à payer : dépenses inférieures de 20 % à celles du groupe soigné gratuitement ; avec 95 % : environ 30 %. Plafond : 5, 10 ou 15 % du revenu, ou 1 000 $. Une à deux visites de moins par an, 20 % d’hospitalisations en moins. « The proportion of inappropriate hospitalizations was the same (23 percent). » Pas d’effet défavorable en général, mais « The poorest and sickest 6 percent of the sample […] had better outcomes under the free plan for 4 of the 30 conditions measured »."
+  },
+  {
+    "id": "fra_hcaam_2026",
+    "organisme": "Secrétariat général du HCAAM et Haut-commissariat à la Stratégie et au Plan",
+    "titre": "Décryptages santé n° 2 : la participation financière des patients (juin 2026)",
+    "url": "https://www.strategie-plan.gouv.fr/files/2026-06/D%C3%A9cryptages%20sant%C3%A9_n%C2%B02%20juin%202026_1.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "P. 4-5 : « Faire payer davantage le patient n’améliore pas la pertinence médicale des dépenses » ; une hausse « réduit le recours aux soins, particulièrement pour les patients à bas revenu » ; « accroitre la participation financière sur les soins de ville peut se traduire par une hausse des hospitalisations » ; l’Allemagne a supprimé en 2012 un forfait de 10 € par trimestre, créé en 2004 ; « La question de son niveau constitue certes un débat légitime ». Le texte n’engage pas les membres du HCAAM. « 3,4 % de la population ne dispose pas de couverture complémentaire en France (un chiffre qui monte à 7 % pour les 20 % des ménages les moins aisés) » ; « accroitre la participation financière sur les soins de ville peut se traduire par une hausse des hospitalisations »."
+  },
+  {
+    "id": "fra_chandra",
+    "organisme": "National Bureau of Economic Research",
+    "titre": "The Health Costs of Cost-Sharing (Chandra, Flack et Obermeyer, document de travail n° 28439)",
+    "url": "https://www.nber.org/papers/w28439",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "Résumé : « Those facing smaller budgets consume fewer drugs and die more: 0.0164 percentage points per month (13.9%) for each $100 per month budget decrease (24.4%) » ; « high-risk patients […] cut back more than low-risk patients on exactly those drugs that would benefit them the most (e.g., statins) ». Assurés américains de 65 ans (Medicare)."
+  },
+  {
+    "id": "fra_diw_2010",
+    "organisme": "DIW Berlin",
+    "titre": "Copayments for ambulatory care in Germany: a natural experiment (Schreyögg et Grabka, European Journal of Health Economics)",
+    "url": "https://www.diw.de/de/diw_01.c.780414.de/s_4780.html",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "« there was no significant reduction in the number of physician visits among SHI members compared to our control group. At the same time, we did not observe a deterrent effect among vulnerable individuals. »"
+  },
+  {
+    "id": "fra_abda_2027",
+    "organisme": "ABDA (fédération des pharmaciens allemands)",
+    "titre": "Zuzahlung für Arzneimittel : höhere Zuzahlungen ab 2027",
+    "url": "https://www.abda.de/fileadmin/user_upload/ABDA_Zuzahlungsflyer_Stand-260803_A5.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "« Ab 2027 : 10 Prozent des Arzneimittelpreises, mindestens 7,50 Euro, höchstens 15,00 Euro » (contre 5 et 10 €). Limite : « 2 Prozent des Brutto-Jahreseinkommens (bei chronisch kranken Menschen: 1 Prozent) ».",
+    "date_publication": "2026-08-03"
+  },
+  {
+    "id": "fra_fas_2026",
+    "organisme": "France Assos Santé",
+    "titre": "Doublement du plafond des franchises et des forfaits : les patients pénalisés, l’accès aux soins fragilisé (communiqué)",
+    "url": "https://france-assos-sante.org/wp-content/uploads/2026/07/CP-Doublement-du-plafond-des-franchises-et-des-forfaits-transferts-massifs-vers-les-complementaires-sante-23-07-2026-2.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "declaration",
+    "note": "« ce ne sont pas les patients qui décident des soins et des médicaments qui leur sont prescrits » ; « Les économies doivent être recherchées dans la pertinence des soins, une meilleure coordination des parcours, la réduction des actes inutiles et un investissement beaucoup plus ambitieux dans la prévention. »",
+    "date_publication": "2026-07-23"
+  },
+  {
+    "id": "fra_vidal_decret",
+    "organisme": "Vidal (avec AFP)",
+    "titre": "Franchises médicales : le plafond annuel passe à 140 euros le 1er octobre",
+    "url": "https://www.vidal.fr/actualites/38296-franchises-medicales-le-plafond-annuel-passe-a-140-euros-le-1er-octobre.html",
+    "date_consultation": "2026-12-26",
+    "type": "presse",
+    "note": "Le ministère : « Cette évolution reste mesurée et protège ceux qui en ont le plus besoin » ; impact moyen estimé « à moins d'un euro par mois », et « deux euros par mois » pour les assurés en ALD. En juillet, projet à 200 €, abandonné.",
+    "date_publication": "2026-09-12"
+  },
+  {
+    "id": "fra_vidal_2027",
+    "organisme": "Vidal",
+    "titre": "Produits de santé, soins dentaires, transport : baisse des taux de remboursement en 2027",
+    "url": "https://www.vidal.fr/actualites/38690-produits-de-sante-soins-dentaires-transport-baisse-des-taux-de-remboursement-en-2027.html",
+    "date_consultation": "2026-12-26",
+    "type": "presse",
+    "note": "Décrets du 21 août 2026, arrêtés au Journal officiel du 19 décembre 2026 : soins dentaires remboursés à 50 % au lieu de 60 % au 1er janvier 2027 ; médicaments à service médical rendu modéré à 15 % au lieu de 30 %."
+  },
+  {
+    "id": "fra_legifrance_809",
+    "organisme": "Légifrance",
+    "titre": "Décret n° 2026-809 du 21 août 2026 relatif à la prise en charge des soins dentaires",
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054733581",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "Entrée en vigueur le 1er janvier 2027 ; objet : « modifier la répartition de la prise en charge des soins dentaires en renforçant la contribution des organismes complémentaires » ; le panier « 100 % santé » reste pris en charge à 100 %.",
+    "date_publication": "2026-08-22"
+  },
+  {
+    "id": "fra_lfss_2027",
+    "organisme": "Assemblée nationale",
+    "titre": "Loi de financement de la sécurité sociale pour 2027, texte adopté n° 412 (provisoire), annexe",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0412_texte-adopte-provisoire.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "texte_juridique",
+    "note": "Annexe : déficit de la branche Maladie « s’établissant à 8,2 milliards d’euros (après 15,9 milliards d’euros en 2025 et 13,3 milliards d’euros en 2026) ». Article 73 : objectif de dépenses de la branche, 277,5 Md€ en 2027. L’annexe attribue une partie du ralentissement des dépenses de 2026 à « la hausse des plafonds des participations forfaitaires et des franchises ». Recherche dans tout le texte : aucun article ne change leur montant ; une exonération est créée pour les soins liés à un don.",
+    "date_publication": "2026-12-18"
+  },
+  {
+    "id": "fra_drees_barometre_2025",
+    "organisme": "DREES",
+    "titre": "Baromètre d’opinion, vague 2025",
+    "url": "https://drees.solidarites-sante.gouv.fr/communique-de-presse-datavisualisation/jeux-de-donnees/pres-de-six-enquetes-sur-dix-pensent-que-les",
+    "date_consultation": "2026-12-26",
+    "type": "statistique_officielle",
+    "note": "48 % jugent plus important de réduire le déficit de la sécurité sociale que de maintenir les prestations et remboursements, contre 40 % en 2023. 4 000 personnes interrogées en face à face, octobre à décembre 2025."
+  },
+  {
+    "id": "fra_ccomptes_oct_2026",
+    "organisme": "Cour des comptes",
+    "titre": "La situation financière de la sécurité sociale : un redressement impératif en 2027",
+    "url": "https://www.ccomptes.fr/sites/default/files/2026-10/20261020-Situation-financiere-securite-sociale_0.pdf",
+    "date_consultation": "2026-12-26",
+    "type": "rapport_institutionnel",
+    "note": "« une hausse des plafonds des participations forfaitaires et franchises, qui passent à 70 € chacun […] L’essentiel du rendement de cette mesure apparaîtrait dès fin 2026 (pour 0,3 Md€), et serait repris en base en 2027. Les économies supplémentaires en 2027 sont modestes (+ 50 M€) ».",
+    "date_publication": "2026-10-20"
+  },
+  {
+    "id": "fra_rand_revue",
+    "organisme": "American Economic Association",
+    "titre": "The RAND Health Insurance Experiment, Three Decades Later (2013)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3943162/",
+    "date_consultation": "2026-12-26",
+    "type": "etude",
+    "note": "« Between 1974 and 1981, the RAND experiment provided health insurance to more than 5,800 individuals ». Sont allés au bout : 88 % avec les soins gratuits, 63 % avec la formule la moins protectrice. « potential biases introduce uncertainty about the magnitude of the impact »."
   }
 ]

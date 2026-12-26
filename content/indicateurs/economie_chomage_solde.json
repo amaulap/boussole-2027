@@ -1,0 +1,84 @@
+{
+  "id": "economie_chomage_solde",
+  "titre": "Solde de l’assurance chômage, chaque année",
+  "unite": "milliards d'euros",
+  "serie": [
+    {
+      "periode": "2008",
+      "valeur": 4.6
+    },
+    {
+      "periode": "2009",
+      "valeur": -0.6
+    },
+    {
+      "periode": "2010",
+      "valeur": -2.9
+    },
+    {
+      "periode": "2011",
+      "valeur": -2.5
+    },
+    {
+      "periode": "2012",
+      "valeur": -2.8
+    },
+    {
+      "periode": "2013",
+      "valeur": -3.8
+    },
+    {
+      "periode": "2014",
+      "valeur": -3.7
+    },
+    {
+      "periode": "2015",
+      "valeur": -4.4
+    },
+    {
+      "periode": "2016",
+      "valeur": -4.3
+    },
+    {
+      "periode": "2017",
+      "valeur": -3.4
+    },
+    {
+      "periode": "2018",
+      "valeur": -1.8
+    },
+    {
+      "periode": "2019",
+      "valeur": -1.9
+    },
+    {
+      "periode": "2020",
+      "valeur": -17.4
+    },
+    {
+      "periode": "2021",
+      "valeur": -9.3
+    },
+    {
+      "periode": "2022",
+      "valeur": 4.3
+    },
+    {
+      "periode": "2023",
+      "valeur": 1.5
+    },
+    {
+      "periode": "2024",
+      "valeur": 0.0
+    },
+    {
+      "periode": "2025",
+      "valeur": 0.1
+    }
+  ],
+  "source_ids": [
+    "cho_unedic_prev"
+  ],
+  "nature": "fait",
+  "note_methodo": "Au-dessus de zéro, le régime a encaissé plus qu'il n'a dépensé. En euros de chaque année, sans corriger de la hausse des prix. De 2023 à 2025, les montants comptent l'argent prélevé par l'État : sans lui, le solde aurait été de 3,5, 2,6 et 3,4 milliards."
+}

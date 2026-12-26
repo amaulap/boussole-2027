@@ -1,0 +1,46 @@
+{
+  "id": "immigration_prestations_pays",
+  "titre": "Durée de résidence demandée pour l'allocation pour enfant, règle générale",
+  "unite": "années",
+  "serie": [
+    {
+      "periode": "Danemark",
+      "valeur": 6
+    },
+    {
+      "periode": "Chypre",
+      "valeur": 5
+    },
+    {
+      "periode": "Suède (à partir de 2027)",
+      "valeur": 5
+    },
+    {
+      "periode": "Croatie",
+      "valeur": 3
+    },
+    {
+      "periode": "France (loi en examen)",
+      "valeur": 1
+    },
+    {
+      "periode": "Italie",
+      "valeur": 0
+    },
+    {
+      "periode": "Allemagne",
+      "valeur": 0
+    }
+  ],
+  "source_ids": [
+    "prs_danemark_borger",
+    "prs_senat_plfss",
+    "prs_suede_fk",
+    "prs_lfss_texte",
+    "prs_italie_fatto",
+    "prs_italie_inps",
+    "prs_allemagne_estg"
+  ],
+  "nature": "fait",
+  "note_methodo": "Les règles ne sont pas identiques. En Suède, un revenu de travail suffisant peut remplacer les cinq ans. Au Danemark, travailler dans le pays compte aussi, et des règles particulières existent pour les étrangers. En France, le délai voté ne vise que certains étrangers non européens. En Allemagne, il faut en général un titre permettant de travailler ; certains titres humanitaires demandent 15 mois de présence. Sept pays sont montrés : ce n'est pas un classement européen. Attention : en Croatie, en Suède et au Danemark, la condition ne vise pas seulement les étrangers non européens ; elle peut aussi toucher des nationaux, par exemple au retour de l'étranger."
+}

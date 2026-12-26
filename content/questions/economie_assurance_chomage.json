@@ -1,0 +1,485 @@
+{
+  "id": "economie_assurance_chomage",
+  "theme_id": "economie",
+  "intitule": "Faut-il réduire la durée maximale d'indemnisation du chômage ?",
+  "contexte": "Avant 55 ans, on peut toucher l'allocation chômage pendant 18 mois au plus. La limite était de 24 mois avant la réforme de 2023, et elle est de 15 mois depuis septembre 2026 après une rupture conventionnelle. Un projet à 15 mois pour tous a été abandonné en 2024 ; une proposition de loi de 2025 le reprend, sans vote trouvé au 26 décembre 2026. Le montant et les conditions d'accès font aussi débat : des cartes les expliquent.",
+  "indicateurs": [
+    "economie_chomage_part_indemnises",
+    "economie_chomage_montants",
+    "economie_chomage_solde",
+    "economie_chomage_duree_europe",
+    "economie_chomage_taux_europe"
+  ],
+  "question_estimation": {
+    "indicateur_id": "economie_chomage_part_indemnises",
+    "enonce": "Selon toi, fin septembre 2024, sur 100 personnes inscrites à France Travail, combien recevaient une allocation d'assurance chômage ?",
+    "periode": "Indemnisées à cette date"
+  },
+  "arguments_pour": [
+    {
+      "texte": "Des durées plus courtes accélèrent le retour au travail. Le Conseil d'analyse économique retient que 10 % de durée en moins réduisent le temps de chômage de 2,7 %. En Allemagne, après la baisse de 2006 pour les travailleurs âgés, ceux-ci ont, comparés à des plus jeunes, moins souvent perdu leur emploi et en ont retrouvé un plus souvent.",
+      "conclusion": "Une limite plus courte aiderait des personnes à retravailler plus tôt.",
+      "nature": "projection",
+      "source_ids": [
+        "cho_cae_90",
+        "cho_riphahn"
+      ]
+    },
+    {
+      "texte": "Ramener le maximum de 18 à 15 mois économiserait environ 2,2 milliards d'euros par an, une fois la règle pleinement en place, selon le Conseil d'analyse économique. Ce total compte déjà les effets sur les comportements, dont le retour plus rapide au travail. Or l'assurance chômage doit rembourser une dette de 59,2 milliards d'euros fin 2025.",
+      "conclusion": "Dans ces calculs, la durée est le levier qui rapporte le plus pour désendetter le régime sans augmenter les cotisations.",
+      "nature": "projection",
+      "source_ids": [
+        "cho_cae_131",
+        "cho_unedic_prev",
+        "cho_cae_90"
+      ]
+    },
+    {
+      "texte": "Plusieurs pays voisins ont un maximum plus court : 12 mois en Allemagne et au Luxembourg, 14 mois en Suède. En France, 6 mois de travail suffisent pour avoir des droits, contre 12 en Allemagne.",
+      "conclusion": "On peut protéger les chômeurs avec une limite plus basse que la nôtre.",
+      "nature": "fait",
+      "source_ids": [
+        "cho_europinfo"
+      ]
+    }
+  ],
+  "arguments_contre": [
+    {
+      "texte": "Quand l'allocation s'arrête, la consommation chute d'environ 25 %, contre 10 % à la perte de l'emploi. Au second semestre 2022, trois mois après la fin de leur droit, 31 % des moins de 59 ans avaient un emploi salarié ; 18 % étaient au RSA et 11 % touchaient l'ASS.",
+      "conclusion": "Couper plus tôt appauvrirait surtout ceux qui n'ont pas trouvé d'emploi, et renverrait une partie du coût vers d'autres aides.",
+      "nature": "fait",
+      "source_ids": [
+        "cho_cae_90",
+        "cho_unedic_2023"
+      ]
+    },
+    {
+      "texte": "La durée des nouveaux droits a déjà baissé de 25 % en 2023, puis encore en 2026 après une rupture conventionnelle. Fin 2025, l'Unédic écrivait que l'effet de la réforme de 2023 sur la reprise d'emploi restait à évaluer. Les fins de droit sont remontées : 71 000 au mois de mars 2025 contre 43 000 en mars 2023, un point bas. La part des personnes qui vont au bout de leur droit revient ainsi à peu près à son niveau d'avant 2019.",
+      "conclusion": "Il faut mesurer ce que les dernières baisses ont produit avant d'en décider une autre.",
+      "nature": "fait",
+      "source_ids": [
+        "cho_unedic_2023",
+        "cho_sp_rupture"
+      ]
+    },
+    {
+      "texte": "Le déficit de 2,3 milliards d'euros prévu en 2026 vient d'un prélèvement de l'État de 4,1 milliards. Sans lui, l'Unédic prévoit un excédent de 1,8 milliard. Le budget 2027 prévoit un nouveau prélèvement de 2 milliards.",
+      "conclusion": "Les chômeurs n'ont pas à payer pour un trou créé par le budget de l'État.",
+      "nature": "projection",
+      "source_ids": [
+        "cho_unedic_prev",
+        "cho_senat_plf27"
+      ]
+    }
+  ],
+  "consensus_experts": "partiel",
+  "consensus_note": "Les études citées s'accordent en général sur un point : une durée plus courte accélère en moyenne le retour au travail. L'ampleur varie, et l'effet sur la qualité des emplois est discuté. Savoir si ce gain vaut la perte de revenu des personnes en fin de droit reste un choix politique.",
+  "consensus_source_ids": [
+    "cho_cae_90",
+    "cho_cohen",
+    "cho_nekoei"
+  ],
+  "cout_estime": null,
+  "arbitrage_avec": [
+    "retraites_rsa_activite",
+    "economie_smic",
+    "finances_deficit_3pct",
+    "retraites_age_legal"
+  ],
+  "date_maj": "2026-12-26",
+  "parcours": {
+    "enjeu": "Quand on perd son emploi, l'assurance chômage verse une partie de l'ancien salaire pendant un temps limité. Réduire ce temps peut pousser à retravailler plus vite et faire des économies, mais laisse plus tôt sans allocation ceux qui n'ont rien trouvé. Où placer la limite ?",
+    "paris": [
+      {
+        "type": "curseur",
+        "id": "indemnises",
+        "indicateur_id": "economie_chomage_part_indemnises",
+        "periode": "Indemnisées à cette date",
+        "enonce": "Prends 100 personnes inscrites à France Travail, fin septembre 2024. Combien étaient indemnisées par l'assurance chômage à cette date ?",
+        "min": 0,
+        "max": 100,
+        "pas": 1,
+        "lecon": "Moins de la moitié. Les autres n'ont pas assez travaillé, ont épuisé leur droit, ou travaillent ce mois-là. Certaines touchent une autre aide, comme le RSA.",
+        "cartes": [
+          "cho_inscrits",
+          "cho_fonctionnement"
+        ]
+      },
+      {
+        "type": "curseur",
+        "id": "montant",
+        "indicateur_id": "economie_chomage_montants",
+        "periode": "Moins de 1 000 €",
+        "enonce": "Parmi les personnes indemnisées début 2026, quelle part recevait moins de 1 000 € net par mois ?",
+        "min": 0,
+        "max": 100,
+        "pas": 1,
+        "lecon": "Plus de la moitié. Une partie d'entre elles travaille en même temps ou n'est indemnisée qu'une partie du mois. À l'autre bout, 6 % reçoivent 2 000 € ou plus.",
+        "cartes": [
+          "cho_montant",
+          "cho_ir_preferent"
+        ]
+      },
+      {
+        "type": "courbe",
+        "id": "solde",
+        "indicateur_id": "economie_chomage_solde",
+        "cache_apres": "2019",
+        "enonce": "Voici ce qui reste chaque année à l'assurance chômage une fois tout payé. Sous zéro, elle est en déficit. Dessine la suite, jusqu'en 2025.",
+        "min": -20,
+        "max": 10,
+        "libelle": "Solde de l'assurance chômage",
+        "lecon": "Le Covid a creusé un énorme trou en 2020, puis les comptes sont repassés au-dessus de zéro dès 2022. Depuis 2023, l'État prend une partie de l'argent. Un nouveau déficit est prévu pour 2026.",
+        "cartes": [
+          "cho_comptes"
+        ]
+      }
+    ],
+    "reperes": [
+      {
+        "texte": "Avant 55 ans, on peut être indemnisé 18 mois au plus, et 15 mois après une rupture conventionnelle. Le droit moyen ouvert début 2026 est de 16 mois.",
+        "source_ids": [
+          "cho_code_rupture",
+          "cho_unedic_entrees"
+        ],
+        "cartes": [
+          "cho_duree",
+          "cho_rupture"
+        ]
+      },
+      {
+        "texte": "La réforme de 2023 a réduit de 25 % la durée des nouveaux droits. Si le chômage atteint 9 %, la durée peut être rallongée ; il est à 8,2 % au 3e trimestre 2026.",
+        "source_ids": [
+          "cho_unedic_2023",
+          "cho_insee_t3"
+        ],
+        "cartes": [
+          "cho_histoire",
+          "cho_decision"
+        ]
+      },
+      {
+        "texte": "Ailleurs en Europe, le maximum va de 6 mois au Royaume-Uni à 24 mois en Espagne, en Italie ou en Belgique.",
+        "source_ids": [
+          "cho_europinfo"
+        ],
+        "cartes": [
+          "cho_ailleurs",
+          "cho_taux_ailleurs"
+        ]
+      },
+      {
+        "texte": "Passer de 18 à 15 mois pour tous économiserait environ 2,2 milliards d'euros par an, selon un calcul du Conseil d'analyse économique.",
+        "source_ids": [
+          "cho_cae_131"
+        ],
+        "cartes": [
+          "cho_leviers"
+        ]
+      }
+    ],
+    "cartes": [
+      "cho_fonctionnement",
+      "cho_montant",
+      "cho_duree",
+      "cho_inscrits",
+      "cho_fin_droits",
+      "cho_seniors",
+      "cho_histoire",
+      "cho_comptes",
+      "cho_retour_emploi",
+      "cho_rupture",
+      "cho_leviers",
+      "cho_contrats_courts",
+      "cho_decision",
+      "cho_ailleurs",
+      "cho_taux_ailleurs",
+      "cho_ir_preferent",
+      "cho_ir_rien",
+      "cho_desaccords"
+    ],
+    "debat": [
+      {
+        "sujet": "Le retour au travail",
+        "pour": 0,
+        "accroche_pour": "Une durée plus courte fait retravailler plus tôt.",
+        "contre": 1,
+        "accroche_contre": "L'effet des dernières baisses sur l'emploi restait à évaluer.",
+        "cartes": [
+          "cho_retour_emploi",
+          "cho_ir_rien"
+        ]
+      },
+      {
+        "sujet": "L'argent",
+        "pour": 1,
+        "accroche_pour": "C'est le levier qui économise le plus, et la dette est lourde.",
+        "contre": 2,
+        "accroche_contre": "Le déficit vient de ce que l'État prélève.",
+        "cartes": [
+          "cho_comptes",
+          "cho_leviers"
+        ]
+      },
+      {
+        "sujet": "La protection",
+        "pour": 2,
+        "accroche_pour": "Des voisins protègent avec une limite plus basse.",
+        "contre": 0,
+        "accroche_contre": "La fin de l'allocation fait chuter le niveau de vie.",
+        "cartes": [
+          "cho_fin_droits",
+          "cho_ailleurs"
+        ]
+      }
+    ]
+  },
+  "positions": [
+    {
+      "candidat_id": "parti_rn",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_renaissance",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lfi",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_ps",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lr",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_ecologistes",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_modem",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_horizons",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_pcf",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_udr",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_place_publique",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_generation_ecologie",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lutte_ouvriere",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_equinoxe",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_nouvelle_energie",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_reconquete",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_marine_le_pen",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_jean_luc_melenchon",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_raphael_glucksmann",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_gabriel_attal",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_edouard_philippe",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_bruno_retailleau",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_fabien_roussel",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_nathalie_arthaud",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_anasse_kazib",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_delphine_batho",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_antoine_mikolajczak",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_clara_egger",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_juan_branco",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_natacha_polony",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_dominique_de_villepin",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_david_lisnard",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_nicolas_dupont_aignan",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_florian_philippot",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_eric_zemmour",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    }
+  ]
+}

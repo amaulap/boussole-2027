@@ -1,0 +1,124 @@
+{
+  "id": "immigration_naissances_parents_etrangers",
+  "titre": "Part des bébés nés en France dont les deux parents sont étrangers",
+  "unite": "% des naissances",
+  "serie": [
+    {
+      "periode": "1998",
+      "valeur": 6.6
+    },
+    {
+      "periode": "1999",
+      "valeur": 6.6
+    },
+    {
+      "periode": "2000",
+      "valeur": 6.5
+    },
+    {
+      "periode": "2001",
+      "valeur": 6.7
+    },
+    {
+      "periode": "2002",
+      "valeur": 7.0
+    },
+    {
+      "periode": "2003",
+      "valeur": 7.1
+    },
+    {
+      "periode": "2004",
+      "valeur": 7.2
+    },
+    {
+      "periode": "2005",
+      "valeur": 7.1
+    },
+    {
+      "periode": "2006",
+      "valeur": 7.0
+    },
+    {
+      "periode": "2007",
+      "valeur": 6.9
+    },
+    {
+      "periode": "2008",
+      "valeur": 6.9
+    },
+    {
+      "periode": "2009",
+      "valeur": 7.0
+    },
+    {
+      "periode": "2010",
+      "valeur": 6.5
+    },
+    {
+      "periode": "2011",
+      "valeur": 7.0
+    },
+    {
+      "periode": "2012",
+      "valeur": 7.4
+    },
+    {
+      "periode": "2013",
+      "valeur": 7.8
+    },
+    {
+      "periode": "2014",
+      "valeur": 8.4
+    },
+    {
+      "periode": "2015",
+      "valeur": 8.9
+    },
+    {
+      "periode": "2016",
+      "valeur": 9.5
+    },
+    {
+      "periode": "2017",
+      "valeur": 9.9
+    },
+    {
+      "periode": "2018",
+      "valeur": 10.3
+    },
+    {
+      "periode": "2019",
+      "valeur": 10.9
+    },
+    {
+      "periode": "2020",
+      "valeur": 10.9
+    },
+    {
+      "periode": "2021",
+      "valeur": 10.6
+    },
+    {
+      "periode": "2022",
+      "valeur": 11.5
+    },
+    {
+      "periode": "2023",
+      "valeur": 12.8
+    },
+    {
+      "periode": "2024",
+      "valeur": 13.2
+    },
+    {
+      "periode": "2025",
+      "valeur": 13.7
+    }
+  ],
+  "source_ids": [
+    "sol_insee_naiss"
+  ],
+  "nature": "fait",
+  "note_methodo": "Calcul : naissances de deux parents étrangers divisées par toutes les naissances. Compte aussi les parents européens. Certains de ces bébés sont français dès la naissance, si l'un des parents est né en France. Légères ruptures de série en 2010 et 2011. Mayotte est comptée à partir de 2014, ce qui relève un peu la part."
+}

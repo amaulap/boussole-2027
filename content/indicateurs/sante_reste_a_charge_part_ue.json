@@ -1,0 +1,156 @@
+{
+  "id": "sante_reste_a_charge_part_ue",
+  "titre": "Part des dépenses de santé payée directement par les ménages",
+  "unite": "%",
+  "serie": [
+    {
+      "periode": "2010",
+      "valeur": 12.0
+    },
+    {
+      "periode": "2011",
+      "valeur": 12.0
+    },
+    {
+      "periode": "2012",
+      "valeur": 11.9
+    },
+    {
+      "periode": "2013",
+      "valeur": 11.8
+    },
+    {
+      "periode": "2014",
+      "valeur": 11.8
+    },
+    {
+      "periode": "2015",
+      "valeur": 11.7
+    },
+    {
+      "periode": "2016",
+      "valeur": 11.6
+    },
+    {
+      "periode": "2017",
+      "valeur": 11.6
+    },
+    {
+      "periode": "2018",
+      "valeur": 11.5
+    },
+    {
+      "periode": "2019",
+      "valeur": 11.6
+    },
+    {
+      "periode": "2020",
+      "valeur": 10.7
+    },
+    {
+      "periode": "2021",
+      "valeur": 10.3
+    },
+    {
+      "periode": "2022",
+      "valeur": 10.4
+    },
+    {
+      "periode": "2023",
+      "valeur": 10.2
+    },
+    {
+      "periode": "2024",
+      "valeur": 10.2
+    },
+    {
+      "periode": "2025",
+      "valeur": 10.3
+    }
+  ],
+  "source_ids": [
+    "fra_eurostat_part"
+  ],
+  "nature": "fait",
+  "note_methodo": "Ce qui reste payé après la Sécurité sociale et la complémentaire, sur toutes les dépenses de santé, y compris les soins de longue durée. Ne compte ni les cotisations, ni les impôts, ni les primes de complémentaire. 2025 est provisoire. La DREES, qui a révisé ses comptes, donne un chiffre un peu plus bas pour la France : 9,8 % en 2024 et 9,7 % en 2025. Une moyenne ne dit pas combien de personnes paient très cher.",
+  "comparaisons_ue": [
+    {
+      "pays": "UE27",
+      "valeur": 15.1,
+      "periode": "2024",
+      "source_id": "fra_eurostat_part"
+    },
+    {
+      "pays": "HR",
+      "valeur": 8.6,
+      "periode": "2024",
+      "source_id": "fra_eurostat_part"
+    },
+    {
+      "pays": "LU",
+      "valeur": 8.8,
+      "periode": "2024",
+      "source_id": "fra_eurostat_part"
+    },
+    {
+      "pays": "DE",
+      "valeur": 11.1,
+      "periode": "2024",
+      "source_id": "fra_eurostat_part"
+    },
+    {
+      "pays": "NL",
+      "valeur": 11.9,
+      "periode": "2024",
+      "source_id": "fra_eurostat_part"
+    },
+    {
+      "pays": "SE",
+      "valeur": 12.8,
+      "periode": "2024",
+      "source_id": "fra_eurostat_part"
+    },
+    {
+      "pays": "PL",
+      "valeur": 16.6,
+      "periode": "2024",
+      "source_id": "fra_eurostat_part"
+    },
+    {
+      "pays": "ES",
+      "valeur": 21.5,
+      "periode": "2024",
+      "source_id": "fra_eurostat_part"
+    },
+    {
+      "pays": "BE",
+      "valeur": 21.8,
+      "periode": "2024",
+      "source_id": "fra_eurostat_part"
+    },
+    {
+      "pays": "IT",
+      "valeur": 23.0,
+      "periode": "2024",
+      "source_id": "fra_eurostat_part"
+    },
+    {
+      "pays": "PT",
+      "valeur": 28.7,
+      "periode": "2024",
+      "source_id": "fra_eurostat_part"
+    },
+    {
+      "pays": "BG",
+      "valeur": 34.1,
+      "periode": "2024",
+      "source_id": "fra_eurostat_part"
+    },
+    {
+      "pays": "EL",
+      "valeur": 34.2,
+      "periode": "2024",
+      "source_id": "fra_eurostat_part"
+    }
+  ]
+}

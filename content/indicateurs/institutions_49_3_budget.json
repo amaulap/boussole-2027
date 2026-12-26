@@ -1,0 +1,27 @@
+{
+  "id": "institutions_49_3_budget",
+  "titre": "Usages du 49.3 depuis 2009, selon le type de texte",
+  "unite": "usages",
+  "serie": [
+    {
+      "periode": "Budgets de l'État et de la Sécurité sociale",
+      "valeur": 36
+    },
+    {
+      "periode": "Autres textes",
+      "valeur": 9
+    }
+  ],
+  "source_ids": [
+    "art_an_rapport_2407",
+    "art_an_rapport_3542",
+    "art_an_fiche64",
+    "art_cj_plf2025",
+    "art_an_fev2025",
+    "art_plf2026",
+    "art_plf2027",
+    "art_plfss2027"
+  ],
+  "nature": "fait",
+  "note_methodo": "Classement fait par Boussole. « Budgets » : lois de finances et de financement de la sécurité sociale, où l'usage n'est pas limité. Il comprend la réforme des retraites de 2023, passée dans un texte budgétaire de la Sécurité sociale. « Autres » : une loi sur l'économie (2015, 3 usages), une sur le travail (2016, 3), une sur les retraites (2020, 1) et une loi de programmation des finances publiques (2023, 2)."
+}

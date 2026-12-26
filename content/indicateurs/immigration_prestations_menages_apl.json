@@ -1,0 +1,28 @@
+{
+  "id": "immigration_prestations_menages_apl",
+  "titre": "Ménages non européens et aides au logement : combien seraient concernés par un délai d'un an ?",
+  "unite": "milliers de ménages",
+  "serie": [
+    {
+      "periode": "Aidés en 2025",
+      "valeur": 820
+    },
+    {
+      "periode": "Première demande dans l’année",
+      "valeur": 82
+    },
+    {
+      "periode": "Première demande et titre de moins d’un an",
+      "valeur": 32
+    },
+    {
+      "periode": "Concernés par le délai",
+      "valeur": 25
+    }
+  ],
+  "source_ids": [
+    "prs_annexe9"
+  ],
+  "nature": "fait",
+  "note_methodo": "Le premier chiffre est un décompte (820 259 ménages). Les trois autres sont des estimations arrondies du Gouvernement : il ne connaît pas la durée de résidence de chaque ménage. Le dernier chiffre retire environ un quart de ménages exemptés, surtout des réfugiés."
+}

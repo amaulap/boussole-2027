@@ -1,0 +1,478 @@
+{
+  "id": "logement_dpe_location",
+  "theme_id": "logement",
+  "intitule": "Faut-il maintenir l'interdiction de louer les logements les plus gourmands en énergie ?",
+  "contexte": "Depuis 2025, un logement classé G au diagnostic énergétique ne peut plus être proposé à la location. La classe F doit suivre en 2028, puis la classe E en 2034. Fin 2026, le Parlement discute d'un projet de loi : les députés ont d'abord retiré ce calendrier de la loi, puis l'ont rétabli avec plus d'exceptions. Le Sénat doit l'examiner en janvier 2027.",
+  "indicateurs": [
+    "logement_dpe_taux_statut",
+    "logement_dpe_locatif_classes",
+    "logement_dpe_passoires_louees",
+    "logement_dpe_gain_isolation",
+    "logement_dpe_froid"
+  ],
+  "question_estimation": {
+    "indicateur_id": "logement_dpe_taux_statut",
+    "enonce": "Au 1er janvier 2026, quelle part des logements loués par des propriétaires privés était classée F ou G ?",
+    "periode": "Locatif privé"
+  },
+  "arguments_pour": [
+    {
+      "texte": "Un locataire paie le chauffage, mais il ne peut pas décider d'isoler les murs. Or un logement froid peut rendre malade. Un modèle du ministère, publié en 2022, porte sur les logements les plus gourmands, environ un G sur trois et un F sur cinq avec l'ancien diagnostic : leur occupant aurait 1 risque sur 18 d'avoir un problème de santé dû au froid dans l'année, et 1 sur 4 s'il est pauvre.",
+      "conclusion": "Un logement qui met la santé en danger ne devrait pas pouvoir être loué.",
+      "nature": "projection",
+      "source_ids": [
+        "dpe_cgdd_sante"
+      ]
+    },
+    {
+      "texte": "En Angleterre et au pays de Galles, depuis 2020, un logement loué doit être au moins classé E, mais le bailleur n'a pas à dépenser plus de 3 500 livres. En août 2023, environ 95 % des logements loués ayant un diagnostic étaient en règle, exemptions comprises. En Angleterre, le nombre de logements loués par des particuliers est resté à 4,6 millions entre 2018-2019 et 2022-2023.",
+      "conclusion": "Une obligation claire, avec une dépense plafonnée, peut être appliquée sans vider le marché.",
+      "nature": "fait",
+      "source_ids": [
+        "dpe_uk_evaluation"
+      ]
+    },
+    {
+      "texte": "Les aides ne suffisent pas à faire rénover les logements loués, selon le Conseil d'analyse économique : l'interdiction répond à cet échec. En 2025, 7 178 rénovations d'ampleur aidées étaient celles de bailleurs, contre 55 027 pour des propriétaires qui habitent leur logement. Les copropriétés et une aide commune aux deux sont comptées à part. Le nombre côté bailleurs a tout de même presque doublé en un an.",
+      "conclusion": "Sans date limite, beaucoup de propriétaires attendraient. Et reculer pénaliserait ceux qui ont déjà fait les travaux.",
+      "nature": "fait",
+      "source_ids": [
+        "dpe_cae_81",
+        "dpe_anah_2025",
+        "dpe_an_3604"
+      ]
+    }
+  ],
+  "arguments_contre": [
+    {
+      "texte": "Entre mi-2021 et mi-2023, le nombre de biens à louer a baissé de 33 % pour les classes F et G, contre 22 % pour les classes A à D, selon le site SeLoger. La cause n'est pas établie. La Cour des comptes juge que le risque de voir des logements quitter la location n'a pas été clairement mesuré.",
+      "conclusion": "Quand on manque de logements, il est risqué d'en interdire à la location sans connaître l'effet.",
+      "nature": "fait",
+      "source_ids": [
+        "dpe_ccomptes_2025"
+      ]
+    },
+    {
+      "texte": "Au 1er janvier 2026, environ 700 000 résidences principales, louées ou non, sont sorties des classes F et G sans travaux, car l'État a changé le calcul. Et quand des propriétaires isolent la maison qu'ils habitent, la baisse de consommation mesurée atteint 42 % de la baisse calculée, selon l'Insee.",
+      "conclusion": "On ne devrait pas interdire de louer sur la base d'une note qui change et qui prédit mal les économies.",
+      "nature": "fait",
+      "source_ids": [
+        "dpe_sdes_2026",
+        "dpe_insee_isolation"
+      ]
+    },
+    {
+      "texte": "Une rénovation d'ampleur aidée a coûté 41 500 € en moyenne en 2024, dont 37 % restaient à payer après les aides. Dans un immeuble, le propriétaire ne peut pas décider seul : deux tiers des copropriétaires interrogés par l'Anil en 2023 disent qu'aucune action n'est vraiment lancée.",
+      "conclusion": "Mieux vaut aider et convaincre que punir des propriétaires qui n'ont pas toujours les moyens ou le pouvoir d'agir.",
+      "nature": "fait",
+      "source_ids": [
+        "dpe_ampleur_2024",
+        "dpe_ccomptes_2025"
+      ]
+    }
+  ],
+  "consensus_experts": "partiel",
+  "consensus_note": "Les études s'accordent sur un point : les économies d'énergie réelles sont plus faibles que celles que prévoit le calcul. En revanche, l'effet de l'interdiction sur le nombre de logements loués n'a pas été mesuré en France. Le Conseil d'analyse économique juge que l'interdiction répond à un échec des aides, mais prévient que des bailleurs peuvent préférer vendre. Il demande une évaluation rigoureuse.",
+  "consensus_source_ids": [
+    "dpe_cae_81",
+    "dpe_cae_103",
+    "dpe_insee_isolation",
+    "dpe_ccomptes_2025"
+  ],
+  "cout_estime": null,
+  "arbitrage_avec": [
+    "logement_encadrement_loyers"
+  ],
+  "date_maj": "2026-12-26",
+  "parcours": {
+    "enjeu": "Tu visites un appartement bien placé, mais mal isolé : l'hiver, il y fait froid et le chauffage coûte cher. La loi interdit peu à peu de louer ce type de logement. Faut-il garder cette interdiction pour pousser aux travaux, ou la lever pour ne pas perdre de logements à louer ?",
+    "paris": [
+      {
+        "type": "curseur",
+        "id": "part_fg",
+        "indicateur_id": "logement_dpe_taux_statut",
+        "periode": "Locatif privé",
+        "enonce": "Les logements sont classés de A à G. Début 2026, quelle part des logements loués par des propriétaires privés était classée F ou G, les deux dernières classes ?",
+        "min": 0,
+        "max": 60,
+        "pas": 1,
+        "lecon": "Un logement loué sur dix. C'était près de 14 % un an plus tôt, mais une grande partie de la baisse vient d'un nouveau calcul, pas de travaux.",
+        "cartes": [
+          "dpe_combien",
+          "dpe_idee_baisse"
+        ]
+      },
+      {
+        "type": "curseur",
+        "id": "gain_gaz",
+        "indicateur_id": "logement_dpe_gain_isolation",
+        "periode": "Maison chauffée au gaz",
+        "enonce": "Des propriétaires ont fait isoler leur maison chauffée au gaz. De combien leur consommation de gaz a-t-elle baissé en moyenne, d'après les compteurs ?",
+        "min": 0,
+        "max": 60,
+        "pas": 1,
+        "lecon": "Moins de 7 %, soit environ 95 € par an. C'est moins de la moitié de ce que prévoyait le calcul. L'étude ne porte pas sur les rénovations complètes et ne mesure pas le confort gagné.",
+        "cartes": [
+          "dpe_economies",
+          "dpe_idee_facture"
+        ]
+      },
+      {
+        "type": "classement",
+        "id": "froid_europe",
+        "indicateur_id": "logement_dpe_froid",
+        "periode": "2025",
+        "enonce": "Dans quels pays les habitants sont-ils les plus nombreux à dire qu'ils ne peuvent pas chauffer assez leur logement ?",
+        "lecon": "La France est au-dessus de la moyenne européenne. L'isolation n'explique pas tout : le revenu et le prix de l'énergie comptent aussi.",
+        "cartes": [
+          "dpe_froid",
+          "dpe_pays_bas"
+        ]
+      }
+    ],
+    "reperes": [
+      {
+        "texte": "L'interdiction vise la classe G depuis 2025. La classe F doit suivre en 2028 et la classe E en 2034.",
+        "source_ids": [
+          "loy_ecologie_dpe"
+        ],
+        "cartes": [
+          "dpe_histoire",
+          "dpe_interdiction"
+        ]
+      },
+      {
+        "texte": "Début 2026, 841 000 logements loués par des propriétaires privés étaient classés F ou G, dont 295 000 en G.",
+        "source_ids": [
+          "dpe_sdes_2026"
+        ],
+        "cartes": [
+          "dpe_combien",
+          "dpe_occupants"
+        ]
+      },
+      {
+        "texte": "Une rénovation d'ampleur aidée a coûté 41 500 € en moyenne en 2024. Les aides en ont payé 63 %.",
+        "source_ids": [
+          "dpe_ampleur_2024"
+        ],
+        "cartes": [
+          "dpe_cout",
+          "dpe_copropriete"
+        ]
+      },
+      {
+        "texte": "L'effet de l'interdiction sur le nombre de logements à louer n'a pas été clairement mesuré en France.",
+        "source_ids": [
+          "dpe_ccomptes_2025"
+        ],
+        "cartes": [
+          "dpe_idee_offre",
+          "dpe_royaume_uni"
+        ]
+      }
+    ],
+    "debat": [
+      {
+        "sujet": "Protéger les locataires ou garder des logements",
+        "pour": 0,
+        "accroche_pour": "Un logement froid peut rendre malade",
+        "contre": 0,
+        "accroche_contre": "Des logements risquent de quitter la location",
+        "cartes": [
+          "dpe_froid",
+          "dpe_idee_offre"
+        ]
+      },
+      {
+        "sujet": "Une règle efficace ou mal réglée",
+        "pour": 1,
+        "accroche_pour": "En Angleterre, la règle est respectée",
+        "contre": 1,
+        "accroche_contre": "La note change et prédit mal les économies",
+        "cartes": [
+          "dpe_royaume_uni",
+          "dpe_idee_fiable"
+        ]
+      },
+      {
+        "sujet": "Obliger ou aider",
+        "pour": 2,
+        "accroche_pour": "Les aides seules ne suffisent pas",
+        "contre": 2,
+        "accroche_contre": "Les travaux coûtent cher et se décident à plusieurs",
+        "cartes": [
+          "dpe_cout",
+          "dpe_copropriete"
+        ]
+      }
+    ],
+    "cartes": [
+      "dpe_etiquette",
+      "dpe_interdiction",
+      "dpe_histoire",
+      "dpe_combien",
+      "dpe_froid",
+      "dpe_climat",
+      "dpe_cout",
+      "dpe_economies",
+      "dpe_copropriete",
+      "dpe_decision",
+      "dpe_royaume_uni",
+      "dpe_pays_bas",
+      "dpe_idee_offre",
+      "dpe_occupants",
+      "dpe_idee_baisse",
+      "dpe_idee_facture",
+      "dpe_idee_fiable",
+      "dpe_desaccords"
+    ]
+  },
+  "positions": [
+    {
+      "candidat_id": "parti_rn",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_renaissance",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lfi",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_ps",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lr",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_ecologistes",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_modem",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_horizons",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_pcf",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_udr",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_place_publique",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_generation_ecologie",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_lutte_ouvriere",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_equinoxe",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_nouvelle_energie",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "parti_reconquete",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_marine_le_pen",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_jean_luc_melenchon",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_raphael_glucksmann",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_gabriel_attal",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_edouard_philippe",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_bruno_retailleau",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_fabien_roussel",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_nathalie_arthaud",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_anasse_kazib",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_delphine_batho",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_antoine_mikolajczak",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_clara_egger",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_juan_branco",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_natacha_polony",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_dominique_de_villepin",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_david_lisnard",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_nicolas_dupont_aignan",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_florian_philippot",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    },
+    {
+      "candidat_id": "candidat_eric_zemmour",
+      "valeur": null,
+      "via_parti": false,
+      "source_ids": [],
+      "statut": "a_verifier"
+    }
+  ]
+}

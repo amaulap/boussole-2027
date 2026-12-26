@@ -1,0 +1,91 @@
+{
+  "id": "institutions_49_3_par_an",
+  "titre": "Usages du 49.3 par an depuis 2009",
+  "unite": "usages",
+  "serie": [
+    {
+      "periode": "2009",
+      "valeur": 0
+    },
+    {
+      "periode": "2010",
+      "valeur": 0
+    },
+    {
+      "periode": "2011",
+      "valeur": 0
+    },
+    {
+      "periode": "2012",
+      "valeur": 0
+    },
+    {
+      "periode": "2013",
+      "valeur": 0
+    },
+    {
+      "periode": "2014",
+      "valeur": 0
+    },
+    {
+      "periode": "2015",
+      "valeur": 3
+    },
+    {
+      "periode": "2016",
+      "valeur": 3
+    },
+    {
+      "periode": "2017",
+      "valeur": 0
+    },
+    {
+      "periode": "2018",
+      "valeur": 0
+    },
+    {
+      "periode": "2019",
+      "valeur": 0
+    },
+    {
+      "periode": "2020",
+      "valeur": 1
+    },
+    {
+      "periode": "2021",
+      "valeur": 0
+    },
+    {
+      "periode": "2022",
+      "valeur": 10
+    },
+    {
+      "periode": "2023",
+      "valeur": 13
+    },
+    {
+      "periode": "2024",
+      "valeur": 1
+    },
+    {
+      "periode": "2025",
+      "valeur": 4
+    },
+    {
+      "periode": "2026",
+      "valeur": 10
+    }
+  ],
+  "source_ids": [
+    "art_an_rapport_2407",
+    "art_an_rapport_3542",
+    "art_an_fiche64",
+    "art_cj_plf2025",
+    "art_an_fev2025",
+    "art_plf2026",
+    "art_plf2027",
+    "art_plfss2027"
+  ],
+  "nature": "fait",
+  "note_methodo": "Compté par Boussole à partir des dates publiées par l'Assemblée. Depuis 2009, la règle est plus stricte pour les textes hors budget. Un même texte peut compter plusieurs fois : les 45 usages portent sur 14 textes."
+}

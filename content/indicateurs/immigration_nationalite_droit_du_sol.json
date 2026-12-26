@@ -1,0 +1,106 @@
+{
+  "id": "immigration_nationalite_droit_du_sol",
+  "titre": "Personnes devenues françaises par le droit du sol",
+  "unite": "personnes",
+  "serie": [
+    {
+      "periode": "1994",
+      "valeur": 33255
+    },
+    {
+      "periode": "1996",
+      "valeur": 29845
+    },
+    {
+      "periode": "1998",
+      "valeur": 41849
+    },
+    {
+      "periode": "2000",
+      "valeur": 44453
+    },
+    {
+      "periode": "2001",
+      "valeur": 36988
+    },
+    {
+      "periode": "2008",
+      "valeur": 27974
+    },
+    {
+      "periode": "2009",
+      "valeur": 26142
+    },
+    {
+      "periode": "2010",
+      "valeur": 25523
+    },
+    {
+      "periode": "2011",
+      "valeur": 25444
+    },
+    {
+      "periode": "2012",
+      "valeur": 26242
+    },
+    {
+      "periode": "2013",
+      "valeur": 26179
+    },
+    {
+      "periode": "2014",
+      "valeur": 27047
+    },
+    {
+      "periode": "2015",
+      "valeur": 25889
+    },
+    {
+      "periode": "2016",
+      "valeur": 29168
+    },
+    {
+      "periode": "2017",
+      "valeur": 29449
+    },
+    {
+      "periode": "2018",
+      "valeur": 31174
+    },
+    {
+      "periode": "2019",
+      "valeur": 31883
+    },
+    {
+      "periode": "2020",
+      "valeur": 22529
+    },
+    {
+      "periode": "2021",
+      "valeur": 33121
+    },
+    {
+      "periode": "2022",
+      "valeur": 34536
+    },
+    {
+      "periode": "2023",
+      "valeur": 34652
+    },
+    {
+      "periode": "2024",
+      "valeur": 35879
+    },
+    {
+      "periode": "2025",
+      "valeur": 34904
+    }
+  ],
+  "source_ids": [
+    "sol_justice_2001",
+    "sol_insee_acq",
+    "sol_justice_2025"
+  ],
+  "nature": "fait",
+  "note_methodo": "1994 et 1996 : démarches faites entre 16 et 21 ans. 1998 : année de changement de règle, les deux systèmes s'additionnent. Depuis 2000 : demandes entre 13 et 17 ans, plus une estimation des acquisitions à 18 ans d'après les certificats de nationalité. Les jeunes devenus français à 18 ans sans demander de certificat ne sont pas comptés, les enfants français dès la naissance non plus. Années manquantes : 1995, 1997, 1999 et 2002 à 2007. L'année 2020 est marquée par la crise sanitaire. De 2008 à 2025 : somme de deux lignes du tableau de l'Insee."
+}
