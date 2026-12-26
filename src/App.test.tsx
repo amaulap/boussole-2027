@@ -41,6 +41,27 @@ const q = content.questions[0]
 const routes = ['#/', '#/carte', `#/question/${q.id}`, '#/resultats', '#/methode', '#/limites', '#/journal', '#/parametres']
 
 describe('App', () => {
+  it('ouvre la carte des quêtes sur le thème touché à l’accueil', () => {
+    const vus: string[] = []
+    const avant = Element.prototype.scrollIntoView
+    Element.prototype.scrollIntoView = function () { vus.push(this.id) }
+    try {
+      window.location.hash = '#/'
+      render(<App />)
+      const theme = content.themes[content.themes.length - 1]
+      const lien = document.querySelector<HTMLAnchorElement>(`.tuiles [data-theme="${theme.id}"] a`)!
+      expect(lien.getAttribute('href')).toBe(`#/carte/${theme.id}`)
+      act(() => {
+        window.location.hash = lien.getAttribute('href')!
+        window.dispatchEvent(new HashChangeEvent('hashchange'))
+      })
+      expect(vus).toEqual([`quete-${theme.id}`])
+      expect(document.activeElement?.id).toBe(`quete-${theme.id}`)
+    } finally {
+      Element.prototype.scrollIntoView = avant
+    }
+  })
+
   it.each(routes)('rend %s sans réseau, avec le bandeau FACTICE et sans nom de candidat', (hash) => {
     window.location.hash = hash
     render(<App />)

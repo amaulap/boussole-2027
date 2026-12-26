@@ -23,10 +23,10 @@ export default function Accueil() {
       <ul className="tuiles">
         {themes.map((t) => (
           <li key={t.id} data-theme={t.id}>
-            <a href={href({ nom: 'carte' })}>
+            <a href={href({ nom: 'carte', id: t.id })}>
               <span className="tuile-icone" aria-hidden="true">{t.icone}</span>
               <strong>{t.titre}</strong>
-              <span>{questionsDuTheme(t.id).length} questions</span>
+              <span>{questionsDuTheme(t.id).length} {questionsDuTheme(t.id).length > 1 ? 'questions' : 'question'}</span>
             </a>
           </li>
         ))}

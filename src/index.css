@@ -663,6 +663,8 @@ td:last-child, th:last-child { text-align: right; font-variant-numeric: tabular-
 }
 @media (min-width: 40rem) { .lexique-filtres { grid-template-columns: 2fr 1fr; } }
 .terme { scroll-margin-top: 1rem; }
+.quete-tete h2 { scroll-margin-top: 1.5rem; }
+.quete-tete h2:focus { outline: none; }
 
 /* ---------- Paris, simulateur, débat ---------- */
 

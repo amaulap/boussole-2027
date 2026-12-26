@@ -57,14 +57,23 @@ export default function App() {
     document.documentElement.dataset.theme = theme ?? ''
   }, [theme])
 
+  // Endroit précis visé dans l'écran : un thème de la carte des quêtes, un mot du lexique.
+  const cible = route.nom === 'carte' && route.id ? `quete-${route.id}` : route.nom === 'lexique' && route.id ? `terme-${route.id}` : ''
+
   // Changement d'écran : titre de l'onglet, retour en haut de page et focus sur le contenu
   // (sinon, sur mobile, on arrive au milieu de l'écran suivant et un lecteur d'écran n'annonce rien).
   useEffect(() => {
     document.title = titre
-    if (premierRendu.current) {
-      premierRendu.current = false
+    const premier = premierRendu.current
+    premierRendu.current = false
+    const vise = cible ? document.getElementById(cible) : null
+    if (vise) {
+      if (!vise.hasAttribute('tabindex')) vise.setAttribute('tabindex', '-1')
+      vise.focus({ preventScroll: true })
+      vise.scrollIntoView?.({ block: 'start' })
       return
     }
+    if (premier) return
     try {
       window.scrollTo(0, 0)
     } catch {
@@ -75,7 +84,7 @@ export default function App() {
       if (!h1.hasAttribute('tabindex')) h1.setAttribute('tabindex', '-1')
       h1.focus()
     } else main.current?.focus()
-  }, [cle, titre])
+  }, [cle, titre, cible])
 
   return (
     <div className="app">

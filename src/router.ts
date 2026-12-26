@@ -3,7 +3,7 @@ import { useSyncExternalStore } from 'react'
 
 export type Route =
   | { nom: 'accueil' }
-  | { nom: 'carte' }
+  | { nom: 'carte'; id?: string }
   | { nom: 'question'; id: string }
   | { nom: 'resultats' }
   | { nom: 'methode' }
@@ -24,7 +24,7 @@ function decoder(segment: string): string {
 export function parseHash(hash: string): Route {
   const parts = hash.replace(/^#\/?/, '').split('/').filter(Boolean).map(decoder)
   switch (parts[0]) {
-    case 'carte': return { nom: 'carte' }
+    case 'carte': return parts[1] ? { nom: 'carte', id: parts[1] } : { nom: 'carte' }
     case 'question': return parts[1] ? { nom: 'question', id: parts[1] } : { nom: 'carte' }
     case 'resultats': return { nom: 'resultats' }
     case 'methode': return { nom: 'methode' }
@@ -37,7 +37,7 @@ export function parseHash(hash: string): Route {
 }
 
 export function href(r: Route): string {
-  if (r.nom === 'lexique' && r.id) return `#/lexique/${encodeURIComponent(r.id)}`
+  if ((r.nom === 'lexique' || r.nom === 'carte') && r.id) return `#/${r.nom}/${encodeURIComponent(r.id)}`
   return r.nom === 'question' ? `#/question/${encodeURIComponent(r.id)}` : r.nom === 'accueil' ? '#/' : `#/${r.nom}`
 }
 
